@@ -135,6 +135,21 @@ test('a chart\'s More text is filed under its chart, and an anchor moved to a ch
   assert.equal(chartMore({ body }).size, 1);
 });
 
+test('a chart split out of a report still opens at the addresses it had there', async () => {
+  const topic = await loadTopic('uk-asylum');
+  const chart = topic.facts.find(f => f.id === 'refused-cohorts')!;
+  assert.equal(chart.formerly, 'removals-and-what-stops-them/refused-cohorts');
+  const [step] = await chartSteps(topic, chart, factSlides(topic.slug, chart));
+  // Its own address, a reading's, and an observation's, each under the report's id.
+  for (const address of ['chart-refused-cohorts', 'chart-cohort-share', 'not-recorded-leaving']) {
+    assert.ok(step.anchors.includes(`removals-and-what-stops-them--${address}`), address);
+  }
+  // A main series is renamed from `series`: its old address names it so.
+  const main = topic.facts.find(f => f.formerly === 'removals-and-what-stops-them/series')!;
+  const [mainStep] = await chartSteps(topic, main, factSlides(topic.slug, main));
+  assert.ok(mainStep.anchors.includes('removals-and-what-stops-them--chart-series'));
+});
+
 test('a chart\'s sources are what it draws and what its text cites', () => {
   const topic = figureExamplesTopic();
   const fact = topic.facts[0];

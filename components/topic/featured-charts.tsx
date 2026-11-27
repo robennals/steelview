@@ -59,7 +59,7 @@ export function FeaturedCharts({ slug, fact, steps, charts }: FeaturedChartsProp
   return (
     <LazyCharts fact={fact.id} load={rowCharts.bind(null, slug, 'featured', fact.id)} drawn={charts}>
       <PanelHost fact={fact.id} title={steps[0]?.label ?? fact.id} steps={panelSteps}>
-        <div hidden>
+        <div hidden data-panel={fact.id}>
           {[...new Set(panelSteps.flatMap(step => step.addresses))].map(address => <span key={address} data-chart-anchor={address} />)}
         </div>
       </PanelHost>

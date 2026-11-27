@@ -492,7 +492,10 @@ export async function chartSteps(topic: Topic, fact: Fact, slides: PreviewSlide[
     // A view is a reading with a plot of its own, with any reading drawn alongside it.
     const plotted = series ? plottedReadings(series) : [];
     const views = series && plotted.length > 1
-      ? plotted.map(r => ({ id: r.id, label: r.label, anchors: [r, alongsideOf(series, r)].flatMap(drawn => (drawn ? readingAnchors(fact, drawn.id) : [])) }))
+      ? plotted.map(r => {
+        const own = [r, alongsideOf(series, r)].flatMap(drawn => (drawn ? readingAnchors(fact, drawn.id) : []));
+        return { id: r.id, label: r.label, anchors: [...own, ...formerAddresses(fact, own)] };
+      })
       : undefined;
     // Each reading's observations, then its Subtleties, reading by reading, so
     // stepping through them moves through the views in order.

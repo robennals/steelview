@@ -56,16 +56,17 @@ test('the UK topics come after every other topic', async ({ page }) => {
   expect(firstTags.slice(firstUk).every(tag => tag === 'UK')).toBe(true);
 });
 
+// The first topic is us-iran-war, whose carousel has five charts.
 test('the first topic starts open and its carousel steps through the charts', async ({ page }) => {
   await page.goto('/');
   await expect(rows(page).first()).toHaveAttribute('data-open', 'true');
   await expect(rows(page).nth(1)).not.toHaveAttribute('data-open', 'true');
   const carousel = rows(page).first().locator('.sv-carousel');
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 4');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 5');
   await carousel.getByRole('button', { name: 'Next chart' }).click();
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('2 / 4');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('2 / 5');
   await carousel.locator('.sv-carousel__strip').press('ArrowLeft');
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 4');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 5');
 });
 
 test('on a phone an open row leaves out its viewpoints, and its carousel is only as tall as the chart showing', async ({ page }) => {
@@ -81,7 +82,7 @@ test('on a phone an open row leaves out its viewpoints, and its carousel is only
   const heights = new Set<number>();
   for (let n = 1; n <= 4; n++) {
     if (n > 1) await carousel.getByRole('button', { name: 'Next chart' }).click();
-    await expect(carousel.locator('.sv-carousel__count')).toContainText(`${n} / 4`);
+    await expect(carousel.locator('.sv-carousel__count')).toContainText(`${n} / 5`);
     const slide = carousel.locator('.sv-carousel__slide').nth(n - 1);
     const height = await slide.evaluate(el => el.getBoundingClientRect().height);
     await expect.poll(() => strip.evaluate(el => el.getBoundingClientRect().height)).toBeCloseTo(height, 0);
@@ -93,12 +94,12 @@ test('on a phone an open row leaves out its viewpoints, and its carousel is only
 
 test('a preview chart opens its data in a sheet over the home page, which Back closes', async ({ page }) => {
   await page.goto('/');
-  const slide = page.locator('[data-preview]#human-and-financial-costs-of-the-war--chart-us-deaths-earlier-wars');
+  const slide = page.locator('[data-preview]#us-deaths-earlier-wars--chart-us-deaths-earlier-wars');
   const row = rows(page).filter({ has: slide });
   if (await row.getAttribute('data-open') !== 'true') await row.locator('.sv-row__toggle').click({ position: { x: 400, y: 12 } });
   await slide.locator('.sv-graph-heading a').click();
   const sheet = page.locator('dialog[open]');
-  await expect(sheet.locator('[id="human-and-financial-costs-of-the-war--chart-us-deaths-earlier-wars"]')).toBeInViewport();
+  await expect(sheet.locator('[id="us-deaths-earlier-wars--chart-us-deaths-earlier-wars"]')).toBeInViewport();
   await expectChartAlone(sheet);
   await expect(page).toHaveURL(/\/$/);
   await page.goBack();
@@ -133,7 +134,7 @@ test('every preview chart links to a chart its topic page opens alone', async ({
 test('a sheet fills a phone\'s screen', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
-  const slide = page.locator('[data-preview]#human-and-financial-costs-of-the-war--chart-us-deaths-earlier-wars');
+  const slide = page.locator('[data-preview]#us-deaths-earlier-wars--chart-us-deaths-earlier-wars');
   const row = rows(page).filter({ has: slide });
   if (await row.getAttribute('data-open') !== 'true') await row.locator('.sv-row__toggle').click({ position: { x: 200, y: 12 } });
   await slide.locator('.sv-graph-heading a').click();
