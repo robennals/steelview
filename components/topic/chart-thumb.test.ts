@@ -169,7 +169,7 @@ test('a kind with no silhouette of its own draws plain rows, and an unknown char
 
 test('a walkthrough slide draws a library figure only when given its page', async () => {
   const topic = await loadTopic('uk-asylum');
-  const fact = topic.facts.find(f => f.id === 'asylum-law-and-the-echr')!;
+  const fact = topic.facts.find(f => f.id === 'article-31')!;
   const slide = { fact, chart: 'article-31', label: 'Article 31', href: '/x' };
   const page = { slug: 'uk-asylum', asOf: topic.lastUpdated };
   assert.match(renderToStaticMarkup(createElement(SlideChart, { slide, page })), /sv-slide__figure[\s\S]*sv-cards__list/);
@@ -212,7 +212,7 @@ for (const figure of libraryFigures) {
   });
 
   test(`a viewpoint step citing an observation on a ${kind} (${id}) shows it`, () => {
-    const steps = (citation: string) => viewpointWalkthrough(observedTopic, { ...observedTopic.viewpoints[0], body: `### A step\n\n[It](#fact-${observed.id}/${citation})` }).steps;
+    const steps = (citation: string) => viewpointWalkthrough(observedTopic, { ...observedTopic.viewpoints[0], body: `### A step\n\n[It](#chart-${observed.id}/${citation})` }).steps;
     assert.equal(steps(`seen-${id}`)[0].chart?.chart, id);
     assert.equal(steps(`chart-${id}`)[0].chart?.chart, id);
   });
@@ -241,8 +241,8 @@ const featuringTopic = {
   ...observedTopic,
   viewpoints: [{
     ...observedTopic.viewpoints[0],
-    body: libraryFigures.map(({ id }) => `### On ${id}\n\n[It](#fact-${observed.id}/seen-${id}).`).join('\n\n'),
-    visuals: new Map(libraryFigures.map(({ id }) => [`On ${id}`, { cite: `#fact-${observed.id}/seen-${id}`, kind: '', title: '' }])),
+    body: libraryFigures.map(({ id }) => `### On ${id}\n\n[It](#chart-${observed.id}/seen-${id}).`).join('\n\n'),
+    visuals: new Map(libraryFigures.map(({ id }) => [`On ${id}`, { cite: `#chart-${observed.id}/seen-${id}`, kind: '', title: '' }])),
   }],
 };
 

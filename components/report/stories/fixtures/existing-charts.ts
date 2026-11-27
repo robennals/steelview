@@ -1413,9 +1413,6 @@ export const foreignBornShareSourceCount = 6;
 export const asylumComparisonFact: Fact = {
   "id": "asylum-claims-in-historical-and-european-context",
   "body": "",
-  "title": "Asylum Applications in the UK and Europe",
-  "claim": "Around 108,000 people claimed asylum in the UK in 2024, the highest since records began in 1979 and just above the 2002 peak — but per head of population that was only the seventeenth-largest intake in the EU+, at 16 claims per 10,000 residents",
-  "status": "well-supported",
   "sources": [
     {
       "stance": "supports",
@@ -1814,9 +1811,6 @@ export const asylumComparisonFact: Fact = {
 export const arrivalReasonsFact: Fact = {
   "id": "how-people-actually-arrive",
   "body": "",
-  "title": "UK Immigration Routes",
-  "claim": "The UK recorded 46,497 detections of arrivals via illegal routes in 2025, compared with 813,000 long-term immigrants. That ratio is 5.7%; it is not an exact illegal share, because detections miss some arrivals and the two measures have different coverage.",
-  "status": "well-supported",
   "sources": [
     {
       "stance": "supports",
@@ -1958,9 +1952,6 @@ export const arrivalReasonsFact: Fact = {
 export const internationalImmigrationFact: Fact = {
   "id": "immigration-against-the-long-run",
   "body": "",
-  "title": "UK Immigration Trends",
-  "claim": "Long-term immigration to the UK was 813,000 in 2025 — down from the peak of 1,469,000 in the year to March 2023, but still around two and a half times the 1990s average of about 325,000 a year",
-  "status": "well-supported",
   "sources": [
     {
       "stance": "supports",

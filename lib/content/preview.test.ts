@@ -5,20 +5,22 @@ import { citedFactTargets } from './markdown';
 import { figureExamplesFact, figureExamplesTopic } from './__fixtures__/figure-examples';
 import { PREVIEW_FIGURE_KINDS, factSlides, previewTarget, reportChartPath, resolvePreviews, slideGroups } from './preview';
 import { isComponentFigure } from './types';
+import type { Fact } from './types';
 import { chartMore, chartSteps, citedSources, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, cardParagraphErrors, slideCitations, viewpointWalkthrough } from './walkthrough';
 
 test('resolvePreviews returns the UK slides in authored order, each linked to its chart on the topic page', async () => {
   const slides = resolvePreviews(await loadTopic('uk-immigration'));
   assert.deepEqual(slides.map(s => `${s.fact.id}/${s.chart}`), [
-    'immigration-against-the-long-run/series',
-    'immigration-economy-and-public-finances/lifetime-by-route',
-    'immigration-housing-and-public-services/investment',
-    'settlement-and-migrant-status/settlement-forecast',
-    'integration-outcomes/series',
+    'uk-migration/uk-migration',
+    'lifetime-by-route/lifetime-by-route',
+    'investment/investment',
+    'settlement-forecast/settlement-forecast',
+    'foreign-born-share-of-the-population/foreign-born-share-of-the-population',
+    'settled-and-on-a-path/settled-and-on-a-path',
   ]);
-  assert.equal(slides[0].label, slides[0].fact.series!.title);
+  assert.equal(slides[0].label, slides[0].fact.additionalSeries![0].title);
   assert.equal(slides[0].reading, 'share-of-population');
-  assert.equal(slides[0].href, '/topics/uk-immigration#immigration-against-the-long-run--chart-series');
+  assert.equal(slides[0].href, '/topics/uk-immigration#uk-migration--chart-uk-migration');
 });
 
 test('a home-page slide leads to its chart on the topic page, at an address its full version answers to', async () => {
@@ -26,32 +28,26 @@ test('a home-page slide leads to its chart on the topic page, at an address its 
   const [slide] = resolvePreviews(topic);
   const path = reportChartPath(topic.slug, slide);
   // The slide names a reading, so the address is that reading's, not the series' first.
-  assert.equal(path, '/topics/uk-immigration#immigration-against-the-long-run--chart-share-of-population');
+  assert.equal(path, '/topics/uk-immigration#uk-migration--chart-share-of-population');
   const steps = (await renderFeaturedCharts(topic)).get(slide.fact.id)!;
   assert.ok(steps.some(step => step.anchors.includes(path.split('#')[1])));
 });
 
-test('two charts from one fact get distinct labels', async () => {
+test('each preview slide has its own label', async () => {
   const slides = resolvePreviews(await loadTopic('uk-asylum'));
   assert.equal(new Set(slides.map(s => s.label)).size, slides.length);
-});
-
-test('a collection of laws walks through its tables, in the order its page shows them', async () => {
-  const topic = await loadTopic('uk-asylum');
-  const fact = topic.facts.find(f => f.id === 'asylum-law-and-the-echr')!;
-  assert.deepEqual(factSlides('uk-asylum', fact).map(s => s.chart), fact.figures!.filter(isComponentFigure).map(f => f.id));
 });
 
 test('a citation of a chart by name picks that chart for its step', async () => {
   const topic = await loadTopic('uk-asylum');
   const viewpoint = topic.viewpoints.find(v => v.id === 'tighten-within-the-echr')!;
-  const charts = viewpointWalkthrough(topic, { ...viewpoint, body: '### A step\n\n[The Bill](#fact-asylum-law-and-the-echr/chart-immigration-and-asylum-bill)' }).steps.map(s => s.chart?.chart);
+  const charts = viewpointWalkthrough(topic, { ...viewpoint, body: '### A step\n\n[The Bill](#chart-immigration-and-asylum-bill/chart-immigration-and-asylum-bill)' }).steps.map(s => s.chart?.chart);
   assert.deepEqual(charts, ['immigration-and-asylum-bill']);
 });
 
 test('a citation of an anchor a figure replaced picks that figure for its step', () => {
   const topic = figureExamplesTopic();
-  const viewpoint = { ...topic.viewpoints[0], body: '### A step\n\n[The laws](#fact-figure-examples/federal-laws-list)' };
+  const viewpoint = { ...topic.viewpoints[0], body: '### A step\n\n[The laws](#chart-figure-examples/federal-laws-list)' };
   assert.deepEqual(viewpointWalkthrough(topic, viewpoint).steps.map(s => s.chart?.chart), ['federal-laws']);
 });
 
@@ -59,7 +55,7 @@ test('a citation of a chart a figure replaced picks that figure, not the chart i
   const topic = figureExamplesTopic();
   const table = topic.facts[0].figures!.filter(isComponentFigure).find(f => f.id === 'federal-laws')!;
   table.replaces = ['chart-old-laws'];
-  const viewpoint = { ...topic.viewpoints[0], body: '### A step\n\n[The laws](#fact-figure-examples/chart-old-laws)' };
+  const viewpoint = { ...topic.viewpoints[0], body: '### A step\n\n[The laws](#chart-figure-examples/chart-old-laws)' };
   assert.deepEqual(viewpointWalkthrough(topic, viewpoint).steps.map(s => s.chart?.chart), ['federal-laws']);
 });
 
@@ -111,7 +107,7 @@ test('each observation on a series with several readings names the reading it is
 
 test('an observation read beside its chart leaves out its footnotes, which the chart\'s sources row carries', async () => {
   const topic = await loadTopic('uk-immigration');
-  const fact = topic.facts.find(f => f.id === 'immigration-against-the-long-run')!;
+  const fact = topic.facts.find(f => f.id === 'uk-migration')!;
   const html = (await chartSteps(topic, fact, factSlides(topic.slug, fact))).flatMap(s => s.observations).map(o => o.html).join('');
   assert.ok(html.length > 0);
   assert.doesNotMatch(html, /#source-/);
@@ -153,7 +149,7 @@ test('a chart\'s sources are what it draws and what its text cites', () => {
 
 test('an observation\'s heading is rendered, not shown as markdown', async () => {
   const topic = await loadTopic('uk-asylum');
-  const fact = topic.facts.find(f => f.id === 'asylum-law-and-the-echr')!;
+  const fact = topic.facts.find(f => f.id === 'article-31')!;
   const headings = (await chartSteps(topic, fact, factSlides(topic.slug, fact))).flatMap(s => s.observations).map(o => o.heading);
   assert.ok(headings.includes('The international reading is still <em>Adimi</em>\'s'), headings.join('\n'));
 });
@@ -175,11 +171,11 @@ test('every card\'s graph opens in full over its topic page, at the finding its 
 
 test('a card\'s claims carry footnote markers, not links, and its graph opens in full at the finding its line cites', async () => {
   const topic = await loadTopic('uk-immigration');
-  const fact = topic.facts.find(f => f.id === 'immigration-housing-and-public-services')!;
-  const [first, second] = [...observationGroups(fact)].filter(([, key], i, all) => all.findIndex(([, k]) => k === key) === i);
+  const fact = topic.facts.find(f => f.id === 'rents')!;
+  const [first, second] = [...observationGroups(fact)];
   const viewpoint = topic.viewpoints[0];
-  const body = `### A step\n\n[This](#fact-${fact.id}/${first[0]}) and [that](#fact-${fact.id}/${second[0]}).\n\n[More evidence](#fact-${fact.id}/${second[0]}).`;
-  const visuals = new Map([['A step', { cite: `#fact-${fact.id}/${first[0]}`, kind: '', title: '' }]]);
+  const body = `### A step\n\n[This](#chart-${fact.id}/${first[0]}) and [that](#chart-${fact.id}/${second[0]}).\n\n[More evidence](#chart-${fact.id}/${second[0]}).`;
+  const visuals = new Map([['A step', { cite: `#chart-${fact.id}/${first[0]}`, kind: '', title: '' }]]);
   const [step] = (await renderWalkthroughs({ ...topic, viewpoints: [{ ...viewpoint, body, visuals }] })).get(viewpoint.id)!.steps;
   // One number per finding across the card: the evidence's citation of the second is marked 2 again.
   assert.match(step.reasoningHtml, /^This<a [^>]*data-sources="[^"]+"[^>]*>1<\/a> and that<a [^>]*>2<\/a>\.$/);
@@ -188,21 +184,30 @@ test('a card\'s claims carry footnote markers, not links, and its graph opens in
   assert.deepEqual(step.cardVisual?.panel, { fact: fact.id, observation: `${fact.id}--${first[0]}` });
 });
 
+/** One figure of the fixture as a chart file holds it: alone, under its own id. */
+function chartFact(id: string): Fact {
+  const fixture = figureExamplesFact();
+  return { ...fixture, id, series: undefined, comparisons: undefined, figures: fixture.figures!.filter(f => isComponentFigure(f) && f.id === id) };
+}
+
 test('resolvePreviews resolves figure ids to the figure, its title and its DOM id on the topic page', () => {
-  const topic = figureExamplesTopic();
-  topic.previewCharts = [{ fact: 'figure-examples', chart: 'wa-by-race' }, { fact: 'figure-examples', chart: 'postal-voting' }, { fact: 'figure-examples', chart: 'series' }];
+  const topic = figureExamplesTopic(chartFact('wa-by-race'));
+  topic.facts.push(chartFact('postal-voting'));
+  topic.previewCharts = [{ chart: 'wa-by-race' }, { chart: 'postal-voting' }];
   const slides = resolvePreviews(topic);
   assert.deepEqual(slides.map(s => s.label), [
     'Mail ballots rejected in Washington, by race, 2020',
     'Who may vote by post from inside the country, 2025',
-    topic.facts[0].series!.title,
   ]);
-  assert.equal(slides[0].href, '/topics/figure-examples#figure-examples--chart-wa-by-race');
+  assert.equal(slides[0].href, '/topics/figure-examples#wa-by-race--chart-wa-by-race');
 });
 
 test('resolvePreviews drops a text figure, which the validator reports', () => {
-  const topic = figureExamplesTopic();
-  topic.previewCharts = [{ fact: 'figure-examples', chart: 'federal-laws' }, { fact: 'figure-examples', chart: 'senate-votes' }];
+  const fixture = figureExamplesFact();
+  const senate = { ...fixture, id: 'senate-votes', figures: undefined, comparisons: fixture.comparisons!.filter(c => c.id === 'senate-votes') };
+  const topic = figureExamplesTopic(chartFact('federal-laws'));
+  topic.facts.push(senate);
+  topic.previewCharts = [{ chart: 'federal-laws' }, { chart: 'senate-votes' }];
   assert.deepEqual(resolvePreviews(topic).map(s => s.chart), ['senate-votes']);
 });
 
@@ -223,8 +228,8 @@ test('every previewable kind has an example in the figure fixture', () => {
 test('a slideshow viewpoint may not show one graph on two cards', async () => {
   const topic = await loadTopic('uk-asylum');
   assert.deepEqual(repeatedCardVisualErrors(topic), [], 'the published viewpoints show each graph once');
-  const cite = '[The queue has moved to appeals](#fact-asylum-backlog-accommodation-and-cost/queue-moved-to-appeals).';
-  const visual = { cite: '#fact-asylum-backlog-accommodation-and-cost/queue-moved-to-appeals', kind: '', title: '' };
+  const cite = '[The queue has moved to appeals](#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals).';
+  const visual = { cite: '#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals', kind: '', title: '' };
   const visuals = new Map([['First point', visual], ['Second point', visual]]);
   const viewpoint = { ...topic.viewpoints[0], body: `Lead.\n\n### First point\n\n${cite}\n\n### Second point\n\n${cite}\n`, visuals };
   const errors = repeatedCardVisualErrors({ ...topic, viewpoints: [viewpoint] });
@@ -234,8 +239,8 @@ test('a slideshow viewpoint may not show one graph on two cards', async () => {
 
 test('a card made with a graph is one paragraph; a card of text may have more', async () => {
   const topic = await loadTopic('uk-asylum');
-  const graph = '[The queue has moved to appeals](#fact-asylum-backlog-accommodation-and-cost/queue-moved-to-appeals).';
-  const visuals = new Map([['With a graph', { cite: '#fact-asylum-backlog-accommodation-and-cost/queue-moved-to-appeals', kind: '', title: '' }]]);
+  const graph = '[The queue has moved to appeals](#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals).';
+  const visuals = new Map([['With a graph', { cite: '#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals', kind: '', title: '' }]]);
   const viewpoint = { ...topic.viewpoints[0], body: `Lead.\n\n### With a graph\n\n${graph}\n\nA second paragraph.\n\n### Of text\n\nA value.\n\nAnother paragraph.\n`, visuals };
   const errors = cardParagraphErrors({ ...topic, viewpoints: [viewpoint] });
   assert.equal(errors.length, 1);
@@ -262,8 +267,8 @@ test('a cited finding\'s sources are those its text footnotes, as quoted, else i
   for (const { id, section } of topic.viewpoints.flatMap(v => citedFactTargets(v.body))) {
     assert.ok(sources[`${id}--${section}`]?.length, `${id}/${section}`);
   }
-  const fact = topic.facts.find(f => f.id === 'removals-and-what-stops-them')!;
-  const [quoted] = sources['removals-and-what-stops-them--fewer-refused-recorded-leaving'];
+  const fact = topic.facts.find(f => f.id === 'refused-cohorts')!;
+  const [quoted] = sources['refused-cohorts--fewer-refused-recorded-leaving'];
   // The quote is the source's own, whole: its runs join back into it.
   assert.ok(fact.sources.some(source => source.quote === quoted.quote.map(part => part.text).join('') && source.url === quoted.url));
   assert.deepEqual(Object.keys(quoted).sort(), ['date', 'publisher', 'quote', 'title', 'url']);

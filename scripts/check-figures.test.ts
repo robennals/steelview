@@ -16,11 +16,11 @@ test('a figure quoted only in fact B fails in fact A, and passes in fact B', () 
   ]);
   assert.deepEqual(
     unmatched.map((f) => [f.item, f.figure, f.corpus]),
-    [['fact/a', '1.4%', "not in this fact's sources"]]
+    [['fact/a', '1.4%', "not in this chart's sources"]]
   );
 });
 
-test('a viewpoint is matched against the facts it cites, not the whole topic', () => {
+test('a viewpoint is matched against the charts it cites, not the whole topic', () => {
   const items: AuditItem[] = [
     fact('a', 'fees of $50 were charged'),
     fact('b', 'a fee of $125 applied'),
@@ -28,13 +28,13 @@ test('a viewpoint is matched against the facts it cites, not the whole topic', (
       kind: 'viewpoint',
       id: 'v',
       data: { name: 'V' },
-      body: 'Fees of [$50](#fact-a) and $125 are a burden.',
+      body: 'Fees of [$50](#chart-a) and $125 are a burden.',
     },
   ];
   const { unmatched } = auditTopic(items);
   assert.deepEqual(
     unmatched.map((f) => [f.item, f.figure, f.corpus]),
-    [['viewpoint/v', '$125', 'not in the sources of the fact it cites']]
+    [['viewpoint/v', '$125', 'not in the sources of the chart it cites']]
   );
 });
 
@@ -46,12 +46,12 @@ test('a viewpoint can lean on a fact through the legacy citesFacts list', () => 
   assert.deepEqual(unmatched, []);
 });
 
-test('an intro that cites no fact has no corpus to lean on', () => {
+test('an intro that cites no chart has no corpus to lean on', () => {
   const { unmatched } = auditTopic([
     fact('a', 'fees of $50 were charged'),
     { kind: 'topic', id: 't', data: {}, body: 'Fees reach $50.' },
   ]);
-  assert.deepEqual(unmatched.map((f) => f.corpus), ['cites no fact whose sources could back it']);
+  assert.deepEqual(unmatched.map((f) => f.corpus), ['cites no chart whose sources could back it']);
 });
 
 /** The figure fixture's frontmatter, with its id, as a fact the audit reads. */
@@ -130,7 +130,7 @@ test('a derived figure with an unquoted input is an unmatched finding, and the a
     unmatched.map((f) => [f.item, f.figure, f.corpus]),
     [
       ['fact/a derivedFigures', '5.7%', 'derived from 813000, which is not quoted in this item’s sources'],
-      ['fact/a', '5.7%', "not in this fact's sources"],
+      ['fact/a', '5.7%', "not in this chart's sources"],
     ]
   );
 });

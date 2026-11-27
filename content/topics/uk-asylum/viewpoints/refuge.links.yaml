@@ -10,20 +10,20 @@ summary:
 cards:
   - heading: Most people in the boats are fleeing real danger, by Britain's own judgment
     visual:
-      cite: "#fact-asylum-claims-and-decisions/small-boat-claims-mostly-granted"
+      cite: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
       kind: barChart
       title: Initial decisions on small-boat arrivals
     citations:
       - phrase: Of the people who arrived by small boat since 2018 and got a decision, most were granted protection
-        href: "#fact-asylum-claims-and-decisions/small-boat-claims-mostly-granted"
+        href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
       - phrase: Eritreans and Sudanese are now the largest groups crossing
-        href: "#fact-safe-and-legal-routes/eritreans-and-sudanese-largest-boat-groups"
+        href: "#chart-routes-by-nationality-latest/eritreans-and-sudanese-largest-boat-groups"
       - phrase: most of them were granted protection in 2025
-        href: "#fact-asylum-claims-and-decisions/sudanese-and-eritreans-mostly-granted"
+        href: "#chart-grant-rate-by-nationality/sudanese-and-eritreans-mostly-granted"
       - phrase: people who arrived in 2023 and 2024 were refused slightly more often than granted
-        href: "#fact-asylum-claims-and-decisions/2023-2024-arrivals-granted-under-half"
+        href: "#chart-small-boat-outcomes-series/2023-2024-arrivals-granted-under-half"
       - phrase: after Syria's government fell, Syrians' grant rate dropped from 98% to 10% in a year
-        href: "#fact-asylum-claims-and-decisions/syrian-grant-rate-fell"
+        href: "#chart-syrian-grant-rate-years/syrian-grant-rate-fell"
     verification:
       status: verified
       textHash: 99b65c8ffb32
@@ -32,28 +32,28 @@ cards:
         - 60% of decided claims were granted; with withdrawals counted, 44.5% of everyone who claimed. The heading's "most people in the boats" rests on the decided claims.
   - heading: Britain is asked to do its share, and it has managed far more
     visual:
-      cite: "#fact-asylum-claims-and-decisions/uk-per-head-now-at-eu-average"
+      cite: "#chart-per-head-series/uk-per-head-now-at-eu-average"
       kind: series
       title: Asylum claims per 1,000 residents
     citations:
       - phrase: about 15 asylum claims a year for every 10,000 people who live here. That is the same rate as the European Union as a whole, and in every year from 2014 to 2024 Britain's rate was lower
-        href: "#fact-asylum-claims-and-decisions/uk-per-head-now-at-eu-average"
+        href: "#chart-per-head-series/uk-per-head-now-at-eu-average"
       - phrase: Britain ranked thirteenth of 32 European countries for claims per head
-        href: "#fact-asylum-claims-and-decisions/rank-depends-on-measure"
+        href: "#chart-per-head-2025/rank-depends-on-measure"
       - phrase: they stay in the poorer countries next to the ones they fled
-        href: "#fact-safe-and-legal-routes/most-refugees-live-next-door"
+        href: "#chart-refugees-worldwide/most-refugees-live-next-door"
       - phrase: Few refugees can reach an island without crossing another country first
-        href: "#fact-asylum-law-and-the-echr/few-reach-the-uk-without-passing-through-another-state"
+        href: "#chart-article-31/few-reach-the-uk-without-passing-through-another-state"
       - phrase: Small boats have brought between 29,000 and 46,000 people a year since 2021
-        href: "#fact-safe-and-legal-routes/routes-against-boats-over-time"
+        href: "#chart-boats-and-routes/routes-against-boats-over-time"
       - phrase: Britain gave a safe route to six times as many people as came by boat
-        href: "#fact-safe-and-legal-routes/routes-against-boats-over-time"
+        href: "#chart-boats-and-routes/routes-against-boats-over-time"
       - phrase: most of them from Ukraine and Hong Kong
-        href: "#fact-safe-and-legal-routes/two-country-schemes-dominate"
+        href: "#chart-people-offered-a-safe-and-legal-route/two-country-schemes-dominate"
       - phrase: Asylum seekers are a small part of all the people who move to Britain
-        href: "#fact-asylum-claims-and-decisions/asylum-small-share-of-immigration"
+        href: "#chart-asylum-share-of-migration/asylum-small-share-of-immigration"
       - phrase: about half of them within two years
-        href: "#fact-deterrence-and-protection-policies/about-half-of-refugees-work"
+        href: "#chart-refugee-employment/about-half-of-refugees-work"
     verification:
       status: verified
       textHash: 485d65980093
@@ -64,24 +64,24 @@ cards:
         - '"Safe route" counts visas and resettlement granted, not arrivals.'
   - heading: People come by boat because war drove them out and there is no safe way in
     visual:
-      cite: "#fact-safe-and-legal-routes/after-the-pause"
+      cite: "#chart-routes-by-nationality-latest/after-the-pause"
       kind: compositionBar
       title: How each nationality came, latest year
     citations:
       - phrase: link the rise in asylum claims since 2022 to conflict in the Middle East and instability in the Horn of Africa and South Asia
-        href: "#fact-asylum-claims-and-decisions/rise-linked-to-conflict"
+        href: "#chart-latest-claims/rise-linked-to-conflict"
       - phrase: Eritreans, Sudanese and Somalis are now among the largest groups crossing, and Syrian arrivals fell by two-thirds after Assad's government fell
-        href: "#fact-channel-crossings-and-irregular-arrivals/the-mix-has-shifted"
+        href: "#chart-nationality/the-mix-has-shifted"
       - phrase: older ways of arriving, such as hiding in lorries, which were detected less and less as the boats grew
-        href: "#fact-channel-crossings-and-irregular-arrivals/boats-did-not-simply-replace-lorries"
+        href: "#chart-routes/boats-did-not-simply-replace-lorries"
       - phrase: What a refugee cannot do is come safely
-        href: "#fact-safe-and-legal-routes/claim-must-be-made-in-uk"
+        href: "#chart-route-rules/claim-must-be-made-in-uk"
       - phrase: has resettled 4,589 people since 2021. It took no new referrals in 2025/26
-        href: "#fact-safe-and-legal-routes/ukrs-total-and-quota"
+        href: "#chart-route-rules/ukrs-total-and-quota"
       - phrase: reopening at a few hundred places at first
-        href: "#fact-safe-and-legal-routes/planned-scale"
+        href: "#chart-reopening/planned-scale"
       - phrase: 33,374 people who came by boat in the year to June 2026
-        href: "#fact-channel-crossings-and-irregular-arrivals/latest-year-total"
+        href: "#chart-latest-year-and-cause/latest-year-total"
     verification:
       status: verified
       textHash: dc2b1d9d7981
@@ -91,16 +91,16 @@ cards:
         - "Boats only partly replaced lorries: total detections more than tripled."
   - heading: A safe route lets Britain choose who comes and how many
     visual:
-      cite: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
+      cite: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
       kind: compositionBar
       title: How each nationality came to the UK
     citations:
       - phrase: Hundreds of thousands of Ukrainians and Hong Kongers came to Britain on visas
-        href: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
+        href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
       - phrase: The resettlement scheme, now reopened, has a yearly cap
-        href: "#fact-safe-and-legal-routes/resettlement-is-reopening"
+        href: "#chart-reopening/resettlement-is-reopening"
       - phrase: Afghans had the largest resettlement route and still crossed
-        href: "#fact-safe-and-legal-routes/afghans-large-route-still-crossed"
+        href: "#chart-routes-by-nationality/afghans-large-route-still-crossed"
     verification:
       status: verified
       textHash: c01dcfd6e8b2
@@ -109,28 +109,28 @@ cards:
         - The heading's "and how many" holds for capped routes such as resettlement; Homes for Ukraine had no cap.
   - heading: Deterrence has cost a fortune and achieved little
     visual:
-      cite: "#fact-deterrence-and-protection-policies/rwanda-untested"
+      cite: "#chart-rwanda-spend/rwanda-untested"
       kind: comparison
       title: Spending on the Rwanda partnership
     citations:
       - phrase: Britain spent £715 million on the Rwanda scheme and a law to support it
-        href: "#fact-deterrence-and-protection-policies/rwanda-cost-and-relocations"
+        href: "#chart-rwanda-results/rwanda-cost-and-relocations"
       - phrase: sent no asylum seekers there
-        href: "#fact-deterrence-and-protection-policies/no-asylum-seekers-sent"
+        href: "#chart-rwanda-results/no-asylum-seekers-sent"
       - phrase: more than 1,500 people arrived in the next 16 days
-        href: "#fact-deterrence-and-protection-policies/settlement-ban-first-16-days"
+        href: "#chart-what-stopped-australia/settlement-ban-first-16-days"
       - phrase: have cost billions
-        href: "#fact-deterrence-and-protection-policies/offshore-cost-per-year"
+        href: "#chart-australia-offshore-cost/offshore-cost-per-year"
       - phrase: 18 people sent to them had died by 2021
-        href: "#fact-deterrence-and-protection-policies/eighteen-had-died"
+        href: "#chart-australia-outcomes/eighteen-had-died"
       - phrase: Australia's arrivals did fall to almost none once it turned boats back at sea
-        href: "#fact-deterrence-and-protection-policies/australia-arrivals-fell-after-turnbacks"
+        href: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       - phrase: that means handing people back to the country they left
-        href: "#fact-deterrence-and-protection-policies/turnbacks-need-departure-country"
+        href: "#chart-turnback-definitions/turnbacks-need-departure-country"
       - phrase: Britain dropped its own turnback policy because it is rarely safe in the Channel
-        href: "#fact-deterrence-and-protection-policies/uk-turnbacks-withdrawn"
+        href: "#chart-turnback-definitions/uk-turnbacks-withdrawn"
       - phrase: likely the main reason Australia's boats stopped
-        href: "#fact-deterrence-and-protection-policies/kaldor-credits-turnbacks"
+        href: "#chart-what-stopped-australia/kaldor-credits-turnbacks"
     verification:
       status: verified
       textHash: 9afb426a5456
@@ -139,26 +139,26 @@ cards:
         - Australia's costs are in Australian dollars.
   - heading: Britain pays most for keeping people waiting and idle
     visual:
-      cite: "#fact-asylum-backlog-accommodation-and-cost/hotels-third-of-people-three-quarters-of-cost"
+      cite: "#chart-hotels-share-of-people-and-cost/hotels-third-of-people-three-quarters-of-cost"
       kind: barChart
       title: Hotels' share of people and cost
     citations:
       - phrase: Asylum support costs about £4 billion a year
-        href: "#fact-asylum-backlog-accommodation-and-cost/support-costs-about-4bn-a-year"
+        href: "#chart-support-spending/support-costs-about-4bn-a-year"
       - phrase: hotels housed about a third of the people in asylum accommodation and took about three-quarters of its cost
-        href: "#fact-asylum-backlog-accommodation-and-cost/hotels-third-of-people-three-quarters-of-cost"
+        href: "#chart-hotels-share-of-people-and-cost/hotels-third-of-people-three-quarters-of-cost"
       - phrase: between a quarter and a half of asylum appeals have succeeded
-        href: "#fact-asylum-claims-and-decisions/two-in-five-appeals-allowed"
+        href: "#chart-appeals-series/two-in-five-appeals-allowed"
       - phrase: an appeal takes over a year on average
-        href: "#fact-asylum-backlog-accommodation-and-cost/asylum-appeal-takes-72-weeks"
+        href: "#chart-appeal-clearance-time/asylum-appeal-takes-72-weeks"
       - phrase: most are kept from working
-        href: "#fact-deterrence-and-protection-policies/uk-work-ban"
+        href: "#chart-uk-work-rules/uk-work-ban"
       - phrase: work bans leave refugees less likely to have a job for years afterwards
-        href: "#fact-deterrence-and-protection-policies/work-bans-reduce-employment"
+        href: "#chart-work-rights/work-bans-reduce-employment"
       - phrase: bans are not a strong deterrent
-        href: "#fact-deterrence-and-protection-policies/authors-say-bans-not-a-strong-deterrent"
+        href: "#chart-work-rights/authors-say-bans-not-a-strong-deterrent"
       - phrase: ministers plan a new appeals body whose decision-makers need not be lawyers
-        href: "#fact-asylum-law-and-the-echr/bill-replaces-the-tribunal"
+        href: "#chart-immigration-and-asylum-bill/bill-replaces-the-tribunal"
     verification:
       status: verified
       textHash: fcad61ca650d
@@ -169,13 +169,13 @@ cards:
   - heading: So Britain should open safe routes, decide claims fairly, and let people work
     citations:
       - phrase: The Refugee Convention's ban on sending refugees back to danger would still apply
-        href: "#fact-asylum-law-and-the-echr/refugee-convention-ban-on-return-remains"
+        href: "#chart-refugee-convention/refugee-convention-ban-on-return-remains"
       - phrase: leaving could cost Britain its police cooperation with the EU
-        href: "#fact-asylum-law-and-the-echr/eu-may-end-law-enforcement-cooperation-on-denunciation"
+        href: "#chart-tca-part-three/eu-may-end-law-enforcement-cooperation-on-denunciation"
       - phrase: took in hundreds of thousands of Ukrainians and Hong Kongers, on terms it chose, and almost none came by boat
-        href: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
+        href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
       - phrase: far smaller number who now come by boat
-        href: "#fact-channel-crossings-and-irregular-arrivals/latest-year-total"
+        href: "#chart-latest-year-and-cause/latest-year-total"
     verification:
       status: verified
       textHash: 911e892c8658

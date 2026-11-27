@@ -25,7 +25,7 @@ the file layout and command list live in [`README.md`](../README.md). Where
 this document and the spec disagree about authoring, this one wins.
 
 **Process.** The stages a human and an agent go through to produce a topic —
-outline, candidate data, reports, viewpoints — are in
+outline, candidate data, charts, viewpoints — are in
 [`WORKFLOW.md`](WORKFLOW.md). This document is the standard each stage's
 output must meet.
 
@@ -48,82 +48,93 @@ settles it proves nothing about whether this format works. The disagreement
 should be real, the sides should be talking past each other, and the reader
 should arrive already holding a position.
 
-Three kinds of file, all under `content/topics/<slug>/`: data collections
-(holding observations), viewpoints and cruxes:
+Five kinds of thing, all under `content/topics/<slug>/`:
 
 | Kind | What it is |
 | --- | --- |
-| **Data** | A collection of datasets and artifacts exploring one aspect of the topic, with observations, context, methods and sources. |
-| **Observation** | An addressable finding about a graph or dataset, explaining what to notice and why. Usually the target of a viewpoint’s factual citation. |
+| **Chart** | `charts/<id>.md`: one time series, comparison or figure, with the sources it cites and the observations made about it. Every chart the topic uses is here. |
+| **Extra chart** | `extra-charts/<id>.md`: a chart in the same format that the topic does not use yet, kept to the same standard so a viewpoint can take it up. |
+| **Observation** | An addressable finding about a chart, explaining what to notice and why. The target of a viewpoint's factual citation. |
 | **Viewpoint** | One side of the argument, written as well as it can be written: a short lead, then a slideshow of cards, each one point shown by at most one visual, whose points add up to its title, in plain language, citing inline the observations it rests on and concedes. |
 | **Crux** | A tension at the heart of a disagreement between viewpoints: principles in conflict, different predictions, or missing data. |
 
+Beside them, `topic.md` holds the topic's title, dates, tags and home-page
+preview charts, and `data-still-needed.yaml` lists the measurements the
+evidence still lacks, by area.
+
 **What a reader sees.** A topic page is its viewpoints, then its cruxes. The
 only charts on it are the ones the viewpoints' cards are made with, and each
-opens in full over the page. Data collections are the evidence base behind
-them, kept in the repo: a viewpoint cites their observations, and a card's
-chart is drawn from one, but a collection has no row, tab or page of its own.
-Charts a collection holds that no card uses are not shown. **No pop-up holds
-text of ours.** A cited claim shows as plain text with a small footnote marker,
-which opens the quotes from the sources behind the cited observation: each
-source's own words, its title linked to the source, its publisher and date.
-The sentences that state a figure the observation states are highlighted, or
-failing that the one sentence sharing most words with it
-(`lib/content/quote-highlight.ts`), so quote the sentence that says the thing,
-in the words the observation uses. So the argument has to be made by the card's
-words and its graph.
+opens in full over the page. A chart has no page of its own: a viewpoint cites
+its observations, and a card is made with it. A chart a viewpoint cites but no
+card shows is not drawn; it supplies the sources behind the citation's
+footnote. **No pop-up holds text of ours.** A cited claim shows as plain text
+with a small footnote marker, which opens the quotes from the sources behind
+the cited observation: each source's own words, its title linked to the
+source, its publisher and date. The sentences that state a figure the
+observation states are highlighted, or failing that the one sentence sharing
+most words with it (`lib/content/quote-highlight.ts`), so quote the sentence
+that says the thing, in the words the observation uses. So the argument has to
+be made by the card's words and its graph.
 
 The filename is the id. **Ids are permanent.** An id is the anchor a citation
-points at (`#fact-immigration-against-the-long-run/nationality-shift`), which
-ships as an address on the topic page
-(`/topics/uk-immigration#immigration-against-the-long-run--nationality-shift`).
-Renaming a file or a section breaks every inbound link from outside the repo,
-so a rename needs a redirect, not just a find-and-replace.
+points at (`#chart-uk-migration/late-1990s-rise`), which ships as an
+address on the topic page
+(`/topics/uk-immigration#uk-migration--late-1990s-rise`). Renaming a file
+or a section breaks every inbound link from outside the repo, so a rename
+needs a redirect, not just a find-and-replace. A chart's `formerly`
+(`<report>/<chart>`) is one such redirect: it keeps the addresses the chart
+had when the topic's charts were grouped into reports.
 
-Reading order is not yours to set. Fact order is derived from the viewpoints'
-own rankings by `lib/content/rank-facts.ts`. Viewpoints come in a random
-order on the topic page, so none is always read first, and are otherwise
-listed by name. Neither responds to file order.
+Reading order is not yours to set. Viewpoints come in a random order on the
+topic page, so none is always read first, and are otherwise listed by name.
+Charts are read only on the cards that show them.
 
 ---
 
 ## Data
 
-### Data Collections, Datasets and Observations
+### Charts, Extra Charts and Observations
 
-A **data collection** is
-a set of datasets, graphs and other evidence breaking down one aspect of the
-topic. Readers meet it only through the viewpoints: the findings they cite and
-the charts their cards are made with. An individual graph or table is a dataset or artifact within that
-collection. An **observation** explains a finding in those data. Do not equate
-the whole collection with a single factual assertion.
+A **chart** is one graph or table: a time series with its readings, a
+comparison, or a figure such as a map, timeline or table of rulings. Its file
+holds the chart, the sources it cites and the **observations** that explain
+findings in it. Readers meet a chart only through the viewpoints: the findings
+they cite and the cards made with it.
 
-Lead with a short title, introduction and key finding, then show the data with
-time, place and relevant group comparisons. Put observations next to the graph
-they explain. Keep methods, useful subtleties and sources in their own expandos.
-Several observations can support different viewpoints while sharing one collection.
+**`charts/` holds what the topic uses; `extra-charts/` holds the rest.** A
+chart belongs in `charts/` when a viewpoint's card shows it, a home-page
+preview shows it, or a viewpoint or crux cites one of its observations. Every
+other chart belongs in `extra-charts/`. `check:integrity` fails on a chart in
+`charts/` that nothing uses, and on a citation of a chart in `extra-charts/`;
+move the file, keeping its name, when either changes. Do not delete a chart
+because no viewpoint uses it. Evidence gathered to answer a question one side
+raises is kept in `extra-charts/`, held to every rule a chart on a card meets,
+and **read it before researching anew** when choosing what a viewpoint should
+cite or show.
+
+Lead each chart with a short title and subtitle, then show the data with time,
+place and relevant group comparisons. Put the observations in the chart's file,
+under the chart they explain. Keep methods, useful subtleties and sources in
+their own expandos. Several observations of one chart can support different
+viewpoints.
 
 **Cite observations by default.** When a viewpoint makes a factual assertion,
 link its pill to the specific observation that supports or qualifies it. The
 reader sees the claim with a footnote marker, which opens the quotes from the
 sources that observation footnotes (or, if it footnotes none, those of its
 chart): footnote each observation with the sources that actually say what it
-claims. The observation's own text is never shown beside the viewpoint. Link to
-a graph or the collection’s lead finding when that is the actual evidence;
-use a whole-collection link for a broad reference or an evidence index. Do not
-create a separate collection just to make a finding clickable.
+claims. The observation's own text is never shown beside the viewpoint. Do not
+create a separate chart just to make a finding clickable.
 
-**Related Data** is for distinct collections that answer other useful questions.
-A point about the same plotted data normally belongs in Observations. Existing
-`supports` relationships still group smaller collections within broader ones,
-with only one level of nesting. They do not make every child a separate fact
-that the reader must accept.
+A point about the same plotted data belongs in that chart's observations, not in
+a second chart. A chart may link to another chart in its own text, including one
+in `extra-charts/`, for a reader of the files; on the page, its text is read
+beside the chart, without links.
 
-**Compatibility terminology.** Storage and code retain `Fact`, `facts/`,
-`citesFacts`, `relatedFacts` and `#fact-` citation syntax so existing content
-remains valid. In technical examples below, these
-legacy names refer to data collections. In product copy, use **Data**, **data
-collection**, **dataset** and **observation** according to what is being named.
+**Compatibility terminology.** The code still calls a chart file a `Fact`
+(`topic.facts` holds `charts/`, `topic.extraCharts` holds `extra-charts/`), and
+its chart is the one entry of `additionalSeries`, `comparisons` or `figures`,
+under the file's id. In product copy, use **chart** and **observation**.
 
 ### A Card's Chart Carries Its Own Context
 
@@ -137,21 +148,23 @@ comparison rows. If it cannot, add them to the chart rather than leaving the
 contrast in a chart no card shows. The cruxes draw out what the contrast means
 for each side.
 
-### Neutral Reports Must Answer All Viewpoints’ Questions
+### The Charts Must Answer All Viewpoints’ Questions
 
-Each data report serves the topic, rather than a particular viewpoint. Its
-scope is the combined set of relevant empirical questions raised by all the
-viewpoints. Collect the analyses, breakdowns and comparisons needed to answer
-those questions, including evidence that challenges each side’s preferred
-interpretation. This shared requirement is what makes the report comprehensive.
+The topic's charts, in `charts/` and `extra-charts/` together, serve the topic
+rather than a particular viewpoint. Their scope is the combined set of relevant
+empirical questions raised by all the viewpoints. Collect the analyses,
+breakdowns and comparisons needed to answer those questions, including evidence
+that challenges each side’s preferred interpretation. This shared requirement
+is what makes the evidence comprehensive.
 
-Before considering a report complete:
+Before considering the evidence complete:
 
 - Review every viewpoint’s claims and identify the measures, time periods,
   populations and comparisons needed to examine them.
-- Check that each relevant question has a visible artifact and a linked
-  observation, or a clear account of unavailable evidence. Retain relevant
-  breakdowns even when they weaken the report’s opening finding.
+- Check that each relevant question has a chart and a linked observation, or a
+  clear account of unavailable evidence in `data-still-needed.yaml`. Retain
+  relevant breakdowns even when they weaken a side's case: in `extra-charts/` if
+  no viewpoint cites them.
 - Show changes over time, international comparisons and meaningful subgroups;
   distinguish aggregate effects from their distribution, counts from rates,
   and correlation from evidence of causation where these distinctions matter.
@@ -159,26 +172,20 @@ Before considering a report complete:
   to evidence congenial to either side. Present supported conclusions plainly;
   neutrality does not mean equal weight for claims with unequal evidence.
 - Revisit coverage when a viewpoint adds a substantive empirical question.
-  Prefer expanding the shared report to creating a separate report designed
-  around that viewpoint’s preferred conclusion.
+  Prefer adding a reading, line or row to an existing chart over a new chart
+  designed around that viewpoint’s preferred conclusion.
 
 Observations state what the evidence shows, its limits and plausible explanations.
-Viewpoints make the value judgments and policy arguments. A report should not
-select its graphs or headline to advance one of those arguments. Renaming a
-report alone does not establish that its coverage is complete.
+Viewpoints make the value judgments and policy arguments. A chart should not
+select its data or title to advance one of those arguments.
 
-### Status
+### Verdicts
 
-The existing status assesses the collection’s lead finding or explicitly
-assessed claim. It is not a blanket truth rating for every dataset or observation.
+A `claimCheck` figure sets a well-known claim against the evidence and gives
+it one of five verdicts: `well-supported`, `contested`, `not-supported`,
+`complicated`, `unknown`. The same tests decide how far an observation may go.
 
-Readers do not see it on a fact, which shows the data, not a status label. It still decides the order of facts nobody
-has ranked, and a `claimCheck` figure still shows its own verdict.
-
-Five statuses: `well-supported`, `contested`, `not-supported`,
-`complicated`, `unknown`.
-
-**The 90% test.** A fact is `well-supported` if roughly 90% of people who
+**The 90% test.** A claim is `well-supported` if roughly 90% of people who
 looked carefully at the evidence would agree it is established, and
 `not-supported` if roughly 90% would agree the evidence runs against it.
 Whether people *do* agree is irrelevant — the test is about what careful
@@ -189,72 +196,31 @@ contested is to narrow it until it clears the 90% bar. "Immigration lowers
 wages" is contested. "Migration has not been a major determinant of
 UK-born workers' wages, though the effect is mildly negative for lower-paid
 workers and mildly positive for higher-paid ones" is well-supported, and more
-useful to both sides than the contested version. A `contested` fact
-that could have been split into a well-supported core plus a genuinely open
-remainder is an authoring failure. Where the open remainder is what the sides
-are divided over, name that tension in a crux.
+useful to both sides than the contested version. An observation states the
+narrowed claim. Where the open remainder is what the sides are divided over,
+name that tension in a crux.
 
-**`contested` is reserved and expensive.** Use it only where the
-disagreement is central to what the sides are arguing about and a reader
-needs to understand why the evidence points both ways. It costs sources on
-both sides — the build requires at least one `supports` and one `contests`
-source — plus a body explaining the shape of the disagreement. More than a
-handful in a topic means the facts have not been narrowed enough. A topic
-with none is at the healthy end of the range, not short of something.
+**`contested` is reserved.** Use it only where the disagreement is central to
+what the sides are arguing about and a reader needs to understand why the
+evidence points both ways, with sources on both sides.
 
-**Prefer an affirmative restatement to a negation.** Most `not-supported`
-facts are better handled by having a well-supported fact saying the opposite.
-Stating a myth in a claim line in order to deny it repeats the myth and
-spends the slot on someone else's framing. Before writing `not-supported`,
-try to write the positive claim that displaces it — usually the same sources
-support it. A claim such as this does the job: "Of the 813,000
-people who moved to the UK long-term in 2025, about 46,500 were detected
-arriving by illegal routes — 5.7% — while study was the largest single reason
-for non-EU+ arrivals at 47%". A reader who holds the opposite belief gets it
-answered without seeing it restated first. `not-supported` survives for
-claims with no positive restatement, and should be rare.
+**Prefer an affirmative restatement to a negation.** Stating a myth in order
+to deny it repeats the myth and spends the heading on someone else's framing.
+Before writing `not-supported`, try to write the positive claim that displaces
+it — usually the same sources support it. A finding such as this does the job:
+"Of the 813,000 people who moved to the UK long-term in 2025, about 46,500 were
+detected arriving by illegal routes — 5.7% — while study was the largest single
+reason for non-EU+ arrivals at 47%". A reader who holds the opposite belief
+gets it answered without seeing it restated first.
 
-**`complicated`, `unknown` and `not-supported` rank lower, because they are
-not claiming anything.** They exist for the "what about X" a reader has heard
-repeatedly and expects the page to address: true only under a definition most
-people do not hold (`complicated`), genuinely unsettled (`unknown`), or
-contrary to the evidence (`not-supported`). Their job is to stop a reader
-thinking the page ignored X.
-
-Wherever facts are listed by status, these come after the facts that claim
-something (`FACT_STATUS_ORDER` in `lib/content/rank-facts.ts`), so a topic
-never opens on a claim nobody is making.
-
-The healthy shape of a topic is mostly `well-supported`, a few `contested`
-that genuinely divide the sides, and a short tail of the rest defusing
-familiar talking points.
-
-### Titles and opening findings
-
-`title` names the subject of the data collection in short, neutral Title Case:
-“UK Immigration Trends”, “Immigration and Public Finances”, or “Asylum
-Applications in the UK and Europe”. It describes the scope, not a conclusion
-such as “Immigration Is Too High” or “Immigration Benefits Public Finances”.
-Choose a scope the collection can actually cover: a fiscal analysis alone
-should not be titled “Economic Impact of Immigration”, which also implies
-coverage of wages, employment, productivity and other economic effects.
-
-Specific factual conclusions belong in the cited opening finding and in
-addressable observations beneath the relevant artifacts. A neutral title does
-not require vague observations or withholding conclusions supported by data.
-
-`claim` is a **one-sentence overview** saying what the report mainly finds,
-specific enough to be checkable but without a list of figures. The reader's
-attention belongs on the charts. The figures appear in
-the charts directly below it. Do not remove qualifications needed to make the
-overview true, or strengthen it to serve a viewpoint. `claimSources` lists the
-one-based sources supporting the lead.
-For unsupported or uncertain assertions, `assessedClaim` preserves the assertion
-being assessed separately from the corrective finding.
+**`complicated`, `unknown` and `not-supported` exist for the "what about X"**
+a reader has heard repeatedly and expects the page to address: true only
+under a definition most people do not hold (`complicated`), genuinely
+unsettled (`unknown`), or contrary to the evidence (`not-supported`).
 
 ### Readability
 
-A report is read on a screen, often on a phone, by someone checking one claim.
+A chart is read on a screen, often on a phone, by someone checking one claim.
 It has to be easy to take in at a glance.
 
 - **No paragraph longer than four lines** at reading width — about 60 words.
@@ -274,9 +240,8 @@ It has to be easy to take in at a glance.
   that states the claim in one line, then one to three short sentences and their
   footnotes, at most about 350 characters. Longer qualifications go in Subtleties
   or a chart's More, both folded away. Keep whatever a reader needs to weigh the
-  finding in the observation itself, on every side of it. On the topic page, a
-  collection's row steps through its charts; each shows its observations one at a
-  time between its title and its graph, as the heading alone until opened and
+  finding in the observation itself, on every side of it. Opened over the topic
+  page, a chart shows its observations one at a time between its title and its graph, as the heading alone until opened and
   without their footnotes, followed by that chart's Subtleties, marked as such.
   So each observation must make sense on its own
   beside its chart, and a chart should carry a few observations, not a dozen.
@@ -291,41 +256,57 @@ It has to be easy to take in at a glance.
   with `at` shows it on the chart instead.
   Each observation names what it is about in `observationMarks`; see "Marks".
 
-### The body and reading order
+### A chart file
 
-Every fact requires a body. Put the most useful evidence first:
+A chart file is frontmatter, then a body that holds the chart's text:
 
-1. **A brief overview** (the `claim`), with linked citations. There is no
-   opening text: readers mostly use the slides, so **everything in a body sits
-   on a chart**, and text before the first group fails validation. What a report
-   covers and as of when goes in its first chart's More.
-2. **A sequence of graphs, artifacts or data**, using different slices to supply
-   time, place and group context. Each artifact is a slide. Attach its
-   Observations and, when genuinely interesting, Subtleties and More text by id
-   (see "Observations attach by id"). A table of texts or rulings is a `dataTable`
-   slide, or a `timeline` for dated events, not a markdown table in the body.
-3. **Related Data**, only for distinct questions that deserve their own
-   evidence and treatment. Findings about the displayed data belong in that
-   graph’s Observations, with viewpoint pills linking directly to the observation.
-4. **What we don't know yet**, when a missing measurement would materially
-   improve the report. Use `dataStillNeeded` in frontmatter, with a specific
-   `measure` and a short explanation of why it matters; it is the report's last
-   slide. This is an explicit statement of what the report cannot establish, not
-   a place for generic research wishes.
+```markdown
+---
+formerly: removals-and-what-stops-them/return-costs   # only on a chart that had another address
+sources:                                              # what the chart and its text cite, numbered from 1
+  - stance: supports
+    quote: …
+    title: …
+    url: …
+    publisher: …
+    date: '2026-03-31'
+figure:                                               # or series:, or comparison: — exactly one, with no id
+  kind: barChart
+  title: Average cost of a return
+  subtitle: Enforced and voluntary, UK, 2024/25
+  sources: [1]
+  items: …
+observationMarks:
+  voluntary-returns-far-cheaper: { rows: [Enforced return, Voluntary return] }
+---
+## Observations {#return-costs--observations-return-costs}
+
+### A voluntary return cost £4,300 on average, an enforced one £48,800 {#return-costs--voluntary-returns-far-cheaper}
+
+An enforced return cost an average of £48,800 in 2024/25, against £4,300 for a voluntary one. [1](#source-return-costs-1)
+```
+
+The chart takes the file's name as its id. **Everything in a body sits on the
+chart**: an `## Observations`, `## Subtleties` or `## More` group addressed to
+the chart (`{#<id>--observations-<id>}`) or, for a series, to one of its
+readings (`{#<id>--observations-<reading>}`). Text before the first group fails
+validation. What a chart covers and as of when goes in its More. A table of
+texts or rulings is a `dataTable` figure, or a `timeline` for dated events, not
+a markdown table in the body. A measurement that would materially improve the
+evidence, but is not published in a usable form, goes in the topic's
+`data-still-needed.yaml`, with a specific `measure` and a short explanation of
+`why` it matters, under the `area` it belongs to. It is an explicit statement
+of what the evidence cannot establish, not a place for generic research wishes.
 
 **Every chart ends in a sources row.** One line, "Sources: Home Office, ONS and 2
 more", that opens to each source's title, publisher, date, link and quote. It
 lists what the chart draws and every source its observations, Subtleties and More
-text cite, and the first chart's also lists what the claim cites. There is no
-page-level list, so a source that nothing cites is shown nowhere: cite it on the
-text that rests on it. `#source-<fact>-<n>` opens the row on the chart that cites
-it.
+text cite. A chart's `sources` hold only what it cites, so a source two charts
+rest on is listed in both files. `#source-<chart>-<n>` opens the row.
 
 **Each chart has one More**, one line until opened: the description in full, a
 list of the chart's observations and Subtleties that goes straight to any of
-them, its More text, and About this data. A report's own About section is a
-`### About this report's data {#<fact>--about}` in its first chart's More, or the
-More of the chart it is about.
+them, its More text, and About this data.
 
 
 **Graphs provide the context.** Show change over time and comparisons between
@@ -347,8 +328,8 @@ slice may stay in Subtleties until its importance warrants promotion.
 **Subtleties are observations of their chart.** They stay under `## Subtleties`,
 so they can be split out later, but a reader steps through them in the observation
 bar after the chart's Observations, links open them, and a viewpoint step citing
-one shows its chart. So every Subtlety is attached to a chart: one about the whole
-report goes on its first or most relevant chart, and it must read properly there.
+one shows its chart. So every Subtlety is attached to a chart, and it must read
+properly there.
 
 **Observations and Subtleties are scannable disclosures.** Write a short `###`
 summary under `## Observations` or `## Subtleties`, followed by the detail and
@@ -385,35 +366,35 @@ and across countries, how confident to be, and what it is commonly mistaken for.
 
 ### Addressable findings and source footnotes
 
-One collection may contain several statistics. Give each finding a stable section ID:
+One chart may carry several findings. Give each a stable section ID:
 
 ```markdown
-## Observations {#example--observations}
+## Observations {#arrivals--observations-arrivals}
 
-### Why arrivals fell {#example--why-arrivals-fell}
+### Why arrivals fell {#arrivals--why-arrivals-fell}
 
-The factual explanation. [1](#source-example-1)
+The factual explanation. [1](#source-arrivals-1)
 
-## Subtleties {#example--subtleties}
+## Subtleties {#arrivals--subtleties-arrivals}
 ```
 
-Link a pill to `#fact-example/why-arrivals-fell`; the claim gets a footnote
+Link a pill to `#chart-arrivals/why-arrivals-fell`; the claim gets a footnote
 marker opening that finding's sources. Keep IDs when rewriting headings, and when prose becomes a figure, list
 its old IDs in the figure's `replaces` (see [Figures](#figures)) so existing
-links still land. `/finding` targets the opening finding.
+links still land.
 
-A collection has no page of its own; an old `/topics/<topic>/facts/<fact>` URL
+A chart has no page of its own; an old `/topics/<topic>/facts/<fact>` URL
 redirects to its topic (`next.config.ts`). On the topic page,
-`#<fact>--chart-<id>` opens a card's chart in full (`<id>` is a series reading,
-comparison or figure), and `#<fact>--<observation>` opens the chart that
-observation is about. Old anchors listed in `replaces` also work. Only a chart a
-card is made with has an address: any other is not on the page.
+`#<chart>--chart-<id>` opens a card's chart in full (`<id>` is the chart's id
+or one of its series' readings), and `#<chart>--<observation>` opens the chart
+that observation is about. Old anchors listed in `replaces`, `movedAnchors` and
+`formerly` also work. Only a chart a card is made with has an address: any
+other is not on the page.
 
 Footnote-link each sourced statement or number where it appears, rather than
-leaving readers to infer which reference supports it.
-Source numbers follow fact frontmatter order, then the series source, then each
-reading's additional source. Update footnotes and `claimSources` if that order
-changes. Full references, including quoted evidence, belong at the article end.
+leaving readers to infer which reference supports it. Source numbers follow the
+chart file's `sources`, then the series source, then each reading's additional
+source, then each line's. Update footnotes if that order changes.
 
 ---
 
@@ -471,11 +452,9 @@ tripping the same rule. Either way the sourcing gate stops meaning anything:
 a page where everything has a citation, useful or not, teaches a reader to
 stop checking them.
 
-**Nothing should be presented as a fact without a quoted source.** Every fact
-carries at least one source — the build requires it whatever the status,
-because a `complicated` or `unknown` fact is making a claim about the
-evidence just as firmly as a `well-supported` one makes a claim about the
-world.
+**Nothing should be presented as a fact without a quoted source.** Every chart
+carries at least one source, and the build requires it, in `charts/` and
+`extra-charts/` alike.
 
 A source is `stance` (`supports` / `contests` / `complicates`), `quote`,
 `title`, `url`, `publisher` and `date`. The quote is the load-bearing field:
@@ -517,9 +496,9 @@ Cut whole stretches that don't bear on the claim, not the lead-in to one that do
 
 **Every prose figure must be sourced or reproducibly derived.**
 `pnpm check:figures` checks prose numbers against source quotes and
-validated `derivedFigures` calculations. A fact's figures must be in that
-fact's own sources; a viewpoint's or the topic intro's must be in the
-sources of the facts it cites (inline `#fact-` links). Money in `£`, `$` or `€` and percentages written
+validated `derivedFigures` calculations. A chart's figures must be in that
+chart's own sources; a viewpoint's or the topic intro's must be in the
+sources of the charts it cites (inline `#chart-` links). Money in `£`, `$` or `€` and percentages written
 `%`, "percent" or "per cent" are all checked, and the forms match each other
 ("1.4 percent" matches a quoted "1.4%", "1.0%" matches "1%"). A range's scale
 word applies to both ends ("$2–3 billion" matches a quoted "$2 billion" and
@@ -539,7 +518,7 @@ audits the numbers charts draw: each `series` point must be in the series
 each `comparisons` and component-figure value — and each group value of a
 grouped comparison — in the quotes of the sources it cites, by the same
 numbering the footnotes use (a series source counts); or be a verified
-`derivedFigures` entry on the same fact.
+`derivedFigures` entry in the same chart file.
 Values read from a table no quote can hold go through `valuesFrom` on the
 reading or comparison, naming the table ("EAVS 2024 Overview Table 1"); the
 check then counts them as resting on that table. The chart-value audit is
@@ -549,7 +528,7 @@ advisory for now: it lists untraced values and exits 0, and
 **Derived figures: quote the inputs and document the calculation.**
 `derivedFigures` supports `ratio-percent`, `complement-percent` and `series-mean`.
 The audit checks the arithmetic and inputs; a derivation whose input is not in
-the fact's quotes is reported as an unmatched figure (and the prose using it
+the chart's quotes is reported as an unmatched figure (and the prose using it
 is unmatched too), while a wrong result fails outright. Readers should be able to reproduce
 it from the collapsed methodology explanation. For a rate per head of population,
 source the denominator and explain its vintages there. Absolute counts
@@ -567,13 +546,12 @@ arrivals from certain countries relabelled. The absence is itself context.
 
 ## Charts
 
-Time series use `series`. Snapshot bars use `comparisons`, each with a stable
-`id`, `title`, `description`, `unit` (`count`, `percent`, `pounds`), `valueLabel`,
+Time series use `series`. Snapshot bars use `comparison`, with a `title`, `description`, `unit` (`count`, `percent`, `pounds`), `valueLabel`,
 numbered `sources`, and `items` containing `label` and `value`. Optional `highlight`
 marks the subject country; `detail` holds what a short label leaves out (see
 [row labels](#row-labels)); `note` contains collapsed methodology. Values share a
 zero baseline and signed values extend on the correct side of it. Label scope and
-period in the visible description. Source indexes reuse the fact's citation list.
+period in the visible description. Source indexes reuse the chart file's citation list.
 
 **A chart has a short title, and a subtitle for the rest.** The title is a
 few plain words a reader takes in at a glance: “US military deaths”,
@@ -582,8 +560,8 @@ carries the context the title is too short for: the period, which cases are
 compared, and the source when the reader needs it to trust the number (“As
 counted by the group Iran Human Rights (IHRNGO), 2008–2025”). Both show
 wherever the chart does, previews included, so keep the subtitle to one line
-on a phone, about 70 characters. No two charts in a report share a title; the
-build checks. Every chart and figure with a title takes a `subtitle`.
+on a phone, about 70 characters. Every chart and figure with a title takes a
+`subtitle`.
 
 **Every chart stands alone.** A reader can land on any chart with no context,
 seeing only its title and subtitle. Together they say what is measured, where
@@ -592,13 +570,13 @@ characters, what the chart shows and, where the title names a programme, law,
 visa route, body or term of art, what that thing is, without repeating the
 subtitle. It says what is shown, not what it finds; findings belong in
 observations. Everything else follows in later sentences, one click away.
-Support the introduction from the collection's own sources.
+Support the introduction from the chart's own sources.
 
 <a id="context-on-the-chart"></a>
 **Every chart carries its own context.** A reader who sees only one chart, as
 a reader of a viewpoint step does, must not come away with a simpler story
-than the report as a whole tells. So whatever is needed to make sense of a
-chart goes on that chart, not on another one further down the report:
+than the topic's charts together tell. So whatever is needed to make sense of
+a chart goes on that chart, not on another one:
 
 - **Other times:** the long run, not only the years that make the point.
 - **Other places:** the comparable countries or areas, per head as well as in
@@ -611,7 +589,7 @@ chart goes on that chart, not on another one further down the report:
   flow.
 
 The test: if a chart could leave a reader with a conclusion that another chart
-in the report would correct, the correction belongs on this chart, as another
+would correct, the correction belongs on this chart, as another
 reading, line or comparator. Context that cannot be drawn, such as a
 definition, a source's limits or an unmeasured gap, goes in the chart's
 Subtleties or More.
@@ -643,12 +621,12 @@ address (`movedAnchors`), so no link breaks. Bar charts, tables and other
 figures cannot merge this way yet: until they have the same controls, keep
 them separate and say in an observation which chart supplies their context.
 
-**Say what a chart covers, and where.** Readers assume a chart in a UK report
+**Say what a chart covers, and where.** Readers assume a chart in a UK topic
 is about the UK, so one about anywhere else names the place in its title or
 subtitle: “Australia: asylum-seeker boat arrivals”. A chart narrower than the
-report's country names its area (“England and Wales”, “Great Britain”). The
-report's own country may stay unnamed only where nothing else could be meant;
-in a collection that mixes countries, name it. Tables and timelines follow the
+topic's country names its area (“England and Wales”, “Great Britain”). The
+topic's own country may stay unnamed only where nothing else could be meant;
+in a chart that mixes countries, name it. Tables and timelines follow the
 same rule. A title must also make sense without its neighbours, so no “the
 other studies” or “the same era”, and name the subject, not the finding.
 
@@ -692,18 +670,18 @@ Freedom” needs “Iraq, 2003–2010”. A row that is plainly what it says (�
 “Germany”) stays a one-line label. Unlike `detail`, a subtitle always shows,
 previews included, so keep it to a few words.
 
-**A chart's thumbnail has the chart's shape.** The miniature on a report's
-chart tabs, a viewpoint's steps and a closed home-page row stands for the chart,
+**A chart's thumbnail has the chart's shape.** The miniature on a viewpoint's
+steps and a closed home-page row stands for the chart,
 so it is drawn from the same layout: horizontal bars for a bar chart, columns
 only where the chart itself is drawn as columns (a long preview), lines for a
 series. A new chart kind gets a thumbnail of its own shape, never a borrowed one.
 
-**Charts are shared product primitives, not report-specific artwork.** Use the
-existing `SeriesChart` and `ComparisonChart` data shapes, and the [`figures`](#figures)
-kinds, for every report. If a
+**Charts are shared product primitives, not topic-specific artwork.** Use the
+existing `SeriesChart` and `ComparisonChart` data shapes, and the [figure](#figures)
+kinds, for every chart. If a
 new visual capability is genuinely needed, add it to the reusable chart component,
 its schema and its tests so it works for every topic; do not add a topic-specific
-renderer, CSS branch or inline SVG to one data collection. Labels for grouped bars
+renderer, CSS branch or inline SVG to one chart. Labels for grouped bars
 belong in `groupLabel` and `allGroupsLabel`, rather than being assumed by the UI.
 Linked line/legend highlighting is likewise a shared `SeriesHighlight` behavior,
 available to every series chart and usable with a mouse or keyboard focus.
@@ -724,7 +702,7 @@ longer the largest displayed category, then put every remaining category into a
 clearly named residual such as “Other non-EU+”. This prevents “Other” from
 being a larger, unexplained bucket than any category the reader can inspect.
 Do not elevate a smaller category because it makes a preferred story look
-stronger. If the report genuinely needs a named smaller category (for example,
+stronger. If the chart genuinely needs a named smaller category (for example,
 a distinct legal route), say why in the chart note and retain the residual so
 the reader can see what was left out.
 
@@ -745,22 +723,11 @@ neighbours that flatter or discredit the subject. If a source offers several
 legitimate comparator universes (for example, EU and OECD), state which one is
 used and why before displaying any countries.
 
-`#fact-example/chart-series` targets its time series;
-`#fact-example/chart-country-comparison` targets a bar chart whose id is
-`country-comparison`. `featuredCharts` lists supporting fact IDs whose charts
-should appear among the parent's opening graphs. They render once, and citations
-still point to the supporting fact's sources in the single Sources expando.
-
-
 For facts about numbers, show the trend over time. It's very easy to give a
 misleading picture by cherry picking dates; harder if we require always
 showing a time series. In general, try to have a graph for any stat that
-could reasonably vary over time. A numeric fact either carries a `series` or
-records in its body why it cannot.
-
-`pnpm check:figures` prints an advisory for every fact with a figure in its
-claim and no series. Advisories do not fail the build — they are your working
-list.
+could reasonably vary over time. A snapshot of a number that varies says in
+its More why it has no series.
 
 **The series must span the full range the source publishes**, not a window
 you chose. `coverage.from` and `coverage.to` declare that range, and
@@ -791,7 +758,7 @@ two points of some line. Events outside it have no marker there; a line under
 the chart counts them, and Full range shows them. `focus` is for reading the recent past
 closely, never for hiding the rest: the coverage rule is unchanged.
 
-**A series carries its own quoted source**, in the same shape as a fact's
+**A series carries its own quoted source**, in the same shape as a chart file's
 sources, because a chart is a factual assertion like any other. A reading
 that rests on a different dataset — a derived denominator — carries a second
 source of its own.
@@ -890,8 +857,8 @@ flattering half:
   observation shows the reading it is about. Choosing a reading moves to its
   first observation.
 - **A link opens the reading it is about.** A link to an observation, or to
-  `#<fact>--chart-<reading>`, opens the chart on that reading.
-- **Order readings by the report's argument, not a side's.** The first reading
+  `#<chart>--chart-<reading>`, opens the chart on that reading.
+- **Order readings by the chart's argument, not a side's.** The first reading
   is the one the chart's first observation needs. The reading that qualifies
   it comes next, never left for a separate chart.
 
@@ -958,15 +925,14 @@ when the topic first goes up, and leave it alone afterwards: unlike
 ### Home-page preview charts
 
 Each topic's row on the home page opens onto a carousel of a few of its
-charts, listed in `previewCharts` in `topic.md` as `fact` and `chart` pairs
-(`chart` is `series`, an `additionalSeries` id, a `comparisons` id, or the id
-of a graph-like figure in the fact's `figures` — see below). Each
-slide is one chart: for a series with several readings, add `reading` to name
+charts, listed in `previewCharts` in `topic.md` by `chart`: the id of a chart
+in `charts/` that is a series, a comparison or a graph-like figure (see below).
+Each slide is one chart: for a series with several readings, add `reading` to name
 the one the slide draws (default: the first). The full chart, a click away,
 offers every reading behind its "Show as" switch, and holds everything a slide leaves out — a slide
 is only the chart's title, its subtitle and the graph. The slide's title opens
 the topic page with that chart in full over it, as a viewpoint's card does
-(`#<fact>--chart-<chart>`). **Every preview chart is one a viewpoint's card is
+(`#<chart>--chart-<chart>`). **Every preview chart is one a viewpoint's card is
 made with**, since those are the only charts on the topic page. The
 carousel is the first evidence many readers see, so choosing it is choosing
 what the topic looks like — and a carousel that mostly backs one side has
@@ -984,8 +950,8 @@ failed however good it looks. Choose by these rules:
 
 The carousel never labels a chart as evidence for a viewpoint: a chart usually
 bears on several. The build checks that every preview chart is on a card, and
-the mechanical half of rule 2 — every viewpoint must cite, inline, the fact
-behind at least one preview chart — and leaves "strongest", magnitude and
+the mechanical half of rule 2 — every viewpoint must cite, inline, at least
+one preview chart — and leaves "strongest", magnitude and
 overview to you.
 
 **Figures in previews.** A slide can draw these figure kinds: `barChart`
@@ -1004,31 +970,24 @@ twelve exact values becomes ranked columns (as a long comparison does), and a
 timeline draws every event as a marker on its time axis, with cards for at
 most three: the events the slide's claim picks out, else its major events,
 else its latest. Text figures — `dataTable`, `quotes` (and `quoteComparison`), `pullQuote`,
-`claimCheck`, `caveatList` — and placed `section`s have no graph, and the
-build rejects them. Each kind's thumbnail on a closed row is drawn from the
+`claimCheck`, `caveatList` — have no graph, and the build rejects them. Each kind's thumbnail on a closed row is drawn from the
 same layout; kinds set as type, such as `keyFigures`, thumbnail as plain rows.
 
 
 ### Figures
 
-A fact can place any component from the report library — tables, key figures,
-timelines, maps, bars, estimate ranges, quotes, claim checks, caveats — by
-listing it in `figures`. The list is also the fact's **reading order**: its
-entries render in the order written, interleaved with the fact's series and
-comparisons and with sections of its body. A fact without `figures` renders
-as before: series, additional series, featured charts, comparisons, then the
-body. Either way the lead — body text before the first heading — comes
-first, between the claim and the first figure.
+A chart file's `figure:` can be any component from the component library —
+tables, key figures, timelines, maps, bars, estimate ranges, quotes, claim
+checks, caveats. The examples below are written as entries of a `figures:`
+list, as `lib/content/__fixtures__/figure-examples.md` holds them; in a chart
+file, an entry is the `figure:` itself, without its `- ` and its `id`, which
+is the file's name.
 
-**Kinds.** Each entry has a `kind`. Four kinds place things the fact already
-has; the rest draw a component (see Storybook for each one's look):
+**Kinds.** Each figure has a `kind`, which decides the component it draws
+(see Storybook for each one's look):
 
 | Kind | Renders |
 | --- | --- |
-| `series` | the fact's `series`, or one `additionalSeries` by `id` |
-| `comparison` | one `comparisons` entry, by `id` |
-| `featured` | the charts of one supporting fact named in `featuredCharts` (`fact: <id>`) |
-| `section` | the body section headed `## … {#<fact>--<id>}` or `### … {#<fact>--<id>}`, moved to this place with everything up to the next heading of the same or a higher level |
 | `dataTable` | a sortable table, or its rows as cards with `layout`; a cell may be `{ value, sources }` to footnote it; a column may be `format: date`. Up to 15 rows show in full; a longer table shows its first 10 in its default order, then "Show all N rows". More than three columns run past the text column on a wide screen (`width: wide`, the default there; `width: text` keeps it in the column) |
 | `keyFigures` | one to six headline numbers, each with a `period` and its own `source` (or `sources`); `qualifier: more than` for a bound |
 | `timeline` | dated events in `categories`, each with its own `source` (or `sources`); a date may be a decade (`1850s`) or a circa year (`c. 1888`) |
@@ -1041,9 +1000,9 @@ has; the rest draw a component (see Storybook for each one's look):
 | `sliceExplorer` | tidy `rows` × `dimensions` × `measures` that a reader breaks down, filters and splits (votes by roll call × party × position); a dimension that must never be added together — separate votes or polls — is `combinable: false`. Every row is also listed under "All N rows of the data" |
 | `smallMultiples` | one small line per item (`panels`, each a `name` and `points`), on one shared scale unless `independentScales`; every panel runs across the figure's `coverage`, or its own; `highlight` marks the panel the text is about, and a panel may cite its own `source` |
 | `scatterPlot` | two measures per area plotted against each other, every point labelled (`label`, one to four characters) and named; optional `groups` and `highlight` |
-| `quotes` | two or more quotes answering one `question`: up to four side by side in the order written, more as a list in date order a reader can filter by category and speaker. In a topic page's data panel, a collection lists every quote on the topic, filterable by question as well (every quote listed with JavaScript off). A quote may name a `stance` from the figure's `categories` (with `categoryLabel` naming the filter), and a quote not in English gives its `lang` and a `translation`, shown beside it. `quoteComparison`, the kind's earlier name, still parses as `quotes` |
+| `quotes` | two or more quotes answering one `question`: up to four side by side in the order written, more as a list in date order a reader can filter by category and speaker. In a topic page's data panel, a collection of quotes lists every quote on the topic, filterable by question as well (every quote listed with JavaScript off). A quote may name a `stance` from the figure's `categories` (with `categoryLabel` naming the filter), and a quote not in English gives its `lang` and a `translation`, shown beside it. `quoteComparison`, the kind's earlier name, still parses as `quotes` |
 | `pullQuote` | one quote set apart |
-| `claimCheck` | a well-known claim, quoted, set against the evidence, with a link to the fact that sets it out |
+| `claimCheck` | a well-known claim, quoted, set against the evidence, with a link to the chart that sets it out |
 | `caveatList` | what the figures above do not show |
 
 Every component figure takes `id`, `title`, a one-sentence `description` (the
@@ -1104,41 +1063,30 @@ in order, or given a `defaultSort`.
         says: { value: 'Congress''s power is "paramount"', sources: [3] }
 ```
 
-**Once present, `figures` places every chart.** Each `series`,
-`additionalSeries`, `comparisons` and `featuredCharts` entry must be
-referenced exactly once, so a chart can never silently drop to the end of a
-report. Body sections that no `section` entry names, and that are not a
-figure's Observations, Subtleties or More, fail validation. A `###`
-section can be placed on its own, leaving the rest of its `##` section
-behind; a `###` item under Observations or Subtleties cannot, because it is
-part of that disclosure.
-
 **A data panel draws every figure in full**, as it does a chart: its controls,
 the graph filling the space, the description and About this data folded into one
 line, its Observations above the graph and its sources row at the foot. So a figure's `description` opens with the same free-standing
 first sentence as a chart's.
 
-**Sources are the fact's own numbered citations**, exactly as for
-`comparisons`: `sources: [5]` is the fact's fifth citation. A figure's
+**Sources are the chart file's own numbered citations**, exactly as for a
+`comparison`: `sources: [5]` is the file's fifth citation. A figure's
 source line lists its `sources` and every item-level citation (a key
 figure's, an event's, a table cell's, an estimate's, a composition row's, a
 quote's), deduplicated, in ascending order, each a link to the quoted
 reference. Every figure but a `caveatList` needs at least one citation.
 
-**Figures are walkthrough steps.** A collection's row steps through its visuals
-in `figures` order, series and comparisons and library figures alike. A
-graph-like figure's slide is its compact [preview](#home-page-preview-charts); a
-text figure's slide is its title and content. Either way its description and
-About this data wait behind "Explore this data", and its sources row sits under
-it. Only graph-like figures can be home-page preview charts.
+**A card shows a graph-like figure compactly.** A graph-like figure's card is
+its compact [preview](#home-page-preview-charts); a collection of quotes shows
+one quote at a time. Its description and About this data wait in its full
+version, opened over the page, with its sources row under it. Only graph-like
+figures can be home-page preview charts.
 
-**Series sources are numbered after the fact's.** A fact with N `sources`
-numbers its `series`' own `source` N+1, then that series' reading sources,
-then its line sources, then each `additionalSeries` the same way in turn. So
-`sources: [7]` on a figure, a `[7](#source-…-7)` link in the body, or a
-series event's `source: 7` can point at a series. Adding, removing or
-reordering a series, or a reading's or line's `source`, renumbers every
-citation after it: re-check them all (`pnpm check:integrity` catches a
+**Series sources are numbered after the file's.** A chart file with N
+`sources` numbers its `series`' own `source` N+1, then the series' reading
+sources, then its line sources. So a `[7](#source-…-7)` link in the body, or a
+series event's `source: 7`, can point at the series' own source. Adding,
+removing or reordering a reading's or line's `source`, or a file source,
+renumbers every citation after it: re-check them all (`pnpm check:integrity` catches a
 number past the end, not one that now names a different source).
 
 **An item may rest on several sources.** Wherever an item takes `source: 5`
@@ -1146,7 +1094,7 @@ number past the end, not one that now names a different source).
 composition row, a quote, a series event — it may instead take
 `sources: [5, 9]`. `source: 5` means `sources: [5]`; give one or the other,
 not both. The item's footnotes list every citation (`[5] [9]`), every number
-is checked against the fact's sources, and `check:figures` may trace the
+is checked against the file's sources, and `check:figures` may trace the
 item's numbers to any of them. A quote citing several sources need only
 appear verbatim in one of their quotes.
 
@@ -1157,26 +1105,26 @@ numbered after the series' and readings' own sources, credited in the
 reading's source line, and the chart-value audit traces that line's points to
 its quote as well as the reading's.
 
-**Observations attach by id.** A component figure's DOM id is
-`<fact>--chart-<id>`. Viewpoints and cruxes cite its observations, not the figure.
-`## Observations {#<fact>--observations-<id>}` and
-`## Subtleties {#<fact>--subtleties-<id>}` are stepped through in the chart's
-observation bar, and `## More {#<fact>--more-<id>}` is read in its More. A
-`section` entry's id takes Observations the same way. The id must be a reading's
-(not its series'), a comparison's, a figure's or a `section` entry's; a group a
-`section` entry names whole (`id: observations-regime-change`) is placed there
-instead. Any other group would be shown on no slide, so it fails validation.
+**Observations attach by id.** A chart's DOM id is `<id>--chart-<id>`, where
+`<id>` is the file's name. Viewpoints and cruxes cite its observations, not the
+chart. `## Observations {#<id>--observations-<id>}` and
+`## Subtleties {#<id>--subtleties-<id>}` are stepped through in the chart's
+observation bar, and `## More {#<id>--more-<id>}` is read in its More. A
+series' groups name one of its readings instead (`{#<id>--observations-<reading>}`),
+not the series. Any other group would be shown on no slide, so it fails
+validation.
 
 **Moved sections keep their anchors.** A `###` keeps its id wherever it goes. An
-`##` anchor that no longer exists goes in the fact's `movedAnchors`, old anchor to
-chart, or in a figure's `replaces` if it became that figure:
+`##` anchor that no longer exists goes in the chart file's `movedAnchors`, old
+anchor to the reading or chart id it now sits under, or in a figure's `replaces`
+if it became that figure:
 
 ```yaml
 movedAnchors:
   tanker-war: hormuz-transits
 ```
 
-**Marks.** `observationMarks` in a fact's frontmatter says what each
+**Marks.** `observationMarks` in a chart file's frontmatter says what each
 observation is about, by observation id. It is picked out on the chart when a
 reader opens the observation in a data panel, or follows a link to it, and
 everything else recedes. A chart only looks different from normal because of
@@ -1367,17 +1315,17 @@ say so in `description`.
 ```
 
 **Old links survive a conversion.** When a figure replaces prose that had
-its own anchors — a bulleted list headed `### The laws {#<fact>--laws-list}`
+its own anchors — a bulleted list headed `### The laws {#<chart>--laws-list}`
 turned into a `dataTable` — list them in the figure's `replaces`:
 
 ```yaml
   - kind: dataTable
     id: federal-laws
-    replaces: [laws-list]     # #fact-<fact>/laws-list now lands on this table
+    replaces: [laws-list]     # #chart-<chart>/laws-list now lands on this table
 ```
 
 Each becomes an empty anchor just before the figure, so links written as
-`#fact-<fact>/laws-list` scroll to the figure and highlight it, and the
+`#chart-<chart>/laws-list` scroll to the figure and highlight it, and the
 validator accepts them as link targets. Remove the heading from the body:
 an anchor may not be both replaced and still in the body, name a chart
 (`chart-<id>`), or be replaced by two figures.
@@ -1392,20 +1340,17 @@ shown in About this data, for series and comparisons as for component figures.
 A series line's own `coverage.note` is shown there too, beside the line's name.
 
 **A claim check links to the evidence.** `evidence: { fact, section, label }`
-names a fact in the topic and, optionally, where on it to land. `section` may
-name what an inline `#fact-<fact>/<section>` citation may: `finding` (the
-opening finding), `chart-series`, `chart-<id>` for one of the fact's series
-readings, additional series, comparisons or component figures, or the id of
-any body heading written `{#<fact>--<id>}` (`### Why arrivals fell
-{#example--why-arrivals-fell}` is `section: why-arrivals-fell`). The fixture's
-`one-in-five` check names `chart-detected-is-a-floor`, a caveat list on the
-same fact.
+names a chart in `charts/` (in the `fact` field) and, optionally, where on it to
+land. `section` may name what an inline `#chart-<chart>/<section>` citation
+may: `chart-<id>` for the chart or one of its series' readings, or the id of
+any body heading written `{#<chart>--<id>}` (`### Why arrivals fell
+{#arrivals--why-arrivals-fell}` is `section: why-arrivals-fell`).
 
 **Quotes are verbatim.** A `quotes` or `pullQuote` text, or a
 `claimCheck` claim, must appear in a cited source's `quote`. Mark an
 omission with "…"; each fragment between omissions is checked on its own,
 ignoring case, curly quotes and spacing. A quote not in English is checked
-in its own language; its `translation` is the report's words (or a named
+in its own language; its `translation` is our words (or a named
 translator's — say whose in it), audited as prose, and never set in
 quotation marks.
 
@@ -1426,7 +1371,7 @@ the order written; side by side, the quotes keep the order written.
     quotes:
       - text: Bei der Briefwahl ist die öffentliche Kontrolle der Stimmabgabe zurückgenommen
         lang: de
-        translation: With postal voting, public control of how the vote is cast is reduced. (This report's translation.)
+        translation: With postal voting, public control of how the vote is cast is reduced. (Our translation.)
         speaker: Federal Constitutional Court of Germany
         stance: court
         date: '2013-07-09'
@@ -1582,7 +1527,7 @@ default; a [collection of quotes](#figures) is for a point that rests on what
 people with standing have said, such as a government's own statement. The card
 shows only the quotes its point rests on: the speakers its observation marks.
 Every quote on the topic, from every collection, opens from the card as one list a
-reader can narrow to one question. If no visual in the reports
+reader can narrow to one question. If no chart, in `charts/` or `extra-charts/`,
 shows the claim, that is a gap to raise at stage 5, or a sign the step is not a
 data claim.
 
@@ -1603,11 +1548,10 @@ Two points that need the same graph are one point; merge them.
 **Evidence that is not a number still gets a visual.** A court ruling, a law or
 a statement is shown as a `dataTable`, `timeline`, `periodTimeline` or
 `quotes` figure, with its observations attached by id. It then steps through
-like a chart in its report, and a pill to it opens it there. On a card, a
+like any chart, and a pill to it opens it there. On a card, a
 `quotes` figure shows the quotes the card's point rests on; a step that rests on
 a table or a timeline is a card of text. Do not leave such a record as a table in the body:
-there it has no place in the walkthrough, and a report made only of body tables
-opens onto nothing on the topic page.
+there it has no place in the walkthrough.
 
 **Everything a viewpoint says must be true.** A steelman makes its case only
 from true statements, and each is one of three things:
@@ -1625,14 +1569,14 @@ belongs in a crux. In practice:
 
 - **Nothing unsourced.** No claim about cause, motive or what people know
   without a source that shows it. A pattern that fits a cause is not evidence
-  of the cause: if the report says its data "is not a test of cause", the
+  of the cause: if the chart says its data "is not a test of cause", the
   viewpoint cannot claim one.
 - **No predictions or comparisons the evidence does not make.** Say what has
   happened, or state the conditional.
 - **Headings and lines are claims too.** The rule covers every sentence, not
   only the pills. A claim the card's own visual shows is backed by it, and
   needs no pill of its own
-  ([Citations and data order](#citations-and-data-order)).
+  ([Citations](#citations)).
 
 **Show the whole range, and claim only what it shows.** A chart shows every
 period its data covers; never cut a range to the years that fit a claim. A
@@ -1651,9 +1595,9 @@ measure, and the numbers must match. Say which measure: "refused or
 withdrawn" is not "refused".
 
 If the chart does not show the claim, first link an observation whose chart does.
-If none exists, add one, or add the fact to a chart from a source the report
+If none exists, add one, or add the fact to a chart from a source the chart
 already cites. Failing that, say what the data does show. Argument is not linked.
-`check:integrity` fails on a link to a report, a whole chart or a passage of text,
+`check:integrity` fails on a link to a whole chart or a passage of text,
 and on a link whose observation picks out nothing. It cannot judge whether the
 highlighted data says what the claim says: read each link on the page.
 
@@ -1672,7 +1616,7 @@ The entry must exist in `lib/content/glossary.ts`, or the build fails.
 ### Write an argument someone can follow
 
 A viewpoint is a short persuasive argument in plain English. Its job is to make
-the opening proposition compelling. The data report holds the detailed evidence;
+the opening proposition compelling. The charts hold the detailed evidence;
 the viewpoint explains why that evidence gives someone a reason to act.
 
 **A viewpoint is a tree: a summary, then a sequence of headed sections whose
@@ -1689,7 +1633,7 @@ one reads the section beneath it.
 fell to almost none once boats were turned back" could; it reports a finding.
 The heading says what the finding shows for this argument: "Australia's boats
 stopped once it began turning them back". A heading that only reports data
-belongs in the report as an observation; in the viewpoint, the visual under it
+belongs on the chart as an observation; in the viewpoint, the visual under it
 carries the data. The last heading is the conclusion, and reads as one:
 "So Britain should …".
 
@@ -1716,7 +1660,7 @@ it beyond punishment. …
 
 ### Iran had brought itself within reach of a bomb
 
-Iran is [the only state without nuclear weapons enriching uranium to 60%](#fact-…), …
+Iran is [the only state without nuclear weapons enriching uranium to 60%](#chart-…), …
 
 ### Iran had not earned the benefit of the doubt
 …
@@ -1748,7 +1692,7 @@ failed however good its argument. In practice:
 - **Name sources plainly.** A reader may not know an acronym, and some
   mislead ("ISIS" here is a nuclear-research institute). Write "a leading
   group of nuclear experts" or "experts at two US research groups" in the
-  viewpoint; the report names them in full.
+  viewpoint; the chart names them in full.
 - **One meaning on first reading.** A reader should never have to go back
   and choose between two readings: which word is the verb, what "it" or
   "this" refers to, whether a number is a count or a share, or who holds
@@ -1772,7 +1716,7 @@ words as possible.
 - **Name what matters, not a stand-in for it.** "Hid the evidence", not
   "cleaned up the sites"; "worked best long before a country was close to a
   bomb", not "the things that made past strikes work". If a phrase makes the
-  reader ask "meaning what?", replace it with the answer from the report.
+  reader ask "meaning what?", replace it with the answer from the chart.
 - **State the real stake.** Name the consequence the holder actually fears.
   The danger of an Iranian bomb is not that "no one could punish it"; it is
   that other countries would fear striking back, so Iran could attack more
@@ -1792,13 +1736,13 @@ A principle supplies a value judgment, not empirical proof.
 **Use numbers only when the number matters to the reasoning.** In a viewpoint,
 “arrivals remain much higher than in the 1990s” will usually do more useful work
 than a string of annual totals. Keep the exact measure, dates, denominators and
-comparisons in the linked report. Retain a number when a threshold, magnitude
+comparisons in the linked chart. Retain a number when a threshold, magnitude
 or comparison is necessary to understand the conclusion. “Large” and “small”
 are still factual claims: they need a defensible baseline and evidence.
 
 Keep qualifications that change the meaning beside the claim: “projected”,
 “among lower-paid workers”, “in England and Wales”. Move methodological detail
-that does not change the argument into the report. Never simplify a projection
+that does not change the argument into the chart. Never simplify a projection
 into a certainty, a correlation into a cause, or one subgroup into everyone.
 For legal claims, distinguish an obligation to hear a claim from an obligation
 to grant protection; everyday wording must preserve the actual scope of the law.
@@ -1893,7 +1837,7 @@ carry an argument about how a refugee reaches Britain.
 
 **Tell the causal story the dates allow.** Where the argument says why
 something happened, ask what a thoughtful holder of the view would say caused
-it, then check the order of events in the reports. "Boats rose because Britain
+it, then check the order of events in the charts. "Boats rose because Britain
 closed its safe routes" fails if the routes closed after the boats rose. The
 true story is often the stronger one: asylum claims rising with wars abroad
 also shows that the people making them are fleeing real danger.
@@ -1913,9 +1857,10 @@ with what makes it hard, and stops on the sentence the holder would want
 remembered. No leftover caveats after it: each belongs in the section it bears
 on.
 
-**Rewrite from the reports, and list what has no data.** A readability pass
-uses the facts the topic's reports already hold; look them up there, and do not
-start new research. Where the argument needs a premise the reports lack, write
+**Rewrite from the charts, and list what has no data.** A readability pass
+uses the facts the topic's charts already hold, in `charts/` and
+`extra-charts/`; look them up there, and do not start new research. Where the
+argument needs a premise the charts lack, write
 it, keep it modest, and list it for the editor as needing research
 ([Research-needed citations](#research-needed-citations)). Say which listed
 premises the argument would fall without.
@@ -1940,8 +1885,8 @@ when the date matters), then give the reason it does not change the
 conclusion — ideally backed by evidence:
 
 > While [US intelligence judged in 2025 that Iran was not building a
-> bomb](#fact-…), [it warned that pressure to build one was probably
-> growing](#fact-…).
+> bomb](#chart-…), [it warned that pressure to build one was probably
+> growing](#chart-…).
 
 rather than
 
@@ -1963,7 +1908,7 @@ Link the factual premise to its observation in the finished version. Do not
 append a catalogue of every possible objection. Frontmatter is an evidence
 index; its existence does not require every listed item to become a paragraph.
 A concession should sharpen the decision, not dissolve the viewpoint into a
-neutral report. The final section should follow from the reasons given.
+neutral summary of the evidence. The final section should follow from the reasons given.
 
 ### A repeatable writing workflow
 
@@ -1989,12 +1934,12 @@ Use this sequence when asked to create or improve viewpoints on any topic:
    Read aloud for jargon, cumbersome sentences, repeated caveats and statistics
    that interrupt the thought. Revise the summary after the body.
 5. **Audit the evidence.** Inventory every empirical premise, including those
-   in the summary. Map each to a specific **Observation** in a neutral
-   data report, or mark it `#needed` for the research queue. Check each
+   in the summary. Map each to a specific **Observation** of a neutral
+   chart, or mark it `#needed` for the research queue. Check each
    observation against real, credible sources.
    Prefer official statistics, primary research and authoritative legal texts
    as appropriate. Check scope, date, comparison and uncertainty. A plausible
-   phrase or a resolving link is not proof of support. Expand the shared report,
+   phrase or a resolving link is not proof of support. Expand the shared chart,
    narrow the claim or remove it when support is missing; never invent support
    to preserve a pleasing argument.
 6. **Wire and review.** Link factual phrases to those observations. Align
@@ -2009,10 +1954,10 @@ to make an argument sound stronger. The later audit is required before calling a
 new topic fully sourced. It must preserve readable prose rather than turn the
 essay back into a string of source notes.
 
-The finished evidence chain is: **viewpoint claim → report Observation → credible
-source or dataset**. Graph and whole-report links are useful navigation, but an
-empirical argument needs an observation that actually states its premise. A
-missing observation is work to finish in the report, not permission to bury the
+The finished evidence chain is: **viewpoint claim → chart Observation → credible
+source or dataset**. An empirical argument needs an observation that actually
+states its premise. A missing observation is work to finish on the chart, not
+permission to bury the
 premise in a chart or leave it supported only by an external link.
 
 ### A viewpoint's text and its links
@@ -2043,17 +1988,12 @@ passage is no longer verified; `pnpm check:integrity` fails on both, so nothing
 is published that has not been cited and checked as it now reads. A link typed
 into the text file is an error too: citations go in the links file.
 
-### Citations and data order
+### Citations
 
 There are no `citesFacts`, `acknowledges` or `setsAside` lists. The citations
-themselves show what the argument builds on, concedes or sets aside.
-
-`topic.md` contains `dataOrder`: the order of the headline data collections.
-No page shows them in a list today; the order is kept for when one does. List
-every headline collection once, by filename ID. Supporting collections belong
-under their parent and are not included. Data order is an editorial decision
-about reading flow, not a reward for whichever viewpoint happens to cite
-something first.
+themselves show what the argument builds on, concedes or sets aside. A citation
+of a chart in `extra-charts/` fails `check:integrity`: move the chart to
+`charts/` when a viewpoint starts to cite it, and back when nothing does.
 
 Every empirical assertion in viewpoint prose **and summaries** should be a
 linked observation pill, including non-numeric statements and key premises that are not
@@ -2073,27 +2013,27 @@ The visual must really show the claim, by the standard of
 period and measure, and matching numbers. A card of text has no visual, so
 every empirical claim in it is still a pill.
 
-**Keep pill text to the point the argument needs.** The chart and the report
-hold the exact figures, dates, sources and method, so the pill does not need to
+**Keep pill text to the point the argument needs.** The chart and its
+observations hold the exact figures, dates, sources and method, so the pill does not need to
 restate them. Write the claim as the argument uses it:
 
-> [Official estimates of the war's cost have nearly doubled](#fact-…)
+> [Official estimates of the war's cost have nearly doubled](#chart-…)
 
 rather than
 
-> [Official estimates of the war's cost have risen from about \$25 billion to \$47.1 billion](#fact-…)
+> [Official estimates of the war's cost have risen from about \$25 billion to \$47.1 billion](#chart-…)
 
 Keep a qualification inside the pill when dropping it would change what the
 claim says: whose assessment it is ("in ISW/CTP's assessment"), how firm it is
 ("reportedly", "by one minimum count"), or which sample it describes ("in
 GAMAAN's online survey"). Check every paraphrase against the observation it
-links to: "nearly doubled" must be true of the report's figures, and a
+links to: "nearly doubled" must be true of the chart's figures, and a
 paraphrase must not shift a date, scope or comparison.
 
 ### Research-needed citations
 
 An argument-first draft may contain an empirical premise that deserves research
-but does not yet have a report. Cite the exact claim as `#needed` in the
+but does not yet have a chart. Cite the exact claim as `#needed` in the
 links file:
 
 ```yaml
@@ -2105,7 +2045,7 @@ citations:
 The mark is for the research queue, not for readers: the page renders the
 claim as plain prose, with no link, pill or popup. It is never styled as a data
 citation, so an unverified premise cannot be mistaken for evidence, and it is
-not counted as a fact citation or a viewpoint relationship.
+not counted as a chart citation or a viewpoint relationship.
 
 Also list the claim, exactly as its phrase reads, in the links file's
 `researchNeeded`. That list is where the research queue is read from, since
@@ -2117,26 +2057,25 @@ researchNeeded:
 ```
 
 `pnpm check:integrity` fails if a `#needed` citation is missing from the list,
-or the list names a claim no citation carries. Remove both together once a data
-report supports the claim and the citation points at it instead.
+or the list names a claim no citation carries. Remove both together once a
+chart supports the claim and the citation points at it instead.
 
-Use it for a concrete empirical claim that a future data report could confirm,
+Use it for a concrete empirical claim that a future chart could confirm,
 qualify or disprove. Link the claim itself, not a vague sentence such as “more
 research is needed.” Do not use it for values, policy preferences, logic, or a
 fact already supported by an observation. It is a research queue: when evidence
-is found, replace it with the appropriate `#fact-...` observation link. When
+is found, replace it with the appropriate `#chart-...` observation link. When
 evidence cuts the other way or
 cannot be found, rewrite or remove the premise.
 
-Cite observations inline with a plain markdown link to the collection and
-observation ID. The existing `#fact-` prefix remains the citation syntax:
+Cite observations with a link to the chart and the observation ID, in the
+links file's `href`:
 
 ```markdown
-[immigration shifted from EU to non-EU nationals](#fact-immigration-against-the-long-run/nationality-shift)
+[net migration was negative in some years because of emigration](#chart-uk-migration/negative-years-came-from-emigration)
 ```
 
-The build checks that the id resolves. Links render as the Data collection's
-own URL, so a citation works without JavaScript.
+The build checks that the chart and the observation exist.
 
 ### Values
 
@@ -2216,8 +2155,8 @@ number alone decides little." Each position is headed by its viewpoint's
 
 **A prediction or missing-data crux still does not argue the facts.** Say why the
 doubt matters to people, and name what is unknown without weighing the evidence.
-A gap in the data on which nothing depends is not a crux; record it as
-`dataStillNeeded` instead.
+A gap in the data on which nothing depends is not a crux; record it in the
+topic's `data-still-needed.yaml` instead.
 
 **A crux restating a viewpoint's conclusion is not a crux.** "Is immigration good
 for Britain?" is the argument, not a crux of it.
@@ -2271,16 +2210,16 @@ and defeats the point of the status label.
 Replace vague hedge stacks with precise scope and evidence status. Keep any
 qualification necessary for the sentence to remain true beside the assertion.
 
-**5. Precision in the wrong place.** A report needs exact quantities and their
+**5. Precision in the wrong place.** A chart needs exact quantities and their
 context; a viewpoint usually needs the meaning of the comparison.
 
 > Viewpoint: Annual arrivals remain far above the levels typical of the 1990s,
 > even after falling sharply from their recent peak.
 >
-> Linked report: Give the annual totals, historical baseline, population-adjusted
+> Linked chart: Give the annual totals, historical baseline, population-adjusted
 > comparison, dates and sources in the relevant Observation and graph.
 
-Do not strip useful precision from reports, and do not import every report
+Do not strip useful precision from charts, and do not import every chart's
 number into the argument. Keep a number in the viewpoint only when the reader
 needs it to understand the reason being offered.
 
@@ -2316,35 +2255,27 @@ them.
 | --- | --- |
 | Frontmatter shape, field types, URL and date formats | `lib/content/schema.ts` |
 | Every cross-referenced id resolves to a real item | `lib/content/validate.ts:40` and throughout |
-| `citesFacts` only `well-supported` or `contested` | `lib/content/validate.ts:55` |
-| `acknowledges` only `well-supported` | `lib/content/validate.ts:62` |
-| A fact appears in at most one of the three lists per viewpoint | `lib/content/validate.ts:46` |
-| Every fact has at least one source, whatever its status | `lib/content/validate.ts:87` |
-| Every fact has a non-empty body | `lib/content/validate.ts:94` |
-| A `contested` fact has both a `supports` and a `contests` source | `lib/content/validate.ts:117` |
-| Fact hierarchy is exactly one level deep; no self-support | `lib/content/validate.ts:97` |
-| Every viewpoint's `acknowledges` is non-empty | `lib/content/validate.ts:71` |
+| Every chart, in `charts/` or `extra-charts/`, has at least one source, and every rule on a chart holds for an extra chart too | `lib/content/validate.ts` (`chartErrors`) |
+| A chart file holds exactly one `series`, `comparison` or `figure`, with no `id`, and no report-level field | `lib/content/schema.ts` (`chartFileSchema`) |
+| Every chart in `charts/` is previewed, on a card or cited; no viewpoint, crux or intro cites a chart in `extra-charts/` | `lib/content/validate.ts` (`chartPlacementErrors`, `citationErrors`), run by `pnpm check:integrity` |
 | Every crux divides ≥2 viewpoints and positions each one | `lib/content/validate.ts:169` |
 | A crux has a tension and no body; its tension is ≤45 words with no figures or links; each position is ≤25 words | `lib/content/validate.ts`, `tensionErrors` |
-| No orphan headline facts | `lib/content/validate.ts:193` |
 | No body links to `#principle-…`: values are stated in prose and weighed in cruxes | `lib/content/validate.ts`, `citationErrors` |
-| Topic has ≥1 fact and ≥2 viewpoints | `lib/content/validate.ts:183` |
+| Topic has ≥1 chart and ≥2 viewpoints | `lib/content/validate.ts`, `validateTopic` |
 | Series lines span the declared coverage (or the line's own `coverage`) exactly, end to end; the series coverage is the union of its lines' | `lib/content/validate.ts`, `seriesErrors` |
 | Series points strictly ascending, no repeats | `lib/content/validate.ts:267` |
 | Series breaks fall inside the declared coverage | `lib/content/validate.ts:296` |
 | Forecast points are each line's tail, and need a `coverage.note` | `lib/content/validate.ts`, `seriesErrors` |
 | A series `focus` lies inside the coverage, runs forwards and holds two points of some line | `lib/content/validate.ts`, `seriesErrors` |
 | A `notMeasuredSince` band ends after the last point and not after `lastUpdated`, and cites a real source | `lib/content/validate.ts`, `seriesErrors` |
-| Inline `#fact-` citations resolve, and a viewpoint only cites facts it lists | `lib/content/validate.ts:325` |
+| Inline `#chart-` citations resolve to a chart and a section of it | `lib/content/validate.ts`, `citationErrors` |
 | Figure shapes: known `kind`, slug ids, `currency` only with unit `currency`, ≥2 table columns, a map's `data` and `valueLabel` (or its categories), a known `preset` and `default` view; `tileMap` and `geoMap` read as `map` | `lib/content/schema.ts` (`figureSchema`) |
 | Qualified numbers: a known `qualifier`, ranges with `low` ≤ `high` and no `value`, no unknown keys, no range on a scatter point | `lib/content/schema.ts` (`figureNumberSchema`) |
 | A key figure gives its qualifier in its `value` or beside it, not both | `lib/content/validate.ts` (F8) |
 | Figure ids are unique and do not reuse a series, reading or comparison id; a `replaces` anchor is not still in the body, not a chart id, and replaced once | `lib/content/validate.ts` (`figureErrors`, F1) |
-| Every figure citation — every number of every item's `sources` — is one of the fact's numbered sources, and every figure but a caveat list has one; an item gives `source` or `sources`, not both | `lib/content/validate.ts` (F2, F5), `lib/content/schema.ts` |
-| A series event's `sources` are the fact's numbered sources | `lib/content/validate.ts`, `seriesErrors` |
-| Once present, `figures` places every series, comparison and featured chart exactly once, and names nothing that does not exist | `lib/content/validate.ts` (F3) |
-| A `section` figure names an h2 or h3 in the body, not an item under Observations or Subtleties | `lib/content/validate.ts` (F4) |
-| An Observations or Subtleties group addressed to an id names a reading, comparison, figure or `section` entry, unless its id is plainly not meant for one | `lib/content/validate.ts` (`observationGroupErrors`) |
+| Every figure citation — every number of every item's `sources` — is one of the chart file's numbered sources, and every figure but a caveat list has one; an item gives `source` or `sources`, not both | `lib/content/validate.ts` (F2, F5), `lib/content/schema.ts` |
+| A series event's `sources` are the chart file's numbered sources | `lib/content/validate.ts`, `seriesErrors` |
+| An Observations or Subtleties group addressed to an id names the chart or one of its readings, unless its id is plainly not meant for one | `lib/content/validate.ts` (`observationGroupErrors`) |
 | Table columns, rows, sort and highlight agree; numeric columns hold numbers | `lib/content/validate.ts` (F6) |
 | Timeline categories exist and periods run forwards (an approximate date counted at its placement); period-timeline events fall on its axis | `lib/content/validate.ts` (F7) |
 | A timeline date is a partial date, a decade or a circa year | `lib/content/schema.ts` |
@@ -2358,18 +2289,17 @@ them.
 | A composition row sums to its `total`, or to 100 with `unit: percent`, within half a unit in each part's last published place | `lib/content/validate.ts` (F10, `compositionSumError`) |
 | Quotes and claim-check claims appear verbatim in the quote of one of their cited sources | `lib/content/validate.ts` (F11) |
 | A `quotes` figure has two or more quotes; a `stance` names one of its `categories`, category ids are unique and each has a quote | `lib/content/schema.ts`, `lib/content/validate.ts` (`kindErrors`) |
-| A claim check's evidence names a fact in the topic, and a section on it | `lib/content/validate.ts` (F12) |
-| Every prose figure is quoted in a source the item may use (its own, or its cited facts') or has a validated derivation | `scripts/check-figures.ts`, `scripts/derived-figures.ts` |
-| No two charts in a report share a title | `lib/content/validate.ts` (`chartTitleErrors`) |
+| A claim check's evidence names a chart in `charts/`, and a section on it | `lib/content/validate.ts` (F12) |
+| Every prose figure is quoted in a source the item may use (its own, or its cited charts') or has a validated derivation | `scripts/check-figures.ts`, `scripts/derived-figures.ts` |
 | A topic has at least one unique tag and at least one preview chart | `lib/content/schema.ts` |
-| Preview charts (and any named `reading`) resolve to a chart or a graph-like figure, appear once, are each on a viewpoint's card, and every viewpoint cites the fact behind one; text figures are rejected | `lib/content/validate.ts` (`previewChartErrors`) |
+| Preview charts (and any named `reading`) resolve to a chart or a graph-like figure, appear once, are each on a viewpoint's card, and every viewpoint cites one; text figures are rejected | `lib/content/validate.ts` (`previewChartErrors`) |
 | Series and comparison prose (advisory): a figure in a series' or comparison's title, description, notes or labels is quoted like a component figure's | `scripts/check-figures.ts`, `lib/content/figure-text.ts` (`chartProse`) |
 | Chart values (advisory): a qualified value by its `asPublished`, both ends of a range, against any of the item's sources | `scripts/check-figures.ts`, `lib/content/figure-text.ts` |
 | A viewpoint shows each graph or collection of quotes on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
 | A card made with a graph or quotes is one paragraph (M5) | `lib/content/walkthrough.ts` (`cardParagraphErrors`), run by `pnpm check:integrity` |
 
 **Everything else in this document is editorial judgement with no safety net.**
-Nothing checks that a status is correct under the 90% test, that a claim is
+Nothing checks that a verdict is correct under the 90% test, that a claim is
 phrased as strongly as it truly can be, that a body covers all four
 obligations, that a quote was copied rather than recalled, that a series was
 chosen where one was available, that comparators are the source's own, that a
@@ -2377,20 +2307,8 @@ viewpoint is the strongest version of itself, that concessions read in the
 flow, or that the prose is free of the six patterns above. Those are caught
 in review or not at all.
 
-**Not yet implemented.** Two things this document describes have no field or
-check behind them today — do not rely on the build to catch either:
+**Not yet enforced.**
 
-- **Counter-points (`qualifies`) are not a distinct field.** This document
-  describes a counter-point as a supporting fact that cuts *against* its
-  parent rather than for it. There is no `qualifies` field, or any field, that
-  says so. The schema has only `supports`, and nothing in it distinguishes a
-  corroborating child from a contradicting one — today a contradicting fact
-  can only be expressed as a plain `supports`, identically to a corroborating
-  one, and neither the build nor the rendered page can tell them apart. Author
-  the body so the "cuts against" relationship is clear in prose, because
-  nothing else will surface it. Planned; not shipped.
-- **A numeric fact without a series is an advisory, not an error.**
-  `check:figures` reports it and exits 0.
 - **An untraced chart value is an advisory, not an error, unless
   `--strict-values` is given.** `check:figures` lists it and exits 0.
 
@@ -2400,64 +2318,56 @@ check behind them today — do not rely on the build to catch either:
 
 Run this before opening a pull request.
 
-**Every data collection**
+**Every chart**
 
-- [ ] Status defended under the 90% test — not "how sure do I feel", but what
-      careful examination of the evidence yields.
-- [ ] If `contested`: could it have been narrowed into a well-supported core
-      plus a crux? If yes, do that instead.
-- [ ] If `not-supported`: is there a positive restatement that would displace
-      it? If yes, write that fact instead.
-- [ ] Short plain title names the point and comparison without excess numbers.
-- [ ] Opening is a one-sentence overview, with `claimSources`; its figures are
-      in the charts below it.
-- [ ] Every chart's description opens with a free-standing sentence of at most
+- [ ] It is in `charts/` if a card, a preview or a citation uses it, and in
+      `extra-charts/` otherwise.
+- [ ] Each observation states a claim narrowed until it clears the 90% test;
+      a negation is restated as the positive finding that displaces it.
+- [ ] Its description opens with a free-standing sentence of at most
       130 characters saying what is shown, explaining anything its title names.
-- [ ] Every chart title is a few plain words, unique in its report, with a
-      subtitle for the period, cases and source; read alone, title and
-      subtitle say what it covers and where: another country is named, an
-      area narrower than the report's country is named, and it needs no
-      neighbouring chart to make sense.
+- [ ] Its title is a few plain words, with a subtitle for the period, cases
+      and source; read alone, title and subtitle say what it covers and
+      where: another country is named, an area narrower than the topic's
+      country is named, and it needs no neighbouring chart to make sense.
 - [ ] Every number's unit is clear from the title, the numbers (`tickUnit`)
       or the subtitle, with no unit line; no "k" beside a unit like "kg".
 - [ ] Every observation fits about three lines (350 characters).
 - [ ] No paragraph longer than four lines. Numbers sit in charts, tables or
       key figures, not recited in prose; dated events are `events` on the
       series, not narrated.
-- [ ] Opening graphs include trends and meaningful international comparisons;
-      missing comparisons have specific, defensible reasons. No Context section.
-- [ ] Important sub-slices, especially those cited by viewpoints, appear in the
-      opening graphs and pills link to the relevant chart.
+- [ ] It shows trends and meaningful international comparisons; missing
+      comparisons have specific, defensible reasons.
+- [ ] Important sub-slices, especially those cited by viewpoints, are drawn on
+      the chart, and pills link to the observation about them.
 - [ ] Each Observation and Subtlety is a short, collapsed summary with details
       and citations on expansion.
 - [ ] Observations identifies important patterns, country differences and
       discontinuities; substantial movements have reasonable explanations with
       citations where available and causal uncertainty made explicit.
-- [ ] Reading order: finding, each graph followed by its Observations, optional Subtleties, Sources.
-- [ ] If a material measurement is unavailable, `dataStillNeeded` names the
-      exact measure and why it would improve the report; absence is never
-      presented as evidence of absence.
+- [ ] If a material measurement is unavailable, `data-still-needed.yaml` names
+      the exact measure and why it would improve the evidence; absence is
+      never presented as evidence of absence.
 - [ ] Title, uppercase section labels, finding headings and chart labels have
       distinct roles. Body and chart descriptions use regular weight; spacing
       separates sections and bold is selective.
 - [ ] Long sourcing, derivation and collation explanations are collapsed.
-- [ ] Footnotes sit beside each assertion; every chart has its sources row;
-      full references are at the end and every link reaches the right source.
+- [ ] Footnotes sit beside each assertion, and every footnote reaches the
+      right source in the file's `sources`.
 - [ ] Multiple findings have stable targets that pills scroll to and highlight.
-- [ ] Body covers all four obligations — what it measures and does not; how
-      it compares across time and space; how confident to be; what it is
-      commonly mistaken for, stated concretely.
+- [ ] Its text covers what it measures and does not; how it compares across
+      time and space; how confident to be; what it is commonly mistaken for,
+      stated concretely.
 - [ ] Every source quote fetched and copied verbatim, with the right
       publisher and date. None written from memory.
 - [ ] Every figure is quoted or has a validated derivation (`pnpm check:figures`).
-- [ ] Numeric fact carries a series, or the body says why none exists.
+- [ ] A number that varies over time is a series, or its More says why none
+      exists.
 - [ ] Series spans the source's full published range, marks its
       discontinuities, and carries its own source; derived readings show
       their derivation and source their denominator.
 - [ ] Per-country stat compares against the source's own comparator set, per
       head as well as absolute.
-- [ ] Correctly placed as headline or supporting; counter-points sit under
-      the claim they qualify.
 
 **Every viewpoint**
 
@@ -2475,7 +2385,7 @@ Run this before opening a pull request.
 - [ ] No definition of a term the step's chart draws: its legend has a
       `glossary` entry instead.
 - [ ] Pill text states the point the argument needs; exact figures, dates and
-      sources stay in the report unless the reasoning depends on them.
+      sources stay on the chart unless the reasoning depends on them.
 - [ ] Plain English a middle-school reader can follow: short sentences, one
       idea each, everyday words, sources named plainly; no statistics
       inventory or methodological detours.
@@ -2488,7 +2398,7 @@ Run this before opening a pull request.
       them.
 - [ ] The conclusion follows from the reasons, with a concrete choice or judgment.
 - [ ] The values it applies are stated in its own words, not linked.
-- [ ] Each empirical premise maps to a report Observation backed by credible evidence;
+- [ ] Each empirical premise maps to a chart Observation backed by credible evidence;
       otherwise it is marked `#needed` and explicitly queued for research.
 - [ ] Where it is milder than a partisan would put it, that traces to
       something they would concede.
@@ -2499,9 +2409,6 @@ Run this before opening a pull request.
       say straight away why they do not change the conclusion. They cite the
       counter-point that contextualises them. No "what this view concedes"
       section.
-- [ ] `citesFacts` is ordered deliberately — first entry is the fact the
-      argument actually rests on.
-- [ ] Every fact it leans on is in one of its three lists.
 - [ ] Every empirical assertion in prose and summaries is a pill targeting the
       relevant finding, is shown by its card's own visual, or is marked
       `#needed` (shown as plain prose) until the evidence audit is complete.
@@ -2519,11 +2426,8 @@ Run this before opening a pull request.
 
 **Whole topic**
 
-- [ ] At most about seven combined reports, plus an optional Other facts
-      report. Each is read as a whole; viewpoints citing the same area point
-      to different observations in the same report.
-- [ ] Status mix is mostly `well-supported`, few or no `contested`, short
-      tail of the rest.
+- [ ] The charts, with `extra-charts/`, answer every viewpoint's empirical
+      questions, including those that cut against it.
 - [ ] Viewpoint set matches what people actually argue and spans the real
       distribution.
 - [ ] Viewpoint `order` alternates across the spectrum and groups no side
@@ -2565,9 +2469,9 @@ Use `[gross arrivals](#glossary-gross-arrivals)` or
 `[net migration](#glossary-net-migration)` for terminology that could interrupt a
 reader, or a line's `glossary` field to open the definition from a chart's
 legend. Definitions live in `lib/content/glossary.ts`; reuse the same definition
-across facts. Unknown glossary IDs fail rendering. Keep each definition short,
+across charts. Unknown glossary IDs fail rendering. Keep each definition short,
 plain and specific about the measurement; factual claims needing evidence belong
-in a linked fact rather than a glossary. Explain the term without opening another
+in a linked chart rather than a glossary. Explain the term without opening another
 definition. The native popup works above a data panel, dismisses on Escape or an
 outside click, and has a close button. It works without JavaScript.
 
@@ -2603,14 +2507,14 @@ the total into its parts, and say in the total's description what it is made of.
 
 ### Keep Observations With Their Graph
 
-Each graph is a main section with an h2 heading. Put its observations immediately
-below it, before the next graph, inside an Observations expando that starts closed.
-Each individual observation is also an expando, so readers choose how far to drill down. For a series reading with ID `people`, write
-`## Observations {#my-fact--observations-people}`. For a comparison with ID
-`international`, use `## Observations {#my-fact--observations-international}`.
-The renderer places these groups beneath their respective charts. Keep the `###`
+A chart's observations are in its own file, inside an Observations expando that
+starts closed. Each individual observation is also an expando, so readers choose
+how far to drill down. For the `people` reading of the series in
+`charts/migration.md`, write `## Observations {#migration--observations-people}`.
+For the comparison in `charts/international.md`, write
+`## Observations {#international--observations-international}`. Keep the `###`
 observation IDs stable when moving existing content, so viewpoint pills keep
-opening the same evidence. Graphs can be linked as `#fact-my-fact/chart-people`.
+opening the same evidence.
 
 Subtleties is optional. Omit it when the contents merely repeat the finding,
 describe an obvious chart feature, or explain routine methodology. Keep necessary
@@ -2651,11 +2555,6 @@ reads "Category". `groupLabel` says what the groups are ("nationality", "whether
 an ID check would reach it") and goes in the table's caption, "{title}, by
 {groupLabel}".
 
-Use `featuredCharts` to bring an existing supporting fact's breakdown into the
-main graph sequence, including its observation groups and measurement-change explanations. Keep
-one data definition and one set of source citations instead of copying numbers
-into a second fact.
-
 ### Measurement Changes Are Marked on the Graph
 
 Keep Observations focused on patterns in the data and explanations of real-world
@@ -2668,40 +2567,25 @@ Do not repeat these under About this data; reserve that expando for general
 collation, calculations and coverage notes. A "not measured since" band spans a
 period rather than a date, so it keeps its **Method Changes** expando.
 
-### One Data Collection Can Contain Several Observations
+### One Chart Can Carry Several Observations
 
-A statistic or trend already explained by a graph normally belongs in an
-observation, not in another fact card. Viewpoint pills can link directly to that
-observation. Preserve old URLs with redirects when merging facts.
+A statistic or trend already shown by a chart belongs in an observation of that
+chart, not in another chart. Viewpoint pills can link directly to that
+observation. Preserve old URLs with redirects when merging charts.
 
-For artifact-specific subtleties, use
-`## Subtleties {#my-fact--subtleties-people}` for the `people` reading (or a
-comparison's ID). Only include useful qualifications. The renderer places this
-expando after that artifact's Observations. General collation notes stay in About
-this data.
-
-`relatedFacts: [another-fact-id]` adds contextual connections without claiming
-that one fact supports the other, and without nesting it out of the top fact
-list. Existing `supports` values remain a legacy grouping mechanism for smaller
-facts presented within a broader fact; the UI calls these Related Data too.
-A relationship need not be strictly supportive. Avoid creating a separate fact
-when a link to an observation will do.
+For a reading's subtleties, use `## Subtleties {#migration--subtleties-people}`
+for the `people` reading (or the chart's own id). Only include useful
+qualifications. The renderer places this expando after that reading's
+Observations. General collation notes stay in About this data.
 
 A nationality shift, peak, decline, or explanation of a displayed pattern is
-normally an observation, even when a viewpoint cites it as a key argument. Do
-not repeat it as a Related Data card. Keep a separate related fact only when
-it answers a distinct question, rather than reinterpreting the same graph.
-
-Use `additionalSeries` for further datasets owned by the same fact, each with
-a unique `id` and the same fields as `series`. Each keeps its own coverage,
-methods, and source. Reading IDs must be unique across the fact. Sources are
-numbered in this order: fact sources, primary series and its reading sources,
-then each additional series and its reading sources. Put observations under
-`## Observations {#fact-id--observations-reading-id}`. A dataset does not need
-a separate fact simply to appear in the graph sequence.
+normally an observation, even when a viewpoint cites it as a key argument. Make
+a separate chart only when it answers a distinct question, rather than
+reinterpreting the same data. A dataset with its own coverage, method and
+source is its own chart file.
 
 When an observation attributes a major movement to a particular country or
-route, show that contribution separately in the opening artifacts where the
+route, show that contribution separately on the chart where the
 source allows. Keep the remaining category exclusive of the highlighted slice,
 and show both parts when showing their total. If the slice has a shorter
 published history, retain the long-run chart and add a clearly dated breakdown;

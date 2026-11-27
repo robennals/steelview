@@ -8,7 +8,7 @@ import {
   seriesReadingSchema,
   seriesBreakSchema,
   seriesEventSchema,
-  factFrontmatterSchema,
+  factSchema,
   observationMarkSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
@@ -67,7 +67,11 @@ export function figureLabel(figure: ComponentFigure): string {
 /** How a figure value is written; mirrors `ValueFormat` in components/report/types.ts. */
 export type FigureValueFormat = z.infer<typeof valueFormatSchema>;
 
-export type Fact = Item<z.infer<typeof factFrontmatterSchema>>;
+/**
+ * One chart file, in the shape the renderer reads: its chart is the only entry
+ * of `additionalSeries`, `comparisons` or `figures`, under the file's id.
+ */
+export type Fact = Item<z.infer<typeof factSchema>>;
 export type ObservationMark = z.infer<typeof observationMarkSchema>;
 /**
  * A viewpoint as the site reads it: its text joined with its links file
@@ -90,9 +94,7 @@ export type Crux = Item<z.infer<typeof cruxFrontmatterSchema>>;
 
 export type PreviewChart = z.infer<typeof previewChartSchema>;
 
-export type Topic = Omit<z.infer<typeof topicFrontmatterSchema>, 'dataOrder' | 'tags' | 'previewCharts'> & {
-  /** Required in authored topic.md; optional here to ease in-memory test fixtures. */
-  dataOrder?: string[];
+export type Topic = Omit<z.infer<typeof topicFrontmatterSchema>, 'tags' | 'previewCharts'> & {
   /** Required in authored topic.md; optional here to ease in-memory test fixtures. */
   tags?: string[];
   /** Required in authored topic.md; optional here to ease in-memory test fixtures. */
@@ -100,21 +102,27 @@ export type Topic = Omit<z.infer<typeof topicFrontmatterSchema>, 'dataOrder' | '
   slug: string;
   /** The markdown body of topic.md — the page's introduction. */
   intro: string;
+  /** The charts in `charts/`: those a card, a preview or a citation uses. */
   facts: Fact[];
+  /**
+   * The charts in `extra-charts/`, kept valid for later use but shown nowhere
+   * and cited by nothing. Optional here to ease in-memory test fixtures.
+   */
+  extraCharts?: Fact[];
   viewpoints: Viewpoint[];
   cruxes: Crux[];
 };
 
-/** The kinds of item, as they appear in anchor ids: `fact-net-migration-2024`. */
-export type ItemKind = 'fact' | 'viewpoint' | 'crux';
+/** The kinds of item, as they appear in anchor ids: `chart-net-migration`. */
+export type ItemKind = 'chart' | 'viewpoint' | 'crux';
 
 export function anchorFor(kind: ItemKind, id: string): string {
   return `${kind}-${id}`;
 }
 
 /**
- * The canonical URL path of a topic. A fact has no page of its own:
- * `anchorFor('fact', …)` is only the *authoring* syntax (`[…](#fact-<id>)`),
+ * The canonical URL path of a topic. A chart has no page of its own:
+ * `anchorFor('chart', …)` is only the *authoring* syntax (`[…](#chart-<id>)`),
  * and what ships is an address on this page (remarkMarkFactCitations).
  */
 export function topicPath(slug: string): string {

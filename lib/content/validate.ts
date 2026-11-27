@@ -42,108 +42,11 @@ export function validateTopic(topic: Topic): string[] {
   const factById = new Map(topic.facts.map((f) => [f.id, f]));
   const viewpointIds = new Set(topic.viewpoints.map((v) => v.id));
 
-  if (topic.dataOrder) {
-    const seen = new Set<string>();
-    for (const id of topic.dataOrder) {
-      const fact = factById.get(id);
-      if (!fact) errors.push(`topic: dataOrder references unknown data "${id}"`);
-      else if (fact.supports) errors.push(`topic: dataOrder may only name headline data, not supporting data "${id}"`);
-      if (seen.has(id)) errors.push(`topic: dataOrder contains "${id}" more than once`);
-      seen.add(id);
-    }
-  }
-
+  const extraIds = new Set((topic.extraCharts ?? []).map(f => f.id));
   for (const f of topic.facts) {
-    // rule 3 — every fact, whatever its status. Nothing is presented as a
-    // fact on this page without a quoted source behind it; a `complicated` or
-    // `unknown` fact makes a claim about the evidence too, and an unsourced
-    // one is just an assertion in a badge.
-    if (f.sources.length === 0) {
-      errors.push(`fact ${f.id}: every fact needs at least one source, whatever its status`);
-    }
-    // rule 4 — every fact needs a body. A bare claim plus a status badge is
-    // exactly the misleading-in-isolation number this project exists to
-    // avoid; the body is where scope, denominator and comparison live.
-    if (f.body.trim().length === 0) {
-      errors.push(
-        `fact ${f.id}: every fact needs a body giving its context — what it measures and does not, how it compares, how confident to be, and what it is commonly mistaken for`
-      );
-    }
-    // rule 11 — the fact hierarchy is exactly two levels deep. A supporting
-    // fact is evidence for one headline claim; a headline claim stands on its
-    // own. Chains and cycles are rejected rather than flattened, because a
-    // tree of arbitrary depth is not something a reader can hold in their
-    // head, and because a silently flattened chain would put a fact somewhere
-    // its author did not intend.
-    if (f.supports !== undefined) {
-      const parent = factById.get(f.supports);
-      if (!parent) {
-        errors.push(`fact ${f.id}: supports references unknown fact "${f.supports}"`);
-      } else if (parent.id === f.id) {
-        errors.push(`fact ${f.id}: supports itself`);
-      } else if (parent.supports !== undefined) {
-        errors.push(
-          `fact ${f.id}: supports "${parent.id}", which is itself a supporting fact (it supports "${parent.supports}") — the hierarchy is exactly one level deep, so point at a headline fact instead`
-        );
-      }
-    }
-    for (const id of f.relatedFacts ?? []) {
-      if (id === f.id || !topic.facts.some(fact => fact.id === id)) errors.push(`fact ${f.id}: related fact ${id} must name another fact`);
-    }
-    // rule 14
-    const datasets = [...(f.series ? [f.series] : []), ...(f.additionalSeries ?? [])];
-    const sourceCount = factSources(f).length;
-    for (const series of datasets) errors.push(...seriesErrors(f.id, series, topic.lastUpdated, sourceCount));
-    const artifactIds = ['series', ...(f.additionalSeries ?? []).map(s => s.id), ...datasets.flatMap(s => s.readings.map(r => r.id)), ...(f.comparisons ?? []).map(c => c.id)];
-    if (new Set(artifactIds).size !== artifactIds.length) errors.push(`fact ${f.id}: chart IDs must be unique`);
-    errors.push(...chartTitleErrors(f));
-    const chartIds = new Set<string>();
-    for (const chart of f.comparisons ?? []) {
-      if (chartIds.has(chart.id)) errors.push(`fact ${f.id}: duplicate comparison chart id ${chart.id}`);
-      chartIds.add(chart.id);
-      errors.push(...rowLabelErrors(chart.items, `fact ${f.id}: comparison ${chart.id}`));
-      if (chart.domainMax !== undefined && chart.items.some(item => item.value > chart.domainMax!)) {
-        errors.push(`fact ${f.id}: comparison domainMax must be at least every item value`);
-      }
-      if (chart.groups) {
-        if (chart.defaultGroup !== undefined && chart.defaultGroup >= chart.groups.length) errors.push(`fact ${f.id}: invalid default comparison group`);
-        if (new Set(chart.groups).size !== chart.groups.length) errors.push(`fact ${f.id}: duplicate comparison group`);
-        for (const item of chart.items) {
-          if (!item.values || item.values.length !== chart.groups.length || Math.abs(item.values.reduce((a, b) => a + b, 0) - item.value) > 1e-8) errors.push(`fact ${f.id}: comparison components must match groups and sum to the total for ${item.label}`);
-        }
-      } else if (chart.defaultGroup !== undefined || chart.items.some(item => item.values)) errors.push(`fact ${f.id}: comparison breakdown requires group labels`);
-
-      for (const n of chart.sources) {
-        if (n > sourceCount) errors.push(`fact ${f.id}: unknown comparison source ${n}`);
-      }
-    }
-    for (const id of f.featuredCharts ?? []) {
-      const child = factById.get(id);
-      if (!child || child.supports !== f.id || (!child.series && !child.comparisons?.length && !child.figures?.length)) {
-        errors.push(`fact ${f.id}: featured chart ${id} must belong to a supporting fact with charts`);
-      }
-    }
-    for (const n of f.claimSources ?? []) {
-      if (n > sourceCount) errors.push(`fact ${f.id}: unknown lead source ${n}`);
-    }
-    const anchors = [...f.body.matchAll(/\{#([a-z0-9-]+)\}/g)].map(m => m[1]);
-    if (new Set(anchors).size !== anchors.length) errors.push(`fact ${f.id}: duplicate section id`);
-    for (const match of f.body.matchAll(/\]\(#source-([a-z0-9-]+)-(\d+)\)/g)) {
-      if (match[1] !== f.id || Number(match[2]) > sourceCount || Number(match[2]) < 1) errors.push(`fact ${f.id}: unknown source reference ${match[1]}-${match[2]}`);
-    }
-    errors.push(...figureErrors(f, topic));
-    errors.push(...observationMarkErrors(f));
-    errors.push(...bodyPlacementErrors(f));
-    // rule 5
-    if (f.status === 'contested') {
-      if (!f.sources.some((s) => s.stance === 'supports')) {
-        errors.push(`fact ${f.id}: a contested fact needs at least one "supports" source`);
-      }
-      if (!f.sources.some((s) => s.stance === 'contests')) {
-        errors.push(`fact ${f.id}: a contested fact needs at least one "contests" source`);
-      }
-    }
+    if (extraIds.has(f.id)) errors.push(`chart ${f.id}: is in both charts/ and extra-charts/`);
   }
+  for (const f of [...topic.facts, ...(topic.extraCharts ?? [])]) errors.push(...chartErrors(f, topic));
 
   for (const c of topic.cruxes) {
     errors.push(...tensionErrors(c));
@@ -168,22 +71,14 @@ export function validateTopic(topic: Topic): string[] {
     }
   }
 
-  // rule 9 — a page showing "all sides" needs at least a fact to found itself
+  // rule 9 — a page showing "all sides" needs at least a chart to found itself
   // on and two sides to show; catches a mistyped directory name (`crux/`
   // instead of `cruxes/`) that would otherwise ship a silently empty section.
   if (topic.facts.length < 1) {
-    errors.push('topic: needs at least 1 fact — add a fact under facts/');
+    errors.push('topic: needs at least 1 chart — add one under charts/');
   }
   if (topic.viewpoints.length < 2) {
     errors.push('topic: needs at least 2 viewpoints — add another viewpoint under viewpoints/');
-  }
-
-  const headlines = topic.facts.filter((f) => f.supports === undefined).map((f) => f.id);
-  for (const id of topic.dataOrder ?? []) {
-    if (!headlines.includes(id)) errors.push(`topic: dataOrder references unknown or supporting data "${id}"`);
-  }
-  for (const id of headlines) {
-    if ((topic.dataOrder?.length ?? 0) > 0 && !(topic.dataOrder ?? []).includes(id)) errors.push(`topic: dataOrder is missing headline data "${id}"`);
   }
 
   errors.push(...citationErrors(topic, factById));
@@ -191,6 +86,81 @@ export function validateTopic(topic: Topic): string[] {
   errors.push(...previewChartErrors(topic, factById));
 
   return errors;
+}
+
+/**
+ * What one chart file must satisfy on its own, whether in `charts/` or
+ * `extra-charts/`: an extra chart is kept ready to use, so it is held to the
+ * same rules as one on a card.
+ */
+function chartErrors(f: Fact, topic: Topic): string[] {
+  const errors: string[] = [];
+  // rule 3 — nothing is presented on this page without a quoted source behind it.
+  const sourceCount = factSources(f).length;
+  if (sourceCount === 0) errors.push(`chart ${f.id}: every chart needs at least one source`);
+  // rule 14
+  const datasets = [...(f.series ? [f.series] : []), ...(f.additionalSeries ?? [])];
+  for (const series of datasets) errors.push(...seriesErrors(f.id, series, topic.lastUpdated, sourceCount));
+  const artifactIds = ['series', ...(f.additionalSeries ?? []).map(s => s.id), ...datasets.flatMap(s => s.readings.map(r => r.id)), ...(f.comparisons ?? []).map(c => c.id)];
+  if (new Set(artifactIds).size !== artifactIds.length) errors.push(`chart ${f.id}: chart IDs must be unique`);
+  errors.push(...chartTitleErrors(f));
+  const chartIds = new Set<string>();
+  for (const chart of f.comparisons ?? []) {
+    if (chartIds.has(chart.id)) errors.push(`chart ${f.id}: duplicate comparison chart id ${chart.id}`);
+    chartIds.add(chart.id);
+    errors.push(...rowLabelErrors(chart.items, `chart ${f.id}: comparison ${chart.id}`));
+    if (chart.domainMax !== undefined && chart.items.some(item => item.value > chart.domainMax!)) {
+      errors.push(`chart ${f.id}: comparison domainMax must be at least every item value`);
+    }
+    if (chart.groups) {
+      if (chart.defaultGroup !== undefined && chart.defaultGroup >= chart.groups.length) errors.push(`chart ${f.id}: invalid default comparison group`);
+      if (new Set(chart.groups).size !== chart.groups.length) errors.push(`chart ${f.id}: duplicate comparison group`);
+      for (const item of chart.items) {
+        if (!item.values || item.values.length !== chart.groups.length || Math.abs(item.values.reduce((a, b) => a + b, 0) - item.value) > 1e-8) errors.push(`chart ${f.id}: comparison components must match groups and sum to the total for ${item.label}`);
+      }
+    } else if (chart.defaultGroup !== undefined || chart.items.some(item => item.values)) errors.push(`chart ${f.id}: comparison breakdown requires group labels`);
+
+    for (const n of chart.sources) {
+      if (n > sourceCount) errors.push(`chart ${f.id}: unknown comparison source ${n}`);
+    }
+  }
+  const anchors = [...f.body.matchAll(/\{#([a-z0-9-]+)\}/g)].map(m => m[1]);
+  if (new Set(anchors).size !== anchors.length) errors.push(`chart ${f.id}: duplicate section id`);
+  for (const match of f.body.matchAll(/\]\(#source-([a-z0-9-]+)-(\d+)\)/g)) {
+    if (match[1] !== f.id || Number(match[2]) > sourceCount || Number(match[2]) < 1) errors.push(`chart ${f.id}: unknown source reference ${match[1]}-${match[2]}`);
+  }
+  errors.push(...figureErrors(f, topic));
+  errors.push(...observationMarkErrors(f));
+  errors.push(...bodyPlacementErrors(f));
+  return errors;
+}
+
+/**
+ * The ids of the charts the topic uses: those its home page previews, its
+ * viewpoints' cards are made with, or its viewpoints, cruxes and introduction
+ * cite. These, and only these, belong in `charts/`.
+ */
+export function usedChartIds(topic: Topic): Set<string> {
+  const cited = [
+    topic.intro,
+    ...topic.viewpoints.flatMap(v => [v.summary ?? '', v.body, ...[...(v.visuals?.values() ?? [])].map(visual => `[visual](${visual.cite})`)]),
+    ...topic.cruxes.flatMap(c => [c.body, ...c.positions.map(p => p.holds)]),
+  ].flatMap(text => citedFactTargets(text).map(({ id }) => id));
+  return new Set([...(topic.previewCharts ?? []).map(p => p.chart), ...cited]);
+}
+
+/**
+ * `charts/` holds what the topic uses and `extra-charts/` the rest, so an
+ * agent choosing a chart for a viewpoint can see which are already on the
+ * page and which are held in reserve.
+ */
+function chartPlacementErrors(topic: Topic): string[] {
+  const used = usedChartIds(topic);
+  const extra = new Set((topic.extraCharts ?? []).map(f => f.id));
+  return [
+    ...topic.facts.filter(f => !used.has(f.id)).map(f => `chart ${f.id}: no preview, card or citation uses it — move it to extra-charts/`),
+    ...[...used].filter(id => extra.has(id)).map(id => `chart ${id}: is used by the topic but is in extra-charts/ — move it to charts/`),
+  ];
 }
 
 /**
@@ -205,13 +175,12 @@ function previewChartErrors(topic: Topic, factById: Map<string, Fact>): string[]
   const errors: string[] = [];
   const seen = new Set<string>();
   const featured = featuredSlides(topic);
-  for (const { fact, chart, reading } of previews) {
-    const key = `${fact}/${chart}`;
-    const owner = factById.get(fact);
-    const target = owner && previewTarget(owner, chart);
+  for (const { chart: key, reading } of previews) {
+    const owner = factById.get(key);
+    const target = owner && previewTarget(owner, key);
     // A slide opens its chart over the topic page, which shows only the charts the viewpoints' cards are made with.
-    if (owner && !featured.get(fact)?.some(slide => slide.chart === chart)) errors.push(`topic: preview chart ${key} is not on any viewpoint's card, and only those charts are on the topic page — preview one a card is made with`);
-    if (!target) errors.push(`topic: preview chart ${key} does not resolve to a chart or figure`);
+    if (owner && !featured.get(key)?.some(slide => slide.chart === key)) errors.push(`topic: preview chart ${key} is not on any viewpoint's card, and only those charts are on the topic page — preview one a card is made with`);
+    if (!target) errors.push(`topic: preview chart ${key} is not a chart in charts/`);
     else if (target.kind === 'figure' && !isPreviewable(target)) {
       errors.push(`topic: preview chart ${key} is a ${target.figure.kind} figure, which has no graph to preview — choose a series, a comparison or a figure of kind ${PREVIEW_FIGURE_KINDS.join(', ')}`);
     } else if (reading !== undefined) {
@@ -221,10 +190,10 @@ function previewChartErrors(topic: Topic, factById: Map<string, Fact>): string[]
     if (seen.has(key)) errors.push(`topic: preview chart ${key} is listed twice`);
     seen.add(key);
   }
-  const previewedFacts = new Set(previews.map(p => p.fact));
+  const previewed = new Set(previews.map(p => p.chart));
   for (const v of topic.viewpoints) {
-    if (!citedFactTargets(v.body).some(({ id }) => previewedFacts.has(id))) {
-      errors.push(`topic: viewpoint ${v.id} cites none of the preview charts' facts — add a chart it relies on to previewCharts`);
+    if (!citedFactTargets(v.body).some(({ id }) => previewed.has(id))) {
+      errors.push(`topic: viewpoint ${v.id} cites none of the preview charts — add a chart it relies on to previewCharts`);
     }
   }
   return errors;
@@ -256,7 +225,7 @@ function previewChartErrors(topic: Topic, factById: Map<string, Fact>): string[]
  */
 function seriesErrors(factId: string, series: Series, lastUpdated: string, sourceCount: number): string[] {
   const errors: string[] = [];
-  const where = `fact ${factId}: series`;
+  const where = `chart ${factId}: series`;
 
   if (comparePeriods(series.coverage.from, series.coverage.to) > 0) {
     errors.push(
@@ -455,18 +424,18 @@ function seriesErrors(factId: string, series: Series, lastUpdated: string, sourc
 function bodyPlacementErrors(f: Fact): string[] {
   const targets = observationTargets(f);
   const placed = new Set((f.figures ?? []).flatMap(figure => (figure.kind === 'section' ? [`${f.id}--${figure.id}`] : [])));
-  const notTargets = ['series', ...(f.additionalSeries ?? []).map(s => s.id), ...(f.featuredCharts ?? [])];
+  const notTargets = ['series', ...(f.additionalSeries ?? []).map(s => s.id)];
   const errors: string[] = [];
-  if (/^## /m.test(f.body) && f.body.split(/^## /m)[0].trim()) errors.push(`fact ${f.id}: the body has text before its first "##" group, which no slide shows — put it in a chart's "## More {#${f.id}--more-<id>}"`);
+  if (/^## /m.test(f.body) && f.body.split(/^## /m)[0].trim()) errors.push(`chart ${f.id}: the body has text before its first "##" group, which no slide shows — put it in a chart's "## More {#${f.id}--more-<id>}"`);
   for (const [, heading] of f.body.matchAll(/^## (.*)$/gm)) {
     const anchor = heading.match(/\{#([a-z0-9-]+)\}\s*$/)?.[1] ?? '';
     const id = anchor.match(new RegExp(`^${f.id}--(?:observations|subtleties|more)-([a-z0-9-]+)$`))?.[1];
     if ((id && targets.includes(id)) || placed.has(anchor)) continue;
     const meant = id && !notTargets.includes(id) ? targets.find(target => looksLikeSlipFor(id, target)) : undefined;
-    errors.push(`fact ${f.id}: "## ${heading}" sits on no chart, so no slide shows it — address it to a series reading, comparison, figure or placed section of this fact${meant ? `; did you mean "${meant}"?` : ''}`);
+    errors.push(`chart ${f.id}: "## ${heading}" sits on no chart, so no slide shows it — address it to a series reading, comparison, figure or placed section of this fact${meant ? `; did you mean "${meant}"?` : ''}`);
   }
   for (const [anchor, chart] of Object.entries(f.movedAnchors ?? {})) {
-    if (!targets.includes(chart)) errors.push(`fact ${f.id}: moved anchor "${anchor}" names "${chart}", which is not a series reading, comparison or figure of this fact`);
+    if (!targets.includes(chart)) errors.push(`chart ${f.id}: moved anchor "${anchor}" names "${chart}", which is not a series reading, comparison or figure of this fact`);
   }
   return errors;
 }
@@ -491,7 +460,7 @@ function editDistance(a: string, b: string): number {
   return previous[b.length];
 }
 
-/** Whether `#fact-<id>/<section>` names something on the fact's page: its finding, a chart or figure, or a body anchor. */
+/** Whether `#chart-<id>/<section>` names something of the chart: its finding, a chart or figure, or a body anchor. */
 function knownSection(fact: Fact, section: string): boolean {
   return section === 'finding' ||
     (section === 'chart-series' && fact.series !== undefined) ||
@@ -519,7 +488,7 @@ const CANNOT_SHOW_MARKS = 'is on a chart that cannot show marks yet';
 function observationMarkErrors(f: Fact): string[] {
   const groups = observationGroups(f);
   return Object.entries(f.observationMarks ?? {}).flatMap(([id, mark]) => {
-    const where = `fact ${f.id}: observation mark "${id}"`;
+    const where = `chart ${f.id}: observation mark "${id}"`;
     const key = groups.get(id);
     if (key === undefined) return [`${where} is not an observation or subtlety of a chart`];
     return markErrors(f, key, mark).map(error => `${where} ${error}`);
@@ -581,7 +550,7 @@ export function figureErrors(f: Fact, topic: Topic): string[] {
   const errors: string[] = [];
   const sources = factSources(f);
   const label = (figure: Figure, i: number) => ('id' in figure && figure.id) || (figure.kind === 'featured' ? figure.fact : String(i));
-  const at = (figure: Figure, i: number) => `fact ${f.id}: figure ${label(figure, i)}:`;
+  const at = (figure: Figure, i: number) => `chart ${f.id}: figure ${label(figure, i)}:`;
 
   // F1 — a figure's id is its DOM id and its Observations' key, so it may
   // not repeat, or collide with a series, reading or comparison.
@@ -612,15 +581,14 @@ export function figureErrors(f: Fact, topic: Topic): string[] {
     ...(f.series ? ['series:'] : []),
     ...(f.additionalSeries ?? []).map(s => `series:${s.id}`),
     ...(f.comparisons ?? []).map(c => `comparison:${c.id}`),
-    ...(f.featuredCharts ?? []).map(id => `featured:${id}`),
   ];
   for (const key of expected) {
     const n = count(key);
-    if (n !== 1) errors.push(`fact ${f.id}: figures must place ${describeRef(key)} exactly once (found ${n})`);
+    if (n !== 1) errors.push(`chart ${f.id}: figures must place ${describeRef(key)} exactly once (found ${n})`);
   }
   figures.forEach((figure, i) => {
     const key = refKey(figure);
-    if (key && !expected.includes(key)) errors.push(`${at(figure, i)} references ${describeRef(key)}, which this fact does not have${figure.kind === 'featured' ? ' in featuredCharts' : ''}`);
+    if (key && !expected.includes(key)) errors.push(`${at(figure, i)} references ${describeRef(key)}, which this chart does not have`);
   });
 
   figures.forEach((figure, i) => {
@@ -828,7 +796,7 @@ function chartTitleErrors(f: Fact): string[] {
     ...(f.figures ?? []).flatMap(figure => isComponentFigure(figure) && 'title' in figure && figure.title ? [figure.title] : []),
   ];
   const repeated = new Set(titles.filter((title, i) => titles.indexOf(title) !== i));
-  return [...repeated].map(title => `fact ${f.id}: two charts are titled "${title}" — give each chart in a report its own title`);
+  return [...repeated].map(title => `chart ${f.id}: two charts are titled "${title}" — give each chart in a report its own title`);
 }
 
 /** A chart row is one short title; what else it has to say goes behind the row (`detail`, or an estimate's `note`). */
@@ -1089,7 +1057,7 @@ function verbatimErrors(where: string, text: string, citations: number[], f: Fac
  * Inline data citations in prose.
  *
  * A body may cite a fact by linking to its anchor:
- * `[net migration reached 944,000](#fact-net-migration-2024)`. That link is
+ * `[net migration reached 944,000](#chart-net-migration/peak)`. That link is
  * the page's honesty signal at the point of use, so it gets the same
  * treatment as every other cross-reference on the page:
  *
@@ -1102,14 +1070,19 @@ function verbatimErrors(where: string, text: string, citations: number[], f: Fac
 function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
   const errors: string[] = [];
 
-  const check = (what: string, body: string) => {
+  // A chart's own text may point to a chart held in reserve; what a reader
+  // is shown may not, since an extra chart is on no page.
+  const extraById = new Map((topic.extraCharts ?? []).map(f => [f.id, f]));
+  const check = (what: string, body: string, charts: Map<string, Fact>) => {
     for (const { id, section } of citedFactTargets(body)) {
-      const fact = factById.get(id);
+      const fact = charts.get(id);
       if (fact && section && !knownSection(fact, section)) {
-        errors.push(`${what}: unknown section "${section}" in fact "${id}"`);
+        errors.push(`${what}: unknown section "${section}" in chart "${id}"`);
       }
-      if (!factById.has(id)) {
-        errors.push(`${what}: body links to "#fact-${id}", which is not a fact in this topic`);
+      if (!fact) {
+        errors.push(extraById.has(id)
+          ? `${what}: links to "#chart-${id}", which is in extra-charts/ — move it to charts/ to use it`
+          : `${what}: links to "#chart-${id}", which is not a chart in this topic`);
       }
     }
     // Principles are not linked items: a viewpoint states its values in its
@@ -1119,10 +1092,11 @@ function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
     }
   };
 
-  check('topic intro', topic.intro);
-  for (const f of topic.facts) check(`fact ${f.id}`, f.body);
+  const anyChart = new Map([...factById, ...extraById]);
+  check('topic intro', topic.intro, factById);
+  for (const f of [...topic.facts, ...(topic.extraCharts ?? [])]) check(`chart ${f.id}`, f.body, anyChart);
 
-  for (const v of topic.viewpoints) check(`viewpoint ${v.id}`, v.body);
+  for (const v of topic.viewpoints) check(`viewpoint ${v.id}`, v.body, factById);
 
   return errors;
 }
@@ -1133,7 +1107,11 @@ function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
  * with citations of bare reports.
  */
 export function evidenceErrors(topic: Topic): string[] {
-  return [...citationTargetErrors(topic, new Map(topic.facts.map(fact => [fact.id, fact]))), ...topic.facts.flatMap(unmarkedObservationErrors)];
+  return [
+    ...citationTargetErrors(topic, new Map(topic.facts.map(fact => [fact.id, fact]))),
+    ...[...topic.facts, ...(topic.extraCharts ?? [])].flatMap(unmarkedObservationErrors),
+    ...chartPlacementErrors(topic),
+  ];
 }
 
 /**
@@ -1150,7 +1128,7 @@ function citationTargetErrors(topic: Topic, factById: Map<string, Fact>): string
   return texts.flatMap(([what, body]) => citedFactTargets(body).flatMap(({ id, section }) => {
     const fact = factById.get(id);
     if (!fact) return [];
-    const link = `#fact-${id}${section ? `/${section}` : ''}`;
+    const link = `#chart-${id}${section ? `/${section}` : ''}`;
     const key = section && observationGroups(fact).get(section);
     if (!key || !factSlides(topic.slug, fact).some(slide => slideGroups(fact, slide).includes(key))) return [`${what}: ${link} is not an observation of a chart`];
     const mark = fact.observationMarks?.[section];
@@ -1168,7 +1146,7 @@ function unmarkedObservationErrors(f: Fact): string[] {
   const groups = observationGroups(f);
   return [...groups].flatMap(([id, key]) => f.observationMarks?.[id] || markErrors(f, key, {}).includes(CANNOT_SHOW_MARKS)
     ? []
-    : [`fact ${f.id}: "${id}" has no entry in observationMarks`]);
+    : [`chart ${f.id}: "${id}" has no entry in observationMarks`]);
 }
 
 /**

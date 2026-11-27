@@ -1,0 +1,78 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: voter-id-rules-in-the-us-and-abroad
+  needed:
+    - measure: A complete, current classification of polling-place ID rules for every OECD member, from a neutral source such as the Comparative Voter Identification Law dataset (Barton, Representation, 2022)
+      why: The G7 table here is verified from each country's own law, but G7 is a small group. The only OECD-wide counts found come from advocacy sources and disagree, and the CVIL article could not be fetched, so the US cannot yet be placed in the full distribution of rich democracies.
+    - measure: Which strict-photo-ID states issue a free ID card for voting, with the documents needed to get one
+      why: Whether the ID is free and easy to obtain is the core of the Carter–Baker bargain and of the burden argument; NCSL's tables name Georgia's free card and Wisconsin's free temporary ID but do not list every state.
+    - measure: Personation allegations and convictions in Great Britain before and after 2023 on one consistent annual basis, and the May 2025 turnaway figures
+      why: The Commons Library summarises the allegations in passing, and the Electoral Commission's voter-ID report stops at July 2024, so the before-and-after series in Britain is incomplete.
+    - measure: The share of Canadian non-voters who could not prove identity or address, separated from other electoral-process reasons
+      why: Statistics Canada publishes only the combined category, so the burden of Canada's ID rule cannot be read off the series directly.
+- area: election-fraud-and-voter-exclusion-history
+  needed:
+    - measure: The full Report of the Special January 1982 Grand Jury (N.D. Ill.), with its estimate of fraudulent votes and a breakdown of the 58–63 convictions by method.
+      why: The two Chicago appeals read here show election judges casting ballots in absent voters' names, but they cover two precincts. The report would show whether that pattern, or in-person ghost voting by party workers, dominated across the city, and whether the often-repeated "100,000 fraudulent votes" figure has a source. It could not be found online.
+    - measure: The 259 Kansas City convictions after 1936 broken down by method, and the number of names struck when the city's registration was re-checked.
+      why: The appeals read here (Devoe, Luteran, Walker, Clark) describe written-in ghost ballots and false counts by officials, with one instance of repeat voting. A full breakdown would show how far that holds across the series.
+    - measure: A consistent national series of election-crime prosecutions and convictions by method, from the 1970s to now.
+      why: The Justice Department's annual reports list examples, not totals, and the case lists that exist (Heritage, News21) are compilations without a denominator. Without a series, the record cannot be shown over time.
+    - measure: State-by-state Black and white registration rates for each year from the 1940s to the 1970s (US Commission on Civil Rights, Political Participation, 1968, and later reports).
+      why: The Supreme Court's figures give single years before and after the Voting Rights Act; the annual tables would show how fast registration rose after 1965 and how much of the change came before it.
+    - measure: Primary records of how the votes were altered in Texas in 1948 (Box 13) and in Chicago in 1960 (the 1961 special prosecutor's report).
+      why: Both are widely cited as stolen elections, but no fetched primary or court source says how the fraud was done, so they are marked "method not confirmed".
+    - measure: Any estimate of how much in-person impersonation goes undetected.
+      why: Every count here is of detected cases. Impersonation is hard to detect by design, so the detected counts are a floor; how far below the true rate they sit decides how much a polling-place ID check could prevent.
+- area: non-citizens-on-voter-rolls
+  needed:
+    - measure: "Final outcome of every Texas SAVE flag: how many of the 2,724 were cancelled, how many of those were citizens later reinstated, and how many were confirmed non-citizens"
+      why: Texas ran the largest whole-roll SAVE check, but has published only the 578 who demonstrated citizenship and the 117 referrals. Without the rest, neither the false-flag rate nor the confirmed-non-citizen rate of SAVE is known.
+    - measure: 'A published SAVE accuracy figure: the share of SAVE "potential non-citizen" results later shown to be citizens, by state'
+      why: More than 65 million voters have been run through SAVE and 28,635 flagged, but the government has not released an error rate. That rate decides how many citizens a national SAVE-based roll check would flag.
+    - measure: "What happened to state referrals: charges, convictions and dismissals for the Ohio, Iowa, Louisiana, Georgia and Texas cases"
+      why: Every count here is a finding by an election office, not a court. Ohio's 633 general fraud referrals produced 6 indictments; no state publishes outcomes for its non-citizen referrals as a whole.
+    - measure: An estimate of non-citizen registration and voting that is not limited to what government databases flag
+      why: All the reviews here find people whose non-citizen status is already in some record (licence, jury form, immigration file). People who never appear as non-citizens in any record cannot be found this way, so the counts are floors.
+    - measure: A multi-year series from any state using one method, with registrants checked and confirmed cases each year
+      why: Ohio's referral batches are the only repeated series, and they cover different elections and methods; no state shows whether the rate is rising or falling.
+- area: burdens-of-id-and-citizenship-rules
+  needed:
+    - measure: How many of Kansas's 31,089 suspended or cancelled applicants were citizens who could not obtain proof of citizenship, as against those who never followed up
+      why: The court found "no evidence about how many" lacked documents, and the state's survey estimate of 2.2% was not distinguishable from zero. That split decides whether the law mainly excluded people who could not comply or people who did not finish a step they could have completed.
+    - measure: A national estimate of how proof-of-citizenship requirements at registration change registration and turnout, by group
+      why: The national turnout study covers photo ID at the polls, not proof of citizenship at registration, which is what the SAVE America Act would add nationally. The only measured case is Kansas's blocked-applicant count.
+    - measure: Statewide outcome for Arizona's 218,000 voters without proof of citizenship on file — how many later supplied it, how many were found to be non-citizens
+      why: It would give the clearest US measure of how many long-registered voters can and cannot produce documents when asked, and how many non-citizens such a group contains. Only Maricopa County's eight cases have been reported.
+    - measure: Statewide Texas general-election mail rejections by reason (missing or mismatched ID number against other reasons), and how many rejected voters cured or voted another way, 2022 and 2024
+      why: The 2022 and 2024 general-election rates are not broken down by reason, so how much of Texas's rise above its 2020 rate is due to the ID rule is inferred rather than measured; the follow-up of rejected voters exists only for the March 2022 primary.
+    - measure: The money and travel time it takes a citizen without documents to obtain an accepted ID or a replacement birth certificate
+      why: Only licence fees (from GAO, 2014) and self-reported reasons for having no licence are published. The burden on the 2.6 million with no photo ID turns on this cost.
+    - measure: A repeat of the 2023 survey of ID and citizenship documents with identical questions
+      why: The 2006 and 2023 surveys asked different questions, so there is no trend in how many citizens lack ID.
+- area: voter-roll-maintenance
+  needed:
+    - measure: A current national estimate of inaccurate and ineligible registration records, measured the way Pew measured them for 2011
+      why: The only direct measure of how many registrations are stale is fifteen years old and predates ERIC, so neither "the rolls are bloated" nor "the rolls are clean" can be stated as a current figure.
+    - measure: The share of removed registrants, by removal reason, who were in fact still eligible at their address (later re-registered, reinstated or voted provisionally)
+      why: Removal counts say how many records were taken off, not how many were taken off wrongly. This is what would size the error that the non-response route imposes on eligible voters, beside the stale records it clears.
+    - measure: "A published SAVE match error rate: flags issued, flags confirmed as non-citizens, and flags later shown to be citizens, by state"
+      why: SAVE has been run against more than 65 million registrants with no published accuracy figure. Texas has reported how many of its flags were citizens; most states using it have not, so the national error rate is unknown.
+    - measure: List accuracy in the states that left ERIC, before and after leaving, compared with members
+      why: Whether states lost cross-state mover and death matches when they left, or replaced them, is unmeasured; ERIC's own counts fall with membership and cannot separate the two.
+- area: opinion-and-confidence-in-elections
+  needed:
+    - measure: Share of US adults who support both a photo ID requirement and two weeks of early in-person voting (a published crosstab of the two items)
+      why: Pew asked both items of the same half-sample (Form 2) in August 2025, but publishes only the separate shares. Arithmetic on the two shares alone gives a floor of at least 63 in every 100 respondents (83 + 80 − 100), not the actual overlap, which is what the ID-plus-access bargain needs.
+    - measure: An independent replication, on a second dataset, of the effect of adopting strict photo ID on confidence, controlling for party and winning
+      why: One 2025 working paper finds a 14-point rise in high confidence; two earlier national studies find no effect. The paper itself notes that few states changed their law in its window, so the disagreement turns on a small number of state changes.
+    - measure: Winner–loser confidence gaps for each democracy measured the same way (for example from the Comparative Study of Electoral Systems), not only a global median
+      why: Without the full distribution, the US position relative to comparable democracies (rather than to the median of more than 100 countries of every political system) cannot be shown.
+    - measure: Confidence by party after the 3 November 2026 midterm
+      why: Every series here is pre-election for 2026. A post-election reading would show whether the 2025–26 break from the winner–loser pattern survives a result.
+- area: federal-and-state-power-over-voting-rules
+  needed:
+    - measure: A comparison across states of measured outcomes (turnout, rejected ballots, detected fraud, voter confidence) before and after each state adopted photo-ID or documentary-proof-of-citizenship rules
+      why: The record shows that state rules vary widely and keep changing, but no source read links a state's choice of rule to its results, so the claim that letting states differ shows which rules work rests on the value of local choice rather than on evidence.
+    - measure: An appellate or Supreme Court ruling on the merits of presidential power over federal election rules
+      why: The only merits rulings are from two district courts on the 2025 order; the Supreme Court's 2026 rulings were on standing and stays. The First Circuit appeals and any certiorari petition will settle whether the district courts' view holds.

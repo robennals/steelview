@@ -43,7 +43,7 @@ const passageFields = {
  * against the chart the target resolves to.
  */
 export const cardVisualSchema = z.object({
-  cite: z.string().regex(/^#fact-[a-z0-9-]+\/[a-z0-9-]+$/),
+  cite: z.string().regex(/^#chart-[a-z0-9-]+\/[a-z0-9-]+$/),
   kind: z.string().min(1),
   title: z.string().min(1),
 });

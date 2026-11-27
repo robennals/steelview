@@ -14,7 +14,7 @@ export type WalkthroughStep = {
   markdown: string;
   /** The chart behind the section's first cited observation that sits beside a chart. */
   chart?: PreviewSlide;
-  /** The citation that chart was chosen for: `#fact-<id>/<section>`. */
+  /** The citation that chart was chosen for: `#chart-<id>/<section>`. */
   cited?: { id: string; section: string };
   /**
    * The graph or quotes a slideshow card is made with (`cardVisual`), with the
@@ -150,7 +150,7 @@ function citedChart(slug: string, fact: Fact, groups: Map<string, string>, secti
   return key ? chartFor(slug, fact, key, section) : undefined;
 }
 
-/** The chart a citation target (`#fact-<id>/<section>`) is about, with the target. */
+/** The chart a citation target (`#chart-<id>/<section>`) is about, with the target. */
 function chartsCitedIn(topic: Topic, groups: Map<string, Map<string, string>>, markdown: string) {
   return citedFactTargets(markdown).flatMap(({ id, section: observation }) => {
     const fact = topic.facts.find(f => f.id === id);
@@ -442,6 +442,19 @@ function chartAnchors(fact: Fact, slides: PreviewSlide[]): string[][] {
   });
 }
 
+/**
+ * The addresses a chart had while it was part of a report (`formerly`,
+ * `<report>/<chart>`), for each of its own: so a link made before reports were
+ * split into charts still opens it.
+ */
+function formerAddresses(fact: Fact, addresses: string[]): string[] {
+  if (!fact.formerly) return [];
+  const [report, chart] = fact.formerly.split('/');
+  const own = `${fact.id}--`;
+  const renamed = new RegExp(`^(chart|viz|observations|subtleties|more)-${fact.id}(?=$|-)`);
+  return addresses.filter(a => a.startsWith(own)).map(a => `${report}--${a.slice(own.length).replace(renamed, `$1-${chart}`)}`);
+}
+
 /** The addresses that name one reading of a series: its own, its groups' and any old anchor moved to it. */
 function readingAnchors(fact: Fact, reading: string): string[] {
   const moved = Object.entries(fact.movedAnchors ?? {}).flatMap(([anchor, key]) => (key === reading ? [anchor] : []));
@@ -490,7 +503,7 @@ export async function chartSteps(topic: Topic, fact: Fact, slides: PreviewSlide[
       description,
       views,
       more: await renderMarkdown(keys.map(key => more.get(key) ?? '').filter(Boolean).join('\n\n'), topic.slug, options),
-      anchors: anchors[i],
+      anchors: [...anchors[i], ...formerAddresses(fact, [...anchors[i], ...viewObservations.map(o => `${fact.id}--${o.id}`)])],
       observations: await Promise.all(viewObservations.map(async o => {
         const heading = (await renderMarkdown(o.heading, topic.slug, options)).replace(/^<p>|<\/p>\s*$/g, '');
         return {

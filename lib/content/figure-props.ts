@@ -42,7 +42,7 @@ export function figureContext(fact: Fact, asOf?: string, { panel = false } = {})
   };
 }
 
-/** The DOM id of a component figure: the same scheme as comparisons, so `#fact-<fact>/chart-<id>` resolves. */
+/** The DOM id of a component figure: the same scheme as comparisons, so `#chart-<chart>/chart-<id>` resolves. */
 export function figureDomId(fact: Pick<Fact, 'id'>, figureId: string): string {
   return `${fact.id}--chart-${figureId}`;
 }

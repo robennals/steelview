@@ -16,7 +16,7 @@ const source = {
   date: '2024',
 };
 
-const fact: Fact = { id: 'cases', claim: 'Claim.', status: 'well-supported', sources: [source], body: 'Body.' };
+const fact: Fact = { id: 'cases', sources: [source], body: 'Body.' };
 
 const chart: Comparison = {
   id: 'methods',

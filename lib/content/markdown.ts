@@ -28,14 +28,15 @@ function remarkEscapeHtml() {
 }
 
 /**
- * The href prefix that makes an ordinary markdown link a fact citation:
- * `[net migration reached 944,000](#fact-net-migration-2024/peak)`.
+ * The href prefix that makes an ordinary markdown link a citation of a chart:
+ * `[net migration reached 944,000](#chart-net-migration/peak)`, where `peak`
+ * is one of the chart's observations.
  *
- * Citations are deliberately plain markdown pointed at the anchor the fact
+ * Citations are deliberately plain markdown pointed at the anchor the chart
  * already has. No custom syntax means no second parser to keep in step with
  * remark, and authors write links they already know how to write.
  */
-const FACT_HREF_PREFIX = `#${anchorFor('fact', '')}`;
+const FACT_HREF_PREFIX = `#${anchorFor('chart', '')}`;
 const NEEDED_HREF = '#needed';
 
 /** The id cited by `href`, or undefined if it is not a fact citation. */
@@ -157,7 +158,7 @@ export async function renderMarkdown(md: string, slug: string, options: RenderOp
  *
  * Parsed with the same remark pipeline that renders the body rather than with
  * a regex, so what validation sees and what the reader sees can never drift:
- * a `#fact-…` inside a code span or an autolink-looking string is not a link
+ * a `#chart-…` inside a code span or an autolink-looking string is not a link
  * to remark and so is not a citation here either.
  */
 export function citedFactIds(md: string): string[] {

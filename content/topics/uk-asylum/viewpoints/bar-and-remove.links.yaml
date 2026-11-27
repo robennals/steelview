@@ -10,24 +10,24 @@ summary:
 cards:
   - heading: By 2025, Britain was seeing more asylum claims than ever before
     visual:
-      cite: "#fact-asylum-claims-and-decisions/claims-over-time"
+      cite: "#chart-people-claiming-asylum-in-the-uk/claims-over-time"
       kind: series
       title: People claiming asylum in the UK
     citations:
       - phrase: Asylum claims passed their 2002 peak
-        href: "#fact-asylum-claims-and-decisions/claims-over-time"
+        href: "#chart-people-claiming-asylum-in-the-uk/claims-over-time"
       - phrase: reached record levels in 2024 and 2025
-        href: "#fact-asylum-claims-and-decisions/record-year-to-september-2025"
+        href: "#chart-latest-claims/record-year-to-september-2025"
       - phrase: small boats carried a few hundred people across the Channel. They went on to carry tens of thousands a year
-        href: "#fact-channel-crossings-and-irregular-arrivals/crossings-since-2018"
+        href: "#chart-small-boat-crossings-of-the-channel/crossings-since-2018"
       - phrase: costs about £4 billion a year
-        href: "#fact-asylum-backlog-accommodation-and-cost/support-costs-about-4bn-a-year"
+        href: "#chart-support-spending/support-costs-about-4bn-a-year"
       - phrase: Crossings fell sharply in 2026
-        href: "#fact-channel-crossings-and-irregular-arrivals/arrivals-fell-sharply-in-2026"
+        href: "#chart-small-boat-crossings-of-the-channel/arrivals-fell-sharply-in-2026"
       - phrase: crossings into Europe fell too
-        href: "#fact-channel-crossings-and-irregular-arrivals/crossings-into-the-eu-have-also-fallen"
+        href: "#chart-europe/crossings-into-the-eu-have-also-fallen"
       - phrase: no one has shown what caused the fall
-        href: "#fact-channel-crossings-and-irregular-arrivals/fall-cause-not-isolated"
+        href: "#chart-latest-year-and-cause/fall-cause-not-isolated"
     verification:
       status: verified
       textHash: 621747bfdc5f
@@ -36,20 +36,20 @@ cards:
         - 2025 is a record for the year to September 2025 (109,662). The 2025 calendar total, 101,911, is just under 2002's 103,081.
   - heading: Some of the groups who come commit far more crime
     visual:
-      cite: "#fact-offending-by-nationality/afghan-sex-offence-rate"
+      cite: "#chart-conviction-rates-asylum-nationalities/afghan-sex-offence-rate"
       kind: estimateRange
       title: Conviction rates for nationalities that claim asylum
     citations:
       - phrase: After adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the British rate
-        href: "#fact-offending-by-nationality/afghan-sex-offence-rate"
+        href: "#chart-conviction-rates-asylum-nationalities/afghan-sex-offence-rate"
       - phrase: Iraqi, Afghan and Iranian citizens were convicted at four to six and a half times the British rate
-        href: "#fact-offending-by-nationality/asylum-nationalities-all-offences"
+        href: "#chart-conviction-rates-asylum-nationalities/asylum-nationalities-all-offences"
       - phrase: can bring that with them
-        href: "#fact-offending-by-nationality/war-exposure-raises-violent-crime"
+        href: "#chart-conflict-exposure/war-exposure-raises-violent-crime"
       - phrase: no statistics record whether those offenders had claimed asylum
-        href: "#fact-offending-by-nationality/status-not-recorded"
+        href: "#chart-what-is-recorded/status-not-recorded"
       - phrase: the Ministry of Justice is appealing an order to publish more detailed figures
-        href: "#fact-offending-by-nationality/release-under-appeal"
+        href: "#chart-what-is-recorded/release-under-appeal"
     verification:
       status: verified
       textHash: 77add65099f3
@@ -59,20 +59,20 @@ cards:
         - The Swiss study behind "can bring that with them" covers childhood exposure to war or mass killing. It finds the effect falls mostly on co-nationals, and that work access removes two-thirds of it. No report covers "where the law is weak".
   - heading: Everyone on a small boat has already reached a safe country
     visual:
-      cite: "#fact-channel-crossings-and-irregular-arrivals/boats-leave-from-france-and-belgium"
+      cite: "#chart-where-the-boats-leave-from/boats-leave-from-france-and-belgium"
       kind: map
       title: Where the small boats leave from
     citations:
       - phrase: The boats set off from France and Belgium
-        href: "#fact-channel-crossings-and-irregular-arrivals/boats-leave-from-france-and-belgium"
+        href: "#chart-where-the-boats-leave-from/boats-leave-from-france-and-belgium"
       - phrase: British law already expects a refugee who stopped in another country to seek protection there
-        href: "#fact-asylum-law-and-the-echr/uk-law-ties-article-31-to-the-first-safe-country"
+        href: "#chart-article-31/uk-law-ties-article-31-to-the-first-safe-country"
       - phrase: do not send a refugee back to danger
-        href: "#fact-asylum-law-and-the-echr/article-33-forbids-return"
+        href: "#chart-refugee-convention/article-33-forbids-return"
       - phrase: do not punish one for entering illegally
-        href: "#fact-asylum-law-and-the-echr/article-31-is-about-penalties"
+        href: "#chart-refugee-convention/article-31-is-about-penalties"
       - phrase: few refugees could reach Britain without passing through another country
-        href: "#fact-asylum-law-and-the-echr/few-reach-the-uk-without-passing-through-another-state"
+        href: "#chart-article-31/few-reach-the-uk-without-passing-through-another-state"
     verification:
       status: verified
       textHash: cbe02eed78b4
@@ -81,16 +81,16 @@ cards:
         - The 2022 rule governs the defence against penalties for illegal entry, and asks whether the refugee could reasonably have claimed elsewhere.
   - heading: Claiming asylum means staying, even for people who are refused
     visual:
-      cite: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
+      cite: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       kind: series
       title: Asylum claims and later returns
     citations:
       - phrase: over a quarter of each year's asylum claims ended with the person recorded as returned
-        href: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
+        href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       - phrase: An asylum appeal takes over a year on average
-        href: "#fact-asylum-backlog-accommodation-and-cost/asylum-appeal-takes-72-weeks"
+        href: "#chart-appeal-clearance-time/asylum-appeal-takes-72-weeks"
       - phrase: most challenges failed in 2017
-        href: "#fact-removals-and-what-stops-them/most-issues-refused"
+        href: "#chart-issue-outcomes/most-issues-refused"
     verification:
       status: verified
       textHash: fcc30d693ca9
@@ -100,22 +100,22 @@ cards:
         - The 2017 figure covers issues raised in detention. Not every challenge suspends a removal.
   - heading: Human-rights law stops removals, and it cannot be fixed from inside
     visual:
-      cite: "#fact-removals-and-what-stops-them/home-office-says-rights-claims-stop-removals"
+      cite: "#chart-said-about-the-echr/home-office-says-rights-claims-stop-removals"
       kind: quotes
       title: What do the Home Office and others say human-rights law does to removals?
     citations:
       - phrase: 86% of people who made a human-rights claim while held for removal in 2022 were released
-        href: "#fact-removals-and-what-stops-them/home-office-says-rights-claims-stop-removals"
+        href: "#chart-said-about-the-echr/home-office-says-rights-claims-stop-removals"
       - phrase: foreign offenders who won on human-rights grounds alone equal to about 3% of those deported
-        href: "#fact-removals-and-what-stops-them/human-rights-wins-about-3-percent"
+        href: "#chart-echr-share/human-rights-wins-about-3-percent"
       - phrase: they leave out claims of danger made inside asylum cases
-        href: "#fact-removals-and-what-stops-them/counts-miss-article-3-in-asylum-claims"
+        href: "#chart-echr-share/counts-miss-article-3-in-asylum-claims"
       - phrase: no published figure counts the removals the ECHR stops
-        href: "#fact-removals-and-what-stops-them/echr-share-not-measured"
+        href: "#chart-echr-share/echr-share-not-measured"
       - phrase: judged that such limits would likely fail in court
-        href: "#fact-asylum-law-and-the-echr/wolfson-limits-inside-the-echr-likely-fail"
+        href: "#chart-wolfson-review/wolfson-limits-inside-the-echr-likely-fail"
       - phrase: Britain can lawfully leave and still keep the Refugee Convention
-        href: "#fact-asylum-law-and-the-echr/wolfson-withdrawal-possible-refugee-convention-unnecessary"
+        href: "#chart-wolfson-review/wolfson-withdrawal-possible-refugee-convention-unnecessary"
     verification:
       status: verified
       textHash: 478e39a7cee3
@@ -124,30 +124,30 @@ cards:
         - The 86% is of people who raised "rights-based applications" in January to September 2022. The Home Office says it cannot tell that they were released because of the claim.
   - heading: Where the crossing stopped working, people stopped crossing
     visual:
-      cite: "#fact-deterrence-and-protection-policies/australia-arrivals-fell-after-turnbacks"
+      cite: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       kind: series
       title: "Australia: asylum-seeker boat arrivals"
     citations:
       - phrase: From late 2013, Australia turned asylum boats back at sea, and arrivals fell to almost none
-        href: "#fact-deterrence-and-protection-policies/australia-arrivals-fell-after-turnbacks"
+        href: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       - phrase: Months earlier it had banned boat arrivals from settling, and the boats had kept coming
-        href: "#fact-deterrence-and-protection-policies/settlement-ban-first-16-days"
+        href: "#chart-what-stopped-australia/settlement-ban-first-16-days"
       - phrase: ties the fall to turning boats back
-        href: "#fact-deterrence-and-protection-policies/kaldor-credits-turnbacks"
+        href: "#chart-what-stopped-australia/kaldor-credits-turnbacks"
       - phrase: Britain withdrew its own turnback policy as rarely safe in the Channel
-        href: "#fact-deterrence-and-protection-policies/uk-turnbacks-withdrawn"
+        href: "#chart-turnback-definitions/uk-turnbacks-withdrawn"
       - phrase: signed a returns deal with Albania
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-arrivals-collapsed-before-the-deal"
+        href: "#chart-albania-what-changed/albanian-arrivals-collapsed-before-the-deal"
       - phrase: began refusing nearly all Albanian claims
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-nearly-all-refused"
+        href: "#chart-albania-what-changed/albanian-claims-nearly-all-refused"
       - phrase: sending people home
-        href: "#fact-channel-crossings-and-irregular-arrivals/returns-to-albania-rose"
+        href: "#chart-albania-what-changed/returns-to-albania-rose"
       - phrase: Albanian claims stayed low, and by 2026 were the lowest since 2012
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-fell-by-every-route"
+        href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
       - phrase: the first fall in crossings came before the deal
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-arrivals-collapsed-before-the-deal"
+        href: "#chart-albania-what-changed/albanian-arrivals-collapsed-before-the-deal"
       - phrase: the deal is plausibly a major reason the numbers stayed low
-        href: "#fact-channel-crossings-and-irregular-arrivals/deal-could-be-a-major-driver"
+        href: "#chart-albania-what-changed/deal-could-be-a-major-driver"
     verification:
       status: verified
       textHash: 43d416e16700
@@ -157,15 +157,15 @@ cards:
   - heading: So Britain should bar these claims, remove those who come, and leave the ECHR
     citations:
       - phrase: Rwanda took no asylum seekers
-        href: "#fact-deterrence-and-protection-policies/no-asylum-seekers-sent"
+        href: "#chart-rwanda-results/no-asylum-seekers-sent"
       - phrase: 150,000 removals a year is about 15 times today's enforced returns
-        href: "#fact-removals-and-what-stops-them/150000-about-15-times-enforced-returns"
+        href: "#chart-removal-scale/150000-about-15-times-enforced-returns"
       - phrase: most returns are already voluntary
-        href: "#fact-removals-and-what-stops-them/most-returns-are-voluntary"
+        href: "#chart-returns-from-the-uk-by-type/most-returns-are-voluntary"
       - phrase: those cost far less
-        href: "#fact-removals-and-what-stops-them/voluntary-returns-far-cheaper"
+        href: "#chart-return-costs/voluntary-returns-far-cheaper"
       - phrase: the Supreme Court relied on those too when it stopped the Rwanda plan
-        href: "#fact-asylum-law-and-the-echr/refugee-convention-ban-on-return-remains"
+        href: "#chart-refugee-convention/refugee-convention-ban-on-return-remains"
     verification:
       status: verified
       textHash: 2710c6578667

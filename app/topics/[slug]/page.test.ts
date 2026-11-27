@@ -17,7 +17,7 @@ test('a section with no items renders no heading for that section', () => {
     lastUpdated: '2026-08-18',
     firstPublished: '2026-08-18',
     intro: 'Intro.',
-    facts: [{ id: 'a', claim: 'A', status: 'well-supported', sources: [], body: '' }],
+    facts: [{ id: 'a', sources: [], body: '' }],
     viewpoints: [
       {
         id: 'one',
@@ -54,7 +54,7 @@ test('a section with items renders its heading', () => {
     lastUpdated: '2026-08-18',
     firstPublished: '2026-08-18',
     intro: 'Intro.',
-    facts: [{ id: 'a', claim: 'A', status: 'well-supported', sources: [], body: '' }],
+    facts: [{ id: 'a', sources: [], body: '' }],
     viewpoints: [
       {
         id: 'one',
@@ -103,7 +103,7 @@ test('the page has no tabs: the cruxes follow the viewpoints', () => {
   };
   const topic: Topic = {
     slug: 'crux', title: 'Crux', subtitle: 'Sub', lastUpdated: '2026-08-18', firstPublished: '2026-08-18', intro: '',
-    facts: [{ id: 'a', claim: 'A claim', status: 'well-supported', sources: [], body: '' }],
+    facts: [{ id: 'a', sources: [], body: '' }],
     viewpoints: [viewpoint, { ...viewpoint, id: 'two', name: 'Two view' }],
     cruxes: [{ id: 'timing', title: 'When?', tension: 'Soon or late.', kind: 'prediction', divides: ['one', 'two'], positions: [{ viewpoint: 'one', holds: 'Soon.' }, { viewpoint: 'two', holds: 'Later.' }], body: '' }],
   };
@@ -155,7 +155,7 @@ test('a viewpoint\'s row is titled with its name, its summary under it', () => {
   };
   const topic: Topic = {
     slug: 'ordered', title: 'Ordered', subtitle: 'Sub', lastUpdated: '2026-08-18', firstPublished: '2026-08-18', intro: '',
-    facts: [{ id: 'a', claim: 'A', status: 'well-supported', sources: [], body: '' }],
+    facts: [{ id: 'a', sources: [], body: '' }],
     viewpoints: [viewpoint, { ...viewpoint, id: 'two', name: 'Two' }],
     cruxes: [],
   };
@@ -176,7 +176,7 @@ test('a data collection has no row on the topic page', () => {
   };
   const topic: Topic = {
     slug: 'bare', title: 'Bare', subtitle: 'Sub', lastUpdated: '2026-08-18', firstPublished: '2026-08-18', intro: '',
-    facts: [{ id: 'a', claim: 'Claim a', status: 'well-supported', sources: [], body: '' }],
+    facts: [{ id: 'a', sources: [], body: '' }],
     viewpoints: [viewpoint, { ...viewpoint, id: 'two', name: 'Two' }],
     cruxes: [],
   };

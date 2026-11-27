@@ -10,72 +10,72 @@ summary:
 cards:
   - heading: Too many people claim asylum, and too few who are refused leave
     visual:
-      cite: "#fact-asylum-claims-and-decisions/claims-over-time"
+      cite: "#chart-people-claiming-asylum-in-the-uk/claims-over-time"
       kind: series
       title: People claiming asylum in the UK
     citations:
       - phrase: Asylum claims passed their 2002 peak
-        href: "#fact-asylum-claims-and-decisions/claims-over-time"
+        href: "#chart-people-claiming-asylum-in-the-uk/claims-over-time"
       - phrase: reached record levels in 2024 and 2025
-        href: "#fact-asylum-claims-and-decisions/record-year-to-september-2025"
+        href: "#chart-latest-claims/record-year-to-september-2025"
       - phrase: costs about £4 billion a year
-        href: "#fact-asylum-backlog-accommodation-and-cost/support-costs-about-4bn-a-year"
+        href: "#chart-support-spending/support-costs-about-4bn-a-year"
       - phrase: since 2015, under a third of each year's refused or withdrawn claims have ended in a recorded return
-        href: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
+        href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       - phrase: claims have begun to fall
-        href: "#fact-asylum-claims-and-decisions/latest-year-fell"
+        href: "#chart-latest-claims/latest-year-fell"
       - phrase: no one has shown what caused this year's fall in crossings
-        href: "#fact-channel-crossings-and-irregular-arrivals/fall-cause-not-isolated"
+        href: "#chart-latest-year-and-cause/fall-cause-not-isolated"
     verification:
       status: verified
       textHash: 25b27375d9b6
       checkedAt: 2026-11-22
   - heading: Albanian claims stayed low once Britain began refusing and returning Albanians
     visual:
-      cite: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-fell-by-every-route"
+      cite: "#chart-albania-claims/albanian-claims-fell-by-every-route"
       kind: series
       title: Albanian asylum claims
     citations:
       - phrase: signed a returns deal with Albania
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-arrivals-collapsed-before-the-deal"
+        href: "#chart-albania-what-changed/albanian-arrivals-collapsed-before-the-deal"
       - phrase: began refusing nearly all Albanian claims
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-nearly-all-refused"
+        href: "#chart-albania-what-changed/albanian-claims-nearly-all-refused"
       - phrase: sending people home
-        href: "#fact-channel-crossings-and-irregular-arrivals/returns-to-albania-rose"
+        href: "#chart-albania-what-changed/returns-to-albania-rose"
       - phrase: Albanian claims stayed low, and by 2026 were the lowest since 2012
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-fell-by-every-route"
+        href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
       - phrase: the count covers only people who claim asylum
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-are-not-every-entry"
+        href: "#chart-albania-claims/albanian-claims-are-not-every-entry"
       - phrase: the first fall came before the deal
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-arrivals-collapsed-before-the-deal"
+        href: "#chart-albania-what-changed/albanian-arrivals-collapsed-before-the-deal"
       - phrase: the deal and the refusals are plausibly a major reason the numbers stayed low
-        href: "#fact-channel-crossings-and-irregular-arrivals/deal-could-be-a-major-driver"
+        href: "#chart-albania-what-changed/deal-could-be-a-major-driver"
     verification:
       status: verified
       textHash: 130c8f636fd5
       checkedAt: 2026-11-22
   - heading: Inside the ECHR, Britain has cut its decision queue and is refusing far more claims
     visual:
-      cite: "#fact-asylum-backlog-accommodation-and-cost/backlog-and-hotels-below-peaks"
+      cite: "#chart-waiting-for-an-asylum-decision-or-appeal/backlog-and-hotels-below-peaks"
       kind: series
       title: Waiting for an asylum decision or appeal
     citations:
       - phrase: The queue for a first decision is down by more than three-quarters from its peak
-        href: "#fact-asylum-backlog-accommodation-and-cost/backlog-and-hotels-below-peaks"
+        href: "#chart-waiting-for-an-asylum-decision-or-appeal/backlog-and-hotels-below-peaks"
       - phrase: hotel use is down by over two-thirds
-        href: "#fact-asylum-backlog-accommodation-and-cost/hotel-use-far-below-peak"
+        href: "#chart-hotel-breakdown/hotel-use-far-below-peak"
       - phrase: it has more decision-makers, and each decides more claims
-        href: "#fact-asylum-backlog-accommodation-and-cost/why-the-queue-rose-and-fell"
+        href: "#chart-waiting-for-an-asylum-decision-or-appeal/why-the-queue-rose-and-fell"
       - phrase: the share granted fell from 76% in 2022 to 42% in 2025
-        href: "#fact-asylum-claims-and-decisions/grant-rate-over-time"
+        href: "#chart-grant-rate-series/grant-rate-over-time"
       - phrase: The delay has now moved to appeals
-        href: "#fact-asylum-backlog-accommodation-and-cost/queue-moved-to-appeals"
+        href: "#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals"
       - phrase: replaces the appeals tribunal
-        href: "#fact-asylum-law-and-the-echr/bill-replaces-the-tribunal"
+        href: "#chart-immigration-and-asylum-bill/bill-replaces-the-tribunal"
       - phrase: rewrites how judges weigh family life
-        href: "#fact-asylum-law-and-the-echr/bill-rewrites-article-8-appeals"
+        href: "#chart-immigration-and-asylum-bill/bill-rewrites-article-8-appeals"
       - phrase: the Bill's own assessment says many of those refused may still not leave
-        href: "#fact-asylum-law-and-the-echr/many-refused-may-not-leave"
+        href: "#chart-immigration-and-asylum-bill/many-refused-may-not-leave"
     verification:
       status: verified
       textHash: 74b5a45c5374
@@ -84,20 +84,20 @@ cards:
         - "Most of the fall in grants came within nationalities: a higher standard of proof set by British law in 2022, and changed conditions such as Syria's. The Bill's 55% \"may not leave\" is of Article 8 refusals."
   - heading: Most of what stops removals is British law, not the ECHR
     visual:
-      cite: "#fact-removals-and-what-stops-them/late-claims-not-human-rights-claims"
+      cite: "#chart-detention-issues/late-claims-not-human-rights-claims"
       kind: comparison
       title: Issues raised in immigration detention
     citations:
       - phrase: the most common were fresh asylum claims, medical reports, slavery referrals and court challenges
-        href: "#fact-removals-and-what-stops-them/late-claims-not-human-rights-claims"
+        href: "#chart-detention-issues/late-claims-not-human-rights-claims"
       - phrase: Human-rights applications were raised in only 5% of detentions
-        href: "#fact-removals-and-what-stops-them/human-rights-applications-small-share"
+        href: "#chart-detention-issues/human-rights-applications-small-share"
       - phrase: equalled about 3% of those deported
-        href: "#fact-removals-and-what-stops-them/human-rights-wins-about-3-percent"
+        href: "#chart-echr-share/human-rights-wins-about-3-percent"
       - phrase: the Strasbourg court granted one of 346 requests for emergency orders against the UK in 2023 to 2025
-        href: "#fact-removals-and-what-stops-them/strasbourg-rarely-stops-uk-removals"
+        href: "#chart-echr-share/strasbourg-rarely-stops-uk-removals"
       - phrase: no published figure counts the removals the ECHR stops
-        href: "#fact-removals-and-what-stops-them/echr-share-not-measured"
+        href: "#chart-echr-share/echr-share-not-measured"
     verification:
       status: verified
       textHash: 569743a0805b
@@ -107,13 +107,13 @@ cards:
   - heading: Leaving the ECHR would risk a lot to gain little
     citations:
       - phrase: The Refugee Convention's ban on sending refugees back to danger would still apply
-        href: "#fact-asylum-law-and-the-echr/refugee-convention-ban-on-return-remains"
+        href: "#chart-refugee-convention/refugee-convention-ban-on-return-remains"
       - phrase: it relied on Acts of Parliament that give effect to that Convention
-        href: "#fact-asylum-law-and-the-echr/refugee-convention-ban-on-return-remains"
+        href: "#chart-refugee-convention/refugee-convention-ban-on-return-remains"
       - phrase: The EU could end police and criminal-records cooperation with Britain
-        href: "#fact-asylum-law-and-the-echr/eu-may-end-law-enforcement-cooperation-on-denunciation"
+        href: "#chart-tca-part-three/eu-may-end-law-enforcement-cooperation-on-denunciation"
       - phrase: whether leaving would break the Good Friday Agreement is disputed
-        href: "#fact-asylum-law-and-the-echr/good-friday-agreement-is-disputed"
+        href: "#chart-leaving-the-echr/good-friday-agreement-is-disputed"
     verification:
       status: verified
       textHash: 77f535a8e35b
@@ -121,11 +121,11 @@ cards:
   - heading: So Britain should refuse weak claims fast, rewrite appeals, and keep the Convention
     citations:
       - phrase: Sudanese and Eritrean claimants, most of whom are granted protection
-        href: "#fact-asylum-claims-and-decisions/sudanese-and-eritreans-mostly-granted"
+        href: "#chart-grant-rate-by-nationality/sudanese-and-eritreans-mostly-granted"
       - phrase: protection should last 30 months and be renewed only if going home is still unsafe
-        href: "#fact-deterrence-and-protection-policies/thirty-month-protection"
+        href: "#chart-uk-2026/thirty-month-protection"
       - phrase: after Syria's government fell, Syrians' grant rate dropped from 98% to 10% in a year
-        href: "#fact-asylum-claims-and-decisions/syrian-grant-rate-fell"
+        href: "#chart-syrian-grant-rate-years/syrian-grant-rate-fell"
     verification:
       status: verified
       textHash: c2dfe2ef035e

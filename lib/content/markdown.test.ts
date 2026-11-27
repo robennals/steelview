@@ -37,9 +37,9 @@ test('angle brackets in prose survive to the page', async () => {
   assert.match(html, /Home Office/);
 });
 
-test('a fact citation renders as its plain text, with no link or pop-up behind it', async () => {
+test('a chart citation renders as its plain text, with no link or pop-up behind it', async () => {
   const html = await renderMarkdown(
-    'Net migration [reached *944,000*](#fact-net-migration-2024/peak) that year.',
+    'Net migration [reached *944,000*](#chart-net-migration-2024/peak) that year.',
     SLUG
   );
   assert.equal(html, '<p>Net migration reached <em>944,000</em> that year.</p>');
@@ -67,14 +67,14 @@ test('a citation can take a footnote marker, once per finding in a paragraph, af
     if (!keys.has(key)) keys.set(key, keys.size + 1);
     return { key, label: String(keys.get(key)) };
   };
-  const html = await renderMarkdown('[One](#fact-a/x), [two](#fact-a/x) and [three](#fact-b/y), but [four](#fact-none/z).\n\nAgain [five](#fact-a/x).', SLUG, { citationMarker });
+  const html = await renderMarkdown('[One](#chart-a/x), [two](#chart-a/x) and [three](#chart-b/y), but [four](#chart-none/z).\n\nAgain [five](#chart-a/x).', SLUG, { citationMarker });
   const marker = (key: string, n: number) => `<a href="#${key}" class="sv-source-marker" data-sources="${key}" aria-label="Source ${n}">${n}</a>`;
   assert.equal(html, `<p>One, two${marker('a--x', 1)} and three${marker('b--y', 2)}, but four.</p>\n<p>Again five${marker('a--x', 1)}.</p>`);
 });
 
 test('an in-page anchor and an ordinary link stay links beside a citation\'s text', async () => {
   const html = await renderMarkdown(
-    'Arrivals [rose *sharply*](#fact-alpha/peak), as [one](#crux-p) and [two](https://example.com) say.',
+    'Arrivals [rose *sharply*](#chart-alpha/peak), as [one](#crux-p) and [two](https://example.com) say.',
     SLUG,
   );
   assert.equal(html, '<p>Arrivals rose <em>sharply</em>, as <a href="#crux-p">one</a> and <a href="https://example.com">two</a> say.</p>');
@@ -86,25 +86,25 @@ test('without footnotes, source footnotes are left out and the prose kept', asyn
 });
 
 test('neededClaims lists marked claims as plain text, in order', () => {
-  const md = 'First [a *bold* claim](#needed), then [a fact](#fact-alpha) and [another](#needed).';
+  const md = 'First [a *bold* claim](#needed), then [a fact](#chart-alpha) and [another](#needed).';
   assert.deepEqual(neededClaims(md), ['a bold claim', 'another']);
 });
 
-test('"#fact-" with no id is not a citation', async () => {
-  const html = await renderMarkdown('[nothing](#fact-)', SLUG);
+test('"#chart-" with no id is not a citation', async () => {
+  const html = await renderMarkdown('[nothing](#chart-)', SLUG);
   assert.doesNotMatch(html, /sv-cite/);
 });
 
-test('citedFactIds lists the facts a body cites, in order, with repeats', () => {
+test('citedFactIds lists the charts a body cites, in order, with repeats', () => {
   const ids = citedFactIds(
-    'One [a](#fact-alpha), two [b](#fact-beta), again [c](#fact-alpha), plus [d](#crux-p) and [e](https://example.org).'
+    'One [a](#chart-alpha), two [b](#chart-beta), again [c](#chart-alpha), plus [d](#crux-p) and [e](https://example.org).'
   );
   assert.deepEqual(ids, ['alpha', 'beta', 'alpha']);
 });
 
-test('citedFactIds ignores a fact anchor that is not a link', () => {
-  assert.deepEqual(citedFactIds('Write `#fact-alpha` to cite it.'), []);
-  assert.deepEqual(citedFactIds('The text #fact-alpha on its own.'), []);
+test('citedFactIds ignores a chart anchor that is not a link', () => {
+  assert.deepEqual(citedFactIds('Write `#chart-alpha` to cite it.'), []);
+  assert.deepEqual(citedFactIds('The text #chart-alpha on its own.'), []);
   assert.deepEqual(citedFactIds(''), []);
 });
 

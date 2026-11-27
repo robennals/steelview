@@ -4,16 +4,16 @@ import matter from 'gray-matter';
 import { parse as parseYaml } from 'yaml';
 import type { z } from 'zod';
 import {
-  factFrontmatterSchema,
+  chartFileSchema,
+  factSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
   topicFrontmatterSchema,
 } from './schema';
-import { rankFacts, sortViewpoints } from './rank-facts';
 import { evidenceErrors, validateTopic } from './validate';
 import { cardParagraphErrors, cardVisualErrors, repeatedCardVisualErrors } from './walkthrough';
 import { joinViewpoint, viewpointLinksSchema, type ViewpointLinks } from './viewpoint-links';
-import type { Topic, Item, Viewpoint } from './types';
+import type { Topic, Item, Fact, Viewpoint } from './types';
 
 const CONTENT_ROOT = path.join(process.cwd(), 'content', 'topics');
 
@@ -47,7 +47,9 @@ function formatIssues(error: z.ZodError): string {
 // open: frontmatter schemas use `.default([])`, so input and output differ.
 async function readItems<T extends Record<string, unknown>>(
   dir: string,
-  schema: z.ZodType<T, unknown>
+  schema: z.ZodType<T, unknown>,
+  /** Reshapes the frontmatter before `schema` checks it; given the file's id. */
+  prepare: (data: Record<string, unknown>, id: string, file: string) => unknown = data => data
 ): Promise<Array<Item<T>>> {
   let names: string[];
   try {
@@ -62,17 +64,58 @@ async function readItems<T extends Record<string, unknown>>(
     files.map(async (file) => {
       const full = path.join(dir, file);
       const { data, content } = matter(await readFile(full, 'utf8'));
-      const parsed = schema.safeParse(data);
+      const id = path.basename(file, '.md');
+      const parsed = schema.safeParse(prepare(data, id, full));
       if (!parsed.success) {
         throw new ContentError(`${full}: ${formatIssues(parsed.error)}`);
       }
       return {
         ...parsed.data,
-        id: path.basename(file, '.md'),
+        id,
         body: content.trim(),
       };
     })
   );
+}
+
+/**
+ * A chart file's frontmatter in the shape the renderer reads (`factSchema`):
+ * its one chart filed, under the file's id, as the only additional series,
+ * comparison or figure. Problems are reported where the author wrote them,
+ * `figure.items.0…`, not where the chart was filed.
+ */
+export function chartAsFact(data: Record<string, unknown>, id: string, file: string): Record<string, unknown> {
+  const shape = chartFileSchema.safeParse(data);
+  if (!shape.success) throw new ContentError(`${file}: ${formatIssues(shape.error)}`);
+  const { series, comparison, figure, ...rest } = shape.data;
+  const filed = {
+    ...rest,
+    ...(series && { additionalSeries: [{ ...series, id }] }),
+    ...(comparison && { comparisons: [{ ...comparison, id }] }),
+    ...(figure && { figures: [{ ...figure, id }] }),
+  };
+  const parsed = factSchema.safeParse(filed);
+  if (parsed.success) return filed;
+  const where = (issuePath: PropertyKey[]) => {
+    const [list, index, ...more] = issuePath.map(String);
+    const named = { additionalSeries: 'series', comparisons: 'comparison', figures: 'figure' }[list];
+    return named && index === '0' ? [named, ...more].join('.') : issuePath.join('.');
+  };
+  throw new ContentError(`${file}: ${parsed.error.issues.map(i => `${where(i.path) || '(root)'}: ${i.message}`).join('; ')}`);
+}
+
+/** Read the chart files in `dir`: `charts/` or `extra-charts/`. */
+function readCharts(dir: string): Promise<Fact[]> {
+  return readItems(dir, factSchema, chartAsFact);
+}
+
+/**
+ * Sort viewpoints by name, id as tie-break. This is only the order a page
+ * is built in: the topic page shuffles its viewpoints once loaded, so that
+ * none is always read first, and no viewpoint carries a rank of its own.
+ */
+function sortViewpoints(viewpoints: Viewpoint[]): void {
+  viewpoints.sort((a, b) => a.name.localeCompare(b.name, 'en') || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }
 
 /**
@@ -140,7 +183,6 @@ export async function loadTopic(
     throw new ContentError(`${topicFile}: ${formatIssues(parsed.error)}`);
   }
 
-  const facts = await readItems(path.join(dir, 'facts'), factFrontmatterSchema);
   const viewpoints = await readViewpoints(path.join(dir, 'viewpoints'));
   sortViewpoints(viewpoints);
 
@@ -148,16 +190,15 @@ export async function loadTopic(
     ...parsed.data,
     slug,
     intro: content.trim(),
-    // Fact order is derived from what the viewpoints rank, so it can only be
-    // computed once both are loaded. See rank-facts.ts.
-    facts: rankFacts(facts, parsed.data.dataOrder),
+    facts: await readCharts(path.join(dir, 'charts')),
+    extraCharts: await readCharts(path.join(dir, 'extra-charts')),
     viewpoints,
     cruxes: await readItems(path.join(dir, 'cruxes'), cruxFrontmatterSchema),
   };
 
   // A "not measured since" band ends, unless the author says otherwise, on
   // the date the report was last checked — it claims no more than that.
-  for (const fact of topic.facts) {
+  for (const fact of [...topic.facts, ...(topic.extraCharts ?? [])]) {
     for (const series of [fact.series, ...(fact.additionalSeries ?? [])]) {
       if (series?.notMeasuredSince && series.notMeasuredSince.until === undefined) {
         series.notMeasuredSince.until = topic.lastUpdated;
@@ -192,7 +233,7 @@ export async function listTopicSlugs(root: string = CONTENT_ROOT): Promise<strin
     return [];
   }
   return entries
-    .filter((e) => e.isDirectory())
+    .filter((e) => e.isDirectory() && !e.name.startsWith('.'))
     .map((e) => e.name)
     .sort();
 }

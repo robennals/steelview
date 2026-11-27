@@ -8,8 +8,6 @@ import { US_STATE_TILES } from '../../components/report/geo/tiles';
 
 function fact(over: Partial<Fact> & { id: string }): Fact {
   return {
-    claim: 'A claim',
-    status: 'well-supported',
     sources: [
       {
         stance: 'supports',
@@ -84,43 +82,10 @@ test('rule 1: a crux position may not reference an unknown viewpoint', () => {
   assert.ok(errors.some((e) => e.includes('nope') && e.includes('position')), errors.join('\n'));
 });
 
-test('rule 3: a well-supported fact needs at least one source', () => {
+test('rule 3: a chart needs at least one source', () => {
   const t = soundTopic();
   t.facts[0].sources = [];
   assert.ok(validateTopic(t).some((e) => e.includes('alpha') && e.includes('source')));
-});
-
-test('rule 3: a complicated fact needs a source too — every status does', () => {
-  // The old rule only covered well-supported and not-supported, so a
-  // `complicated` or `unknown` fact could ship as a bare assertion in a badge.
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'delta', status: 'complicated', sources: [] }));
-  t.viewpoints[0].setsAside = ['delta'];
-  const errors = validateTopic(t);
-  assert.ok(errors.some((e) => e.includes('delta') && e.includes('source')), errors.join('\n'));
-});
-
-test('rule 4: every fact needs a body, whatever its status', () => {
-  const t = soundTopic();
-  t.facts[0].body = '   ';
-  const errors = validateTopic(t);
-  assert.ok(errors.some((e) => e.includes('alpha') && e.includes('body')), errors.join('\n'));
-});
-
-test('rule 4: a well-supported fact with no body is rejected, not waved through', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'delta', body: '' }));
-  const errors = validateTopic(t);
-  assert.ok(errors.some((e) => e.includes('delta') && e.includes('body')), errors.join('\n'));
-});
-
-test('rule 5: a contested fact needs sources on both sides', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'delta', status: 'contested', body: '' }));
-  t.viewpoints[0].setsAside = ['delta'];
-  const errors = validateTopic(t);
-  assert.ok(errors.some((e) => e.includes('delta') && e.includes('contests')), errors.join('\n'));
-  assert.ok(errors.some((e) => e.includes('delta') && e.includes('body')), errors.join('\n'));
 });
 
 test('rule 7: a crux must give a position for every viewpoint it divides', () => {
@@ -141,7 +106,7 @@ test('a tension stays short and carries no figures or links', () => {
   assert.ok(validateTopic(t).some((e) => e.includes('tension is over 45 words')));
   t.cruxes[0].tension = 'Nearly 60% agree.';
   assert.ok(validateTopic(t).some((e) => e.includes('figures or links')));
-  t.cruxes[0].tension = 'As [shown](#fact-alpha).';
+  t.cruxes[0].tension = 'As [shown](#chart-alpha).';
   assert.ok(validateTopic(t).some((e) => e.includes('figures or links')));
 });
 
@@ -176,66 +141,12 @@ test.skip('rule 8: a fact no viewpoint references is an orphan', () => {
 
 test('rule 8: setsAside is enough to keep a fact from being an orphan', () => {
   const t = soundTopic();
-  t.facts.push(fact({ id: 'sidelined', status: 'complicated' }));
+  t.facts.push(fact({ id: 'sidelined' }));
   t.viewpoints[0].setsAside = ['sidelined'];
   assert.deepEqual(validateTopic(t), []);
 });
 
-test('rule 8: a supporting fact is exempt from the orphan rule', () => {
-  // Its parent is what justifies it being on the page, and it is read inside
-  // that parent — so no viewpoint has to name it.
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'detail', supports: 'alpha' }));
-  assert.deepEqual(validateTopic(t), []);
-});
-
-test.skip('rule 8: a headline fact is still an orphan if nothing references it', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'lonely-headline' }));
-  t.facts.push(fact({ id: 'detail', supports: 'lonely-headline' }));
-  assert.ok(
-    validateTopic(t).some((e) => e.includes('lonely-headline') && e.includes('orphan')),
-    'a headline fact no viewpoint uses does no work on the page'
-  );
-});
-
-test('rule 11: supports must resolve to a fact in the same topic', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'detail', supports: 'no-such-fact' }));
-  t.viewpoints[0].setsAside = ['detail'];
-  assert.ok(
-    validateTopic(t).some((e) => e.includes('detail') && e.includes('no-such-fact')),
-    validateTopic(t).join('\n')
-  );
-});
-
-test('rule 11: a fact may not support itself', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'detail', supports: 'detail' }));
-  assert.ok(validateTopic(t).some((e) => e.includes('detail') && e.includes('supports itself')));
-});
-
-test('rule 11: the hierarchy is exactly one level deep — no chains', () => {
-  // `grandchild -> child -> alpha`. Arbitrary nesting would produce a tree
-  // nobody can hold in their head, so the chain is rejected rather than
-  // silently flattened onto `alpha`.
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'child', supports: 'alpha' }));
-  t.facts.push(fact({ id: 'grandchild', supports: 'child' }));
-  const errors = validateTopic(t);
-  assert.equal(errors.length, 1, errors.join('\n'));
-  assert.ok(errors[0].includes('grandchild') && errors[0].includes('one level deep'), errors[0]);
-});
-
-test('rule 11: a two-fact cycle is rejected from both ends', () => {
-  const t = soundTopic();
-  t.facts = [fact({ id: 'alpha', supports: 'gamma' }), fact({ id: 'gamma', supports: 'alpha' })];
-  const errors = validateTopic(t);
-  assert.ok(errors.some((e) => e.startsWith('fact alpha:')), errors.join('\n'));
-  assert.ok(errors.some((e) => e.startsWith('fact gamma:')), errors.join('\n'));
-});
-
-test('rule 9: a topic needs at least 1 fact', () => {
+test('rule 9: a topic needs at least 1 chart', () => {
   const t = soundTopic();
   t.facts = [];
   // Emptying facts also empties every viewpoint's fact lists, so no fact
@@ -247,7 +158,7 @@ test('rule 9: a topic needs at least 1 fact', () => {
   });
   const errors = validateTopic(t);
   assert.ok(
-    errors.some((e) => e.includes('at least 1 fact')),
+    errors.some((e) => e.includes('at least 1 chart')),
     errors.join('\n')
   );
 });
@@ -266,28 +177,28 @@ test('rule 9: a topic needs at least 2 viewpoints', () => {
 test('every error message names the offending item', () => {
   const t = soundTopic();
   t.viewpoints[0].citesFacts = ['nope'];
-  for (const error of validateTopic(t)) assert.match(error, /viewpoint |fact |crux /);
+  for (const error of validateTopic(t)) assert.match(error, /viewpoint |chart |crux /);
 });
 
 test('rule 12: a body linking to a fact that does not exist is reported', () => {
   const t = soundTopic();
-  t.viewpoints[0].body = 'As [shown here](#fact-nope), the sides differ.';
+  t.viewpoints[0].body = 'As [shown here](#chart-nope), the sides differ.';
   const errors = validateTopic(t);
   assert.ok(
-    errors.some((e) => e.includes('viewpoint one') && e.includes('#fact-nope')),
+    errors.some((e) => e.includes('viewpoint one') && e.includes('#chart-nope')),
     errors.join('\n')
   );
 });
 
-test('rule 12: a dead citation in a fact body is reported too', () => {
+test('rule 12: a dead citation in a chart\'s body is reported too', () => {
   const t = soundTopic();
-  t.facts[0].body = 'Compare [this](#fact-nope).';
-  assert.ok(validateTopic(t).some((e) => e.includes('fact alpha') && e.includes('#fact-nope')));
+  t.facts[0].body = 'Compare [this](#chart-nope).';
+  assert.ok(validateTopic(t).some((e) => e.includes('chart alpha') && e.includes('#chart-nope')));
 });
 
 test('rule 12: a citation of a real fact is accepted', () => {
   const t = soundTopic();
-  t.intro = 'See [alpha](#fact-alpha).';
+  t.intro = 'See [alpha](#chart-alpha).';
   assert.deepEqual(validateTopic(t), []);
 });
 
@@ -325,15 +236,15 @@ test('a researchNeeded claim with no #needed mark is reported', () => {
 
 test('rule 13: a viewpoint may cite a fact it lists', () => {
   const t = soundTopic();
-  t.viewpoints[0].body = 'It rests on [alpha](#fact-alpha) and concedes [gamma](#fact-gamma).';
+  t.viewpoints[0].body = 'It rests on [alpha](#chart-alpha) and concedes [gamma](#chart-gamma).';
   assert.deepEqual(validateTopic(t), []);
 });
 
 test('rule 13: a viewpoint may cite a fact it only sets aside', () => {
   const t = soundTopic();
-  t.facts.push(fact({ id: 'delta', status: 'complicated' }));
+  t.facts.push(fact({ id: 'delta' }));
   t.viewpoints[0].setsAside = ['delta'];
-  t.viewpoints[0].body = 'It does not lean on [delta](#fact-delta).';
+  t.viewpoints[0].body = 'It does not lean on [delta](#chart-delta).';
   assert.deepEqual(validateTopic(t), []);
 });
 
@@ -341,7 +252,7 @@ test.skip('rule 13: a viewpoint may not cite a fact missing from all three lists
   const t = soundTopic();
   t.facts.push(fact({ id: 'delta' }));
   t.viewpoints[1].setsAside = ['delta']; // referenced somewhere, so not an orphan
-  t.viewpoints[0].body = 'It leans on [delta](#fact-delta).';
+  t.viewpoints[0].body = 'It leans on [delta](#chart-delta).';
   const errors = validateTopic(t);
   assert.ok(
     errors.some((e) => e.includes('viewpoint one') && e.includes('delta') && e.includes('citesFacts')),
@@ -349,29 +260,9 @@ test.skip('rule 13: a viewpoint may not cite a fact missing from all three lists
   );
 });
 
-test('rule 13: citing a supporting fact counts when its parent is listed', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'alpha-detail', supports: 'alpha' }));
-  t.viewpoints[0].body = 'The detail is [here](#fact-alpha-detail).';
-  assert.deepEqual(validateTopic(t), []);
-});
-
-test.skip('rule 13: citing a supporting fact whose parent is unlisted is reported', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'delta' }));
-  t.facts.push(fact({ id: 'delta-detail', supports: 'delta' }));
-  t.viewpoints[1].setsAside = ['delta'];
-  t.viewpoints[0].body = 'The detail is [here](#fact-delta-detail).';
-  const errors = validateTopic(t);
-  assert.ok(
-    errors.some((e) => e.includes('viewpoint one') && e.includes('delta-detail') && e.includes('"delta"')),
-    errors.join('\n')
-  );
-});
-
 test('rule 13 does not apply to fact bodies', () => {
   const t = soundTopic();
-  t.facts[0].body = 'Compare [gamma](#fact-gamma).';
+  t.facts[0].body = 'Compare [gamma](#chart-gamma).';
   assert.deepEqual(validateTopic(t), []);
 });
 
@@ -584,13 +475,11 @@ test('rule 14: mixed period granularity orders the way a reader would order it',
 test('evidence targets and source footnotes must resolve', () => {
   const topic = soundTopic();
   topic.facts[0].body = '### Context {#alpha--context}\n\nMeasured. [1](#source-alpha-1)';
-  topic.viewpoints[0].body = '### A step\n\n[finding](#fact-alpha/context)';
+  topic.viewpoints[0].body = '### A step\n\n[finding](#chart-alpha/context)';
   assert.deepEqual(validateTopic(topic), []);
-  topic.viewpoints[0].body = '### A step\n\n[finding](#fact-alpha/missing)';
+  topic.viewpoints[0].body = '### A step\n\n[finding](#chart-alpha/missing)';
   assert.ok(validateTopic(topic).some(error => error.includes('unknown section')));
-  topic.facts[0].claimSources = [9];
   topic.facts[0].body += '\n[9](#source-alpha-9)';
-  assert.ok(validateTopic(topic).some(error => error.includes('unknown lead source')));
   assert.ok(validateTopic(topic).some(error => error.includes('unknown source reference')));
 });
 
@@ -612,18 +501,6 @@ test('two charts in one report may not share a title', () => {
   assert.ok(validateTopic(topic).some(e => e.includes('two charts are titled "Arrivals"')));
 });
 
-test('featured charts must come from supporting facts with visual evidence', () => {
-  const topic = soundTopic();
-  topic.facts[0].featuredCharts = ['gamma'];
-  assert.ok(validateTopic(topic).some(e => e.includes('featured chart gamma')));
-  topic.facts[1].supports = 'alpha';
-  topic.facts[1].comparisons = [{ id: 'groups', title: 'Groups', description: 'Modelled values', unit: 'count', valueLabel: 'Count', sources: [1], items: [{ label: 'A', value: 10 }, { label: 'B', value: 20 }] }];
-  topic.facts[0].body = '[The slice](#fact-gamma/chart-groups)';
-  assert.ok(!validateTopic(topic).some(e => e.includes('featured chart') || e.includes('unknown section')));
-});
-
-
-
 test('comparison groups must cover every component and sum to the total', () => {
   const topic = soundTopic();
   const chart = { id: 'countries', title: 'Countries', description: 'Nationality', unit: 'count' as const, valueLabel: 'People', sources: [1], groups: ['EU', 'Non-EU'], defaultGroup: 1, items: [{ label: 'A', value: 10, values: [3, 7] }, { label: 'B', value: 20, values: [5, 15] }] };
@@ -635,20 +512,11 @@ test('comparison groups must cover every component and sum to the total', () => 
   assert.ok(validateTopic(topic).some(e => e.includes('invalid default comparison group')));
 });
 
-test('related facts permit contextual connections but must resolve', () => {
-  const topic = soundTopic();
-  topic.facts[0].relatedFacts = [topic.facts[1].id];
-  assert.deepEqual(validateTopic(topic), []);
-  topic.facts[0].relatedFacts.push('missing');
-  assert.ok(validateTopic(topic).some(error => error.includes('related fact missing')));
-});
-
 test('additional datasets validate their own coverage and share the fact source list', () => {
   const topic = topicWithSeries();
   const extra = { id: 'nationality', ...series(), title: 'Arrivals by nationality' };
   extra.readings[0].id = 'nationality-arrivals';
   topic.facts[0].additionalSeries = [extra];
-  topic.facts[0].claimSources = [3];
   assert.deepEqual(validateTopic(topic), []);
   extra.readings[0].lines[0].points.shift();
   assert.ok(validateTopic(topic).some(error => error.includes('starts at')));
@@ -723,8 +591,8 @@ test('F3: once present, figures place every chart exactly once and nothing else'
   fact.figures.push({ kind: 'series' });
   assert.ok(hasError(topic, 'figures must place the series exactly once (found 2)'));
   fact.figures.push({ kind: 'comparison', id: 'nope' }, { kind: 'featured', fact: 'mail-ballot-privacy' });
-  assert.ok(hasError(topic, 'references comparison "nope", which this fact does not have'));
-  assert.ok(hasError(topic, 'references featured chart "mail-ballot-privacy", which this fact does not have in featuredCharts'));
+  assert.ok(hasError(topic, 'references comparison "nope", which this chart does not have'));
+  assert.ok(hasError(topic, 'references featured chart "mail-ballot-privacy", which this chart does not have'));
 });
 
 test('F4: a section figure names an h2 or h3 in the body, not an Observations or Subtleties item', () => {
@@ -1231,7 +1099,7 @@ test('scatter plot: highlight ids are point ids', () => {
 
 test('a figure\'s replaced anchors are link targets, and may not clash with another id', () => {
   const { topic, fact } = figuresTopic();
-  topic.viewpoints[0].body = 'See [the laws](#fact-figure-examples/federal-laws-list).';
+  topic.viewpoints[0].body = 'See [the laws](#chart-figure-examples/federal-laws-list).';
   assert.deepEqual(validateTopic(topic), []);
   figureOf(fact, 'barChart').replaces = ['federal-laws-list', 'chart-federal-laws', 'older-law'];
   assert.ok(hasError(topic, 'figure wa-by-race: replaces "federal-laws-list", which another figure already replaces'));
@@ -1241,9 +1109,9 @@ test('a figure\'s replaced anchors are link targets, and may not clash with anot
 
 test('a viewpoint may cite a component figure by its chart id', () => {
   const { topic } = figuresTopic();
-  topic.viewpoints[0].body = 'See [the rates](#fact-figure-examples/chart-wa-by-race).';
+  topic.viewpoints[0].body = 'See [the rates](#chart-figure-examples/chart-wa-by-race).';
   assert.deepEqual(validateTopic(topic), []);
-  topic.viewpoints[0].body = 'See [the rates](#fact-figure-examples/chart-nope).';
+  topic.viewpoints[0].body = 'See [the rates](#chart-figure-examples/chart-nope).';
   assert.ok(hasError(topic, 'unknown section "chart-nope"'));
 });
 
@@ -1344,12 +1212,12 @@ test('a focus window must run forwards and hold two points of some line', () => 
 function previewedTopic(): Topic {
   const t = soundTopic();
   t.facts[0].series = undefined;
-  t.facts[0].comparisons = [{ id: 'shares', title: 'Shares', description: 'd', unit: 'percent', valueLabel: 'v', sources: [1], items: [{ label: 'a', value: 1 }, { label: 'b', value: 2 }] }];
+  t.facts[0].comparisons = [{ id: 'alpha', title: 'Shares', description: 'd', unit: 'percent', valueLabel: 'v', sources: [1], items: [{ label: 'a', value: 1 }, { label: 'b', value: 2 }] }];
   // A preview is a chart a viewpoint's card is made with: one cited in a card's line.
-  t.viewpoints[0].body = '### A point\n\nSee [the shares](#fact-alpha/chart-shares).';
-  t.viewpoints[0].visuals = new Map([['A point', { cite: '#fact-alpha/chart-shares', kind: 'comparison', title: 'Shares' }]]);
-  t.viewpoints[1].body = 'See [the shares](#fact-alpha).';
-  t.previewCharts = [{ fact: 'alpha', chart: 'shares' }];
+  t.viewpoints[0].body = '### A point\n\nSee [the shares](#chart-alpha/chart-alpha).';
+  t.viewpoints[0].visuals = new Map([['A point', { cite: '#chart-alpha/chart-alpha', kind: 'comparison', title: 'Shares' }]]);
+  t.viewpoints[1].body = 'See [the shares](#chart-alpha).';
+  t.previewCharts = [{ chart: 'alpha' }];
   return t;
 }
 
@@ -1357,41 +1225,40 @@ test('preview charts: a sound selection produces no errors', () => {
   assert.deepEqual(validateTopic(previewedTopic()), []);
 });
 
-test('preview charts: each must resolve to a chart on a fact in the topic', () => {
+test('preview charts: each must be a chart in charts/', () => {
   const t = previewedTopic();
-  t.previewCharts = [{ fact: 'alpha', chart: 'shares' }, { fact: 'alpha', chart: 'nope' }, { fact: 'missing', chart: 'series' }];
+  t.previewCharts = [{ chart: 'alpha' }, { chart: 'missing' }];
   const errors = validateTopic(t);
-  assert.ok(errors.includes('topic: preview chart alpha/nope does not resolve to a chart or figure'), errors.join('\n'));
-  assert.ok(errors.includes('topic: preview chart missing/series does not resolve to a chart or figure'), errors.join('\n'));
+  assert.ok(errors.includes('topic: preview chart missing is not a chart in charts/'), errors.join('\n'));
 });
 
 test('preview charts: each must be a chart a viewpoint\'s card is made with', () => {
   const t = previewedTopic();
-  t.viewpoints[0].body = 'See [the shares](#fact-alpha).';
+  t.viewpoints[0].body = 'See [the shares](#chart-alpha).';
   const errors = validateTopic(t);
-  assert.ok(errors.includes('topic: preview chart alpha/shares is not on any viewpoint\'s card, and only those charts are on the topic page — preview one a card is made with'), errors.join('\n'));
+  assert.ok(errors.includes('topic: preview chart alpha is not on any viewpoint\'s card, and only those charts are on the topic page — preview one a card is made with'), errors.join('\n'));
 });
 
 test('preview charts: the same chart may not be listed twice', () => {
   const t = previewedTopic();
-  t.previewCharts = [{ fact: 'alpha', chart: 'shares' }, { fact: 'alpha', chart: 'shares' }];
-  assert.ok(validateTopic(t).includes('topic: preview chart alpha/shares is listed twice'));
+  t.previewCharts = [{ chart: 'alpha' }, { chart: 'alpha' }];
+  assert.ok(validateTopic(t).includes('topic: preview chart alpha is listed twice'));
 });
 
-test('preview charts: every viewpoint must cite the fact behind at least one of them', () => {
+test('preview charts: every viewpoint must cite at least one of them', () => {
   const t = previewedTopic();
   t.viewpoints[1].body = 'No citations at all.';
-  assert.ok(validateTopic(t).includes('topic: viewpoint two cites none of the preview charts\' facts — add a chart it relies on to previewCharts'));
+  assert.ok(validateTopic(t).includes('topic: viewpoint two cites none of the preview charts — add a chart it relies on to previewCharts'));
 });
 
 test('preview charts: a named reading must exist on that series, and only a series has readings', () => {
   const t = previewedTopic();
-  const series: Series = { title: 's', description: 'd', periodLabel: 'Year', coverage: { from: '2020', to: '2021' }, breaks: [], events: [], source: t.facts[0].sources[0], readings: [{ id: 'people', label: 'People', unit: 'count', valueLabel: 'v', lines: [{ name: 'a', points: [{ period: '2020', value: 1 }, { period: '2021', value: 2 }] }] }] };
-  t.facts[0].series = series;
-  t.previewCharts = [{ fact: 'alpha', chart: 'series', reading: 'share' }, { fact: 'alpha', chart: 'shares', reading: 'people' }];
+  const series: Series & { id: string } = { id: 'gamma', title: 's', description: 'd', periodLabel: 'Year', coverage: { from: '2020', to: '2021' }, breaks: [], events: [], source: t.facts[0].sources[0], readings: [{ id: 'people', label: 'People', unit: 'count', valueLabel: 'v', lines: [{ name: 'a', points: [{ period: '2020', value: 1 }, { period: '2021', value: 2 }] }] }] };
+  t.facts[1].additionalSeries = [series];
+  t.previewCharts = [{ chart: 'gamma', reading: 'share' }, { chart: 'alpha', reading: 'people' }];
   const errors = validateTopic(t);
-  assert.ok(errors.includes('topic: preview chart alpha/series has no reading "share"'), errors.join('\n'));
-  assert.ok(errors.includes('topic: preview chart alpha/shares is not a series, so it cannot name a reading'), errors.join('\n'));
+  assert.ok(errors.includes('topic: preview chart gamma has no reading "share"'), errors.join('\n'));
+  assert.ok(errors.includes('topic: preview chart alpha is not a series, so it cannot name a reading'), errors.join('\n'));
 });
 
 const markedFact = (observationMarks: Fact['observationMarks']) => fact({
@@ -1411,7 +1278,7 @@ test('a mark that lands on its chart passes', () => {
 });
 
 test('every observation on a chart that can show marks must say what it picks out', () => {
-  const errors = (marks: Fact['observationMarks']) => evidenceErrors({ ...soundTopic(), viewpoints: [], cruxes: [], facts: [markedFact(marks)] });
+  const errors = (marks: Fact['observationMarks']) => evidenceErrors({ ...soundTopic(), viewpoints: [], cruxes: [], facts: [markedFact(marks)] }).filter(error => error.includes('observationMarks'));
   assert.equal(errors(undefined).length, 2);
   assert.deepEqual(errors({ up: { at: '1992' }, low: { whole: true } }), []);
 });
@@ -1423,10 +1290,10 @@ test('a linked fact must be an observation of a chart that picks out where it is
     viewpoints: [{ ...soundTopic().viewpoints[0], summary: 'S', body: `### A step\n\n[Up](${link}).` }],
     facts: [markedFact({ low: { rows: ['UK'] }, ...marks })],
   }).filter(error => error.startsWith('viewpoint'));
-  assert.deepEqual(errors('#fact-f/up', { up: { at: '1992' } }), []);
-  assert.match(errors('#fact-f/up', { up: { whole: true } })[0], /picks out no part of its chart/);
-  assert.match(errors('#fact-f', {})[0], /is not an observation of a chart/);
-  assert.match(errors('#fact-f/chart-c', {})[0], /is not an observation of a chart/);
+  assert.deepEqual(errors('#chart-f/up', { up: { at: '1992' } }), []);
+  assert.match(errors('#chart-f/up', { up: { whole: true } })[0], /picks out no part of its chart/);
+  assert.match(errors('#chart-f', {})[0], /is not an observation of a chart/);
+  assert.match(errors('#chart-f/chart-c', {})[0], /is not an observation of a chart/);
 });
 
 /** A row each kind that takes marks would name, from the figure fixture's example of it. */
@@ -1465,46 +1332,79 @@ test('a mark must name what is on its chart', () => {
   assert.match(markErrors({ low: { lines: ['Immigration'] } })[0], /its chart has rows/);
 });
 
-/** The figure fixture with every viewpoint citing its fact, so a preview of any of its figures covers them all. */
-function previewedFigures(previewCharts: Topic['previewCharts']): Topic {
+/**
+ * The figure fixture split into one chart per previewed figure, as chart files
+ * hold them, with every viewpoint citing each, so a preview of any covers them all.
+ */
+function previewedFigures(previewCharts: NonNullable<Topic['previewCharts']>): Topic {
+  const example = figureExamplesFact();
   const t = figureExamplesTopic();
-  for (const v of t.viewpoints) v.body = 'See [the figures](#fact-figure-examples).';
+  t.facts = previewCharts.map(({ chart }) => ({ ...example, id: chart, series: undefined, comparisons: undefined, figures: example.figures!.filter(f => 'id' in f && f.id === chart), body: '', observationMarks: undefined }));
+  for (const v of t.viewpoints) v.body = previewCharts.map(({ chart }) => `See [it](#chart-${chart}).`).join(' ');
   // Each preview is on a card of the first viewpoint, as validation requires.
-  t.viewpoints[0].body = (previewCharts ?? []).map(({ chart }) => `### On ${chart}\n\nSee [it](#fact-figure-examples/chart-${chart}).`).join('\n\n');
-  t.viewpoints[0].visuals = new Map((previewCharts ?? []).map(({ chart }) => [`On ${chart}`, { cite: `#fact-figure-examples/chart-${chart}`, kind: '', title: '' }]));
+  t.viewpoints[0].body = previewCharts.map(({ chart }) => `### On ${chart}\n\nSee [it](#chart-${chart}/chart-${chart}).`).join('\n\n');
+  t.viewpoints[0].visuals = new Map(previewCharts.map(({ chart }) => [`On ${chart}`, { cite: `#chart-${chart}/chart-${chart}`, kind: '', title: '' }]));
   t.previewCharts = previewCharts;
   return t;
 }
 
 test('preview charts: a graph-like figure of every previewable kind may be previewed', () => {
   const ids = ['wa-by-race', 'hours-to-count', 'war-powers-votes', 'chokepoint-traffic', 'deaths-by-counter', 'cost-estimates', 'count-speed', 'rejection-by-state', 'postal-voting', 'court-record', 'war-periods', 'audit-recheck'];
-  assert.deepEqual(validateTopic(previewedFigures(ids.map(chart => ({ fact: 'figure-examples', chart })))), []);
+  assert.deepEqual(validateTopic(previewedFigures(ids.map(chart => ({ chart })))), []);
 });
 
 test('preview charts: a text figure is rejected, naming its kind', () => {
-  const t = previewedFigures(['federal-laws', 'damage-claims', 'carter-baker', 'one-in-five', 'detected-is-a-floor'].map(chart => ({ fact: 'figure-examples', chart })));
+  const t = previewedFigures(['federal-laws', 'damage-claims', 'carter-baker', 'one-in-five', 'detected-is-a-floor'].map(chart => ({ chart })));
   const errors = validateTopic(t);
   for (const [id, kind] of [['federal-laws', 'dataTable'], ['damage-claims', 'quotes'], ['carter-baker', 'pullQuote'], ['one-in-five', 'claimCheck'], ['detected-is-a-floor', 'caveatList']]) {
-    assert.ok(errors.some(e => e.startsWith(`topic: preview chart figure-examples/${id} is a ${kind} figure, which has no graph to preview`)), errors.join('\n'));
+    assert.ok(errors.some(e => e.startsWith(`topic: preview chart ${id} is a ${kind} figure, which has no graph to preview`)), errors.join('\n'));
   }
 });
 
-test('preview charts: a body section placed by figures is not a figure a slide can draw', () => {
-  const errors = validateTopic(previewedFigures([{ fact: 'figure-examples', chart: 'freedom-to-vote-act-provisions' }]));
-  assert.ok(errors.includes('topic: preview chart figure-examples/freedom-to-vote-act-provisions does not resolve to a chart or figure'), errors.join('\n'));
-});
-
 test('preview charts: a figure has no readings to name', () => {
-  const errors = validateTopic(previewedFigures([{ fact: 'figure-examples', chart: 'wa-by-race', reading: 'people' }]));
-  assert.ok(errors.includes('topic: preview chart figure-examples/wa-by-race is not a series, so it cannot name a reading'), errors.join('\n'));
+  const errors = validateTopic(previewedFigures([{ chart: 'wa-by-race', reading: 'people' }]));
+  assert.ok(errors.includes('topic: preview chart wa-by-race is not a series, so it cannot name a reading'), errors.join('\n'));
 });
 
-test('preview charts: a previewed figure counts its fact towards every viewpoint citing it', () => {
-  const t = previewedFigures([{ fact: 'figure-examples', chart: 'wa-by-race' }]);
-  t.viewpoints[1].body = 'Cites no fact.';
-  assert.deepEqual(validateTopic(t), ['topic: viewpoint two cites none of the preview charts\' facts — add a chart it relies on to previewCharts']);
+test('preview charts: a previewed figure counts towards every viewpoint citing it', () => {
+  const t = previewedFigures([{ chart: 'wa-by-race' }]);
+  t.viewpoints[1].body = 'Cites no chart.';
+  assert.deepEqual(validateTopic(t), ['topic: viewpoint two cites none of the preview charts — add a chart it relies on to previewCharts']);
 });
 
 test('F11 reads a source quote\'s layout as spaces: a bullet\'s dash and a table\'s bars are not its words', () => {
   assert.equal(normaliseQuote('Routes were:\n- Iran (16%)\n- Afghanistan\n\nYear | Total'), 'routes were: iran (16%) afghanistan year total');
+});
+
+/* ---------------------------------------------- charts/ and extra-charts/ */
+
+test('a chart in charts/ that no preview, card or citation uses belongs in extra-charts/', () => {
+  const t = soundTopic();
+  t.viewpoints[0].body = 'See [alpha](#chart-alpha).';
+  const errors = evidenceErrors(t).filter(error => error.includes('extra-charts'));
+  assert.deepEqual(errors, ['chart gamma: no preview, card or citation uses it — move it to extra-charts/']);
+});
+
+test('a chart the topic uses may not sit in extra-charts/', () => {
+  const t = soundTopic();
+  const delta = fact({ id: 'delta' });
+  t.extraCharts = [delta];
+  t.viewpoints[0].body = 'See [alpha](#chart-alpha), [gamma](#chart-gamma) and [delta](#chart-delta).';
+  assert.ok(evidenceErrors(t).includes('chart delta: is used by the topic but is in extra-charts/ — move it to charts/'));
+  assert.ok(validateTopic(t).includes('viewpoint one: links to "#chart-delta", which is in extra-charts/ — move it to charts/ to use it'), validateTopic(t).join('\n'));
+});
+
+test('a chart\'s own text may point to a chart held in reserve', () => {
+  const t = soundTopic();
+  t.extraCharts = [fact({ id: 'delta' })];
+  t.facts[0].body = 'Compare [delta](#chart-delta).';
+  assert.deepEqual(validateTopic(t), []);
+});
+
+test('a chart held in reserve is checked as one in use is', () => {
+  const t = soundTopic();
+  t.extraCharts = [fact({ id: 'delta', body: 'Measured. [9](#source-delta-9)' })];
+  assert.ok(validateTopic(t).includes('chart delta: unknown source reference delta-9'), validateTopic(t).join('\n'));
+  t.extraCharts = [fact({ id: 'alpha' })];
+  assert.ok(validateTopic(t).includes('chart alpha: is in both charts/ and extra-charts/'));
 });

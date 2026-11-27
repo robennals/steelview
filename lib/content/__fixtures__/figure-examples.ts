@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { renderMarkdown } from '../markdown';
-import { factFrontmatterSchema } from '../schema';
+import { factSchema } from '../schema';
 import type { Fact, Topic } from '../types';
 
 export const FIGURE_EXAMPLES_PATH = path.join(__dirname, 'figure-examples.md');
@@ -15,7 +15,7 @@ export function figureExamplesFrontmatter(): Record<string, unknown> {
 /** The fixture fact, parsed exactly as the loader parses a fact file. */
 export function figureExamplesFact(): Fact {
   const { data, content } = matter(readFileSync(FIGURE_EXAMPLES_PATH, 'utf8'));
-  return { ...factFrontmatterSchema.parse(data), id: 'figure-examples', body: content.trim() };
+  return { ...factSchema.parse(data), id: 'figure-examples', body: content.trim() };
 }
 
 /** A topic holding the fixture, sound under validateTopic, for perturbing one rule at a time. */
