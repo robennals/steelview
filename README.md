@@ -127,23 +127,28 @@ with `pnpm check:integrity`, so a dev server and ordinary CI remain useful
 while content is part-way through an edit. Run that command before publishing. Beyond
 the zod schema shape, it enforces and unit-tests these rules:
 
-1. Every crux's `divides` and `positions[].viewpoint` resolve to real
-   viewpoints, and it gives a position for each viewpoint it divides. A crux
-   has a tension and no body, and stays within the limits in
-   `content/AUTHORING.md`.
-2. Every chart needs at least one source — nothing is presented as a fact
-   without a quoted source — and every source footnote in its body resolves.
-3. Every citation names quotes in `quotes/`, never a chart; every card's
-   visual names a chart in `charts/` at an observation of it, or quotes in
-   `quotes/`.
-4. Every chart in `charts/` is shown by a preview or a card, and none in
-   `extra-charts/` is; every quote in `quotes/` is cited, shown on a card or
-   drawn on by a chart in `charts/`, and none in `extra-quotes/` is. Extra
-   charts are held to the same per-chart checks.
-5. Every preview chart is on a viewpoint's card, and every viewpoint shows a
-   preview chart on a card or cites a quote one draws on.
-6. A topic needs at least 1 chart and at least 2 viewpoints.
-7. No body links to `#principle-…`: principles are not linked items.
+- Every crux's `divides` and `positions[].viewpoint` resolve to real
+  viewpoints, and it gives a position for each viewpoint it divides. A crux
+  has a tension and no body, and stays within the limits in
+  `content/AUTHORING.md`.
+- Every chart needs at least one source — nothing is presented as a fact
+  without a quoted source — and every source footnote in its body resolves.
+- Every citation names quotes in `quotes/`, never a chart; every card's
+  visual names a chart in `charts/` at an observation of it, or quotes in
+  `quotes/`.
+- Every chart in `charts/` is shown by a preview or a card, and none in
+  `extra-charts/` is; every quote in `quotes/` is cited, shown on a card or
+  drawn on by a chart in `charts/`, and none in `extra-quotes/` is. Extra
+  charts are held to the same per-chart checks.
+- Every preview chart is on a viewpoint's card, and every viewpoint shows a
+  preview chart on a card or cites a quote one draws on.
+- A topic needs at least 1 chart and at least 2 viewpoints.
+- No body links to `#principle-…`: principles are not linked items.
+- A viewpoint's text and its `.links.yaml` agree, and every passage has been
+  checked against its evidence as it now reads.
+
+The full list, with charts and figures, is the table in
+`content/AUTHORING.md`, "What the build enforces".
 
 `pnpm check:figures` extends the sourcing rule to prose: a money, percentage
 or thousands figure asserted in any markdown body must appear in a quoted

@@ -81,20 +81,20 @@ test('a sound topic produces no errors', () => {
   assert.deepEqual(validateTopic(soundTopic()), []);
 });
 
-test('rule 1: a crux position may not reference an unknown viewpoint', () => {
+test('a crux position may not reference an unknown viewpoint', () => {
   const t = soundTopic();
   t.cruxes[0].positions[0].viewpoint = 'nope';
   const errors = validateTopic(t);
   assert.ok(errors.some((e) => e.includes('nope') && e.includes('position')), errors.join('\n'));
 });
 
-test('rule 3: a chart needs at least one source', () => {
+test('a chart needs at least one source', () => {
   const t = soundTopic();
   t.facts[0].sources = [];
   assert.ok(validateTopic(t).some((e) => e.includes('alpha') && e.includes('source')));
 });
 
-test('rule 7: a crux must give a position for every viewpoint it divides', () => {
+test('a crux must give a position for every viewpoint it divides', () => {
   const t = soundTopic();
   t.cruxes[0].positions = [{ viewpoint: 'one', holds: 'Soon.' }];
   assert.ok(validateTopic(t).some((e) => e.includes('timing') && e.includes('two')));
@@ -122,54 +122,28 @@ test('a position in a crux stays short', () => {
   assert.ok(validateTopic(t).some((e) => e.includes('is over 25 words')));
 });
 
-test('rule 7: a crux may not divide an unknown viewpoint', () => {
+test('a crux may not divide an unknown viewpoint', () => {
   const t = soundTopic();
   t.cruxes[0].divides = ['one', 'nope'];
   assert.ok(validateTopic(t).some((e) => e.includes('nope')));
 });
 
-test('rule 7: a crux may not give a position for a viewpoint it does not divide', () => {
+test('a crux may not give a position for a viewpoint it does not divide', () => {
   const t = soundTopic();
   t.cruxes[0].divides = ['one', 'two'];
   t.cruxes[0].positions.push({ viewpoint: 'three', holds: 'A third position.' });
-  t.viewpoints.push(
-    viewpoint({ id: 'three', citesFacts: ['alpha'], acknowledges: ['gamma'] })
-  );
+  t.viewpoints.push(viewpoint({ id: 'three' }));
   const errors = validateTopic(t);
   assert.ok(errors.some((e) => e.includes('three') && e.includes('divides')), errors.join('\n'));
 });
 
-test.skip('rule 8: a fact no viewpoint references is an orphan', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'lonely' }));
-  assert.ok(validateTopic(t).some((e) => e.includes('lonely') && e.includes('orphan')));
-});
-
-test('rule 8: setsAside is enough to keep a fact from being an orphan', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'sidelined' }));
-  t.viewpoints[0].setsAside = ['sidelined'];
-  assert.deepEqual(validateTopic(t), []);
-});
-
-test('rule 9: a topic needs at least 1 chart', () => {
+test('a topic needs at least 1 chart', () => {
   const t = soundTopic();
   t.facts = [];
-  // Emptying facts also empties every viewpoint's fact lists, so no fact
-  // rule fires — only rule 9 should be left.
-  t.viewpoints.forEach((v) => {
-    v.citesFacts = [];
-    v.acknowledges = [];
-    v.setsAside = [];
-  });
-  const errors = validateTopic(t);
-  assert.ok(
-    errors.some((e) => e.includes('at least 1 chart')),
-    errors.join('\n')
-  );
+  assert.ok(validateTopic(t).some((e) => e.includes('at least 1 chart')), validateTopic(t).join('\n'));
 });
 
-test('rule 9: a topic needs at least 2 viewpoints', () => {
+test('a topic needs at least 2 viewpoints', () => {
   const t = soundTopic();
   t.viewpoints = [t.viewpoints[0]];
   t.cruxes = [];
@@ -180,13 +154,24 @@ test('rule 9: a topic needs at least 2 viewpoints', () => {
   );
 });
 
-test('every error message names the offending item', () => {
+test('a chart\'s body may not give two sections the same id', () => {
   const t = soundTopic();
-  t.viewpoints[0].citesFacts = ['nope'];
-  for (const error of validateTopic(t)) assert.match(error, /viewpoint |chart |crux /);
+  t.facts[0].body = '## Observations {#alpha--observations-shares}\n\n### One {#alpha--same}\n\nA.\n\n### Two {#alpha--same}\n\nB.';
+  t.facts[0].comparisons = [{ id: 'shares', title: 'Shares', description: 'd', unit: 'percent', valueLabel: 'Share', sources: [1], items: [{ label: 'A', value: 1 }] }];
+  assert.deepEqual(validateTopic(t), ['chart alpha: duplicate section id']);
 });
 
-test('rule 12: a body linking to a fact that does not exist is reported', () => {
+test('every error message names the offending item', () => {
+  const t = soundTopic();
+  t.viewpoints[0].body = 'As [shown](#quote-nope).';
+  t.facts[0].sources = [];
+  t.cruxes[0].positions[0].viewpoint = 'nope';
+  const errors = validateTopic(t);
+  assert.ok(errors.length >= 3, errors.join('\n'));
+  for (const error of errors) assert.match(error, /^(viewpoint|chart|crux) [a-z-]+: |^topic: /);
+});
+
+test('a body linking to a fact that does not exist is reported', () => {
   const t = soundTopic();
   t.viewpoints[0].body = 'As [shown here](#chart-nope), the sides differ.';
   const errors = validateTopic(t);
@@ -196,13 +181,13 @@ test('rule 12: a body linking to a fact that does not exist is reported', () => 
   );
 });
 
-test('rule 12: a dead citation in a chart\'s body is reported too', () => {
+test('a dead citation in a chart\'s body is reported too', () => {
   const t = soundTopic();
   t.facts[0].body = 'Compare [this](#chart-nope).';
   assert.ok(validateTopic(t).some((e) => e.includes('chart alpha') && e.includes('#chart-nope')));
 });
 
-test('rule 12: a citation of quotes in quotes/ is accepted', () => {
+test('a citation of quotes in quotes/ is accepted', () => {
   const t = soundTopic();
   t.intro = 'See [alpha](#quote-alpha-q,gamma-q).';
   assert.deepEqual(validateTopic(t), []);
@@ -262,7 +247,7 @@ test('a chart\'s own text may link another chart', () => {
   assert.deepEqual(validateTopic(t), []);
 });
 
-/* ------------------------------------------------------- rule 14: series */
+/* ------------------------------------------------------------- series */
 
 function series(over: Partial<Series> = {}): Series {
   return {
@@ -309,11 +294,11 @@ function topicWithSeries(over: Partial<Series> = {}): Topic {
   return t;
 }
 
-test('rule 14: a full-coverage series produces no errors', () => {
+test('a full-coverage series produces no errors', () => {
   assert.deepEqual(validateTopic(topicWithSeries()), []);
 });
 
-test('rule 14: a series trimmed to a window inside its declared coverage fails', () => {
+test('a series trimmed to a window inside its declared coverage fails', () => {
   const t = topicWithSeries();
   t.facts[0].series!.readings[0].lines[0].points.shift();
   const errors = validateTopic(t);
@@ -323,7 +308,7 @@ test('rule 14: a series trimmed to a window inside its declared coverage fails',
   );
 });
 
-test('rule 14: a series that stops short of its declared coverage fails', () => {
+test('a series that stops short of its declared coverage fails', () => {
   const t = topicWithSeries();
   t.facts[0].series!.readings[0].lines[0].points.pop();
   const errors = validateTopic(t);
@@ -333,7 +318,7 @@ test('rule 14: a series that stops short of its declared coverage fails', () => 
   );
 });
 
-test('rule 14: every line of every reading is checked against the coverage', () => {
+test('every line of every reading is checked against the coverage', () => {
   const t = topicWithSeries();
   const reading = t.facts[0].series!.readings[0];
   reading.lines.push({
@@ -350,7 +335,7 @@ test('rule 14: every line of every reading is checked against the coverage', () 
   );
 });
 
-test('rule 14: out-of-order and repeated points are reported', () => {
+test('out-of-order and repeated points are reported', () => {
   const t = topicWithSeries();
   t.facts[0].series!.readings[0].lines[0].points[2].period = '1990';
   const errors = validateTopic(t);
@@ -360,13 +345,13 @@ test('rule 14: out-of-order and repeated points are reported', () => {
   );
 });
 
-test('rule 14: backwards coverage is reported', () => {
+test('backwards coverage is reported', () => {
   const t = topicWithSeries({ coverage: { from: '1993', to: '1990' } });
   const errors = validateTopic(t);
   assert.ok(errors.some((e) => e.includes('coverage runs backwards')), errors.join('\n'));
 });
 
-test('rule 14: an event marked outside the coverage is reported', () => {
+test('an event marked outside the coverage is reported', () => {
   const t = topicWithSeries({
     events: [{ period: '2001', label: 'law takes effect', sources: [] }],
   });
@@ -377,7 +362,7 @@ test('rule 14: an event marked outside the coverage is reported', () => {
   );
 });
 
-test('rule 14: an event inside the final year of a year-precision coverage is accepted', () => {
+test('an event inside the final year of a year-precision coverage is accepted', () => {
   const t = topicWithSeries({
     events: [{ period: '1993-03', label: 'law takes effect', sources: [] }],
   });
@@ -385,7 +370,7 @@ test('rule 14: an event inside the final year of a year-precision coverage is ac
   assert.ok(!errors.some((e) => e.includes('event at')), errors.join('\n'));
 });
 
-test('rule 14: a break annotated outside the coverage is reported', () => {
+test('a break annotated outside the coverage is reported', () => {
   const t = topicWithSeries({
     breaks: [{ period: '2001', label: 'method change', note: 'the source changed basis' }],
   });
@@ -435,7 +420,7 @@ test('a stacked reading adds up: counts, two or more lines on the same periods, 
   assert.ok(stack(s => { s.focus = { from: '1992', label: 'Recent' }; }).some(e => e.includes('focus window')));
 });
 
-test('rule 14: two readings may not share an id', () => {
+test('two readings may not share an id', () => {
   const t = topicWithSeries();
   const s = t.facts[0].series!;
   s.readings.push({ ...s.readings[0] });
@@ -443,7 +428,7 @@ test('rule 14: two readings may not share an id', () => {
   assert.ok(errors.some((e) => e.includes('two readings with id "people"')), errors.join('\n'));
 });
 
-test('rule 14: mixed period granularity orders the way a reader would order it', () => {
+test('mixed period granularity orders the way a reader would order it', () => {
   const t = topicWithSeries({
     coverage: { from: '1990', to: '1993-06' },
     readings: [

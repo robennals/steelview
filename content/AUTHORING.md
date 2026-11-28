@@ -2261,19 +2261,19 @@ them.
 | Rule | Where |
 | --- | --- |
 | Frontmatter shape, field types, URL and date formats | `lib/content/schema.ts` |
-| Every cross-referenced id resolves to a real item | `lib/content/validate.ts:40` and throughout |
+| Every cross-referenced id resolves to a real item | `lib/content/validate.ts` (`validateTopic`) |
 | Every chart, in `charts/` or `extra-charts/`, has at least one source, and every rule on a chart holds for an extra chart too | `lib/content/validate.ts` (`chartErrors`) |
 | A chart file holds exactly one `series`, `comparison` or `figure`, with no `id`, and no report-level field | `lib/content/schema.ts` (`chartFileSchema`) |
 | Every chart in `charts/` is previewed or on a card, and none in `extra-charts/` is; every quote in `quotes/` is cited, on a card or drawn on by a chart in `charts/`, and none in `extra-quotes/` is | `lib/content/validate.ts` (`placementErrors`), run by `pnpm check:integrity` |
 | A quote file has its required fields and no others; every quote id a chart names exists | `lib/content/schema.ts` (`quoteFileSchema`), `lib/content/load.ts` |
 | No chart file takes the id `quotes`, the topic's chart of quotes | `lib/content/validate.ts`, `validateTopic` |
-| Every crux divides ≥2 viewpoints and positions each one | `lib/content/validate.ts:169` |
+| Every crux divides ≥2 viewpoints and positions each one | `lib/content/schema.ts`, `lib/content/validate.ts` (`validateTopic`) |
 | A crux has a tension and no body; its tension is ≤45 words with no figures or links; each position is ≤25 words | `lib/content/validate.ts`, `tensionErrors` |
 | No body links to `#principle-…`: values are stated in prose and weighed in cruxes | `lib/content/validate.ts`, `citationErrors` |
 | Topic has ≥1 chart and ≥2 viewpoints | `lib/content/validate.ts`, `validateTopic` |
 | Series lines span the declared coverage (or the line's own `coverage`) exactly, end to end; the series coverage is the union of its lines' | `lib/content/validate.ts`, `seriesErrors` |
-| Series points strictly ascending, no repeats | `lib/content/validate.ts:267` |
-| Series breaks fall inside the declared coverage | `lib/content/validate.ts:296` |
+| Series points strictly ascending, no repeats | `lib/content/validate.ts`, `seriesErrors` |
+| Series breaks fall inside the declared coverage | `lib/content/validate.ts`, `seriesErrors` |
 | Forecast points are each line's tail, and need a `coverage.note` | `lib/content/validate.ts`, `seriesErrors` |
 | A series `focus` lies inside the coverage, runs forwards and holds two points of some line | `lib/content/validate.ts`, `seriesErrors` |
 | A `notMeasuredSince` band ends after the last point and not after `lastUpdated`, and cites a real source | `lib/content/validate.ts`, `seriesErrors` |
@@ -2307,6 +2307,8 @@ them.
 | Chart values (advisory): a qualified value by its `asPublished`, both ends of a range, against any of the item's sources | `scripts/check-figures.ts`, `lib/content/figure-text.ts` |
 | A viewpoint shows each graph, or each set of quotes, on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
 | A card made with a graph or quotes is one paragraph (M5) | `lib/content/walkthrough.ts` (`cardParagraphErrors`), run by `pnpm check:integrity` |
+| A card's `visual` in the links file resolves to a graph or quotes, and its `kind` and `title` are that chart's | `lib/content/walkthrough.ts` (`cardVisualErrors`), run by `pnpm check:integrity` |
+| A viewpoint's cards and its links-file entries match one to one by heading, no heading used twice; every cited phrase is in the text, and every passage is verified as it now reads | `lib/content/viewpoint-links.ts` (`joinViewpoint`), run by `pnpm check:integrity` |
 
 **Everything else in this document is editorial judgement with no safety net.**
 Nothing checks that a verdict is correct under the 90% test, that a claim is

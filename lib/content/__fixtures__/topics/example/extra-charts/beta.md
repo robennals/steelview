@@ -11,6 +11,8 @@ comparison:
       value: 70
     - label: Broad definition
       value: 30
+observationMarks:
+  definition: {whole: true}
 ---
 ## Observations {#beta--observations-beta}
 

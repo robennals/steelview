@@ -12,14 +12,6 @@ import type { ComponentFigure, Crux, Fact, Figure, FigureOf, ObservationMark, Se
 import { featuredSlides, observationGroups } from './walkthrough';
 import { normaliseWithOffsets } from './source-passage';
 
-/**
- * Check the cross-reference graph of an already-shape-valid topic. Returns one
- * message per violation rather than throwing, so a single run reports every
- * problem in a topic instead of only the first — an author fixing content
- * wants the whole list.
- *
- * Rules are numbered to match the "Validation" section of the design spec.
- */
 /** A crux states a tension and stops: these keep it to that. */
 const MAX_TENSION_WORDS = 45;
 const MAX_HOLDS_WORDS = 25;
@@ -38,6 +30,12 @@ function tensionErrors(crux: Crux): string[] {
   return errors;
 }
 
+/**
+ * Check the cross-reference graph of an already-shape-valid topic. Returns one
+ * message per violation rather than throwing, so a single run reports every
+ * problem in a topic instead of only the first — an author fixing content
+ * wants the whole list.
+ */
 export function validateTopic(topic: Topic): string[] {
   const errors: string[] = [];
   const factById = new Map(topic.facts.map((f) => [f.id, f]));
@@ -55,12 +53,10 @@ export function validateTopic(topic: Topic): string[] {
     errors.push(...tensionErrors(c));
     const positioned = new Set(c.positions.map((p) => p.viewpoint));
     for (const id of c.divides) {
-      // rule 1
       if (!viewpointIds.has(id)) {
         errors.push(`crux ${c.id}: divides references unknown viewpoint "${id}"`);
         continue;
       }
-      // rule 7
       if (!positioned.has(id)) {
         errors.push(`crux ${c.id}: no position given for viewpoint "${id}"`);
       }
@@ -74,7 +70,7 @@ export function validateTopic(topic: Topic): string[] {
     }
   }
 
-  // rule 9 — a page showing "all sides" needs at least a chart to found itself
+  // A page showing "all sides" needs at least a chart to found itself
   // on and two sides to show; catches a mistyped directory name (`crux/`
   // instead of `cruxes/`) that would otherwise ship a silently empty section.
   if (topic.facts.length < 1) {
@@ -98,10 +94,9 @@ export function validateTopic(topic: Topic): string[] {
  */
 function chartErrors(f: Fact, topic: Topic): string[] {
   const errors: string[] = [];
-  // rule 3 — nothing is presented on this page without a quoted source behind it.
+  // Nothing is presented on this page without a quoted source behind it.
   const sourceCount = factSources(f).length;
   if (sourceCount === 0) errors.push(`chart ${f.id}: every chart needs at least one source`);
-  // rule 14
   const datasets = [...(f.series ? [f.series] : []), ...(f.additionalSeries ?? [])];
   for (const series of datasets) errors.push(...seriesErrors(f.id, series, topic.lastUpdated, sourceCount));
   const artifactIds = ['series', ...(f.additionalSeries ?? []).map(s => s.id), ...datasets.flatMap(s => s.readings.map(r => r.id)), ...(f.comparisons ?? []).map(c => c.id)];
@@ -226,7 +221,7 @@ function previewChartErrors(topic: Topic, factById: Map<string, Fact>): string[]
 }
 
 /**
- * Rule 14 — a fact's time series.
+ * A fact's time series.
  *
  * The shape is already guaranteed by the schema: a title, a description, a
  * period label, a declared coverage, at least one reading, each with a unit,

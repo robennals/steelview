@@ -11,6 +11,8 @@ comparison:
       value: 55
     - label: Second group
       value: 45
+observationMarks:
+  window: {whole: true}
 ---
 ## Observations {#gamma--observations-gamma}
 

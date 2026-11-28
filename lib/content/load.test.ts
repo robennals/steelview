@@ -26,9 +26,9 @@ test('loads every item in a topic', async () => {
   assert.equal(topic.slug, 'example');
   assert.equal(topic.title, 'Example');
   assert.equal(topic.intro, 'The introduction to the example topic.');
-  // Its three charts, and the chart of its quotes.
-  assert.equal(topic.facts.length, 4);
-  assert.deepEqual(topic.extraCharts?.map((f) => f.id), ['delta']);
+  // The chart its cards show, and the chart of its quotes; the rest are held in reserve.
+  assert.equal(topic.facts.length, 2);
+  assert.deepEqual(topic.extraCharts?.map((f) => f.id), ['beta', 'delta', 'gamma']);
   assert.equal(topic.viewpoints.length, 2);
   assert.equal(topic.cruxes.length, 1);
 });
@@ -37,7 +37,7 @@ test('an item id is its filename without the extension', async () => {
   const topic = await loadTopic('example', FIXTURES);
   assert.deepEqual(
     topic.facts.map((f) => f.id),
-    ['alpha', 'beta', 'gamma', 'quotes']
+    ['alpha', 'quotes']
   );
 });
 
@@ -45,9 +45,13 @@ test('frontmatter and body are both loaded', async () => {
   const topic = await loadTopic('example', FIXTURES);
   const one = topic.viewpoints.find((v) => v.id === 'one');
   assert.equal(one?.name, 'One');
-  assert.equal(one?.citesFacts, undefined);
   assert.equal(one?.summary, 'The first viewpoint, in a line.');
-  assert.equal(one?.body, '### The argument\n\nThe full argument for viewpoint one.');
+  assert.equal(one?.body, '### The argument\n\n[Alpha is higher in the first group](#quote-alpha-study), which is why it matters now.');
+  assert.deepEqual(one?.visuals?.get('The argument'), { cite: '#chart-alpha/first-group-higher', kind: 'comparison', title: 'Alpha by group' });
+});
+
+test('the example topic passes the publication check', async () => {
+  await assert.doesNotReject(() => loadTopic('example', FIXTURES, { validateIntegrity: true }));
 });
 
 test('an item with no body loads with an empty string body', async () => {
@@ -97,16 +101,40 @@ test('a viewpoint joins its text with its links file, and reports a link left in
 
 test('cross-reference integrity is deferred until the publication check', async () => {
   const root = await fixtureCopy();
-  await writeFile(
-    path.join(root, 'example', 'viewpoints', 'one.md'),
-    '---\nname: One\n---\n[Claim](#quote-ghost).\n'
-  );
+  const links = path.join(root, 'example', 'viewpoints', 'one.links.yaml');
+  await writeFile(links, (await readFile(links, 'utf8')).replace('href: "#quote-alpha-study"', 'href: "#quote-ghost"'));
   await assert.doesNotReject(() => loadTopic('example', root));
   await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), (e: Error) => {
     assert.ok(e instanceof ContentError);
-    assert.match(e.message, /ghost/);
+    assert.equal(e.message, [
+      'Topic "example" has 1 problem(s):',
+      '  - viewpoint one: cites quote "ghost", which is not a quote in this topic',
+    ].join('\n'));
     return true;
   });
+});
+
+test('a links file that does not parse fails the load, naming the file', async () => {
+  for (const text of ['cards: [unclosed\n', 'cards:\n  - heading: The argument\n    citations: not-a-list\n']) {
+    const root = await fixtureCopy();
+    await writeFile(path.join(root, 'example', 'viewpoints', 'one.links.yaml'), text);
+    await assert.rejects(() => loadTopic('example', root), (e: Error) => {
+      assert.ok(e instanceof ContentError, `${e.name}: ${e.message}`);
+      assert.match(e.message, /one\.links\.yaml: /);
+      return true;
+    });
+  }
+});
+
+test('a viewpoint with no links file loads unlinked, and only the publication check reports it', async () => {
+  const root = await fixtureCopy();
+  await rm(path.join(root, 'example', 'viewpoints', 'one.links.yaml'));
+  const one = (await loadTopic('example', root)).viewpoints.find((v) => v.id === 'one')!;
+  assert.equal(one.body, '### The argument\n\nAlpha is higher in the first group, which is why it matters now.');
+  assert.equal(one.visuals?.size, 0);
+  assert.deepEqual(one.linkErrors, ['card "The argument" has no entry in the links file']);
+  assert.deepEqual(one.unverified, ['the summary has not been checked against its evidence', 'card "The argument" has not been checked against its evidence']);
+  await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), ContentError);
 });
 
 test('a topic with no cruxes directory loads with an empty cruxes array', async () => {
@@ -126,12 +154,12 @@ test('a topic with no cruxes directory loads with an empty cruxes array', async 
   );
   await writeFile(
     path.join(dir, 'viewpoints', 'v.md'),
-    '---\nname: V\nacknowledges: [a]\n---\nBody.\n'
+    '---\nname: V\n---\nBody.\n'
   );
-  // Rule 9 needs at least two viewpoints.
+  // A topic needs at least two viewpoints.
   await writeFile(
     path.join(dir, 'viewpoints', 'v2.md'),
-    '---\nname: V2\nacknowledges: [a]\n---\nBody.\n'
+    '---\nname: V2\n---\nBody.\n'
   );
   const topic = await loadTopic('bare', root);
   assert.deepEqual(topic.cruxes, []);
@@ -172,12 +200,12 @@ test('unquoted YAML dates in a quote file normalize to strings, not Date or numb
   );
   await writeFile(
     path.join(dir, 'viewpoints', 'v.md'),
-    '---\nname: V\nacknowledges: [a]\n---\nBody.\n'
+    '---\nname: V\n---\nBody.\n'
   );
-  // Rule 9 needs at least two viewpoints.
+  // A topic needs at least two viewpoints.
   await writeFile(
     path.join(dir, 'viewpoints', 'v2.md'),
-    '---\nname: V2\nacknowledges: [a]\n---\nBody.\n'
+    '---\nname: V2\n---\nBody.\n'
   );
   const topic = await loadTopic('dates', root);
   const fact = topic.facts[0];
@@ -263,8 +291,8 @@ test('a chart names its quotes by id, and the loader reads each as the source it
 
 test('the topic\'s quotes load from quotes/ and extra-quotes/, and a chart of them is added', async () => {
   const topic = await loadTopic('example', FIXTURES);
-  assert.deepEqual(topic.quotes?.map(q => q.id), ['alpha-study', 'beta-note', 'gamma-study']);
-  assert.deepEqual(topic.extraQuotes?.map(q => q.id), ['delta-study']);
+  assert.deepEqual(topic.quotes?.map(q => q.id), ['alpha-study']);
+  assert.deepEqual(topic.extraQuotes?.map(q => q.id), ['beta-note', 'delta-study', 'gamma-study']);
   assert.ok(topic.facts.some(f => f.id === 'quotes'));
   assert.equal(topic.facts.find(f => f.id === 'alpha')?.sources[0].quote, 'Alpha is established.');
 });
