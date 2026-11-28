@@ -1,74 +1,14 @@
 ---
 formerly: integration-outcomes/denmark
 sources:
-  - stance: supports
-    quote: >-
-      Når man ser på gruppens nettobidrag til offentlige finanser i 2019, var gruppen forbundet med en offentlig nettoudgift på ca. 16 mia. kr., svarende til en gennemsnitlig nettoudgift på ca. 21.000 kr. pr. person.
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: supports
-    quote: |-
-      Tabel 2.1 Nettobidrag til de offentlige finanser efter herkomst, 2019
-
-       | Gennemsnitlig nettobidrag (1.000 kr. pr. person) | 1.000 helårspersoner | Nettobidrag (mia. kr.)
-      Alle | 16 | 5.817 | 95
-      Dansk oprindelse | 22 | 5.020 | 112
-      Indvandrere og efterkommere | -21 | 797 | -16
-      Alle indvandrere | 5 | 608 | 3
-      Heraf vestlige lande | 52 | 253 | 13
-      Heraf MENAPT-lande | -79 | 157 | -12
-      Heraf øvrige ikke-vestlige lande | 11 | 198 | 2
-      Alle efterkommere | -102 | 189 | -19
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: complicates
-    quote: >-
-      Indvandrere med asyl som opholdsgrundlag var i gennemsnit forbundet med en nettoudgift på ca. 95.000 kr. pr. person i 2019, mens personer med fx erhverv som opholdsgrundlag i gennemsnit var forbundet med et positivt nettobidrag på ca. 120.000 kr. pr. person, jf. figur 2.9. Det er samtidig særligt indvandrere fra MENAPT- og øvrige ikke-vestlige lande, der er kommet til Danmark med asyl eller familiesammenføring som opholdsgrundlag, hvorimod vestlige indvandrere altovervejende er kommet til landet for at arbejde eller studere, jf. figur 2.10.
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: complicates
-    quote: >-
-      Beregningerne viser, at det gennemsnitlige nettobidrag for indvandrere fra MENAPT-lande i 2019 ville være ca. 55.000 kr. højere pr. person i det hypotetiske scenarie med samme fordeling efter opholdsgrundlag som vestlige indvandrere, om end de fortsat ville være forbundet med et negativt nettobidrag i gennemsnit.
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: complicates
-    quote: >-
-      Opgjort med samme aldersfordeling som personer med dansk oprindelse ville nettobidraget for efterkommere i 2019 i sig selv være ca. 13 mia. kr. højere, mens det ville være ca. 28 mia. kr. lavere for gruppen af indvandrere, jf. kapitel 2 om nettobidraget i 2019.
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: complicates
-    quote: >-
-      Fra 2014 til 2019 er den gennemsnitlige nettoudgift forbundet med indvandrere fra fx MENAPT-lande faldet med ca. 37.000 kr. pr. person, hvilket blandt andet skal ses i sammenhæng med højere beskæftigelsesfrekvens. Regneeksempler peger på, at en stærkere tilknytning til arbejdsmarkedet kan forklare ca. halvdelen af faldet i den gennemsnitlige nettoudgift forbundet med indvandrere fra ikke-vestlige lande fra 2014 til 2019
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: complicates
-    quote: |-
-      Opgørelsen er i udgangspunktet ikke renset for konjunkturer eller andre midlertidige udsving i skatteprovenu mv.
-
-      [...] MENAPT-lande omfatter igennem hele analysen følgende lande: Syrien, Kuwait, Libyen, Saudi-Arabien, Libanon, Somalia, Irak, Qatar, Sudan, Bahrain, Djibouti, Jordan, Algeriet, Forenede Arabiske Emirater, Tunesien, Egypten, Marokko, Iran, Yemen, Mauretanien, Oman, Afghanistan, Pakistan og Tyrkiet.
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
-  - stance: complicates
-    quote: >-
-      Et regneeksempel viser fx, at nettobidraget i 2019 for 25-64-årige indvandrere fra MENAPT-lande ville være ca. 12 mia. kr. højere, hvis gruppen havde samme beskæftigelsesfrekvens som gruppen af 25-64-årige med dansk oprindelse
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
+  - finansministeriet-danish-nar-man-ser-pa
+  - finansministeriet-danish-tabel-nettobidrag-til-de
+  - finansministeriet-danish-indvandrere-med-asyl-som
+  - finansministeriet-danish-beregningerne-viser-det-gennemsnitl
+  - finansministeriet-danish-opgjort-med-samme-aldersfordeling
+  - finansministeriet-danish-fra-til-er-den
+  - finansministeriet-danish-opg-relsen-er-i
+  - finansministeriet-danish-et-regneeksempel-viser-fx
 series:
   title: 'Denmark: net fiscal contribution by origin'
   subtitle: 'DKK thousand per person per year, 2019 prices, 2014–2019'
@@ -81,14 +21,7 @@ series:
     note: >-
       The full range of the Ministry of Finance's register-based series in its latest edition (May 2023). Earlier years are uprated to 2019 prices with nominal GDP. A 2020–2021 update had not been found published. Read from the Internet Archive copy, because fm.dk refused automated fetching.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Tabel 3.2 Nettobidrag til de offentlige finanser opdelt på herkomst, 2014-2019 [...] Gennemsnit, 1.000 kr. pr. person (2019-niveau) [...] Anm.: Tallene er opregnet til 2019-niveau med udviklingen i nominelt BNP.
-    title: 'Økonomisk Analyse: Indvandreres nettobidrag til de offentlige finanser i 2019'
-    url: https://web.archive.org/web/2024/https://fm.dk/media/27067/oekonomisk-analyse_indvandreres-nettobidrag-til-de-offentlige-finanser-i-2019.pdf
-    publisher: Finansministeriet (Danish Ministry of Finance)
-    date: '2023-05'
+  source: finansministeriet-danish-tabel-nettobidrag-til-de-2
   readings:
     - id: denmark-net-contribution
       label: Net contribution per person

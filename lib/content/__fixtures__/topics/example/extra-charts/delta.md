@@ -1,11 +1,5 @@
 ---
-sources:
-  - stance: supports
-    quote: Delta is established.
-    title: A study of delta
-    url: https://example.org/delta
-    publisher: Example Institute
-    date: 2024-06
+sources: [delta-study]
 comparison:
   title: Delta by group
   description: Delta in two groups, 2024.

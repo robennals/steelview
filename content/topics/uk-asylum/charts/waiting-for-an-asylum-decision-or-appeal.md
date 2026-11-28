@@ -1,145 +1,23 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/series
 sources:
-  - stance: supports
-    quote: >-
-      At the end of June 2026 there were 40,168 people (relating to 32,401 cases) awaiting an initial decision, 56% less than at the end of June 2025 and the lowest level since June 2019.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Figure 1 shows that the number of people awaiting an initial decision is at the lowest level since June 2019, falling by 77% from the June 2023 peak of 175,457. However, this remains higher than between 2010 and 2018, where the number of people waiting for a decision grew from 7,240 in December 2010 to 35,855 in December 2018.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      HMCTS-published data shows that the open Asylum/Protection/Revocation of Protection caseload in the First-tier Tribunal (Immigration and Asylum Chamber) has increased from 6,319 at the end of June 2022 to 87,450 at the end of March 2026 (latest available data at time of publication).
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: |-
-      Financial Year | Quarter | Total | Managed Migration | Entry Clearance | Family Visit Visa | Deport and others [note 3] | Deportation Appeals [note 4] | Deprivation of Citizenship | Asylum/Protection/Revocation of Protection [note 5][note 6] | Human Rights [note 5] | EEA Free Movement [note 5]
-      2026/27 | Q1 | 155,798 | 1 | 3 | 0 | [x] | 29 | 294 | 90,341 | 31,459 | 33,671
-    title: >-
-      Tribunals Statistics Quarterly, April to June 2026, main tables: Table FIA_4, First-tier Tribunal (Immigration and Asylum Chamber) total open caseload by case type (column headings and the Q1 2026/27 row)
-    url: https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-april-to-june-2026
-    fileUrl: https://assets.publishing.service.gov.uk/media/6ad7731e8ef5e8a9fc8ed612/Tribunals_Statistics_Quarterly_Accessible_Main_Tables_Q1_2026_27.ods
-    localFile: datasets/assets.publishing.service.gov.uk/Tribunals_Statistics_Quarterly_Accessible_Main_Tables_Q1_2026_27.ods
-    publisher: Ministry of Justice
-    date: '2026-09-10'
-  - stance: complicates
-    quote: >-
-      In the FTTIAC, the mean time taken to clear appeals across all categories was at 65 weeks in the latest quarter, 13 weeks longer compared to the same period a year ago. The mean time for Asylum/Protection was 72 weeks, Human Rights was 74 weeks and EEA Free Movement was 48 weeks.
-    title: 'Tribunal Statistics Quarterly: April to June 2026'
-    url: >-
-      https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-april-to-june-2026/tribunal-statistics-quarterly-april-to-june-2026
-    publisher: Ministry of Justice
-    date: '2026-09-10'
-  - stance: complicates
-    quote: >-
-      Of the disposals made in the FTTIAC this quarter, 45% were determined i.e. a decision was made by a judge at a hearing or on the papers (compared to 50% in Q1 2025/26); 29% were withdrawn (compared to 27% in Q1 2025/26); 17% were struck out for non-payment of the appeal fee (compared to 9% in Q1 2025/26), and 9% were invalid or out of time (compared to 10% in Q1 2025/26). Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection, 42% of Human Rights and 26% of EEA Free Movement appeals were allowed/granted).
-    title: 'Tribunal Statistics Quarterly: April to June 2026'
-    url: >-
-      https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-april-to-june-2026/tribunal-statistics-quarterly-april-to-june-2026
-    publisher: Ministry of Justice
-    date: '2026-09-10'
-  - stance: supports
-    quote: >-
-      After a period of stability in 2022/23 following recovery from the COVID-19 pandemic, receipts rose steeply from Q3 2023/24 driven by increases in Asylum/Protection/Revocation of Protection (AP), due to the Home Office’s work to tackle the backlog of legacy asylum claims. However, receipts have shown early signs of falling again in the latest two quarters.
-    title: 'Tribunal Statistics Quarterly: April to June 2026'
-    url: >-
-      https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-april-to-june-2026/tribunal-statistics-quarterly-april-to-june-2026
-    publisher: Ministry of Justice
-    date: '2026-09-10'
-  - stance: supports
-    quote: >-
-      In 2023, the Home Office made more than four times as many initial asylum decisions as in 2022, mainly in the second half of 2023, which saw nearly 76,000 initial asylum decisions made. However, this shifted pressure into the appeals stage where constraints on legal and judicial capacity created another backlog.
-    title: An analysis of the asylum system (HC 1517)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/12/an-analysis-of-the-asylum-system.pdf
-    publisher: National Audit Office
-    date: '2025-12-10'
-  - stance: supports
-    quote: >-
-      evidence from the Home Office suggests that, in 2024-25, 68% of people who received a refusal at initial decision went on to lodge an appeal.
-    title: An analysis of the asylum system (HC 1517)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/12/an-analysis-of-the-asylum-system.pdf
-    publisher: National Audit Office
-    date: '2025-12-10'
-  - stance: supports
-    quote: >-
-      The number of cases in the asylum system increased more than fourfold over the decade to June 2024, from 55,814 at the end of June 2014 to 224,742 at the end of June 2024 (as shown in Figure 1). Of these, 40% of cases were awaiting an initial decision, whilst the remaining cases will be those awaiting an appeal outcome or removal from the UK.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      A breakdown on the number of cases awaiting an appeal outcome and awaiting removal is not currently available beyond June 2024 due to work on the transition to a new caseworking system, though work is ongoing to reinstate the data and figures.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      The increase in the number of decisions from the YE June 2024 was due to a combination of factors, including an increase in the number of asylum decision makers, and improvements in decision maker productivity.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Initial decisions could not be made for many asylum claims made on or after 7 March 2023 because they were put on hold under the terms of the Illegal Migration Act. The Home Secretary laid a statutory instrument to remove the retrospective application of the Act on 22 July 2024. Since decision making fully resumed in October to December 2024, the number of people awaiting an initial decision has decreased each quarter.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      In October to December 2025, the caseload of asylum appeals, including protection and revocation of protection, stood at 80,333. This was nearly double the caseload in the same period the previous year (41,987). This increase reflects higher volumes of initial asylum decisions flowing into the tribunal system.
-    title: Home Office Annual Report and Accounts 2025 to 2026 (HC 440)
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf
-    publisher: Home Office
-    date: '2026-07-14'
-  - stance: complicates
-    quote: >-
-      In our sample of 5000 people who claimed asylum in January 2023, we found that the claims of more than a third (41%) of people in our sample remain open but are not awaiting an appeal decision or the outcome of further submissions to the Home Office. These claims are not being progressed, and the individuals involved have not been removed from the UK.
-    title: An analysis of the asylum system (HC 1517)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/12/an-analysis-of-the-asylum-system.pdf
-    publisher: National Audit Office
-    date: '2025-12-10'
-  - stance: supports
-    quote: >-
-      16,021 (17%) were in hotel accommodation, 50% lower than at the end of June 2025, and 71% lower than the peak of 56,018 at the end of September 2023
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      The number of people claiming asylum increased between the YE June 2021 and the YE June 2023. This led to an increase in the number of people awaiting an initial decision because there was a comparatively low number of initial decisions until the YE June 2024.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
+  - home-office-end-june-there-were
+  - home-office-figure-shows-number-people
+  - home-office-hmcts-published-data-shows-2
+  - ministry-justice-financial-year-quarter-total
+  - ministry-justice-fttiac-mean-time-taken
+  - ministry-justice-disposals-made-fttiac-quarter
+  - ministry-justice-after-period-stability-following
+  - national-audit-home-office-made-more
+  - national-audit-evidence-home-office-suggests
+  - home-office-number-cases-asylum-system
+  - home-office-breakdown-number-cases-awaiting
+  - home-office-increase-number-decisions-ye
+  - home-office-initial-decisions-could-not
+  - home-office-october-december-caseload-asylum
+  - national-audit-our-sample-people-who
+  - home-office-were-hotel-accommodation-lower
+  - home-office-number-people-claiming-asylum
 series:
   title: 'Waiting for an asylum decision or appeal'
   subtitle: 'Initial decisions and open tribunal appeals, UK, 2015–2026'
@@ -156,16 +34,7 @@ series:
       label: Home Office moves to a new casework system
       note: >-
         Home Office Asy_D03 note: "For data snapshots up to (and including) December 2022, the data extracted includes any claims (still under consideration) which were lodged since 1 April 2006. Due to immigration data being extracted from a new case working system, for data snapshots from (and including) March 2023 onwards, the data extracted includes any claims (still under consideration) which were lodged since 5 March 2007."
-  source:
-    stance: supports
-    quote: 'Asy_D03: Asylum claims awaiting a decision, 2010 Q2 to 2026 Q2 - dataset'
-    title: >-
-      Asylum claims awaiting a decision detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2bcb0504df9f2c897ff/asylum-claims-awaiting-decision-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-awaiting-decision-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d03-asylum-claims
   readings:
     - id: queue
       label: People and appeals waiting
@@ -173,17 +42,7 @@ series:
       valueLabel: Waiting at the end of the quarter
       note: >-
         The initial-decision line is people; the appeals line is open appeals. They are shown together to show where the queue sits, not to be added into one total.
-      source:
-        stance: supports
-        quote: >-
-          Table_FIA_4 - First-tier Tribunal (Immigration and Asylum Chamber) - Total open caseload by case type, 2015/16 to Q1 2026/27 [note 1][note 2][note 7]
-        title: >-
-          Tribunals Statistics Quarterly, April to June 2026, main tables: Table FIA_4
-        url: https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-april-to-june-2026
-        fileUrl: https://assets.publishing.service.gov.uk/media/6ad7731e8ef5e8a9fc8ed612/Tribunals_Statistics_Quarterly_Accessible_Main_Tables_Q1_2026_27.ods
-        localFile: datasets/assets.publishing.service.gov.uk/Tribunals_Statistics_Quarterly_Accessible_Main_Tables_Q1_2026_27.ods
-        publisher: Ministry of Justice
-        date: '2026-09-10'
+      source: ministry-justice-table-fia-first-tier-2
       lines:
         - name: People awaiting an initial decision
           glossary: initial-decision

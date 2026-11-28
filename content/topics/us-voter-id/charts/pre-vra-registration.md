@@ -1,38 +1,9 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/pre-vra-registration
 sources:
-  - stance: supports
-    quote: >-
-      According to estimates by the Attorney General during hearings on the Act, registration of voting-age Negroes in Alabama rose only from 14.2% to 19.4% between 1958 and 1964; in Louisiana it barely inched ahead from 31.7% to 31.8% between 1956 and 1965; and in Mississippi it increased only from 4.4% to 6.4% between 1954 and 1964. In each instance, registration of voting-age whites ran roughly 50 percentage points or more ahead of Negro registration.
-    title: South Carolina v. Katzenbach, 383 U.S. 301 (1966)
-    url: https://static.case.law/us/383/html/0301-01.html
-    publisher: Supreme Court of the United States (via Caselaw Access Project)
-    date: '1966-03-07'
-  - stance: supports
-    quoteUnit: '%'
-    quote: |-
-      The following chart, compiled from the Senate and House Reports, compares voter registration numbers from 1965 to those from 2004 in the six originally covered States. These are the numbers that were before Congress when it reauthorized the Act in 2006:
-
-      | 1965 White | 1965 Black | 1965 Gap | 2004 White | 2004 Black | 2004 Gap
-      Alabama | 69.2 | 19.3 | 49.9 | 73.8 | 72.9 | 0.9
-      Georgia | 62.[6] | 27.4 | 35.2 | 63.5 | 64.2 | -0.7
-      Louisiana | 80.5 | 31.6 | 48.9 | 75.1 | 71.1 | 4.0
-      Mississippi | 69.9 | 6.7 | 63.2 | 72.3 | 76.1 | -3.8
-      South Carolina | 75.7 | 37.3 | 38.4 | 74.4 | 71.1 | 3.3
-      Virginia | 61.1 | 38.3 | 22.8 | 68.2 | 57.4 | 10.8
-
-      … There is no doubt that these improvements are in large part because of the Voting Rights Act.
-    title: Shelby County v. Holder, 570 U.S. 529 (2013)
-    url: https://static.case.law/us/570/html/0529-01.html
-    publisher: Supreme Court of the United States (via Caselaw Access Project)
-    date: '2013-06-25'
-  - stance: supports
-    quote: >-
-      The most glaring case was Londonderry County Borough, where sixty per cent of the adult population was Catholic but where sixty per cent of the seats on the Corporation were held by Unionists. … In practice therefore it excluded from the local government franchise about one-quarter of those entitled to vote at Stormont elections, where adult universal suffrage operates.
-    title: 'Disturbances in Northern Ireland: Report of the Commission Appointed by the Governor of Northern Ireland (Cameron Report), chapter 12'
-    url: https://cain.ulster.ac.uk/hmso/cameron2.htm
-    publisher: HMSO (via CAIN, Ulster University)
-    date: '1969-09'
+  - supreme-court-according-estimates-attorney-general
+  - supreme-court-following-chart-compiled-senate
+  - hmso-via-most-glaring-case-londonderry
 figure:
   kind: barChart
   title: Black voter registration before 1965

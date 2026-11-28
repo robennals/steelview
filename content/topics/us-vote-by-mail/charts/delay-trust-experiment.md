@@ -2,29 +2,9 @@
 formerly: confidence-and-disputed-results/delay-trust-experiment
 sources:
   # 21
-  - stance: supports
-    quote: >-
-      Using a preregistered survey experiment of nearly 10,000 Americans, this article shows that informing voters about longer-than-expected vote counting time induces a large, significant decrease in trust in the election. However, viewing a “prebunking” video in advance of being informed of the delay in results more than makes up for the delay-induced decrease in election trust. Our findings have two important implications. First, unexpected delays in calling elections induce distrust even without misinformation from third parties. Second, providing voters with information about vote counting and the legitimate reasons for delays increases trust and mitigates the distrust induced by delays. ... “How much do you trust election results in the state of Arizona?” ... Table 2. Percent trusting elections in Arizona “some” or “a lot” in each experimental condition. No delay info + no prebunk 66.7% Delay info + no prebunk 60.2% No delay info + prebunk video 69.1% Delay info + prebunk 64.1% ... Republican respondents exhibit a decline in trust almost three times as large as Democrats and Independents in response to the delay messaging (3.6% points for Democrats, 9.6 for Republicans). ... a basic prebunking intervention with a simple message from the Arizona Secretary of State is enough to counteract much of the decrease in trust induced by delayed election results.
-    title: 'Voters distrust delayed election results, but a prebunking message inoculates against distrust (PNAS Nexus 3(10), pgae414)'
-    url: https://doi.org/10.1093/pnasnexus/pgae414
-    publisher: 'PNAS Nexus (Mackenzie Lockhart, Jennifer Gaudette, Seth J. Hill, Thad Kousser, Mindy Romero and Laura Uribe)'
-    date: '2024-10-15'
-  # 22
-  - stance: supports
-    quote: >-
-      "Just by the way the vote counts progressed, people believed that voter fraud was more likely." ... "reversing the pattern, where a candidate takes the lead and keeps the lead, lessens beliefs in fraud." ... "Counting these mail-in votes earlier could prevent such a drastic change in results near the end of an election."
-    title: 'Unconscious Cognitive Processes May Fuel Election Fraud Beliefs (on Vaz, Ingendahl, Mata and Alves, "Stop the Count!", Psychological Science 36(8), 676–688)'
-    url: https://www.psychologicalscience.org/news/2025-oct-election-fraud.html
-    publisher: Association for Psychological Science
-    date: '2025-10-20'
-  # 23
-  - stance: supports
-    quote: >-
-      the scientists conducted a series of seven studies with participants from the United States and the United Kingdom. ... The researchers used the actual vote-count progression from the 2020 presidential election in the state of Georgia ... Observing a candidate come from behind to win late in the count made participants more suspicious of fraud.
-    title: A common cognitive bias is fueling distrust in election outcomes, according to new psychology research
-    url: https://www.psypost.org/a-common-cognitive-bias-is-fueling-distrust-in-election-outcomes-according-to-new-psychology-research/
-    publisher: PsyPost (Karina Petrova)
-    date: '2025-10-22'
+  - pnas-nexus-using-preregistered-survey-experiment
+  - association-psychological-just-way-vote-counts
+  - psypost-karina-scientists-conducted-series-seven
 comparison:
   title: 'Trust after a slow count, in an experiment'
   subtitle: 'Share trusting Arizona election results, by what respondents were told, 2023 survey experiment'

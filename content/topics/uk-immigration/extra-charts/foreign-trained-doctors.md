@@ -1,27 +1,9 @@
 ---
 formerly: work-and-study-routes/foreign-trained-doctors
 sources:
-  - stance: supports
-    quote: >-
-      Foreign-trained doctors represented, on average, 20% of the medical workforce across OECD countries in 2023, up from 16% in 2010 (Figure 8.23). Their numbers rose faster than those of domestically trained physicians in almost every member country, pushing their share upwards. The proportion varied considerably in 2023, from 1% or lower in Lithuania and Italy to more than 40% in Switzerland, New Zealand, Ireland and Norway, and 59% in Israel.
-    title: 'Health at a Glance 2025: OECD Indicators'
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: '2025-11-13'
-  - stance: supports
-    quote: >-
-      The United Kingdom admitted more than 18 000 foreign-trained doctors in 2023, its highest annual intake on record and a three-fold increase from 2010.
-    title: 'Health at a Glance 2025: OECD Indicators'
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: '2025-11-13'
-  - stance: complicates
-    quote: >-
-      Growing reliance on foreign-trained physicians has taken place alongside an expansion of domestic training capacity. Between 2010 and 2023, domestically trained doctors still made up most of the growth in physician numbers in most OECD Members (Figure 8.24). Yet in five countries foreign-trained doctors drove more than half of the increase – notably in Switzerland (86%), Norway (70%) and Ireland (57%). Across OECD countries, foreign-trained doctors accounted for roughly one-third of the total growth in physicians’ numbers.
-    title: 'Health at a Glance 2025: OECD Indicators'
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: '2025-11-13'
+  - oecd-foreign-trained-doctors-represented
+  - oecd-united-kingdom-admitted-more
+  - oecd-growing-reliance-foreign-trained
 comparison:
   title: 'Foreign-trained doctors across the OECD'
   subtitle: 'Share trained abroad, 2023 or the latest year'

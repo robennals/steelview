@@ -11,11 +11,11 @@ cards:
   - heading: The President has ordered new rules for mail ballots
     citations:
       - phrase: "The President has signed two orders setting rules for mail ballots: one on return deadlines, one on a Postal Service ballot rule"
-        href: "#chart-federal-laws/president-ordered-mail-rules"
+        href: "#quote-congressional-research-president-donald-trump-issued,federal-register-united-states-postal-service,civil-rights-july-district-judge-casper,supreme-court-application-stay-presented-justice"
       - phrase: A court ruled that the 2025 order's deadline rules went beyond his power
-        href: "#chart-holdings/eo-14248-deadlines-enjoined"
+        href: "#quote-civil-rights-however-remaining-states-court,civil-rights-july-district-judge-casper"
       - phrase: A court has blocked the Postal Service rule he ordered, for November 2026
-        href: "#chart-live-measures/usps-rule-blocked"
+        href: "#quote-brennan-center-august-district-court-granted,supreme-court-application-stay-presented-justice"
     verification:
       status: verified
       textHash: 86b9743a4a0c
@@ -23,11 +23,11 @@ cards:
   - heading: The Constitution names state legislatures and Congress, not the President
     citations:
       - phrase: The Constitution's Elections Clause names state legislatures and Congress, not the President
-        href: "#chart-holdings/elections-clause-text"
+        href: "#quote-legal-information-times-places-manner-holding,legal-information-every-bill-which-shall,supreme-court-we-asked-decide-whether"
       - phrase: the Supreme Court let the March 2026 order go ahead
-        href: "#chart-federal-actions/eo-14399-stands"
+        href: "#quote-supreme-court-order-internal-directive-president,supreme-court-courts-disposition-application-does,supreme-court-todays-decision-does-not"
       - phrase: it did not decide whether the order was lawful
-        href: "#chart-holdings/no-merits-ruling"
+        href: "#quote-supreme-court-courts-disposition-application-does,supreme-court-application-stay-presented-justice,civil-rights-however-remaining-states-court,civil-rights-july-district-judge-casper"
     verification:
       status: verified
       textHash: 753d3679bdb6
@@ -39,13 +39,13 @@ cards:
       title: State rules on who may vote by mail
     citations:
       - phrase: States have changed their mail-voting rules in both directions
-        href: "#chart-state-rules-on-who-may-vote-by-mail/states-moved-both-ways"
+        href: "#quote-national-conference-table-absentee-mail-voting-2,national-conference-eight-states-washington-d,utah-state-voting-mail-requires-registered"
       - phrase: Oregon's all-mail system came from its own voters, who voted for it directly
-        href: "#chart-adoption/oregon-by-initiative"
+        href: "#quote-national-conference-eight-states-washington-d,congressional-research-according-national-conference-state"
       - phrase: Utah, after years of mailing every voter a ballot, is moving to mail ballots only on request
-        href: "#chart-adoption/utah-all-mail-and-opt-in"
+        href: "#quote-national-conference-eight-states-washington-d,u-s-overview-table-mail-voting,utah-state-voting-mail-requires-registered"
       - phrase: three states ended their extra days for late ballots in 2025
-        href: "#chart-federal-actions/receipt-deadlines-swung-back"
+        href: "#quote-national-conference-table-absentee-mail-voting,national-conference-thirty-five-states-require-2"
     verification:
       status: verified
       textHash: 5135e8b41d68
@@ -57,9 +57,9 @@ cards:
       title: How voters say they voted
     citations:
       - phrase: Mail voting is mainly a Western practice
-        href: "#chart-how-voters-say-they-voted/west-votes-by-mail"
+        href: "#quote-u-s-table-method-voting-selected-2,u-s-table-method-voting-selected-3,u-s-table-method-voting-selected-4"
       - phrase: In much of the South, mail ballots are a small share of the vote
-        href: "#chart-state-mail-share/low-mail-states"
+        href: "#quote-u-s-overview-table-mail-voting"
     verification:
       status: verified
       textHash: d872df00c910
@@ -67,25 +67,25 @@ cards:
   - heading: Congress may set rules, but should do so only where states cannot
     citations:
       - phrase: Congress already sets mail-ballot rules for military and overseas voters
-        href: "#chart-federal-laws/congress-set-uocava-rules"
+        href: "#quote-u-s-uniformed-overseas-citizens-absentee,legal-information-each-state-shall-permit"
       - phrase: Congress has strong power over federal elections
-        href: "#chart-holdings/congress-power-paramount"
+        href: "#quote-supreme-court-power-congress-over-times,supreme-court-arizona-correct-elections-clause"
       - phrase: Bills now in Congress would push mail voting in opposite directions
-        href: "#chart-federal-laws/bills-on-both-sides"
+        href: "#quote-congressional-research-president-donald-trump-issued"
       - phrase: national bills from both parties have stalled in the Senate
-        href: "#chart-senate-votes/national-bills-stalled"
+        href: "#quote-congressional-research-september-senator-klobuchar-introduce,united-states-not-agreed-motion-invoke,united-states-vote-number-vote-date,congressional-research-president-donald-trump-issued"
     verification:
       status: verified
       textHash: fd193d916198
       checkedAt: 2026-11-20
   - heading: So each state's voters, not the White House, should set their mail rules
     visual:
-      cite: "#chart-watson/watson-left-it-to-legislatures"
+      cite: "#quote-us-supreme-policy-arguments-properly-directed,us-supreme-election-day-deadline-avoids,us-supreme-question-today-not-whether"
       kind: quotes
       title: What did the Supreme Court say about ballot deadlines in Watson v. RNC?
     citations:
       - phrase: belong to lawmakers, not courts
-        href: "#chart-watson/watson-left-it-to-legislatures"
+        href: "#quote-us-supreme-policy-arguments-properly-directed,us-supreme-election-day-deadline-avoids,us-supreme-question-today-not-whether"
     verification:
       status: verified
       textHash: 7de8a9a41db2

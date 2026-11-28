@@ -1,33 +1,9 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/hate-crime-monthly
 sources:
-  - stance: supports
-    quote: |-
-      These ‘spikes’ coincided with certain events. In the last year, there were elevated levels of these aggravated offences from May to October 2025, which coincided with an increased number of protests and incidents of public disorder. There was also a spike in March 2026, following the beginning of the USA-Iran conflict on the 28 February. The largest spike was seen in August 2024, following the Southport murders on the 29 July and the subsequent disorder and related protests in certain towns and cities across England. There were 10,158 racially or religiously aggravated offences recorded in August 2024, the highest monthly total ever recorded. Previous spikes in racially or religiously aggravated offences were also observed:
-      - following the start of the Israel-Hamas conflict in October 2023 …
-      - July 2017, following the terrorist attacks seen that year …
-      - around the time of the EU Referendum
-    title: 'Hate crime, England and Wales, year ending March 2026'
-    url: >-
-      https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026/hate-crime-england-and-wales-year-ending-march-2026
-    publisher: Home Office
-    date: '2026-10-08'
-  - stance: complicates
-    quote: >-
-      However, as mentioned above it is known that police recorded crime data has been heavily affected by improvements in crime recording by the police over recent years, so data from the police is limited in assessing longer-term trends in hate crime.
-    title: 'Hate crime, England and Wales, year ending March 2026'
-    url: >-
-      https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026/hate-crime-england-and-wales-year-ending-march-2026
-    publisher: Home Office
-    date: '2026-10-08'
-  - stance: complicates
-    quote: >-
-      Trends in police recorded and CSEW hate crime have been notably different over the time periods that both data sources are available. Police recorded hate crime has risen, while the CSEW has shown a fall over the longer-term. The main reason for this difference will be due to the improvements to recording processes and practices made by the police since 2014.
-    title: 'Hate crime, England and Wales, year ending March 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2025/hate-crime-england-and-wales-year-ending-march-2025
-    publisher: Home Office
-    date: '2025-10-09'
+  - home-office-these-spikes-coincided-certain
+  - home-office-however-mentioned-above-known
+  - home-office-trends-police-recorded-csew
 series:
   title: 'Hate crime in England and Wales'
   subtitle: 'Recorded by police, 2015–2026, and reported by victims, 2007–2025'
@@ -46,30 +22,7 @@ series:
     note: >-
       Police figures are the full monthly range the Home Office publishes, April 2015 to March 2026; the Home Office says police data have been "heavily affected by improvements in crime recording". Crime Survey figures are every estimate the Home Office has published, each the average of the survey years it pools, plotted at the middle of them.
   breaks: []
-  source:
-    stance: supports
-    quote: |-
-      Appendix Table 6: Number of racially or religiously aggravated offences recorded by the police, by month, England and Wales, April 2015 to March 2026
-
-      Month | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026
-      January |  | 3,092 | 3,437 | 4,026 | 4,291 | 4,759 | 4,130 | 5,469 | 5,277 | 5,550 | 5,963 | 6,394
-      February |  | 3,096 | 3,588 | 3,809 | 4,552 | 4,976 | 4,164 | 5,262 | 5,328 | 5,705 | 5,771 | 6,383
-      March |  | 3,488 | 4,433 | 4,787 | 5,555 | 5,112 | 5,649 | 6,459 | 6,155 | 6,456 | 7,007 | 8,049
-      April | 3,521 | 3,415 | 4,384 | 4,892 | 5,419 | 4,052 | 6,249 | 6,605 | 6,045 | 6,308 | 7,075 |
-      May | 3,521 | 3,842 | 5,129 | 5,577 | 5,524 | 5,112 | 7,128 | 7,238 | 7,016 | 7,665 | 7,907 |
-      June | 3,614 | 4,268 | 6,154 | 5,745 | 5,393 | 7,256 | 7,892 | 6,756 | 7,165 | 7,425 | 8,134 |
-      July | 3,907 | 5,670 | 5,586 | 6,151 | 6,218 | 7,358 | 8,554 | 7,361 | 6,955 | 8,049 | 8,768 |
-      August | 3,599 | 4,564 | 4,945 | 5,114 | 5,620 | 7,221 | 7,046 | 7,240 | 6,520 | 10,158 | 8,666 |
-      September | 3,332 | 4,371 | 4,535 | 4,857 | 5,183 | 6,283 | 7,037 | 6,116 | 6,522 | 7,162 | 8,704 |
-      October | 3,591 | 4,125 | 4,690 | 5,125 | 5,346 | 5,511 | 6,984 | 6,241 | 7,099 | 6,916 | 8,504 |
-      November | 3,617 | 3,768 | 4,273 | 4,765 | 4,918 | 4,748 | 6,599 | 5,947 | 6,485 | 6,448 | 7,243 |
-      December | 3,490 | 3,771 | 4,061 | 4,713 | 4,936 | 4,560 | 5,793 | 5,231 | 5,878 | 5,771 | 6,898 |
-    title: 'Hate crime, England and Wales, 2025 to 2026: appendix tables (table 6)'
-    url: https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026
-    fileUrl: https://assets.publishing.service.gov.uk/media/6ac60c50d9c21d62c022680c/hate-crime-england-and-wales-2025-to-2026-appendix-tables.ods
-    localFile: datasets/assets.publishing.service.gov.uk/hate-crime-england-and-wales-2025-to-2026-appendix-tables.ods
-    publisher: Home Office
-    date: '2026-10-08'
+  source: home-office-appendix-table-number-racially
   readings:
     - id: hate-monthly
       label: Recorded by police, offences a month
@@ -351,20 +304,7 @@ series:
       valueLabel: Hate crime incidents a year, thousands, three-year averages
       note: >-
         Estimates from the Crime Survey for England and Wales, all five monitored strands of hate crime. Each pools survey years, plotted at the middle of them: April 2007 to March 2009 at 2008, then April 2009 to March 2012 at 2010, April 2012 to March 2015 at 2013, April 2015 to March 2018 at 2016, April 2017 to March 2020 at 2018 and April 2022 to March 2025 at 2023. There is no estimate for the pandemic years.
-      source:
-        stance: complicates
-        quote: |-
-          Figure 3.1: Estimated number of annual incidents of hate crimes (thousands), April 2007 to March 2009 CSEW to April 2022 to March 2025 CSEW
-
-          307 | 266 | 222 | 184 | 190 | 176
-          2007/08 and 2008/09 | 2009/10 to 2011/12 | 2012/13 to 2014/15 | 2015/16 to 2017/18 | 2017/18 to 2019/20 | 2022/23 to 2024/25
-
-          … over the longer-term, the number of hate crime incidents has fallen, by 43% between the combined April 2007 and March 2009 surveys (307,000 incidents) and the latest estimate of 176,000
-        title: 'Hate crime, England and Wales, year ending March 2025 (figure 3.1)'
-        url: https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2025/hate-crime-england-and-wales-year-ending-march-2025
-        fileUrl: https://assets.publishing.service.gov.uk/media/68e35f238c1db6022d0ca0f3/Picture13.svg
-        publisher: Home Office
-        date: '2025-10-09'
+      source: home-office-figure-estimated-number-annual
       lines:
         - name: Hate crime incidents
           coverage:

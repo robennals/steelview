@@ -1,39 +1,10 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/europe-change
 sources:
-  - stance: complicates
-    quote: >-
-      The Central Mediterranean saw the steepest decline, with detections down by 56% compared with the same period last year. The Western Mediterranean was the only major route to record an increase, with detections up by 26%. Detections on the Western African route rose sharply in September, although the route remains down by 45% over the nine months.
-    title: >-
-      Frontex: Irregular border crossings into the EU down 1/3 in the first nine months of 2026
-    url: >-
-      https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-into-the-eu-down-1-3-in-the-first-nine-months-of-2026-7YMDmt
-    publisher: Frontex
-    date: '2026-10-19'
-  - stance: supports
-    quote: >-
-      Asy_D01: Asylum claims, 2001 Q1 to 2026 Q2 - dataset
-    title: >-
-      Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: 1. These statistics are taken from provisional operational data and are subject to change. They may differ from figures published in the final official statistics on Illegal entry routes to the UK, which will have undergone a more thorough quality assurance process.
-    title: "Migrants detected crossing the English Channel in small boats: time series (23 October 2026)"
-    url: https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats
-    fileUrl: https://assets.publishing.service.gov.uk/media/6adb41a0b62d80a107bc5c3f/23_October_2026_Small_boats_-_time_series.ods
-    localFile: datasets/assets.publishing.service.gov.uk/23_October_2026_Small_boats_-_time_series.ods
-    publisher: Home Office
-    date: 2026-10-23
-  - stance: supports
-    quote: Attempts detected on exit towards the UK across the Channel, which include both those who reached the UK and those prevented from leaving, fell by 43% to some 30 900, with around 4 500 recorded in September.
-    title: "Frontex: Irregular border crossings into the EU down 1/3 in the first nine months of 2026"
-    url: https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-into-the-eu-down-1-3-in-the-first-nine-months-of-2026-7YMDmt
-    publisher: Frontex
-    date: 2026-10-19
+  - frontex-central-mediterranean-saw-steepest
+  - home-office-asy-d01-asylum-claims
+  - home-office-these-statistics-taken-provisional
+  - frontex-attempts-detected-exit-towards
 comparison:
   title: 'Change in irregular crossings'
   subtitle: 'January to August 2026 against the same months of 2025, EU and UK'

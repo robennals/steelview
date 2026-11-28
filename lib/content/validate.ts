@@ -1,7 +1,8 @@
 import { extentValues, pointValue, type FigureNumber } from '@/components/report/qualified';
 import { appliedFilters, slice } from '@/components/report/slice';
 import { observationTargets } from './chart-observations';
-import { citedFactTargets, neededClaims } from './markdown';
+import { citedFactTargets, citedQuotes, neededClaims } from './markdown';
+import { QUOTES_CHART } from './quotes';
 import { mapAreaIds, mapAreas } from './map-presets';
 import { PARTIAL_DATE, comparePeriods, datePlacement } from './period';
 import { PREVIEW_FIGURE_KINDS, factSlides, isPreviewable, previewTarget, slideGroups } from './preview';
@@ -46,6 +47,8 @@ export function validateTopic(topic: Topic): string[] {
   for (const f of topic.facts) {
     if (extraIds.has(f.id)) errors.push(`chart ${f.id}: is in both charts/ and extra-charts/`);
   }
+  // The loader adds the topic's chart of quotes under this id.
+  if ([...topic.facts, ...(topic.extraCharts ?? [])].filter(f => f.id === QUOTES_CHART).length > 1) errors.push(`chart ${QUOTES_CHART}: the id is the topic's chart of quotes; rename the file`);
   for (const f of [...topic.facts, ...(topic.extraCharts ?? [])]) errors.push(...chartErrors(f, topic));
 
   for (const c of topic.cruxes) {
@@ -135,38 +138,57 @@ function chartErrors(f: Fact, topic: Topic): string[] {
   return errors;
 }
 
-/**
- * The ids of the charts the topic uses: those its home page previews, its
- * viewpoints' cards are made with, or its viewpoints, cruxes and introduction
- * cite. These, and only these, belong in `charts/`.
- */
-export function usedChartIds(topic: Topic): Set<string> {
-  const cited = [
-    topic.intro,
-    ...topic.viewpoints.flatMap(v => [v.summary ?? '', v.body, ...[...(v.visuals?.values() ?? [])].map(visual => `[visual](${visual.cite})`)]),
-    ...topic.cruxes.flatMap(c => [c.body, ...c.positions.map(p => p.holds)]),
-  ].flatMap(text => citedFactTargets(text).map(({ id }) => id));
-  return new Set([...(topic.previewCharts ?? []).map(p => p.chart), ...cited]);
+/** The charts and quotes a viewpoint's cards name in its links file: `#chart-<id>/…` or `#quote-<id>,…`. */
+function namedVisuals(topic: Topic): { charts: string[]; quotes: string[] } {
+  const cites = topic.viewpoints.flatMap(v => [...(v.visuals?.values() ?? [])].map(visual => visual.cite));
+  return {
+    charts: cites.flatMap(cite => cite.match(/^#chart-([a-z0-9-]+)\//)?.[1] ?? []),
+    quotes: cites.flatMap(cite => cite.match(/^#quote-([a-z0-9,-]+)$/)?.[1].split(',') ?? []),
+  };
 }
 
 /**
- * `charts/` holds what the topic uses and `extra-charts/` the rest, so an
- * agent choosing a chart for a viewpoint can see which are already on the
- * page and which are held in reserve.
+ * The ids of the charts the topic uses: those its home page previews and its
+ * viewpoints' cards are made with. These, and only these, belong in `charts/`.
  */
-function chartPlacementErrors(topic: Topic): string[] {
-  const used = usedChartIds(topic);
-  const extra = new Set((topic.extraCharts ?? []).map(f => f.id));
+export function usedChartIds(topic: Topic): Set<string> {
+  return new Set([...(topic.previewCharts ?? []).map(p => p.chart), ...namedVisuals(topic).charts]);
+}
+
+/**
+ * The ids of the quotes the topic uses: those its viewpoints cite, its cards
+ * show, and its charts in `charts/` draw on. These, and only these, belong in
+ * `quotes/`.
+ */
+export function usedQuoteIds(topic: Topic): Set<string> {
+  const cited = [topic.intro, ...topic.viewpoints.flatMap(v => [v.summary ?? '', v.body]), ...topic.cruxes.flatMap(c => [c.body, ...c.positions.map(p => p.holds)])]
+    .flatMap(text => citedQuotes(text).flatMap(({ ids }) => ids));
+  const drawn = topic.facts.filter(f => f.id !== QUOTES_CHART).flatMap(f => factSources(f).flatMap(source => source.id ?? []));
+  return new Set([...cited, ...namedVisuals(topic).quotes, ...drawn]);
+}
+
+/**
+ * `charts/` and `quotes/` hold what the topic uses, and `extra-charts/` and
+ * `extra-quotes/` the rest, so an agent choosing evidence for a viewpoint can
+ * see what is already on the page and what is held in reserve.
+ */
+function placementErrors(topic: Topic): string[] {
+  const charts = usedChartIds(topic);
+  const extraCharts = new Set((topic.extraCharts ?? []).map(f => f.id));
+  const quotes = usedQuoteIds(topic);
+  const extraQuotes = new Set((topic.extraQuotes ?? []).map(q => q.id));
   return [
-    ...topic.facts.filter(f => !used.has(f.id)).map(f => `chart ${f.id}: no preview, card or citation uses it — move it to extra-charts/`),
-    ...[...used].filter(id => extra.has(id)).map(id => `chart ${id}: is used by the topic but is in extra-charts/ — move it to charts/`),
+    ...topic.facts.filter(f => f.id !== QUOTES_CHART && !charts.has(f.id)).map(f => `chart ${f.id}: no preview or card shows it — move it to extra-charts/`),
+    ...[...charts].filter(id => extraCharts.has(id)).map(id => `chart ${id}: a preview or card shows it, but it is in extra-charts/ — move it to charts/`),
+    ...(topic.quotes ?? []).filter(q => !quotes.has(q.id)).map(q => `quote ${q.id}: no citation, card or chart in charts/ uses it — move it to extra-quotes/`),
+    ...[...quotes].filter(id => extraQuotes.has(id)).map(id => `quote ${id}: the topic uses it, but it is in extra-quotes/ — move it to quotes/`),
   ];
 }
 
 /**
  * A topic's home-page preview charts resolve, appear once each, are each on a
  * viewpoint's card, and between them represent every viewpoint: each viewpoint
- * must cite, inline, the fact behind at least one of them. Whether that chart is among the viewpoint's
+ * must show one of them on a card, or cite a quote one of them draws on. Whether that chart is among the viewpoint's
  * *strongest* evidence stays an editorial judgement (AUTHORING.md).
  */
 function previewChartErrors(topic: Topic, factById: Map<string, Fact>): string[] {
@@ -191,9 +213,13 @@ function previewChartErrors(topic: Topic, factById: Map<string, Fact>): string[]
     seen.add(key);
   }
   const previewed = new Set(previews.map(p => p.chart));
+  // A viewpoint is represented by a preview chart it shows on a card, or rests on: one drawn from a quote it cites.
+  const previewQuotes = new Set(previews.flatMap(p => (factById.get(p.chart) ? factSources(factById.get(p.chart)!).flatMap(s => s.id ?? []) : [])));
   for (const v of topic.viewpoints) {
-    if (!citedFactTargets(v.body).some(({ id }) => previewed.has(id))) {
-      errors.push(`topic: viewpoint ${v.id} cites none of the preview charts — add a chart it relies on to previewCharts`);
+    const shows = [...(v.visuals?.values() ?? [])].some(({ cite }) => previewed.has(cite.match(/^#chart-([a-z0-9-]+)\//)?.[1] ?? ''));
+    const restsOn = citedQuotes(v.body).some(({ ids }) => ids.some(id => previewQuotes.has(id)));
+    if (!shows && !restsOn) {
+      errors.push(`topic: viewpoint ${v.id} neither shows a preview chart on a card nor cites a quote one draws on — add a chart it relies on to previewCharts`);
     }
   }
   return errors;
@@ -1093,10 +1119,22 @@ function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
   };
 
   const anyChart = new Map([...factById, ...extraById]);
-  check('topic intro', topic.intro, factById);
   for (const f of [...topic.facts, ...(topic.extraCharts ?? [])]) check(`chart ${f.id}`, f.body, anyChart);
 
-  for (const v of topic.viewpoints) check(`viewpoint ${v.id}`, v.body, factById);
+  // What a reader is shown cites quotes, which must be in quotes/; a card names its chart in its links file.
+  const quotes = new Set((topic.quotes ?? []).map(q => q.id));
+  const extraQuotes = new Set((topic.extraQuotes ?? []).map(q => q.id));
+  const readerFacing: Array<[string, string]> = [['topic intro', topic.intro], ...topic.viewpoints.map((v): [string, string] => [`viewpoint ${v.id}`, v.body])];
+  for (const [what, body] of readerFacing) {
+    check(what, body, factById);
+    for (const { id } of citedFactTargets(body)) errors.push(`${what}: cites "#chart-${id}" — cite the quotes that back the claim, and name a card's chart in its links file`);
+    for (const id of citedQuotes(body).flatMap(({ ids }) => ids)) {
+      if (quotes.has(id)) continue;
+      errors.push(extraQuotes.has(id)
+        ? `${what}: cites quote "${id}", which is in extra-quotes/ — move it to quotes/ to use it`
+        : `${what}: cites quote "${id}", which is not a quote in this topic`);
+    }
+  }
 
   return errors;
 }
@@ -1110,30 +1148,27 @@ export function evidenceErrors(topic: Topic): string[] {
   return [
     ...citationTargetErrors(topic, new Map(topic.facts.map(fact => [fact.id, fact]))),
     ...[...topic.facts, ...(topic.extraCharts ?? [])].flatMap(unmarkedObservationErrors),
-    ...chartPlacementErrors(topic),
+    ...placementErrors(topic),
   ];
 }
 
 /**
- * M3 — a reader follows a citation to see the fact on a chart. So a viewpoint, a
- * crux or the topic's introduction may only cite an observation of a chart that
- * picks out the data showing it: not a report, a whole chart or a passage of text.
+ * M3 — a card's chart opens at the observations its links file names, which
+ * pick out what the card's point rests on: so each must be an observation of
+ * the chart.
  */
 function citationTargetErrors(topic: Topic, factById: Map<string, Fact>): string[] {
-  const texts: [string, string][] = [
-    ['topic intro', topic.intro],
-    ...topic.viewpoints.map((v): [string, string] => [`viewpoint ${v.id}`, v.body]),
-    ...topic.cruxes.map((c): [string, string] => [`crux ${c.id}`, [c.body, ...c.positions.map(p => p.holds)].join('\n')]),
-  ];
-  return texts.flatMap(([what, body]) => citedFactTargets(body).flatMap(({ id, section }) => {
-    const fact = factById.get(id);
+  return topic.viewpoints.flatMap(v => [...(v.visuals ?? [])].flatMap(([heading, { cite }]) => {
+    const [, id, sections] = cite.match(/^#chart-([a-z0-9-]+)\/([a-z0-9,-]+)$/) ?? [];
+    const fact = id ? factById.get(id) : undefined;
     if (!fact) return [];
-    const link = `#chart-${id}${section ? `/${section}` : ''}`;
-    const key = section && observationGroups(fact).get(section);
-    if (!key || !factSlides(topic.slug, fact).some(slide => slideGroups(fact, slide).includes(key))) return [`${what}: ${link} is not an observation of a chart`];
-    const mark = fact.observationMarks?.[section];
-    if (mark && !mark.whole) return [];
-    return markErrors(fact, key, {}).includes(CANNOT_SHOW_MARKS) ? [] : [`${what}: ${link} picks out no part of its chart`];
+    return sections.split(',').flatMap(section => {
+      const what = `viewpoint ${v.id}: "${heading}"'s visual`;
+      const link = `#chart-${id}/${section}`;
+      const key = observationGroups(fact).get(section);
+      // Whether it says what it picks out is M2's to report, for every observation.
+      return key && factSlides(topic.slug, fact).some(slide => slideGroups(fact, slide).includes(key)) ? [] : [`${what} ${link} is not an observation of a chart`];
+    });
   }));
 }
 

@@ -1,20 +1,8 @@
 ---
 formerly: asylum-claims-and-decisions/count-2025
 sources:
-  - stance: supports
-    quote: "Asy_D01: Asylum claims, 2001 Q1 to 2026 Q2 - dataset"
-    title: Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: 2026-08-27
-  - stance: supports
-    quote: Asylum applicants by type, citizenship, age and sex - annual aggregated data
-    title: Asylum applicants by type, citizenship, age and sex – annual aggregated data (migr_asyappctza)
-    url: https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table
-    publisher: Eurostat
-    date: 2026-09-03
+  - home-office-asy-d01-asylum-claims
+  - eurostat-asylum-applicants-type-citizenship
 comparison:
   title: 'Asylum claims by country'
   subtitle: 'All 31 EU+ countries and the UK, 2025'

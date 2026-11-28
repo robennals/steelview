@@ -1,50 +1,11 @@
 ---
 formerly: asylum-claims-and-decisions/recognition-by-nationality
 sources:
-  - stance: supports
-    quote: >-
-      Among the 5 citizenships with the highest number of first instance decisions in 2025, Venezuelans (92%), Afghans (73%) and Turks (13%) had the highest recognition rates.
-    title: Asylum decisions down by 18% in 2025
-    url: >-
-      https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260424-1
-    publisher: Eurostat
-    date: '2026-04-24'
-  - stance: complicates
-    quote: >-
-      Since 2018, the UK has had higher grant rates than the EU for most of the top nationalities seeking protection in the UK. As grant rates have fallen in the UK, the gap between UK and EU outcomes has narrowed—although in 2024 it remained substantially higher for Iranian, Pakistani, Sudanese, and Vietnamese nationals (Figure 5). The exception is Afghan asylum seekers, who had much lower grant rates in the UK (51%) compared with the EU (81%) in 2024.
-    title: Asylum and refugee resettlement in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migration-to-the-uk-asylum/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-14'
-  - stance: supports
-    quote: >-
-      First instance decisions on applications by type of decision, citizenship, age and sex - annual aggregated data
-    title: >-
-      First instance decisions on applications by type of decision, citizenship, age and sex – annual aggregated data (migr_asydcfsta)
-    url: >-
-      https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfsta/default/table
-    publisher: Eurostat
-    date: '2026-10-28'
-  - stance: supports
-    quote: "Asy_D02: Asylum initial decisions, 2001 Q1 to 2026 Q2 - dataset"
-    title: Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: 2026-08-27
-  - stance: complicates
-    quote: |-
-      Table 1: Small boat arrivals claiming asylum and initial decision outcomes on their claims, by arrival date, January 2018 to December 2025
-
-       | January 2018 to December 2025 (people) | January 2018 to December 2025 (cases)
-      Asylum claims | 178,845 | 162,007
-      Withdrawn / Received an administrative outcome | 33,413 | 31,495
-    title: How many small boat arrivals have claimed asylum or been referred to the National Referral Mechanism? (Table 1)
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-march-2026/how-many-small-boat-arrivals-have-claimed-asylum-or-been-referred-to-the-national-referral-mechanism
-    publisher: Home Office
-    date: 2026-07-16
+  - eurostat-among-citizenships-highest-number
+  - migration-observatory-since-uk-has-had
+  - eurostat-first-instance-decisions-applications
+  - home-office-asy-d02-asylum-initial
+  - home-office-table-small-boat-arrivals-2
 figure:
   kind: barChart
   title: 'UK and EU27 grant rates by nationality'

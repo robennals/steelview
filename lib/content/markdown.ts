@@ -39,6 +39,19 @@ function remarkEscapeHtml() {
 const FACT_HREF_PREFIX = `#${anchorFor('chart', '')}`;
 const NEEDED_HREF = '#needed';
 
+/**
+ * The href prefix of a viewpoint's citation: the quotes that back a claim,
+ * `[most were granted protection](#quote-home-office-grants,unhcr-decisions)`.
+ */
+const QUOTE_HREF_PREFIX = `#${anchorFor('quote', '')}`;
+
+/** The quote ids `href` cites, or undefined if it is not a quote citation. */
+function citedQuoteIds(href: string): string[] | undefined {
+  if (!href.startsWith(QUOTE_HREF_PREFIX)) return undefined;
+  const ids = href.slice(QUOTE_HREF_PREFIX.length).split(',').filter(Boolean);
+  return ids.length > 0 ? ids : undefined;
+}
+
 /** The id cited by `href`, or undefined if it is not a fact citation. */
 function citedFactId(href: string): string | undefined {
   if (!href.startsWith(FACT_HREF_PREFIX)) return undefined;
@@ -60,9 +73,10 @@ function remarkMarkFactCitations({ footnotes, citationMarker }: Required<Pick<Re
     const markerKeys = new Map<Link, string>();
     visit(tree, 'link', (node: Link, index, parent) => {
       const factId = citedFactId(node.url);
-      if (node.url === NEEDED_HREF || factId) {
+      const quoteIds = citedQuoteIds(node.url);
+      if (node.url === NEEDED_HREF || factId || quoteIds) {
         if (!parent || index === undefined) return;
-        const marker = factId ? citationMarker?.(factId, node.url.slice(FACT_HREF_PREFIX.length).split('/')[1]) : undefined;
+        const marker = quoteIds ? citationMarker?.(quoteIds, plainText(node)) : undefined;
         const markers: Link[] = marker
           ? [{ type: 'link', url: `#${marker.key}`, data: { hProperties: { className: ['sv-source-marker'], 'data-sources': marker.key, 'aria-label': `Source ${marker.label}` } }, children: [{ type: 'text', value: marker.label }] }]
           : [];
@@ -125,10 +139,10 @@ export type PanelTarget = {
 
 type RenderOptions = {
   /**
-   * A cited claim's footnote marker, if it has one: the key its sources are
-   * read under, and the number it shows.
+   * A cited claim's footnote marker, if it has one, given the quotes it cites
+   * and its words: the key its quotes are read under, and the number it shows.
    */
-  citationMarker?: (id: string, section: string | undefined) => { key: string; label: string } | undefined;
+  citationMarker?: (quotes: string[], phrase: string) => { key: string; label: string } | undefined;
   /**
    * False leaves out `[n](#source-…)` footnotes: for a fact's prose shown away
    * from the fact, where the sources they point to are not on the page.
@@ -316,4 +330,20 @@ function rehypeGlossary({ namespace }: { namespace: string }) {
       ];
     });
   };
+}
+
+/**
+ * Every quote citation in a body, in document order, with duplicates kept:
+ * the quotes it names and the words it links. Parsed by remark, as
+ * `citedFactTargets` is, so validation sees what the reader sees.
+ */
+export function citedQuotes(md: string): Array<{ ids: string[]; phrase: string }> {
+  if (!md.trim()) return [];
+  const tree: Root = unified().use(remarkParse).use(remarkGfm).parse(md);
+  const found: Array<{ ids: string[]; phrase: string }> = [];
+  visit(tree, 'link', (node: Link) => {
+    const ids = citedQuoteIds(node.url);
+    if (ids) found.push({ ids, phrase: plainText(node) });
+  });
+  return found;
 }

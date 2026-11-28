@@ -1,62 +1,13 @@
 ---
 formerly: work-and-study-routes/series
 sources:
-  - stance: supports
-    quote: >-
-      There were 234,841 visas issued (including dependants) in all work categories in the YE June 2026, of which 158,722 were to main applicants and 76,119 were to dependants. This represents a fall of 18% compared to the previous year and 62% fewer than the YE December 2023 when the number of work visas peaked.
-    title: Why do people come to the UK? Work
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/why-do-people-come-to-the-uk-work
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Figure 1 shows between the YE June 2010 and YE June 2021 there were less than 200,000 work visas issued each year, of which over two-thirds were to main applicants. During this time the UK was a member of the European Union (EU) and, as such, EU nationals did not require a visa to work in the UK due to freedom of movement. Between 2021 and 2023, there was an increase in the number of work visas granted. Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce and was accompanied by a large increase in the number of dependants. Skilled Worker visas also contributed to the increase over this period. The growth in these routes caused work visas to peak in the YE December 2023 at 613,627. Combined Skilled Worker and Health and Care Worker accounted for 76% of all work visas in the same period.
-    title: Why do people come to the UK? Work
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/why-do-people-come-to-the-uk-work
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Dependants accounted for 79% of Health and Care Worker visas issued in the YE June 2026. The higher number of dependants compared to main applicants may be partly due to migrants already in the UK, many of whom will have been sponsored prior to the changes in July 2025 restricting dependents for medium skilled occupations, continuing to be eligible to bring family members from abroad.
-    title: Why do people come to the UK? Work
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/why-do-people-come-to-the-uk-work
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      The recent significant increases followed the introduction of new immigration policies in 2020, following the UK’s departure from the EU – a system which made a number of key changes… including reducing the overall skills threshold for migration from degree-level (Regulated Qualifications Framework Level 6 or RQF 6) to A-Level-equivalent (RQF 3), and setting a new basic salary threshold for all countries at £25,600.
-    title: Restoring control over the immigration system (accessible)
-    url: >-
-      https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible
-    publisher: Home Office
-    date: '2025-05-12'
-  - stance: supports
-    quote: >-
-      On 22 July 2025, the government raised the skill threshold to occupations that are Regulated Qualifications Framework (RQF) Level 6+ (equivalent to an undergraduate degree) to address the growth in visa numbers and concerns about exploitation of overseas recruits in occupations below RQF 6. This ends the changes introduced in 2020 that had relaxed the skills threshold to RQF 3+, allowing companies to make up for a shortfall of workers following the end of free movement.
-    title: Review of salary requirements (accessible)
-    url: >-
-      https://www.gov.uk/government/publications/review-of-salary-requirements/review-of-salary-requirements-accessible
-    publisher: Migration Advisory Committee
-    date: '2025-12-17'
-  - stance: supports
-    quote: >-
-      Between October 2022 to September 2023 (the latest available data point), there have been 173,900 dependants on the H&CW visa. Over this period, the dependant ratio for those on the H&CW visa was 1.21 compared to 0.77 for other occupations on the SW visa (see Table 2.4).
-    title: Migration Advisory Committee (MAC) annual report, 2023 (accessible)
-    url: >-
-      https://www.gov.uk/government/publications/migration-advisory-committee-annual-report-2023/migration-advisory-committee-mac-annual-report-2023-accessible
-    publisher: Migration Advisory Committee
-    date: '2023-12-13'
-  - stance: supports
-    quote: >-
-      In March/April 2024, the SOL was replaced by the Immigration Salary List. In addition, restrictions were added that allowed only employers regulated by the CQC to sponsor care workers and senior care workers, the salary threshold was increased for newly sponsored Health and Care Worker visa holders, and dependants were no longer able to accompany or join care workers or senior care workers. Following these changes, the estimated number of people starting direct care providing roles in the independent sector, after having arrived in the UK, showed a large decrease from 105,000 in 2023/24, to 30,000 in 2025/26.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
+  - home-office-there-were-visas-issued
+  - home-office-figure-shows-between-ye
+  - home-office-dependants-accounted-health-care
+  - home-office-recent-significant-increases-followed
+  - migration-advisory-july-government-raised-skill
+  - migration-advisory-between-october-september-latest
+  - skills-care-march-april-sol-replaced
 series:
   title: 'UK work visas issued'
   subtitle: 'To people applying from abroad, with dependants, 2005–2025'
@@ -81,16 +32,7 @@ series:
       label: EU nationals start needing work visas
       note: >-
         Home Office: "During this time the UK was a member of the European Union (EU) and, as such, EU nationals did not require a visa to work in the UK due to freedom of movement." Free movement ended on 1 January 2021, so from 2021 the count covers EU workers too.
-  source:
-    stance: supports
-    quote: Outcomes of applications for entry clearance visas, 2005 to 2026 Q2 - dataset
-    title: >-
-      Entry clearance visa applications and outcomes detailed datasets, year ending June 2026 (Data_Vis_D02)
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c3741b45e4e555421eda/entry-clearance-visa-outcomes-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/entry-clearance-visa-outcomes-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-outcomes-applications-entry-clearance
   readings:
     - id: routes
       label: By route

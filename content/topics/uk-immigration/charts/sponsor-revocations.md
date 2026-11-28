@@ -1,33 +1,9 @@
 ---
 formerly: work-and-study-routes/sponsor-revocations
 sources:
-  - stance: supports
-    quote: >-
-      Underfunding and consequential low pay contributes to the exploitation of workers in the social care sector. Migrants in the sector on the H&CW visa are even more susceptible to exploitation as their right to reside in the UK is directly linked to their employer, creating a power imbalance.
-    title: Migration Advisory Committee (MAC) annual report, 2023 (accessible)
-    url: >-
-      https://www.gov.uk/government/publications/migration-advisory-committee-annual-report-2023/migration-advisory-committee-mac-annual-report-2023-accessible
-    publisher: Migration Advisory Committee
-    date: '2023-12-13'
-  - stance: supports
-    quote: >-
-      Between July 2024 and June 2025, 1,948 licences allowing companies to bring in migrant workers were revoked – more than double the number in the previous 12 months (937). Many of the employers had been using work visas to help migrants circumvent immigration rules, as well as undercutting domestic workers by underpaying and exploiting migrant staff reliant on their jobs to stay in the country. Adult social care, hospitality, retail and construction are among the sectors with the highest levels of abuse, data shows. Based on current trends, sponsor revocations for this year are expected to exceed the record high once again. This surge in compliance activity follows just 261 and 247 licences being revoked in the same period in 2021 to 2022 and 2022 to 2023 respectively.
-    title: Record numbers of visa sponsor licences revoked for rule breaking
-    url: >-
-      https://www.gov.uk/government/news/record-numbers-of-visa-sponsor-licences-revoked-for-rule-breaking
-    publisher: Home Office
-    date: '2025-09-11'
-  - stance: supports
-    quote: |-
-      Licences have been revoked from companies for a wide range of rule breaking, which includes:
-      - underpayment of workers
-      - facilitating the entry of individuals to circumvent the immigration rules
-      - failing to provide promised work
-    title: Record numbers of visa sponsor licences revoked for rule breaking
-    url: >-
-      https://www.gov.uk/government/news/record-numbers-of-visa-sponsor-licences-revoked-for-rule-breaking
-    publisher: Home Office
-    date: '2025-09-11'
+  - migration-advisory-underfunding-consequential-low-pay
+  - home-office-between-july-june-licences
+  - home-office-licences-have-been-revoked
 series:
   title: UK sponsor licences revoked
   subtitle: Number by route, and the Skilled Worker revocation rate, 2012–2025
@@ -44,15 +20,7 @@ series:
       label: Administrative revocations counted
       note: >-
         Home Office: "Following a review of the definitions used in producing this data, there has been a change in the way this data is reported from Q2 2016. Figures now include administrative revocations and the suspension of a licence when an immediate revocation is completed. This means that these figures are not directly comparable to those published previously."
-  source:
-    stance: supports
-    quote: 'SC_01: Action taken against Sponsors'
-    title: Sponsorship transparency data, April to June 2026 (SC_01)
-    url: https://www.gov.uk/government/statistical-data-sets/migration-transparency-data
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a8c3bc8d166fab554a3c3fe/sponsorship-transparency-data-apr-to-jun-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/sponsorship-transparency-data-apr-to-jun-2026.ods
-    publisher: UK Visas and Immigration
-    date: '2026-08-27'
+  source: uk-visas-sc-action-taken-against
   readings:
     - id: revocations
       label: Licences revoked
@@ -191,16 +159,7 @@ series:
       label: Registered sponsors
       unit: count
       valueLabel: Sponsors registered at the end of the year
-      source:
-        stance: supports
-        quote: >-
-          SP_01: Number of sponsoring organisations registered to sponsor an overseas national in Skilled Worker, Temporary Worker and Student routes
-        title: Sponsorship transparency data, April to June 2026 (SP_01)
-        url: https://www.gov.uk/government/statistical-data-sets/migration-transparency-data
-        fileUrl: https://assets.publishing.service.gov.uk/media/6a8c3bc8d166fab554a3c3fe/sponsorship-transparency-data-apr-to-jun-2026.ods
-        localFile: datasets/assets.publishing.service.gov.uk/sponsorship-transparency-data-apr-to-jun-2026.ods
-        publisher: UK Visas and Immigration
-        date: '2026-08-27'
+      source: uk-visas-sp-number-sponsoring-organisations
       lines:
         - name: Skilled Worker
           coverage:

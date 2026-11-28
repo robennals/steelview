@@ -2,70 +2,13 @@
 formerly: oil-shipping-and-prices/gasoline-monthly-series
 sources:
   # 3
-  - stance: supports
-    quoteUnit: $
-    quote: |-
-      Weekly U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon) …
-
-      Year-Month | Week 1 End Date | Week 1 Value | Week 2 End Date | Week 2 Value | Week 3 End Date | Week 3 Value | Week 4 End Date | Week 4 Value | Week 5 End Date | Week 5 Value
-      2022-Jun | 06/06 | 4.876 | 06/13 | 5.006 | 06/20 | 4.962 | 06/27 | 4.872 |  |
-      2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
-      2026-May | 05/04 | 4.452 | 05/11 | 4.500 | 05/18 | 4.490 | 05/25 | 4.475 |  |
-      2026-Oct | 10/05 | 4.354 | 10/12 | 4.331 | 10/19 | 4.284 | 10/26 | 4.269 |  |
-
-      Release Date: 10/27/2026
-    title: 'Weekly U.S. Regular All Formulations Retail Gasoline Prices'
-    url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W
-    publisher: US Energy Information Administration
-    date: '2026-10-27'
-  # 14
-  - stance: supports
-    quote: >-
-      The US began enforcing the blockade on April 13, choking Iranian exports as the oil market faces a supply crunch due to Iran's effective closure of the Strait of Hormuz cutting exports from Saudi Arabia, Kuwait, Iraq and the United Arab Emirates. Iran's exports averaged about 209,000 bpd in May, Vortexa data shows, down sharply from 1.34 million bpd in April and nearly 1.9 million bpd in March. This marks their lowest level since late 2019 and early 2020
-    title: Iran oil exports feel the squeeze, hitting a six-year low (Reuters)
-    url: https://www.bairdmaritime.com/shipping/tankers/iran-oil-exports-feel-the-squeeze-hitting-a-six-year-low
-    publisher: Reuters (via Baird Maritime)
-    date: '2026-06-04'
-  # 16
-  - stance: supports
-    quote: >-
-      The war began on the morning of Saturday, February 28, 2026, with airstrikes by U.S. and Israeli forces targeting more than 10 provinces across Iran
-    title: 'At least 7,650 killed in 40 days of war, including 1,030 civilians — Hengaw’s tenth report'
-    url: https://hengaw.org/en/content/article-40331
-    publisher: Hengaw Organization for Human Rights
-    date: '2026-04-08'
-  # 17
-  - stance: supports
-    quote: >-
-      Iran has continuously made efforts to reconstitute its ballistic missile and drone programs since the ceasefire on April 8. … The United States will resume its blockade of Iranian ports beginning on July 14 at 4:00 PM ET. … The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-    title: 'Iran Update Special Report, July 13, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-special-report-july-13-2026
-    publisher: Institute for the Study of War and AEI Critical Threats Project
-    date: '2026-07-13'
-  # 18
-  - stance: supports
-    quote: >-
-      These efforts led to my signing a Memorandum of Understanding (MOU) with the Government of the Islamic Republic of Iran on June 17, 2026.
-    title: War Powers report to Congress (House Document 119-167)
-    url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc167/html/CDOC-119hdoc167.htm
-    publisher: The White House (via GovInfo)
-    date: '2026-06-29'
-  # 19
-  - stance: supports
-    quote: >-
-      military action commenced on September 1, 2026, against the Islamic Republic of Iran … oil tankers belonging to the National Iranian Oil Company
-    title: War Powers report to Congress (House Document 119-193)
-    url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc193/html/CDOC-119hdoc193.htm
-    publisher: The White House (via GovInfo)
-    date: '2026-09-03'
-  # 20
-  - stance: supports
-    quote: >-
-      But Trump in a social media post on Thursday said the U.S. "will not be attacking Iran at any time prior to the Midterm Elections to be held in the United States on November 3rd."
-    title: Trump says US will not resume military strikes on Iran before midterm elections
-    url: https://www.wcax.com/2026/10/08/trump-says-us-will-not-resume-military-strikes-iran-before-midterm-elections/
-    publisher: Associated Press (via WCAX)
-    date: '2026-10-08'
+  - us-energy-weekly-u-s-regular
+  - reuters-via-us-began-enforcing-blockade
+  - hengaw-organization-war-began-morning-saturday
+  - institute-study-iran-has-continuously-made
+  - white-house-these-efforts-led-my
+  - white-house-military-action-commenced-september
+  - associated-press-but-trump-social-media
 series:
   title: 'US petrol (gasoline) prices'
   subtitle: 'US$ a gallon, regular retail, monthly average, 1990–2026'
@@ -102,21 +45,7 @@ series:
     - period: '2026-10-08'
       label: 'President pledges no strikes before the midterms'
       source: 7
-  source:
-    stance: supports
-    quote: |-
-      U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon) …
-
-      Year | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec
-      1990 |  |  |  |  |  |  |  | NA | 1.258 | 1.335 | 1.324 | NA
-      2022 | 3.315 | 3.517 | 4.222 | 4.109 | 4.444 | 4.929 | 4.559 | 3.975 | 3.700 | 3.815 | 3.685 | 3.210
-      2026 | 2.809 | 2.908 | 3.638 | 4.103 | 4.479 | 4.050 | 3.932 | 4.058 | 4.355 | 4.310 |  |
-
-      Release Date: 10/27/2026
-    title: 'U.S. Regular All Formulations Retail Gasoline Prices, monthly'
-    url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=M
-    publisher: US Energy Information Administration
-    date: '2026-10-27'
+  source: us-energy-u-s-regular-all
   readings:
     - id: gasoline-monthly
       label: 'Regular gasoline, US$ a gallon'

@@ -9,7 +9,10 @@ import { z } from 'zod';
  * into the linked markdown the rest of the site reads.
  */
 
-/** One citation: the `occurrence`th appearance of `phrase` in its passage links to `href`. */
+/**
+ * One citation: the `occurrence`th appearance of `phrase` in its passage links
+ * to `href`, the quotes that back it (`#quote-<id>,<id>`), or `#needed`.
+ */
 export const citationSchema = z.object({
   phrase: z.string().min(1),
   href: z.string().regex(/^#\S+$/),
@@ -38,12 +41,14 @@ const passageFields = {
 };
 
 /**
- * The graph or quotes a card is made with, named by a citation target. `kind`
- * and `title` say what that is to a reader of this file, and are checked
- * against the chart the target resolves to.
+ * The graph or quotes a card is made with: `#chart-<id>/<observation>`, a
+ * chart opened at that observation, picking out what it marks (and what any
+ * further `,<observation>` marks), or `#quote-<id>,…`, the topic's chart of
+ * quotes showing those quotes. `kind` and `title` say what that is to a reader
+ * of this file, and are checked against the chart the target resolves to.
  */
 export const cardVisualSchema = z.object({
-  cite: z.string().regex(/^#chart-[a-z0-9-]+\/[a-z0-9-]+$/),
+  cite: z.string().regex(/^(#chart-[a-z0-9-]+\/[a-z0-9-]+(,[a-z0-9-]+)*|#quote-[a-z0-9-]+(,[a-z0-9-]+)*)$/),
   kind: z.string().min(1),
   title: z.string().min(1),
 });

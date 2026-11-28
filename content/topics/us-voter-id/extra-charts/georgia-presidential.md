@@ -2,13 +2,7 @@
 formerly: burdens-of-id-and-citizenship-rules/georgia-presidential
 sources:
   # 35
-  - stance: complicates
-    quote: >-
-      One takeaway is that the gap in turnout rates between white and Black voters in Georgia grew by 3 percentage points between 2020 and 2024 … That’s roughly equal to how much the turnout gap grew between 2016 and 2020, but looking only at the change in the gap can be misleading. Between 2016 and 2020, turnout among both white and Black voters increased, but it increased more for white voters; that’s what drove up the turnout gap. This year, white turnout went up again in Georgia, but Black turnout declined by 0.6 points.
-    title: Racial Turnout Gap Grew in Georgia — Again
-    url: https://www.brennancenter.org/our-work/analysis-opinion/racial-turnout-gap-grew-georgia-again
-    publisher: Brennan Center for Justice
-    date: '2024-12-23'
+  - brennan-center-one-takeaway-gap-turnout
 series:
   title: 'Georgia turnout by race'
   subtitle: 'White and Black Georgians, presidential elections 2016–2024'
@@ -21,14 +15,7 @@ series:
     note: >-
       These are the three presidential elections the analysis covers. Its 2024 denominator is projected forward from 2022 Census estimates.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Generally, the Brennan Center calculates turnout rates by dividing the number of ballots cast by members of a given racial group by the five-year citizen voting-age population (CVAP) estimates for that group, which come from the Census Bureau’s American Community Survey (ACS). However, since there is always a lag of a few years on these estimates, the CVAP numbers currently only go through 2022. To determine the CVAP for each racial group in 2024, we had to project the 2022 numbers forward by two years.
-    title: Racial Turnout Gap Grew in Georgia — Again (charts and methods note)
-    url: https://www.brennancenter.org/our-work/analysis-opinion/racial-turnout-gap-grew-georgia-again
-    publisher: Brennan Center for Justice
-    date: '2024-12-23'
+  source: brennan-center-generally-brennan-center-calculates
   readings:
     - id: georgia-presidential-turnout
       label: Turnout by race

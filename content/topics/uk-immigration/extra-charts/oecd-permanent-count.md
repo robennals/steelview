@@ -1,22 +1,8 @@
 ---
 formerly: immigration-against-the-long-run/oecd-permanent-count
 sources:
-  - stance: supports
-    quote: >-
-      The sharpest declines were observed in New Zealand (-56%) and the United Kingdom (-41%), both of which had experienced unusually high levels of permanent labour migration in 2022-2023. … In some large OECD countries (United Kingdom, the United States) the inflows per population remain modest despite the recent increase in inflows in absolute terms.
-    title: International Migration Outlook 2025
-    url: https://doi.org/10.1787/ae26c893-en
-    publisher: OECD
-    date: '2025-11-03'
-  - stance: supports
-    quote: >-
-      Figure 1.2. Permanent migration to OECD countries relative to total population, 2024 … Note: Light blue columns are unstandardised data.
-    title: 'International Migration Outlook 2025: Figure 1.2 data'
-    url: https://doi.org/10.1787/ae26c893-en
-    fileUrl: https://stat.link/f9aut5
-    localFile: datasets/stat.link/f9aut5.xlsx
-    publisher: OECD
-    date: '2025-11-03'
+  - oecd-sharpest-declines-were-observed
+  - oecd-figure-permanent-migration-oecd
 comparison:
   title: 'Permanent-type migration in people'
   subtitle: 'OECD countries, 2024'

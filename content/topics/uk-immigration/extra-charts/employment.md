@@ -1,20 +1,8 @@
 ---
 formerly: integration-outcomes/employment
 sources:
-  - stance: supports
-    quote: >-
-      from 2004 to 2022, the biggest increases in employment rates were in the combined Pakistani and Bangladeshi ethnic group (from 44% to 61%), and the ‘other’ ethnic group (from 55% to 68%)
-    title: Employment (Ethnicity facts and figures)
-    url: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest/
-    publisher: Department for Work and Pensions (Ethnicity facts and figures)
-    date: '2023-11-28'
-  - stance: supports
-    quote: >-
-      61% of people from the combined Pakistani and Bangladeshi ethnic group were employed – the lowest percentage out of all ethnic groups
-    title: Employment (Ethnicity facts and figures)
-    url: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest/
-    publisher: Department for Work and Pensions (Ethnicity facts and figures)
-    date: '2023-11-28'
+  - department-work-biggest-increases-employment-rates
+  - department-work-people-combined-pakistani-bangladeshi
 series:
   title: 'Employment rate by ethnic group'
   subtitle: 'Ages 16 to 64, Great Britain, 2004–2022'
@@ -31,16 +19,7 @@ series:
       label: New ethnicity question
       note: >-
         DWP: "The Annual Population Survey updated its ethnicity questions in 2011. Estimates from before and after 2011 may not be consistent, and data for individual ethnic groups in 2011 is not available."
-  source:
-    stance: supports
-    quote: >-
-      Percentage of 16 to 64 year olds who were employed, by ethnicity over time
-    title: 'Employment (Ethnicity facts and figures): by ethnicity over time'
-    url: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest
-    fileUrl: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest/downloads/by-ethnicity-over-time-table.csv
-    localFile: datasets/ethnicity-facts-figures.service.gov.uk/employment-by-ethnicity-over-time-table.csv
-    publisher: Department for Work and Pensions (Ethnicity facts and figures)
-    date: '2023-11-28'
+  source: department-work-percentage-year-olds-who
   readings:
     - id: employment-by-ethnicity
       label: Employment rate

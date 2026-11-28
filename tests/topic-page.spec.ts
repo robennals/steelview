@@ -411,6 +411,23 @@ test('a source\'s quote picks out the passage the claim rests on', async ({ page
   for (const text of await popup.locator('blockquote mark').allTextContents()) expect(text).toBe(text.trim());
 });
 
+// A footnote opens just the quotes its claim cites, and leads on to every quote.
+test('a claim\'s footnote shows only the quotes it cites, and "See all quotes" opens the whole list over the page', async ({ page }) => {
+  await page.goto(ASYLUM);
+  const viewpoint = await openViewpoint(page, 'bar-and-remove');
+  await viewpoint.locator('.sv-deck__card').nth(2).locator('.sv-deck__reasoning a.sv-source-marker').first().click();
+  const popup = page.locator('dialog[open]');
+  // "The boats set off from France and Belgium" cites two Migration Observatory quotes.
+  await expect(popup.locator('figure.sv-source')).toHaveCount(2);
+  await expect(popup.locator('figure.sv-source figcaption').first()).toContainText('Migration Observatory');
+  await popup.getByRole('link', { name: 'See all quotes' }).click();
+  // The pop-up gives way to the list: one dialog, the quotes chart, in full.
+  const sheet = page.locator('dialog[open]');
+  await expect(sheet).toHaveCount(1);
+  await expect(sheet.locator('.sv-quote-browser .sv-graph-heading')).toHaveText('Every quote on this topic');
+  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText(/^Showing (\d+) of \1 quotes$/);
+});
+
 test.describe('a slideshow viewpoint on a phone', () => {
   test.use({ viewport: { width: 390, height: 844 } });
 
@@ -627,17 +644,18 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(card.locator('.sv-deck__heading')).toContainText('Human-rights law stops removals');
   const quotes = card.locator('.sv-card-quotes');
   await expect(quotes.locator('.sv-chart__caption')).toContainText('What do the Home Office and others say human-rights law does to removals?');
-  // The Home Office's two quotes, stacked, and no slideshow within the slideshow.
+  // Just the two Home Office quotes its links file names, stacked, and no slideshow within the slideshow.
   await expect(quotes.locator('.sv-card-quotes__item')).toHaveCount(2);
   await expect(quotes.locator('.sv-card-quotes__item').first()).toContainText('Home Office');
   await expect(quotes.locator('.sv-carousel__dot')).toHaveCount(0);
-  await expect(quotes.locator('.sv-card-quotes__more')).toHaveText('2 of 6 quotes · See all');
-  // See all opens the whole collection, which a reader can filter.
+  await expect(quotes.locator('.sv-card-quotes__more')).toHaveText(/^2 of \d+ quotes · See all$/);
+  const total = (await quotes.locator('.sv-card-quotes__more').innerText()).match(/of (\d+) quotes/)![1];
+  // See all opens the topic's whole list of quotes, which a reader can filter.
   await quotes.locator('.sv-card-quotes__all').click();
   // The data, and only the data: not also a pop-up for the link that opens it.
   const sheet = page.locator('dialog[open]');
   await expect(sheet).toHaveCount(1);
-  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText('Showing 6 of 6 quotes');
+  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText(`Showing ${total} of ${total} quotes`);
   await expect(sheet.locator('.sv-quote-browser').getByRole('button', { name: 'Search quotes and speakers' })).toHaveCount(1);
   // Opened from See all, the card's two quotes come first, outlined, in the card's order.
   const items = sheet.locator('.sv-quote-browser__item');
@@ -656,16 +674,18 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(sheet.locator('.sv-quote-browser__item[data-highlighted]')).toHaveCount(1);
 });
 
-// us-vote-by-mail quotes in two charts: the Supreme Court in Watson v. RNC, and
-// research on whether rule changes move trust in results. The Watson quotes
-// are the `election-day-receipt` viewpoint's first card.
-test('a quotes chart opened in full lists every quote on its topic, which a reader can narrow to one question', async ({ page }) => {
-  await openChart(page, 'watson', 'watson', '/topics/us-vote-by-mail');
+// us-vote-by-mail's quotes include the Supreme Court in Watson v. RNC and
+// research on whether rule changes move trust in results, each answering a
+// question of its own. The Watson quotes are the `election-day-receipt`
+// viewpoint's first card.
+test('the topic\'s one chart of quotes lists every quote on it, which a reader can narrow to one question', async ({ page }) => {
+  await openChart(page, 'quotes', 'quotes', '/topics/us-vote-by-mail');
   const quotes = page.locator('dialog[open] .sv-quote-browser');
   await expect(quotes.locator('.sv-graph-heading')).toHaveText('Every quote on this topic');
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 5 of 5 quotes');
+  await expect(quotes.locator('.sv-control__status')).toHaveText(/^Showing (\d+) of \1 quotes$/);
+  const total = (await quotes.locator('.sv-control__status').innerText()).match(/of (\d+)/)![1];
   // Each question is a line of the Question dropdown.
   await quotes.getByRole('button', { name: 'Question: All' }).click();
   await quotes.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /Watson v\. RNC/ }).click();
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 3 of 5 quotes');
+  await expect(quotes.locator('.sv-control__status')).toHaveText(`Showing 3 of ${total} quotes`);
 });

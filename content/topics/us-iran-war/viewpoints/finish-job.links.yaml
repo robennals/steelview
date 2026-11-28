@@ -17,57 +17,57 @@ cards:
       title: What IAEA inspectors could see in Iran
     citations:
       - phrase: No inspector has seen Iran's 60% uranium since June 2025
-        href: "#chart-inspections/stock-unaccounted-for"
+        href: "#quote-international-atomic-based-information-provided-iran,international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div,congressional-research-status-irans-nuclear-program"
       - phrase: Iran says it is buried under rubble
-        href: "#chart-damage-claims/iran-says-under-rubble"
+        href: "#quote-abbas-araghchi-under-rubble"
       - phrase: Iran has hidden nuclear weapons work before
-        href: "#chart-official-statements-on-weapons-work/past-weapons-work"
+        href: "#quote-international-atomic-after-assessing-carefully-critically,international-atomic-agency-assesses-range-activities,international-atomic-these-three-locations-other"
     verification:
       status: verified
       textHash: 61f3e73a825a
       checkedAt: 2026-11-20
   - heading: A pause gives Iran time to rebuild its weapons
     visual:
-      cite: "#chart-latest/iran-reconstituting-missiles"
+      cite: "#chart-latest/iran-reconstituting-missiles,dni-warning-as-reported"
       kind: timeline
       title: The latest events in the war
     citations:
       - phrase: Experts at two US research groups say Iran has been rebuilding its missiles and drones since the April ceasefire
-        href: "#chart-latest/iran-reconstituting-missiles"
+        href: "#quote-institute-study-us-iran-ceasefire-has,institute-study-iranian-regimes-appointment-mehrdad"
       - phrase: The top US intelligence official reportedly warned that Iran is planning attacks on US targets
-        href: "#chart-latest/dni-warning-as-reported"
+        href: "#quote-institute-study-director-national-intelligence-jay"
     verification:
       status: verified
       textHash: 77b7c75fb47a
       checkedAt: 2026-11-20
   - heading: Pressure has opened countries to inspectors before, when it was kept up and came with a way out
     visual:
-      cite: "#chart-nuclear-programmes/iraq-ended-after-war-and-inspection"
+      cite: "#chart-nuclear-programmes/iraq-ended-after-war-and-inspection,libya-2003-with-inspections"
       kind: periodTimeline
       title: States that explored nuclear weapons
     citations:
       - phrase: Iraq's nuclear programme ended only after a war and years of close inspection
-        href: "#chart-nuclear-programmes/iraq-ended-after-war-and-inspection"
+        href: "#quote-belfer-center-thirty-one-countries-least"
       - phrase: Libya gave up its programme and let inspectors in
-        href: "#chart-nuclear-programmes/libya-2003-with-inspections"
+        href: "#quote-belfer-center-thirty-one-countries-least,peterson-institute-observations-world-war-i"
       - phrase: Countries give up a programme most often when threatened with sanctions, with force on the table, and offered face-saving rewards
-        href: "#chart-nonproliferation-pressure/threats-plus-rewards"
+        href: "#quote-lawrence-livermore-important-role-external-incentives"
       - phrase: Bombing alone makes a country give in only about a third of the time
-        href: "#chart-air-power/air-coercion-about-a-third"
+        href: "#quote-reason-ronald-our-cases-air-power,ideas-repec-multivariate-probit-analysis-used"
     verification:
       status: verified
       textHash: ce7a75752e95
       checkedAt: 2026-11-20
   - heading: Backing down now could make Iran and its allies bolder
     visual:
-      cite: "#chart-credibility/credibility-split"
+      cite: "#quote-press-were-still-taken-seriously,weisiger-yarhi-past-action-closely-connected"
       kind: quotes
       title: Does backing down cost credibility?
     citations:
       - phrase: Researchers disagree on whether backing down makes enemies bolder
-        href: "#chart-credibility/credibility-split"
+        href: "#quote-press-were-still-taken-seriously,weisiger-yarhi-past-action-closely-connected"
       - phrase: the Houthis in Yemen fired missiles and drones at Saudi Arabia in October
-        href: "#chart-latest/houthi-fire-on-saudi-arabia"
+        href: "#quote-institute-study-houthis-have-fired-least"
     verification:
       status: verified
       textHash: 0a8777ec0da1
@@ -75,9 +75,9 @@ cards:
   - heading: Finishing the job means limited goals, not overthrowing Iran's government
     citations:
       - phrase: When outsiders overthrow a government, the risk of civil war more than doubles
-        href: "#chart-regime-change/imposed-regime-change-and-civil-war"
+        href: "#quote-h-diplo-marshaling-new-dataset-cases"
       - phrase: Demanding new leaders makes bombing less likely to work
-        href: "#chart-studies/leadership-demands-lower-success"
+        href: "#quote-ideas-repec-multivariate-probit-analysis-used"
     verification:
       status: verified
       textHash: 63e6befe6920
@@ -89,11 +89,11 @@ cards:
       title: The US–Iran ceasefire record
     citations:
       - phrase: Both sides fired during the ceasefire
-        href: "#chart-ceasefire-incidents/both-sides-fired"
+        href: "#quote-white-house-i-write-today-apprise,white-house-i-write-today-apprise-2"
       - phrase: researchers said in 2011 that Iran lacked the conditions of past successful strikes
-        href: "#chart-strikes/past-success-conditions-absent-for-iran"
+        href: "#quote-belfer-center-article-addresses-these-questions"
       - phrase: most Americans disapprove of the war
-        href: "#chart-gallup-june-by-party/most-disapprove-gallup"
+        href: "#quote-gallup-results-based-telephone-interviews,pew-research-around-two-thirds-americans"
     verification:
       status: verified
       textHash: 7830c3f47224

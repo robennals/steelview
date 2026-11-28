@@ -15,13 +15,13 @@ cards:
       title: Where Sudan's refugees live
     citations:
       - phrase: Most of the world's refugees stay in the countries next to the one they fled
-        href: "#chart-refugees-worldwide/most-refugees-live-next-door"
+        href: "#quote-united-nations-who-refugees-where-they"
       - phrase: paying smugglers for the crossing
-        href: "#chart-crossing-risk-and-price/smugglers-prices"
+        href: "#quote-migration-observatory-there-some-evidence-price"
       - phrase: most of those who manage it are young men
-        href: "#chart-who-crosses/most-arrivals-are-young-men"
+        href: "#quote-home-office-ier-d01-number-detected-2,migration-observatory-majority-those-arriving-small"
       - phrase: a camp on Sudan's border
-        href: "#chart-where-refugees-live/sudanese-refugees-next-door"
+        href: "#quote-unhcr-partners-country-refugee-population-dec"
     verification:
       status: verified
       textHash: 8c2da85971bc
@@ -36,13 +36,13 @@ cards:
       title: Where the small boats leave from
     citations:
       - phrase: The boats set off from France and Belgium
-        href: "#chart-where-the-boats-leave-from/boats-leave-from-france-and-belgium"
+        href: "#quote-migration-observatory-factors-external-uk-may,migration-observatory-first-half-there-shift"
       - phrase: most people who arrived by small boat and got a decision were granted protection
-        href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
+        href: "#quote-home-office-since-people-arriving-small,home-office-table-small-boat-arrivals,home-office-some-nationalities-have-relatively"
       - phrase: people drown in the Channel
-        href: "#chart-crossing-risk-and-price/people-die-crossing"
+        href: "#quote-migration-observatory-there-were-confirmed-deaths"
       - phrase: the strongest pull to a country is people from home who are already there
-        href: "#chart-work-rights/networks-strongest-pull"
+        href: "#quote-iza-institute-we-find-strongest-pull"
     verification:
       status: verified
       textHash: 85f4874b3acf
@@ -56,13 +56,13 @@ cards:
       title: UK aid spent on refugees in the UK
     citations:
       - phrase: Supporting asylum seekers in Britain costs about £4 billion a year
-        href: "#chart-support-spending/support-costs-about-4bn-a-year"
+        href: "#quote-national-audit-largest-contributing-element-costs,national-audit-financial-year-home-office,national-audit-based-actual-costs-we,national-audit-government-expects-reforms-reduce"
       - phrase: A hotel place cost between £127 and £148 per person per night
-        href: "#chart-cost-here-and-near/support-near-home-costs-less"
+        href: "#quote-unhcr-partners-regional-refugee-response-plan,national-audit-data-reported-suppliers-suggests,migration-observatory-average-daily-cost-housing,national-audit-between-april-january-cost"
       - phrase: Sheltering and feeding a refugee in a country next to the conflict costs a small part of that
-        href: "#chart-cost-here-and-near/support-near-home-costs-less"
+        href: "#quote-unhcr-partners-regional-refugee-response-plan,national-audit-data-reported-suppliers-suggests,migration-observatory-average-daily-cost-housing,national-audit-between-april-january-cost"
       - phrase: nearly a fifth of Britain's overseas aid is now spent inside Britain
-        href: "#chart-aid-at-home/aid-spent-in-britain"
+        href: "#quote-foreign-commonwealth-refugees-donor-countries-sector,foreign-commonwealth-year-total-idrc-oda"
     verification:
       status: verified
       textHash: 0a5d785bccf6
@@ -77,11 +77,11 @@ cards:
       title: Who people would require to leave
     citations:
       - phrase: Britain took in hundreds of thousands of Ukrainians and Hong Kongers on visas
-        href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
+        href: "#quote-home-office-there-were-grants-out,home-office-bn-o-out-country,home-office-ier-d01-number-detected,home-office-ukraine-sponsorship-scheme-introduced,home-office-route-opened-january-open"
       - phrase: its people opened their homes to them
-        href: "#chart-ukraine-hosts/britons-housed-ukrainians"
+        href: "#quote-office-national-around-half-homes-ukraine"
       - phrase: 38% of adults wanted recent small-boat arrivals made to leave, but only 16% said the same of asylum seekers who came through the legal process
-        href: "#chart-removal-by-group/removal-differs-by-route"
+        href: "#quote-yougov-if-we-recalculate-those"
     verification:
       status: verified
       textHash: 9d7123ebcb5d
@@ -95,19 +95,19 @@ cards:
       title: "Australia: asylum-seeker boat arrivals"
     citations:
       - phrase: Australia turned asylum boats back at sea from late 2013, and arrivals fell to almost none
-        href: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
+        href: "#quote-parliamentary-library-year-number-boats-crew,parliamentary-library-october-these-figures-were"
       - phrase: staying in the Refugee Convention
-        href: "#chart-what-stopped-australia/ratified-but-criticised"
+        href: "#quote-kaldor-centre-practice-however-australia-has"
       - phrase: it went on bringing in refugees it had chosen from camps abroad
-        href: "#chart-resettlement-australia-uk/australia-kept-resettling"
+        href: "#quote-unhcr-year-coa-name-resettlement"
       - phrase: Denmark now receives about a fifth as many asylum claims per head as Britain
-        href: "#chart-per-head-2025/denmark-fifth-of-uk"
+        href: "#quote-eurostat-asylum-applicants-type-citizenship,eurostat-population-change-demographic-balance"
       - phrase: it grants protection at about the same rate as the rest of the EU
-        href: "#chart-recognition-2025/denmark-grant-near-eu"
+        href: "#quote-eurostat-first-instance-decisions-applications"
       - phrase: Britain dropped its own turnback policy as rarely safe in the Channel
-        href: "#chart-turnback-definitions/uk-turnbacks-withdrawn"
+        href: "#quote-uk-parliament-however-there-limited-circumstances"
       - phrase: Denmark changed several rules at once
-        href: "#chart-denmark-comparators/denmark-several-changes"
+        href: "#quote-uk-parliament-since-denmark-has-made,eurostat-freq-citizen-applicant-sex"
     verification:
       status: verified
       textHash: b08f8eccde91
@@ -117,11 +117,11 @@ cards:
   - heading: So Britain should stop granting asylum to those who cross, and spend the savings where the refugees are
     citations:
       - phrase: which shelter most of the refugees
-        href: "#chart-refugees-worldwide/most-refugees-live-next-door"
+        href: "#quote-united-nations-who-refugees-where-they"
       - phrase: Rwanda took no asylum seekers
-        href: "#chart-rwanda-results/no-asylum-seekers-sent"
+        href: "#quote-home-office-during-more-than-years"
       - phrase: The government plans a few hundred places at first
-        href: "#chart-reopening/planned-scale"
+        href: "#quote-home-office-government-expects-total-arrivals,home-office-small-boat-arrivals-ye-2,home-office-total-grants-year-ending,home-office-appendix-also-known-refugee"
     verification:
       status: verified
       textHash: 979285fd6790

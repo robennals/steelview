@@ -2,23 +2,7 @@
 formerly: confidence-and-disputed-results/gallup-honesty
 sources:
   # 4
-  - stance: supports
-    quote: |-
-      Forty-nine percent are confident in electoral honesty, while 51% are not. Americans’ relative lack of confidence in the integrity of elections is nothing new — it has averaged 45% since 2006 — but who lacks confidence is. In 2026, 63% of Democrats are confident in the honesty of elections, higher than either Republicans (37%) or political independents (35%). The World Poll has asked about party identification in the U.S. only since 2024, when there was a 55-percentage-point divide in confidence between Democrats and Republicans. This divide closed to just four points in 2025 but has reopened this year ...
-
-      In 2026, confidence in the honesty of elections is, for the first time, significantly higher among Americans who disapprove (52%) of their country’s leadership than approve (41%) ...
-
-      Over the past two years, an average of 46% of approvers have expressed confidence in the honesty of elections, compared with 48% of disapprovers. ...
-
-      In 2025 (with final global data collection not yet complete in 2026), a median of 70% of approvers of their national leadership had confidence in the honesty of their elections, compared with 30% of disapprovers — a gap of 40 points. ...
-
-      No other country in the world in the past 15 years has seen this pattern, in which people disapproving of their leadership are significantly more confident in the honesty of elections than those approving of their leadership. ...
-
-      From 2006 to 2020, there was a consistent and large gap in electoral confidence between Americans who approved of and those who disapproved of U.S. leadership under the administrations of George W. Bush (averaging 35 points), Barack Obama (averaging 30 points) and Donald Trump (averaging 35 points). After Joe Biden won the presidency in the 2020 election, the results of which Trump challenged, this confidence gap ballooned to 51 points.
-    title: 'U.S. Trust in Elections Diverges From Global Pattern'
-    url: https://news.gallup.com/poll/715205/trust-elections-breaks-global-pattern.aspx
-    publisher: Gallup
-    date: '2026-10-07'
+  - gallup-forty-nine-percent-confident
 series:
   title: 'Confidence in honest elections'
   subtitle: 'US adults, Gallup World Poll, 2006–2026'
@@ -42,37 +26,7 @@ series:
     - period: '2025'
       label: 'Trump returns to office'
       source: 1
-  source:
-    stance: supports
-    quote: |-
-      Americans Divided on Honesty of Elections ...
-
-      Time | Yes | No
-      2026 | 49% | 51%
-      2025 | 47% | 53%
-      2024 | 51% | 49%
-      2023 | 44% | 55%
-      2022 | 49% | 51%
-      2021 | 50% | 50%
-      2020 | 45% | 54%
-      2019 | 40% | 59%
-      2018 | 37% | 62%
-      2017 | 47% | 52%
-      2016 | 30% | 69%
-      2015 | 40% | 59%
-      2014 | 40% | 59%
-      2013 | 39% | 60%
-      2012 | 42% | 57%
-      2011 | 48% | 49%
-      2010 | 44% | 55%
-      2009 | 59% | 40%
-      2008 | 47% | 53%
-      2007 | 50% | 49%
-      2006 | 52% | 47%
-    title: 'U.S. Trust in Elections Diverges From Global Pattern (trend table)'
-    url: https://news.gallup.com/poll/715205/trust-elections-breaks-global-pattern.aspx
-    publisher: Gallup
-    date: '2026-10-07'
+  source: gallup-americans-divided-honesty-elections
   readings:
     - id: gallup-honesty-total
       label: 'Confident in the honesty of elections'

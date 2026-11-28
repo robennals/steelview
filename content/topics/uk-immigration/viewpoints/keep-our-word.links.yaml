@@ -15,7 +15,7 @@ cards:
       title: Settled, and on a path to settlement
     citations:
       - phrase: About 2.2 million people were on a five-year path to it at the end of 2024
-        href: "#chart-settled-and-on-a-path/path-2-2-million"
+        href: "#quote-migration-observatory-around-million-people-all,migration-observatory-around-million-people-held"
     verification:
       status: verified
       textHash: 81ca6a91d720
@@ -23,13 +23,13 @@ cards:
   - heading: The government now proposes to make them wait longer, part-way through
     citations:
       - phrase: The government proposes applying a longer wait to everyone here who has not yet settled
-        href: "#chart-rules/proposal-covers-people-already-here"
+        href: "#quote-home-office-crucially-these-every-other,home-office-we-will-not-would,electronic-immigration-i-am-very-aware"
       - phrase: Most adult dependants of skilled workers would face the ten-year route
-        href: "#chart-proposal/dependants-ten-year-route"
+        href: "#quote-migration-observatory-median-earnings-were-among"
       - phrase: Hundreds of thousands would not yet meet the proposed rule that they be in work
-        href: "#chart-not-working-by-group/hundreds-of-thousands-would-fail"
+        href: "#quote-migration-observatory-dependants-people-holding-worker"
       - phrase: the Home Secretary is still deciding whether to protect some of them
-        href: "#chart-rules/transitional-arrangements-undecided"
+        href: "#quote-electronic-immigration-i-am-very-aware"
     verification:
       status: verified
       textHash: acbde29a18e5
@@ -37,15 +37,15 @@ cards:
   - heading: Britain has usually let people already on a route finish it
     citations:
       - phrase: The High Court ruled in 2008 that changing the scheme midway was "conspicuous unfairness and an abuse of power"
-        href: "#chart-rules/high-court-struck-down-mid-route-change-2008"
+        href: "#quote-high-court-i-do-not-accept,high-court-i-find-terms-scheme,high-court-i-am-unable-see"
       - phrase: MPs found it "common" for the Home Office to protect people already on a route
-        href: "#chart-rules/transitional-protection-precedent"
+        href: "#quote-house-commons-common-home-office-apply,house-commons-we-agree-government-needs"
       - phrase: For Hong Kong's British Nationals (Overseas), the government called the route a "historic and moral commitment"
-        href: "#chart-rules/bno-historic-and-moral-commitment"
+        href: "#quote-legislation-gov-secretary-state-may-revoke,legislation-gov-secretary-state-may-revoke-2,high-court-i-find-terms-scheme,high-court-i-am-unable-see,home-office-spike-settlement-due-large,home-office-changes-introduced-which-extended,home-office-united-kingdom-will-create,home-office-after-years-uk-provided,gov-uk-after-years-you-may,home-office-crucially-these-every-other,home-office-we-will-not-would,house-commons-common-home-office-apply,house-commons-not-unprecedented-apply-changes,house-commons-not-clear-applying-these,electronic-immigration-i-am-very-aware,high-court-i-do-not-accept,house-commons-we-agree-government-needs"
       - phrase: the skilled-worker guidance says only that people "may be able to apply"
-        href: "#chart-rules/guidance-said-may-be-able-to-apply"
+        href: "#quote-gov-uk-after-years-you-may,home-office-united-kingdom-will-create,home-office-after-years-uk-provided"
       - phrase: rules have sometimes been changed for people already here
-        href: "#chart-rules/transitional-protection-precedent"
+        href: "#quote-house-commons-common-home-office-apply,house-commons-we-agree-government-needs"
     verification:
       status: verified
       textHash: 158f217f14b5
@@ -57,13 +57,13 @@ cards:
       title: Median earnings by visa route
     citations:
       - phrase: Skilled workers on the main visa earn a median of £56,600 a year
-        href: "#chart-earnings-by-route/earnings-by-route"
+        href: "#quote-home-office-financial-year-median-annual,home-office-table-median-annual-adjusted,home-office-financial-year-median-annual-2,office-national-median-gross-annual-earnings,home-office-financial-year-least-main,home-office-caution-advised-when-comparing"
       - phrase: skilled workers who stay are worth far more to the public purse than those who leave
-        href: "#chart-mac-who-adds-most/stayers-worth-more"
+        href: "#quote-migration-advisory-lifetime-net-contribution-those"
       - phrase: the evidence on whether longer waits drive people away is limited
-        href: "#chart-comparators/behaviour-evidence-limited"
+        href: "#quote-migration-observatory-there-limited-evidence-how,migration-observatory-such-incentives-seem-work"
       - phrase: around half of adult skilled-worker dependants were not working
-        href: "#chart-not-working-by-group/skilled-dependants-half-not-working"
+        href: "#quote-migration-observatory-dependants-people-holding-worker"
     verification:
       status: verified
       textHash: c583796e424b
@@ -71,13 +71,13 @@ cards:
   - heading: A longer wait would cost these families more, for years longer
     citations:
       - phrase: A single skilled worker pays about £9,900 in fees before settling after five years, and would pay £16,900 over ten
-        href: "#chart-route-costs/skilled-worker-route-costs"
+        href: "#quote-gov-uk-per-year-all-other,migration-observatory-example-migrant-no-dependants"
       - phrase: they are barred from most benefits
-        href: "#chart-no-recourse/nrpf-costs"
+        href: "#quote-house-commons-immigrants-temporary-permission-uk"
       - phrase: A ten-year wait would make Britain an outlier among rich countries, where five years is usual
-        href: "#chart-comparators/ten-year-baseline-outlier"
+        href: "#quote-house-commons-changes-will-make-uk,migration-observatory-several-other-european-countries"
       - phrase: people with every right to be here were detained, removed and denied work and homes
-        href: "#chart-windrush-findings/windrush-record"
+        href: "#quote-home-office-however-despite-scandal-taking,home-office-removed-detained-others-through,home-office-wcs-value-windrush-compensation,home-office-wcs-windrush-overview-quarter"
     verification:
       status: verified
       textHash: 493acae52903
@@ -89,9 +89,9 @@ cards:
       title: Polling on indefinite leave
     citations:
       - phrase: most people oppose taking settlement away from those who hold it
-        href: "#chart-ilr-polling/revoking-opposed-58-29"
+        href: "#quote-yougov-majority-britons-opposed-removing,yougov-if-ending-granting-ilr,yougov-two-thirds-support-ending,yougov-when-comes-ending-granting"
       - phrase: majorities want to keep it for full-time workers and NHS staff
-        href: "#chart-ilr-poll-detail/majorities-keep-for-workers"
+        href: "#quote-yougov-three-way-choice-whether"
     verification:
       status: verified
       textHash: f9f4e0a43706

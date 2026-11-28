@@ -1,32 +1,9 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/denmark-offending-by-origin
 sources:
-  - stance: supports
-    quote: |-
-      Figur 3: Alderskorrigeret kriminalitetsindeks, straffeloven, for 15-79årige, fordelt efter køn og herkomst, 2023
-
-      … Figur 3 viser: Mandlige efterkommere af ikke-vestlig oprindelse har et alderskorrigeret kriminalitetsindeks for straffelovsovertrædelser på 262. Gruppen har således ca. 2,6 gange så mange personer – svarende til 162 pct. overrepræsentation – dømt for straffelovsovertrædelser, som det kunne forventes på baggrund af gruppens størrelse og alderssammensætning.
-    title: Kriminalitet og herkomst 2023
-    url: >-
-      https://www.justitsministeriet.dk/wp-content/uploads/2025/05/Kriminalitet-og-herkomst-2023-WT.pdf
-    publisher: Justitsministeriets Forskningsenhed (Danish Ministry of Justice research unit)
-    date: '2025-04'
-  - stance: complicates
-    quote: >-
-      Det fremgår af præsentationen, at særligt efterkommere fra ikke-vestlige lande er overrepræsenterede i kriminalitetsstatistikkerne set i forhold til befolkningsgruppens størrelse. Det er i den forbindelse væsentligt at bemærke, at denne gruppe er markant mindre kriminelt belastet i dag end tidligere i den forstand, at der er sket et fald i andelen, der bliver dømt for overtrædelse af straffeloven.
-    title: Kriminalitet og herkomst 2023
-    url: >-
-      https://www.justitsministeriet.dk/wp-content/uploads/2025/05/Kriminalitet-og-herkomst-2023-WT.pdf
-    publisher: Justitsministeriets Forskningsenhed (Danish Ministry of Justice research unit)
-    date: '2025-04'
-  - stance: complicates
-    quote: >-
-      Det er særligt de mandlige efterkommere fra ikke-vestlige lande, der er overrepræsenterede i kriminalitetsstatistikkerne set i forhold til befolkningsgruppens størrelse, men betragtes antallet af mænd dømt for overtrædelse af straffeloven er flest af dansk oprindelse.
-    title: Kriminalitet og herkomst 2023
-    url: >-
-      https://www.justitsministeriet.dk/wp-content/uploads/2025/05/Kriminalitet-og-herkomst-2023-WT.pdf
-    publisher: Justitsministeriets Forskningsenhed (Danish Ministry of Justice research unit)
-    date: '2025-04'
+  - justitsministeriets-forskningsenhed-figur-alderskorrigeret-k
+  - justitsministeriets-forskningsenhed-det-fremgar-af-pr
+  - justitsministeriets-forskningsenhed-det-er-s-rligt
 comparison:
   title: 'Denmark: convictions by origin'
   subtitle: 'Men aged 15–79, age-corrected index, 2023'

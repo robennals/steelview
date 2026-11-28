@@ -1,46 +1,11 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/support-by-accommodation
 sources:
-  - stance: supports
-    quote: >-
-      Figure 1 shows that the number of people awaiting an initial decision is at the lowest level since June 2019, falling by 77% from the June 2023 peak of 175,457. However, this remains higher than between 2010 and 2018, where the number of people waiting for a decision grew from 7,240 in December 2010 to 35,855 in December 2018.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      At the end of June 2026, there were 93,293 individuals in receipt of asylum support. This was 12% lower than the end of June 2025 and 25% fewer than at the end of September 2023, when the number of supported asylum seekers peaked at 123,758 people.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      73,068 (78%) were in non-hotel accommodation, such as dispersal, 3% higher than at the end of June 2025
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      At the end of June 2026, 40,168 people were awaiting an initial decision and 93,293 people were receiving asylum support. This indicates that most people receiving asylum support are in other parts of the asylum system, such as awaiting the outcome of appeals or failed asylum seekers.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      At the end of June 2026, 5% (4,987) of people receiving asylum support were doing so under Section 4 of the Immigration and Asylum Act 1999.
-    title: How many people are in the UK asylum system?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-in-the-uk-asylum-system
-    publisher: Home Office
-    date: '2026-08-27'
+  - home-office-figure-shows-number-people
+  - home-office-end-june-there-were-2
+  - home-office-were-non-hotel-accommodation
+  - home-office-end-june-people-were
+  - home-office-end-june-people-receiving
 series:
   title: 'People on asylum support'
   subtitle: 'By type of support, UK, March 2014 to June 2026'
@@ -61,17 +26,7 @@ series:
       label: Hotels counted separately
       note: >-
         From 31 December 2022 the dataset splits initial and contingency accommodation into hotels, other contingency accommodation, initial accommodation and other accommodation. Before then they were one Section 98 group. The Home Office also notes that "All Section 4 recipients prior to 31 March 2023 are shown in the tables as within ‘Dispersal accommodation’. However, since March 2020, where dispersal accommodation was not available some individuals in receipt of Section 4 support have been housed in contingency hotels to prevent destitution."
-  source:
-    stance: supports
-    quote: >-
-      Asy_D09: Asylum seekers in receipt of Home Office support, 2014 Q1 to 2026 Q2 - dataset
-    title: >-
-      Asylum seekers in receipt of support detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2f1c9205b515d421eec/asylum-seekers-receipt-support-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-seekers-receipt-support-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d09-asylum-seekers
   readings:
     - id: support
       label: People on asylum support

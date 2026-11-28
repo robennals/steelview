@@ -1,75 +1,16 @@
 ---
 formerly: settlement-and-migrant-status/settled-and-on-a-path
 sources:
-  - stance: supports
-    quote: "In the YE June 2026, there were 199,628 settlement grants, up 24% from the 161,585 issued in the YE June 2025 and the highest annual total since the YE June 2011."
-    title: "How many Indefinite Leave (Settlement and EUSS settled status) grants have been issued in the UK?"
-    url: "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk"
-    publisher: "Home Office"
-    date: '2026-08-27'
-  - stance: supports
-    quote: "Since the scheme was launched in 2018, just under 4.6 million settled status grants have been issued. Nearly two-thirds (62%) of settled status grants were issued before the 30 June 2021 application deadline. … The total for grants of settled status includes 115,770 automated EUSS settled status grants"
-    title: "How many Indefinite Leave (Settlement and EUSS settled status) grants have been issued in the UK?"
-    url: "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk"
-    publisher: "Home Office"
-    date: '2026-08-27'
-  - stance: supports
-    quote: "The precise number of non-EU citizens with settlement is not known, but our estimates suggest it was likely to have been between 622,000 and 820,000 at the end of 2024. These estimates do not include the approximately 4 million EU citizens who were living in the UK before January 2021 and hold settled or pre-settled status under the EU Settlement Scheme."
-    title: "How many migrants in the UK have settlement?"
-    url: "https://migrationobservatory.ox.ac.uk/resources/commentaries/how-many-migrants-in-the-uk-have-settlement/"
-    publisher: "The Migration Observatory, University of Oxford"
-    date: '2025-11-10'
-  - stance: complicates
-    quote: "A more conservative estimate can be reached by combining the number of people who arrived before the end of 2000 with non-EU passports in 2021 (191,000, according to the Census), with the number who arrived from 2005 and had acquired settlement by the end of 2024 (430,000, from visa data). This results in a total of 621,000 people, although this estimate excludes non-EU citizens who first entered the UK between 2001 and 2004."
-    title: "How many migrants in the UK have settlement?"
-    url: "https://migrationobservatory.ox.ac.uk/resources/commentaries/how-many-migrants-in-the-uk-have-settlement/"
-    publisher: "The Migration Observatory, University of Oxford"
-    date: '2025-11-10'
-  - stance: supports
-    quote: "Around 2.2 million people – 53% of all those on temporary visas at the end of 2024 – held temporary visas that currently have a 5-year path to settlement."
-    title: "Changes to settlement: what do they mean?"
-    url: "https://migrationobservatory.ox.ac.uk/resources/commentaries/changes-to-settlement-what-do-they-mean/"
-    publisher: "The Migration Observatory, University of Oxford"
-    date: '2026-02-10'
-  - stance: complicates
-    quote: "Both data sources have limitations. A (likely small) number of non-EU passport holders who arrived before 2010 will have had a temporary immigration status at the end of 2024, while others may have emigrated between 2021 and 2024. In addition, some individuals who either had temporary leave or settlement in 2021 will have since become British citizens. The Census figures do not include migrants living in Scotland or Northern Ireland."
-    title: "How many migrants in the UK have settlement?"
-    url: "https://migrationobservatory.ox.ac.uk/resources/commentaries/how-many-migrants-in-the-uk-have-settlement/"
-    publisher: "The Migration Observatory, University of Oxford"
-    date: '2025-11-10'
-  - stance: supports
-    quote: "Around 4.2 million people held a valid temporary visa at the end of 2024. Most of them — around 3.6 million — arrived starting in 2021, under the post-Brexit immigration system."
-    title: "Changes to settlement: what do they mean?"
-    url: "https://migrationobservatory.ox.ac.uk/resources/commentaries/changes-to-settlement-what-do-they-mean/"
-    publisher: "The Migration Observatory, University of Oxford"
-    date: '2026-02-10'
-  - stance: supports
-    quote: "Roughly 430,000 to 520,000 children held temporary visas with a path to settlement at the end of 2024."
-    title: "Changes to settlement: what do they mean?"
-    url: "https://migrationobservatory.ox.ac.uk/resources/commentaries/changes-to-settlement-what-do-they-mean/"
-    publisher: "The Migration Observatory, University of Oxford"
-    date: '2026-02-10'
-  - stance: supports
-    quote: "In line with the UK’s obligations under the Withdrawal Agreement, settled status under the EU Settlement Scheme (EUSS) is out of scope for both this consultation and the planned reforms. Grants of settlement related to the Windrush Scheme are also out of scope for both this consultation and the planned reforms. There will be no changes implemented for either scheme in relation to the settlement reforms."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: supports
-    quote: |-
-      EUSS_QTR: Quarterly applications received and concluded to the EU settlement scheme, by outcome and nationality, 28 August 2018 to 30 June 2026
-
-      Table 2 EUSS_QTR: Quarterly applications concluded
-
-      Conclusions | Total
-      Applications concluded | 8,837,667
-      Settled | 4,476,552
-    title: "EU Settlement Scheme quarterly statistics, June 2026: table EUSS_QTR"
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a8c11b7042872d923842818/eu-settlement-scheme-quarterly-statistics-tables-jun-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/eu-settlement-scheme-quarterly-statistics-tables-jun-2026.ods
-    publisher: "Home Office"
-    date: '2026-08-27'
+  - home-office-ye-june-there-were
+  - home-office-since-scheme-launched-just
+  - migration-observatory-precise-number-non-eu
+  - migration-observatory-more-conservative-estimate-can
+  - migration-observatory-around-million-people-all
+  - migration-observatory-both-data-sources-have
+  - migration-observatory-around-million-people-held
+  - migration-observatory-roughly-children-held-temporary
+  - home-office-line-uks-obligations-under
+  - home-office-euss-qtr-quarterly-applications
 figure:
   kind: barChart
   title: 'Settled, and on a path to settlement'

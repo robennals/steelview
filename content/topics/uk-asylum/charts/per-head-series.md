@@ -1,22 +1,8 @@
 ---
 formerly: asylum-claims-and-decisions/per-head-series
 sources:
-  - stance: supports
-    quote: >-
-      In 2025, there were 1.5 first-time asylum applicants per 1 000 people in the EU. Greece recorded the highest rate of first-time asylum applicants, with 5.3 applicants per 1 000 people. Cyprus and Spain followed with 2.9 applicants each, ahead of Luxembourg with 2.6 and Ireland with 2.4.
-    title: 27% drop in first-time asylum applications in 2025
-    url: >-
-      https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2
-    publisher: Eurostat
-    date: '2026-03-25'
-  - stance: supports
-    quote: >-
-      In 2025, the UK received around 101,000 asylum applicants, the 5th-highest among the EU+ (the EU-27 plus Switzerland and the three EEA countries: Iceland, Liechtenstein, and Norway). When adjusted for population size, it received the 12th-highest number of applications: 15 per 10,000 residents.
-    title: Asylum and refugee resettlement in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migration-to-the-uk-asylum/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-14'
+  - eurostat-there-were-first-time
+  - migration-observatory-uk-received-around-asylum-2
 series:
   title: 'Asylum claims per 1,000 residents'
   subtitle: 'UK, EU27, Germany, France, Spain and Italy, 2014–2025'
@@ -29,16 +15,7 @@ series:
     note: >-
       Eurostat's EU27 aggregate of first-time applicants begins in 2014, so every line starts there. Spain's 2025 figures are provisional.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Asylum applicants by type, citizenship, age and sex - annual aggregated data
-    title: >-
-      Asylum applicants by type, citizenship, age and sex – annual aggregated data (migr_asyappctza)
-    url: >-
-      https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table
-    publisher: Eurostat
-    date: '2026-09-03'
+  source: eurostat-asylum-applicants-type-citizenship
   readings:
     - id: per-head
       label: Claims per 1,000 residents
@@ -46,16 +23,7 @@ series:
       valueLabel: Asylum applicants per 1,000 residents
       note: >-
         Derived. EU lines divide Eurostat first-time applicants by Eurostat population on 1 January of the same year. The UK line divides Home Office people claiming asylum (Asy_D01, main applicants and dependants) by the UK population on 1 January in the same Eurostat population table, because Eurostat stopped publishing UK asylum applicants after 2019. Over 2014–2019, when both exist, Eurostat's UK first-time applicants and the Home Office count differ by under 3%. Neither count includes repeat applications.
-      source:
-        stance: supports
-        quote: >-
-          Population change - Demographic balance and crude rates at national level
-        title: >-
-          Population change – demographic balance and crude rates at national level (demo_gind), population on 1 January
-        url: >-
-          https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table
-        publisher: Eurostat
-        date: '2026-10-27'
+      source: eurostat-population-change-demographic-balance
       lines:
         - name: United Kingdom
           points:

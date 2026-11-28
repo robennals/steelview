@@ -1,27 +1,9 @@
 ---
 formerly: work-and-study-routes/foreign-trained-nurses
 sources:
-  - stance: supports
-    quote: >-
-      OECD countries tend to rely less on foreign-trained nurses than doctors. In 2023, 8.8% of nurses were trained abroad (Figure 8.26), far below the 19.6% average for physicians
-    title: 'Health at a Glance 2025: OECD Indicators'
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: '2025-11-13'
-  - stance: supports
-    quote: >-
-      Their contribution was especially marked in the United Kingdom, where foreign-trained nurses represented 83% of the increase in the total number of nurses (increasing from 70 000 to 170 000 in absolute terms).
-    title: 'Health at a Glance 2025: OECD Indicators'
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: '2025-11-13'
-  - stance: complicates
-    quote: >-
-      The main comparability limitation relates to differences in the activity status of nurses. Some registries are updated regularly, making it possible to distinguish nurses who are actively working in health systems, while others include all nurses licensed to practise, regardless of whether they are still active. Data for Germany are based on nationality, not on place of training.
-    title: 'Health at a Glance 2025: OECD Indicators'
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: '2025-11-13'
+  - oecd-oecd-countries-tend-rely
+  - oecd-their-contribution-especially-marked
+  - oecd-main-comparability-limitation-relates
 comparison:
   title: 'Foreign-trained nurses across the OECD'
   subtitle: 'Share trained abroad, 2023 or the latest year'

@@ -1,39 +1,10 @@
 ---
 formerly: immigration-housing-and-public-services/investment
 sources:
-  - stance: complicates
-    quote: >-
-      EEA migrants contribute much more to the health service and the provision of social care in financial resources and through work than they consume in services. EEA workers are an increasing share of the health and social care workforces though these sectors employ greater numbers of non-EEA migrants. There is no evidence that migration has reduced the quality of healthcare.
-    title: 'EEA migration in the UK: Final report'
-    url: >-
-      https://assets.publishing.service.gov.uk/media/5ba26c1de5274a54d5c39be2/Final_EEA_report.PDF
-    publisher: Migration Advisory Committee
-    date: '2018-09'
-  - stance: supports
-    quote: >-
-      Chart B shows the UK’s relative position among 30 OECD countries over the decade to 2017. Across the whole period, the UK was consistently positioned within the bottom quarter in terms of government investment as a share of GDP – more specifically, it was ranked between 23rd and 27th out of 30 countries in every year. UK government investment was a little higher as a share of GDP in 2017 than in 2007, having first risen during the crisis then fallen back. The large increase over the next five years will take it to around the present OECD median.
-    title: International comparisons of government investment (Box 3.3, Economic and fiscal outlook – March 2020)
-    url: https://obr.uk/box/international-comparisons-of-government-investment/
-    publisher: Office for Budget Responsibility
-    date: '2020-03'
-  - stance: supports
-    quote: >-
-      Annual government non-financial accounts and key indicators (for 'Developer API') ... S13 General government ... P51G Gross fixed capital formation ... XDC National currency ... V Current prices
-    title: 'OECD Data Explorer: Annual government non-financial accounts and key indicators (Table 0200)'
-    url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NASEC10%40DF_TABLE12&df[ag]=OECD.SDD.NAD
-    fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE12,/A..S13...P51G.......?startPeriod=1995&format=csvfilewithlabels
-    localFile: datasets/sdmx.oecd.org/government-accounts-table12.csv
-    publisher: OECD
-    date: '2026'
-  - stance: supports
-    quote: >-
-      Annual GDP and components - expenditure approach ... B1GQ ... XDC ... V ... T0102
-    title: 'OECD Data Explorer: Annual GDP and components - expenditure approach (Table 0102)'
-    url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NAMAIN10%40DF_TABLE1_EXPENDITURE&df[ag]=OECD.SDD.NAD
-    fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1_EXPENDITURE,/A..S1..B1GQ....XDC.V..?startPeriod=1995&format=csvfilewithlabels
-    localFile: datasets/sdmx.oecd.org/gdp-expenditure-table1.csv
-    publisher: OECD
-    date: '2026'
+  - migration-advisory-eea-migrants-contribute-much
+  - office-budget-chart-b-shows-uks
+  - oecd-annual-government-non-financial
+  - oecd-annual-gdp-components-expenditure
 series:
   title: 'Government investment as a share of GDP'
   subtitle: 'UK and the OECD median, 1995–2024'
@@ -45,16 +16,7 @@ series:
     to: '2024'
     note: >-
       Calculated here from OECD national accounts: general government gross fixed capital formation (Table 0200) divided by GDP (Table 0102), both at current prices in national currency. Before 1995 only a handful of countries report; 2025 is missing for nine members, so the chart stops at 2024. The median covers the OECD members with data each year: 31 in 1995, 36 or 37 from 2005. Chile and Türkiye have no general government investment series in 2024. This is the internationally comparable general government measure, not the UK's own public sector net investment.
-  source:
-    stance: supports
-    quote: >-
-      Annual government non-financial accounts and key indicators (for 'Developer API') ... P51G Gross fixed capital formation
-    title: 'OECD Data Explorer: general government gross fixed capital formation and GDP'
-    url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NASEC10%40DF_TABLE12&df[ag]=OECD.SDD.NAD
-    fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE12,/A..S13...P51G.......?startPeriod=1995&format=csvfilewithlabels
-    localFile: datasets/sdmx.oecd.org/government-accounts-table12.csv
-    publisher: OECD
-    date: '2026'
+  source: oecd-annual-government-non-financial-2
   readings:
     - id: government-investment
       label: Government investment, % of GDP

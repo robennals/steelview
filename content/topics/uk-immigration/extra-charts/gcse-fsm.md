@@ -1,13 +1,7 @@
 ---
 formerly: integration-outcomes/gcse-fsm
 sources:
-  - stance: supports
-    quote: >-
-      in every ethnic group, pupils eligible for free school meals had a lower average score than those not eligible
-    title: 'GCSE results (Attainment 8) (Ethnicity facts and figures)'
-    url: https://www.ethnicity-facts-figures.service.gov.uk/education-skills-and-training/11-to-16-years-old/gcse-results-attainment-8-for-children-aged-14-to-16-key-stage-4/latest/
-    publisher: Department for Education (Ethnicity facts and figures)
-    date: '2024-11-07'
+  - department-education-every-ethnic-group-pupils
 comparison:
   title: 'GCSE results of free-school-meal pupils'
   subtitle: 'By ethnic group, Attainment 8 score, England, 2022/23'

@@ -1,81 +1,14 @@
 ---
 formerly: immigration-against-the-long-run/nationality
 sources:
-  - stance: complicates
-    quote: |-
-      Net migration was 171,000 in 2025, lower than the levels seen during the 2010s and a sharp decline from the unusually high levels in 2022 and 2023. In 2025, 67% of non-EU immigration was for work and study purposes.
-
-      … This followed policy liberalisations made under the Conservative government. For example, it reintroduced a post-study work route – which likely made the UK more attractive to international students – opened new humanitarian visa routes for Ukrainians and Hong Kongers, and made care and senior care workers eligible for work visas. At the same time, immigration policy also interacted with other factors unrelated to immigration. UK universities recruited students overseas more actively as their financial situation deteriorated, and social care providers hired migrant workers to fill vacancies caused by low pay and poor working conditions in a sector with limited funding.
-
-      … These included visa restrictions on the family members of care workers and most international students.
-
-      … The current government introduced further restrictions on work visas and refugee family reunion in the second half of 2025, but these are not yet fully visible in the 2025 statistics.
-    title: Net migration to the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-27'
-  - stance: supports
-    quote: >-
-      Net migration for EU+ nationals in YE December 2025 was negative 42,000, it has been negative since YE June 2022.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: supports
-    quote: >-
-      Most people immigrating into the UK in YE December 2025 were non-EU+ nationals, provisionally estimated at 627,000, a decline from 780,000 in YE December 2024.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: supports
-    quote: >-
-      Freedom of movement between the EU+ countries and the UK ended in January 2021.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: complicates
-    quote: >-
-      Although policy towards EU citizens did not change until January 2021, EU net migration began to fall immediately after the referendum.
-    title: Net migration to the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-27'
-  - stance: complicates
-    quote: >-
-      This is because EU emigration is driven by people who arrived before Brexit, when EU immigration was higher.
-    title: Net migration to the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-27'
-  - stance: supports
-    quote: A provisionally estimated 813,000 people made a long-term move to the UK in year ending (YE) December 2025. Immigration dropped compared with our updated estimate for YE December 2024, when it was 1,012,000, continuing a downward trend from the peak of 1,469,000 in March 2023. … The line chart in Figure 2 shows there has been a drop in net migration since year ending (YE) March 2023, based on our most recent early estimates. Net migration in YE December 2025 was 171,000. This was down from the peak of 944,000 in YE March 2023.
-    title: "Long-term international migration, provisional: year ending December 2025"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: 2026-05-21
-  - stance: supports
-    quote: |-
-      Provisional net migration was 350,000 for non-EU+ nationals in YE December 2025, down from 511,000 a year earlier.
-
-      The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
-
-      Net migration for EU+ nationals in YE December 2025 was negative 42,000, it has been negative since YE June 2022.
-
-      … The immigration of EU+ and British nationals in the YE December 2025 was 76,000 and 110,000, falling slightly from 91,000 and 140,000, respectively, in the previous year.
-
-      … In YE December 2025, 246,000 British nationals left the UK, a slight decline of 4% from the updated YE December 2024 estimates of 257,000.
-    title: "Long-term international migration, provisional: year ending December 2025"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: 2026-05-21
+  - migration-observatory-net-migration-lower-than
+  - office-national-net-migration-eu-nationals
+  - office-national-most-people-immigrating-into
+  - office-national-freedom-movement-between-eu
+  - migration-observatory-although-policy-towards-eu
+  - migration-observatory-because-eu-emigration-driven
+  - office-national-provisionally-estimated-people-made
+  - office-national-provisional-net-migration-non
 series:
   title: 'Arrivals by nationality'
   subtitle: 'EU+, non-EU+ and British nationals moving to the UK, 2012–2025'
@@ -92,17 +25,7 @@ series:
       label: '"EU" becomes "EU+", and the method changes'
       note: >-
         ONS: "For estimates up to YE March 2021 this category includes nationals of the countries of the European Union (EU) for each given time period (excluding British nationals)." From year ending June 2021 the same category also includes Norwegian, Icelandic, Liechtenstein and Swiss nationals, and ONS adds: "Comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology."
-  source:
-    stance: complicates
-    quote: >-
-      Comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology.
-    title: >-
-      Long-term international migration, provisional: year ending December 2025 (Table 1 data download)
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional
-    fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx
-    localFile: datasets/ons.gov.uk/may2026publicationspreadsheet.xlsx
-    publisher: Office for National Statistics
-    date: '2026-05-21'
+  source: office-national-comparisons-between-estimates-before
   events:
     - period: '2016-06'
       label: EU referendum

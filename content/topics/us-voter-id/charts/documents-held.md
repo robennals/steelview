@@ -1,45 +1,11 @@
 ---
 formerly: burdens-of-id-and-citizenship-rules/documents-held
 sources:
-  - stance: supports
-    quote: >-
-      Nearly 21 million voting-age U.S. citizens do not have a current (non-expired) driver’s license. Just under 9%, or 20.76 million people, who are U.S. citizens aged 18 or older do not have a non-expired driver’s license. Another 12% (28.6 million) have a non-expired license, but it does not have both their current address and current name. For these individuals, a mismatched address is the largest issue. Ninety-six percent of those with some discrepancy have a license that does not have their current address, 1.5% have their current address but not their current name, and just over 2% do not have their current address or current name on their license. Additionally, just over 1% of adult U.S. citizens do not have any form of government-issued photo identification, which amounts to nearly 2.6 million people.
-    title: 'Who Lacks ID in America Today? An Exploration of Voter ID Access, Barriers, and Knowledge'
-    url: https://cdce.umd.edu/sites/cdce.umd.edu/files/pubs/Voter%20ID%20survey%20Key%20Results%20June%202024.pdf
-    publisher: Center for Democracy and Civic Engagement, University of Maryland
-    date: '2024-06'
-  # 2
-  - stance: supports
-    quote: >-
-      Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed. Just under 2% of voting-age American citizens, or over 3.8 million people, lack ANY form of DPOC.
-    title: 'Who Lacks ID in America Today? An Exploration of Voter ID Access, Barriers, and Knowledge'
-    url: https://cdce.umd.edu/sites/cdce.umd.edu/files/pubs/Voter%20ID%20survey%20Key%20Results%20June%202024.pdf
-    publisher: Center for Democracy and Civic Engagement, University of Maryland
-    date: '2024-06'
-  # 7
-  - stance: complicates
-    quote: >-
-      VoteRiders, Public Wise, the Center for Democracy and Civic Engagement (CDCE) at the University of Maryland, and the Brennan Center for Justice contracted with SSRS, a highly regarded survey firm, to obtain a nationally representative sample of the U.S. adult citizen population. The sample of 2,386 respondents was drawn from SSRS’s probability panel and a random sample of known pre-paid cellular phone numbers. Included in the sample are oversamples of 18-24-year-olds, Black respondents, Hispanic respondents, Black and Hispanic 18-24-year olds, and individuals with income less than $30,000 per year. The survey was fielded 9/12/23 - 10/4/23. All of the results below are weighted.
-    title: 'Who Lacks ID in America Today? An Exploration of Voter ID Access, Barriers, and Knowledge'
-    url: https://cdce.umd.edu/sites/cdce.umd.edu/files/pubs/Voter%20ID%20survey%20Key%20Results%20June%202024.pdf
-    publisher: Center for Democracy and Civic Engagement, University of Maryland
-    date: '2024-06'
-  # 9
-  - stance: supports
-    quote: >-
-      More males (over 12 million, 11%) than females (over 9 million, 8%) do not have or cannot easily access DPOC. Importantly, the estimate for females should be viewed as a lower bound, as we do not have an estimate for the number of males or females whose current legal name does not match the name on their DPOC, and women are more likely to change their names upon marriage or divorce.
-    title: Which U.S. citizens lack easy access to documentary proof of citizenship?
-    url: https://cdce.substack.com/p/which-us-citizens-lack-easy-access
-    publisher: Center for Democracy and Civic Engagement, University of Maryland
-    date: '2025-04-10'
-  # 10
-  - stance: complicates
-    quote: >-
-      As many as 7% of United States citizens – 13 million individuals – do not have ready access to citizenship documents. … As many as 11 percent of United States citizens – more than 21 million individuals – do not have government-issued photo identification. Eleven percent of the American citizens surveyed responded that they do not have current, unexpired government-issued identification with a photograph, such as a driver’s license or military ID.
-    title: 'Citizens Without Proof: A Survey of Americans’ Possession of Documentary Proof of Citizenship and Photo Identification'
-    url: https://www.brennancenter.org/sites/default/files/legacy/d/download_file_39242.pdf
-    publisher: Brennan Center for Justice
-    date: '2006-11'
+  - center-democracy-nearly-million-voting-age
+  - center-democracy-over-voting-age-citizens
+  - center-democracy-voteriders-public-wise-center
+  - center-democracy-more-males-over-million
+  - brennan-center-many-united-states-citizens
 comparison:
   title: 'Gaps in adult citizens'' ID'
   subtitle: 'US, 2023: from no photo ID at all to an old address on a licence'

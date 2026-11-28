@@ -1,40 +1,10 @@
 ---
 formerly: immigration-against-the-long-run/immigration-preferences
 sources:
-  - stance: supports
-    quote: >-
-      Four in ten people (41%) want immigration numbers reduced ‘a lot’, with a further 16% wanting more modest reductions. Just over a third of people (35%) want numbers to stay the same (21%) or increase (15%).
-    title: >-
-      Net migration likely to fall close to pre-Brexit levels but public still expects immigration to increase
-    url: https://www.ipsos.com/en-uk/immigration-tracker-november-2025-0
-    publisher: Ipsos
-    date: '2025-11-27'
-  - stance: complicates
-    quote: |-
-      From around 2013, opposition to immigrants and immigration fell. The share of the public agreeing there were ‘too many’ immigrants, wanting immigration numbers reduced, or opposing migrants of a different race or ethnicity fell substantially between the early 2010s and the early 2020s. More recently, this trend has started to reverse, with surveys conducted since 2022 showing an uptick in opposition. However, despite this increase, attitudes were less negative in 2025 than they were up until the early 2010s.
-
-      … In 1994, the starting point of this data series, fewer than 5% of respondents thought of immigration as a concern
-
-      … peaking at 56% in September 2015.
-
-      … with the share mentioning immigration reaching 51% in September 2025.
-    title: Public opinion towards immigration in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/uk-public-opinion-toward-immigration-overall-attitudes-and-level-of-concern/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-09-08'
-  - stance: supports
-    quote: In YE December 2025, 159,000 non-EU+ nationals who originally arrived on a study-related visa emigrated long-term. This accounts for 57% of all long-term emigration for non-EU+ nationals. This is likely because the large number of students who came to the UK after the coronavirus (COVID-19) pandemic have completed their studies and departed.
-    title: "Long-term international migration, provisional: year ending December 2025"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: 2026-05-21
-  - stance: complicates
-    quote: The May 2026 publication made further revisions, primarily because the method used to estimate EU and British migration was changed. Net migration for 2024 was revised down by 100,000 (or 23%) compared to the initial estimate in the May 2025 publication
-    title: Net migration to the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: 2026-05-27
+  - ipsos-four-ten-people-want
+  - migration-observatory-around-opposition-immigrants-immigrati
+  - office-national-ye-december-non-eu
+  - migration-observatory-may-publication-made-further
 figure:
   kind: barChart
   title: 'What people want for immigration numbers'

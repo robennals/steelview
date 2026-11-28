@@ -15,15 +15,15 @@ cards:
       title: Government investment as a share of GDP
     citations:
       - phrase: The UK government invested a smaller share of GDP than the typical rich country in every year for three decades
-        href: "#chart-investment/public-investment-low"
+        href: "#quote-oecd-annual-government-non-financial,oecd-annual-gdp-components-expenditure,office-budget-chart-b-shows-uks"
       - phrase: much public investment is fixed years ahead, so it does not grow when the population does
-        href: "#chart-official-findings/investment-does-not-adjust"
+        href: "#quote-office-budget-addition-significant-proportion-public"
       - phrase: migration is just over half of the extra households England expects
-        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
+        href: "#quote-office-national-over-years-mid-number,office-national-table-430a-household-projection,office-national-code-area-name-age"
       - phrase: health spending per person has almost doubled since 2000
-        href: "#chart-official-findings/health-spending-per-person-doubled"
+        href: "#quote-office-budget-steep-rises-health-spending"
       - phrase: Britain spends less than the average rich country on health buildings and equipment
-        href: "#chart-official-findings/health-capital-below-average"
+        href: "#quote-oecd-between-average-annual-capital"
     verification:
       status: verified
       textHash: 5902c7d918bd
@@ -35,13 +35,13 @@ cards:
       title: Immigration and house prices and rents
     citations:
       - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more
-        href: "#chart-house-price-and-rent-effects/rent-effects"
+        href: "#quote-migration-advisory-figure-summarises-comparable-baseline,migration-advisory-figure-summarises-semi-elasticity,migration-advisory-uk-based-estimates-impact"
       - phrase: Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985
-        href: "#chart-official-findings/falling-interest-rates-explain-price-rise"
+        href: "#quote-bank-england-shows-rise-house-prices"
       - phrase: the government's advisers put immigration's share of the long rise at about 4–6%
-        href: "#chart-official-findings/immigration-explains-4-6-percent-of-house-price-rise"
+        href: "#quote-migration-advisory-median-mean-estimates-suggest,migration-advisory-uk-based-estimates-impact,migration-advisory-overall-evidence-does-not"
       - phrase: for over a decade, England has built fewer homes for social rent each year than in any year of the two decades before
-        href: "#chart-affordable-homes/social-rent-building-fell-after-2010"
+        href: "#quote-ministry-housing-live-table-additional-affordable"
     verification:
       status: verified
       textHash: fed11ee3a433
@@ -53,13 +53,13 @@ cards:
       title: NHS staff without British nationality
     citations:
       - phrase: About a fifth of NHS staff in England are not British, and over a third of doctors
-        href: "#chart-nhs-nationality/fifth-of-nhs-staff"
+        href: "#quote-house-commons-overall-staff-report-nationality,house-commons-early-2010s-there-rise"
       - phrase: About 150,000 care jobs are done by people on health and care visas
-        href: "#chart-care-route-findings/care-posts-on-visas"
+        href: "#quote-skills-care-estimated-number-internationally-recruited"
       - phrase: the root cause of care's staff shortages is underfunding, which immigration could not solve alone
-        href: "#chart-care-route-findings/mac-names-underfunding"
+        href: "#quote-migration-advisory-however-we-stated-time"
       - phrase: care pay sits only about 5% above the legal minimum
-        href: "#chart-social-care-workforce/care-pay-near-the-floor"
+        href: "#quote-skills-care-median-hourly-rate-care"
     verification:
       status: verified
       textHash: a2a3c1c3bcef
@@ -71,9 +71,9 @@ cards:
       title: Windrush compensation paid
     citations:
       - phrase: the state has since paid out well over a hundred million pounds in compensation
-        href: "#chart-windrush-compensation/windrush-compensation-paid"
+        href: "#quote-home-office-wcs-value-windrush-compensation"
       - phrase: the state denied people with every right to be here work, homes and services, and detained or removed others
-        href: "#chart-windrush-findings/windrush-record"
+        href: "#quote-home-office-however-despite-scandal-taking,home-office-removed-detained-others-through,home-office-wcs-value-windrush-compensation,home-office-wcs-windrush-overview-quarter"
     verification:
       status: verified
       textHash: 56cc49f634c7
@@ -85,13 +85,13 @@ cards:
       title: UK sponsor licences revoked
     citations:
       - phrase: Visas tied to one employer left care workers open to exploitation
-        href: "#chart-care-route-findings/visas-tied-to-one-employer"
+        href: "#quote-migration-advisory-underfunding-consequential-low-pay"
       - phrase: The Home Office cancelled a record number of employers' licences to hire migrants
-        href: "#chart-sponsor-revocations/revocations-at-a-record"
+        href: "#quote-home-office-between-july-june-licences,home-office-licences-have-been-revoked"
       - phrase: the fee for settlement is ten times what it costs the Home Office to process
-        href: "#chart-fees-and-costs/ilr-fee-ten-times-cost"
+        href: "#quote-home-office-country-overseas-fee-category,home-office-country-overseas-fee-category-2,house-commons-uk-visas-immigration-had,home-office-enabling-provision-fees-order-3,home-office-country-overseas-fee-category-6"
       - phrase: people on temporary visas are usually barred from most benefits
-        href: "#chart-no-recourse/nrpf-costs"
+        href: "#quote-house-commons-immigrants-temporary-permission-uk"
     verification:
       status: verified
       textHash: e23734012671
@@ -99,7 +99,7 @@ cards:
   - heading: So invest in homes and services, and end the hostile environment
     citations:
       - phrase: Councils are already building more affordable homes than at any time since records began in 1991-92, though only about one in six of the total
-        href: "#chart-official-findings/council-building-record"
+        href: "#quote-ministry-housing-or-all-new-affordable,ministry-housing-there-were-new-social,ministry-housing-live-table-additional-affordable"
     verification:
       status: verified
       textHash: ec0762cebf78

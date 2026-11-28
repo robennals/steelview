@@ -2,17 +2,7 @@
 formerly: mail-voting-use-and-effects/mail-use-by-disability
 sources:
   # 14
-  - stance: supports
-    quote: |-
-      More than 53% of people with disabilities voted by mail, compared to 42% of people without disabilities. Just 26% of people with disabilities and 31% of people without disabilities voted at a polling place on Election Day. ...
-
-      An earlier study, commissioned by the EAC under clearinghouse and research mandates outlined in the Help America Vote Act (HAVA), found:
-      - 11% of people with disabilities had trouble voting in 2020, down from 26% in 2012.
-      - 5% of people with disabilities experienced difficulties voting by mail, compared to 18% of those who voted at a polling place.
-    title: 'New Data: 17.7 Million Americans With Disabilities Voted in 2020, a Significant Increase Over 2016'
-    url: https://www.eac.gov/news/2021/07/07/new-data-177-million-americans-disabilities-voted-2020-significant-increase-over
-    publisher: U.S. Election Assistance Commission
-    date: '2021-07-07'
+  - u-s-more-than-people-disabilities
 figure:
   kind: barChart
   title: Mail voting and disability

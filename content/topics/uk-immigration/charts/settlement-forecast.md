@@ -1,50 +1,13 @@
 ---
 formerly: settlement-and-migrant-status/settlement-forecast
 sources:
-  - stance: supports
-    quote: "While significant uncertainty exists over the future behaviour of potential applicants, the Home Office estimates that between 1.3 million and 2.2 million people will settle in the UK between 2026 and 2030 (central estimate 1.6m), peaking at between 359,000 and 620,000 in 2028 (central estimate 450,000)."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: supports
-    quote: |-
-      - First, the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022 will become eligible to settle in 2026 and 2027. The Home Office forecasts 92,000 additional settlement applications from this cohort in 2026 and 54,000 in 2027.
-      - Second, the significant increase in people granted a Health and Care entry clearance visa, including a significant cohort working in the care sector, totalling 616,000 between 2022 and 2024 will become eligible for settlement between 2027 and 2029. The Home Office estimates that the UK will see 384,000 additional settlement applications from this cohort over this period, with a peak at 210,000 in 2028.
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: supports
-    quote: "Finally, the number of granted Skilled Worker entry clearance visas also spiked between 2022 and 2024, totalling 344,000. These visas will also become eligible for settlement between 2027 and 2029, and the Home Office estimates that this cohort will account for around 222,000 settlement applications over this period."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: complicates
-    quote: "These estimates are based on published Home Office data on migrant inflows to the UK through to 2024, and a set of assumptions on the propensity of these individuals to choose to settle in the UK. In essence, the central scenario assumes settlement behaviour in line with historical patterns, with a range modelled around it to reflect uncertainty in the propensity to settle."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: complicates
-    quote: "In our base case scenario, more than 801,000 recent migrants would receive ILR, the vast majority before 2030. In our alternative scenario, adjusted to take account of early evidence on the behaviour of the post-2021 immigration wave, it could be as high as 1.24 million."
-    title: "Here to Stay? Estimating the Scale and Cost of Long-Term Migration"
-    url: "https://cps.org.uk/wp-content/uploads/2025/09/Here-to-stay.pdf"
-    publisher: "Centre for Policy Studies"
-    date: '2025-02'
-  - stance: complicates
-    quote: "In our central model, using the OBR’s extremely optimistic assumptions about migrant earnings, the lifetime net fiscal cost to the state would be £234 billion – equivalent to a bill of £8,200 for every UK household, albeit spread out over decades."
-    title: "Here to Stay? Estimating the Scale and Cost of Long-Term Migration"
-    url: "https://cps.org.uk/wp-content/uploads/2025/09/Here-to-stay.pdf"
-    publisher: "Centre for Policy Studies"
-    date: '2025-02'
-  - stance: contests
-    quote: "After the CPS’ report was published, the Office for Budget Responsibility revised their definitions of some of the fiscal data contained within our report, meaning that the overall cost estimates should no longer be used. The CPS has been in communication with the OBR and other experts for clarity and will be publishing an updated estimate in due course. The changes do not impact our analysis of the visa data or projections for the numbers likely to gain ILR on different visa routes."
-    title: "Centre for Policy Studies issues clarification on Indefinite Leave to Remain statistics"
-    url: "https://cps.org.uk/media/post/2025/centre-for-policy-studies-issues-clarification-on-indefinite-leave-to-remain-statistics/"
-    publisher: "Centre for Policy Studies"
-    date: '2025-09-22'
+  - home-office-while-significant-uncertainty-exists
+  - home-office-first-people-granted-hong
+  - home-office-finally-number-granted-skilled
+  - home-office-these-estimates-based-published
+  - centre-policy-our-base-case-scenario
+  - centre-policy-our-central-model-using-2
+  - centre-policy-after-cps-report-published-2
 figure:
   kind: estimateRange
   title: 'People expected to settle'

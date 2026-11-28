@@ -1,116 +1,18 @@
 ---
 formerly: non-citizens-on-voter-rolls/flags-reversed
 sources:
-  - stance: supports
-    quote: >-
-      The Office of the Texas Secretary of State today referred 117 cases to the Office of the Attorney General for investigation of potential noncitizen voting. … This review narrowed the number of potential noncitizens. The additional review showed that 578 voters demonstrated citizenship. Of those, citizenship was proven for 506 because passport information was added to SAVE after the state’s initial run. The Office of the Texas Secretary of State advised counties to reinstate these registrations if they were removed.
-    title: Texas Secretary of State Refers 117 Cases for Investigation of Noncitizen Voting
-    url: https://www.sos.texas.gov/about/newsreleases/2026/091526.shtml
-    publisher: Texas Secretary of State
-    date: '2026-09-15'
-  - stance: supports
-    quote: >-
-      After running the entire Texas voter list with more than 18 million voters through the SAVE database, the SOS has identified 2,724 potential noncitizens who are registered to vote in Texas. … That process led to a referral of 33 voters to the Office of the Attorney General in June.
-    title: Texas Completes Citizenship Verifications in the SAVE Database
-    url: https://www.sos.texas.gov/about/newsreleases/2025/102025.shtml
-    publisher: Texas Secretary of State
-    date: '2025-10-20'
-  - stance: complicates
-    quote: |-
-      The tally of 2,724 potential noncitizens is about 0.015% of the state’s voters.
-
-      … Denton County confirmed to NPR that Nel’s voter registration was canceled because he has not yet proven his citizenship.
-
-      There is not yet any official data on how many eligible Texas voters like Nel were flagged by SAVE but Denton County election director Frank Phillips told NPR that so far out of the 84 flagged registered voters he sent notices to, 14 have proven their citizenship. The county determined that another 14 people were registered in error because they had indicated on registration forms they were not citizens. The county has canceled their registrations. None had voted.
-
-      … Fifty-five people in Denton County besides Nel have also had their registration canceled after not responding to the notice, including five people whose notices came back as undeliverable, according to Phillips.
-    title: Trump’s SAVE tool is looking for noncitizen voters. But it’s flagging U.S. citizens too
-    url: https://www.vpm.org/npr-news/2025-12-10/trumps-save-tool-is-looking-for-noncitizen-voters-but-its-flagging-u-s-citizens-too
-    publisher: NPR (via VPM)
-    date: '2025-12-10'
-  - stance: complicates
-    quote: |-
-      More than 47 million voters have been run through SAVE, according to the agency. States that have announced their results so far have not identified large numbers of suspected noncitizens casting ballots. Louisiana found 79 likely noncitizens voted in elections going back to the 1980s, Tennessee referred 42 potential noncitizens who cast ballots to the FBI, and Indiana said it found “at least 21” noncitizens who voted.
-
-      … But cases like Nel’s, of foreign-born children who acquired citizenship from parents who naturalized, are known to stump SAVE.
-
-      USCIS’ own fact sheet warns that “if an individual with acquired citizenship has not received a Certificate of Citizenship from USCIS (e.g., some foreign-born children of U.S. citizens) or is not designated as a U.S. citizen in [Social Security Administration] records, SAVE may not be able to confirm that individual’s U.S. citizenship.”
-    title: Trump’s SAVE tool is looking for noncitizen voters. But it’s flagging U.S. citizens too
-    url: https://www.vpm.org/npr-news/2025-12-10/trumps-save-tool-is-looking-for-noncitizen-voters-but-its-flagging-u-s-citizens-too
-    publisher: NPR (via VPM)
-    date: '2025-12-10'
-  - stance: complicates
-    quote: >-
-      Adkins said the state is still working through the data and that she couldn’t yet say how many of the 2,724 people had provided proof of citizenship to DPS and should thus be reinstated if they were already removed from the voter roll. She characterized SAVE as having “some inaccurate information” but added that “most of the data that we got out of SAVE was consistent with what DPS had.”
-    title: Texas confirms some flagged as potential noncitizens on voter rolls had provided DPS proof of citizenship
-    url: https://www.votebeat.org/texas/2026/07/30/save-potential-noncitizens-gave-proof-of-citizenship-to-dps/
-    publisher: Votebeat
-    date: '2026-07-30'
-  - stance: supports
-    quote: |-
-      A review of Iowa's voter rolls found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election, despite them being ineligible to vote. Iowa Secretary of State Paul Pate said Thursday that his office also identified 277 noncitizens who were registered to vote, a small percentage of the nearly 2.3 million registered voters.
-
-      … The new numbers are also a fraction of the original number — 2,176 — that Pate’s office identified last year, just two weeks before the Nov. 5 election, after comparing the state’s voter rolls to a list of people who self-reported as noncitizens to the Iowa Department of Transportation.
-
-      … The review also found five noncitizens that cast a ballot that was ultimately rejected by county review boards.
-    title: Iowa review finds 35 noncitizens voted last fall. That is a tiny fraction of the ballots cast
-    url: https://www.news4jax.com/news/politics/2025/03/20/iowa-review-finds-35-noncitizens-voted-last-fall-that-is-a-tiny-fraction-of-the-ballots-cast/
-    publisher: Associated Press (via News4JAX)
-    date: '2025-03-20'
-  - stance: complicates
-    quote: |-
-      Under the August initiative, the secretary of state’s office identified 3,251 potential noncitizens registered to vote using foreign national numbers collected by state agencies on both unemployment benefits and driver's license applications. He then instructed local board of registrars to make those voters inactive, which doesn't immediately remove them from the voter rolls but does require the resident to provide additional verification before voting.
-
-      The list was also given to the Alabama Attorney General for “possible criminal prosecution.”
-
-      Approximately 2,000 of the 3,251 voters who were made inactive were legally registered citizens, according to testimony from the secretary of state’s chief of staff Clay Helms on Tuesday. More than 900 of the initial 3,251 voters proved they were legal voters by September, according to Helms' testimony. On Tuesday, less than a month before the election, another 1,000 were reactivated after the secretary of state's office doublechecked driver's license information from the Alabama Law Enforcement Agency, Helms said. Those voters were sent registered voter cards with polling information.
-
-      At least 159 people from the list were “disqualified” after the purge in August, meaning they will be removed from the voter rolls.
-
-      … “A few” of those disqualified indicated on voter removal forms that they were noncitizens, according to Helms' written testimony.
-    title: Federal judge to halt Alabama program that purged thousands of legal voters
-    url: https://www.wsls.com/news/politics/2024/10/16/federal-judge-to-halt-alabama-program-that-purged-thousands-of-legal-voters/
-    publisher: Associated Press (via WSLS)
-    date: '2024-10-16'
-  - stance: complicates
-    quote: |-
-      Critically, while Applicants failed to show that any of the 1,610 people removed from the rolls from the Purge Program were in fact noncitizens, the court credited Respondents’ “evidence that revealed that citizens have been removed from those rolls.”
-
-      … When Alabama engaged in a similar system based on checkboxes on forms from the Alabama Department of Labor, the error rate was astronomical. After a lawsuit was filed, the Secretary cross-checked the checkbox data with documents on file with the driver’s license agency and immediately confirmed the citizenship of 93.8% of them. It appears Applicants have made little effort to uncover errors.
-
-      … To be clear, the data did not confirm noncitizenship among the remaining 6.2 percent.
-    title: "Private Plaintiffs-Respondents' Response in Opposition to Emergency Application for Stay, Beals v. Virginia Coalition for Immigrant Rights, No. 24A407"
-    url: https://www.supremecourt.gov/DocketPDF/24/24A407/330579/20241029145523924_SCOTUS%20Stay%20Opp%20FINAL%20TO%20FILE.pdf
-    publisher: Supreme Court of the United States (filing by the private respondents)
-    date: '2024-10-29'
-  - stance: complicates
-    quote: >-
-      The application for stay presented to The Chief Justice and by him referred to the Court is granted. … Justice Sotomayor, Justice Kagan, and Justice Jackson, would deny the application.
-    title: Order in Pending Case, 24A407 Beals v. Virginia Coalition for Immigrant Rights
-    url: https://www.supremecourt.gov/orders/courtorders/103024zr_f2ah.pdf
-    publisher: Supreme Court of the United States
-    date: '2024-10-30'
-  - stance: complicates
-    quote: >-
-      After consulting these sources of information, the Board found that the DMV and SAVE information had a high rate of inaccuracy. The Board determined that 97.6% of persons identified by the DMV as noncitizens, in fact were citizens, and that about 75% of individuals who later provided proof of citizenship continued to be listed as noncitizens in the SAVE system.
-    title: Public Interest Legal Foundation v. North Carolina State Board of Elections, 996 F.3d 257
-    url: https://storage.courtlistener.com/pdf/2021/05/10/public_interest_legal_v._nc_state_board_of_elections.pdf
-    publisher: United States Court of Appeals for the Fourth Circuit
-    date: '2021-05-10'
-  - stance: complicates
-    quote: >-
-      In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states, and has flagged 28,635 as potential noncitizens. … They wrote that even though 65 million voters had been verified by the revamped SAVE, the government had not yet released the system’s error rate, or how many Americans’ citizenship was misrepresented “and who consequently have been forced to reverify their citizenship to retain their voter registration or obtain government benefits.”
-    title: The Supreme Court revives a controversial data system for citizenship checks
-    url: https://www.opb.org/article/2026/09/25/the-supreme-court-revives-the-controversial-save-data-system/
-    publisher: NPR (via OPB)
-    date: '2026-09-25'
-  - stance: complicates
-    quote: >-
-      Three months after first questioning the citizenship status of almost 100,000 registered voters, the Texas secretary of state has agreed to end a review of the voter rolls for supposed noncitizens that was flawed from the start. … A top election official in the secretary of state’s office later acknowledged that his office had overstated the number of flagged voters by about 25,000 names because of the mistake. And local officials quickly noted they had been able to verify that hundreds of other individuals on the list were naturalized citizens.
-    title: Texas voting rights groups win settlement from secretary of state
-    url: https://www.texastribune.org/2019/04/26/texas-voting-rights-groups-win-settlement-secretary-of-state/
-    publisher: The Texas Tribune
-    date: '2019-04-26'
+  - texas-secretary-office-texas-secretary-state
+  - texas-secretary-after-running-entire-texas-2
+  - npr-via-tally-potential-noncitizens-about
+  - npr-via-more-than-million-voters
+  - votebeat-adkins-said-state-still
+  - associated-press-review-iowas-voter-rolls
+  - associated-press-under-august-initiative-secretary
+  - supreme-court-critically-while-applicants-failed
+  - supreme-court-application-stay-presented-chief-2
+  - united-states-after-consulting-these-sources
+  - npr-via-his-appeal-sauer-wrote
+  - texas-tribune-three-months-after-first
 comparison:
   title: Flagged voters later shown to be citizens
   subtitle: 'Share of those a database match flagged as possible non-citizens'

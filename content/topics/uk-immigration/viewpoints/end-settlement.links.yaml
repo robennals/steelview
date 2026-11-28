@@ -15,11 +15,11 @@ cards:
       title: People expected to settle
     citations:
       - phrase: The Home Office expects about 1.6 million people to settle by 2030
-        href: "#chart-settlement-forecast/forecast-1-6-million"
+        href: "#quote-home-office-while-significant-uncertainty-exists,home-office-first-people-granted-hong,home-office-finally-number-granted-skilled"
       - phrase: mostly from health and care, skilled-worker and Hong Kong visas issued since 2021
-        href: "#chart-forecast-drivers/forecast-drivers-in-detail"
+        href: "#quote-home-office-first-people-granted-hong,home-office-finally-number-granted-skilled"
       - phrase: Once settled, a person can claim most of the benefits that people on temporary visas cannot
-        href: "#chart-no-recourse/settlement-unlocks-benefits"
+        href: "#quote-house-commons-immigrants-temporary-permission-uk"
     verification:
       status: verified
       textHash: 8c3f64962a82
@@ -31,11 +31,11 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: care workers, and the adult family members of health and care workers, cost more than they pay over a lifetime
-        href: "#chart-lifetime-by-route/care-route-net-cost"
+        href: "#quote-migration-advisory-care-workers-lifetime-contribution,migration-advisory-there-average-lifetime-contributions"
       - phrase: for lower earners, a temporary stay is better for the public purse than a permanent one
-        href: "#chart-mac-who-adds-most/temporary-better-for-lower-earners"
+        href: "#quote-migration-advisory-among-lower-earning-skilled"
       - phrase: About half of adult skilled-worker dependants were not working, and so were a third of adults on family visas by their fifth year
-        href: "#chart-not-working-by-group/non-working-groups"
+        href: "#quote-migration-observatory-dependants-people-holding-worker"
     verification:
       status: verified
       textHash: 486135cd00c5
@@ -43,11 +43,11 @@ cards:
   - heading: Skilled workers were never promised settlement, and the rules have changed before
     citations:
       - phrase: The official guidance said only that workers "may be able to apply"
-        href: "#chart-rules/guidance-said-may-be-able-to-apply"
+        href: "#quote-gov-uk-after-years-you-may,home-office-united-kingdom-will-create,home-office-after-years-uk-provided"
       - phrase: Rule changes have been applied before to people already in Britain
-        href: "#chart-rules/transitional-protection-precedent"
+        href: "#quote-house-commons-common-home-office-apply,house-commons-we-agree-government-needs"
       - phrase: the family route's wait for settlement went from two years to five in 2012
-        href: "#chart-rules/family-route-two-to-five-2012"
+        href: "#quote-home-office-spike-settlement-due-large,home-office-changes-introduced-which-extended"
     verification:
       status: verified
       textHash: a8c6dfcf70f4
@@ -55,13 +55,13 @@ cards:
   - heading: Taking settlement back would need a new law, passed openly by Parliament
     citations:
       - phrase: Today's law lets settlement be revoked only on individual grounds
-        href: "#chart-rules/revocation-needs-new-law"
+        href: "#quote-legislation-gov-secretary-state-may-revoke,legislation-gov-secretary-state-may-revoke-2"
       - phrase: people with settlement outside the EU scheme were 2.7% of those on Universal Credit
-        href: "#chart-universal-credit-by-status/no-official-data-on-ilr-holders-work-or-benefits"
+        href: "#quote-department-work-july-people-uc-were"
       - phrase: people with EU settled status far outnumber other holders
-        href: "#chart-settled-and-on-a-path/euss-outnumber-non-eu-ilr"
+        href: "#quote-home-office-since-scheme-launched-just,migration-observatory-precise-number-non-eu,migration-observatory-more-conservative-estimate-can,home-office-line-uks-obligations-under"
       - phrase: are outside the reforms under the Brexit treaty
-        href: "#chart-proposal/eu-status-out-of-scope"
+        href: "#quote-home-office-line-uks-obligations-under"
     verification:
       status: verified
       textHash: 372436d7a9fb
@@ -73,15 +73,15 @@ cards:
       title: UK migration
     citations:
       - phrase: Net migration added about 2.5 million people in 2021–24
-        href: "#chart-uk-migration/four-years-gross-and-net"
+        href: "#quote-office-national-due-changes-methodology-comparisons,office-national-provisional-net-migration-non"
       - phrase: England is adding fewer homes each year than the households it expects
-        href: "#chart-homes-against-households/building-below-household-growth"
+        href: "#quote-ministry-housing-annual-housing-supply-england,office-national-projected-increase-equates-average,office-national-household-projections-not-prediction"
       - phrase: British citizens already leave on net
-        href: "#chart-routes/british-net-emigration"
+        href: "#quote-office-national-provisional-net-migration-non,office-national-net-migration-eu-nationals"
       - phrase: the population ages fastest with no net migration
-        href: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
+        href: "#quote-office-national-population-numbers-mid-year,office-national-common-measure-old-age"
       - phrase: most people wanted immigration reduced
-        href: "#chart-immigration-preferences/public-preferences"
+        href: "#quote-ipsos-four-ten-people-want,migration-observatory-around-opposition-immigrants-immigrati"
     verification:
       status: verified
       textHash: 6b2a0e393414
@@ -89,11 +89,11 @@ cards:
   - heading: So replace settlement with renewable visas and keep benefits for citizens
     citations:
       - phrase: most people oppose taking settlement from those who hold it
-        href: "#chart-ilr-polling/revoking-opposed-58-29"
+        href: "#quote-yougov-majority-britons-opposed-removing,yougov-if-ending-granting-ilr,yougov-two-thirds-support-ending,yougov-when-comes-ending-granting"
       - phrase: ending it for new arrivals already splits the country evenly
-        href: "#chart-ilr-polling/ending-for-new-arrivals-splits"
+        href: "#quote-yougov-new-yougov-survey-finds,yougov-three-way-choice-whether"
       - phrase: most Reform UK voters back taking it from those who hold it
-        href: "#chart-ilr-poll-detail/reform-voters-back-removal"
+        href: "#quote-yougov-two-thirds-support-ending"
     verification:
       status: verified
       textHash: a2b9e3eed413

@@ -1,20 +1,8 @@
 ---
 formerly: voter-roll-maintenance/state-removal-rates
 sources:
-  - stance: supports
-    quote: >-
-      Between the close of registration for the 2022 general election and the close of registration for the 2024 general election, states reported removing 21,298,175 records from their voter lists. This was equal to 9.1% of the total number of voters who were registered in the United States as of the close of registration for the 2024 general election. At the state level, 62.3% of the states reported removing a number of registrants that added up to between 3% and 10% of their total registered voters. There were some exceptions to this trend: Utah’s removals accounted for the lowest percentage of total registrants at 0.8%, and Puerto Rico reported the highest percentage of removals at 22.2%
-    title: 'Election Administration and Voting Survey 2024 Comprehensive Report, Chapter 3: Voter Registration'
-    url: https://eac.gov/sites/default/files/2025-07/2024_EAVS_Report_508.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2025-06-30'
-  - stance: complicates
-    quote: >-
-      The 2024 EAVS added “Duplicate voter registration record” as a new reason for removing a registration from the voter list to account for cases where a duplicate record is found in the voter list and is completely removed rather than merged or linked with another registration record. This type of removal accounted for 8.1% of all registration removals reported by states. For most states, removing registration records because they were duplicates comprised less than 5% of all records removed from their voter lists. Vermont (20.8%) and Texas (50.9%) reported the highest percentages of registration records removed because they were duplicates.
-    title: 'Election Administration and Voting Survey 2024 Comprehensive Report, Chapter 3: Voter Registration'
-    url: https://eac.gov/sites/default/files/2025-07/2024_EAVS_Report_508.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2025-06-30'
+  - u-s-between-close-registration-general-3
+  - u-s-eavs-added-duplicate-voter
 comparison:
   title: Removal rates by state
   subtitle: 'Records removed, % of registered voters, states and territories, 2022–24'

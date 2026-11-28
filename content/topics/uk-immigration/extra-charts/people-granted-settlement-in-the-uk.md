@@ -1,48 +1,13 @@
 ---
 formerly: settlement-and-migrant-status/series
 sources:
-  - stance: supports
-    quote: "In the YE June 2026, settlement granted to individuals whose most recent leave was on a work route, increased by 36% to 80,409."
-    title: "How many Indefinite Leave (Settlement and EUSS settled status) grants have been issued in the UK?"
-    url: "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk"
-    publisher: "Home Office"
-    date: '2026-08-27'
-  - stance: supports
-    quote: "Settlement grants to individuals whose most recent grant of leave was in the ‘Other’ category more than tripled, increasing from 18,183 in the YE June 2025 to 57,433 in the YE June 2026. This increase primarily reflected grants to BN(O) visa holders, rising from 587 to 38,373. Introduced in January 2021, the BN(O) route has now reached the point where many of the earliest cohorts entering the UK on the route have completed the qualifying period of continuous residence required for settlement."
-    title: "How many Indefinite Leave (Settlement and EUSS settled status) grants have been issued in the UK?"
-    url: "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk"
-    publisher: "Home Office"
-    date: '2026-08-27'
-  - stance: complicates
-    quote: "In contrast settlement granted to individuals with Refugee status (or other protection-based leave) declined by 40% to 22,799 in YE June 2026. This reflects lower numbers of protection grants made in 2020, when disruption during the COVID 19 pandemic led to fewer decisions."
-    title: "How many Indefinite Leave (Settlement and EUSS settled status) grants have been issued in the UK?"
-    url: "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-indefinite-leave-settlement-and-euss-settled-status-grants-have-been-issued-in-the-uk"
-    publisher: "Home Office"
-    date: '2026-08-27'
-  - stance: supports
-    quote: "The number of people granted settlement peaked in 2010 at almost 250,000, but has remained below 200,000 in every subsequent year, averaging 111,000 per year from 2011 to 2024."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: complicates
-    quote: "The spike in settlement in 2010 was due to a large number of grants on a discretionary basis (82,295 grants in 2010), mainly under measures aimed at clearing the backlog of outstanding unresolved cases. The fall in settlement grants from 2010 to 2016 was in part due to a 2012 policy change that increased the residence requirement for Family visas from 2 to 5 years, delaying some grants that would otherwise have been made earlier."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: supports
-    quote: "Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits. Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens."
-    title: "Earned Settlement: Examining the Government's proposed reforms (Sixth Report of Session 2024–26)"
-    url: "https://publications.parliament.uk/pa/cm5901/cmselect/cmhaff/1409/report.html"
-    publisher: "House of Commons Home Affairs Committee"
-    date: '2026-03-13'
-  - stance: complicates
-    quote: "Changes introduced in 2012, which extended the qualifying period for settlement from 2 to 5 years, mean that individuals who arrived for Family reasons after this policy change typically take longer to reach settlement than those who arrived beforehand."
-    title: "Migrant journey: 2025 report"
-    url: "https://www.gov.uk/government/statistics/migrant-journey-2025-report/migrant-journey-2025-report"
-    publisher: "Home Office"
-    date: '2026-05-21'
+  - home-office-ye-june-settlement-granted
+  - home-office-settlement-grants-individuals-whose
+  - home-office-contrast-settlement-granted-individuals
+  - home-office-number-people-granted-settlement
+  - home-office-spike-settlement-due-large
+  - house-commons-immigrants-temporary-permission-uk
+  - home-office-changes-introduced-which-extended
 series:
   title: 'People granted settlement in the UK'
   subtitle: '2010–2025'
@@ -67,15 +32,7 @@ series:
       label: EEA and Swiss nationals enter the count
       note: >-
         Home Office: the table "Excludes EEA and Swiss nationals before 2021 with nationals of EU accession countries included or excluded according to their accession date."
-  source:
-    stance: supports
-    quote: "Se_02: Grants of settlement by category of grant, type of applicant and refusals, 2010 to the year ending June 2026 [Notes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 15, 16, 17]"
-    title: "Immigration system statistics, year ending June 2026: settlement summary tables (Se_02)"
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c5beb0504df9f2c89808/settlement-summary-jun-2026-tables.ods
-    localFile: datasets/assets.publishing.service.gov.uk/settlement-summary-jun-2026-tables.ods
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-se-grants-settlement-category
   readings:
     - id: grants
       label: Grants of settlement

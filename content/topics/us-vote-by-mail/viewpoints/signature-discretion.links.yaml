@@ -15,13 +15,13 @@ cards:
       title: Rejected mail ballots
     citations:
       - phrase: A signature that does not match is now the most common reason given for rejecting a mail ballot
-        href: "#chart-rejected-mail-ballots/signatures-largest-reason"
+        href: "#quote-u-s-table-top-reasons-rejecting-2,u-s-means-transmitted-mailed-ballots,u-s-mail-ballots-were-returned-4,u-s-table-most-common-reason-2,u-s-states-reported-counting-absentee-2,u-s-states-reported-counting-absentee,u-s-these-returned-ballots-percent"
       - phrase: Washington's state auditor called signature matching "inherently subjective", and its own reviewers disagreed about many signatures
-        href: "#chart-washington-recheck/reviewers-disagree"
+        href: "#quote-office-washington-unlike-other-main-reasons"
       - phrase: where voters are told of a problem, more than half the ballots set aside are corrected and counted
-        href: "#chart-cure-2024/more-than-half-cured"
+        href: "#quote-u-s-according-policy-survey-states"
       - phrase: in Cobb County, Georgia, an envelope signed by the voter's spouse passed
-        href: "#chart-cobb-audit/cobb-spouse-signature-passed"
+        href: "#quote-georgia-secretary-signature-match-audit-cobb"
     verification:
       status: verified
       textHash: 4795406baf43
@@ -29,15 +29,15 @@ cards:
   - heading: The same rule gives very different results from county to county
     citations:
       - phrase: the county a ballot was cast in mattered more than anything else the auditor measured. For mismatches alone, two counties were 18 times as likely as another to reject a ballot
-        href: "#chart-rejection-gaps/county-strongest-predictor"
+        href: "#quote-office-washington-general-election-county-where"
       - phrase: the auditor found no sign of bias in individual decisions
-        href: "#chart-washington-recheck/no-evidence-of-bias"
+        href: "#quote-office-washington-we-found-no-evidence"
       - phrase: Counties that rejected fewer ballots accepted less certain matches
-        href: "#chart-washington-recheck/low-rejection-counties-accept-more"
+        href: "#quote-office-washington-determine-whether-ballots-were"
       - phrase: Officials have tampered with counts through absentee ballots before
-        href: "#chart-officials/officials-manipulated-count"
+        href: "#quote-heritage-foundation-special-pennsylvania-state-senate,us-court-day-general-election-hicks,us-department-illinois-n-d-investigation"
       - phrase: no case was found of signature checks used to change a result
-        href: "#chart-officials/no-signature-review-case-found"
+        href: "#quote-associated-press-thompson-said-lake-failed"
     verification:
       status: verified
       textHash: 11ff6c743b7c
@@ -49,15 +49,15 @@ cards:
       title: "Washington: rejections by race"
     citations:
       - phrase: In Washington, Black voters' ballots were rejected at four times white voters' rate
-        href: "#chart-washington-race/washington-race-gaps"
+        href: "#quote-office-washington-exhibit-ballots-younger-voters"
       - phrase: The youngest voters were rejected most
-        href: "#chart-washington-age/washington-age-gaps"
+        href: "#quote-office-washington-exhibit-ballots-younger-voters"
       - phrase: that gap held for mismatches alone
-        href: "#chart-rejection-gaps/youngest-mismatches-alone"
+        href: "#quote-office-washington-exhibit-ballots-younger-voters"
       - phrase: First-time voters were rejected far more than others
-        href: "#chart-rejection-gaps/first-time-voters-rejected-more"
+        href: "#quote-office-washington-rejection-rate-ballots-cast"
       - phrase: Studies in Florida found the same for young and inexperienced voters
-        href: "#chart-rejection-gaps/florida-young-and-inexperienced"
+        href: "#quote-election-law-motivates-our-examination-over,dartmouth-program-our-analysis-ballot-rejections"
     verification:
       status: verified
       textHash: ec1df698478b
@@ -65,11 +65,11 @@ cards:
   - heading: Courts have found signature rejections unfair, or not allowed by law
     citations:
       - phrase: A federal court found that New Hampshire voters were not told their ballot had been rejected, and that the officials checking had no handwriting training or standards
-        href: "#chart-courts/new-hampshire-due-process"
+        href: "#quote-u-s-will-become-evident-signature"
       - phrase: Pennsylvania's top court ruled that its election law does not allow rejecting ballots because signatures do not match
-        href: "#chart-courts/pennsylvania-no-signature-rejection"
+        href: "#quote-supreme-court-reasons-follow-we-conclude,national-conference-thirty-two-states-puerto"
       - phrase: a federal appeals court let Texas go on rejecting ballots without notice, citing the risk of fraud
-        href: "#chart-courts/fifth-circuit-fraud-risk"
+        href: "#quote-u-s-because-texass-strong-interest"
     verification:
       status: verified
       textHash: 7c2bf7769b45
@@ -81,9 +81,9 @@ cards:
       title: Texas and Georgia rejection rates
     citations:
       - phrase: Texas's rejections rose after it added an ID-number check
-        href: "#chart-texas-georgia/texas-rose-under-id-number"
+        href: "#quote-u-s-mail-ballots-transmitted-transmitted-2,u-s-mail-ballots-transmitted-transmitted,npr-via-during-states-primary-march"
       - phrase: Georgia's stayed below its 2016 and 2018 levels after it swapped signatures for an ID number
-        href: "#chart-texas-georgia/georgia-fell-after-sb202"
+        href: "#quote-u-s-overview-table-absentee-voting,u-s-these-returned-ballots-percent,u-s-mail-ballots-transmitted-transmitted-3,u-s-mail-ballots-transmitted-transmitted-4,mit-election-within-context-republican-controlled"
     verification:
       status: verified
       textHash: e4a663997075
@@ -95,13 +95,13 @@ cards:
       title: Mail ballots set aside for curing
     citations:
       - phrase: more than half the ballots set aside were corrected and counted
-        href: "#chart-cure-2024/more-than-half-cured"
+        href: "#quote-u-s-according-policy-survey-states"
       - phrase: as 35 states and DC must already
-        href: "#chart-state-safeguards/most-states-cure"
+        href: "#quote-national-conference-thirty-five-states-washington"
       - phrase: as Colorado does
-        href: "#chart-state-safeguards/training-and-bipartisan-review"
+        href: "#quote-national-conference-election-officials-compare-signature,office-washington-counties-lower-rejection-rates"
       - phrase: Britain does with the date of birth
-        href: "#chart-uk-2024/uk-checks-identifiers"
+        href: "#quote-electoral-commission-data-provided-returning-officers"
     verification:
       status: verified
       textHash: 5e18e4f4a29b

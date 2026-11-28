@@ -1,0 +1,13 @@
+quote: |-
+  To determine whether ballots were appropriately accepted or rejected, we used automatic signature verification software that compared a statistically significant random sample of more than 7,200 voter ballot signatures to those on file from the 2020 general election. If the software deemed a signature as genuine and the county had also accepted it, we determined it was appropriately accepted.
+
+  Auditors trained by the State Patrol in signature review then reviewed all cases where the software disagreed with the county’s decision or where it deemed the signature as a possible forgery. We considered these ballots appropriately accepted or rejected if the majority of auditors reviewing the signatures agreed with the county’s decision. If the majority of auditors disagreed with the county’s decision, two experienced reviewers from the Secretary of State’s office then reviewed the signatures for a final determination.
+
+  We agreed with county determinations for more than 98 percent of the signatures reviewed, but found counties with lower rejection rates were more likely to accept less conclusive signatures
+
+  When applying results from our sample to the entire population of signatures, we estimated that 98.7 percent of county decisions were appropriate. However, we observed that counties with lower rejection rates were more likely to accept less conclusive signature matches, which could contribute to differences in rejection rates.
+stance: complicates
+title: Evaluating Washington's Ballot Rejection Rates (Performance Audit Report No. 1029711)
+url: https://sao.wa.gov/sites/default/files/audit_reports/PA_Evaluating_WA_Ballot_Rejections_ar-1029711.pdf
+publisher: Office of the Washington State Auditor
+date: 2022-02-01

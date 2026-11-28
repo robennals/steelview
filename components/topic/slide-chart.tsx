@@ -18,8 +18,8 @@ export function SlideChart({ slide, fit, titleHref, page, picked }: {
   titleHref?: string;
   page?: FigurePage;
   /**
-   * On a slideshow card, the rows its point rests on: the speakers a card of
-   * quotes shows (`CardQuotes`), the events a timeline gives cards to.
+   * On a slideshow card, the rows its point rests on: the quotes a card of
+   * quotes shows (`CardQuotes`), by id, the events a timeline gives cards to.
    */
   picked?: string[];
 }) {
@@ -38,7 +38,7 @@ export function SlideChart({ slide, fit, titleHref, page, picked }: {
       if (isPreviewable(target)) return <PreviewFigure figure={target.figure} context={context} preview={preview} picked={picked} />;
       // A card shows the quotes its point rests on; the whole collection is a click away.
       if (fit === 'card' && target.figure.kind === 'quotes') {
-        return <CardQuotes title={target.figure.question} quotes={quoteBrowserProps(target.figure, context).quotes} picked={picked} total={page?.quotes?.length} />;
+        return <CardQuotes title={slide.label} quotes={quoteBrowserProps(target.figure, context).quotes} picked={picked} total={page?.quotes?.length} />;
       }
       return page ? <div className="sv-slide__figure"><FactFigure figure={target.figure} context={context} page={page} /></div> : null;
     }

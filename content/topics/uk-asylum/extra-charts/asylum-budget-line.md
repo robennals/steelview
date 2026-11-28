@@ -1,46 +1,10 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/asylum-budget-line
 sources:
-  - stance: supports
-    quote: |-
-      Total departmental spending 2021-22 to 2028-29
-
-      Resource DEL | 2021-22 Outturn £’000 | 2022-23 Outturn £’000 | 2023-24 Outturn £’000 | 2024-25 Outturn £’000 | 2025-26 Outturn £’000 | 2026-27 Plans £’000 | 2027-28 Plans £’000 | 2028-29 Plans £’000
-      Asylum and Protection | – | 4,498,823 | – | – | – | – | – | –
-      Asylum Support, Resettlement and Accommodation | – | – | 5,424,708 | 4,512,567 | 4,181,193 | – | – | –
-      Asylum Group | – | – | – | – | – | 4,116,034 | 3,795,700 | 3,621,700
-    title: >-
-      Home Office Annual Report and Accounts 2025 to 2026 (HC 440), core table: Resource DEL by business group, 2021-22 to 2028-29 (£’000; outturn to 2025-26, plans after)
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf
-    publisher: Home Office
-    date: '2026-07-14'
-  - stance: supports
-    quote: |-
-      Total departmental spending 2021-22 to 2028-29
-
-      Resource DEL | 2021-22 Outturn £’000 | 2022-23 Outturn £’000 | 2023-24 Outturn £’000 | 2024-25 Outturn £’000 | 2025-26 Outturn £’000 | 2026-27 Plans £’000 | 2027-28 Plans £’000 | 2028-29 Plans £’000
-      Total Resource DEL | 14,711,572 | 17,005,341 | 18,856,370 | 18,149,688 | 17,919,340 | 19,528,445 | 19,736,000 | 19,888,500
-    title: >-
-      Home Office Annual Report and Accounts 2025 to 2026 (HC 440), core table: Resource DEL by business group, 2021-22 to 2028-29 (£’000; outturn to 2025-26, plans after)
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf
-    publisher: Home Office
-    date: '2026-07-14'
-  - stance: complicates
-    quote: >-
-      Home Office costs for Afghan resettlement were £222.1 million in 2025-26 (an increase from £205 million in 2024-25)
-    title: Home Office Annual Report and Accounts 2025 to 2026 (HC 440)
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6a58e9953ae256c99b702f50/36.54_HO_ARA_25-26_WEB.pdf
-    publisher: Home Office
-    date: '2026-07-14'
-  - stance: complicates
-    quote: Of the disposals made in the FTTIAC this quarter, 45% were determined i.e. a decision was made by a judge at a hearing or on the papers (compared to 50% in Q1 2025/26); 29% were withdrawn (compared to 27% in Q1 2025/26); 17% were struck out for non-payment of the appeal fee (compared to 9% in Q1 2025/26), and 9% were invalid or out of time (compared to 10% in Q1 2025/26). Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection, 42% of Human Rights and 26% of EEA Free Movement appeals were allowed/granted).
-    title: "Tribunal Statistics Quarterly: April to June 2026"
-    url: https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-april-to-june-2026/tribunal-statistics-quarterly-april-to-june-2026
-    publisher: Ministry of Justice
-    date: 2026-09-10
+  - home-office-total-departmental-spending-resource
+  - home-office-total-departmental-spending-resource-2
+  - home-office-home-office-costs-afghan
+  - ministry-justice-disposals-made-fttiac-quarter
 figure:
   kind: compositionBar
   title: 'Asylum in the Home Office budget'

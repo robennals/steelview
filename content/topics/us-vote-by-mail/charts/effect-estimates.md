@@ -2,55 +2,12 @@
 formerly: mail-voting-use-and-effects/effect-estimates
 sources:
   # 13
-  - stance: supports
-    quote: >-
-      Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans. ... In 2020, the partisan gap in voting by mail opened wide. In 2022, and then again in 2024, the gap closed somewhat, although this was primarily due to Democrats pulling back in the use of voting by mail rather than Republicans increasing their usage.
-    title: 'How We Voted in 2024 (Survey of the Performance of American Elections)'
-    url: https://electionlab.mit.edu/sites/default/files/2025-07/HowWeVotedIn2024.pdf
-    publisher: MIT Election Data + Science Lab
-    date: '2025-07'
-  # 15
-  - stance: supports
-    quote: >-
-      Looking across the columns, we see a stable estimate showing that VBM causes around a 2% increase (estimates range from 2.1 to 2.2%) in the share of the citizen voting-age population that turns out to vote.
-    title: 'Universal vote-by-mail has no impact on partisan turnout or vote share (PNAS 117(25):14052–14056)'
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7322007/
-    publisher: Proceedings of the National Academy of Sciences (Thompson, Wu, Yoder and Hall)
-    date: '2020-06-09'
-  # 16
-  - stance: supports
-    quote: >-
-      In this specification, we estimate that the Democratic turnout share increases by 0.7% as a result of VBM. ... The inclusion of these trends attenuates the estimates dramatically, to only 0.1%, while also shrinking the standard errors. In the latter two specifications, which are our most precise specifications, even the upper bound of the 95% CI is only about 0.3%, a very small effect.
-    title: 'Universal vote-by-mail has no impact on partisan turnout or vote share (PNAS 117(25):14052–14056)'
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7322007/
-    publisher: Proceedings of the National Academy of Sciences (Thompson, Wu, Yoder and Hall)
-    date: '2020-06-09'
-  # 17
-  - stance: supports
-    quote: >-
-      While the standard errors on these estimates are larger than the standard errors on the turnout share estimates, they continue to suggest modest or null effects, and they are nowhere near the magnitude necessary to represent a major, permanent electoral shift toward the Democratic party.
-    title: 'Universal vote-by-mail has no impact on partisan turnout or vote share (PNAS 117(25):14052–14056)'
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7322007/
-    publisher: Proceedings of the National Academy of Sciences (Thompson, Wu, Yoder and Hall)
-    date: '2020-06-09'
-  # 18
-  - stance: supports
-    quote: |-
-      Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse. Being just old enough to vote no-excuse absentee did not substantially increase Democratic turnout relative to Republican turnout. Voter interest appeared to be more important in driving turnout across vote modes, neutralizing the electoral impact of Democrats voting by mail at higher rates during the historic pandemic. ...
-
-      In the first column, we see that the estimated increase in turnout for 65-year-olds, who are eligible to vote absentee without an excuse in Texas, is 0.02 percentage points—i.e., 2 basis points. The upper bound of the 95% confidence interval (with robust standard errors) for this effect is 0.26 percentage points.
-    title: 'How Did Absentee Voting Affect the 2020 U.S. Election? (Yoder, Handan-Nader, Myers, Nowacki, Thompson, Wu, Yorgason and Hall)'
-    url: https://dthompson.scholar.ss.ucla.edu/wp-content/uploads/sites/19/2021/07/Yoder_et_al_VBM_TX_IN_short.pdf
-    publisher: Stanford Democracy and Polarization Lab (working paper)
-    date: '2021-06-25'
-  # 19
-  - stance: complicates
-    quote: >-
-      While rates of absentee voting increased by approximately 9.5 percentage points in Texas and 5.3 percentage points in Indiana, rates of early in person voting decreased by roughly 8.8 percentage points in Texas and 3.4 percentage points in Indiana
-    title: 'How Did Absentee Voting Affect the 2020 U.S. Election? (Yoder, Handan-Nader, Myers, Nowacki, Thompson, Wu, Yorgason and Hall)'
-    url: https://dthompson.scholar.ss.ucla.edu/wp-content/uploads/sites/19/2021/07/Yoder_et_al_VBM_TX_IN_short.pdf
-    publisher: Stanford Democracy and Polarization Lab (working paper)
-    date: '2021-06-25'
+  - mit-election-thirty-seven-percent-democrats
+  - proceedings-national-looking-across-columns-we
+  - proceedings-national-specification-we-estimate-democratic
+  - proceedings-national-while-standard-errors-these
+  - stanford-democracy-focusing-natural-experiments-texas
+  - stanford-democracy-while-rates-absentee-voting
 figure:
   kind: estimateRange
   title: 'Effects of mail-voting rules'

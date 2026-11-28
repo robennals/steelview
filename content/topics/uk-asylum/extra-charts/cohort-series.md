@@ -1,56 +1,12 @@
 ---
 formerly: asylum-claims-and-decisions/cohort-series
 sources:
-  - stance: supports
-    quote: >-
-      For claims between 2007 and 2022, the grant rate when based on the latest decision was, on average, 20 percentage points higher than when based on the initial decision.
-    title: How many people are granted asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-granted-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Figure 4 shows that the grant rate at the latest outcome, following appeals and reconsiderations, was between 8 and 29 percentage points higher than the initial grant rate for each year of claim between 2007 and 2022.
-    title: How many people are granted asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-granted-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      HM Courts and Tribunal Service (HMCTS) publish data on appeals in their quarterly tribunal statistics release. The data shows that waiting times for asylum related appeals have grown, with the average wait being over a year. This means that many asylum claims from recent years that have received a decision and gone to appeal may not yet have received an appeal outcome.
-    title: How many people are granted asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-granted-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      Data on appeals was not available at the time of data extraction for this release, due to ongoing work as immigration data transitions to a new case working system. Updated data will be included in a future edition of the Immigration system statistics release.
-    title: >-
-      Outcome analysis of asylum claims detailed datasets, year ending June 2026 (Asy_D04 notes)
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c49e1b45e4e555421ede/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      In the YE June 2026, 16,265 people had their asylum claims withdrawn, a 11% decrease compared to the previous year. Of these withdrawals in the latest year, 79% were implicit withdrawals.
-    title: How many people are granted asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-granted-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      Although withdrawn cases have generally been resolved more quickly than both positive and negative grants, this trend became much more pronounced between 2021 and 2023. In 2022, 44% of withdrawals took place within six months, compared with just 4% of grants (Figure 8). In 2023, the government updated its guidance, expanding the criteria under which a claim could be withdrawn, although withdrawal numbers had already begun to rise before the change.
-    title: Asylum and refugee resettlement in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migration-to-the-uk-asylum/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-14'
+  - home-office-claims-between-grant-rate
+  - home-office-figure-shows-grant-rate-2
+  - home-office-hm-courts-tribunal-service
+  - home-office-data-appeals-not-available
+  - home-office-ye-june-people-had
+  - migration-observatory-although-withdrawn-cases-have
 series:
   title: 'What happened to UK asylum claims'
   subtitle: 'Main applicants by year of claim, 2007–2025, outcomes as at July 2026'
@@ -63,16 +19,7 @@ series:
     note: >-
       The full range of the Home Office outcome analysis table. Recent cohorts are incomplete: many claims are still awaiting a decision or an appeal, and appeals data after March 2023 had not been loaded for this release, so the latest-outcome figures for claims made since 2022 will rise as appeals are recorded.
   breaks: []
-  source:
-    stance: supports
-    quote: 'Asy_D04: Outcome analysis of asylum claims, 2007-2025 - dataset'
-    title: >-
-      Outcome analysis of asylum claims detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c49e1b45e4e555421ede/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d04-outcome-analysis-2
   readings:
     - id: cohort-grant-rate
       label: Grant rate, initial and latest

@@ -2,39 +2,8 @@
 formerly: voter-id-rules-in-the-us-and-abroad/early-voting-strict-states
 sources:
   # 2
-  - stance: supports
-    quote: |-
-      Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted.
-
-      … Table 1: Voter Identification Laws In Force in 2026
-      … Strict
-      … Arkansas Georgia Indiana Kansas Mississippi New Hampshire [6] North Carolina Ohio Tennessee Wisconsin [5]
-      … Arizona North Dakota Wyoming [3] Iowa
-      … Non-Strict
-      … Alabama [1] Florida Idaho Kentucky Louisiana Michigan Missouri Montana Nebraska Rhode Island South Carolina [4] South Dakota Texas West Virginia
-      … Alaska Colorado Connecticut Delaware Oklahoma [2] Utah Virginia Washington
-    title: 'Voter ID Laws: Table 1, Voter Identification Laws In Force in 2026'
-    url: https://www.ncsl.org/elections-and-campaigns/voter-id
-    publisher: National Conference of State Legislatures
-    date: '2026-09-03'
-  # 19
-  - stance: supports
-    quote: |-
-      As of April 2026, 47 states, the District of Columbia, Guam, Puerto Rico, and the Virgin Islands offer early in-person voting to all voters (this includes states with all-mail elections). Three states—Alabama, Mississippi and New Hampshire—do not offer early in-person voting, though they may provide options for eligible absentee voters. See Table 2: Excuses to Vote Absentee for more information.
-
-      … The average start date is 27 days before the election.
-      - … Arkansas | Fifteen days before election
-      - … Georgia | Fourth Monday prior to a primary or election
-      - … Indiana | Twenty-eight days before election (in-person absentee)
-      - … Kansas | Twenty days before election or Tuesday before election (varies by county)
-      - … North Carolina | Third Thursday before election
-      - … Ohio | Twenty-nine days before election (the day after voter registration closes).
-      - … Tennessee | Twenty days before election
-      - … Wisconsin | Fourteen days preceding the election (in-person absentee).
-    title: Early In-Person Voting
-    url: https://www.ncsl.org/elections-and-campaigns/early-in-person-voting
-    publisher: National Conference of State Legislatures
-    date: '2026-08-11'
+  - national-conference-strict-voters-without-acceptable
+  - national-conference-april-states-district-columbia
 comparison:
   title: Early voting in strict-photo-ID states
   subtitle: 'Days before Election Day it can start, 2026 general-election rules'

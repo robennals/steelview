@@ -1,24 +1,8 @@
 ---
 formerly: immigration-housing-and-public-services/government-investment-oecd-2024
 sources:
-  - stance: supports
-    quote: >-
-      Annual government non-financial accounts and key indicators (for 'Developer API') ... S13 General government ... P51G Gross fixed capital formation ... XDC National currency ... V Current prices
-    title: 'OECD Data Explorer: Annual government non-financial accounts and key indicators (Table 0200)'
-    url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NASEC10%40DF_TABLE12&df[ag]=OECD.SDD.NAD
-    fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE12,/A..S13...P51G.......?startPeriod=1995&format=csvfilewithlabels
-    localFile: datasets/sdmx.oecd.org/government-accounts-table12.csv
-    publisher: OECD
-    date: '2026'
-  - stance: supports
-    quote: >-
-      Annual GDP and components - expenditure approach ... B1GQ ... XDC ... V ... T0102
-    title: 'OECD Data Explorer: Annual GDP and components - expenditure approach (Table 0102)'
-    url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NAMAIN10%40DF_TABLE1_EXPENDITURE&df[ag]=OECD.SDD.NAD
-    fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1_EXPENDITURE,/A..S1..B1GQ....XDC.V..?startPeriod=1995&format=csvfilewithlabels
-    localFile: datasets/sdmx.oecd.org/gdp-expenditure-table1.csv
-    publisher: OECD
-    date: '2026'
+  - oecd-annual-government-non-financial
+  - oecd-annual-gdp-components-expenditure
 comparison:
   title: 'Government investment across the OECD'
   subtitle: 'Share of GDP, 2024'

@@ -1,81 +1,14 @@
 ---
 formerly: voter-roll-maintenance/series
 sources:
-  - stance: supports
-    quote: >-
-      Between the close of registration for the 2022 general election and the close of registration for the 2024 general election, states reported removing 21,298,175 records from their voter lists. This was equal to 9.1% of the total number of voters who were registered in the United States as of the close of registration for the 2024 general election. At the state level, 62.3% of the states reported removing a number of registrants that added up to between 3% and 10% of their total registered voters. There were some exceptions to this trend: Utah’s removals accounted for the lowest percentage of total registrants at 0.8%, and Puerto Rico reported the highest percentage of removals at 22.2%
-    title: 'Election Administration and Voting Survey 2024 Comprehensive Report, Chapter 3: Voter Registration'
-    url: https://eac.gov/sites/default/files/2025-07/2024_EAVS_Report_508.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2025-06-30'
-  - stance: supports
-    quote: >-
-      Because registration removal can take up to two federal general election cycles to complete for some registration records, particularly in states that are subject to the NVRA, it is inevitable that voter lists will contain some number of voter records for individuals who are no longer eligible to vote.
-    title: 'Election Administration and Voting Survey 2024 Comprehensive Report, Chapter 3: Voter Registration'
-    url: https://eac.gov/sites/default/files/2025-07/2024_EAVS_Report_508.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2025-06-30'
-  - stance: supports
-    quote: |-
-      Between the close of registration for the 2018 general election and the close of registration for the 2020 general election, states reported removing 18,781,054 records from their voter registration rolls. This was equal to 8.2% of the total number of voters who were registered in the United States as of the close of registration for the 2020 general election.
-
-      … States also reported the reasons for removing records from their voter registration rolls. These reasons for removal are shown in Figure 6. The most common reason was failure to both respond to a confirmation notice and to vote in two consecutive federal general elections, which accounted for 32.1% of removals. Cross-jurisdiction change of address and death of the registrant were the other two major reasons for states’ removal of registrants from their rolls (28.5% and 21.4%, respectively).
-    title: 'Election Administration and Voting Survey 2020 Comprehensive Report'
-    url: https://www.eac.gov/sites/default/files/document_library/files/2020_EAVS_Report_Final_508c.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2021'
-  - stance: supports
-    quote: |-
-      caused the removal of nearly 12.7 million voters from registration rolls in the two years leading up to the 2008 Presidential election (see Table 4b).
-
-      … On average, States removed 6.6% of their reported 2008 registered voters. Of voters removed from the rolls, 2.7 million, or 21.7%, were removed because they moved to other jurisdictions, and nearly as many, 2.4 million, were removed because they had died.
-
-      … 3.9 million voters, or 30.9% of the total removals, were removed due to this reason
-    title: 'The Impact of the National Voter Registration Act of 1993 on the Administration of Elections for Federal Office, 2007–2008'
-    url: https://www.eac.gov/sites/default/files/eac_assets/1/6/The%20Impact%20of%20the%20National%20Voter%20Registration%20Act%20on%20Federal%20Elections%202007-2008.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2009-06-30'
-  - stance: supports
-    quote: |-
-      Of the 42 States that responded to this portion of the survey some 13 million registrants were removed from the voter lists during the 2004–2006 survey period. This number accounted for about 7.6 percent of the registration rolls nationwide.
-
-      … Some 3.5 million registrants were removed from the voter rolls for failure to vote in two consecutive Federal elections, which amounts to 27.1 percent of all removals among the 34 States providing this information.
-
-      … The number removed due to a move out of the jurisdiction was 3.0 million, or 23.1 percent of all removals. Removals were due to death in 2.0 million cases, or 15.7 percent of all removals.
-    title: 'The Impact of the National Voter Registration Act of 1993 on the Administration of Elections for Federal Office, 2005–2006'
-    url: https://www.eac.gov/sites/default/files/eac_assets/1/1/NVRA%20Reports%20and%20Data%20Sets%202006-2005.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2007-06-30'
-  - stance: supports
-    quote: |-
-      States that responded to the survey reported the removal of 12.5 million registrants from the voter lists during the 2002-2004 reporting period, or 8.3 percent of total reported registration. The12.5 million removed from voter lists in the 2002-2004 compares with approximately 15 million registrants in 2000-2002 and 13 million registrants in 1998-2000. In the 2002-2004 period, 4.6 million registrants were removed for failure to vote in two consecutive federal elections, amounting to 45.3 percent of all removals in the nation.
-
-      … About 3.4 million registrants were removed for other reasons that included moved out of the county, moved out of the state, declared mentally incompetent, or the registration was determined to be a duplicate registration.
-    title: 'The Impact of the National Voter Registration Act of 1993 on the Administration of Elections for Federal Office, 2003–2004'
-    url: https://www.eac.gov/sites/default/files/eac_assets/1/1/NVRA%20Reports%20and%20Data%20Sets%202003%20-%202004.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2005-06-30'
-  - stance: supports
-    quote: |-
-      Held: The process that Ohio uses to remove voters on change-of-residence grounds does not violate the Failure-to-Vote Clause or any other part of the NVRA.
-
-      … It has been estimated that 24 million voter registrations in the United States—about one in eight—are either invalid or significantly inaccurate.
-
-      … Not only are States allowed to remove registrants who satisfy these requirements, but federal law makes this removal mandatory.
-
-      … Alito, J., delivered the opinion of the Court, in which Roberts, C. J., and Kennedy, Thomas, and Gorsuch, JJ., joined.
-
-      … Breyer, J., filed a dissenting opinion, in which Ginsburg, Sotomayor, and Kagan, JJ., joined. Sotomayor, J., filed a dissenting opinion.
-    title: 'Husted v. A. Philip Randolph Institute, 584 U.S. ___ (2018), opinion of the Court'
-    url: https://www.law.cornell.edu/supremecourt/text/16-980
-    publisher: Supreme Court of the United States (via Cornell Legal Information Institute)
-    date: '2018-06-11'
-  - stance: supports
-    quote: The most common reasons for removal were failing to return a confirmation notice and not voting in two consecutive federal general elections, and moving out of the voting jurisdiction.
-    title: Election Administration and Voting Survey 2024 Comprehensive Report, Executive Summary (earlier cycles from each EAC NVRA/EAVS report cited above)
-    url: https://eac.gov/sites/default/files/2025-07/2024_EAVS_Report_508.pdf
-    publisher: U.S. Election Assistance Commission
-    date: 2025-06-30
+  - u-s-between-close-registration-general-3
+  - u-s-because-registration-removal-can
+  - u-s-between-close-registration-general
+  - u-s-caused-removal-nearly-million
+  - u-s-states-responded-portion-survey
+  - u-s-states-responded-survey-reported
+  - supreme-court-held-process-ohio-uses-2
+  - u-s-most-common-reasons-removal
 series:
   title: 'Voter records removed'
   subtitle: 'Per two-year cycle, US, 2004–2024'
@@ -101,14 +34,7 @@ series:
       label: 'Husted v. A. Philip Randolph Institute'
       note: 'The Supreme Court upholds Ohio''s use of non-voting as the trigger for a confirmation notice, followed by removal after two federal elections without a reply or a vote.'
       source: 7
-  source:
-    stance: supports
-    quote: >-
-      States also reported data on their efforts to keep voter registration lists current and accurate, known as list maintenance. … More than 21 million voter registration records were removed from states’ voter lists between the close of registration for the 2022 general election and the close of registration for the 2024 general election.
-    title: 'Election Administration and Voting Survey 2024 Comprehensive Report, Executive Summary (earlier cycles from each EAC NVRA/EAVS report cited above)'
-    url: https://eac.gov/sites/default/files/2025-07/2024_EAVS_Report_508.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2025-06-30'
+  source: u-s-states-also-reported-data
   readings:
     - id: removals-count
       label: Records removed

@@ -1,79 +1,15 @@
 ---
 formerly: asylum-law-and-the-echr/chisinau-declaration
 sources:
-  - stance: supports
-    quote: >-
-      The 46 member states of the Council of Europe, which includes the UK, have today adopted a non-binding political declaration clarifying the operation of the European Convention on Human Rights (ECHR), with particular relevance to immigration and asylum law.
-    title: New Council of Europe declaration clarifies ECHR interpretation in immigration and asylum law
-    url: >-
-      https://www.ein.org.uk/news/new-council-europe-declaration-clarifies-echr-interpretation-immigration-and-asylum-law
-    publisher: Electronic Immigration Network
-    date: '2026-05-15'
-  - stance: supports
-    quote: >-
-      The minimum level of severity of ill-treatment that constitutes inhuman or degrading treatment or punishment must therefore remain high and constant, and be clearly and consistently applied at all levels, avoiding unnecessary constraints on decisions to extradite, or to expel foreign nationals.
-    title: 'Chişinău Declaration, CM(2026)99-final, paragraph 23 (full text as reproduced by EIN)'
-    url: >-
-      https://www.ein.org.uk/news/new-council-europe-declaration-clarifies-echr-interpretation-immigration-and-asylum-law
-    publisher: Council of Europe Committee of Ministers
-    date: '2026-05-15'
-  - stance: supports
-    quote: >-
-      Where an individual is being expelled or extradited, the quality of accessible healthcare in the receiving State should only give rise to a real risk of treatment contrary to Article 3 in very exceptional circumstances described in the Court's case law.
-    title: 'Chişinău Declaration, CM(2026)99-final, paragraph 25 (full text as reproduced by EIN)'
-    url: >-
-      https://www.ein.org.uk/news/new-council-europe-declaration-clarifies-echr-interpretation-immigration-and-asylum-law
-    publisher: Council of Europe Committee of Ministers
-    date: '2026-05-15'
-  - stance: supports
-    quote: >-
-      According to the case law of the Court, where the balancing exercise has been undertaken by the national authorities in conformity with the criteria laid down in the Court's case law, the Court would require strong reasons to substitute its view for that of the domestic courts.
-    title: 'Chişinău Declaration, CM(2026)99-final, paragraph 33 (full text as reproduced by EIN)'
-    url: >-
-      https://www.ein.org.uk/news/new-council-europe-declaration-clarifies-echr-interpretation-immigration-and-asylum-law
-    publisher: Council of Europe Committee of Ministers
-    date: '2026-05-15'
-  - stance: supports
-    quote: |-
-      45. States Parties may establish their own immigration policies, which may include co-operation with third countries, provided that they continue to fulfil their Convention obligations.
-
-      46. It is important that States, including those that are exposed to mass arrivals, can pursue new approaches to address and potentially deter irregular migration. Amongst the forms of new approaches that have been envisaged by several member States are processing requests for international protection in a third country, third country "return hubs", and co-operation with countries of transit.
-    title: 'Chişinău Declaration, CM(2026)99-final, paragraphs 45-46 (full text as reproduced by EIN)'
-    url: >-
-      https://www.ein.org.uk/news/new-council-europe-declaration-clarifies-echr-interpretation-immigration-and-asylum-law
-    publisher: Council of Europe Committee of Ministers
-    date: '2026-05-15'
-  - stance: supports
-    quote: >-
-      Recourse to diplomatic assurances may obviate a risk of violation of Article 3 following expulsion or extradition.
-    title: 'Chişinău Declaration, CM(2026)99-final, paragraph 30 (full text as reproduced by EIN)'
-    url: >-
-      https://www.ein.org.uk/news/new-council-europe-declaration-clarifies-echr-interpretation-immigration-and-asylum-law
-    publisher: Council of Europe Committee of Ministers
-    date: '2026-05-15'
-  - stance: complicates
-    quote: >-
-      Regarding the content of the declaration on migration that is to be approved today, this delegation states that Spain does not align with the references made in paragraphs 46 and 47 to “return hubs”.
-    title: Council of Europe publishes minutes of Chişinău meeting
-    url: 'https://echrblog.com/?p=6906'
-    publisher: ECHR Blog
-    date: '2026-06-29'
-  - stance: supports
-    quote: >-
-      The document was published on Thursday as part of an effort led by Italy and Denmark. It was also signed by leaders from Austria, Belgium, the Czech Republic, Estonia, Latvia, Lithuania and Poland.
-    title: Nine EU countries seek European human rights convention's rethink on migration
-    url: >-
-      https://www.euronews.com/my-europe/2025/05/23/nine-eu-countries-seek-european-human-rights-conventions-rethink-on-migration
-    publisher: Euronews
-    date: '2025-05-23'
-  - stance: supports
-    quote: >-
-      "It is important to assess whether, in some cases, the court has over-extended the scope of the convention compared to its original intentions, thus altering the balance between the interests to be protected," they wrote.
-    title: Nine EU countries seek European human rights convention's rethink on migration
-    url: >-
-      https://www.euronews.com/my-europe/2025/05/23/nine-eu-countries-seek-european-human-rights-conventions-rethink-on-migration
-    publisher: Euronews
-    date: '2025-05-23'
+  - electronic-immigration-member-states-council-europe
+  - council-europe-minimum-level-severity-ill
+  - council-europe-where-individual-being-expelled
+  - council-europe-according-case-law-court
+  - council-europe-states-parties-may-establish
+  - council-europe-recourse-diplomatic-assurances-may
+  - echr-blog-regarding-content-declaration-migration
+  - euronews-document-published-thursday-part
+  - euronews-important-assess-whether-some
 figure:
   kind: dataTable
   title: 'The Chişinău Declaration on the ECHR'

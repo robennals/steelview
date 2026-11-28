@@ -1,0 +1,16 @@
+quote: |-
+  Cushing, OK WTI Spot Price FOB (Dollars per Barrel) …
+
+  Week Of | Mon | Tue | Wed | Thu | Fri
+  2008 Jun-30 to Jul- 4 | 139.96 | 141.06 | 143.74 | 145.31 |
+  2026 Feb-23 to Feb-27 | 66.36 | 65.62 | 65.30 | 65.10 | 66.96
+  2026 Apr- 6 to Apr-10 | 114.01 | 114.58 | 96.17 | 99.62 | 98.34
+  2026 Oct-26 to Oct-30 | 105.25 | 103.37 |  |  |
+
+  Release Date: 10/28/2026
+stance: supports
+quoteUnit: $
+title: Cushing, OK WTI Spot Price FOB, daily (RWTC)
+url: https://www.eia.gov/dnav/pet/hist/RWTCd.htm
+publisher: US Energy Information Administration
+date: 2026-10-28

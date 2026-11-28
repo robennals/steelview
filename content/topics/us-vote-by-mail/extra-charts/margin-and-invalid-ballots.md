@@ -1,93 +1,10 @@
 ---
 formerly: absentee-fraud-and-manipulation-of-the-count/margin-and-invalid-ballots
 sources:
-  - stance: supports
-    quote: |-
-      After the 2018 General Election, districtwide, the apparent results of CD-9 were as follows: Harris 139,246, McCready 138,341, and Scott 5,130. Accordingly, Harris led by a margin of 905 votes, or 0.3% of the total number of votes tallied. …
-
-      Dowless hired workers he paid in cash to collect absentee request forms, to collect absentee ballots, and to falsify absentee ballot witness certifications. …
-
-      Dowless was careful to keep an arms’ length distance from certain actions he directed his workers to do, such as falsely witnessing ballots, filling out ballots, and tracing over signatures of witnesses to match the ink color of the voter. …
-
-      And yet, the substantial record before the State Board of Elections in this case lead this Board to unanimously conclude that the 2018 General Election for North Carolina’s 9th Congressional District was corrupted by fraud, improprieties, and irregularities so pervasive that its results are tainted as the fruit of an operation manifestly unfair to the voters and corrosive to our system of representative government.
-    title: Order in the Matter of Investigation of Election Irregularities Affecting Counties Within the 9th Congressional District
-    url: https://www.democracydocket.com/wp-content/uploads/2020/08/North-Carolina-Election-Contest-Order_03132019-1.pdf
-    publisher: North Carolina State Board of Elections
-    date: '2019-03-13'
-  # 3
-  - stance: supports
-    quote: |-
-      Of the 8,227 votes personally cast on election day, Pabey received 199 more votes than Pastrick. But of the 1,950 absentee ballots, Pastrick defeated Pabey by 477 votes, producing a 278-vote final vieto-ry for Pastrick. The trial court concluded that Pabey had proven "that a deliberate series of actions occurred" that "perverted the absentee voting process and compromised the integrity and results of that election." …
-
-      The trial court declared 155 votes to be invalid …
-
-      The extensive evidence presented established that, at the least thirty-nine separate individuals ... fell within the ambit of those activities that engaged cash incentives to encourage absentee voting …
-
-      Our conclusion is not altered whether the number of invalidated absentee ballots is 155 as found by the trial court, or 100, as urged by the Lake County Election Board.
-
-      Conclusion
-
-      We reverse the trial court's determination denying a special election and remand to the trial court with directions to promptly order a special election by issuing a writ of election pursuant to Indiana Code § 8-10-8-8, and for all further proceedings consistent with this opinion.
-    title: Pabey v. Pastrick, 816 N.E.2d 1138 (Ind. 2004)
-    url: https://static.case.law/ne2d/816/html/1138-01.html
-    publisher: Supreme Court of Indiana (via Caselaw Access Project)
-    date: '2004-08-06'
-  # 9
-  - stance: supports
-    quote: |-
-      Ganim defeated Gomes by 251 votes in the Sept. 12 Democratic primary, but Gomes filed the lawsuit seeking to overturn those results after a video surfaced of Democratic Town Committee vice chairwoman Wanda Geter-Pataky apparently placing multiple absentee ballots into one of the four absentee ballot drop boxes in the city. …
-
-      "The counting of any ballots that were mishandled in violation of state law and placed into drop boxes by Ms. Geter-Pataky, Ms. Martinez, and others, was a mistake in the vote count," Clark wrote. "Given the volume of votes at issue, the miscounting of those statutorily invalid votes leaves this court unable to determine the result of the primary." …
-
-      Bloss based his argument that a new primary is needed on numbers — arguing that as many as 1,253 were submitted through drop boxes, while 2,100 hours of surveillance videos of the city's four drop boxes show only about 420 people placing ballots in them.
-    title: Judge orders new Bridgeport primary
-    url: https://ctmirror.org/2023/11/01/bridgeport-primary-election-ruling-ganim-gomes/
-    publisher: CT Mirror
-    date: '2023-11-01'
-  # 10
-  - stance: supports
-    quote: |-
-      A 1993 special Pennsylvania state senate election was overturned by a federal district court judge due to absentee ballot fraud. This election was important as the senate was evenly divided and the winner would determine which party controlled the senate. …
-
-      After a surprising and extraordinary surge in absentee ballots seemed to result in a victory for Stinson, an investigation was undertaken. Stinson was indicted for his role in the scheme but was not convicted. Two campaign workers, Ramon Pratt and Barbara Landers, were convicted of misdemeanor offenses. …
-
-      Two Democratic city commissioners, Margaret Tartaglione and Alexander Talmadge, Jr., and an elections supervisor, Dennis Kelly, were also found to have been complicit in allowing the fraud to occur. …
-
-      County Clerk Donald Whitten pleaded guilty to stuffing ballot boxes with fraudulent ballots and falsifying absentee ballots in an effort to rig the 2010 Democratic primary. He won the election, but a judge overturned the election after throwing out 300 fraudulent ballots. Whitten was sentenced to 18 months in prison and three years of supervised release, with a $5,000 fine. …
-
-      Sheriff Jerry Bowman pleaded guilty to stuffing ballot boxes with fraudulent ballots and falsifying absentee ballots in an effort to rig the 2010 Democratic primary. …
-
-      Officials became suspicious when 61% of the vote-by-mail ballots were cast for the Republican candidate, despite the fact that only 16% of the mail-by-ballot were registered Republicans. …
-
-      Nicholas Holliday was declared the winner of the June primary by a margin of 37 votes over Robert Devaull. After Devaull filed a lawsuit challenging the results of the race, the Monroe County District court found that 66 of the 84 absentee ballots cast should not have been counted because they were not valid. A notary, Dallas Jones, was arrested for election fraud for notarizing ballots without watching voters sign ballots or checking their identification. …
-
-      The results of the 2023 Caddo Parish Sheriff Runoff Election, which was decided by one vote, were overturned by a judge due to at least 11 illegal votes that were cast. …
-
-      The court found that 2 individuals voted twice in the election, by mail and again in person. Four individuals voted who were under court interdiction (declared mentally incompetent) and thus ineligible to vote. Five individuals submitted absentee ballots that did not have proper signatures or comply with witness requirements under Louisiana law. …
-
-      The fraud took place during Rivera's 2013 re-election bid, which he won by a scant 16 votes. His challenger sued alleging fraud, and a judge determined that 30 ballots had been illegally cast, enough to alter the outcome of the election. …
-
-      Fernando Gonzalez won a seat on the Perth Amboy City Council by 10 votes in an election where at least 13 illegal absentee ballots were cast. …
-
-      A judge overturned the preliminary election results and declared Lewis Washington as the winner in a contested Wetumpka City Council District 2 election. On election night, it appeared that Washington's opponent, Percy Gill, who was the incumbent, had won by three votes. Washington challenged the result, and following a trial in which live witnesses and forensics experts testified, the judge threw out eight absentee ballots that had case for Gill either because the signatures had been forged or they had not been notarized or signed in front of the requisite number of witnesses, and declared Washington to be the winner. …
-
-      The result of the 180th district court judicial election was overturned in Harris County, Texas, after a state judge concluded that over 1,400 illegal votes had been counted. The margin of victory was only 449 votes in an election in which over one million votes were cast. …
-
-      In total, the court ruled that 1,482 illegal votes were cast in the election, far outweighing the 449-vote margin between the two candidates. The court ordered a new election. …
-
-      A City Council election (originally decided by four votes) in Vernon, California is overturned when it is determined that five people who voted for the winner were not residents of the city, and two others had not properly mailed in their ballots. …
-
-      The 2018 election for Georgia's 28th House district was overturned twice by Senior Superior Court Judge David Sweat because some out-of-district voters submitted ballots, some voters moved out of the district between the first and second runoff elections, and there was at least one instance of duplicate voting. …
-
-      Superior Court Judge Judith Chirlin overturned the election, returning Bradley to power based on the fact that the city clerk had improperly placed Perrodin's name at the top of the ballot rather than select the order randomly. …
-
-      Donald L. Woodward was charged by Asotin County with one felony count of perjury after he filled out and signed his deceased wife's mail-in ballot for the 2016 general election. Election officials detected the forgery because the signature did not match the signature for her that was on file, and they had received notice of the wife’s death.
-    title: Election Fraud Map cases (data file vfdb.csv, archived 27 July 2026)
-    url: https://electionfraud.heritage.org/
-    fileUrl: https://web.archive.org/web/20260727163153/https://electionfraud.heritage.org/static/data/vfdb.csv
-    localFile: datasets/electionfraud.heritage.org/vfdb.csv
-    publisher: The Heritage Foundation
-    date: '2026-07-27'
+  - north-carolina-after-general-election-districtwide
+  - supreme-court-votes-personally-cast-election
+  - ct-mirror-ganim-defeated-gomes-votes
+  - heritage-foundation-special-pennsylvania-state-senate
 figure:
   kind: barChart
   title: Winning margins and invalid ballots

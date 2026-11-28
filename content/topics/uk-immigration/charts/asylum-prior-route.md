@@ -1,51 +1,12 @@
 ---
 formerly: work-and-study-routes/asylum-prior-route
 sources:
-  - stance: supports
-    quote: >-
-      In the YE June 2026, 85,891 people claimed asylum in the UK, 21% fewer than in the previous year.
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      41% (34,999) of asylum seekers held a visa or other leave prior to claiming, including those who held an Electronic Travel Authorization (ETA)
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: 40% (33,949) of asylum seekers arrived on small boats
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      The increase in claims from people who had previously held a visa or other leave coincides with a rise in visa grants up until 2023. However, there may be a delay between a person being granted a visa and subsequently claiming asylum, as some claim shortly after arrival while others claim later during their period of leave or after their leave has expired.
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      The number of people who held a study visa prior to claiming asylum has decreased by over a third (35%) in the latest year. This decline mirrors the fall in the number of study visas issued after restrictions on dependants came into effect on 1 January 2024. In contrast, the number of people who held a work visa prior to claiming asylum increased by 16%, making work visas the most common type of visa held prior to claiming. Most of this increase was driven by claims from Graduate visas, which more than doubled to 5,130 while claims from all other work visas fell 9% to 9,021.
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: Foreign-trained doctors represented, on average, 20% of the medical workforce across OECD countries in 2023, up from 16% in 2010 (Figure 8.23). Their numbers rose faster than those of domestically trained physicians in almost every member country, pushing their share upwards. The proportion varied considerably in 2023, from 1% or lower in Lithuania and Italy to more than 40% in Switzerland, New Zealand, Ireland and Norway, and 59% in Israel.
-    title: "Health at a Glance 2025: OECD Indicators"
-    url: https://doi.org/10.1787/8f9e3f98-en
-    publisher: OECD
-    date: 2025-11-13
+  - home-office-ye-june-people-claimed
+  - home-office-asylum-seekers-held-visa
+  - home-office-asylum-seekers-arrived-small
+  - home-office-increase-claims-people-who
+  - home-office-number-people-who-held
+  - oecd-foreign-trained-doctors-represented
 series:
   title: 'Asylum claims by route held before'
   subtitle: 'People claiming asylum in the UK each year, 2018–2025'
@@ -62,16 +23,7 @@ series:
       label: Exact counts and work sub-routes begin
       note: >-
         Home Office: "Figures for 2018 and 2019 have been rounded to the nearest 100, or nearest 10 for values under 100." Health and Care Worker and Graduate show zero before 2020 and 2021 because those routes did not yet exist.
-  source:
-    stance: supports
-    quote: 'Asy_D01a: People claiming asylum by prior route, 2018 Q1 to 2026 Q2 - dataset'
-    title: >-
-      Asylum claims and initial decisions detailed datasets, year ending June 2026 (Data_Asy_D01a)
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d01a-people-claiming
   readings:
     - id: claim-route
       label: All claims by entry route

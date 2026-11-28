@@ -1,22 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/where-the-boats-leave-from
 sources:
-  - stance: complicates
-    quote: >-
-      Factors external to the UK may have also played a role in the decline in small boat arrivals, however. Most notably, there has been a sharp decline in detected unauthorised border crossings into the EU – arrivals fell 26% in 2025, before declining another 37% in the first half of 2026. This is likely to lead, with a lag, to fewer unauthorised crossings to the UK, since most small boat migrants travel through the EU before reaching beaches in Northern France.
-    title: 'Q&A: Why have small boat arrivals declined in 2026?'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/qa-why-have-small-boat-arrivals-declined-in-2026/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-09-10'
-  - stance: complicates
-    quote: >-
-      In the first half of 2026, there was a shift towards more small boats leaving from Belgium, which may suggest that enforcement efforts on the French coastline were making departures less viable. A longstanding trend of smugglers using increasingly larger and more crowded boats accelerated in the summer, with a record 230 people arriving on a single boat in August. One possibility is that this is connected to efforts by the authorities to disrupt supply chains by seizing boats and engines.
-    title: 'Q&A: Why have small boat arrivals declined in 2026?'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/qa-why-have-small-boat-arrivals-declined-in-2026/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-09-10'
+  - migration-observatory-factors-external-uk-may
+  - migration-observatory-first-half-there-shift
 figure:
   kind: map
   title: 'Where the small boats leave from'

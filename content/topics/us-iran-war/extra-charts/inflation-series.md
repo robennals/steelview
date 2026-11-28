@@ -2,21 +2,8 @@
 formerly: iran-government-and-its-people/inflation-series
 sources:
   # 31
-  - stance: supports
-    quote: >-
-      January 16, 2016, Implementation Day
-    title: 'The Joint Comprehensive Plan of Action (JCPOA) at a Glance'
-    url: https://www.armscontrol.org/factsheets/JCPOA-at-a-glance
-    publisher: Arms Control Association
-    date: '2025-02'
-  # 32
-  - stance: supports
-    quote: >-
-      May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA
-    title: 'Timeline of Nuclear Diplomacy With Iran'
-    url: https://www.armscontrol.org/factsheets/Timeline-of-Nuclear-Diplomacy-With-Iran
-    publisher: Arms Control Association
-    date: '2023-01'
+  - arms-control-january-implementation-day
+  - arms-control-may-president-trump-announces
 series:
   title: 'Consumer price inflation in Iran'
   subtitle: 'Change in consumer prices on the previous year, 1960–2025'
@@ -34,21 +21,7 @@ series:
     - period: '2018-05'
       label: 'US withdraws from the deal'
       source: 2
-  source:
-    stance: supports
-    quote: |-
-      Inflation, consumer prices (annual %) - Iran, Islamic Rep. …
-
-      Selected Countries and Economies
-
-      Country | Most Recent Year | Most Recent Value
-      Iran, Islamic Rep. | 2025 | 42.2
-    title: 'World Development Indicators: Inflation, consumer prices (annual %), Iran'
-    url: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IR
-    fileUrl: https://api.worldbank.org/v2/country/IRN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100
-    localFile: datasets/api.worldbank.org/fp-cpi-totl-zg-iran.json
-    publisher: World Bank
-    date: '2026-10-08'
+  source: world-bank-inflation-consumer-prices-annual
   readings:
     - id: inflation
       label: 'Consumer price inflation'

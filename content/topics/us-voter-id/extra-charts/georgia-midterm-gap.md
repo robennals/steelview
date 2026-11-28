@@ -2,46 +2,10 @@
 formerly: burdens-of-id-and-citizenship-rules/georgia-midterm-gap
 sources:
   # 32
-  - stance: complicates
-    quote: >-
-      Our post-election telephone survey of Georgia voters included more than 1,200 Georgians who participated in the 2022 midterm election. … Overall, only 1.1% of survey respondents reported they encountered an issue while casting their ballot. Of those who voted in-person (Election Day or Early In-Person), 75% reported wait times of ten minutes or less. In terms of overall voting experience, 72% rated their experience as excellent, up from 55% of voters following the 2020 presidential contest.
-    title: Gauging the Effects of SB 202 on Voting in Georgia
-    url: https://electionlab.mit.edu/sites/default/files/2024-05/5_sb202-MEDSLReport.pdf
-    publisher: MIT Election Data and Science Lab (report by M.V. Hood III and Seth C. McKee)
-    date: '2024-05'
-  # 34
-  - stance: supports
-    quote: |-
-      Turnout in Georgia is especially worthy of examination, considering that its newly enacted Senate Bill 202 erected multiple barriers to voting in the state.
-
-      … White turnout was 8.6 percentage points higher than nonwhite turnout in the midterm election this year — higher than any general election in the past decade, and roughly 50 percent higher than in the last two midterms.
-
-      … Several factors affect turnout, including poll site resources and weather, among others, so we cannot say whether the passage of S.B. 202 is the cause of the turnout gaps’ growth.
-    title: Georgia’s Racial Turnout Gap Grew in 2022
-    url: https://www.brennancenter.org/our-work/analysis-opinion/georgias-racial-turnout-gap-grew-2022
-    publisher: Brennan Center for Justice
-    date: '2022-12-16'
-  # 35
-  - stance: complicates
-    quote: >-
-      One takeaway is that the gap in turnout rates between white and Black voters in Georgia grew by 3 percentage points between 2020 and 2024 … That’s roughly equal to how much the turnout gap grew between 2016 and 2020, but looking only at the change in the gap can be misleading. Between 2016 and 2020, turnout among both white and Black voters increased, but it increased more for white voters; that’s what drove up the turnout gap. This year, white turnout went up again in Georgia, but Black turnout declined by 0.6 points.
-    title: Racial Turnout Gap Grew in Georgia — Again
-    url: https://www.brennancenter.org/our-work/analysis-opinion/racial-turnout-gap-grew-georgia-again
-    publisher: Brennan Center for Justice
-    date: '2024-12-23'
-  - stance: supports
-    quote: |-
-      Overview Table 2: Absentee Voting
-      … Total Voter Turnout, Total Ballots Transmitted, Total Ballots Returned, Counted Total, Pct. Returned, Rejected Total, Pct. Transmitted
-      … Georgia 4,147,161 236,925 213,033 199,356 93.58 13,677 5.77 0 0.00
-      … Texas 8,701,152 520,027 468,150 449,258 95.96 8,177 1.57 10,715 2.29
-      … U.S. TOTAL 140,114,502 41,651,526 33,378,450 32,982,211 98.81 318,728 0.77 77,511 0.23
-
-      … (7) Ballots Rejected, Pct uses question C4b divided by question C1a
-    title: The Election Administration and Voting Survey 2016 Comprehensive Report
-    url: https://www.eac.gov/sites/default/files/eac_assets/1/6/2016_EAVS_Comprehensive_Report.pdf
-    publisher: U.S. Election Assistance Commission
-    date: 2017-06
+  - mit-election-our-post-election-telephone
+  - brennan-center-turnout-georgia-especially-worthy
+  - brennan-center-one-takeaway-gap-turnout
+  - u-s-overview-table-absentee-voting
 series:
   title: 'Racial turnout gaps in Georgia'
   subtitle: 'Percentage points, white minus nonwhite and Black turnout, 2014–2022'
@@ -54,14 +18,7 @@ series:
     note: >-
       Every general election in the analysis is shown. The Brennan Center's later 2024 analysis uses a different turnout estimate and is shown separately; the two cannot be joined into one line.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      To estimate the racial turnout rate in each election, we leverage snapshots from L2 following the general elections. These are dated 5/16/2015, 1/27/2017, 12/22/2018, 2/4/2021, and 11/20/2022. … We sum the predicted probabilities to determine the number of ballots cast by voters of each race/ethnicity. In each year, the denominator is taken from 5-year ACS estimates of the citizen voting age population (CVAP).
-    title: Georgia’s Racial Turnout Gap Grew in 2022 (charts and methods note)
-    url: https://www.brennancenter.org/our-work/analysis-opinion/georgias-racial-turnout-gap-grew-2022
-    publisher: Brennan Center for Justice
-    date: '2022-12-16'
+  source: brennan-center-estimate-racial-turnout-rate
   readings:
     - id: georgia-gap
       label: Turnout gap

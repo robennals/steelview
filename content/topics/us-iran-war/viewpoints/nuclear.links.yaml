@@ -15,89 +15,89 @@ cards:
       title: Iran's uranium enriched to 60%
     citations:
       - phrase: Iran built up its uranium enriched to 60% for four years, and fastest just before the June 2025 strikes
-        href: "#chart-sixty-percent-stock/sixty-percent-growth"
+        href: "#quote-international-atomic-reporting-period-agency-has,international-atomic-agency-has-estimated-october,international-atomic-based-information-provided-iran"
       - phrase: The hardest step in building a nuclear bomb is enriching uranium, which means making it purer
         href: "#needed"
       - phrase: Bombs need about 90%, and little extra work gets there from 60%
-        href: "#chart-enrichment-levels/sixty-is-not-ninety"
+        href: "#quote-congressional-research-status-irans-nuclear-program"
       - phrase: Nuclear power plants need uranium enriched to only a few percent
         href: "#needed"
       - phrase: In May 2025, US intelligence judged Iran probably under a week from enough bomb-grade uranium for one bomb
-        href: "#chart-breakout/close-to-weapons-grade-before-strikes"
+        href: "#quote-congressional-research-status-irans-nuclear-program"
       - phrase: Iran is the only country without nuclear weapons making 60% uranium
-        href: "#chart-enrichment-levels/only-non-weapon-state-at-60"
+        href: "#quote-international-atomic-these-three-locations-other,institute-science-iaea-conducted-inspection-div"
     verification:
       status: verified
       textHash: 34a09222fd1c
       checkedAt: 2026-11-20
   - heading: Inspectors could not vouch that Iran's programme was peaceful
     visual:
-      cite: "#chart-official-statements-on-weapons-work/no-assurance-peaceful"
+      cite: "#chart-official-statements-on-weapons-work/no-assurance-peaceful,past-weapons-work,ata-2025-not-building"
       kind: timeline
       title: Official statements on weapons work
     citations:
       - phrase: In 2025, UN inspectors said they could not assure the world that Iran's programme was peaceful
-        href: "#chart-official-statements-on-weapons-work/no-assurance-peaceful"
+        href: "#quote-international-atomic-these-three-locations-other"
       - phrase: Iran once ran a secret programme to develop weapons technology, and hid the evidence
-        href: "#chart-official-statements-on-weapons-work/past-weapons-work"
+        href: "#quote-international-atomic-after-assessing-carefully-critically,international-atomic-agency-assesses-range-activities,international-atomic-these-three-locations-other"
       - phrase: in 2021 it stopped the inspectors' extra visits
-        href: "#chart-inspections/complementary-access-ended"
+        href: "#quote-international-atomic-these-attacks-took-place"
       - phrase: The inspectors' board later found it in breach of its obligations
-        href: "#chart-inspections/board-non-compliance"
+        href: "#quote-international-atomic-these-attacks-took-place"
       - phrase: US intelligence judged in 2025 that Iran was not building a bomb
-        href: "#chart-official-statements-on-weapons-work/ata-2025-not-building"
+        href: "#quote-office-director-we-continue-assess-iran"
       - phrase: it warned that pressure on Iran's leader to build one was growing
-        href: "#chart-official-statements-on-weapons-work/ata-2025-not-building"
+        href: "#quote-office-director-we-continue-assess-iran"
     verification:
       status: verified
       textHash: 96374d547789
       checkedAt: 2026-11-20
   - heading: Iran already attacks its enemies, and a bomb would let it do so more freely
     visual:
-      cite: "#chart-court-record/argentine-court-buenos-aires-bombings"
+      cite: "#chart-court-record/argentine-court-buenos-aires-bombings,us-convictions-iran-directed-plots"
       kind: timeline
       title: Court cases over Iran-linked plots
     citations:
       - phrase: A court in Argentina held Iran-backed Hezbollah responsible for two bombings in Buenos Aires
-        href: "#chart-court-record/argentine-court-buenos-aires-bombings"
+        href: "#quote-buenos-aires-argentinas-federal-criminal-cassation"
       - phrase: Men hired by Iran's Revolutionary Guards plotted to kill a journalist in America, and US courts have sentenced them
-        href: "#chart-court-record/us-convictions-iran-directed-plots"
+        href: "#quote-us-department-iranian-government-hired-polad,us-department-today-convicted-murderer-carlisle,bbc-news-france-bomb-plot-iran"
       - phrase: Groups allied with Iran attacked US and coalition forces more than 200 times in 2023 and 2024
-        href: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
+        href: "#quote-washington-institute-attacks-fall-into-two,us-department-iran-remained-leading-state"
     verification:
       status: verified
       textHash: 6ce5e50fef4a
       checkedAt: 2026-11-20
   - heading: An Iranian bomb could lead others in the region to build their own
     visual:
-      cite: "#chart-cascades/saudi-2018-pledge"
+      cite: "#quote-mohammed-bin-if-iran-developed-nuclear,potter-mukhatzhanova-past-predictions-rapid-proliferation"
       kind: quotes
       title: Would an Iranian bomb set off others?
     citations:
       - phrase: Saudi Arabia's crown prince has said his country would build a bomb if Iran did
-        href: "#chart-cascades/saudi-2018-pledge"
+        href: "#quote-mohammed-bin-if-iran-developed-nuclear"
       - phrase: past fears that bombs would spread quickly mostly proved wrong
-        href: "#chart-cascades/predicted-cascades-did-not-happen"
+        href: "#quote-potter-mukhatzhanova-past-predictions-rapid-proliferation"
     verification:
       status: verified
       textHash: 2e290eda6c03
       checkedAt: 2026-11-20
   - heading: The strikes have stopped Iran making bomb-grade uranium, for now
     visual:
-      cite: "#chart-damage-claims/strikes-halted-enrichment"
+      cite: "#quote-institute-science-iran-has-no-identifiable,us-iranian-iran-has-not-resumed"
       kind: quotes
       title: What did the strikes do to Iran's enriched uranium and nuclear industry?
     citations:
       - phrase: US officials, Iran and an independent institute all say Iran's enrichment has stopped
-        href: "#chart-damage-claims/strikes-halted-enrichment"
+        href: "#quote-institute-science-iran-has-no-identifiable,us-iranian-iran-has-not-resumed"
       - phrase: For the first time in 20 years, that institute sees no way for Iran to make bomb-grade uranium
-        href: "#chart-breakout/no-route-to-weapons-grade"
+        href: "#quote-institute-science-iaea-conducted-inspection-div"
       - phrase: before the first strikes US intelligence judged it under a week away
-        href: "#chart-breakout/close-to-weapons-grade-before-strikes"
+        href: "#quote-congressional-research-status-irans-nuclear-program"
       - phrase: no one can say where Iran's most enriched uranium is
-        href: "#chart-inspections/stock-unaccounted-for"
+        href: "#quote-international-atomic-based-information-provided-iran,international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div,congressional-research-status-irans-nuclear-program"
       - phrase: past strikes on nuclear sites delayed programmes only modestly
-        href: "#chart-strikes/strikes-delay-modestly"
+        href: "#quote-belfer-center-article-addresses-these-questions"
     verification:
       status: verified
       textHash: 6ce01a83ea60
@@ -105,11 +105,11 @@ cards:
   - heading: So the US was right to strike, and must not let Iran rebuild
     citations:
       - phrase: Sanctions have rarely stopped a nuclear programme once it has started
-        href: "#chart-nonproliferation-pressure/nonproliferation-sanctions-three-of-22"
+        href: "#quote-h-diplo-millers-analysis-shows-once"
       - phrase: talks were under way when the strikes began
-        href: "#chart-negotiations/talks-under-way-when-strikes-came"
+        href: "#quote-international-atomic-director-general-attendance-indirect,wikipedia-third-round-high-level"
       - phrase: Iran had spent four years adding to its 60% uranium before the first strikes
-        href: "#chart-sixty-percent-stock/sixty-percent-growth"
+        href: "#quote-international-atomic-reporting-period-agency-has,international-atomic-agency-has-estimated-october,international-atomic-based-information-provided-iran"
     verification:
       status: verified
       textHash: 3efeebfa7ca6

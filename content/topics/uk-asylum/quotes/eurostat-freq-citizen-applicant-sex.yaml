@@ -1,0 +1,11 @@
+quote: |-
+  freq,citizen,applicant,sex,unit,age,geo\TIME_PERIOD | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025
+  A,EXT_EU27_2020,FRST,T,PER,TOTAL,DE | 21325 | 27575 | 41245 | 45685 | 64410 | 109375 | 172945 | 441805 | 722270 | 198255 | 161885 | 142450 | 102525 | 148175 | 217735 | 329035 | 229695 | 113170
+  A,EXT_EU27_2020,FRST,T,PER,TOTAL,DK | 2350 | 3720 | 5065 | 3945 | 6045 | 7170 | 14535 | 20825 | 6055 | 3125 | 3465 | 2605 | 1420 | 1995 | 4475 | 2355 | 2180 | 1835
+  A,EXT_EU27_2020,FRST,T,PER,TOTAL,EU27_2020 | : | : | : | : | : | : | 530560 | 1216860 | 1166815 | 620265 | 564680 | 628930 | 415235 | 535985 | 873680 | 1049510 | 912425 | 671895
+  A,EXT_EU27_2020,FRST,T,PER,TOTAL,SE | 24275 | 23605 | 31785 | 29630 | 43835 | 49230 | 74980 | 156115 | 22335 | 22190 | 18635 | 20770 | 11765 | 9015 | 13180 | 8945 | 6755 | 5080
+stance: complicates
+title: Asylum applicants by type, citizenship, age and sex - annual aggregated data (migr_asyappctza)
+url: https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table
+publisher: Eurostat
+date: 2026-09-03

@@ -2,27 +2,8 @@
 formerly: iran-actions-abroad/mi5
 sources:
   # 13
-  - stance: supports
-    quote: |-
-      The other state keen on subcontracting its UK violence is Iran. I’ve been calling this out since 2022. Today, we continue to see familiar Iranian intent – using criminal proxies to try to intimidate oppositionists, Iranian media organisations, and Israeli sites. But 2026 has also seen the Iranians, like the Russians, attempting to expand their hybrid campaign. Over the last twelve months, our Iran-linked operations have led to more than fifty arrests in the UK. ...
-
-      The spring saw a wave of arson and sabotage incidents targeting Jewish communities in the UK and other European nations. ...
-
-      claimed by a group calling itself the Islamic Movement of the Companions of the Right. Behind this front sat members of the IRGC. ...
-
-      The other major shift this year has been Iranian ambitions to come at harder targets, like military sites.
-    title: 'MI5 Director General delivers annual threat update'
-    url: https://www.mi5.gov.uk/news-categories/speeches-and-statements
-    publisher: MI5 (the Security Service)
-    date: '2026-10-13'
-  # 14
-  - stance: supports
-    quote: >-
-      Iran’s autocratic regime is likewise frantically trying to silence its opponents around the world, including in the UK. ... MI5 has tracked more than twenty potentially lethal Iran-backed plots in just the one year since I last stood at this podium. ... In a collective public response to this shared threat, fourteen nations, including the UK, together condemned Iran’s efforts to kill, kidnap and harass in Europe and North America.
-    title: 'Director General Sir Ken McCallum gives threat update'
-    url: https://www.mi5.gov.uk/news-categories/speeches-and-statements
-    publisher: MI5 (the Security Service)
-    date: '2025-10-16'
+  - mi5-security-other-state-keen-subcontracting
+  - mi5-security-irans-autocratic-regime-likewise
 figure:
   kind: "keyFigures"
   title: "MI5 on Iran-backed plots in the UK"

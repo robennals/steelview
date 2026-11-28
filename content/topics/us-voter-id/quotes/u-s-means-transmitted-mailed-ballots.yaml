@@ -1,0 +1,20 @@
+quote: |-
+  This means that 77.8% of the transmitted mailed ballots were returned by voters, and of the returned ballots, 98.8% were counted and 0.8% were rejected.
+
+  … Overview Table 2: Voter Turnout by Mail
+  State | Total Mail Voters | % Turnout by Mail | Total Mailed Ballots Transmitted | Total Mailed Ballots Returned | % Mailed Ballots Returned
+  Georgia [2] | 1,311,361 | 26.1 | 1,759,036 | 1,316,165 | 74.8
+  Texas | 982,362 | 8.6 | 1,208,665 | 988,364 | 81.8
+  U.S. Total | 69,486,966 | 43.1 | 90,687,978 | 70,551,227 | 77.8
+
+  State | Mailed Ballots Counted, Total | Mailed Ballots Counted, % of Returned | Mailed Ballots Rejected, Total | Mailed Ballots Rejected, % of Returned
+  Georgia [2] | 1,311,361 | 99.6 | 4,804 | 0.4
+  Texas | 982,362 | 99.4 | 8,304 | 0.8
+  U.S. Total | 69,560,318 | 98.8 | 560,826 | 0.8
+
+  … [2] Data on rejected mailed ballots for Georgia include rejected ballots entered by counties into the state voter registration system as of February 2021, which does not necessarily include all ballots rejected by counties.
+stance: supports
+title: Election Administration and Voting Survey 2020 Comprehensive Report
+url: https://www.eac.gov/sites/default/files/document_library/files/2020_EAVS_Report_Final_508c.pdf
+publisher: U.S. Election Assistance Commission
+date: 2021-08

@@ -2,35 +2,9 @@
 formerly: iran-government-and-its-people/gdp-growth-series
 sources:
   # 31
-  - stance: supports
-    quote: >-
-      January 16, 2016, Implementation Day
-    title: 'The Joint Comprehensive Plan of Action (JCPOA) at a Glance'
-    url: https://www.armscontrol.org/factsheets/JCPOA-at-a-glance
-    publisher: Arms Control Association
-    date: '2025-02'
-  # 32
-  - stance: supports
-    quote: >-
-      May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA
-    title: 'Timeline of Nuclear Diplomacy With Iran'
-    url: https://www.armscontrol.org/factsheets/Timeline-of-Nuclear-Diplomacy-With-Iran
-    publisher: Arms Control Association
-    date: '2023-01'
-  - stance: supports
-    quote: |-
-      Inflation, consumer prices (annual %) - Iran, Islamic Rep. …
-
-      Selected Countries and Economies
-
-      Country | Most Recent Year | Most Recent Value
-      Iran, Islamic Rep. | 2025 | 42.2
-    title: "World Development Indicators: Inflation, consumer prices (annual %), Iran"
-    url: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IR
-    fileUrl: https://api.worldbank.org/v2/country/IRN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100
-    localFile: datasets/api.worldbank.org/fp-cpi-totl-zg-iran.json
-    publisher: World Bank
-    date: 2026-10-08
+  - arms-control-january-implementation-day
+  - arms-control-may-president-trump-announces
+  - world-bank-inflation-consumer-prices-annual
 series:
   title: 'Economic growth in Iran'
   subtitle: 'Change in real GDP on the previous year, 1961–2025'
@@ -48,21 +22,7 @@ series:
     - period: '2018-05'
       label: 'US withdraws from the deal'
       source: 2
-  source:
-    stance: supports
-    quote: |-
-      GDP growth (annual %) - Iran, Islamic Rep. …
-
-      Selected Countries and Economies
-
-      Country | Most Recent Year | Most Recent Value
-      Iran, Islamic Rep. | 2025 | -2.8
-    title: 'World Development Indicators: GDP growth (annual %), Iran'
-    url: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IR
-    fileUrl: https://api.worldbank.org/v2/country/IRN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100
-    localFile: datasets/api.worldbank.org/ny-gdp-mktp-kd-zg-iran.json
-    publisher: World Bank
-    date: '2026-10-08'
+  source: world-bank-gdp-growth-annual-iran
   readings:
     - id: gdp-growth
       label: 'Real GDP growth'

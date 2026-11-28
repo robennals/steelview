@@ -9,6 +9,7 @@ import {
   seriesBreakSchema,
   seriesEventSchema,
   factSchema,
+  quoteFileSchema,
   observationMarkSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
@@ -27,6 +28,8 @@ export type SourceStance = (typeof SOURCE_STANCES)[number];
 export type Item<T> = T & { id: string; body: string };
 
 export type Source = z.infer<typeof sourceSchema>;
+/** A quote file, `quotes/<id>.yaml`, under its id. */
+export type TopicQuote = z.infer<typeof quoteFileSchema> & { id: string };
 
 export type SeriesPoint = z.infer<typeof seriesPointSchema>;
 export type SeriesLine = z.infer<typeof seriesLineSchema>;
@@ -109,12 +112,16 @@ export type Topic = Omit<z.infer<typeof topicFrontmatterSchema>, 'tags' | 'previ
    * and cited by nothing. Optional here to ease in-memory test fixtures.
    */
   extraCharts?: Fact[];
+  /** The quotes in `quotes/`: those a citation, a card or a chart in `charts/` uses. Optional here to ease in-memory test fixtures. */
+  quotes?: TopicQuote[];
+  /** The quotes in `extra-quotes/`, kept for later use. */
+  extraQuotes?: TopicQuote[];
   viewpoints: Viewpoint[];
   cruxes: Crux[];
 };
 
-/** The kinds of item, as they appear in anchor ids: `chart-net-migration`. */
-export type ItemKind = 'chart' | 'viewpoint' | 'crux';
+/** The kinds of item, as they appear in anchor ids: `chart-net-migration`, `quote-home-office-returns`. */
+export type ItemKind = 'chart' | 'quote' | 'viewpoint' | 'crux';
 
 export function anchorFor(kind: ItemKind, id: string): string {
   return `${kind}-${id}`;

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { citedFactIds, neededClaims, renderMarkdown } from './markdown';
+import { citedFactIds, citedQuotes, neededClaims, renderMarkdown } from './markdown';
 
 // Citations render as links to the fact's page inside this topic, so every
 // call names the topic the body belongs to.
@@ -61,15 +61,29 @@ test('a #needed link renders as its plain text, with no link', async () => {
 
 test('a citation can take a footnote marker, once per finding in a paragraph, after its last citation', async () => {
   const keys = new Map<string, number>();
-  const citationMarker = (id: string, section: string | undefined) => {
-    if (id === 'none') return undefined;
-    const key = `${id}--${section}`;
+  const citationMarker = (quotes: string[]) => {
+    if (quotes.includes('none')) return undefined;
+    const key = quotes.join(',');
     if (!keys.has(key)) keys.set(key, keys.size + 1);
     return { key, label: String(keys.get(key)) };
   };
-  const html = await renderMarkdown('[One](#chart-a/x), [two](#chart-a/x) and [three](#chart-b/y), but [four](#chart-none/z).\n\nAgain [five](#chart-a/x).', SLUG, { citationMarker });
+  const html = await renderMarkdown('[One](#quote-a), [two](#quote-a) and [three](#quote-b,c), but [four](#quote-none).\n\nAgain [five](#quote-a).', SLUG, { citationMarker });
   const marker = (key: string, n: number) => `<a href="#${key}" class="sv-source-marker" data-sources="${key}" aria-label="Source ${n}">${n}</a>`;
-  assert.equal(html, `<p>One, two${marker('a--x', 1)} and three${marker('b--y', 2)}, but four.</p>\n<p>Again five${marker('a--x', 1)}.</p>`);
+  assert.equal(html, `<p>One, two${marker('a', 1)} and three${marker('b,c', 2)}, but four.</p>\n<p>Again five${marker('a', 1)}.</p>`);
+});
+
+test('a marker is given the quotes a citation names and the words it links', async () => {
+  const seen: Array<[string[], string]> = [];
+  await renderMarkdown('Arrivals [rose *sharply*](#quote-home-office-arrivals,unhcr-arrivals).', SLUG, { citationMarker: (quotes, phrase) => { seen.push([quotes, phrase]); return undefined; } });
+  assert.deepEqual(seen, [[['home-office-arrivals', 'unhcr-arrivals'], 'rose sharply']]);
+});
+
+test('citedQuotes lists each quote citation in order, with the quotes it names and its words', () => {
+  assert.deepEqual(
+    citedQuotes('One [a *claim*](#quote-x,y), a [chart](#chart-c/o), [none](#quote-), and [again](#quote-x).'),
+    [{ ids: ['x', 'y'], phrase: 'a claim' }, { ids: ['x'], phrase: 'again' }],
+  );
+  assert.deepEqual(citedQuotes('Write `#quote-x` to cite it.'), []);
 });
 
 test('an in-page anchor and an ordinary link stay links beside a citation\'s text', async () => {

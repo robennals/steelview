@@ -1,41 +1,11 @@
 ---
 formerly: removals-and-what-stops-them/detention-leavers-dataset
 sources:
-  - stance: supports
-    quote: >-
-      In the 12 months to the end of December 2019 it released 14,900 (62%) of the detainees whom it intended to remove from the country
-    title: Immigration enforcement (HC 110, Session 2019–2021)
-    url: https://www.nao.org.uk/wp-content/uploads/2020/06/Immigration-enforcement.pdf
-    publisher: National Audit Office
-    date: '2020-06-17'
-  - stance: supports
-    quote: >-
-      There were 2,152 people being held in detention (at an immigration detention facility or in prisons under immigration powers) at the end of June 2026, 19% more than on 30 June 2025. This is the highest number in detention since end June 2018.
-    title: 'Immigration system statistics, year ending June 2026: How many people are detained under immigration powers in the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-detained-under-immigration-powers-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Just under half (46%) of people leaving detention in the YE June 2026 were returned from the UK, up slightly compared to the previous year (44%), and nearly double the proportion seen in the YE June 2023 (25%).
-    title: 'Immigration system statistics, year ending June 2026: How many people are detained under immigration powers in the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-detained-under-immigration-powers-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      Detained individuals who claim asylum, or raise other claims (for example, modern slavery or human trafficking) or appeals which prevent progress of their removal, may be granted bail into the community. While on bail, individuals are subject to conditions while their claims are concluded. If a claim is refused, the individual may depart the country voluntarily or re-enter detention if required to facilitate enforced removal.
-    title: 'Immigration system statistics, year ending June 2026: How many people are detained under immigration powers in the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-detained-under-immigration-powers-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      People entering detention fell from 32,447 in 2015 to 24,480 in 2019 partly due to changes in the use of detention and greater use of alternatives as a response to the 2016 Stephen Shaw review of detention.
-    title: 'Immigration system statistics, year ending June 2026: How many people are detained under immigration powers in the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-detained-under-immigration-powers-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
+  - national-audit-months-end-december-released
+  - home-office-there-were-people-being
+  - home-office-just-under-half-people
+  - home-office-detained-individuals-who-claim
+  - home-office-people-entering-detention-fell
 series:
   title: 'Leaving immigration detention'
   subtitle: 'By outcome, UK, 2010–2025'
@@ -48,16 +18,7 @@ series:
     note: >-
       Table Det_04a runs from 2010 to the year ending June 2026; the chart stops at the last complete calendar year. "Bailed" combines the Secretary of State and immigration judge bail columns; "Other" combines "granted leave to enter / remain" and "other". Counts are exits, so one person detained twice in a year is counted twice. In 2021 many exits were small-boat arrivals detained only for initial processing.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Det_04a: Number of occurrences of people leaving immigration detention, by reason for leaving, year ending December 2010 to year ending June 2026
-    title: 'Immigration detention summary tables, year ending June 2026 (Det_04a)'
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c45cb0504df9f2c89804/immigration-detention-summary-jun-2026-tables.ods
-    localFile: datasets/assets.publishing.service.gov.uk/immigration-detention-summary-jun-2026-tables.ods
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-det-04a-number-occurrences
   readings:
     - id: detention-leavers
       label: Exits from detention

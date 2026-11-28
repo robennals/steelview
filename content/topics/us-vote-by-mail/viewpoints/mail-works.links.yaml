@@ -11,13 +11,13 @@ cards:
   - heading: Bills in Congress and a presidential order would cut mail voting back
     citations:
       - phrase: Two bills would stop states mailing ballots except on request, and an order would have the Postal Service carry ballots only for voters on a state list
-        href: "#chart-federal-laws/federal-moves-to-narrow-mail"
+        href: "#quote-congressional-research-president-donald-trump-issued,federal-register-united-states-postal-service,supreme-court-application-stay-presented-justice"
       - phrase: Utah, after years of mailing every voter a ballot, is moving to mail ballots only on request
-        href: "#chart-adoption/utah-all-mail-and-opt-in"
+        href: "#quote-national-conference-eight-states-washington-d,u-s-overview-table-mail-voting,utah-state-voting-mail-requires-registered"
       - phrase: the Postal Service rule written under the order is blocked for November 2026
-        href: "#chart-live-measures/usps-rule-blocked"
+        href: "#quote-brennan-center-august-district-court-granted,supreme-court-application-stay-presented-justice"
       - phrase: the Supreme Court let the order itself go ahead
-        href: "#chart-federal-actions/eo-14399-stands"
+        href: "#quote-supreme-court-order-internal-directive-president,supreme-court-courts-disposition-application-does,supreme-court-todays-decision-does-not"
     verification:
       status: verified
       textHash: 34c7f3b92dec
@@ -29,13 +29,13 @@ cards:
       title: Mail ballots as a share of turnout
     citations:
       - phrase: Oregon, Washington, Utah and Colorado cast more than nine in ten ballots by mail
-        href: "#chart-state-mail-share/all-mail-states-lead"
+        href: "#quote-u-s-overview-table-mail-voting"
       - phrase: none of the elections thrown out for fraud in the Heritage Foundation's list was in one of them
-        href: "#chart-voided-by-state/no-voidings-in-all-mail-states"
+        href: "#quote-heritage-foundation-special-pennsylvania-state-senate"
       - phrase: found "little evidence of fraud in Oregon"
-        href: "#chart-carter-baker/carter-baker-oregon"
+        href: "#quote-commission-federal-there-no-evidence-extensive"
       - phrase: in 2024, all-mail states fell on both sides of the national rate of rejected mail ballots
-        href: "#chart-states-2024/all-mail-states-not-different"
+        href: "#quote-u-s-states-reported-transmitting-mail,u-s-overview-table-mail-voting-2,national-conference-eight-states-washington-d-3"
     verification:
       status: verified
       textHash: 042a0c3639fe
@@ -47,13 +47,13 @@ cards:
       title: How states check mail ballots
     citations:
       - phrase: Every state checks returned envelopes before the ballot counts, though the checks differ
-        href: "#chart-how-states-check-mail-ballots/checks-differ-by-state"
+        href: "#quote-national-conference-thirty-two-states-puerto"
       - phrase: known schemes that overturned elections were exposed, and most of those elections were rerun
-        href: "#chart-absentee-cases/each-case-caught-and-rerun"
+        href: "#quote-north-carolina-after-general-election-districtwide,supreme-court-votes-personally-cast-election,ct-mirror-ganim-defeated-gomes-votes"
       - phrase: in Paterson's 2020 council election, postal inspectors found bundled ballots and nearly a quarter of the ward's mail ballots were rejected
-        href: "#chart-absentee-cases/paterson-was-all-mail"
+        href: "#quote-ballotpedia-news-conducted-election-entirely-mail,new-jersey-superior-court-judge-sohail"
       - phrase: more than half the ballots set aside were corrected and counted
-        href: "#chart-cure-2024/more-than-half-cured"
+        href: "#quote-u-s-according-policy-survey-states"
     verification:
       status: verified
       textHash: ca5e882b8aa5
@@ -65,15 +65,15 @@ cards:
       title: Difficulty voting with a disability
     citations:
       - phrase: Voters with disabilities report far less difficulty by mail than at the polling place
-        href: "#chart-disability-difficulty/disabled-voters-find-mail-easier"
+        href: "#quote-u-s-more-than-people-disabilities"
       - phrase: older voters use mail most
-        href: "#chart-how-voters-say-they-voted/older-voters-use-mail-most"
+        href: "#quote-u-s-table-method-voting-selected-3,u-s-table-method-voting-selected-4"
       - phrase: sending every voter a ballot raised turnout by about two points
-        href: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
+        href: "#quote-proceedings-national-looking-across-columns-we"
       - phrase: Texans newly able to vote by mail without an excuse switched how they voted, not whether
-        href: "#chart-effect-estimates/eligibility-shifted-method"
+        href: "#quote-stanford-democracy-focusing-natural-experiments-texas,stanford-democracy-while-rates-absentee-voting"
       - phrase: it moved the Democratic share of turnout by only 0.1 points
-        href: "#chart-effect-estimates/no-partisan-tilt"
+        href: "#quote-proceedings-national-specification-we-estimate-democratic,proceedings-national-while-standard-errors-these,stanford-democracy-focusing-natural-experiments-texas"
     verification:
       status: verified
       textHash: 496bf31b1b32
@@ -85,15 +85,15 @@ cards:
       title: "Germany: postal voting"
     citations:
       - phrase: Germany cast almost half its 2021 vote by post
-        href: "#chart-germany-postal-voting/germany-postal-share-rose"
+        href: "#quote-die-bundeswahlleiterin-wahlberechtigte-mit-wahlschein-wahlen"
       - phrase: Switzerland votes about 90% by post
-        href: "#chart-switzerland-postal/switzerland-about-90-percent"
+        href: "#quote-swi-swissinfo-cantons-report-around-citizens,swi-swissinfo-its-estimated-over-voters,swi-swissinfo-anfang-september-verurteilte-das"
       - phrase: after it let anyone vote by post, a court found thousands of postal votes falsified
-        href: "#chart-uk-election-courts/uk-fraud-under-on-demand"
+        href: "#quote-high-court-21st-century-however-combination,high-court-judgment-i-set-out"
       - phrase: It added identity checks and banned campaigners from handling postal votes
-        href: "#chart-uk-election-courts/uk-kept-on-demand-added-checks"
+        href: "#quote-legislation-gov-paragraph-schedule-representation-people,legislation-gov-person-who-political-campaigner,legislation-gov-1a-any-grant-application,electoral-commission-data-provided-returning-officers"
       - phrase: in recent years its Electoral Commission has found no evidence of large-scale fraud
-        href: "#chart-uk-election-courts/uk-no-large-scale-fraud"
+        href: "#quote-electoral-commission-past-years-there-no"
     verification:
       status: verified
       textHash: 8410af15b5f8
@@ -101,13 +101,13 @@ cards:
   - heading: Voting at home rarely means voting under pressure
     citations:
       - phrase: nearly a quarter of mail voters have someone else in the room
-        href: "#chart-privacy-surveys/mail-voters-often-not-alone"
+        href: "#quote-plos-one-investigate-these-questions-we"
       - phrase: in Oregon surveys 1% or fewer felt pressured by someone else's presence
-        href: "#chart-privacy-surveys/pressure-rarely-reported"
+        href: "#quote-conversation-susan-there-not-lot-research,conversation-priscilla-some-concerned-system-provides"
       - phrase: in one Oregon pilot about 5% said others had marked their ballots
-        href: "#chart-privacy-surveys/pressure-may-be-underreported"
+        href: "#quote-uk-government-some-considered-postal-voting,los-angeles-pilot-study-rose-gathered"
       - phrase: "polling places are not fully private either: in the same national survey, more than one in five in-person voters had no privacy screen"
-        href: "#chart-privacy-surveys/in-person-not-fully-private"
+        href: "#quote-plos-one-investigate-these-questions-we,democracy-volunteers-our-team-saw-family"
     verification:
       status: verified
       textHash: c2d851d6f445
@@ -119,11 +119,11 @@ cards:
       title: Who voted by mail, by party
     citations:
       - phrase: Democrats now use mail far more than Republicans
-        href: "#chart-mail-use-by-party/democrats-use-mail-more"
+        href: "#quote-mit-election-thirty-seven-percent-democrats"
       - phrase: voters of the president's party are usually the more confident in the count
-        href: "#chart-pre-election-confidence-by-party/confidence-follows-power"
+        href: "#quote-gallup-fifty-seven-percent-americans,gallup-more-than-half-americans,caltech-mit-using-approximately-national-surveys"
       - phrase: people who vote by mail trust the mail count
-        href: "#chart-mail-count-by-voting-method/mail-voters-trust-mail"
+        href: "#quote-pew-research-we-surveyed-u-s"
     verification:
       status: verified
       textHash: 3dc6a94201f2

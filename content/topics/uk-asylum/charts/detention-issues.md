@@ -1,95 +1,16 @@
 ---
 formerly: removals-and-what-stops-them/detention-issues
 sources:
-  - stance: supports
-    quote: >-
-      Most people detained following immigration offences were recorded as having raised one or more of the issues in detention (73% in 2019), with the majority (94%) subsequently released.
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: supports
-    quote: >-
-      Asylum applications were the most common issue raised by people detained following immigration offences (during 47% of detentions) and were almost always followed by release (97%).
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: supports
-    quote: |-
-      At the same time there has been a decrease in the proportion of detentions during which the person:
-      - applied on human rights or other right-based grounds (from 10% to 5%)
-      - lodged an appeal (from 6% to 3%)
-      - lodged a judicial review (from 20% to 9%)
-      - caused a return attempt to fail due to physical disruption (from 13% to 5%).
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: supports
-    quote: |-
-      Between 2017 and 2019, there has also been a rise in the proportion of people in this group who, while in immigration detention, were:
-      - referred as a potential victim of modern slavery (from 3% to 16%)
-      - the subject of a MLR (from less than 1% to 19%, a rise from fewer than 50 instances in 2017 to over 2,000 in 2019)
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: supports
-    quote: |-
-      Table 2a: Number (and proportion) of detentions in which each issue was raised, by year, for people detained within the UK following immigration offences
-
-      Issue raised | 2017 | 2018 | 2019
-      Asylum claim | 5,084 (32%) | 4,850 (37%) | 5,302 (47%)
-      Rights-based application | 1,520 (10%) | 1,034 (8%) | 519 (5%)
-      Further submissions | 2,072 (13%) | 1,809 (14%) | 1,435 (13%)
-      Appeal | 914 (6%) | 678 (5%) | 293 (3%)
-      Judicial review | 3,170 (20%) | 2,009 (15%) | 1,009 (9%)
-      NRM referral | 501 (3%) | 718 (5%) | 1,767 (16%)
-      Rule 35 report | 1,936 (12%) | 1,923 (15%) | 1,559 (14%)
-      Medico-legal report | 48 (0%) | 1,154 (9%) | 2,208 (19%)
-      Disrupted return | 2,000 (13%) | 1,609 (12%) | 558 (5%)
-      Any of the above | 9,849 (63%) | 8,771 (67%) | 8,351 (73%)
-      None of the above | 5,825 (37%) | 4,408 (33%) | 3,016 (27%)
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: complicates
-    quote: >-
-      Reasons for release can be complicated and may involve multiple factors. As a result, we cannot say that someone raised an issue and was released as a consequence, only that they raised the issue and were subsequently released.
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: complicates
-    quote: >-
-      For FNOs who left detention in 2019, the most common issue raised was an appeal (536 instances, 9% of detentions). Rule 35 reports featured in 8% of detentions (458 instances), judicial reviews in 7% of detentions (397 instances), and asylum claims were made in 6% of detentions (335 instances).
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: '2021-07-19'
-  - stance: supports
-    quote: >-
-      Article 8 rights are also used to stop the removal of those who are living here illegally. In January to September 2022, 86% of people who raised rights-based applications, while in detention awaiting removal, were released. The Home Office published a research report in March 2021 looking at the issues raised by people facing return in immigration detention. Further analysis using data up to 2022 has been produced, and the figure above is taken from this. The full updated analysis will be published on GOV.UK as soon as possible.
-    title: Additional statistics referred to in the asylum policy statement
-    url: https://www.gov.uk/government/publications/asylum-and-returns-policy-statement/additional-statistics-referred-to-in-the-asylum-policy-statement
-    publisher: Home Office
-    date: '2025-11-21'
-  - stance: supports
-    quote: >-
-      More than 2 in 5 people detained for removal between January 2022 and September 2022, were referred as potential victims of modern slavery.
-    title: Additional statistics referred to in the asylum policy statement
-    url: https://www.gov.uk/government/publications/asylum-and-returns-policy-statement/additional-statistics-referred-to-in-the-asylum-policy-statement
-    publisher: Home Office
-    date: '2025-11-21'
-  - stance: complicates
-    quote: >-
-      Article 3 prohibits torture and inhuman or degrading treatment. If someone would experience treatment reaching this threshold, as interpreted by the court, they cannot be removed under any circumstances. … In the UK, people who argue that their removal would expose them to such treatment usually claim asylum.
-    title: Immigration and the ECHR (CBP-10376)
-    url: https://researchbriefings.files.parliament.uk/documents/CBP-10376/CBP-10376.pdf
-    publisher: House of Commons Library
-    date: '2025-10-27'
+  - home-office-most-people-detained-following
+  - home-office-asylum-applications-were-most
+  - home-office-same-time-there-has
+  - home-office-between-there-has-also
+  - home-office-table-2a-number-proportion
+  - home-office-reasons-release-can-complicated
+  - home-office-fnos-who-left-detention
+  - home-office-article-rights-also-used
+  - home-office-more-than-people-detained
+  - house-commons-article-prohibits-torture-inhuman
 comparison:
   title: 'Issues raised in immigration detention'
   subtitle: 'Share of 2019 UK detentions after immigration offences'

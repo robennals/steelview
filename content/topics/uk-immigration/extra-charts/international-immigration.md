@@ -1,62 +1,13 @@
 ---
 formerly: immigration-against-the-long-run/international-immigration
 sources:
-  - stance: complicates
-    quote: >-
-      Poland and Slovakia did not include refugees from Ukraine who benefit from temporary protection
-    title: 'Immigration in Europe, 2024: migr_imm8 and demo_pjan'
-    url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260227-1
-    publisher: Eurostat
-    date: '2026-02-27'
-  - stance: complicates
-    quote: Immigration by age group, sex and citizenship
-    title: Immigration by citizenship, 2024 (migr_imm1ctz)
-    url: >-
-      https://ec.europa.eu/eurostat/databrowser/view/migr_imm1ctz/default/table?lang=en
-    publisher: Eurostat
-    date: '2026-09-11'
-  - stance: supports
-    quote: |-
-      Provisional net migration was 350,000 for non-EU+ nationals in YE December 2025, down from 511,000 a year earlier.
-
-      The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
-
-      Net migration for EU+ nationals in YE December 2025 was negative 42,000, it has been negative since YE June 2022.
-
-      … The immigration of EU+ and British nationals in the YE December 2025 was 76,000 and 110,000, falling slightly from 91,000 and 140,000, respectively, in the previous year.
-
-      … In YE December 2025, 246,000 British nationals left the UK, a slight decline of 4% from the updated YE December 2024 estimates of 257,000.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: complicates
-    quote: Due to changes in methodology, comparisons between pre-June 2021 and post-June 2021 estimates should be treated with caution.
-    title: Immigration, emigration and net migration into the UK, 1964 - 2025 (data download)
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/whatisinternationalmigrationandhowdoweestimateit/2025-11-18
-    fileUrl: https://www.ons.gov.uk/visualisations/dvc3417/line-chart/datadownload.xlsx
-    localFile: datasets/ons.gov.uk/dvc3417-line-chart-datadownload.xlsx
-    publisher: Office for National Statistics
-    date: 2026-05-21
-  - stance: complicates
-    quote: Mid-year population estimates relate to the usually resident population. They account for long-term international migrants (people who change their country of usual residence for a period of 12 months or more) but do not account for short-term migrants (people who come to or leave the country for a period of less than 12 months).
-    title: United Kingdom population mid-year estimate (series UKPOP)
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop
-    publisher: Office for National Statistics
-    date: 2026-10-01
-  - stance: supports
-    quote: A common measure is the old-age-dependency ratio (OADR), which is the number of people of pensionable age for every 1,000 people of working age. It is projected that OADR will increase from 280 in mid-2024 to 310 in mid-2034, and reach 329 by mid-2049.
-    title: "National population projections: 2024-based"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/nationalpopulationprojections/2024based
-    publisher: Office for National Statistics
-    date: 2026-04-28
-  - stance: supports
-    quote: Most people immigrating into the UK in YE December 2025 were non-EU+ nationals, provisionally estimated at 627,000, a decline from 780,000 in YE December 2024.
-    title: "Long-term international migration, provisional: year ending December 2025"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: 2026-05-21
+  - eurostat-poland-slovakia-did-not
+  - eurostat-immigration-age-group-sex
+  - office-national-provisional-net-migration-non
+  - office-national-due-changes-methodology-comparisons
+  - office-national-mid-year-population-estimates
+  - office-national-common-measure-old-age
+  - office-national-most-people-immigrating-into
 comparison:
   title: 'Arrivals per head by nationality'
   subtitle: 'UK and EU and EFTA countries, 2024'

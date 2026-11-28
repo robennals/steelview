@@ -1,38 +1,10 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/albania
 sources:
-  - stance: supports
-    quote: >-
-      It is difficult to attribute the fall in Albanian small boat arrivals predominantly to the UK-Albania returns deal. Although the deal could be a major driver of continuing low numbers of Albanian small boat arrivals, available data suggest that such arrivals had already fallen sharply prior to the December 2022 announcement of the agreement. While around 9,000 Albanians arrived by small boat in Q3 2022 (1 July to 30 September), this had fallen to around 1,000 in October, 166 in November, and 28 in December 2022.
-    title: 'Albanian asylum seekers in the UK and EU: a look at recent data'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/albanian-asylum-seekers-in-the-uk-and-eu-a-look-at-recent-data/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2025-10-22'
-  - stance: complicates
-    quote: >-
-      On 13 December 2022, the UK and Albanian governments signed a Joint Communique to fast-track the removal of Albanian nationals arriving without authorisation. The ability to remove Albanian citizens was not new, however: Albania had long been one of the countries that accepted substantial numbers of removals and deportations from the UK.
-    title: 'Albanian asylum seekers in the UK and EU: a look at recent data'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/albanian-asylum-seekers-in-the-uk-and-eu-a-look-at-recent-data/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2025-10-22'
-  - stance: complicates
-    quote: >-
-      Indeed, most returns of small boat arrivals have been to Albania – 76% of the total (Figure 4). The government prioritised the processing of Albanian asylum applications after arrivals spiked in 2022, and overall returns to the country increased sharply following the signing of a returns agreement the same year.
-    title: 'Albanian asylum seekers in the UK and EU: a look at recent data'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/albanian-asylum-seekers-in-the-uk-and-eu-a-look-at-recent-data/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2025-10-22'
-  - stance: complicates
-    quote: >-
-      In 2021 and 2022, almost half of the UK’s initial decisions on Albanian asylum applications were positive. However, this fell to just 3% in 2024 (Figure 5).
-    title: 'Albanian asylum seekers in the UK and EU: a look at recent data'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/albanian-asylum-seekers-in-the-uk-and-eu-a-look-at-recent-data/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2025-10-22'
+  - migration-observatory-difficult-attribute-fall-albanian
+  - migration-observatory-december-uk-albanian-governments
+  - migration-observatory-indeed-most-returns-small
+  - migration-observatory-almost-half-uks-initial
 series:
   title: 'Albanian small-boat arrivals'
   subtitle: 'Albanians and everyone else, UK, by quarter, 2018–2026'
@@ -58,16 +30,7 @@ series:
       label: Enhanced record matching from 2025
       note: >-
         Home Office: "Data for January 2025 onwards for small boat arrivals, October 2025 onwards for recorded detections in the UK and at UK ports, and 2023 onwards for IER_D02 to IER_D05 have been produced using enhanced data processing and matching methods at the individual record level."
-  source:
-    stance: supports
-    quote: >-
-      IER_D01: Number of detected arrivals via illegal routes to the UK, 2018 Q1 to 2026 Q2 - dataset
-    title: Illegal entry routes to the UK detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c41d3d82f78d5c514551/illegal-entry-routes-to-the-uk-dataset-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/illegal-entry-routes-to-the-uk-dataset-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-ier-d01-number-detected
   readings:
     - id: albania-people
       label: People

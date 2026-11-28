@@ -1,40 +1,10 @@
 ---
 formerly: integration-outcomes/employment-by-religion
 sources:
-  - stance: supports
-    quote: |-
-      In 2021, people who identified as "Muslim" had the lowest percentage of people aged 16 to 64 years in employment (51.4% compared with 70.9% of the overall population); this resulted from the high percentages of people who were students or looking after home or family in this group.
-
-      [...] For example, people who said they were "Muslim" had the youngest age profile (median age 27 years) and the highest percentage of overcrowding.
-
-      [...] It is possible that some people on furlough may have identified as economically inactive, instead of temporarily away from work.
-    title: 'Religion by housing, health, employment, and education, England and Wales: Census 2021'
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/religionbyhousinghealthemploymentandeducationenglandandwales/census2021
-    publisher: Office for National Statistics
-    date: '2023-03-24'
-  - stance: supports
-    quote: >-
-      Females were more likely than males to be looking after home or family among the overall population (9.7% and 1.9%, respectively). This difference was consistent across religious groups but was largest among people who identified as "Muslim" (28.7% females and 3.9% males).
-    title: 'Religion by housing, health, employment, and education, England and Wales: Census 2021'
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/religionbyhousinghealthemploymentandeducationenglandandwales/census2021
-    publisher: Office for National Statistics
-    date: '2023-03-24'
-  - stance: complicates
-    quote: >-
-      Among people who identified as "Muslim", 25.3% had no qualifications, 7.1 percentage points higher than the overall population (18.2%). A similar percentage of this group had a "Level 4 or above" qualification (32.3%) to the overall population (33.8%).
-    title: 'Religion by housing, health, employment, and education, England and Wales: Census 2021'
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/religionbyhousinghealthemploymentandeducationenglandandwales/census2021
-    publisher: Office for National Statistics
-    date: '2023-03-24'
-  - stance: supports
-    quote: >-
-      Religion by economic activity, England and Wales, 2021. 1. Percentages have been calculated out of the overall population of each religious group for those aged 16 to 64 years using rounded data, as such totals may not add to 100%.
-    title: 'Figure 8 data: Religion by economic activity, England and Wales, 2021'
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/religionbyhousinghealthemploymentandeducationenglandandwales/census2021
-    fileUrl: https://www.ons.gov.uk/visualisations/dvc2238/fig8/datadownload.xlsx
-    localFile: datasets/ons.gov.uk/dvc2238-fig8-datadownload.xlsx
-    publisher: Office for National Statistics
-    date: '2023-03-24'
+  - office-national-people-who-identified-muslim
+  - office-national-females-were-more-likely
+  - office-national-among-people-who-identified
+  - office-national-religion-economic-activity-england
 comparison:
   title: 'Employment rate by religion'
   subtitle: 'Ages 16 to 64, England and Wales, Census 2021'

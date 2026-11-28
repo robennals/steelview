@@ -1,30 +1,9 @@
 ---
 formerly: asylum-claims-and-decisions/grant-rate-decomposition
 sources:
-  - stance: complicates
-    quote: >-
-      The overall grant rate can vary for a number of reasons, including the mix of nationalities claiming asylum, the objective country situation at the date of decision, and the protection needs of those who claim asylum in the UK. It can also be affected by operational resourcing and policy decisions, such as changes to the types of cases prioritised for decisions.
-    title: How many people are granted asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-granted-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      The decline in overall grant rates may be linked to changes introduced by the Nationality and Borders Act 2022 (NABA), which raised the standard of proof in asylum claims. Applicants are now required to demonstrate, “on the balance of probabilities”, that they would face persecution if returned to their country of origin – a higher threshold than the previous “reasonable degree of likelihood” standard see ‘Understanding the Policy’ above). Among the top 10 nationalities of asylum seekers in 2025, all experienced rising grant rates between 2018 and 2022, followed by a decline from 2023, except for Sudanese nationals (Figure 5).
-    title: Asylum and refugee resettlement in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migration-to-the-uk-asylum/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-14'
-  - stance: supports
-    quote: "Asy_D02: Asylum initial decisions, 2001 Q1 to 2026 Q2 - dataset"
-    title: Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: 2026-08-27
+  - home-office-overall-grant-rate-can
+  - migration-observatory-decline-overall-grant-rates
+  - home-office-asy-d02-asylum-initial
 comparison:
   title: 'Nationality mix and the UK grant rate'
   subtitle: 'Initial decisions, main applicants, 2022 and 2025, with two what-ifs'

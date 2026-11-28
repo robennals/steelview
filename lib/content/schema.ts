@@ -62,6 +62,8 @@ const RAW_FILE_URL =
   /\.(xlsx?|ods|csv|tsv|zip|docx?|xml|json)([?#]|$)|\/api\/|\/\/api\.|^https?:\/\/(sdmx\.oecd\.org|stat\.link)\/|\/generator\?|\/file\?uri=/i;
 
 export const sourceSchema = z.object({
+  /** The quote file it was read from, `quotes/<id>.yaml`, once the loader has resolved a chart's reference to it. */
+  id: z.string().optional(),
   stance: z.enum(SOURCE_STANCES),
   quote: z.string().min(1),
   /** The unit of a quoted table's bare numbers, which `check:figures` reads them in. */
@@ -77,6 +79,31 @@ export const sourceSchema = z.object({
   publisher: z.string().min(1),
   date: partialDate,
 });
+
+/**
+ * One quote, `quotes/<id>.yaml` or `extra-quotes/<id>.yaml`: a source's own
+ * words and where to find them. A viewpoint's citation names the quotes that
+ * back what it says, a chart names the quotes it draws on, and every quote in
+ * `quotes/` is in the topic's one list of quotes. A quote said by someone the
+ * reader should see named — a minister, a court — gives its `speaker`; any
+ * other is credited to its publisher.
+ */
+export const quoteFileSchema = sourceSchema.omit({ id: true }).extend({
+  /** Who said it, when not the publisher. */
+  speaker: z.string().min(1).optional(),
+  role: z.string().min(1).optional(),
+  /** Where it was said: a debate, a statement, a ruling. */
+  context: z.string().min(1).optional(),
+  /** The question it answers, which the list of quotes can be narrowed to. */
+  question: z.string().min(1).optional(),
+  /** The side or kind of view it speaks for, shown on it and filterable. */
+  position: z.string().min(1).optional(),
+  /** The language of `quote` when it is not English, as a BCP 47 tag. */
+  lang: z.string().regex(/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/, 'a BCP 47 language tag such as "de" or "pt-BR"').optional(),
+  /** The words in English when `quote` is not: shown beside it, marked as a translation. */
+  translation: z.string().min(1).optional(),
+}).strict();
+
 
 /** A one-based index into the fact's numbered citations (see lib/content/sources.ts). */
 const citation = z.number().int().positive();

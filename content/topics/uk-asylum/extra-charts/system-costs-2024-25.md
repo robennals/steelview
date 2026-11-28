@@ -1,27 +1,8 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/system-costs-2024-25
 sources:
-  - stance: supports
-    quote: >-
-      Based on actual costs, we estimate that the total Home Office and MoJ spending on asylum is around £4.9 billion for 2024-25. This includes key areas of spend as shown in Figure 5 on page 22. This figure does not fully capture all costs associated with the asylum system, particularly those incurred by local authorities which are difficult to calculate.
-    title: An analysis of the asylum system (HC 1517)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/12/an-analysis-of-the-asylum-system.pdf
-    publisher: National Audit Office
-    date: '2025-12-10'
-  - stance: supports
-    quote: |-
-      - Accommodation and support £3,406 million
-      - Unaccompanied children, £636 million
-      - Intake and asylum casework, £442 million
-      - Appeals, £102 million
-      - Detention and removals £46 million
-    title: >-
-      An analysis of the asylum system (HC 1517), Figure 5: Cost of key areas of spend in the asylum system, 2024-25
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/12/an-analysis-of-the-asylum-system.pdf
-    publisher: National Audit Office
-    date: '2025-12-10'
+  - national-audit-based-actual-costs-we
+  - national-audit-accommodation-support-million-unaccompanied
 comparison:
   title: 'The cost of the asylum system'
   subtitle: 'Main areas, Home Office and Ministry of Justice, 2024-25'

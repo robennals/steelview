@@ -1,93 +1,14 @@
 ---
 formerly: offending-by-nationality/conviction-rates-asylum-nationalities
 sources:
-  - stance: complicates
-    quote: |-
-      Afghans are seven times more likely to be convicted of sex crimes than Britons, analysis suggests.
-
-      The research showed that people who described themselves as Afghans accounted for 409 sex offences – or 0.39 per cent of the total – during a 15-year period. The analysis by The Economist focused on the three years from 2020 to 2022, the most recent for which data were available. After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed.
-
-      It was based on Ministry of Justice (MoJ) data for cautions and convictions in England and Wales, split by offenders' nationality, which were obtained under freedom of information laws by Oxford University's Migration Observatory.
-    title: Afghan migrants seven times more likely to commit sex crimes than Britons
-    url: https://www.yahoo.com/news/us/articles/afghan-migrants-seven-times-more-161033595.html
-    publisher: The Telegraph (via Yahoo News)
-    date: '2026-10-27'
-  - stance: complicates
-    quote: |-
-      This produced the sex-crime rate seven times that of British nationals. However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."
-
-      Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons, and sub-Saharan Africans were two times more likely, according to the analysis. Those from the EU and East Asia were less likely to commit crimes than Britons.
-    title: Afghan migrants seven times more likely to commit sex crimes than Britons
-    url: https://www.yahoo.com/news/us/articles/afghan-migrants-seven-times-more-161033595.html
-    publisher: The Telegraph (via Yahoo News)
-    date: '2026-10-27'
-  - stance: complicates
-    quote: |-
-      How disproportionate?
-
-      England and Wales, conviction rates* for sexual offences by offender's nationality, 2020-22
-
-      Multiple relative to British population, log scale
-
-      *Age- and sex-standardised
-
-      Sources: Ministry of Justice; ONS; The Economist
-    title: 'Do immigrants from some countries commit more sex crimes? (chart: "How disproportionate?")'
-    url: https://www.economist.com/britain/2026/10/25/do-immigrants-from-some-countries-commit-more-sex-crimes
-    publisher: The Economist
-    date: '2026-10-25'
-    localFile: datasets/economist.com/2026-10-25-how-disproportionate-chart-screenshot.png
-  - stance: complicates
-    quote: |-
-      It is difficult to compare conviction rates accurately by nationality, because there are currently no reliable estimates of how many people of each nationality live in the UK. To address this problem, Figure 4 below uses data for 2021, when the Census provides more reliable estimates. Even Census data does not eliminate the problem, because some nationalities may have larger unauthorised populations that are less likely to be included in the Census (and there is some evidence of this in the case of Albania, described below). However, the data illustrate the basic trend of large variation among nationalities. Note that these figures are for non-citizens only, and do not include naturalised citizens or UK-born ethnic minorities. For example, the Census indicated that the majority of people born in Afghanistan as of March 2021 had become UK citizens.
-
-      … While any reasonable estimate would still leave Albania overrepresented in convictions data, it is possible that the true rate is substantially lower.
-
-      … There is no published data on convicted offenders’ immigration status, such as whether they are an asylum seeker, refugee, family migrant, work migrant or international student. It is likely that conviction rates vary by immigration status, for the same reasons that they vary by nationality – that is, differences in socioeconomic deprivation, education, childhood experiences, mental health, or social networks.
-    title: 'Migrants and crime in the UK, Figure 4: Approximate conviction rate per 10,000 in 2021, by nationality'
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-and-crime-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-08-18'
-    fileUrl: https://migrationobservatory.ox.ac.uk/wp-content/uploads/2026/08/Crime-F4-Offence-rates-by-nationality.html
-    localFile: datasets/migrationobservatory.ox.ac.uk/Crime-F4-Offence-rates-by-nationality.html
-  - stance: complicates
-    quote: |-
-      There is no published data on convicted offenders’ immigration status, such as whether they are an asylum seeker, refugee, family migrant, work migrant or international student. It is likely that conviction rates vary by immigration status, for the same reasons that they vary by nationality – that is, differences in socioeconomic deprivation, education, childhood experiences, mental health, or social networks. Some studies from other countries have also identified impacts of immigration status, for example finding that unauthorised migrants with no right to work were more likely to be convicted of crimes.
-
-      Several of the nationalities that have high shares of asylum seekers – such as Iranians, Iraqis, and Somalis – were among the top 15 nationalities in the prison population in December 2025 but had relatively small populations living in the UK at the time of the 2021 Census (Figure 3, above). However, the data do not show whether the people of these nationalities who were convicted of crimes had previously claimed asylum, had a different immigration status, or no status at all.
-    title: Migrants and crime in the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-and-crime-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-08-18'
-  - stance: complicates
-    quote: |-
-      The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups. The Ministry of Justice (the MoJ) refused to provide the requested information citing section 40(2) (personal information) of the FOIA. However, during the course of the Commissioner’s investigation, the MoJ also relied on section 12 (cost of compliance exceeds the appropriate limit) of the FOIA.
-
-      The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
-    title: 'Decision notice IC-416928-D9J8: Ministry of Justice'
-    url: https://ico.org.uk/action-weve-taken/decision-notices/2026/06/ic-416928-d9j8/
-    publisher: Information Commissioner's Office
-    date: '2026-06-22'
-    localFile: datasets/ico.org.uk/ic-416928-d9j8.pdf
-  - stance: complicates
-    quote: |-
-      The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals, setting up a confrontation over transparency, privacy and the public’s right to access official data. The department, led by Justice Secretary David Lammy, is appealing a ruling by the Information Commissioner’s Office (ICO) that ordered it to reconsider a Freedom of Information request seeking conviction data by offenders’ nationality between 2018 and 2024.
-
-      … The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber), which hears challenges against rulings made by independent regulators.
-
-      … In correspondence with the shadow justice secretary, Lammy said the department already publishes a “range of statistical breakdowns” relating to foreign offenders and that its statistical releases remain under “continuous review.
-    title: Lammy accused of cover-up as Ministry fights to keep migrant crime data secret
-    url: https://londonlovesbusiness.com/david-lammy-ministry-of-justice-migrant-crime-data-ico-appeal/
-    publisher: London Loves Business
-    date: '2026-07-20'
-  - stance: complicates
-    quote: >-
-      Note that naturalised citizens (i.e., people who migrated to the UK and later acquired British citizenship) are recorded as British in these statistics. Government crime statistics do not include any information on country of birth.
-    title: Migrants and crime in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-and-crime-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-08-18'
+  - telegraph-via-afghans-seven-times-more
+  - telegraph-via-produced-sex-crime-rate
+  - economist-how-disproportionate-england-wales
+  - migration-observatory-difficult-compare-conviction-rates
+  - migration-observatory-there-no-published-data
+  - information-commissioners-complainant-requested-various-info
+  - london-loves-ministry-justice-has-launched
+  - migration-observatory-note-naturalised-citizens-i
 figure:
   kind: estimateRange
   title: 'Conviction rates for nationalities that claim asylum'

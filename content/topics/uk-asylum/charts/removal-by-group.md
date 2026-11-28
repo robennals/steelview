@@ -1,19 +1,8 @@
 ---
 formerly: public-opinion-on-asylum-and-the-echr/removal-by-group
 sources:
-  - stance: complicates
-    quote: >-
-      If we recalculate those figures to show them as a proportion of the whole population, rather than just as a proportion of those who support deportations, we can see that the number of Britons who answered that they want deportations AND that this includes small boat asylum seekers stands at the equivalent of 38% of the general public.* Similarly high are the equivalent national figures for those coming to claim benefits (38%) and those coming without work visas to work in unskilled jobs (36%). By contrast, that equivalent national figure falls to 16% for asylum seekers following the correct legal process
-    title: Is there public support for large-scale removals of migrants?
-    url: 'https://yougov.com/en-gb/articles/52704-is-there-public-support-for-large-scale-removals-of-migrants'
-    publisher: YouGov
-    date: '2025-08-05'
-  - stance: supports
-    quote: However, a new YouGov poll testing attitudes to several immigration scenarios has found that almost half of Britons (45%) say they would support “admitting no more new migrants, and requiring large numbers of migrants who came to the UK in recent years to leave” – a figure which rises to 86% of Reform UK voters, but also encompasses sizeable minorities of Labour and Lib Dem voters (27% apiece).
-    title: Is there public support for large-scale removals of migrants?
-    url: https://yougov.com/en-gb/articles/52704-is-there-public-support-for-large-scale-removals-of-migrants
-    publisher: YouGov
-    date: 2025-08-05
+  - yougov-if-we-recalculate-those
+  - yougov-however-new-yougov-poll
 figure:
   kind: barChart
   title: 'Who people would require to leave'

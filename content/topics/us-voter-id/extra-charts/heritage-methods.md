@@ -1,30 +1,9 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/heritage-methods
 sources:
-  - stance: contests
-    quote: |-
-      The only kind of voter fraud that SEA 483 addresses is in-person voter impersonation at polling places. The record contains no evidence of any such fraud actually occurring in Indiana at any time in its history. Moreover, petitioners argue that provisions of the Indiana Criminal Code punishing such conduct as a felony provide adequate protection against the risk that such conduct will occur in the future. It remains true, however, that flagrant examples of such fraud in other parts of the country have been documented throughout this Nation’s history by respected historians and journalists, that occasional examples have surfaced in recent years, and that Indiana’s own experience with fraudulent voting in the 2003 Democratic primary for East Chicago Mayor — though perpetrated using absentee ballots and not in-person fraud — demonstrate that not only is the risk of voter fraud real but that it could affect the outcome of a close election.
-    title: Crawford v. Marion County Election Board, 553 U.S. 181 (2008), lead opinion
-    url: https://static.case.law/us/553/html/0181-01.html
-    publisher: Supreme Court of the United States (via Caselaw Access Project)
-    date: '2008-04-28'
-  - stance: complicates
-    quote: |-
-      id | full_name | year | outcome | source | case_type | fraud_type | fraud_type_code | state
-      200330 | Barry Morphew | 2022 | Barry Morphew was charged with one count of forgery and one count of a mail-in ballot offense after submitting a completed absentee ballot on behalf of his missing wife during the 2020 general election in Chaffee County. Morphew told the FBI he submitted the fraudulent ballot because he "wanted Trump to win." He pleaded guilty to one felony charge of forgery and was sentenced to one year of probation. He was also fined and assessed court costs of $600. | https://herit.ag/3dwxSnD,https://herit.ag/3A0olNf | Criminal Conviction | Fraudulent use of absentee ballots ,Impersonation at the polls | FUAB, IFAP | CO
-    title: Election Fraud Map cases (data file vfdb.csv, archived 27 July 2026)
-    url: https://electionfraud.heritage.org/
-    fileUrl: https://web.archive.org/web/20260727163153/https://electionfraud.heritage.org/static/data/vfdb.csv
-    localFile: datasets/electionfraud.heritage.org/vfdb.csv
-    publisher: The Heritage Foundation
-    date: '2026-07-27'
-  - stance: complicates
-    quote: >-
-      The Election Fraud Map displays a sampling of proven instances of election fraud. Every case ended in a finding that the individual engaged in wrongdoing in an election hoping to affect its outcome—or that the results were sufficiently in question to be overturned. While not comprehensive, this map demonstrates vulnerabilities in the election process and the ways in which fraud is committed.
-    title: 'Election Fraud Map: A Sampling of Proven Instances of Election Fraud'
-    url: https://web.archive.org/web/20260104115156/https://electionfraud.heritage.org/
-    publisher: The Heritage Foundation
-    date: '2025-12-12'
+  - supreme-court-only-kind-voter-fraud
+  - heritage-foundation-id-full-name-year
+  - heritage-foundation-election-fraud-map-displays
 comparison:
   title: Heritage Foundation fraud list by type
   subtitle: 'Election Fraud Map entries, outcomes 1982–2025'

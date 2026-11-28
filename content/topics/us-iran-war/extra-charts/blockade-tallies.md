@@ -1,0 +1,47 @@
+---
+formerly: oil-shipping-and-prices/blockade-tallies
+sources:
+  # 9
+  - us-central-marines-rappelled-onto-iranian
+  - us-central-oct-u-s-central
+  - us-central-centcom-forces-resumed-americas
+  - us-central-commander-u-s-central
+  - white-house-military-action-commenced-september
+figure:
+  kind: "dataTable"
+  title: The US blockade of Iranian ports
+  subtitle: In US Central Command's own figures, May–October 2026
+  description: "Single-party claims from US Central Command, as worded in each release."
+  caption: "One row per release"
+  note: "A release of 25 October 2026 adds that more than 3,000 vessels transited with US support over the \"last six months\", and that \"over 95%\" of ships passed safely."
+  sources: [4]
+  columns:
+    - {key: "release", label: "Release", rowHeader: true, sortable: false}
+    - {key: "period", label: "Period", sortable: false}
+    - {key: "redirected", label: "Redirected or turned around", sortable: false}
+    - {key: "disabled", label: "Disabled", sortable: false}
+    - {key: "destroyed", label: "Destroyed", sortable: false}
+  rows:
+    - {release: {value: "20 May 2026 (caption)", sources: [1]}, period: 'First blockade, from 13 April; forces "continue to fully enforce the blockade"', redirected: "91 ships"}
+    - {release: {value: "5 Oct 2026", sources: [2]}, period: "Since 14 July", redirected: "130 vessels", disabled: "3 ships", destroyed: "13 commercial vessels, \"over the past 12 weeks\""}
+    - {release: {value: "10 Oct 2026", sources: [3]}, period: "Since 14 July", redirected: "135 ships", disabled: "4 vessels", destroyed: "10 tankers linked to the IRGC"}
+observationMarks:
+  us-also-destroying-vessels: {rows: ["5 Oct 2026", "10 Oct 2026"]}
+  blockade-enforced: {rows: ["10 Oct 2026"]}
+  first-blockade-into-may: {rows: ["20 May 2026 (caption)"]}
+---
+## Observations {#blockade-tallies--observations-blockade-tallies}
+
+### CENTCOM reports enforcing the blockade by force {#blockade-tallies--blockade-enforced}
+
+CENTCOM reports turning around 135 ships and disabling four by 10 October, and says enforcement will continue against "any vessels trying to run the blockade". [3](#source-blockade-tallies-3) [2](#source-blockade-tallies-2) These figures have no independent check.
+
+### The first blockade was still turning ships back on 20 May {#blockade-tallies--first-blockade-into-may}
+
+A CENTCOM caption of 20 May counted 91 ships redirected since the first blockade began on 13 April, weeks after the 1 May letter said hostilities had ended. [1](#source-blockade-tallies-1)
+
+### US forces are also destroying ships {#blockade-tallies--us-also-destroying-vessels}
+
+CENTCOM's early-October releases say US forces destroyed 13 commercial vessels in one, and 10 IRGC-linked tankers in the other. [2](#source-blockade-tallies-2) [3](#source-blockade-tallies-3)
+
+The two releases use different categories, and CENTCOM does not explain the difference. The 1 September War Powers letter reported strikes on Iranian state oil tankers. [5](#source-blockade-tallies-5)

@@ -5,7 +5,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { figureExamplesFact, figureExamplesTopic } from '@/lib/content/__fixtures__/figure-examples';
 import { areaMapProps, figureContext, figureDomId } from '@/lib/content/figure-props';
 import { loadTopic } from '@/lib/content/load';
-import { factSlides } from '@/lib/content/preview';
+import { PREVIEW_FIGURE_KINDS, factSlides } from '@/lib/content/preview';
 import { isComponentFigure, type Fact } from '@/lib/content/types';
 import { featuredSlides, renderFeaturedCharts, viewpointWalkthrough } from '@/lib/content/walkthrough';
 import { ChartThumb } from './chart-thumb';
@@ -169,7 +169,7 @@ test('a kind with no silhouette of its own draws plain rows, and an unknown char
 
 test('a walkthrough slide draws a library figure only when given its page', async () => {
   const topic = await loadTopic('uk-asylum');
-  const fact = topic.facts.find(f => f.id === 'article-31')!;
+  const fact = [...topic.facts, ...topic.extraCharts!].find(f => f.id === 'article-31')!;
   const slide = { fact, chart: 'article-31', label: 'Article 31', href: '/x' };
   const page = { slug: 'uk-asylum', asOf: topic.lastUpdated };
   assert.match(renderToStaticMarkup(createElement(SlideChart, { slide, page })), /sv-slide__figure[\s\S]*sv-cards__list/);
@@ -211,10 +211,11 @@ for (const figure of libraryFigures) {
     assert.match(renderToStaticMarkup(createElement(SlideChart, { slide, fit: 'card', page: observedPage })), /<figure/);
   });
 
-  test(`a viewpoint step citing an observation on a ${kind} (${id}) shows it`, () => {
-    const steps = (citation: string) => viewpointWalkthrough(observedTopic, { ...observedTopic.viewpoints[0], body: `### A step\n\n[It](#chart-${observed.id}/${citation})` }).steps;
-    assert.equal(steps(`seen-${id}`)[0].chart?.chart, id);
-    assert.equal(steps(`chart-${id}`)[0].chart?.chart, id);
+  test(`a card whose links name an observation on a ${kind} (${id}) is made with it, if it is a graph or quotes`, () => {
+    const card = (cite: string) => viewpointWalkthrough(observedTopic, { ...observedTopic.viewpoints[0], body: '### A step\n\nIt.', visuals: new Map([['A step', { cite, kind, title: id }]]) }).steps[0].cardVisual;
+    const shown = PREVIEW_FIGURE_KINDS.includes(kind) || kind === 'quotes';
+    assert.equal(card(`#chart-${observed.id}/seen-${id}`)?.chart.chart, shown ? id : undefined);
+    assert.equal(card(`#chart-${observed.id}/chart-${id}`)?.chart.chart, shown ? id : undefined);
   });
 
   test(`a ${kind} (${id}) is drawn in full with the id its links name`, () => {

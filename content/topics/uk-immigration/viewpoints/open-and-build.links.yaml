@@ -15,11 +15,11 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: Skilled workers outside health and care add hundreds of thousands of pounds each over their lives
-        href: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
+        href: "#quote-migration-advisory-sw-excl-h-c"
       - phrase: the government's migration advisers expect one year's skilled workers to add tens of billions of pounds to the public purse
-        href: "#chart-headline-estimates/mac-cohort-adds-47bn"
+        href: "#quote-migration-advisory-entire-cohort-arrivals-we"
       - phrase: in the budget watchdog's scenarios, lower migration raises borrowing within five years
-        href: "#chart-obr-borrowing/lower-migration-raises-borrowing"
+        href: "#quote-office-budget-overall-borrowing-estimated-billion,office-budget-adjusting-we-estimate-providing"
     verification:
       status: verified
       textHash: de68c84d0013
@@ -31,15 +31,15 @@ cards:
       title: NHS staff without British nationality
     citations:
       - phrase: About a fifth of NHS staff in England are not British, and over a third of doctors
-        href: "#chart-nhs-nationality/fifth-of-nhs-staff"
+        href: "#quote-house-commons-overall-staff-report-nationality,house-commons-early-2010s-there-rise"
       - phrase: Students from abroad pay close to half of university course fees
-        href: "#chart-tuition-fees-by-domicile/non-uk-fee-share"
+        href: "#quote-hesa-office-total"
       - phrase: over a third of English universities are already in deficit
-        href: "#chart-university-deficits/a-third-of-universities-in-deficit"
+        href: "#quote-office-students-data-published-today-shows,office-students-well-general-recruitment-challenges"
       - phrase: with no net migration, there would be 641 people aged 65 or over for every 1,000 of working age by 2074, against 525 on the main projection
-        href: "#chart-projections/old-age-ratio-2074"
+        href: "#quote-office-national-population-numbers-mid-year,office-national-common-measure-old-age"
       - phrase: migrants grow old too, which reverses much of their early gain
-        href: "#chart-obr-cumulative-by-age/old-age-reverses-gains"
+        href: "#quote-office-budget-average-high-wage-representative,office-budget-given-wide-range-possible,office-budget-chart-cumulative-fiscal-impact"
     verification:
       status: verified
       textHash: 2b2ab0814369
@@ -51,13 +51,13 @@ cards:
       title: Immigration and house prices and rents
     citations:
       - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more
-        href: "#chart-house-price-and-rent-effects/rent-effects"
+        href: "#quote-migration-advisory-figure-summarises-comparable-baseline,migration-advisory-figure-summarises-semi-elasticity,migration-advisory-uk-based-estimates-impact"
       - phrase: Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985
-        href: "#chart-official-findings/falling-interest-rates-explain-price-rise"
+        href: "#quote-bank-england-shows-rise-house-prices"
       - phrase: the government's advisers put immigration's share of the long rise at about 4–6%
-        href: "#chart-official-findings/immigration-explains-4-6-percent-of-house-price-rise"
+        href: "#quote-migration-advisory-median-mean-estimates-suggest,migration-advisory-uk-based-estimates-impact,migration-advisory-overall-evidence-does-not"
       - phrase: migration is just over half of expected household growth
-        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
+        href: "#quote-office-national-over-years-mid-number,office-national-table-430a-household-projection,office-national-code-area-name-age"
     verification:
       status: verified
       textHash: 09db8c49158a
@@ -65,9 +65,9 @@ cards:
   - heading: Building more homes needs migrant workers
     citations:
       - phrase: Immigration is more likely to raise prices where planning rules hold back building
-        href: "#chart-official-findings/local-versus-regional-effects"
+        href: "#quote-migration-advisory-housing-supply-responsiveness-plays,migration-advisory-example-uk-sa-finds"
       - phrase: migrants are almost half of London's construction workers
-        href: "#chart-official-findings/migrants-in-london-construction"
+        href: "#quote-migration-advisory-however-there-substantial-regional"
     verification:
       status: verified
       textHash: a9a04627a0d8
@@ -79,13 +79,13 @@ cards:
       title: EU immigration and UK-born wages
     citations:
       - phrase: The government's advisers estimate that 24 years of EU immigration cut the lowest wages by about 5%, and raised wages from the middle up
-        href: "#chart-wage-effects-by-percentile/small-wage-effects"
+        href: "#quote-migration-advisory-terms-wages-existing-evidence,migration-advisory-given-percentage-point-increase"
       - phrase: The budget watchdog puts migration's effect on output per person at under 1%, up or down
-        href: "#chart-obr-gdp-per-person/obr-per-head-effect-small"
+        href: "#quote-office-budget-while-level-net-migration,office-budget-overall-medium-term-net,office-budget-high-migration-scenario-net,office-budget-yellow-triangles-show-what,office-budget-boosts-impact-gdp-per"
       - phrase: output per person has barely grown since 2019, though Canada and Germany did worse
-        href: "#chart-g7-growth/g7-stalled-alike"
+        href: "#quote-office-national-title-gross-domestic-product"
       - phrase: in one count of a hundred fast-growing firms, over half had a founder born abroad
-        href: "#chart-fast-growth-founders/foreign-born-founders"
+        href: "#quote-entrepreneurs-network-our-latest-analysis-reveals,entrepreneurs-network-among-founders-co-founders,entrepreneurs-network-nevertheless-migration-observatory-ana,entrepreneurs-network-we-established-list-companies"
     verification:
       status: verified
       textHash: d9d2b4d69105

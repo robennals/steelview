@@ -2,29 +2,9 @@
 formerly: opinion-and-confidence-in-elections/election-officials-2026
 sources:
   # 24
-  - stance: supports
-    quote: >-
-      The Brennan Center Research Department administered the survey between January 27 and February 26, 2026, and 834 local election officials responded to the survey. … 32 percent report experiencing threats, harassment, or abuse because of their job. … 52 percent are concerned about the safety of their colleagues, and 23 percent are concerned about being assaulted at home or at work. … 74 percent are concerned about the spread of false information online about elections making it more difficult or dangerous to do their job.
-    title: 'Local Election Officials Survey 2026'
-    url: https://www.brennancenter.org/media/15483/download/2026_local_election_officials_final_0.pdf
-    publisher: Brennan Center for Justice
-    date: '2026-04'
-  # 25
-  - stance: supports
-    quote: >-
-      The Brennan Center Research Department administered the survey between April 15 and May 17, 2025, and 858 local election officials responded to the survey. … 38 percent report experiencing threats, harassment, or abuse because of their job.
-    title: 'Local Election Officials Survey 2025'
-    url: https://www.brennancenter.org/media/14129/download/2025localelectionofficialsurvey.pdf
-    publisher: Brennan Center for Justice
-    date: '2025-06'
-  # 26
-  - stance: supports
-    quote: >-
-      The Brennan Center Research Department administered the survey between February 23 and March 28, 2024, and 928 local election officials responded to the survey. … 36 percent of local election officials report experiencing threats, harassment, or abuse.
-    title: 'Local Election Officials Survey, May 2024'
-    url: https://www.brennancenter.org/media/14120/download/leo_spring-2024_deck_updated-7.8.25.pdf
-    publisher: Brennan Center for Justice
-    date: '2024-05'
+  - brennan-center-brennan-center-research-department
+  - brennan-center-brennan-center-research-department-2
+  - brennan-center-brennan-center-research-department-3
 figure:
   kind: barChart
   title: What local election officials report

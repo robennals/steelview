@@ -2,23 +2,7 @@
 formerly: mail-voting-use-and-effects/support-by-state-rule
 sources:
   # 20
-  - stance: supports
-    quote: |-
-      In April 2020, during the early months of the COVID-19 pandemic, 70% of Americans favored allowing any voter who wanted to cast a ballot via mail to do so. This included nearly half of Republicans (49%) and nearly nine-in-ten Democrats (87%). ...
-
-      Now, 58% of Americans support allowing voters to cast ballots by mail, including 32% of Republicans and 83% of Democrats. ...
-
-      According to Pew Research Center’s study of validated voters, voters in the 2024 presidential election were roughly equally likely to have voted in person on Election Day (34%), early in person (32%) or by mail (34%). ...
-
-      In states with universal mail-in voting – like California, Colorado and Nevada, where ballots are mailed to all voters before the election – 73% favor allowing any voter to vote by mail, including 91% of Democrats and 46% of Republicans. ...
-
-      In states where voters can request an absentee ballot for any reason, but ballots aren’t automatically sent to them – like Florida, New York and Pennsylvania – 58% favor allowing any voter to cast a ballot by mail. ...
-
-      In these states, 45% favor allowing anyone to vote by mail, including 22% of Republicans and 71% of Democrats.
-    title: 'Majority of Americans Continue to Back Expanded Early Voting, Voting by Mail, Voter ID'
-    url: https://www.pewresearch.org/wp-content/uploads/sites/20/2025/08/PP_2025.8.22_voting-policy_report.pdf
-    publisher: Pew Research Center
-    date: '2025-08-22'
+  - pew-research-april-during-early-months
 figure:
   kind: barChart
   title: 'Support for mail voting, by state rule'

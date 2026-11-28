@@ -1,6 +1,8 @@
-import { citedFactTargets, renderMarkdown, type PanelTarget } from './markdown';
+import { QUOTES_CHART, sharedQuestion } from './quotes';
+import { createHash } from 'node:crypto';
+import { citedQuotes, renderMarkdown, type PanelTarget } from './markdown';
 import { alongsideOf, plotReadingId, plottedReadings } from '@/lib/chart/series-chart';
-import { chartCitations, factSources, footnotesIn } from './sources';
+import { chartCitations, footnotesIn } from './sources';
 import { componentFigure, figureLabel, isComponentFigure, topicPath } from './types';
 import type { Fact, ObservationMark, Source, Topic, Viewpoint } from './types';
 import { factSlides, isPreviewable, previewTarget, slideGroups, type PreviewSlide } from './preview';
@@ -12,14 +14,10 @@ export type WalkthroughStep = {
   heading: string;
   /** The section's markdown, without its heading. */
   markdown: string;
-  /** The chart behind the section's first cited observation that sits beside a chart. */
-  chart?: PreviewSlide;
-  /** The citation that chart was chosen for: `#chart-<id>/<section>`. */
-  cited?: { id: string; section: string };
   /**
-   * The graph or quotes a slideshow card is made with (`cardVisual`), with the
-   * citation it was chosen for and the rows (`observationMarks`) that every
-   * citation of it in the card's line picks out.
+   * The graph or quotes a slideshow card is made with, as its links file names
+   * it (`namedVisual`): where it opens, and what it picks out — the rows its
+   * observations mark, or on the chart of quotes the quotes it shows.
    */
   cardVisual?: { chart: PreviewSlide; cited: { id: string; section: string }; picked: string[] };
 };
@@ -150,21 +148,11 @@ function citedChart(slug: string, fact: Fact, groups: Map<string, string>, secti
   return key ? chartFor(slug, fact, key, section) : undefined;
 }
 
-/** The chart a citation target (`#chart-<id>/<section>`) is about, with the target. */
-function chartsCitedIn(topic: Topic, groups: Map<string, Map<string, string>>, markdown: string) {
-  return citedFactTargets(markdown).flatMap(({ id, section: observation }) => {
-    const fact = topic.facts.find(f => f.id === id);
-    const chart = fact && observation && citedChart(topic.slug, fact, groups.get(id) ?? new Map(), observation);
-    return chart ? [{ chart, cited: { id, section: observation } }] : [];
-  });
-}
-
 /**
- * A viewpoint as a sequence of steps, one per `###` section. A step's `chart`
- * is derived: the one beside the first observation the section cites that
- * has a chart, or the first chart it cites by name. Its `cardVisual`, what
- * its slideshow card is made with, is the one its links file names: chosen,
- * not derived, so an editor rewording a line cannot swap its card's chart.
+ * A viewpoint as a sequence of steps, one per `###` section. Its
+ * `cardVisual`, what its slideshow card is made with, is the one its links
+ * file names: chosen, not derived, so an editor rewording a line cannot swap
+ * its card's chart.
  */
 export function viewpointWalkthrough(topic: Topic, viewpoint: Viewpoint): Walkthrough {
   // Anything before the first card is not a step: the loader has already taken the summary out.
@@ -174,12 +162,10 @@ export function viewpointWalkthrough(topic: Topic, viewpoint: Viewpoint): Walkth
     const [rawHeading, ...rest] = section.split('\n');
     const heading = rawHeading.trim();
     const markdown = rest.join('\n').trim();
-    const [first] = chartsCitedIn(topic, groups, markdown);
-    const inLine = chartsCitedIn(topic, groups, splitFirstParagraph(markdown)[0]);
     const named = viewpoint.visuals?.get(heading);
     // A named table or text figure is reported by `cardVisualErrors` and shown as no visual.
-    const visual = named && chartsCitedIn(topic, groups, `[visual](${named.cite})`).find(({ chart }) => isCardVisual(chart));
-    return { heading, markdown, ...first, cardVisual: visual && cardVisual(visual, inLine) };
+    const visual = named && namedVisual(topic, groups, named.cite);
+    return { heading, markdown, cardVisual: visual && isCardVisual(visual.chart) ? visual : undefined };
   });
   return { steps };
 }
@@ -195,25 +181,41 @@ function isCardVisual(chart: PreviewSlide): boolean {
 }
 
 /**
- * A card's visual, with the rows on it that the card's line picks out: those
- * of its own citation, and of every citation in the line of the same chart.
+ * The graph or quotes a links file names for a card, with what the card picks
+ * out on it. `#chart-<id>/<observation>,…` is a chart, at the first
+ * observation, picking out the rows every named observation marks: a line can
+ * cite two findings about one chart, as two cases on one timeline.
+ * `#quote-<id>,…` is the topic's chart of quotes, showing those quotes.
  */
-function cardVisual(first: { chart: PreviewSlide; cited: { id: string; section: string } }, inReasoning: { chart: PreviewSlide; cited: { id: string; section: string } }[]) {
-  // A line can cite two findings about one chart, as two cases on one timeline.
-  const marks = first.chart.fact.observationMarks;
-  const sameChart = [first, ...inReasoning.filter(({ chart }) => chart.fact.id === first.chart.fact.id && chart.chart === first.chart.chart)];
-  return { ...first, picked: [...new Set(sameChart.flatMap(({ cited }) => marks?.[cited.section]?.rows ?? []))] };
+function namedVisual(topic: Topic, groups: Map<string, Map<string, string>>, cite: string): NonNullable<WalkthroughStep['cardVisual']> | undefined {
+  const quotes = cite.match(/^#quote-([a-z0-9,-]+)$/)?.[1].split(',');
+  if (quotes) {
+    const fact = topic.facts.find(f => f.id === QUOTES_CHART);
+    const [slide] = fact ? factSlides(topic.slug, fact) : [];
+    if (!slide) return undefined;
+    const shown = (topic.quotes ?? []).filter(q => quotes.includes(q.id));
+    return { chart: { ...slide, label: sharedQuestion(shown) ?? slide.label }, cited: { id: QUOTES_CHART, section: `chart-${QUOTES_CHART}` }, picked: quotes };
+  }
+  const [, id, sections] = cite.match(/^#chart-([a-z0-9-]+)\/([a-z0-9,-]+)$/) ?? [];
+  const fact = id ? topic.facts.find(f => f.id === id) : undefined;
+  if (!fact) return undefined;
+  const [section, ...more] = sections.split(',');
+  const chart = citedChart(topic.slug, fact, groups.get(id) ?? new Map(), section);
+  if (!chart) return undefined;
+  const picked = [section, ...more].flatMap(s => fact.observationMarks?.[s]?.rows ?? []);
+  return { chart, cited: { id, section }, picked: [...new Set(picked)] };
 }
 
 /**
- * The charts the topic page shows: each one a viewpoint's card is made with,
- * keyed by its collection, in the order the collection lists them. A card
- * shows a series at one reading; its full version, opened over the page, is
- * the whole series, with every reading it can be shown as. Every other chart a
- * collection holds stays in the content, off the page.
+ * The charts the topic page shows, keyed by chart: each one a viewpoint's card
+ * is made with, and the topic's chart of quotes, which every footnote leads to.
+ * A card shows a series at one reading; its full version, opened over the page,
+ * is the whole series, with every reading it can be shown as.
  */
 export function featuredSlides(topic: Topic): Map<string, PreviewSlide[]> {
   const featured = new Set(topic.viewpoints.flatMap(viewpoint => viewpointWalkthrough(topic, viewpoint).steps.flatMap(({ cardVisual }) => (cardVisual ? [`${cardVisual.chart.fact.id}:${cardVisual.chart.chart}`] : []))));
+  // Every claim's footnote leads to the whole list of quotes, so it is always on the page.
+  featured.add(`${QUOTES_CHART}:${QUOTES_CHART}`);
   const slides = new Map<string, PreviewSlide[]>();
   for (const fact of topic.facts) {
     const shown = factSlides(topic.slug, fact).filter(slide => featured.has(`${fact.id}:${slide.chart}`));
@@ -260,7 +262,8 @@ export function repeatedCardVisualErrors(topic: Topic): string[] {
     return viewpointWalkthrough(topic, viewpoint).steps.flatMap(({ heading, cardVisual }) => {
       if (!cardVisual) return [];
       const { fact, chart, reading, label } = cardVisual.chart;
-      const key = `${fact.id}:${chart}:${reading ?? ''}`;
+      // Cards of quotes all show the topic's one chart of quotes: theirs differ by the quotes they show.
+      const key = fact.id === QUOTES_CHART ? `${fact.id}:${[...cardVisual.picked].sort().join(',')}` : `${fact.id}:${chart}:${reading ?? ''}`;
       const first = shown.get(key);
       if (!first) {
         shown.set(key, heading);
@@ -280,7 +283,7 @@ export function cardVisualErrors(topic: Topic): string[] {
   const groups = new Map(topic.facts.map(fact => [fact.id, observationGroups(fact)]));
   return topic.viewpoints.flatMap(viewpoint => [...(viewpoint.visuals ?? [])].flatMap(([heading, named]) => {
     const where = `viewpoint ${viewpoint.id}: "${heading}"`;
-    const [resolved] = chartsCitedIn(topic, groups, `[visual](${named.cite})`);
+    const resolved = namedVisual(topic, groups, named.cite);
     if (!resolved) return [`${where} names visual ${named.cite}, which is no chart`];
     if (!isCardVisual(resolved.chart)) return [`${where} names visual ${named.cite}, which is a table or text figure, not a graph or quotes`];
     const kind = visualKind(resolved.chart);
@@ -316,29 +319,44 @@ export type CardVisual = {
  * A source as a reader sees it behind a claim's footnote marker: its own words,
  * with the passages the finding rests on picked out, and where they come from.
  */
-export type QuotedSource = Pick<Source, 'title' | 'url' | 'publisher' | 'date'> & { quote: QuotePart[] };
+export type QuotedSource = Pick<Source, 'title' | 'url' | 'publisher' | 'date'> & { id?: string; quote: QuotePart[] };
 
 /**
- * The sources behind each finding the viewpoints cite, keyed `<fact>--<section>`:
- * those the finding's own text footnotes, or failing that those of the chart it
- * is about. A citation with neither has no entry, and its claim no marker.
+ * The key a claim's quotes are read under, behind its footnote marker: the
+ * quotes it cites and, since each quote is highlighted where it says what the
+ * claim says, the claim's words.
+ */
+export function citationKey(quotes: readonly string[], phrase: string): string {
+  return `${quotes.join(',')}~${createHash('sha256').update(phrase).digest('hex').slice(0, 8)}`;
+}
+
+/**
+ * The quotes behind each claim the viewpoints cite, keyed by `citationKey`:
+ * each in its source's own words, with the sentences that say what the claim
+ * says picked out — those matching the sentence the claim is in, or failing
+ * that its card's text, since a cited phrase alone is often too short to match.
+ * A citation naming no quote of the topic has no entry, and its claim no marker.
  */
 export function citedSources(topic: Topic): Record<string, QuotedSource[]> {
   const sources: Record<string, QuotedSource[]> = {};
-  for (const { id, section } of topic.viewpoints.flatMap(v => citedFactTargets(v.body))) {
-    const fact = topic.facts.find(f => f.id === id);
-    const key = `${id}--${section}`;
-    if (!fact || !section || key in sources) continue;
-    const observation = [...observationsByChart(fact).values()].flat().find(o => o.id === section);
-    const chart = citedChart(topic.slug, fact, observationGroups(fact), section);
-    const finding = observation ? `${observation.heading}\n${observation.markdown}` : chart?.label ?? '';
-    const footnoted = footnotesIn(finding, fact.id);
-    const numbers = footnoted.length > 0 ? footnoted : chart ? slideCitations(fact, chart) : [];
-    const all = factSources(fact);
-    // The finding's words, without its links' targets, to find the passages it rests on.
-    const said = finding.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');
-    const quoted = [...new Set(numbers)].flatMap(n => (all[n - 1] ? [all[n - 1]] : [])).map(({ quote, title, url, publisher, date }) => ({ quote: highlightQuote(quote, said), title, url, publisher, date }));
-    if (quoted.length > 0) sources[key] = quoted;
+  const byId = new Map((topic.quotes ?? []).map(q => [q.id, q]));
+  const plain = (markdown: string) => markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');
+  for (const card of topic.viewpoints.flatMap(v => v.body.split(/^### /m))) {
+    const cardText = plain(card);
+    for (const paragraph of card.split(/\n\s*\n/)) {
+      const sentences = plain(paragraph).split(/(?<=[.!?])\s+/);
+      for (const { ids, phrase } of citedQuotes(paragraph)) {
+        const key = citationKey(ids, phrase);
+        if (key in sources) continue;
+        const sentence = sentences.filter(s => s.includes(phrase)).join(' ') || phrase;
+        const highlight = (quote: string) => {
+          const bySentence = highlightQuote(quote, sentence);
+          return bySentence.some(part => part.key) ? bySentence : highlightQuote(quote, cardText);
+        };
+        const quoted = ids.flatMap(id => byId.get(id) ?? []).map(({ id, quote, title, url, publisher, date }) => ({ id, quote: highlight(quote), title, url, publisher, date }));
+        if (quoted.length > 0) sources[key] = quoted;
+      }
+    }
   }
   return sources;
 }
@@ -375,8 +393,8 @@ export async function renderWalkthroughs(topic: Topic): Promise<Map<string, Rend
       steps: await Promise.all(steps.map(async ({ heading, markdown, cardVisual }) => {
         // A card numbers its markers from 1, a finding cited twice keeping its number.
         const numbers = new Map<string, number>();
-        const citationMarker = (id: string, section?: string) => {
-          const key = `${id}--${section}`;
+        const citationMarker = (quotes: string[], phrase: string) => {
+          const key = citationKey(quotes, phrase);
           if (!(key in sources)) return undefined;
           if (!numbers.has(key)) numbers.set(key, numbers.size + 1);
           return { key, label: String(numbers.get(key)) };

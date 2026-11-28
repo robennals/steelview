@@ -71,7 +71,7 @@ comment by setting its `hidden_at`, directly in the database.
 
 ## Content
 
-Charts, viewpoints and cruxes belong to a topic:
+Charts, quotes, viewpoints and cruxes belong to a topic:
 
 ```
 content/
@@ -80,19 +80,25 @@ content/
       topic.md
       charts/
       extra-charts/
+      quotes/
+      extra-quotes/
       viewpoints/
       cruxes/
       data-still-needed.yaml
 ```
 
-- **`charts/`** holds one file per chart the topic uses: one a viewpoint's
-  card shows, a home-page preview shows, or a viewpoint or crux cites. Each
-  file is its sources, exactly one `series`, `comparison` or `figure`, and a
-  body of observations about that chart.
-- **`extra-charts/`** holds charts in the same format that nothing uses yet,
-  checked like the rest, for an agent to consult when choosing what a
-  viewpoint should cite. The build fails if a chart in `charts/` is unused, or
-  a viewpoint cites one in `extra-charts/`.
+- **`charts/`** holds one file per chart a viewpoint's card or a home-page
+  preview shows. Each file names the quotes it draws on, holds exactly one
+  `series`, `comparison` or `figure`, and has a body of observations about
+  that chart.
+- **`quotes/`** holds one `<id>.yaml` per quote: a source's own words, with its
+  title, link, publisher and date. A viewpoint's citation names the quotes that
+  back a claim; its footnote shows them and leads to the topic's one chart of
+  quotes, which lists them all.
+- **`extra-charts/` and `extra-quotes/`** hold charts and quotes in the same
+  format that nothing uses yet, checked like the rest, for an agent to consult
+  when choosing what a viewpoint should show or cite. The build fails on a
+  chart or quote in the wrong folder.
 - **`data-still-needed.yaml`** lists measurements that would improve the
   evidence but are not yet published in a usable form.
 
@@ -100,14 +106,14 @@ Principles are not content items of their own. A viewpoint states the values
 it rests on in its own prose, and where viewpoints weigh those values
 differently, a crux (`kind: tradeoff` or `priority`) names the tension.
 
-The filename is the item's id, and the id is permanent — a citation names it
-(`#chart-net-migration/peak` cites the `peak` observation of the
-`net-migration` chart), and it forms the chart's address on the topic page
-(`/topics/uk-immigration#net-migration--peak`), so renaming a file breaks every
-link to it. A chart split out of an older multi-chart report records it as
-`formerly: <report>/<chart>`, which keeps the old addresses working. Each file
-is YAML frontmatter (the structured fields) plus a markdown body (the prose).
-The code still calls a chart file a `Fact`.
+The filename is the item's id, and the id is permanent — a citation names a
+quote by it (`#quote-<id>`), a card names a chart and observation
+(`#chart-net-migration/peak`), and a chart's id forms its address on the topic
+page (`/topics/uk-immigration#net-migration--peak`), so renaming a file breaks
+every link to it. A chart split out of an older multi-chart report records it
+as `formerly: <report>/<chart>`, which keeps the old addresses working. A chart
+file is YAML frontmatter (the structured fields) plus a markdown body (the
+prose); a quote file is YAML. The code still calls a chart file a `Fact`.
 
 File order decides nothing a reader sees. **Viewpoints have no order.** A
 topic's page shuffles them once loaded, so that none is always read first; the
@@ -127,13 +133,15 @@ the zod schema shape, it enforces and unit-tests these rules:
    `content/AUTHORING.md`.
 2. Every chart needs at least one source — nothing is presented as a fact
    without a quoted source — and every source footnote in its body resolves.
-3. Every citation resolves to an observation of a chart in `charts/`, and
-   that observation says what it picks out on its chart.
-4. Every chart in `charts/` is used by a preview, a card or a citation, and
-   none in `extra-charts/` is. Extra charts are held to the same per-chart
-   checks.
-5. Every preview chart is on a viewpoint's card, and every viewpoint cites at
-   least one preview chart.
+3. Every citation names quotes in `quotes/`, never a chart; every card's
+   visual names a chart in `charts/` at an observation of it, or quotes in
+   `quotes/`.
+4. Every chart in `charts/` is shown by a preview or a card, and none in
+   `extra-charts/` is; every quote in `quotes/` is cited, shown on a card or
+   drawn on by a chart in `charts/`, and none in `extra-quotes/` is. Extra
+   charts are held to the same per-chart checks.
+5. Every preview chart is on a viewpoint's card, and every viewpoint shows a
+   preview chart on a card or cites a quote one draws on.
 6. A topic needs at least 1 chart and at least 2 viewpoints.
 7. No body links to `#principle-…`: principles are not linked items.
 

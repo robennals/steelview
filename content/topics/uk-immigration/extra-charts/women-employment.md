@@ -1,22 +1,8 @@
 ---
 formerly: integration-outcomes/women-employment
 sources:
-  - stance: complicates
-    quote: >-
-      The report cites cultural religious reasons for the differences between men and women in employment rates in the combined Pakistani and Bangladeshi ethnic group – 75% for men compared, with 46% for women in 2022.
-    title: Employment (Ethnicity facts and figures)
-    url: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest/
-    publisher: Department for Work and Pensions (Ethnicity facts and figures)
-    date: '2023-11-28'
-  - stance: supports
-    quote: >-
-      Percentages are worked out using the total working age population (people aged 16 to 64 years).
-    title: 'Employment (Ethnicity facts and figures): by ethnicity and gender'
-    url: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest
-    fileUrl: https://www.ethnicity-facts-figures.service.gov.uk/work-pay-and-benefits/employment/employment/latest/downloads/by-ethnicity-and-gender-table.csv
-    localFile: datasets/ethnicity-facts-figures.service.gov.uk/employment-by-ethnicity-and-gender-table.csv
-    publisher: Department for Work and Pensions (Ethnicity facts and figures)
-    date: '2023-11-28'
+  - department-work-report-cites-cultural-religious
+  - department-work-percentages-worked-out-using
 figure:
   kind: barChart
   title: 'Employment by sex and ethnic group'

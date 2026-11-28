@@ -15,11 +15,11 @@ cards:
       title: Foreign-born share of the population
     citations:
       - phrase: The share of residents of England and Wales born abroad has roughly quadrupled since 1951, to one in six
-        href: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
+        href: "#quote-office-national-migration-important-driver-population,office-national-out-million-usual-residents,office-national-those-who-listed-romania"
       - phrase: recent arrivals are the most likely to struggle with English
-        href: "#chart-english-proficiency/recent-arrivals-struggle-with-english"
+        href: "#quote-office-national-high-proportion-migrants-had,office-national-further-million-overall-population"
       - phrase: residents from outside the EU who came decades ago are far more likely to give a UK-only national identity
-        href: "#chart-identity-by-arrival/identity-rises-with-time"
+        href: "#quote-office-national-both-eu-born-non"
     verification:
       status: verified
       textHash: 045aae31fe91
@@ -31,9 +31,9 @@ cards:
       title: Views on outlawing homosexuality
     citations:
       - phrase: British Muslims are markedly more conservative than the public on homosexuality
-        href: "#chart-attitudes-homosexuality/muslim-attitudes-homosexuality"
+        href: "#quote-henry-jackson-only-say-would-undesirable,channel-4-do-not-believe-homosexuality,channel-4-agree-wives-should-always"
       - phrase: the polls are few and each has a flaw
-        href: "#chart-attitude-polls/attitude-survey-methods"
+        href: "#quote-channel-4-icm-unlimited-interviewed-random,henry-jackson-j-l-partners-polled,kashyap-lewis-census-super-output-areas"
     verification:
       status: verified
       textHash: d28b037464c3
@@ -45,17 +45,17 @@ cards:
       title: Abuse suspects with no ethnicity recorded
     citations:
       - phrase: inquiries described the gangs who abused children as Asian men or men of Pakistani or southern Asian heritage
-        href: "#chart-inquiries/offenders-mostly-pakistani-heritage-in-places-investigated"
+        href: "#quote-alexis-jay-census-information-showed-rotherham,tom-crowther-considering-evidence-particular-disclosed,malcolm-newsam-we-have-throughout-much,malcolm-newsam-stated-majority-offenders-were,home-office-ethnicity-perpetrators-could-identified"
       - phrase: official reports found that fear of seeming racist held officials back
-        href: "#chart-inquiries/officials-feared-being-called-racist"
+        href: "#quote-alexis-jay-far-majority-perpetrators-were,tom-crowther-failure-take-proper-action,home-office-instead-examining-whether-there,alexis-jay-within-social-care-scale,malcolm-newsam-reality-gmp-had-put,malcolm-newsam-we-have-concluded-we"
       - phrase: about 1,400 children were abused
-        href: "#chart-inquiries/rotherham-1400-children"
+        href: "#quote-alexis-jay-no-one-knows-true,alexis-jay-far-majority-perpetrators-were,alexis-jay-census-information-showed-rotherham,alexis-jay-within-social-care-scale,alexis-jay-several-councillors-interviewed-believed,home-office-national-crime-agency-nca,home-office-first-pie-chart-below,tom-crowther-when-asked-about-estimated,home-office-july-telford-independent-inquiry,tom-crowther-considering-evidence-particular-disclosed,office-national-geography-name-c2021-eth,tom-crowther-failure-take-proper-action,malcolm-newsam-we-also-considered-additional,malcolm-newsam-we-have-throughout-much,malcolm-newsam-summary-information-demonstrated-total,office-national-geography-name-c2021-eth-2,malcolm-newsam-reality-gmp-had-put,malcolm-newsam-we-have-concluded-we,malcolm-newsam-stated-majority-offenders-were,office-national-geography-name-c2021-eth-3,malcolm-newsam-there-were-also-throughout,independent-inquiry-none-areas-examined-kept,independent-inquiry-durham-data-provided-showed,independent-inquiry-they-gave-examples-institutions,independent-inquiry-unclear-whether-misplaced-sense,home-office-while-some-research-set,home-office-we-found-ethnicity-perpetrators,home-office-around-children-year-likely,home-office-despite-lack-full-picture,home-office-these-data-show-child,home-office-data-reflects-operational-decision,home-office-instead-examining-whether-there,home-office-top-avoidance-ethnicity-issues,home-office-ethnicity-perpetrators-could-identified,home-office-given-we-also-find,alexis-jay-has-been-stated-many,home-office-audit-noted-significant-proportion,tom-crowther-would-my-judgment-wholly,home-office-inquiry-must-examine-factors,local-government-statutory-independent-inquiry-into"
       - phrase: some staff were told not to mention the offenders' ethnicity
-        href: "#chart-inquiries/rotherham-staff-told-not-to-identify-ethnicity"
+        href: "#quote-alexis-jay-no-one-knows-true,alexis-jay-far-majority-perpetrators-were,alexis-jay-census-information-showed-rotherham,alexis-jay-within-social-care-scale,alexis-jay-several-councillors-interviewed-believed,home-office-national-crime-agency-nca,home-office-first-pie-chart-below,tom-crowther-when-asked-about-estimated,home-office-july-telford-independent-inquiry,tom-crowther-considering-evidence-particular-disclosed,office-national-geography-name-c2021-eth,tom-crowther-failure-take-proper-action,malcolm-newsam-we-also-considered-additional,malcolm-newsam-we-have-throughout-much,malcolm-newsam-summary-information-demonstrated-total,office-national-geography-name-c2021-eth-2,malcolm-newsam-reality-gmp-had-put,malcolm-newsam-we-have-concluded-we,malcolm-newsam-stated-majority-offenders-were,office-national-geography-name-c2021-eth-3,malcolm-newsam-there-were-also-throughout,independent-inquiry-none-areas-examined-kept,independent-inquiry-durham-data-provided-showed,independent-inquiry-they-gave-examples-institutions,independent-inquiry-unclear-whether-misplaced-sense,home-office-while-some-research-set,home-office-we-found-ethnicity-perpetrators,home-office-around-children-year-likely,home-office-despite-lack-full-picture,home-office-these-data-show-child,home-office-data-reflects-operational-decision,home-office-instead-examining-whether-there,home-office-top-avoidance-ethnicity-issues,home-office-ethnicity-perpetrators-could-identified,home-office-given-we-also-find,alexis-jay-has-been-stated-many,home-office-audit-noted-significant-proportion,tom-crowther-would-my-judgment-wholly,home-office-inquiry-must-examine-factors,local-government-statutory-independent-inquiry-into"
       - phrase: Ethnicity is still not recorded for about two-thirds of abuse suspects in England and Wales
-        href: "#chart-ethnicity-not-recorded/ethnicity-unrecorded-nationally"
+        href: "#quote-home-office-vkpp-report-notes-ethnicity,home-office-audit-took-same-published,independent-inquiry-durham-data-provided-showed,independent-inquiry-none-areas-examined-kept"
       - phrase: most recorded child sexual abuse happens outside gangs
-        href: "#chart-recorded-abuse-scale/most-child-sexual-abuse-is-outside-groups"
+        href: "#quote-home-office-therefore-there-were-child,home-office-around-children-year-likely"
     verification:
       status: verified
       textHash: bd69b7738be0
@@ -67,13 +67,13 @@ cards:
       title: "Denmark: convictions by origin"
     citations:
       - phrase: men born to non-Western immigrants are convicted more often than the immigrants themselves
-        href: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
+        href: "#quote-justitsministeriets-forskningsenhed-figur-alderskorrigeret-k,justitsministeriets-forskningsenhed-det-fremgar-af-pr,justitsministeriets-forskningsenhed-det-er-s-rligt"
       - phrase: Their conviction rate has fallen over time, and no comparable British figures exist
-        href: "#chart-denmark-offending-by-origin/danish-rate-fallen-and-no-british-figures"
+        href: "#quote-justitsministeriets-forskningsenhed-det-fremgar-af-pr,justitsministeriets-forskningsenhed-det-er-s-rligt"
       - phrase: Islamist extremists are the largest group of terrorist prisoners
-        href: "#chart-people-in-custody-for-terrorism/islamists-largest-group-of-terrorist-prisoners-most-british"
+        href: "#quote-home-office-june-there-were-persons"
       - phrase: most terrorist prisoners give their nationality as British
-        href: "#chart-prisoner-nationality/most-terrorist-prisoners-british"
+        href: "#quote-home-office-june-majority-persons-custody"
     verification:
       status: verified
       textHash: b49a34aa8170
@@ -85,27 +85,27 @@ cards:
       title: "Denmark: net fiscal contribution by origin"
     citations:
       - phrase: immigrants from the Middle East, North Africa, Pakistan, Afghanistan and Turkey cost the public purse on average, while Western immigrants pay in
-        href: "#chart-denmark/denmark-menapt-vs-western"
+        href: "#quote-finansministeriet-danish-nar-man-ser-pa,finansministeriet-danish-tabel-nettobidrag-til-de,finansministeriet-danish-opg-relsen-er-i"
       - phrase: region of origin produces gaps as large as the reason for coming
-        href: "#chart-netherlands-by-region/netherlands-by-region"
+        href: "#quote-jan-van-there-also-considerable-differences,jan-van-migrant-groups-which-first"
       - phrase: for an intake that came especially for asylum or family reunion
-        href: "#chart-denmark-who-came/denmark-intake-asylum-and-family"
+        href: "#quote-finansministeriet-danish-indvandrere-med-asyl-som"
     verification:
       status: verified
       textHash: 766dcc39f7bf
       checkedAt: 2026-11-20
   - heading: Where crime is counted by nationality, some groups stand far apart
     visual:
-      cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
+      cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate,rates-vary-by-nationality,offence-types-differ"
       kind: estimateRange
       title: Conviction rates by nationality
     citations:
       - phrase: after adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the British rate in 2020–22
-        href: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
+        href: "#quote-telegraph-via-afghans-seven-times-more,telegraph-via-produced-sex-crime-rate"
       - phrase: Albanian, Iraqi and Afghan citizens were cautioned or convicted of crimes far more often than British citizens
-        href: "#chart-conviction-rates-by-origin/rates-vary-by-nationality"
+        href: "#quote-migration-observatory-difficult-compare-conviction-rates,migration-observatory-among-largest-individual-nationalities"
       - phrase: across all offences, foreign nationals are convicted at about the British rate
-        href: "#chart-conviction-rates-by-origin/offence-types-differ"
+        href: "#quote-migration-observatory-non-citizens-overrepresented-among"
     verification:
       status: verified
       textHash: a1e1259668f1
@@ -113,15 +113,15 @@ cards:
   - heading: So admit far fewer, choose for integration, and measure the results
     citations:
       - phrase: the Ministry of Justice is appealing an order to publish convictions by nationality and offence
-        href: "#chart-conviction-rates-by-origin/detailed-figures-withheld"
+        href: "#quote-information-commissioners-complainant-requested-various-info,london-loves-ministry-justice-has-launched"
       - phrase: non-citizens are cautioned or convicted at about their share of adults
-        href: "#chart-non-citizen-shares/non-citizens-share-matches-population"
+        href: "#quote-migration-observatory-most-offences-never-lead,migration-observatory-there-currently-no-official,migration-observatory-foreign-nationals-made-up"
       - phrase: most people say their area is one where people from different backgrounds get on
-        href: "#chart-cohesion/cohesion-stable"
+        href: "#quote-department-culture-adults-agreed-their-local"
       - phrase: segregation has fallen
-        href: "#chart-segregation-index/segregation-fell"
+        href: "#quote-catney-lloyd-looking-across-all-four,catney-lloyd-white-british-segregation-not"
       - phrase: most minority groups outscore White British pupils
-        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
+        href: "#quote-department-education-pupils-chinese-ethnic-group,department-education-report-education-policy-institute"
     verification:
       status: verified
       textHash: 8b3e2971ff43

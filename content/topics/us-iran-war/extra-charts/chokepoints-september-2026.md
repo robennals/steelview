@@ -1,17 +1,7 @@
 ---
 formerly: oil-shipping-and-prices/chokepoints-september-2026
 sources:
-  - stance: supports
-    quote: |-
-      {"attributes":{"date":"2019-01-01","year":2019,"month":1,"day":1,"n_total":52,"n_tanker":33} …
-      {"attributes":{"date":"2026-02-28","year":2026,"month":2,"day":28,"n_total":57,"n_tanker":36} …
-      {"attributes":{"date":"2026-03-04","year":2026,"month":3,"day":4,"n_total":0,"n_tanker":0} …
-      {"attributes":{"date":"2026-06-24","year":2026,"month":6,"day":24,"n_total":51,"n_tanker":20} …
-      {"attributes":{"date":"2026-10-25","year":2026,"month":10,"day":25,"n_total":2,"n_tanker":1}
-    title: PortWatch Daily Chokepoints Data (Strait of Hormuz, portid chokepoint6), queried 29 October 2026
-    url: https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0
-    publisher: IMF PortWatch
-    date: 2026-10-28
+  - imf-portwatch-attributes-date-year-month
 comparison:
   title: 'Ship traffic through world chokepoints'
   subtitle: "September 2026, as a share of each one's 2025 average (IMF PortWatch)"

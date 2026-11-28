@@ -1,121 +1,20 @@
 ---
 formerly: deterrence-and-protection-policies/series
 sources:
-  - stance: supports
-    quote: |-
-      Year | Number of boats | Crew | Number of people (excludes crew)
-      2009 | 60 | 141 | 2726
-      2010 | 134 | 345 | 6555
-      2011 | 69 | 168 | 4565
-      2012 | 278 | 392 | 17 204
-      2013 | 300 | 644 | 20 587
-      2014 | 1 | N/A | 160
-      2015 | 0 | 0 | 0
-      2016 | 0 | 0 | 0
-    title: 'Boat arrivals and boat ‘turnbacks’ in Australia since 1976: a quick guide to the statistics'
-    url: 'https://web.archive.org/web/20201213005758/https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/BoatTurnbacks'
-    publisher: 'Parliamentary Library, Parliament of Australia'
-    date: '2017-01-17'
-  - stance: supports
-    quote: >-
-      On 17 October 2016, these figures were confirmed in Senate Estimates (a total of 740 people from 29 vessels had been returned to their country of departure since December 2013)
-    title: 'Boat arrivals and boat ‘turnbacks’ in Australia since 1976: a quick guide to the statistics'
-    url: 'https://web.archive.org/web/20201213005758/https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/BoatTurnbacks'
-    publisher: 'Parliamentary Library, Parliament of Australia'
-    date: '2017-01-17'
-  - stance: complicates
-    quote: >-
-      Notes: 2014—arrivals include 2 medical transfers on 31 January and 2 February 2014 from SIEV 879 (this boat was reportedly ‘turned back’ and not counted as an arrival);
-    title: 'Boat arrivals and boat ‘turnbacks’ in Australia since 1976: a quick guide to the statistics'
-    url: 'https://web.archive.org/web/20201213005758/https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/BoatTurnbacks'
-    publisher: 'Parliamentary Library, Parliament of Australia'
-    date: '2017-01-17'
-  - stance: complicates
-    quote: >-
-      During the first phase (13 August 2012–18 July 2013), when offshore processing was implemented with the possibility of (deferred) settlement in Australia for people found to be refugees, more than 24,000 asylum seekers arrived in Australia by boat.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      there was no noticeable change in the rate of arrivals, with boats of varying numbers of people (from two to more than 200) continuing to arrive on average several times per week.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      During the second phase (19 July–17 September 2013), boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia. More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: supports
-    quote: |-
-      Table 2 Boat arrivals since September 2013
-
-      Year | Number of boats | Number of people (excluding crew): Brought to Australia and transferred offshore | Returned | Total
-      2013 | 25 | 1107 | 134 | 1241
-      2014 | 12 | 157 | 293 | 450
-      2015 | 9 | 0 | 217 | 217
-      2016 | 6 | 0 | 51 | 51
-      2017 | 3 | 0 | 60 | 60
-      2018 | 2 | 0 | 24 | 24
-      2019 | 3 | 0 | 33 | 33
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      Rather, it is better attributed to changes in Australia’s engagement with vessels at sea (turnbacks and takebacks) under OSB.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      As Table 2 shows, the number of boat arrivals dropped dramatically after Australia began maritime interceptions and returned to pre-2007 levels by 2016 (two years after the government stopped transferring people offshore).
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      During this period, no new asylum seekers arriving in Australia by boat have been sent offshore. Instead, Australia has returned asylum seekers to their places of departure, going to extraordinary lengths to pursue maritime pushbacks despite the availability of offshore processing.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: supports
-    quote: >-
-      While intercepting and turning back boats became the primary mechanism for deterring irregular maritime migration, offshore processing was retained as part of a ‘broad chain of measures end to end … designed to deter, to disrupt, to prevent’ asylum seekers travelling by boat from obtaining protection in Australia.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: supports
-    quote: >-
-      the fact is that people-smugglers are looking at the moment at what’s happening on Manus and if they can pitch to people in Indonesia that you can wait on Manus for a couple of years and then come to Australia, I tell you now that the boats will be back in action and we would have the drownings at sea again.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      In practice, however, Australia has violated many of its obligations under international law, as well as the good faith promises it made to the international community through its ratification of core international human rights treaties and the 1951 Convention relating to the Status of Refugees and its 1967 Protocol.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
-  - stance: complicates
-    quote: >-
-      In marked distinction from other liberal democracies, Australia does not have a bill or charter of rights, and most of Australia’s obligations under international human rights and refugee law are not enshrined in federal legislation. As a result, it has not been possible to challenge offshore processing in Australian courts on the basis that the policy violates fundamental rules of international law.
-    title: 'Cruel, costly and ineffective: The failure of offshore processing in Australia (Policy Brief 11)'
-    url: 'https://www.kaldorcentre.unsw.edu.au/sites/kaldorcentre.unsw.edu.au/files/Policy_Brief_11_Offshore_Processing.pdf'
-    publisher: 'Kaldor Centre for International Refugee Law, UNSW Sydney'
-    date: '2021-08'
+  - parliamentary-library-year-number-boats-crew
+  - parliamentary-library-october-these-figures-were
+  - parliamentary-library-notes-arrivals-include-medical
+  - kaldor-centre-during-first-phase-august
+  - kaldor-centre-there-no-noticeable-change
+  - kaldor-centre-during-second-phase-july
+  - kaldor-centre-table-boat-arrivals-since
+  - kaldor-centre-rather-better-attributed-changes
+  - kaldor-centre-table-shows-number-boat
+  - kaldor-centre-during-period-no-new
+  - kaldor-centre-while-intercepting-turning-back
+  - kaldor-centre-fact-people-smugglers-looking
+  - kaldor-centre-practice-however-australia-has
+  - kaldor-centre-marked-distinction-other-liberal
 series:
   title: 'Australia: asylum-seeker boat arrivals'
   subtitle: 'People arriving by boat each year, 1976–2016'
@@ -141,14 +40,7 @@ series:
       label: Customs and Border Protection figures
       note: >-
         From 2009 to 2014 the guide uses a single source, advice from the Australian Customs and Border Protection Service in August 2014, and reports crew separately; the people count still excludes crew.
-  source:
-    stance: supports
-    quote: >-
-      However, our calendar year figures between 2009 and 2014 were compiled from a single source—advice provided to the Parliamentary Library by the Australian Customs and Border Protection Service in 2014. As a result, we can have confidence in the consistency and accuracy of that data.
-    title: 'Boat arrivals and boat ‘turnbacks’ in Australia since 1976: a quick guide to the statistics'
-    url: 'https://web.archive.org/web/20201213005758/https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/BoatTurnbacks'
-    publisher: 'Parliamentary Library, Parliament of Australia'
-    date: '2017-01-17'
+  source: parliamentary-library-however-our-calendar-year
   readings:
     - id: arrivals
       label: People arriving by boat

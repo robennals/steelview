@@ -1,0 +1,8 @@
+quote: Annual GDP and components - expenditure approach ... B1GQ ... XDC ... V ... T0102
+stance: supports
+title: "OECD Data Explorer: Annual GDP and components - expenditure approach (Table 0102)"
+url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NAMAIN10%40DF_TABLE1_EXPENDITURE&df[ag]=OECD.SDD.NAD
+fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1_EXPENDITURE,/A..S1..B1GQ....XDC.V..?startPeriod=1995&format=csvfilewithlabels
+localFile: datasets/sdmx.oecd.org/gdp-expenditure-table1.csv
+publisher: OECD
+date: "2026"

@@ -1,30 +1,9 @@
 ---
 formerly: work-and-study-routes/graduate-switcher-jobs
 sources:
-  - stance: supports
-    quote: >-
-      Amongst those switching from the Graduate route to a sponsored working visa, 69% were switching into occupations that are classified as: Managers, directors, and senior officials; Professional occupations; or Associate professional and technical occupations. This compares to 75% of domestic graduates who are in these roles. In contrast, only 42% of those switching directly from the Student route to a sponsored working route are in these roles. Crucially, Graduate route switchers are moving into graduate level jobs at the end of their visa in roughly the same proportions as we observe domestic graduates.
-    title: Rapid Review of the Graduate Route
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6745b2eecdd295aea88098b6/MAC+Rapid+Review+of+Graduate+Route+-+FINAL+Nov+24__1_.pdf
-    publisher: Migration Advisory Committee
-    date: '2024-05-14'
-  - stance: supports
-    quote: >-
-      Almost half of student switchers work as Senior care workers or Care workers (49%), whilst in comparison many fewer Graduate route switchers work in these occupations (20%). However, this is still significantly higher than the domestic graduate population, where only 6% work in the entire ‘Caring, leisure and other service’ occupations.
-    title: Rapid Review of the Graduate Route
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6745b2eecdd295aea88098b6/MAC+Rapid+Review+of+Graduate+Route+-+FINAL+Nov+24__1_.pdf
-    publisher: Migration Advisory Committee
-    date: '2024-05-14'
-  - stance: supports
-    quote: >-
-      Within the Study route, and across the time-series covered in this report (from 2008 onwards), the 2020 Study cohort recorded the highest proportion of individuals still holding leave to remain 5 years after arrival. Following the 2012 Immigration Rules changes, outcomes for Study migrants were relatively stable for several years, with around 17% to 18% of those arriving between 2012 and 2016 retaining leave after 5 years. This rose to 25% for the 2019 cohort, before increasing to 41% for the 2020 Study cohorts.
-    title: 'Migrant journey: 2025 report'
-    url: >-
-      https://www.gov.uk/government/statistics/migrant-journey-2025-report/migrant-journey-2025-report
-    publisher: Home Office
-    date: '2026-05-21'
+  - migration-advisory-amongst-those-switching-graduate
+  - migration-advisory-almost-half-student-switchers
+  - home-office-within-study-route-across
 comparison:
   title: 'Jobs taken by switchers into sponsored work'
   subtitle: 'Share in graduate-level jobs, by earlier visa, against UK graduates'

@@ -1,53 +1,12 @@
 ---
 formerly: work-and-study-routes/nurse-joiners
 sources:
-  - stance: supports
-    quote: >-
-      This is mainly due to fewer internationally educated professionals joining the Register. In 2025-26, 26.4% of new joiners to the Register were internationally educated, compared to 39.1% the year before and a high of 49.4% in 2023-24.
-    title: 'The NMC Register: 1 April 2025 – 31 March 2026'
-    url: >-
-      https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/0184ca-data-report-uk-web.pdf
-    publisher: Nursing and Midwifery Council
-    date: 2026-07
-  - stance: supports
-    quote: >-
-      Over the past year, 10,961 professionals who were educated outside the UK joined the NMC Register for the first time. That’s 9,708 (47%) fewer than the previous year (20,669 in March 2025). In the same period, 30,581 UK-educated professionals joined the Register – this is 4.9% fewer than the 32,164 who joined the previous year. This fall follows the slowdown seen in 2024-25 where the number of UK-educated new joiners increased by only 5.9%, compared to 11.9% during 2023-24.
-    title: 'The NMC Register: 1 April 2025 – 31 March 2026'
-    url: >-
-      https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/0184ca-data-report-uk-web.pdf
-    publisher: Nursing and Midwifery Council
-    date: 2026-07
-  - stance: supports
-    quote: >-
-      This means that two of the biggest sources of international joiners – Nigeria and Ghana – are ‘red list’ countries. Active recruitment from these countries is prohibited by the relevant codes of practice which uphold ethical standards on recruitment and support global health equity.
-    title: 'The NMC Register: 1 April 2025 – 31 March 2026'
-    url: >-
-      https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/0184ca-data-report-uk-web.pdf
-    publisher: Nursing and Midwifery Council
-    date: 2026-07
-  - stance: supports
-    quote: >-
-      The number of people actually accepting a nurse training place in 2025 has increased by 140 (or 0.7%) compared to a year prior, but has fallen by 4,755 (18%) since the peak in 2021.
-    title: 'NHS staffing tracker: training'
-    url: https://www.nuffieldtrust.org.uk/nhs-staffing-tracker/training
-    publisher: Nuffield Trust
-    date: '2026'
-  - stance: complicates
-    quote: >-
-      The research we commissioned showed that overall there is no evidence that migration has had a negative impact on the training of the UK-born workforce. Moreover, there is some evidence to suggest that skilled migrants have a positive impact on the quantity of training available to the UK-born workforce.
-    title: 'EEA migration in the UK: final report'
-    url: >-
-      https://assets.publishing.service.gov.uk/media/5ba26c1de5274a54d5c39be2/Final_EEA_report.PDF
-    publisher: Migration Advisory Committee
-    date: 2018-09
-  - stance: complicates
-    quote: >-
-      Economic migration shot up while training of the domestic workforce has fallen, and lower skilled migration soared while the proportion of UK residents in work fell.
-    title: Restoring control over the immigration system
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6821aec3f16c0654b19060ac/restoring-control-over-the-immigration-system-white-paper.pdf
-    publisher: HM Government
-    date: '2025-05-12'
+  - nursing-midwifery-mainly-due-fewer-internationally
+  - nursing-midwifery-over-past-year-professionals
+  - nursing-midwifery-means-two-biggest-sources
+  - nuffield-trust-number-people-actually-accepting
+  - migration-advisory-research-we-commissioned-showed
+  - hm-government-economic-migration-shot-up
 series:
   title: 'New joiners to the nursing register'
   subtitle: 'Nurses, midwives and nursing associates, years to March 2021–2026'
@@ -60,16 +19,7 @@ series:
     note: >-
       The data tables publish six-month counts from the half-year to September 2020; each point sums the two halves of a year from April to March, so 2026 is April 2025 to March 2026. The sums reproduce the report’s own figures for the last two years.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Total number of people trained in the UK joining the register for the first time by declared ethnicity
-    title: 'The NMC register: March 2026 UK data tables'
-    url: https://www.nmc.org.uk/about-us/reports-and-accounts/registration-statistics/
-    fileUrl: https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/nmc-register-march-2026-uk-data-tables.xlsx
-    localFile: datasets/nmc.org.uk/nmc-register-march-2026-uk-data-tables.xlsx
-    publisher: Nursing and Midwifery Council
-    date: 2026-07
+  source: nursing-midwifery-total-number-people-trained
   readings:
     - id: joiners
       label: New joiners by place of education
@@ -104,16 +54,7 @@ series:
               value: 20669
             - period: '2026'
               value: 10961
-      source:
-        stance: supports
-        quote: >-
-          Total number of people trained internationally joining the register for the first time by declared ethnicity
-        title: 'The NMC register: March 2026 UK data tables'
-        url: https://www.nmc.org.uk/about-us/reports-and-accounts/registration-statistics/
-        fileUrl: https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/nmc-register-march-2026-uk-data-tables.xlsx
-        localFile: datasets/nmc.org.uk/nmc-register-march-2026-uk-data-tables.xlsx
-        publisher: Nursing and Midwifery Council
-        date: 2026-07
+      source: nursing-midwifery-total-number-people-trained-2
 observationMarks:
   uk-trained-joiners-rose: {lines: ["Educated in the UK", "Educated abroad"], from: "2023", to: "2025"}
   then-both-fell: {lines: ["Educated in the UK", "Educated abroad"], from: "2025", to: "2026"}

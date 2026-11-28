@@ -1,40 +1,10 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/remedies
 sources:
-  - stance: supports
-    quote: >-
-      In 1970, Congress reauthorized the Act for another five years … Congress also extended the ban in § 4(a) on tests and devices nationwide. … The tests and devices that blocked access to the ballot have been forbidden nationwide for over 40 years.
-    title: Shelby County v. Holder, 570 U.S. 529 (2013)
-    url: https://static.case.law/us/570/html/0529-01.html
-    publisher: Supreme Court of the United States (via Caselaw Access Project)
-    date: '2013-06-25'
-  - stance: supports
-    quote: >-
-      President Johnson signed the resulting legislation into law on August 6, 1965. … In Harper v. Virginia State Board of Elections, 383 U.S. 663 (1966), the Supreme Court held Virginia's poll tax to be unconstitutional under the 14th Amendment.
-    title: History of Federal Voting Rights Laws
-    url: https://www.justice.gov/crt/history-federal-voting-rights-laws
-    publisher: US Department of Justice, Civil Rights Division
-    date: '2015-08-06'
-  - stance: supports
-    quote: >-
-      The National Voter Registration Act, also known as the NVRA or the Motor Voter Act was enacted by Congress in 1993. … The Help America Vote Act, also known as HAVA, was enacted by Congress in 2002.
-    title: Statutes Enforced by the Voting Section
-    url: https://www.justice.gov/crt/statutes-enforced-voting-section
-    publisher: US Department of Justice, Civil Rights Division
-    date: '2024-08-15'
-  - stance: supports
-    quote: |-
-      State attempts to standardize the ballots were easily thwarted — the vote buyer could simply place a ballot in the hands of the bribed voter and watch until he placed it in the polling box.
-
-      … Many articles were written praising its usefulness in preventing bribery, intimidation, disorder, and inefficiency at the polls. Commentators argued that it would diminish the growing evil of bribery by removing the knowledge of whether it had been successful.
-
-      … After several failed attempts to adopt the Australian system in Michigan and Wisconsin, the Louisville, Kentucky, municipal government, the Commonwealth of Massachusetts, and the State of New York adopted the Australian system in 1888.
-
-      … The triumphs of 1888 set off a rapid and widespread adoption of the Australian system in the United States. By 1896, almost 90 percent of the States had adopted the Australian system.
-    title: Burson v. Freeman, 504 U.S. 191 (1992), plurality opinion
-    url: https://static.case.law/us/504/html/0191-01.html
-    publisher: Supreme Court of the United States (via Caselaw Access Project)
-    date: '1992-05-26'
+  - supreme-court-congress-reauthorized-act-another
+  - us-department-president-johnson-signed-resulting
+  - us-department-national-voter-registration-act
+  - supreme-court-state-attempts-standardize-ballots
 figure:
   kind: timeline
   title: US remedies for fraud and exclusion

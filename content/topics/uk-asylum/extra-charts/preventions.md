@@ -1,30 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/preventions
 sources:
-  - stance: complicates
-    quote: |-
-      Data on preventions are operational estimates collected and provided to the UK by French authorities.
-
-      The data on preventions for migrants includes:
-      - individuals who are prevented from departing France, or those who return to France
-
-      The data on events includes:
-      - boats that are prevented from departing France or return to France
-      - finds of general maritime equipment
-      - arrests of facilitators linked to small boats crossings
-    title: Weekly summary of small boat arrivals and preventions
-    url: >-
-      https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats/weekly-summary-of-small-boat-arrivals-and-preventions
-    publisher: Home Office
-    date: '2026-10-29'
-  - stance: complicates
-    quote: >-
-      It also negotiated a change in French maritime law to allow boats to be intercepted at sea in limited circumstances, though it remains unclear how often this has been implemented in practice.
-    title: 'Q&A: Why have small boat arrivals declined in 2026?'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/qa-why-have-small-boat-arrivals-declined-in-2026/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-09-10'
+  - home-office-data-preventions-operational-estimates
+  - migration-observatory-also-negotiated-change-french
 series:
   title: 'Crossings stopped by French authorities'
   subtitle: 'People arrived and stopped, by month, May 2024 to October 2026'
@@ -37,17 +15,7 @@ series:
     note: >-
       The weekly preventions series begins with the week ending 5 May 2024 (covering 29 April onwards) and the latest file runs to the week ending 18 October 2026. Weeks are assigned to the month in which they end, so a month's figures can include a few days of the previous month. 'Events stopped' include finds of maritime equipment and arrests of facilitators as well as boats stopped, so the event share is not a pure share of boats. The two shares are derived here; the Home Office does not publish them.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      6. The data in table SB_01 covers arrivals only, and relates to daily totals. The data in table SB_02 covers both arrivals and preventions, and relates to weekly totals - the data is shown on the last day of the week period, but the activity may have occurred on any day within that week period.
-    title: >-
-      Migrants detected crossing the English Channel in small boats: time series (23 October 2026)
-    url: https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats
-    fileUrl: https://assets.publishing.service.gov.uk/media/6adb41a0b62d80a107bc5c3f/23_October_2026_Small_boats_-_time_series.ods
-    localFile: datasets/assets.publishing.service.gov.uk/23_October_2026_Small_boats_-_time_series.ods
-    publisher: Home Office
-    date: '2026-10-23'
+  source: home-office-data-table-sb-covers
   readings:
     - id: prevented-people
       label: People

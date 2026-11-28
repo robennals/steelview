@@ -15,13 +15,13 @@ cards:
       title: Deaths in Iran's 2025–26 protests
     citations:
       - phrase: In the crackdown of winter 2025–26, thousands of people were killed, most of them protesters
-        href: "#chart-january-2026-deaths/january-2026-crackdown-toll"
+        href: "#quote-hrana-human-report-adopts-disciplined-human,un-human-january-foundation-martyrs-veterans"
       - phrase: the authorities arrested more than 50,000
-        href: "#chart-arrests/arrests-january-2026"
+        href: "#quote-hrana-human-report-adopts-disciplined-human"
       - phrase: A UN team found crimes against humanity
-        href: "#chart-openings-and-reversals/un-crimes-against-humanity"
+        href: "#quote-un-human-january-foundation-martyrs-veterans"
       - phrase: each of the last three waves of protest was crushed with deadly force
-        href: "#chart-crackdown-deaths/crackdowns-2019-2022-2026"
+        href: "#quote-amnesty-international-amnesty-international-has-released,freedom-house-freedom-world-iran-not"
     verification:
       status: verified
       textHash: 9301d9172034
@@ -33,13 +33,13 @@ cards:
       title: Executions per year in Iran
     citations:
       - phrase: In 2025, Iran put more people to death than in any year since 1989
-        href: "#chart-ihrngo-executions-series/executions-most-since-1989"
+        href: "#quote-iran-human-execution-trends-last-years,amnesty-international-amnesty-international-recorded-executi"
       - phrase: executions rose under every recent president, fastest under the moderate one
-        href: "#chart-executions-per-president/execution-rate-by-president"
+        href: "#quote-iran-human-execution-trends-last-years"
       - phrase: Iran carried out most of the world's known executions in 2025
-        href: "#chart-amnesty-executions-2025/iran-top-recorded-executioner"
+        href: "#quote-amnesty-international-amnesty-international-recorded-executi"
       - phrase: most recent Iranian plots in Europe targeted opponents of the government
-        href: "#chart-plot-counts/plots-mostly-target-opponents"
+        href: "#quote-international-centre-plots-overall-dataset-covering,combating-terrorism-study-draws-unclassified-open"
     verification:
       status: verified
       textHash: d6d8671026b1
@@ -51,13 +51,13 @@ cards:
       title: Turnout in Iran's presidential elections
     citations:
       - phrase: Turnout in the last two presidential elections was the lowest since the revolution
-        href: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
+        href: "#quote-al-jazeera-only-percent-more-than,al-jazeera-country-saw-voter-turnout,iran-data-province-iran-total-no"
       - phrase: In one online survey, few Iranians said they want the current system of government
-        href: "#chart-gamaan-preferred-system/few-prefer-islamic-republic"
+        href: "#quote-gamaan-group-which-form-political-system"
       - phrase: most said they were glad to see it weakened during the war
-        href: "#chart-gamaan-war-views/satisfaction-at-weakening"
+        href: "#quote-gamaan-group-findings-report-based-weighted"
       - phrase: the new Supreme Leader is the son of the old one
-        href: "#chart-openings-and-reversals/hereditary-succession"
+        href: "#quote-iran-international-irans-assembly-experts-announced,ifes-electionguide-description-government-structure-chief"
     verification:
       status: verified
       textHash: c4e240f3155c
@@ -65,17 +65,17 @@ cards:
   - heading: Iranians must win this themselves, and outsiders can only stand with them
     citations:
       - phrase: Peaceful uprisings have won far more often when the security forces turned against the government
-        href: "#chart-regime-change/security-force-defections-decide"
+        href: "#quote-belfer-center-our-findings-show-major"
       - phrase: Outside backing has made no difference to whether peaceful uprisings win
-        href: "#chart-regime-change/outside-backing-did-not-help-nonviolent-campaigns"
+        href: "#quote-belfer-center-our-findings-show-major"
       - phrase: overthrowing a government from outside more than doubles the risk of civil war
-        href: "#chart-regime-change/imposed-regime-change-and-civil-war"
+        href: "#quote-h-diplo-marshaling-new-dataset-cases"
       - phrase: Democracy has followed only where conditions helped it
-        href: "#chart-regime-change/democracy-only-in-favourable-conditions"
+        href: "#quote-belfer-center-statistical-examination-seventy-instances,h-diplo-they-have-collected-data"
       - phrase: In one survey, about as many Iranians called the strikes an attack on Iran as called them humanitarian help
-        href: "#chart-gamaan-war-views/strikes-seen-as-aggression"
+        href: "#quote-gamaan-group-findings-report-based-weighted"
       - phrase: more than 20,000 people were arrested after the June 2025 war
-        href: "#chart-arrests/arrests-after-june-2025"
+        href: "#quote-amnesty-international-since-june-iranian-authorities"
     verification:
       status: verified
       textHash: 02c018a9e7e5

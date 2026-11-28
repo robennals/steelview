@@ -1,72 +1,14 @@
 ---
 formerly: asylum-claims-and-decisions/series
 sources:
-  - stance: supports
-    quote: >-
-      In the YE June 2026, 85,891 people claimed asylum in the UK, 21% fewer than in the previous year.
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Figure 1 shows an initial peak in the number of people claiming asylum in the UK of around 103,000 in the YE December 2002. After falling from its peak, the number of people claiming asylum generally ranged between 22,000 and 46,000 per year until 2021. After this, claims increased rapidly, surpassing the 2002 peak and reaching a high of 109,662 in the YE September 2025. Although claims have fallen since then, they remain above levels seen between 2003 and 2022.
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      In 2024, around 105,000 people claimed asylum in the UK, the highest number since records began in 1979. This surpassed the previous record of around 103,000 people in 2002, which was driven by wars in Somalia, Afghanistan, and Iraq (Figure 1). In 2025, 101,000 people claimed asylum in the UK, which continued to be high by historical standards.
-    title: Asylum and refugee resettlement in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migration-to-the-uk-asylum/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-14'
-  - stance: complicates
-    quote: >-
-      Changes over time in the number of people claiming asylum in the UK are driven in large part by geopolitical events, as well as changes in entry routes, networks, and, to some extent, policy. For example, the spike in people who came to the UK to seek asylum from 1998 to 2002 comprised mainly nationals of Somalia, Afghanistan, Iraq, and the former Yugoslavia, which were then sites of war (Figure 1). From 2022 onwards, the rise in asylum claims has similarly been shaped by global events, including ongoing conflicts in the Middle East and rising instability in the Horn of Africa and South Asia. Note that not all people from unstable or conflict-prone countries qualify for asylum.
-    title: Asylum and refugee resettlement in the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migration-to-the-uk-asylum/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-14'
-  - stance: supports
-    quote: >-
-      However, illegal entry routes (the majority of which are small boat arrivals) remain the most common route for people claiming asylum in the UK, accounting for just over half (52%) of asylum seekers.
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      41% (34,999) of asylum seekers held a visa or other leave prior to claiming, including those who held an Electronic Travel Authorization (ETA)
-    title: How many people claim asylum in the UK?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      In 2025, 669 400 first-time asylum applicants (non-EU citizens) applied for international protection in EU countries, a decrease of 27% compared with 2024 (912 400).
-    title: 27% drop in first-time asylum applications in 2025
-    url: >-
-      https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2
-    publisher: Eurostat
-    date: '2026-03-25'
-  - stance: complicates
-    quote: >-
-      Data for 2001 relates to main applicants only and does not include dependants. Quarterly data for dependants begins in 2002.
-    title: >-
-      Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  - home-office-ye-june-people-claimed
+  - home-office-figure-shows-initial-peak
+  - migration-observatory-around-people-claimed-asylum
+  - migration-observatory-changes-over-time-number
+  - home-office-however-illegal-entry-routes
+  - home-office-asylum-seekers-held-visa
+  - eurostat-first-time-asylum-applicants
+  - home-office-data-relates-main-applicants
 series:
   title: 'People claiming asylum in the UK'
   subtitle: '2001–2025'
@@ -87,16 +29,7 @@ series:
       label: Earlier totals are not comparable with the old tables
       note: >-
         Home Office: "Due to improvements in data quality and processing, the totals for 2001-2009, while largely similar, should not be directly compared to those found in the previously published as_01_q, as_02_q, and as_08_q."
-  source:
-    stance: supports
-    quote: 'Asy_D01: Asylum claims, 2001 Q1 to 2026 Q2 - dataset'
-    title: >-
-      Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d01-asylum-claims
   readings:
     - id: people
       label: People claiming asylum

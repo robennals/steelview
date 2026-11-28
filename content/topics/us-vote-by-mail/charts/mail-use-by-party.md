@@ -2,13 +2,7 @@
 formerly: mail-voting-use-and-effects/mail-use-by-party
 sources:
   # 13
-  - stance: supports
-    quote: >-
-      Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans. ... In 2020, the partisan gap in voting by mail opened wide. In 2022, and then again in 2024, the gap closed somewhat, although this was primarily due to Democrats pulling back in the use of voting by mail rather than Republicans increasing their usage.
-    title: 'How We Voted in 2024 (Survey of the Performance of American Elections)'
-    url: https://electionlab.mit.edu/sites/default/files/2025-07/HowWeVotedIn2024.pdf
-    publisher: MIT Election Data + Science Lab
-    date: '2025-07'
+  - mit-election-thirty-seven-percent-democrats
 comparison:
   title: Who voted by mail, by party
   subtitle: Share of each party's voters, MIT survey, November 2024

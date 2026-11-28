@@ -1,55 +1,11 @@
 ---
 formerly: immigration-housing-and-public-services/household-growth-by-variant
 sources:
-  - stance: supports
-    quote: >-
-      Over the 10 years to mid-2032, the number of households in England is projected to increase by 2.4 million (10.3%), from 23.5 million in 2022 to 25.9 million in 2032.
-    title: 'Household projections for England: 2022-based'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/householdprojectionsforengland/2022based
-    publisher: Office for National Statistics
-    date: '2025-10-28'
-  - stance: supports
-    quote: |-
-      Table 430a: Household projection variants and difference between principal projection and each variant, local authorities and higher administrative areas, mid-2032
-
-      Units: Households
-
-      Area code | Area name | Households 2032: Migration category variant | Households 2032: 5-Year migration | Households 2032: 10-Year migration | Households 2032: High international migration | Households 2032: Low international migration | Households 2032: Projected HRR throughout | Households 2032: Zero net migration | Diff: 5-Year migration and migration category variant | Diff: 10-Year migration and migration category variant | Diff: High international migration and migration category variant | Diff: Low international migration and migration category variant | Diff: Projected HRR throughout and migration category variant | Diff: Zero net migration and migration category variant
-      E92000001 | ENGLAND | 25958408 | 26233056 | 26233056 | 26645597 | 25744716 | 25559547 | 24670656 | 274648 | 274648 | 687189 | -213691 | -398861 | -1287752
-    title: '2022-based household projections: variant comparison'
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland
-    fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland/2022basedvariantcomparison/2022basedhhpsvariantcomparison.xlsx
-    localFile: datasets/ons.gov.uk/2022basedhhpsvariantcomparison.xlsx
-    publisher: Office for National Statistics
-    date: '2025-10-28'
-  - stance: supports
-    quote: |-
-      CODE | AREA NAME | AGE GROUP | SEX | 2022
-      E92000001 | ENGLAND | All Ages | Persons | 23540823.735300701
-    title: >-
-      2022-based household projections (migration category variant) - detailed data: Stage 1 projected households
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforenglanddetaileddataformodellingandanalysis
-    fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforenglanddetaileddataformodellingandanalysis/2022basedmigrationcategoryvariantprojection/2022hhpsmigrationcategoryvariant.zip
-    localFile: datasets/ons.gov.uk/2022hhpsmigrationcategoryvariant.zip
-    publisher: Office for National Statistics
-    date: '2025-10-28'
-  - stance: complicates
-    quote: >-
-      Household projections are not a prediction or forecast of how many houses should be built in the future. Instead, they show how many additional households would form if assumptions based on previous demographic trends in population growth and household formation were to be realised. At the local level, household change is influenced by economic development and housing policies, factors that are not included in these projections.
-    title: 'Household projections for England: 2022-based'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/householdprojectionsforengland/2022based
-    publisher: Office for National Statistics
-    date: '2025-10-28'
-  - stance: supports
-    quote: >-
-      Net migration in YE December 2025 was 171,000. This was down from the peak of 944,000 in YE March 2023.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
+  - office-national-over-years-mid-number
+  - office-national-table-430a-household-projection
+  - office-national-code-area-name-age
+  - office-national-household-projections-not-prediction
+  - office-national-net-migration-ye-december
 comparison:
   title: 'Projected household growth'
   subtitle: 'England, 2022 to 2032, by migration assumption'

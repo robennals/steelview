@@ -1,38 +1,10 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/hotels-share-of-people-and-cost
 sources:
-  - stance: supports
-    quote: >-
-      It originally estimated that the total contract cost would be £4.5 billion over 10 years. However, the current estimated total is £15.3 billion over the same period.
-    title: The Home Office’s asylum accommodation contracts (HC 874)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/05/home-offices-asylum-accommodation-contracts.pdf
-    publisher: National Audit Office
-    date: '2025-05-07'
-  - stance: supports
-    quote: >-
-      People accommodated in hotels account for around 35% of all people in asylum accommodation and for around 76% of the cost of the contracts (£1.3 billion out of an estimated £1.7 billion in the first seven months of 2024-25).
-    title: The Home Office’s asylum accommodation contracts (HC 874)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/05/home-offices-asylum-accommodation-contracts.pdf
-    publisher: National Audit Office
-    date: '2025-05-07'
-  - stance: supports
-    quote: >-
-      Data reported by suppliers suggests that hotels may be more profitable than other forms of accommodation.
-    title: The Home Office’s asylum accommodation contracts (HC 874)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2025/05/home-offices-asylum-accommodation-contracts.pdf
-    publisher: National Audit Office
-    date: '2025-05-07'
-  - stance: supports
-    quote: >-
-      Between April 2023 and January 2024, the cost of hotels ranged from around £127 to £148 per person per night.
-    title: Investigation into asylum accommodation (HC 635)
-    url: >-
-      https://www.nao.org.uk/wp-content/uploads/2024/03/investigation-into-asylum-accommodation.pdf
-    publisher: National Audit Office
-    date: '2024-03-20'
+  - national-audit-originally-estimated-total-contract
+  - national-audit-people-accommodated-hotels-account
+  - national-audit-data-reported-suppliers-suggests
+  - national-audit-between-april-january-cost
 figure:
   kind: barChart
   title: 'Hotels'' share of people and cost'

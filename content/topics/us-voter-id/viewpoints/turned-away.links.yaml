@@ -15,15 +15,15 @@ cards:
       title: News21's alleged fraud cases by type
     citations:
       - phrase: In one count of alleged fraud since 2000, that was 10 of 2,068 cases
-        href: "#chart-news21-methods/impersonation-rare-modern"
+        href: "#quote-news21-news21-analysis-alleged-election"
       - phrase: another found about 31 incidents among more than 1 billion ballots
-        href: "#chart-impersonation-counts/two-counts-rare"
+        href: "#quote-news21-news21-analysis-alleged-election,washington-post-requirements-show-id-polls"
       - phrase: a national study found strict ID had no effect on fraud, actual or perceived
-        href: "#chart-id-and-confidence-studies/studies-find-no-effect"
+        href: "#quote-stanford-law-we-demonstrate-once-again,national-bureau-using-difference-differences-design,jeffrey-milyo-contrast-findings-previous-studies"
       - phrase: the record held no evidence of such fraud in Indiana's whole history
-        href: "#chart-holdings/crawford-record"
+        href: "#quote-supreme-court-requirement-does-not-apply,supreme-court-she-estimated-when-statute,supreme-court-threatens-impose-nontrivial-burdens"
       - phrase: in 14 of 20 recorded cases, an ID check would not have reached the fraud
-        href: "#chart-case-methods/id-would-not-reach"
+        href: "#quote-washington-post-requirements-show-id-polls"
     verification:
       status: verified
       textHash: 99567aaeeeac
@@ -35,11 +35,11 @@ cards:
       title: Non-citizen votes found
     citations:
       - phrase: The votes by non-citizens that reviews have found are between about 1 and 22 per million ballots
-        href: "#chart-votes-found/votes-per-ballots"
+        href: "#quote-associated-press-review-iowas-voter-rolls,north-carolina-even-assuming-all-ineligible,brennan-center-across-jurisdictions-election-officials"
       - phrase: far fewer than the margins in recent close races
-        href: "#chart-against-margins/below-margins"
+        href: "#quote-associated-press-bidens-lead-dropped,associated-press-georgias-top-elections-official,atlanta-journal-u-s-department-homeland,iowa-capital-latest-updates-ap-miller,associated-press-review-iowas-voter-rolls,north-carolina-even-assuming-all-ineligible"
       - phrase: The reviews that give a cause trace non-citizens on the lists to mistakes
-        href: "#chart-how-they-got-on/how-noncitizens-reach-rolls"
+        href: "#quote-texas-tribune-my-staff-has-informed,npr-via-tally-potential-noncitizens-about,votebeat-secretary-states-office-issued,north-carolina-even-assuming-all-ineligible,united-states-these-figures-amount-total,associated-press-georgias-top-elections-official"
     verification:
       status: verified
       textHash: c6847faf153d
@@ -51,13 +51,13 @@ cards:
       title: "Kansas: blocked applicants and non-citizens"
     citations:
       - phrase: Kansas blocked 31,089 applicants who did not show citizenship documents in time
-        href: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
+        href: "#quote-united-states-march-before-preliminary-injunction,united-states-evidence-shows-noncitizen-individuals,united-states-bednasek-no-we-conclude"
       - phrase: Even the state's own expert's figures suggested nearly all those on its suspense list were citizens
-        href: "#chart-kansas-findings/kansas-expert-citizens"
+        href: "#quote-united-states-evidence-shows-noncitizen-individuals,united-states-march-before-preliminary-injunction"
       - phrase: the court did not know how many actually lacked a document
-        href: "#chart-kansas-findings/kansas-dpoc-possession-unknown"
+        href: "#quote-united-states-there-little-admissible-evidence"
       - phrase: about one adult citizen in ten cannot quickly produce proof of citizenship
-        href: "#chart-documents-held/dpoc-not-readily-available"
+        href: "#quote-center-democracy-over-voting-age-citizens,center-democracy-more-males-over-million"
     verification:
       status: verified
       textHash: 59ac6428253d
@@ -69,13 +69,13 @@ cards:
       title: Texas primary mail ballots rejected
     citations:
       - phrase: In the first primary under its new rule, Texas rejected 12.38% of mail ballots
-        href: "#chart-texas-march-2022/texas-march-2022-spike"
+        href: "#quote-npr-via-during-states-primary-march,npr-via-perhaps-most-notably-harris"
       - phrase: about 90% of the voters rejected did not vote another way
-        href: "#chart-texas-what-next/rejected-texans-did-not-vote"
+        href: "#quote-votebeat-study-found-voters-primary"
       - phrase: the rate fell sharply after that first primary
-        href: "#chart-share-of-mail-ballots-rejected/texas-rate-fell-after-primary"
+        href: "#quote-npr-via-during-states-primary-march,u-s-mail-ballots-transmitted-transmitted,u-s-these-returned-ballots-percent"
       - phrase: Texas has stayed well above its 2020 rate and the national rate
-        href: "#chart-share-of-mail-ballots-rejected/texas-still-above-baseline"
+        href: "#quote-u-s-mail-ballots-transmitted-transmitted,u-s-mail-voting-mail-ballots,u-s-returned-mail-ballots-counted,u-s-mail-voting-mail-ballots-2,u-s-means-transmitted-mailed-ballots"
     verification:
       status: verified
       textHash: 68e117d24b22
@@ -87,11 +87,11 @@ cards:
       title: Flagged voters later shown to be citizens
     citations:
       - phrase: Most people Alabama made inactive as non-citizens in 2024 were citizens
-        href: "#chart-flags-reversed/alabama-2024"
+        href: "#quote-associated-press-under-august-initiative-secretary,supreme-court-critically-while-applicants-failed"
       - phrase: In Texas and Alabama, more citizens were wrongly flagged than people were referred or removed
-        href: "#chart-both-errors/both-errors-side-by-side"
+        href: "#quote-texas-secretary-office-texas-secretary-state,npr-via-tally-potential-noncitizens-about,associated-press-under-august-initiative-secretary"
       - phrase: Louisiana cut Black voters from about 44% of registered voters to under 1%
-        href: "#chart-louisiana-black-registrants/louisiana-registration-collapse"
+        href: "#quote-supreme-court-beginning-adoption-louisiana-constitution"
     verification:
       status: verified
       textHash: 96ef287bcc73
@@ -103,17 +103,17 @@ cards:
       title: Licence problems by age and income
     citations:
       - phrase: The young and poor are most likely to lack an up-to-date licence
-        href: "#chart-licence-by-age-income/licence-by-age-income"
+        href: "#quote-center-democracy-younger-americans-overall-far"
       - phrase: Black and Hispanic citizens are at least three times as likely as white citizens to have no licence
-        href: "#chart-licence-by-group/no-licence-by-race-party"
+        href: "#quote-center-democracy-over-quarter-black-adult,center-democracy-twenty-three-percent-democrats"
       - phrase: a national study found no clear fall in turnout
-        href: "#chart-turnout-overall/national-panel-no-turnout-effect"
+        href: "#quote-national-bureau-using-difference-differences-design-2"
       - phrase: it cannot rule out drops like those in Kansas and Tennessee
-        href: "#chart-turnout-overall/burden-without-turnout-effect"
+        href: "#quote-national-bureau-using-difference-differences-design-2,u-s-gao-conducted-quasi-experimental"
       - phrase: were biggest among young, newly registered and Black voters
-        href: "#chart-turnout-by-group/gao-larger-drops-young-new-black"
+        href: "#quote-u-s-age-kansas-turnout-effect"
       - phrase: Campaigns contacted more non-white voters
-        href: "#chart-turnout-by-group/mobilisation-may-offset"
+        href: "#quote-national-bureau-using-difference-differences-design-2"
     verification:
       status: verified
       textHash: ebacfc0b2d18
@@ -121,9 +121,9 @@ cards:
   - heading: So keep the sworn promise of citizenship, and back it with records checks that give notice
     citations:
       - phrase: the federal form's sworn statement of citizenship, made under penalty of perjury
-        href: "#chart-federal-laws/federal-form-sworn-citizenship"
+        href: "#quote-supreme-court-federal-form-developed-federal,just-news-house-representatives-wednesday-night,federal-register-i-within-days-date"
       - phrase: would require proof of citizenship to register
-        href: "#chart-federal-laws/save-america-act-provisions"
+        href: "#quote-just-news-house-representatives-wednesday-night"
     verification:
       status: verified
       textHash: 5d2f0c3c0f27

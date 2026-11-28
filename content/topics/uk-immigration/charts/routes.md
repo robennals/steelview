@@ -1,99 +1,16 @@
 ---
 formerly: immigration-against-the-long-run/routes
 sources:
-  - stance: supports
-    quote: >-
-      A provisionally estimated 813,000 people made a long-term move to the UK in year ending (YE) December 2025. Immigration dropped compared with our updated estimate for YE December 2024, when it was 1,012,000, continuing a downward trend from the peak of 1,469,000 in March 2023. … The line chart in Figure 2 shows there has been a drop in net migration since year ending (YE) March 2023, based on our most recent early estimates. Net migration in YE December 2025 was 171,000. This was down from the peak of 944,000 in YE March 2023.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: complicates
-    quote: |-
-      Net migration was 171,000 in 2025, lower than the levels seen during the 2010s and a sharp decline from the unusually high levels in 2022 and 2023. In 2025, 67% of non-EU immigration was for work and study purposes.
-
-      … This followed policy liberalisations made under the Conservative government. For example, it reintroduced a post-study work route – which likely made the UK more attractive to international students – opened new humanitarian visa routes for Ukrainians and Hong Kongers, and made care and senior care workers eligible for work visas. At the same time, immigration policy also interacted with other factors unrelated to immigration. UK universities recruited students overseas more actively as their financial situation deteriorated, and social care providers hired migrant workers to fill vacancies caused by low pay and poor working conditions in a sector with limited funding.
-
-      … These included visa restrictions on the family members of care workers and most international students.
-
-      … The current government introduced further restrictions on work visas and refugee family reunion in the second half of 2025, but these are not yet fully visible in the 2025 statistics.
-    title: Net migration to the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-27'
-  - stance: supports
-    quote: Health and Care Worker visas had fallen prior to the changes
-    title: Why do people come to the UK? Work
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-march-2026/why-do-people-come-to-the-uk-work
-    publisher: Home Office
-    date: '2026-07-16'
-  - stance: supports
-    quote: >-
-      Net migration for EU+ nationals in YE December 2025 was negative 42,000, it has been negative since YE June 2022.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: supports
-    quote: |-
-      Provisional net migration was 350,000 for non-EU+ nationals in YE December 2025, down from 511,000 a year earlier.
-
-      The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
-
-      Net migration for EU+ nationals in YE December 2025 was negative 42,000, it has been negative since YE June 2022.
-
-      … The immigration of EU+ and British nationals in the YE December 2025 was 76,000 and 110,000, falling slightly from 91,000 and 140,000, respectively, in the previous year.
-
-      … In YE December 2025, 246,000 British nationals left the UK, a slight decline of 4% from the updated YE December 2024 estimates of 257,000.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: supports
-    quote: >-
-      When looking at the reasons for immigration of non-EU+ nationals in YE December 2025, 47% came for study-related reasons, 23% for work-related reasons, 14% were asylum applicants, and 7% and 6% were for family- and humanitarian-related reasons, respectively.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: supports
-    quote: >-
-      In YE December 2025, 159,000 non-EU+ nationals who originally arrived on a study-related visa emigrated long-term. This accounts for 57% of all long-term emigration for non-EU+ nationals. This is likely because the large number of students who came to the UK after the coronavirus (COVID-19) pandemic have completed their studies and departed.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: complicates
-    quote: >-
-      the number of people immigrating for asylum was broadly stable, with a small increase to 88,000 in the year ending December 2025, from 87,000 the previous year; these estimates include people who claimed asylum after arriving via a regular route and by illegal entry routes, such as small boats
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
-  - stance: complicates
-    quote: >-
-      Asylum accounted for a further 14% of non-EU immigration—however, unlike other types of migrant, relatively few asylum migrants left the UK, so their impact on population growth will be larger than this.
-    title: Net migration to the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-27'
-  - stance: complicates
-    quote: >-
-      ONS estimates dating back to 1964 indicate that British net migration has been negative in all but one year (1985). In 2025, net emigration of British citizens was estimated at 136,000 (Figure 6), using an experimental new methodology that makes the figures particularly uncertain. According to the ONS, emigration of British citizens has been stable over time—the change in the data in Figure 6 results from a change of methodology, not a change in the underlying trend (see Understanding the evidence for more information). However, net emigration of British citizens has increased since 2022, because of fewer British people moving (back) to the UK.
-    title: Net migration to the UK
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/long-term-international-migration-flows-to-and-from-the-uk/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-27'
+  - office-national-provisionally-estimated-people-made
+  - migration-observatory-net-migration-lower-than
+  - home-office-health-care-worker-visas
+  - office-national-net-migration-eu-nationals
+  - office-national-provisional-net-migration-non
+  - office-national-when-looking-reasons-immigration
+  - office-national-ye-december-non-eu
+  - office-national-number-people-immigrating-asylum
+  - migration-observatory-asylum-accounted-further-non
+  - migration-observatory-ons-estimates-dating-back
 series:
   title: 'Net migration by route and nationality'
   subtitle: 'Non-EU+ by reason for coming, EU+ and British, 2019–2025'
@@ -110,16 +27,7 @@ series:
       label: '"EU" becomes "EU+", and the method changes'
       note: >-
         ONS: "Comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology." British estimates before this date rest on the International Passenger Survey, which ONS says undercounted British emigration.
-  source:
-    stance: supports
-    quote: >-
-      Table 4b: Long-term international immigration, emigration and net migration of non-EU+ nationals by reason, using new approach to producing migration estimates
-    title: 'Long-term international migration, December 2025: Table 4b'
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional
-    fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx
-    localFile: datasets/ons.gov.uk/may2026publicationspreadsheet.xlsx
-    publisher: Office for National Statistics
-    date: '2026-05-21'
+  source: office-national-table-4b-long-term
   events:
     - period: '2022'
       label: Ukraine routes open
@@ -138,16 +46,7 @@ series:
       valueLabel: Net long-term migration (arrivals minus departures)
       note: >-
         Non-EU+ lines come from Table 4b, by the reason a person originally came, so a student who leaves counts against Study. "Ukraine scheme" and "BN(O) route" are Table 4b's humanitarian sub-columns; "Other non-EU+" combines its resettlement and "other" columns. EU+ and British lines and the total come from Table 1. All values are rounded to the nearest thousand by ONS, so the parts can differ from the total by up to 2,000. Figures for the last four periods are provisional.
-      source:
-        stance: supports
-        quote: >-
-          Table 1: Long-term international migration into and out of the United Kingdom by nationality, using new approach to producing migration estimates
-        title: 'Long-term international migration, December 2025: Table 1'
-        url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional
-        fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional/yearendingdecember2025/may2026publicationspreadsheet.xlsx
-        localFile: datasets/ons.gov.uk/may2026publicationspreadsheet.xlsx
-        publisher: Office for National Statistics
-        date: '2026-05-21'
+      source: office-national-table-long-term-international
       lines:
         - name: Work
           points:

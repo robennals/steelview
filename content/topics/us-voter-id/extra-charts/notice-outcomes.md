@@ -1,15 +1,7 @@
 ---
 formerly: voter-roll-maintenance/notice-outcomes
 sources:
-  - stance: complicates
-    quote: |-
-      Nationally, 38,803,086 confirmation notices were sent between the 2022 general election and the month before the 2024 general election, accounting for 19.1% of the active voters reported by states in 2024. This percentage was higher than what was reported by states in 2022 (13.7%) and in 2020 (14.3%). Table 1 shows that unreturned confirmation notices accounted for 68.9% of the total confirmation notices sent.
-
-      … States reported that 8.5% of confirmation notices were returned as undeliverable, and confirmation notices returned by voters accounted for the lowest percentages of confirmation notices sent (see Table 1).
-    title: 'Errata Note: 2024 EAVS Comprehensive Report and Accompanying Dataset'
-    url: https://www.eac.gov/sites/default/files/2026-02/Errata_Note_2024_EAVS_v2.pdf
-    publisher: U.S. Election Assistance Commission
-    date: '2026-02-12'
+  - u-s-nationally-confirmation-notices-were
 comparison:
   title: What happened to confirmation notices
   subtitle: 'US, 2022–24, as a share of notices sent'

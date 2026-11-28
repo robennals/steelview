@@ -1,13 +1,7 @@
 ---
 formerly: integration-outcomes/netherlands-by-motive
 sources:
-  - stance: supports
-    quote: >-
-      Only labour migration generates a positive net contribution of, on average, €125,000 per immigrant. Study migration shows, on average, a negative net contribution of €75,000. Family migration shows, on average, a negative net contribution of about €275,000 per immigrant. Asylum migration shows a negative figure as well, amounting to an average of €475,000 per immigrant.
-    title: 'Borderless Welfare State: The Consequences of Immigration for Public Finances (English summary of Grenzeloze verzorgingsstaat)'
-    url: https://www.wyniasweek.nl/wp-content/uploads/2021/03/Grenzeloze_Verzorgingsstaat.pdf
-    publisher: 'Jan van de Beek, Hans Roodenburg, Joop Hartog and Gerrit Kreffer (demo-demo uitgever)'
-    date: '2021-03'
+  - jan-van-only-labour-migration-generates
 comparison:
   title: 'Netherlands: fiscal contribution by motive'
   subtitle: '€ thousand per immigrant over a lifetime, by reason for migrating'

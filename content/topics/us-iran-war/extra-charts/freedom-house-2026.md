@@ -2,49 +2,9 @@
 formerly: iran-government-and-its-people/freedom-house-2026
 sources:
   # 7
-  - stance: supports
-    quote: |-
-      Freedom in the World 2026
-      Iran
-      Not Free 10/100
-
-      PR Political Rights | CL Civil Liberties | Last Year's Score & Status
-      4/40 | 6/60 | 11/100 Not Free
-
-      Authorities responded harshly to the Woman, Life, Freedom movement, which began in 2022 with a series of protests to denounce state violence against women following the death of Jina Mahsa Amini, a 22-year-old Kurdish woman who had been arrested and beaten in Tehran for allegedly wearing her hijab improperly. To suppress the demonstrations, security forces used lethal force and allegedly engaged in rape and other forms of sexual violence against detainees. In early 2024, a United Nations fact-finding mission reported that at least 551 protesters had been killed.
-
-      A new wave of protests erupted across the country in late December 2025, when merchants, students, and other groups of citizens mobilized to demand government action or wholesale political change in the face of soaring inflation, a collapsing currency, and other dire economic and policy problems. Security officials used force and threats of harsh punishment in their attempts to disperse the assemblies, though President Pezeshkian initially acknowledged the protesters’ grievances and urged “dialogue” on how to address them. …
-
-      In 2023, the parliament approved a bill that would impose heavier penalties, including steeper fines and longer prison terms, on women who do not wear the hijab. Implementation was scheduled to begin in December 2024, but it was paused by the Pezeshkian administration and remained pending during 2025. Widespread defiance of the hijab mandate continued, and in December 2025 authorities arrested the organizers of a marathon on Kish Island in which many women competed without a headscarf.
-    title: 'Freedom in the World 2026: Iran'
-    url: https://freedomhouse.org/country/iran/freedom-world/2026
-    publisher: Freedom House
-    date: '2026'
-  # 8
-  - stance: complicates
-    quote: |-
-      Freedom in the World 2026
-      Saudi Arabia
-      Not Free 9/100
-
-      PR Political Rights | CL Civil Liberties | Last Year's Score & Status
-      1/40 | 8/60 | 9/100 Not Free
-    title: 'Freedom in the World 2026: Saudi Arabia'
-    url: https://freedomhouse.org/country/saudi-arabia/freedom-world/2026
-    publisher: Freedom House
-    date: '2026'
-  # 9
-  - stance: complicates
-    quote: |-
-      Freedom House rates people’s access to political rights and civil liberties in 208 countries and territories through its annual Freedom in the World report. …
-
-      Country or Territory | Freedom in the World Score | Political Rights | Civil Liberties | Freedom on the Net Score | Obstacles to Access | Limits on Content | Violations of User Rights
-      Iran | 10/100 Not Free | 4 | 6 | 9/100 Not Free | 5 | 3 | 1
-      Saudi Arabia | 9/100 Not Free | 1 | 8 | 25/100 Not Free | 13 | 7 | 5
-    title: 'Countries and Territories (Freedom in the World scores)'
-    url: https://freedomhouse.org/country/scores
-    publisher: Freedom House
-    date: '2026'
+  - freedom-house-freedom-world-iran-not
+  - freedom-house-freedom-world-saudi-arabia
+  - freedom-house-freedom-house-rates-peoples
 comparison:
   title: 'Freedom in the World scores'
   subtitle: 'Freedom House, 195 countries, 2026 edition (covering 2025)'

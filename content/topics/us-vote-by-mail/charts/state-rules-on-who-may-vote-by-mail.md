@@ -2,40 +2,8 @@
 formerly: mail-voting-use-and-effects/state-rules
 sources:
   # 11
-  - stance: supports
-    quote: |-
-      Eight states and Washington, D.C., allow all elections to be conducted entirely by mail: California, Colorado, Hawaii, Nevada, Oregon, Utah, Vermont and Washington state. Two states permit counties to opt into conducting elections by mail: Nebraska and North Dakota. ...
-
-      Table 18a: States That Conduct All Elections by Mail
-
-      State | Statute | Year Enacted | Year Implemented | Bill Number
-      California | Cal. Election Code § 3000.5 | 2021 | 2022 | AB 37
-      Colorado | Colo. Rev. Stat. § 1-5-401 | 2013 | 2014 | HB 1303
-      District of Columbia | D.C. Code § 1–1001.05 | 2022 | 2023 | D.C. Law 24-342
-      Hawaii | Hawaii Rev. Stat. § 11-101 | 2019 | 2020 | HB 1248
-      Nevada | Nev. Rev. Stat. § 293.269911 | 2021 | 2022 | AB 321
-      Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
-      Utah | Utah Code Ann. § 20A-3a-202 | 2012 (Counties permitted to choose) | 2019 (The first year all counties opted for mostly mail elections) | HB 172
-      Vermont | Vt. Stat. Ann. tit. 17, § 2537a (General elections only.) | 2021 | 2022 | SB 15
-      Washington | Wash. Rev. Code § 29A.40.010 | 2011 | 2012 | HB 5124
-    title: 'Table 18: States With Mostly Mail Elections (with Table 18a, year enacted and year implemented)'
-    url: https://www.ncsl.org/elections-and-campaigns/table-18-states-with-all-mail-elections
-    publisher: National Conference of State Legislatures
-    date: '2026-08-07'
-  # 12
-  - stance: complicates
-    quote: |-
-      for voting by mail:
-      - requires a registered voter who has a Utah driver license or a state identification card to place to last four digits of the card's number on the return envelope, and permits a voter to enter the last four digits of the voter's social security number as an alternate form of identification;
-      - until 2029, permits a voter's identity to be verified using signature comparison, if the voter doesn't enter the digits described in the preceding paragraph;
-      - beginning in 2029, provides that if a voter does not have a Utah driver license, a Utah state identification card, or a social security card, the voter may provide identification by including a photocopy of certain forms of identification in the return envelope;
-      - beginning in 2029, if a voter does not have a type of identification described in the preceding two paragraphs, requires the voter to vote in person, unless the voter qualifies for certain exceptions;
-      - subject to certain exceptions, provides that, beginning in 2029, a voter will not receive a ballot by mail unless the voter requests to receive a ballot by mail;
-      - provides that a request to receive a ballot by mail remains in effect for eight years unless the voter takes certain action that results in termination of the request;
-    title: 'H.B. 300 Amendments to Election Law (Enrolled Copy), 2025 General Session'
-    url: https://le.utah.gov/Session/2025/bills/enrolled/HB0300.pdf
-    publisher: Utah State Legislature
-    date: '2025'
+  - national-conference-eight-states-washington-d
+  - utah-state-voting-mail-requires-registered
 series:
   title: 'State rules on who may vote by mail'
   subtitle: 'Number of states under each rule, 2016–2026'
@@ -65,22 +33,7 @@ series:
       label: 'Utah votes to end automatic mail ballots from 2029'
       note: 'From 2029 a Utah voter gets a mail ballot only on request; a request lasts eight years.'
       source: 2
-  source:
-    stance: supports
-    quote: |-
-      Table 1: Absentee/Mail Voting Eligibility and Excuses
-
-      Date/Election | No-excuse absentee or all-mail elections | Excuse required | COVID-19 excuse added for 2020 election
-      November 2016 | 30 states and D.C. | 20 states | N/A
-      January 2020 | 32 states and D.C. | 18 states | N/A
-      November 2020 | 38 states and D.C. | 2 states | 10 states
-      November 2022 | 35 states and D.C. | 15 states | N/A
-      November 2024 | 36 states and D.C. | 14 states | N/A
-      November 2026 (expected) | 37 states and D.C. | 13 states | N/A
-    title: 'Evolution of Absentee/Mail Voting Laws 2016–2026, Table 1 (columns: no-excuse absentee or all-mail elections | excuse required | COVID-19 excuse added for 2020 election)'
-    url: https://www.ncsl.org/elections-and-campaigns/evolution-of-absentee-mail-voting-laws-2016-2026
-    publisher: National Conference of State Legislatures
-    date: '2026-08-26'
+  source: national-conference-table-absentee-mail-voting-2
   readings:
     - id: state-rule-counts
       label: 'Number of states'

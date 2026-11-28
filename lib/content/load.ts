@@ -6,6 +6,7 @@ import type { z } from 'zod';
 import {
   chartFileSchema,
   factSchema,
+  quoteFileSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
   topicFrontmatterSchema,
@@ -13,7 +14,8 @@ import {
 import { evidenceErrors, validateTopic } from './validate';
 import { cardParagraphErrors, cardVisualErrors, repeatedCardVisualErrors } from './walkthrough';
 import { joinViewpoint, viewpointLinksSchema, type ViewpointLinks } from './viewpoint-links';
-import type { Topic, Item, Fact, Viewpoint } from './types';
+import type { Topic, Item, Fact, Source, TopicQuote, Viewpoint } from './types';
+import { quotesChart } from './quotes';
 
 const CONTENT_ROOT = path.join(process.cwd(), 'content', 'topics');
 
@@ -78,19 +80,64 @@ async function readItems<T extends Record<string, unknown>>(
   );
 }
 
+/** The quotes in `dir`, `quotes/` or `extra-quotes/`: one `<id>.yaml` each. */
+async function readQuotes(dir: string): Promise<TopicQuote[]> {
+  let names: string[];
+  try {
+    names = await readdir(dir);
+  } catch (err) {
+    if (err instanceof Error && 'code' in err && err.code === 'ENOENT') return [];
+    throw err;
+  }
+  return Promise.all(names.filter(n => n.endsWith('.yaml')).sort().map(async name => {
+    const file = path.join(dir, name);
+    const parsed = quoteFileSchema.safeParse(parseYaml(await readFile(file, 'utf8')));
+    if (!parsed.success) throw new ContentError(`${file}: ${formatIssues(parsed.error)}`);
+    return { ...parsed.data, id: path.basename(name, '.yaml') };
+  }));
+}
+
+/** A quote as a chart cites it: the source it is, under its id. */
+function asSource({ id, stance, quote, quoteUnit, title, url, fileUrl, localFile, publisher, date }: TopicQuote): Source {
+  return { id, stance, quote, quoteUnit, title, url, fileUrl, localFile, publisher, date };
+}
+
+/**
+ * A chart's quote references, `sources: [<id>, …]` and a series', reading's or
+ * line's `source: <id>`, as the sources they name. A number stays: it is a
+ * footnote into those sources.
+ */
+function resolveQuotes(node: unknown, quotes: ReadonlyMap<string, TopicQuote>, file: string): unknown {
+  const lookup = (id: string) => {
+    const quote = quotes.get(id);
+    if (!quote) throw new ContentError(`${file}: cites quote "${id}", which is in neither quotes/ nor extra-quotes/`);
+    return asSource(quote);
+  };
+  if (Array.isArray(node)) return node.map(item => resolveQuotes(item, quotes, file));
+  if (!node || typeof node !== 'object') return node;
+  return Object.fromEntries(Object.entries(node).map(([key, value]) => [
+    key,
+    key === 'source' && typeof value === 'string' ? lookup(value) : resolveQuotes(value, quotes, file),
+  ]));
+}
+
 /**
  * A chart file's frontmatter in the shape the renderer reads (`factSchema`):
  * its one chart filed, under the file's id, as the only additional series,
- * comparison or figure. Problems are reported where the author wrote them,
- * `figure.items.0…`, not where the chart was filed.
+ * comparison or figure, and its quote ids resolved to the quotes they name.
+ * Problems are reported where the author wrote them, `figure.items.0…`, not
+ * where the chart was filed.
  */
-export function chartAsFact(data: Record<string, unknown>, id: string, file: string): Record<string, unknown> {
+export function chartAsFact(data: Record<string, unknown>, id: string, file: string, quotes: ReadonlyMap<string, TopicQuote>): Record<string, unknown> {
   const shape = chartFileSchema.safeParse(data);
   if (!shape.success) throw new ContentError(`${file}: ${formatIssues(shape.error)}`);
-  const { series, comparison, figure, ...rest } = shape.data;
+  const { series, comparison, figure, sources, ...rest } = shape.data;
+  const ids = sources ?? [];
+  if (!Array.isArray(ids) || ids.some(n => typeof n !== 'string')) throw new ContentError(`${file}: sources: list the ids of the quotes the chart cites`);
   const filed = {
     ...rest,
-    ...(series && { additionalSeries: [{ ...series, id }] }),
+    sources: ids.map(quoteId => resolveQuotes({ source: quoteId }, quotes, file)).map(wrapped => (wrapped as { source: Source }).source),
+    ...(series && { additionalSeries: [{ ...(resolveQuotes(series, quotes, file) as object), id }] }),
     ...(comparison && { comparisons: [{ ...comparison, id }] }),
     ...(figure && { figures: [{ ...figure, id }] }),
   };
@@ -104,9 +151,9 @@ export function chartAsFact(data: Record<string, unknown>, id: string, file: str
   throw new ContentError(`${file}: ${parsed.error.issues.map(i => `${where(i.path) || '(root)'}: ${i.message}`).join('; ')}`);
 }
 
-/** Read the chart files in `dir`: `charts/` or `extra-charts/`. */
-function readCharts(dir: string): Promise<Fact[]> {
-  return readItems(dir, factSchema, chartAsFact);
+/** Read the chart files in `dir`, `charts/` or `extra-charts/`, citing `quotes`. */
+function readCharts(dir: string, quotes: ReadonlyMap<string, TopicQuote>): Promise<Fact[]> {
+  return readItems(dir, factSchema, (data, id, file) => chartAsFact(data, id, file, quotes));
 }
 
 /**
@@ -185,13 +232,20 @@ export async function loadTopic(
 
   const viewpoints = await readViewpoints(path.join(dir, 'viewpoints'));
   sortViewpoints(viewpoints);
+  const quotes = await readQuotes(path.join(dir, 'quotes'));
+  const extraQuotes = await readQuotes(path.join(dir, 'extra-quotes'));
+  const allQuotes = new Map([...quotes, ...extraQuotes].map(quote => [quote.id, quote]));
+  const charts = await readCharts(path.join(dir, 'charts'), allQuotes);
 
   const topic: Topic = {
     ...parsed.data,
     slug,
     intro: content.trim(),
-    facts: await readCharts(path.join(dir, 'charts')),
-    extraCharts: await readCharts(path.join(dir, 'extra-charts')),
+    // The topic's one chart of quotes, which every quote citation and card of quotes opens.
+    facts: [...charts, ...(quotes.length > 0 ? [quotesChart(quotes)] : [])],
+    extraCharts: await readCharts(path.join(dir, 'extra-charts'), allQuotes),
+    quotes,
+    extraQuotes,
     viewpoints,
     cruxes: await readItems(path.join(dir, 'cruxes'), cruxFrontmatterSchema),
   };

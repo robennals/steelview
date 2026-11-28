@@ -1,27 +1,9 @@
 ---
 formerly: removals-and-what-stops-them/fnos-community-dataset
 sources:
-  - stance: complicates
-    quote: >-
-      The government does not publish data on either the proportion of FNOs removed or the status of those removed. However, available figures show that the number of FNO removals declined between 2017 and 2021. The Home Office has attributed this fall to several factors, including a 2017 Supreme Court judgement that prevented FNOs from being returned before appeals had been reviewed by the courts, a 2019 legal challenge that led to charter flights being suspended, and removal restrictions implemented during the pandemic.
-    title: Migrants and crime in the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-and-crime-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-08-18'
-  - stance: supports
-    quote: >-
-      One indication that FNO removals may not have kept pace with prison releases is that the number of deportable offenders living in the community has risen (i.e., people who were neither in prison nor immigration detention, and had not been granted the right to remain in the UK long term on human rights or other grounds) (Figure 10). The size of this group grew by 36% from the end of 2022 to March 2026, equivalent to 1,600 people per year.
-    title: Migrants and crime in the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-and-crime-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-08-18'
-  - stance: supports
-    quote: >-
-      The latest statistics on ‘FNOs in the Community’ show there were 21,294 FNOs subject to deportation being monitored in the community at the end of June 2026, which is an increase of 12% from end June 2025 (18,993), and an increase of 6% from end March 2026 (20,027). The substantial increase since last year mainly occurred since March 2026, coinciding with changes introduced through the Sentencing Act 2026.
-    title: 'Immigration system statistics, year ending June 2026: How many people are detained under immigration powers in the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-detained-under-immigration-powers-in-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
+  - migration-observatory-government-does-not-publish
+  - migration-observatory-one-indication-fno-removals
+  - home-office-latest-statistics-fnos-community
 series:
   title: 'Foreign offenders in the community'
   subtitle: 'Liable to deportation, out of prison or detention, UK, 2012–2026'
@@ -38,16 +20,7 @@ series:
       label: Non-criteria cases added
       note: >-
         Home Office: "These figures include ‘criteria’ cases which meet the legislative criteria for automatic deportation and ‘non-criteria’ cases, which don’t. For non-criteria cases, removal is nevertheless being pursued by the Home Office due to wider considerations. These figures are not directly comparable to those produced historically, as these included criteria cases only."
-  source:
-    stance: supports
-    quote: >-
-      FNO_08: FNOs subject to deportation action living in the community and the length of time since the end of their custodial sentence
-    title: 'Immigration Enforcement transparency data, Q2 2026 (FNO_08 and FNO_08a)'
-    url: https://www.gov.uk/government/statistical-data-sets/migration-transparency-data
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a900e74df4246cf45e465cd/immigration-enforcement-data-apr-to-jun-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/immigration-enforcement-data-apr-to-jun-2026.ods
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-fno-fnos-subject-deportation
   readings:
     - id: fnos-community
       label: Offenders in the community

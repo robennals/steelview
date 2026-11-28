@@ -1,14 +1,7 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/monthly
 sources:
-  - stance: complicates
-    quote: >-
-      Small boat arrival numbers fluctuate, often due to changes in the weather. Warmer summer months typically see higher numbers due to more favourable crossing conditions. Comparisons of arrivals between months or years should take this seasonality and differences in weather conditions into account and we do not advise making comparisons between short periods or different times of the year.
-    title: How many people come to the UK via illegal entry routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-    publisher: Home Office
-    date: '2026-08-27'
+  - home-office-small-boat-arrival-numbers
 series:
   title: 'Small-boat arrivals by month'
   subtitle: 'UK, January 2018 to 22 October 2026'
@@ -20,17 +13,7 @@ series:
     to: 2026-10
     note: Monthly sums of the daily series (1 January 2018 to 22 October 2026).
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      1. These statistics are taken from provisional operational data and are subject to change. They may differ from figures published in the final official statistics on Illegal entry routes to the UK, which will have undergone a more thorough quality assurance process.
-    title: >-
-      Migrants detected crossing the English Channel in small boats: time series (23 October 2026)
-    url: https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats
-    fileUrl: https://assets.publishing.service.gov.uk/media/6adb41a0b62d80a107bc5c3f/23_October_2026_Small_boats_-_time_series.ods
-    localFile: datasets/assets.publishing.service.gov.uk/23_October_2026_Small_boats_-_time_series.ods
-    publisher: Home Office
-    date: '2026-10-23'
+  source: home-office-these-statistics-taken-provisional
   readings:
     - id: monthly-people
       label: People

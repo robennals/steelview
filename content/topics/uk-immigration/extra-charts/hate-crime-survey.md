@@ -1,39 +1,10 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/hate-crime-survey
 sources:
-  - stance: complicates
-    quote: >-
-      Over the longer-term, the CSEW has shown a fall in hate crime incidents with the latest estimate 43% below that from the April 2007 to March 2009 CSEW (down from 307,000 to 176,000). The latest estimate was also lower than a decade ago (down 21% from 222,000 in the April 2012 to March 2015 survey). There were no statistically significant differences in the last 3 CSEW hate crime estimates (184,000, 190,000 and 176,000 incidents per year; Figure 3.1; Appendix Table 8).
-    title: 'Hate crime, England and Wales, year ending March 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2025/hate-crime-england-and-wales-year-ending-march-2025
-    publisher: Home Office
-    date: '2025-10-09'
-  - stance: complicates
-    quote: >-
-      Trends in police recorded and CSEW hate crime have been notably different over the time periods that both data sources are available. Police recorded hate crime has risen, while the CSEW has shown a fall over the longer-term. The main reason for this difference will be due to the improvements to recording processes and practices made by the police since 2014.
-    title: 'Hate crime, England and Wales, year ending March 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2025/hate-crime-england-and-wales-year-ending-march-2025
-    publisher: Home Office
-    date: '2025-10-09'
-  - stance: supports
-    quote: >-
-      Appendix Table 8: Number of CSEW incidents of hate crime, by hate crime strand, adults aged 16 and over, England and Wales, April 2007 to March 2025 … Hate crime excluding fraud and computer misuse … 307 … 266 … 222 … 184 … 190 … 176 … Race … 151 … 149 … 106 … 101 … 104 … 93
-    title: 'Hate crime, England and Wales, 2024 to 2025: appendix tables (table 8)'
-    url: https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2025
-    fileUrl: https://assets.publishing.service.gov.uk/media/68e4bafdc487360cc70ca189/hate-crime-england-and-wales-2024-to-2025-appendix-tables.ods
-    localFile: datasets/assets.publishing.service.gov.uk/hate-crime-england-and-wales-2024-to-2025-appendix-tables.ods
-    publisher: Home Office
-    date: '2025-10-09'
-  - stance: complicates
-    quote: >-
-      These are the first published estimates since the Hate Crime, England and Wales, year ending March 2020 release. This is because the face-to-face survey was suspended due to public health restrictions during the COVID-19 pandemic. In contrast to police recorded crime, the CSEW is unaffected by changes in police recording practices, reporting rates or police activity, and it includes crimes that do not come to the attention of the police. However, the CSEW does not cover crimes against businesses or those not resident in households (for example, short-term visitors, or people living in institutions – such as care homes). It also excludes homicides and crimes that are termed ‘victimless’, such as many public order offences, which account for over half of police recorded hate crime.
-    title: 'Hate crime, England and Wales, year ending March 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2025/hate-crime-england-and-wales-year-ending-march-2025
-    publisher: Home Office
-    date: '2025-10-09'
+  - home-office-over-longer-term-csew
+  - home-office-trends-police-recorded-csew
+  - home-office-appendix-table-number-csew
+  - home-office-these-first-published-estimates
 figure:
   kind: barChart
   title: 'Hate crime in the crime survey'

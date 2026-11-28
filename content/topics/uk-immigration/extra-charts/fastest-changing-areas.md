@@ -1,26 +1,9 @@
 ---
 formerly: integration-outcomes/fastest-changing-areas
 sources:
-  - stance: supports
-    quote: >-
-      This dataset provides Census 2021 estimates that classify usual residents in England and Wales by their country of birth. The estimates are as at Census Day, 21 March 2021.
-    title: 'TS004 - Country of birth (Census 2021), local authority districts'
-    url: https://www.nomisweb.co.uk/datasets/c2021ts004
-    publisher: Office for National Statistics (Nomis)
-    date: '2022-11-02'
-  - stance: supports
-    quote: >-
-      This dataset provides 2011 estimates that classify usual residents in England and Wales by country of birth. The estimates are as at census day, 27 March 2011.
-    title: 'QS203EW - Country of birth (detailed) (2011 Census), local authority districts'
-    url: https://www.nomisweb.co.uk/census/2011/qs203ew
-    publisher: Office for National Statistics (Nomis)
-    date: '2013-01-30'
-  - stance: supports
-    quote: Out of the 59.6 million usual residents in England and Wales in 2021, 49.6 million (83.2%) were born in the UK and 10.0 million (16.8%) were born outside the UK. This means that about one in six people in England and Wales were born outside the UK. The size of the non-UK born population has risen since 2011, when it was 7.5 million (13.4%).
-    title: "International migration, England and Wales: Census 2021"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/internationalmigrationenglandandwales/census2021
-    publisher: Office for National Statistics
-    date: 2022-11-02
+  - office-national-dataset-provides-census-estimates
+  - office-national-dataset-provides-estimates-classify
+  - office-national-out-million-usual-residents
 comparison:
   title: 'Rise in the foreign-born share, by area'
   subtitle: 'Percentage points, local areas, England and Wales, 2011–2021'

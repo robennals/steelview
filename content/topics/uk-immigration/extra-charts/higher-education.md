@@ -1,20 +1,8 @@
 ---
 formerly: integration-outcomes/higher-education
 sources:
-  - stance: supports
-    quote: >-
-      in 2024, students from the Chinese ethnic group had the highest entry rate into higher education (66.1%) and White students had the lowest (29.8%)
-    title: Entry rates into higher education (Ethnicity facts and figures)
-    url: https://www.ethnicity-facts-figures.service.gov.uk/education-skills-and-training/higher-education/entry-rates-into-higher-education/latest/
-    publisher: Department for Education (Ethnicity facts and figures)
-    date: '2025-07-09'
-  - stance: supports
-    quote: >-
-      Recent research shows that young people from almost all ethnic minority backgrounds were more likely to go to university by age 19 than White British pupils. This was the case even when accounting for prior attainment or socio-economic background.
-    title: Entry rates into higher education (Ethnicity facts and figures)
-    url: https://www.ethnicity-facts-figures.service.gov.uk/education-skills-and-training/higher-education/entry-rates-into-higher-education/latest/
-    publisher: Department for Education (Ethnicity facts and figures)
-    date: '2025-07-09'
+  - department-education-students-chinese-ethnic-group
+  - department-education-recent-research-shows-young
 series:
   title: 'Higher education entry at 18'
   subtitle: 'By ethnic group, English state-school pupils, 2006–2024'
@@ -27,16 +15,7 @@ series:
     note: >-
       The full range of the published series. Students whose ethnicity is not known are excluded, and students who do not match across school and UCAS records are dropped, which the publisher says makes the estimates likely to be lower than the real value.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Percentages and number of state school pupils aged 18 years who were accepted to higher education in the UK, by ethnicity over time
-    title: 'Entry rates into higher education (Ethnicity facts and figures): by ethnicity over time'
-    url: https://www.ethnicity-facts-figures.service.gov.uk/education-skills-and-training/higher-education/entry-rates-into-higher-education/latest
-    fileUrl: https://www.ethnicity-facts-figures.service.gov.uk/education-skills-and-training/higher-education/entry-rates-into-higher-education/latest/downloads/by-ethnicity-over-time-table.csv
-    localFile: datasets/ethnicity-facts-figures.service.gov.uk/higher-education-by-ethnicity-over-time-table.csv
-    publisher: Department for Education (Ethnicity facts and figures)
-    date: '2025-07-09'
+  source: department-education-percentages-number-state-school
   readings:
     - id: higher-education-entry
       label: Entry rate at 18

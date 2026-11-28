@@ -1,33 +1,10 @@
 ---
 formerly: integration-outcomes/norway-by-region
 sources:
-  - stance: supports
-    quote: >-
-      This present value of increased net public spending is NOK 4.1 million when expressed in 2012 values. Correspondingly, present values of net spending increases for R1 and R2 immigration are NOK -0.8 and 0.8 million respectively in 2012 values.
-    title: The effects of more immigrants on public finances
-    url: https://www.ssb.no/en/offentlig-sektor/artikler-og-publikasjoner/the-effects-of-more-immigrants-on-public-finances
-    publisher: Statistics Norway (SSB)
-    date: '2014-12-19'
-  - stance: complicates
-    quote: >-
-      In the calculations that are commented on below, the immigrants’ children are assumed to have the same economic behaviour as the non-immigrants. [...] This means that persons of the same age and gender on average use all public services to the same extent regardless of reason for residence or country of origin. This assumption on its own probably entails an underestimation of public spending on refugees.
-    title: The effects of more immigrants on public finances
-    url: https://www.ssb.no/en/offentlig-sektor/artikler-og-publikasjoner/the-effects-of-more-immigrants-on-public-finances
-    publisher: Statistics Norway (SSB)
-    date: '2014-12-19'
-  - stance: complicates
-    quote: >-
-      The immigrants are from the country groups: R1 (Western Europe, North America, Australia and New Zealand), R2 (Eastern European EU countries) and R3 (rest of the world). The groups from R1 and R2 include large numbers of labour immigrants and family immigrants. Group R3 is very heterogeneous, partly because it includes most of the refugees.
-    title: The effects of more immigrants on public finances
-    url: https://www.ssb.no/en/offentlig-sektor/artikler-og-publikasjoner/the-effects-of-more-immigrants-on-public-finances
-    publisher: Statistics Norway (SSB)
-    date: '2014-12-19'
-  - stance: supports
-    quote: A high proportion of migrants had English as a main language or speak it well or very well; this can be seen by most recent year of arrival in Figure 9. Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well.
-    title: "Analysis of social characteristics of international migrants living in England and Wales: Census 2021"
-    url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/analysisofsocialcharacteristicsofinternationalmigrantslivinginenglandandwales/census2021
-    publisher: Office for National Statistics
-    date: 2023-09-18
+  - statistics-norway-present-value-increased-net
+  - statistics-norway-calculations-commented-below-immigrants
+  - statistics-norway-immigrants-country-groups-r1
+  - office-national-high-proportion-migrants-had
 comparison:
   title: 'Norway: fiscal effect of extra immigrants'
   subtitle: 'NOK million per immigrant arriving in 2015, by country group'

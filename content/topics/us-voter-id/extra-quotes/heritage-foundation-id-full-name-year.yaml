@@ -1,0 +1,10 @@
+quote: |-
+  id | full_name | year | outcome | source | case_type | fraud_type | fraud_type_code | state
+  200330 | Barry Morphew | 2022 | Barry Morphew was charged with one count of forgery and one count of a mail-in ballot offense after submitting a completed absentee ballot on behalf of his missing wife during the 2020 general election in Chaffee County. Morphew told the FBI he submitted the fraudulent ballot because he "wanted Trump to win." He pleaded guilty to one felony charge of forgery and was sentenced to one year of probation. He was also fined and assessed court costs of $600. | https://herit.ag/3dwxSnD,https://herit.ag/3A0olNf | Criminal Conviction | Fraudulent use of absentee ballots ,Impersonation at the polls | FUAB, IFAP | CO
+stance: complicates
+title: Election Fraud Map cases (data file vfdb.csv, archived 27 July 2026)
+url: https://electionfraud.heritage.org/
+fileUrl: https://web.archive.org/web/20260727163153/https://electionfraud.heritage.org/static/data/vfdb.csv
+localFile: datasets/electionfraud.heritage.org/vfdb.csv
+publisher: The Heritage Foundation
+date: 2026-07-27

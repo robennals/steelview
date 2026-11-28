@@ -1,114 +1,19 @@
 ---
 formerly: work-and-study-routes/social-care-workforce
 sources:
-  - stance: supports
-    quote: >-
-      In March/April 2024, the SOL was replaced by the Immigration Salary List. In addition, restrictions were added that allowed only employers regulated by the CQC to sponsor care workers and senior care workers, the salary threshold was increased for newly sponsored Health and Care Worker visa holders, and dependants were no longer able to accompany or join care workers or senior care workers. Following these changes, the estimated number of people starting direct care providing roles in the independent sector, after having arrived in the UK, showed a large decrease from 105,000 in 2023/24, to 30,000 in 2025/26.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: >-
-      The vacancy rate reached a peak of 10.4% in 2021/22, the highest rate since records began in 2012/13. Since then, the rate has steadily decreased to 6.1% in 2025/26, one percentage point lower than in 2018/19.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: >-
-      From March to August 2026, the vacancy rate has stayed consistently between 6.4% and 6.1%.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: >-
-      Between 2022/23 and 2025/26, there were substantially more people recruited internationally compared to 2021/22 or earlier, which has played a part in the increase in filled posts and the reduction in vacant posts seen over the period. Between 2024/25 and 2025/26, the number of filled posts increased by around 22,000 and the number of vacant posts decreased by around 11,500. During the same period, 30,000 staff arrived from outside the UK to work in the sector.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: complicates
-    quote: >-
-      In recent years, changes in economic inactivity and job-seeking behaviour may have affected the number of people available to work in the sector. At the same time, vacancies across the wider economy fell, which may have reduced competition for workers from other sectors. Together, these factors may have supported recruitment activity and contributed to improvements in adult social care vacancy rates.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: >-
-      Between April 2026 and June 2026, there were around 2,000 people recruited internationally.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: |-
-      - The estimated number of internationally recruited workers in 2025/26 was 30,000 – a decrease from 50,000 the previous year. This in part was due to the closure of the Health and Care Worker visa route to new overseas applicants from July 2025.
-      - An estimated 150,000 posts were filled by people employed on the Health and Care Worker visa as at March 2026, working in direct care roles at establishments regulated by the Care Quality Commission (CQC) in the independent sector.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: >-
-      The vacancy rate for employers with direct care workers recruited internationally decreased by 4.3 percentage points between March 2022 and March 2026, from 9.9% to 5.6%.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: >-
-      Domestic recruitment remains challenging for the sector. The overall number of posts filled by British workers across all job roles decreased from 85% of the workforce in 2020/21, to 67% in 2025/26. This is a decrease of 130,000 posts over the period, including 40,000 over the last year.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: complicates
-    quote: >-
-      The proportion of workers with a British nationality in the local authority and independent sectors has decreased from 83% in 2021/22 to 65% in 2025/26. This equates to around 107,000 fewer posts filled by people with a British nationality.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: supports
-    quote: |-
-      - The median hourly rate for care workers and support workers in March 2026 was £12.60, which was 39p higher than the National Living Wage (NLW) (£12.21).
-      - The median care worker and support worker hourly rate has nominally increased by 60p (5.0%) since March 2025; however, taking inflation into account, it has increased in real terms by 20p (1.6%).
-      - Care workers and support workers had lower hourly rates (median - £12.60) compared to Band 3 NHS Healthcare Assistants (HCAs) who were new in role (£12.75); however, they were paid more than those in Band 2 who were new in role (£12.51).
-      - Care workers and support workers with five or more years’ experience were, on average, earning around 12p more per hour than those with less than one year’s experience. This is considerably lower than in March 2016, when the gap was 33p per hour.
-    title: The state of the adult social care sector and workforce in England, 2026
-    url: >-
-      https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/The-state-of-the-adult-social-care-sector-and-workforce-in-England-2026.pdf
-    publisher: Skills for Care
-    date: '2026-10-14'
-  - stance: complicates
-    quote: >-
-      However, as we stated at the time, the underlying cause of these workforce difficulties is the underfunding of the social care sector. We recommended the addition of care workers to the H&CW visa as part of a package of 19 other recommendations. We were clear that immigration could not solve these workforce issues alone. Our main recommendation was to introduce a minimum rate of pay, initially at £1 per hour above the National Living Wage (NLW), for care workers in England where care was being provided by public funds, to help tackle the workforce issues faced by the sector in the medium to longer term. To date, the government has not responded to or implemented any of these other recommendations as part of a social care package.
-    title: Migration Advisory Committee (MAC) annual report, 2023 (accessible)
-    url: >-
-      https://www.gov.uk/government/publications/migration-advisory-committee-annual-report-2023/migration-advisory-committee-mac-annual-report-2023-accessible
-    publisher: Migration Advisory Committee
-    date: '2023-12-13'
-  - stance: supports
-    quote: >-
-      In December 2025, a quarter of the jobs held by employees with non-EU nationalities when they registered for a national insurance number (‘adult migrants’) were in the health and care sector (Figure 7). This share stood at 22% in February 2022 but rose sharply after care workers were made eligible for Skilled Worker visas—161,000 Skilled Worker visas had been granted to non-EU care workers by the end of 2025.
-    title: 'Migrants in the UK labour market: an overview'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-in-the-uk-labour-market-an-overview/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-05-15'
+  - skills-care-march-april-sol-replaced
+  - skills-care-vacancy-rate-reached-peak
+  - skills-care-march-august-vacancy-rate
+  - skills-care-between-there-were-substantially
+  - skills-care-recent-years-changes-economic
+  - skills-care-between-april-june-there
+  - skills-care-estimated-number-internationally-recruited
+  - skills-care-vacancy-rate-employers-direct
+  - skills-care-domestic-recruitment-remains-challenging
+  - skills-care-proportion-workers-british-nationality
+  - skills-care-median-hourly-rate-care
+  - migration-advisory-however-we-stated-time
+  - migration-observatory-december-quarter-jobs-held
 series:
   title: 'Adult social care workforce'
   subtitle: 'England, financial years 2016/17–2025/26'
@@ -121,15 +26,7 @@ series:
     note: >-
       Each point is a financial year from April to March, labelled by the year it ends: 2026 is 2025/26. The statistical appendix publishes these trend tables from 2016/17 on the method revised in October 2026; earlier editions ran back to 2012/13 on the old method and are not joined on. Figures cover England only.
   breaks: []
-  source:
-    stance: supports
-    quote: Table 3.12.2. Vacancy rate trend by job role
-    title: Adult social care workforce statistical appendix 2026
-    url: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/Reports-and-visualisations/National-information/The-State-of-report.aspx
-    fileUrl: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/ASC-Workforce-Statistical-Appendix-2026.xlsx
-    localFile: datasets/skillsforcare.org.uk/ASC-Workforce-Statistical-Appendix-2026.xlsx
-    publisher: Skills for Care
-    date: '2026-10-14'
+  source: skills-care-table-vacancy-rate-trend
   readings:
     - id: vacancy-rate
       label: Vacancy rate
@@ -255,15 +152,7 @@ series:
               value: 29
       note: >-
         All sectors and job roles, from appendix table 4.8.1, which publishes shares rounded to whole percentages. The three groups sum to 100% in every year.
-      source:
-        stance: supports
-        quote: Table 4.8.1. Nationality trends by sector
-        title: Adult social care workforce statistical appendix 2026
-        url: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/Reports-and-visualisations/National-information/The-State-of-report.aspx
-        fileUrl: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/ASC-Workforce-Statistical-Appendix-2026.xlsx
-        localFile: datasets/skillsforcare.org.uk/ASC-Workforce-Statistical-Appendix-2026.xlsx
-        publisher: Skills for Care
-        date: '2026-10-14'
+      source: skills-care-table-nationality-trends-sector
     - id: pay-premium
       label: Care worker pay above the minimum wage
       unit: percent
@@ -293,15 +182,7 @@ series:
               value: 5.2
       note: >-
         Derived by us from appendix table 5.4.1: the independent-sector mean hourly rate for care workers and support workers, minus the National Minimum Wage or National Living Wage in force during the year, divided by that wage. The inputs run from £7.77 against £7.20 in 2016/17 to £12.84 against £12.21 in 2025/26. A mean, not the median the report quotes in its text.
-      source:
-        stance: supports
-        quote: Table 5.4.1. Mean hourly pay trends by sector and job role
-        title: Adult social care workforce statistical appendix 2026
-        url: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/Reports-and-visualisations/National-information/The-State-of-report.aspx
-        fileUrl: https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/ASC-Workforce-Statistical-Appendix-2026.xlsx
-        localFile: datasets/skillsforcare.org.uk/ASC-Workforce-Statistical-Appendix-2026.xlsx
-        publisher: Skills for Care
-        date: '2026-10-14'
+      source: skills-care-table-mean-hourly-pay
 observationMarks:
   care-pay-near-the-floor: {lines: ["Care workers and support workers, independent sector"], from: "2023", to: "2026", at: "2026"}
   vacancies-held-as-recruitment-fell: {lines: ["All job roles"], from: "2024", to: "2026"}

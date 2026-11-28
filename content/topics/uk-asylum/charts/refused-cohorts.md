@@ -1,63 +1,14 @@
 ---
 formerly: removals-and-what-stops-them/refused-cohorts
 sources:
-  - stance: complicates
-    quote: >-
-      A total of 9,694 people who arrived on a small boat between 2018 and the YE June 2026 have been returned from the UK. A vast majority of small boat arrivals claim asylum and there will be a period of time for their claim to be assessed, prior to it being known whether they will be subject to return.
-    title: 'Immigration system statistics, year ending June 2026: How many people are returned from the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-returned-from-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      In theory, people who are refused asylum and have exhausted all rights of appeal do not have a right to stay in the UK and are liable for removal. However, in recent years many refused asylum seekers were not removed from the UK. Of all asylum applications submitted between 2010 and 2022 which had been refused by the end of 2025, around half had resulted in a return from the UK by this date.
-    title: Deportation and returns of unauthorised migrants from the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/returns-of-unauthorised-migrants-from-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-03-31'
-  - stance: supports
-    quote: >-
-      Around 72% of refused asylum seekers who first submitted a claim in 2010 had been returned by the end of 2025. That share falls to 33% among refused asylum seekers who applied in 2018, but increases to 48% among those who applied in 2022.
-    title: Deportation and returns of unauthorised migrants from the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/returns-of-unauthorised-migrants-from-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-03-31'
-  - stance: supports
-    quote: >-
-      However, between June 2024 and June 2025, 58,000 people had their asylum claim refused. In the same period, less than 11,000 people were removed from the country.
-    title: 'Restoring Order and Control: A statement on the government’s asylum and returns policy (CP 1418)'
-    url: https://assets.publishing.service.gov.uk/media/691ae05b493305b49ce6e845/Restoring_Order_and_Control_-_A_statement_on_the_Government_s_asylum_and_returns_policy_final.pdf
-    publisher: Home Office
-    date: '2025-11-17'
-  - stance: supports
-    quote: >-
-      Between 2021 and 2025, 446,000 UK asylum claims have been made, while 33,000 asylum-related returns have been carried out in the same period.
-    title: 'Immigration and Asylum Bill: Impact Assessment (HO IA 1045)'
-    url: https://assets.publishing.service.gov.uk/media/6a43e1c3065c5aec12a4e41b/Immigration_and_Asylum_Bill_IA.pdf
-    publisher: Home Office
-    date: '2026-10-12'
-  - stance: supports
-    quote: >-
-      Between 2010 and 2024, 177,000 people applied for asylum but had been refused protection after appeal, as of January 2026. Another 85,000 people had their application withdrawn. Of these, around 69,000 were recorded as having left the UK via enforced or voluntary return by January 2026. This shows that 193,000 people had not been recorded as having left the UK after a refused or withdrawn asylum application submitted between 2010 and 2024.
-    title: Unauthorised migration in the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/unauthorised-migration-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-28'
-  - stance: complicates
-    quote: >-
-      Some departures will not have been recorded for reasons other than overstaying, such as because the asylum applicant has been granted legal residence or has no entry record against which their departure can be matched. This includes people who left the UK via Ireland. Therefore, these counts represent the upper bound of the number of asylum seekers who have become unauthorised migrants in the UK.
-    title: Unauthorised migration in the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/unauthorised-migration-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-07-28'
-  - stance: supports
-    quote: 'Asy_D04: Outcome analysis of asylum claims, 2007-2025 - dataset'
-    title: 'Outcome analysis of asylum claims detailed dataset, year ending June 2026 (Asy_D04)'
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c49e1b45e4e555421ede/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  - home-office-total-people-who-arrived
+  - migration-observatory-theory-people-who-refused
+  - migration-observatory-around-refused-asylum-seekers
+  - home-office-however-between-june-june
+  - home-office-between-uk-asylum-claims
+  - migration-observatory-between-people-applied-asylum
+  - migration-observatory-some-departures-will-not
+  - home-office-asy-d04-outcome-analysis
 series:
   title: 'Asylum claims and later returns'
   subtitle: 'Enforced or voluntary returns, by year of claim, UK, 2007–2025'
@@ -70,15 +21,7 @@ series:
     note: >-
       Asy_D04 covers claims made from 2007 to 2025, with outcomes as at July 2026, main applicants only (dependants are not counted). Returns are counted for the whole year's claims, whatever the latest outcome, so the share is returns as a proportion of refused plus withdrawn claims, not a matched rate. The Home Office warns that outcomes for recent years are not comparable over time because many are not yet known.
   breaks: []
-  source:
-    stance: supports
-    quote: 'Asy_D04: Outcome analysis of asylum claims, 2007-2025 - dataset'
-    title: 'Outcome analysis of asylum claims detailed dataset, year ending June 2026 (Asy_D04)'
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c49e1b45e4e555421ede/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/outcome-analysis-asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d04-outcome-analysis
   readings:
     - id: cohort-counts
       label: In claims

@@ -1,62 +1,14 @@
 ---
 formerly: deterrence-and-protection-policies/residence-status
 sources:
-  - stance: complicates
-    quote: >-
-      While proponents of temporary protection regimes argue that stronger incentives to qualify for residency based on labor-market attachment will speed up the labor-market integration, we find no evidence of positive effects on labor-market outcomes.
-    title: 'Temporary refugee protection and labor-market outcomes'
-    url: 'https://doi.org/10.1007/s00181-023-02403-z'
-    publisher: 'Empirical Economics (Kilström, Larsen and Olme)'
-    date: '2023-05-27'
-  - stance: supports
-    quote: >-
-      On the one hand, we find that temporary residents that are subject to a relatively less-inclusive situation have higher incomes and less unemployment. However, at the same time, they are less likely to spend time in education than are those with permanent residency.
-    title: 'Permanent or temporary settlement? A study on the short-term effects of residence status on refugees’ labour market participation'
-    url: 'https://doi.org/10.1186/s40878-020-00203-3'
-    publisher: 'Comparative Migration Studies (Jutvik and Robinson)'
-    date: '2020-11-09'
-  - stance: complicates
-    quote: >-
-      Results show that the reform did not accelerate take-up rates of either overall or full-time employment. However, administrative data from the German Central Register of Foreign Nationals reveals that after the reform, permanent residency acquisition rates significantly declined.
-    title: 'Conditional Permanent Residency and Refugee Integration: Evidence from Germany’s 2016 Reform'
-    url: 'https://doi.org/10.1007/s12134-026-01431-9'
-    publisher: 'Journal of International Migration and Integration (Matheny)'
-    date: '2026-09-01'
-  - stance: complicates
-    quote: >-
-      Kilström, Larsen and Olme (2018) evaluate the effect of the permanent residency reform in 2002, which raised the required length of stay to receive permanent residency in Denmark from 3 to 7 years and demanded the passing of a language test at a basic level. The authors use a regression discontinuity design to find no significant effects of the reform on the probability of ever being employed or on earnings seven years into residency.
-    title: 'Refugee Migration and the Labor Market: Lessons from 40 Years of Post-Arrival Policies in Denmark (IZA DP No. 15497)'
-    url: 'https://docs.iza.org/dp15497.pdf'
-    publisher: 'IZA Institute of Labor Economics (Arendt, Dustmann and Ku)'
-    date: '2022-08'
-  - stance: complicates
-    quote: >-
-      They find that the reform – contrary to its objectives - reduces work hours by 30% in full-time equivalents and has no effect on the share of individuals who pass the required language level test. The authors then split up their sample into high performers and low performers, based on employment and language test outcomes during the first two years after arrival, when both the treated and untreated were not yet affected by the reform. They show that the negative effects on employment are driven by individuals who pre-reform performed badly in terms of employment and language education.
-    title: 'Refugee Migration and the Labor Market: Lessons from 40 Years of Post-Arrival Policies in Denmark (IZA DP No. 15497)'
-    url: 'https://docs.iza.org/dp15497.pdf'
-    publisher: 'IZA Institute of Labor Economics (Arendt, Dustmann and Ku)'
-    date: '2022-08'
-  - stance: complicates
-    quote: >-
-      Blomqvist, Thoursie and Tyrefors (2018) utilize a Swedish reform in 2016 to show that receiving temporary as opposed to permanent residency reduces participation in Swedish language courses, but has no effect on employment, education or welfare benefit receipt in the first year since residency.
-    title: 'Refugee Migration and the Labor Market: Lessons from 40 Years of Post-Arrival Policies in Denmark (IZA DP No. 15497)'
-    url: 'https://docs.iza.org/dp15497.pdf'
-    publisher: 'IZA Institute of Labor Economics (Arendt, Dustmann and Ku)'
-    date: '2022-08'
-  - stance: supports
-    quote: >-
-      Under these changes, adults and accompanied children claiming asylum from today will receive a 30-month period of protection, if granted. At a 30-month review, refugees with a continuing need of sanctuary will have their protection renewed, while those whose countries are now deemed safe will be expected to return home.
-    title: 'Asylum changes (written statement HCWS1373)'
-    url: 'https://questions-statements.parliament.uk/written-statements/detail/2026-03-02/hcws1373'
-    publisher: 'UK Parliament (Shabana Mahmood, Home Secretary)'
-    date: '2026-03-02'
-  - stance: supports
-    quote: >-
-      The November 2025 policy statement outlined plans for a new approach to refugee protection, which is designed to adhere to, but not exceed, the UK’s obligations under international law and encourage refugees to work and contribute.
-    title: 'Immigration and Asylum Bill 2026-27 (Research Briefing CBP-10940)'
-    url: 'https://commonslibrary.parliament.uk/research-briefings/cbp-10940/'
-    publisher: 'House of Commons Library'
-    date: '2026-07-08'
+  - empirical-economics-while-proponents-temporary-protection
+  - comparative-migration-one-hand-we-find
+  - journal-international-results-show-reform-did
+  - iza-institute-kilstrom-larsen-olme-evaluate
+  - iza-institute-they-find-reform-contrary
+  - iza-institute-blomqvist-thoursie-tyrefors-utilize
+  - uk-parliament-under-these-changes-adults
+  - house-commons-november-policy-statement-outlined
 figure:
   kind: dataTable
   title: 'Temporary status and refugees'' work'

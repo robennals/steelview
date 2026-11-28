@@ -1,59 +1,9 @@
 ---
 formerly: immigration-economy-and-public-finances/series
 sources:
-  - stance: supports
-    quote: |-
-      Title | Gross domestic product (Average) per head, CVM market prices (reference year = 2023) £: SA
-      Unit | £
-      2007 | 37625
-      2008 | 37300
-      2009 | 35339
-      2010 | 35850
-      2011 | 35856
-      2012 | 36160
-      2013 | 36537
-      2014 | 37411
-      2015 | 37937
-      2016 | 38467
-      2017 | 39415
-      2018 | 39831
-      2019 | 40125
-      2020 | 36033
-      2021 | 38972
-      2022 | 40554
-      2023 | 40126
-      2024 | 40153
-      2025 | 40546
-    title: "Gross domestic product (Average) per head, CVM market prices (reference year = 2023), series IHXW, dataset PN2 (rows 2007–2025)"
-    url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
-    fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
-    localFile: datasets/ons.gov.uk/timeseries-ihxw-pn2.csv
-    publisher: Office for National Statistics
-    date: "2026-08-13"
-  - stance: supports
-    quote: |-
-      Title | Gross Domestic Product: chained volume measures: Seasonally adjusted £m
-      PreUnit | £
-      Unit | m
-      2019 | 2673465
-      2020 | 2404838
-      2021 | 2610286
-      2022 | 2744708
-      2023 | 2752164
-      2024 | 2780853
-      2025 | 2817414
-    title: "Gross Domestic Product: chained volume measures: Seasonally adjusted £m, series ABMI, dataset PN2 (rows 2019–2025)"
-    url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/pn2
-    fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2
-    localFile: datasets/ons.gov.uk/timeseries-abmi-pn2.csv
-    publisher: Office for National Statistics
-    date: "2026-08-13"
-  - stance: supports
-    quote: "While the level of net migration has a significant impact on the level of real GDP, the size and direction of the impact on real GDP per person, an indicator of living standards, is much more uncertain. Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction and depend on a number of uncertain factors."
-    title: Economic and fiscal outlook – March 2026, Box 2.1
-    url: "https://obr.uk/efo/economic-and-fiscal-outlook-march-2026/"
-    publisher: Office for Budget Responsibility
-    date: "2026-03"
+  - office-national-title-gross-domestic-product-2
+  - office-national-title-gross-domestic-product-3
+  - office-budget-while-level-net-migration
 series:
   title: UK GDP
   subtitle: Per head and for the whole economy, at 2023 prices
@@ -64,15 +14,7 @@ series:
     to: "2025"
     note: "Values are from the ONS release of 13 August 2026, the latest the ONS series pages returned on 29 October 2026; quarterly values run to 2026 Q2."
   breaks: []
-  source:
-    stance: supports
-    quote: "\"Title\",\"Gross domestic product (Average) per head, CVM market prices (reference year = 2023) £: SA\""
-    title: "Gross domestic product (Average) per head, CVM market prices (reference year = 2023), series IHXW, dataset PN2"
-    url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
-    fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
-    localFile: datasets/ons.gov.uk/timeseries-ihxw-pn2.csv
-    publisher: Office for National Statistics
-    date: "2026-08-13"
+  source: office-national-title-gross-domestic-product-4
   readings:
     - id: gdp-growth
       label: Growth since 1955
@@ -233,15 +175,7 @@ series:
             from: "1955"
             to: "2025"
             note: "The ONS annual series ABMI starts in 1948; shown here from 1955, so both lines grow from the same year."
-          source:
-            stance: supports
-            quote: "\"Title\",\"Gross Domestic Product: chained volume measures: Seasonally adjusted £m\""
-            title: "Gross Domestic Product: chained volume measures: Seasonally adjusted £m, series ABMI, dataset PN2"
-            url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/pn2
-            fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2
-            localFile: datasets/ons.gov.uk/timeseries-abmi-pn2.csv
-            publisher: Office for National Statistics
-            date: "2026-08-13"
+          source: office-national-title-gross-domestic-product
           points:
             - period: "1955"
               value: 0.0
@@ -543,15 +477,7 @@ series:
       unit: count
       valueLabel: £ billion, 2023 prices
       note: "ONS series ABMI, chained volume measure, published in £ million and shown here divided by 1,000. The annual series starts in 1948."
-      source:
-        stance: supports
-        quote: "\"Title\",\"Gross Domestic Product: chained volume measures: Seasonally adjusted £m\""
-        title: "Gross Domestic Product: chained volume measures: Seasonally adjusted £m, series ABMI, dataset PN2"
-        url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/pn2
-        fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2
-        localFile: datasets/ons.gov.uk/timeseries-abmi-pn2.csv
-        publisher: Office for National Statistics
-        date: "2026-08-13"
+      source: office-national-title-gross-domestic-product
       lines:
         - name: UK GDP
           points:

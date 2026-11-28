@@ -1,35 +1,8 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/black-registration-2004
 sources:
-  - stance: supports
-    quoteUnit: '%'
-    quote: |-
-      The following chart, compiled from the Senate and House Reports, compares voter registration numbers from 1965 to those from 2004 in the six originally covered States. These are the numbers that were before Congress when it reauthorized the Act in 2006:
-
-      | 1965 White | 1965 Black | 1965 Gap | 2004 White | 2004 Black | 2004 Gap
-      Alabama | 69.2 | 19.3 | 49.9 | 73.8 | 72.9 | 0.9
-      Georgia | 62.[6] | 27.4 | 35.2 | 63.5 | 64.2 | -0.7
-      Louisiana | 80.5 | 31.6 | 48.9 | 75.1 | 71.1 | 4.0
-      Mississippi | 69.9 | 6.7 | 63.2 | 72.3 | 76.1 | -3.8
-      South Carolina | 75.7 | 37.3 | 38.4 | 74.4 | 71.1 | 3.3
-      Virginia | 61.1 | 38.3 | 22.8 | 68.2 | 57.4 | 10.8
-
-      … There is no doubt that these improvements are in large part because of the Voting Rights Act.
-    title: Shelby County v. Holder, 570 U.S. 529 (2013)
-    url: https://static.case.law/us/570/html/0529-01.html
-    publisher: Supreme Court of the United States (via Caselaw Access Project)
-    date: '2013-06-25'
-  - stance: complicates
-    quote: |-
-      On the final day of voter registration in Georgia, a report from The Associated Press found the Georgia Secretary of State’s office has more than 53,000 voter registrations on hold under the state’s “exact match” law.
-
-      … the AP’s analysis of the applications found nearly 70 percent of those on hold are black.
-
-      … If you do not mail in your proper identification before Nov. 6, you can verify your information using your driver’s license or state photo ID at the polls.
-    title: Why Are 53,000 Voter Registrations On Hold In Georgia?
-    url: https://www.gpb.org/news/2018/10/24/why-are-53000-voter-registrations-on-hold-in-georgia
-    publisher: Georgia Public Broadcasting
-    date: '2018-10-24'
+  - supreme-court-following-chart-compiled-senate
+  - georgia-public-final-day-voter-registration
 figure:
   kind: barChart
   title: Black and white registration, 2004

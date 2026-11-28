@@ -17,9 +17,9 @@ cards:
       title: UK migration
     citations:
       - phrase: More people moved to Britain in each year from 2021 to 2024 than in any year since the record began in 1964
-        href: "#chart-uk-migration/record-immigration-2021-to-2024"
+        href: "#quote-office-national-due-changes-methodology-comparisons"
       - phrase: Migration now makes up almost all of the country's population growth
-        href: "#chart-components/migration-is-almost-all-population-growth"
+        href: "#quote-office-national-population-uk-continued-grow,migration-observatory-population-estimates-show-net"
     verification:
       status: verified
       textHash: 50f403f46c51
@@ -31,15 +31,15 @@ cards:
       title: UK GDP
     citations:
       - phrase: Since 2019, output per person has barely moved
-        href: "#chart-uk-gdp/gdp-per-head-barely-grew"
+        href: "#quote-office-national-title-gross-domestic-product-2"
       - phrase: in its scenarios, migration moves output per person by under 1%, up or down
-        href: "#chart-obr-gdp-per-person/obr-per-head-effect-small"
+        href: "#quote-office-budget-while-level-net-migration,office-budget-overall-medium-term-net,office-budget-high-migration-scenario-net,office-budget-yellow-triangles-show-what,office-budget-boosts-impact-gdp-per"
       - phrase: extra migrants leave output per person lower if buildings and equipment do not keep up
-        href: "#chart-obr-gdp-per-person/capital-does-not-adjust"
+        href: "#quote-office-budget-high-migration-scenario-net,office-budget-yellow-triangles-show-what,office-budget-boosts-impact-gdp-per"
       - phrase: public investment does not do straight away
-        href: "#chart-official-findings/investment-does-not-adjust"
+        href: "#quote-office-budget-addition-significant-proportion-public"
       - phrase: Canada and Germany stalled too
-        href: "#chart-g7-growth/g7-stalled-alike"
+        href: "#quote-office-national-title-gross-domestic-product"
     verification:
       status: verified
       textHash: a23818cf4073
@@ -51,17 +51,17 @@ cards:
       title: Projected household growth
     citations:
       - phrase: Migration accounts for just over half of the extra households expected in England
-        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
+        href: "#quote-office-national-over-years-mid-number,office-national-table-430a-household-projection,office-national-code-area-name-age"
       - phrase: England is adding fewer homes each year than the households projected
-        href: "#chart-homes-against-households/building-below-household-growth"
+        href: "#quote-ministry-housing-annual-housing-supply-england,office-national-projected-increase-equates-average,office-national-household-projections-not-prediction"
       - phrase: About a third of private renters were born abroad
-        href: "#chart-migrant-housing-tenure/migrants-concentrated-in-private-renting"
+        href: "#quote-migration-observatory-around-third-people-living"
       - phrase: rent growth dropped to less than half its peak as net migration fell
-        href: "#chart-rents/rent-growth-fell-as-migration-fell"
+        href: "#quote-office-national-average-uk-monthly-private,office-national-net-migration-ye-december"
       - phrase: immigration explains only a small part of the long rise in house prices
-        href: "#chart-official-findings/immigration-explains-4-6-percent-of-house-price-rise"
+        href: "#quote-migration-advisory-median-mean-estimates-suggest,migration-advisory-uk-based-estimates-impact,migration-advisory-overall-evidence-does-not"
       - phrase: in countries like Britain it raises rents more than prices
-        href: "#chart-house-price-and-rent-effects/rent-effects"
+        href: "#quote-migration-advisory-figure-summarises-comparable-baseline,migration-advisory-figure-summarises-semi-elasticity,migration-advisory-uk-based-estimates-impact"
     verification:
       status: verified
       textHash: 9deb1dc7910b
@@ -73,13 +73,13 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: Skilled workers outside health and care are a large gain to the public purse
-        href: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
+        href: "#quote-migration-advisory-sw-excl-h-c"
       - phrase: lower migration raises borrowing within five years
-        href: "#chart-obr-borrowing/lower-migration-raises-borrowing"
+        href: "#quote-office-budget-overall-borrowing-estimated-billion,office-budget-adjusting-we-estimate-providing"
       - phrase: the costs that come as migrants grow old
-        href: "#chart-obr-cumulative-by-age/old-age-reverses-gains"
+        href: "#quote-office-budget-average-high-wage-representative,office-budget-given-wide-range-possible,office-budget-chart-cumulative-fiscal-impact"
       - phrase: lower migration raises public spending per person
-        href: "#chart-official-findings/lower-migration-raises-spending-per-person"
+        href: "#quote-office-budget-shown-chart-real-per"
     verification:
       status: verified
       textHash: 01370cbebb7f
@@ -91,11 +91,11 @@ cards:
       title: Net migration by route and nationality
     citations:
       - phrase: Net migration has fallen by about four-fifths from its peak
-        href: "#chart-routes/net-migration-is-not-unusual-at-all"
+        href: "#quote-office-national-provisionally-estimated-people-made,migration-observatory-net-migration-lower-than"
       - phrase: since the 2010 pledge, net migration has reached the promised "tens of thousands" only in 2020, during Covid
-        href: "#chart-uk-migration/tens-of-thousands-met-only-in-covid"
+        href: "#quote-office-national-due-changes-methodology-comparisons,full-fact-conservative-manifesto-stated-we,office-national-long-term-international-net"
       - phrase: later Conservative and Labour pledges named no number
-        href: "#chart-pledges/later-pledges-unquantified"
+        href: "#quote-conservative-party-there-will-fewer-lower,migration-observatory-conservative-labour-parties-both"
     verification:
       status: verified
       textHash: ec41d486d986
@@ -107,11 +107,11 @@ cards:
       title: What people want for immigration numbers
     citations:
       - phrase: Most people want immigration reduced
-        href: "#chart-immigration-preferences/public-preferences"
+        href: "#quote-ipsos-four-ten-people-want,migration-observatory-around-opposition-immigrants-immigrati"
       - phrase: about 1.6 million people are expected to settle by 2030
-        href: "#chart-settlement-forecast/forecast-1-6-million"
+        href: "#quote-home-office-while-significant-uncertainty-exists,home-office-first-people-granted-hong,home-office-finally-number-granted-skilled"
       - phrase: once settled, they can claim most of the benefits that people on temporary visas cannot
-        href: "#chart-no-recourse/settlement-unlocks-benefits"
+        href: "#quote-house-commons-immigrants-temporary-permission-uk"
     verification:
       status: verified
       textHash: da5af0fe16e3

@@ -1,34 +1,10 @@
 ---
 formerly: removals-and-what-stops-them/france-pilot-dataset
 sources:
-  - stance: supports
-    quote: >-
-      As of 30 June 2026, there were 1,117 individuals transferred to the UK and 1,087 individuals returned to France under the agreement.
-    title: 'Transfers into and returns from the United Kingdom under the UK-France Agreement on the Prevention of Dangerous Journeys between 6 August 2025 and 30 June 2026'
-    url: https://www.gov.uk/government/publications/the-border-security-commanders-annual-report-data/transfers-into-and-returns-from-the-united-kingdom-under-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-between-6-august-2025-and-30
-    publisher: Home Office
-    date: '2026-07-16'
-  - stance: supports
-    quote: >-
-      The most recent Home Office figures show that 1,087 people were returned to France between 4 August 2025 and 30 June 2026, while 1,117 were transferred to the UK under the scheme. Over the same period, 27,920 migrants arrived in the UK on small boats, meaning only about 4% of arrivals were sent back.
-    title: UK ends 'one in, one out' migrant returns deal with France
-    url: https://www.euronews.com/2026/09/30/uk-ends-one-in-one-out-migrant-returns-deal-with-france
-    publisher: Euronews
-    date: '2026-09-30'
-  - stance: supports
-    quote: >-
-      "The government's pilot with France to remove asylum seekers in exchange for an equal number of legal migrants is no longer processing new cases," the Home Office said, confirming the end of the so-called "one in, one out" deal, which was launched in August last year and was due to expire on Thursday.
-    title: UK ends 'one in, one out' migrant returns deal with France
-    url: https://www.euronews.com/2026/09/30/uk-ends-one-in-one-out-migrant-returns-deal-with-france
-    publisher: Euronews
-    date: '2026-09-30'
-  - stance: complicates
-    quote: >-
-      Home Secretary Shabana Mahmood told MPs on 15 September that it cost the UK taxpayer an average of about £56,000 (€65,500) per migrant to return them.
-    title: UK ends 'one in, one out' migrant returns deal with France
-    url: https://www.euronews.com/2026/09/30/uk-ends-one-in-one-out-migrant-returns-deal-with-france
-    publisher: Euronews
-    date: '2026-09-30'
+  - home-office-june-there-were-individuals
+  - euronews-most-recent-home-office
+  - euronews-governments-pilot-france-remove
+  - euronews-home-secretary-shabana-mahmood
 series:
   title: 'UK–France "one in, one out" pilot'
   subtitle: 'People moved each month, August 2025 to June 2026'
@@ -41,14 +17,7 @@ series:
     note: >-
       Ad hoc release from operational systems, reconciled with the quarterly statistics. "Out" counts completed returns; a person returned twice is counted once. No monthly figures after June 2026 have been published.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      Table 1: Number of individuals per month who have been transferred to the UK (‘IN’) and returned to France (‘OUT’) under the UK–France Agreement on the Prevention of Dangerous Journeys, August 2025 to June 2026
-    title: 'Transfers into and returns from the United Kingdom under the UK-France Agreement on the Prevention of Dangerous Journeys between 6 August 2025 and 30 June 2026'
-    url: https://www.gov.uk/government/publications/the-border-security-commanders-annual-report-data/transfers-into-and-returns-from-the-united-kingdom-under-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-between-6-august-2025-and-30
-    publisher: Home Office
-    date: '2026-07-16'
+  source: home-office-table-number-individuals-per
   readings:
     - id: france-pilot
       label: People moved each month

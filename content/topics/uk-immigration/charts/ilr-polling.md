@@ -1,48 +1,12 @@
 ---
 formerly: settlement-and-migrant-status/ilr-polling
 sources:
-  - stance: supports
-    quote: "a new YouGov survey finds that the prospect of ending the granting of ILR divides the public: 44% say they support doing so, while 43% are opposed."
-    title: "What do Britons really think about scrapping indefinite leave to remain?"
-    url: "https://yougov.com/en-gb/articles/53070-what-do-britons-really-think-about-scrapping-indefinite-leave-to-remain"
-    publisher: "YouGov"
-    date: '2025-09-27'
-  - stance: supports
-    quote: "If ending the granting of ILR is divisive, removing it from current holders is downright unpopular. Support for removing ILR from those who have already been given permission to reside permanently in the UK falls to 29% – even among those who support ending the granting of ILR, only a minority (41%) agree with stripping permanent residency rights from those already granted them."
-    title: "What do Britons really think about scrapping indefinite leave to remain?"
-    url: "https://yougov.com/en-gb/articles/53070-what-do-britons-really-think-about-scrapping-indefinite-leave-to-remain"
-    publisher: "YouGov"
-    date: '2025-09-27'
-  - stance: supports
-    quote: "The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it."
-    title: "What do Britons really think about scrapping indefinite leave to remain?"
-    url: "https://yougov.com/en-gb/articles/53070-what-do-britons-really-think-about-scrapping-indefinite-leave-to-remain"
-    publisher: "YouGov"
-    date: '2025-09-27'
-  - stance: complicates
-    quote: "Two thirds (64%) support ending the granting of ILR, while 54% back removing it from those who already have it. While Conservative voters back no longer granting ILR (51%), they are divided on removing it from those who already hold it, with 44% in favour of doing so and 42% against."
-    title: "What do Britons really think about scrapping indefinite leave to remain?"
-    url: "https://yougov.com/en-gb/articles/53070-what-do-britons-really-think-about-scrapping-indefinite-leave-to-remain"
-    publisher: "YouGov"
-    date: '2025-09-27'
-  - stance: complicates
-    quote: "When it comes to ending the granting of ILR, sizeable minorities of Labour (40%), Lib Dem (37%) and Green (35%) voters are also in favour – but in each case are outnumbered by those opposed (50-57%). However the large majority are opposed to removing the status from those who already have it (71-80%)."
-    title: "What do Britons really think about scrapping indefinite leave to remain?"
-    url: "https://yougov.com/en-gb/articles/53070-what-do-britons-really-think-about-scrapping-indefinite-leave-to-remain"
-    publisher: "YouGov"
-    date: '2025-09-27'
-  - stance: complicates
-    quote: |-
-      In a three-way choice on whether certain groups of current ILR recipients should a) continue to be allowed to stay permanently, b) have to apply for a temporary visa or c) be made to leave the UK, the majority of the public want to continue allowing permanent residency for:
-      - those who have lived in Britain for over 10 years;
-      - those in full time work and paying taxes;
-      - NHS workers;
-      - those married to a British citizen, or those with children who are citizens;
-      - and those who have set up businesses in the UK.
-    title: "What do Britons really think about scrapping indefinite leave to remain?"
-    url: "https://yougov.com/en-gb/articles/53070-what-do-britons-really-think-about-scrapping-indefinite-leave-to-remain"
-    publisher: "YouGov"
-    date: '2025-09-27'
+  - yougov-new-yougov-survey-finds
+  - yougov-if-ending-granting-ilr
+  - yougov-majority-britons-opposed-removing
+  - yougov-two-thirds-support-ending
+  - yougov-when-comes-ending-granting
+  - yougov-three-way-choice-whether
 comparison:
   title: 'Polling on indefinite leave'
   subtitle: 'Ending new grants and removing it, Great Britain, September 2025'

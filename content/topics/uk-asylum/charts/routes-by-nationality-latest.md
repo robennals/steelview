@@ -1,106 +1,19 @@
 ---
 formerly: safe-and-legal-routes/routes-by-nationality-latest
 sources:
-  - stance: supports
-    quote: >-
-      The most common nationalities granted Refugee Family Reunion in the year ending June 2026 were Afghanistan (17%), Yemen (13%), Sudan (11%), Iran (11%) and Syria (9%).
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      Applications submitted before 4 September 2025 may still appear in the data in the following months. This is because applicants have up to 240 days to attend a Visa Application Centre and provide their biometrics. An application is only counted in the statistics once biometrics have been taken.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Small boat arrivals in the YE June 2026 (33,374) were 23% lower than in the YE June 2025 (43,309) but remain broadly in line with levels seen in the YE June 2024 (31,493) and YE June 2022 (35,356).
-    title: How many people come to the UK via illegal entry routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Eritreans were the most common nationality arriving by small boat in the YE June 2026, with 5,875 arrivals, 2% lower than in the previous year (Figure 4).
-    title: How many people come to the UK via illegal entry routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Despite the overall decrease in the number of people arriving by small boat, the number of Sudanese nationals arriving by small boat in the YE June 2026 (4,191 arrivals) was 11% higher than in the previous year. The number of Somali nationals arriving by small boat also increased in the YE June 2026, with 3,901 arrivals, 76% higher than the previous year.
-    title: How many people come to the UK via illegal entry routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      IER_D01: Number of detected arrivals via illegal routes to the UK, 2018 Q1 to 2026 Q2 - dataset
-    title: Illegal entry routes to the UK detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c41d3d82f78d5c514551/illegal-entry-routes-to-the-uk-dataset-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/illegal-entry-routes-to-the-uk-dataset-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Outcomes of applications for entry clearance visas, 2005 to 2026 Q2 - dataset
-    title: >-
-      Entry clearance visa applications and outcomes detailed datasets, year ending June 2026: Vis_D02
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c3741b45e4e555421eda/entry-clearance-visa-outcomes-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/entry-clearance-visa-outcomes-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: 'Res_D02: Resettlement, 2010 Q1 to 2026 Q2 - dataset'
-    title: Resettlement detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c4ddc9205b515d421eef/resettlement-scheme-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/resettlement-scheme-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Fam_D01: Refugee Family Reunion visa grants, 2010 Q1 to 2026 Q2 - dataset
-    title: Refugee Family Reunion visa grants detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c40bc9205b515d421eed/family-reunion-visa-grants-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/family-reunion-visa-grants-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: There were 15,595 grants of out-of-country visas under the Ukraine Schemes in the YE June 2026 (a 9% increase compared to the previous year), bringing the total grants to 290,044 visas since the schemes opened in March 2022.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: 2026-08-27
-  - stance: supports
-    quote: BN(O) out-of-country visas peaked in the YE March 2022, with 86,439 granted, soon after the scheme opened. The general trend since this period has seen BN(O) visa grants decrease each year since. There were 5,944 grants of BN(O) visas in the YE June 2026, bringing the total number of grants to 187,552 since the scheme opened.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: 2026-08-27
-  - stance: supports
-    quote: There were 3,840 people resettled in the YE June 2026. This is 48% fewer than the YE June 2025. Of those resettled in the YE June 2026, 87% (3,352) arrived through the Afghan Resettlement Programme (ARP); the remaining 13% (488) arrived through the UK Resettlement Scheme and Mandate Scheme.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: 2026-08-27
-  - stance: supports
-    quote: Total grants in the year ending June 2026 (12,888) were 38% lower than the previous year.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: 2026-08-27
+  - home-office-most-common-nationalities-granted
+  - home-office-applications-submitted-before-september
+  - home-office-small-boat-arrivals-ye-2
+  - home-office-eritreans-were-most-common
+  - home-office-despite-overall-decrease-number
+  - home-office-ier-d01-number-detected
+  - home-office-outcomes-applications-entry-clearance
+  - home-office-res-d02-resettlement-q1
+  - home-office-fam-d01-refugee-family
+  - home-office-there-were-grants-out
+  - home-office-bn-o-out-country
+  - home-office-there-were-people-resettled
+  - home-office-total-grants-year-ending
 figure:
   kind: compositionBar
   title: 'How each nationality came, latest year'

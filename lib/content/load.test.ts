@@ -26,7 +26,8 @@ test('loads every item in a topic', async () => {
   assert.equal(topic.slug, 'example');
   assert.equal(topic.title, 'Example');
   assert.equal(topic.intro, 'The introduction to the example topic.');
-  assert.equal(topic.facts.length, 3);
+  // Its three charts, and the chart of its quotes.
+  assert.equal(topic.facts.length, 4);
   assert.deepEqual(topic.extraCharts?.map((f) => f.id), ['delta']);
   assert.equal(topic.viewpoints.length, 2);
   assert.equal(topic.cruxes.length, 1);
@@ -36,7 +37,7 @@ test('an item id is its filename without the extension', async () => {
   const topic = await loadTopic('example', FIXTURES);
   assert.deepEqual(
     topic.facts.map((f) => f.id),
-    ['alpha', 'beta', 'gamma']
+    ['alpha', 'beta', 'gamma', 'quotes']
   );
 });
 
@@ -82,23 +83,23 @@ test('bad frontmatter throws ContentError naming the file and the field', async 
 test('a viewpoint joins its text with its links file, and reports a link left in the text', async () => {
   const root = await fixtureCopy();
   const dir = path.join(root, 'example', 'viewpoints');
-  await writeFile(path.join(dir, 'one.md'), '---\nname: One\ndraft: ai\n---\nLead.\n\n### A card\n\nAlpha is cited. [Beta](#chart-beta/definition) is not.\n');
+  await writeFile(path.join(dir, 'one.md'), '---\nname: One\ndraft: ai\n---\nLead.\n\n### A card\n\nAlpha is cited. [Beta](#quote-beta-note) is not.\n');
   await writeFile(
     path.join(dir, 'one.links.yaml'),
-    'cards:\n  - heading: A card\n    citations:\n      - phrase: Alpha\n        href: "#chart-alpha/stable"\n'
+    'cards:\n  - heading: A card\n    citations:\n      - phrase: Alpha\n        href: "#quote-alpha-study"\n'
   );
   const one = (await loadTopic('example', root)).viewpoints.find((v) => v.id === 'one')!;
   assert.equal(one.draft, 'ai');
   assert.equal(one.summary, 'Lead.');
-  assert.equal(one.body, '### A card\n\n[Alpha](#chart-alpha/stable) is cited. [Beta](#chart-beta/definition) is not.');
-  assert.deepEqual(one.linkErrors, ['the text links [Beta](#chart-beta/definition); citations go in one.links.yaml']);
+  assert.equal(one.body, '### A card\n\n[Alpha](#quote-alpha-study) is cited. [Beta](#quote-beta-note) is not.');
+  assert.deepEqual(one.linkErrors, ['the text links [Beta](#quote-beta-note); citations go in one.links.yaml']);
 });
 
 test('cross-reference integrity is deferred until the publication check', async () => {
   const root = await fixtureCopy();
   await writeFile(
     path.join(root, 'example', 'viewpoints', 'one.md'),
-    '---\nname: One\n---\n[Claim](#chart-ghost).\n'
+    '---\nname: One\n---\n[Claim](#quote-ghost).\n'
   );
   await assert.doesNotReject(() => loadTopic('example', root));
   await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), (e: Error) => {
@@ -117,9 +118,11 @@ test('a topic with no cruxes directory loads with an empty cruxes array', async 
     path.join(dir, 'topic.md'),
     '---\ntitle: Bare\nsubtitle: s\nlastUpdated: 2026-08-18\ntags: [Example]\nfirstPublished: 2026-08-18\npreviewCharts: [{chart: a}]\n---\nIntro.\n'
   );
+  await mkdir(path.join(dir, 'quotes'), { recursive: true });
+  await writeFile(path.join(dir, 'quotes', 'q.yaml'), 'quote: q\nstance: supports\ntitle: t\nurl: https://example.org/a\npublisher: p\ndate: "2024"\n');
   await writeFile(
     path.join(dir, 'charts', 'a.md'),
-    '---\nsources:\n  - stance: supports\n    quote: q\n    title: t\n    url: https://example.org/a\n    publisher: p\n    date: "2024"\ncomparison:\n  title: A\n  description: A, 2024.\n  unit: count\n  valueLabel: Share\n  sources: [1]\n  items:\n    - { label: One, value: 1 }\n    - { label: Two, value: 2 }\n---\nContext for A.\n'
+    '---\nsources: [q]\ncomparison:\n  title: A\n  description: A, 2024.\n  unit: count\n  valueLabel: Share\n  sources: [1]\n  items:\n    - { label: One, value: 1 }\n    - { label: Two, value: 2 }\n---\nContext for A.\n'
   );
   await writeFile(
     path.join(dir, 'viewpoints', 'v.md'),
@@ -134,7 +137,7 @@ test('a topic with no cruxes directory loads with an empty cruxes array', async 
   assert.deepEqual(topic.cruxes, []);
 });
 
-test('unquoted YAML dates in source frontmatter normalize to strings, not Date or number', async () => {
+test('unquoted YAML dates in a quote file normalize to strings, not Date or number', async () => {
   const root = await tempTopicsRoot();
   const dir = path.join(root, 'dates');
   await mkdir(path.join(dir, 'charts'), { recursive: true });
@@ -143,25 +146,16 @@ test('unquoted YAML dates in source frontmatter normalize to strings, not Date o
     path.join(dir, 'topic.md'),
     '---\ntitle: Dates\nsubtitle: s\nlastUpdated: 2026-08-18\ntags: [Example]\nfirstPublished: 2026-08-18\npreviewCharts: [{chart: a}]\n---\nIntro.\n'
   );
-  // Both dates are unquoted: a full date (YAML timestamp -> Date) and a bare
-  // year (YAML int -> number). Both must come back as strings.
+  // Both dates are unquoted: a full date and a bare year (YAML int -> number).
+  // Both must come back as strings.
+  await mkdir(path.join(dir, 'quotes'), { recursive: true });
+  await writeFile(path.join(dir, 'quotes', 'q.yaml'), 'quote: q\nstance: supports\ntitle: t\nurl: https://example.org/a\npublisher: p\ndate: 2024-11-28\n');
+  await writeFile(path.join(dir, 'quotes', 'q2.yaml'), 'quote: q2\nstance: supports\ntitle: t2\nurl: https://example.org/a2\npublisher: p\ndate: 2024\n');
   await writeFile(
     path.join(dir, 'charts', 'a.md'),
     [
       '---',
-      'sources:',
-      '  - stance: supports',
-      '    quote: q',
-      '    title: t',
-      '    url: https://example.org/a',
-      '    publisher: p',
-      '    date: 2024-11-28',
-      '  - stance: supports',
-      '    quote: q2',
-      '    title: t2',
-      '    url: https://example.org/a2',
-      '    publisher: p',
-      '    date: 2024',
+      'sources: [q, q2]',
       'comparison:',
       '  title: A',
       '  description: A, 2024.',
@@ -237,18 +231,47 @@ test('an unreadable item directory (e.g. a file where a directory belongs) fails
 });
 
 
+const QUOTE = { id: 'a-quote', stance: 'supports' as const, quote: 'q', title: 't', url: 'https://example.org/a', publisher: 'p', date: '2024' };
+const QUOTES = new Map([[QUOTE.id, QUOTE]]);
+
 test('a chart file holds exactly one chart, which takes its id from the file name', () => {
-  const sources = [{ stance: 'supports', quote: 'q', title: 't', url: 'https://example.org/a', publisher: 'p', date: '2024' }];
+  const sources = [QUOTE.id];
   const comparison = { title: 'A', description: 'A, 2024.', unit: 'count', valueLabel: 'Share', sources: [1], items: [{ label: 'One', value: 1 }, { label: 'Two', value: 2 }] };
-  assert.deepEqual((chartAsFact({ sources, comparison }, 'a', 'a.md').comparisons as Array<{ id: string }>).map(c => c.id), ['a']);
-  assert.throws(() => chartAsFact({ sources }, 'a', 'a.md'), /exactly one/);
-  assert.throws(() => chartAsFact({ sources, comparison, figure: { kind: 'barChart' } }, 'a', 'a.md'), /exactly one/);
-  assert.throws(() => chartAsFact({ sources, comparison: { ...comparison, id: 'b' } }, 'a', 'a.md'), /file name/);
+  assert.deepEqual((chartAsFact({ sources, comparison }, 'a', 'a.md', QUOTES).comparisons as Array<{ id: string }>).map(c => c.id), ['a']);
+  assert.throws(() => chartAsFact({ sources }, 'a', 'a.md', QUOTES), /exactly one/);
+  assert.throws(() => chartAsFact({ sources, comparison, figure: { kind: 'barChart' } }, 'a', 'a.md', QUOTES), /exactly one/);
+  assert.throws(() => chartAsFact({ sources, comparison: { ...comparison, id: 'b' } }, 'a', 'a.md', QUOTES), /file name/);
 });
 
 test('a report-level field left in a chart file is rejected, not ignored', () => {
   const comparison = { title: 'A', description: 'A, 2024.', unit: 'count', valueLabel: 'Share', sources: [1], items: [{ label: 'One', value: 1 }, { label: 'Two', value: 2 }] };
   for (const field of [{ claim: 'A claim' }, { status: 'well-supported' }, { relatedFacts: ['b'] }]) {
-    assert.throws(() => chartAsFact({ ...field, comparison }, 'a', 'a.md'), ContentError);
+    assert.throws(() => chartAsFact({ ...field, comparison }, 'a', 'a.md', QUOTES), ContentError);
   }
+});
+
+test('a chart names its quotes by id, and the loader reads each as the source it is', () => {
+  const comparison = { title: 'A', description: 'A, 2024.', unit: 'count', valueLabel: 'Share', sources: [1], items: [{ label: 'One', value: 1 }, { label: 'Two', value: 2 }] };
+  const series = { title: 'S', description: 'S, 2020–2021.', periodLabel: 'Year', coverage: { from: '2020', to: '2021' }, source: QUOTE.id, readings: [{ id: 'r', label: 'R', unit: 'count', valueLabel: 'R', lines: [{ name: 'L', points: [{ period: '2020', value: 1 }, { period: '2021', value: 2 }] }] }] };
+  // The source keeps the quote's own fields; those it does not give are left unset.
+  assert.deepEqual(JSON.parse(JSON.stringify(chartAsFact({ sources: [QUOTE.id], comparison }, 'a', 'a.md', QUOTES).sources)), [QUOTE]);
+  const filed = chartAsFact({ series }, 's', 's.md', QUOTES).additionalSeries as Array<{ source: unknown }>;
+  assert.deepEqual(JSON.parse(JSON.stringify(filed[0].source)), QUOTE);
+  assert.throws(() => chartAsFact({ sources: ['no-such-quote'], comparison }, 'a', 'a.md', QUOTES), /cites quote "no-such-quote", which is in neither quotes\/ nor extra-quotes\//);
+  assert.throws(() => chartAsFact({ sources: [{ ...QUOTE }], comparison }, 'a', 'a.md', QUOTES), /list the ids of the quotes/);
+});
+
+test('the topic\'s quotes load from quotes/ and extra-quotes/, and a chart of them is added', async () => {
+  const topic = await loadTopic('example', FIXTURES);
+  assert.deepEqual(topic.quotes?.map(q => q.id), ['alpha-study', 'beta-note', 'gamma-study']);
+  assert.deepEqual(topic.extraQuotes?.map(q => q.id), ['delta-study']);
+  assert.ok(topic.facts.some(f => f.id === 'quotes'));
+  assert.equal(topic.facts.find(f => f.id === 'alpha')?.sources[0].quote, 'Alpha is established.');
+});
+
+test('a quote file is strict: an unknown field fails, naming the file', async () => {
+  const root = await fixtureCopy();
+  const file = path.join(root, 'example', 'quotes', 'alpha-study.yaml');
+  await writeFile(file, `${await readFile(file, 'utf8')}claim: not a quote field\n`);
+  await assert.rejects(() => loadTopic('example', root), /alpha-study\.yaml/);
 });

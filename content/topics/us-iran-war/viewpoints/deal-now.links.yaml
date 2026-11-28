@@ -11,7 +11,7 @@ cards:
   - heading: The war has set Iran back, but the setback may not last
     citations:
       - phrase: For the first time in 20 years, a leading group of nuclear experts sees no way for Iran to make bomb-grade uranium, but cannot say how long that will last
-        href: "#chart-breakout/no-route-to-weapons-grade"
+        href: "#quote-institute-science-iaea-conducted-inspection-div"
     verification:
       status: verified
       textHash: ff072d70c3ba
@@ -23,9 +23,9 @@ cards:
       title: What IAEA inspectors could see in Iran
     citations:
       - phrase: No inspector has seen Iran's 60% uranium since June 2025
-        href: "#chart-inspections/stock-unaccounted-for"
+        href: "#quote-international-atomic-based-information-provided-iran,international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div,congressional-research-status-irans-nuclear-program"
       - phrase: sanctions have rarely stopped a nuclear programme once it has started
-        href: "#chart-nonproliferation-pressure/nonproliferation-sanctions-three-of-22"
+        href: "#quote-h-diplo-millers-analysis-shows-once"
     verification:
       status: verified
       textHash: 6102c5dd034a
@@ -37,13 +37,13 @@ cards:
       title: Iran's enriched-uranium stock
     citations:
       - phrase: Under the 2015 deal, Iran's uranium stock stayed under its limit until about a year after the US left
-        href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
+        href: "#quote-international-atomic-iran-has-not-enriched-2,international-atomic-iran-has-not-enriched-3,international-atomic-iran-has-not-enriched,international-atomic-july-agency-verified-quantity,arms-control-iran-meeting-its-nuclear"
       - phrase: Libya gave up its nuclear programme and let inspectors in
-        href: "#chart-nuclear-programmes/libya-2003-with-inspections"
+        href: "#quote-belfer-center-thirty-one-countries-least,peterson-institute-observations-world-war-i"
       - phrase: countries are most likely to give up a programme when threatened sanctions come with face-saving rewards
-        href: "#chart-nonproliferation-pressure/threats-plus-rewards"
+        href: "#quote-lawrence-livermore-important-role-external-incentives"
       - phrase: In June 2026 Iran signed a promise not to make nuclear weapons
-        href: "#chart-official-statements-on-weapons-work/mou-no-weapons-clause"
+        href: "#quote-congressional-research-status-irans-nuclear-program"
     verification:
       status: verified
       textHash: aa7be4cb57b1
@@ -55,15 +55,15 @@ cards:
       title: Ships passing through the Strait of Hormuz
     citations:
       - phrase: Tracked shipping through the Strait of Hormuz fell almost to nothing when the war began, and has stayed far below normal
-        href: "#chart-hormuz-transits-series/hormuz-traffic-near-zero"
+        href: "#quote-imf-portwatch-attributes-date-year-month,us-energy-oil-flow-through-strait"
       - phrase: other sources report far more ships than tracking shows
-        href: "#chart-hormuz-transits-series/tracking-versus-other-reports"
+        href: "#quote-us-central-commander-u-s-central,institute-study-several-shipping-maritime-security,us-energy-table-volume-crude-oil"
       - phrase: attacks on ships have continued
-        href: "#chart-latest/october-escalation"
+        href: "#quote-institute-study-several-shipping-maritime-security-2,us-central-centcom-forces-resumed-americas-2,institute-study-senior-officials-mecca-pacts"
       - phrase: US forces are destroying ships to enforce the blockade
-        href: "#chart-blockade-tallies/us-also-destroying-vessels"
+        href: "#quote-us-central-oct-u-s-central,us-central-centcom-forces-resumed-americas,white-house-military-action-commenced-september"
       - phrase: each extra month of fighting costs billions of dollars
-        href: "#chart-cost-estimates/monthly-cost-going-forward"
+        href: "#quote-congressional-budget-cbo-estimates-august-armed"
     verification:
       status: verified
       textHash: af4cf94907b8
@@ -75,9 +75,9 @@ cards:
       title: The US–Iran ceasefire record
     citations:
       - phrase: the June memorandum broke down within three weeks
-        href: "#chart-ceasefire-incidents/mou-broke-down"
+        href: "#quote-white-house-i-write-today-apprise-2,white-house-i-write-apprise-you,institute-study-us-iran-ceasefire-has"
       - phrase: Experts say Iran used the ceasefire to rebuild its missiles and drones
-        href: "#chart-latest/iran-reconstituting-missiles"
+        href: "#quote-institute-study-us-iran-ceasefire-has,institute-study-iranian-regimes-appointment-mehrdad"
     verification:
       status: verified
       textHash: 27c0e676c099
@@ -89,11 +89,11 @@ cards:
       title: US–Iran negotiations and agreements
     citations:
       - phrase: "Qatar is pushing a plan: Iran reopens the Strait of Hormuz and the US ends its blockade"
-        href: "#chart-negotiations/qatari-plan"
+        href: "#quote-institute-study-senior-officials-mecca-pacts"
       - phrase: Iran's oil exports collapsed after the first blockade began
-        href: "#chart-iran-oil-exports-2026/iranian-exports-collapsed"
+        href: "#quote-reuters-via-us-began-enforcing-blockade,institute-study-iran-has-continuously-made"
       - phrase: talks in October made no progress
-        href: "#chart-negotiations/talks-continue-in-october"
+        href: "#quote-associated-press-but-trump-social-media-2,institute-study-senior-officials-mecca-pacts,institute-study-threat-comes-director-national"
     verification:
       status: verified
       textHash: 0971ace621ce

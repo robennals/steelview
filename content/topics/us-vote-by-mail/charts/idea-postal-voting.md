@@ -2,61 +2,8 @@
 formerly: secret-ballot-and-postal-voting-abroad/idea-postal-voting
 sources:
   # 3
-  - stance: supports
-    quote: |-
-      Countries that allow in-country postal voting for all voters
-      - Canada
-      - New Zealand
-      - Germany
-      - Poland
-      - Iceland
-      - Switzerland
-      - Korea, Republic of
-      - United Kingdom
-      - Liechtenstein
-      - United States
-      - Luxembourg
-
-      Countries that allow in-country postal voting for some voters (based on country-specific criteria)
-      - Australia
-      - Malaysia
-      - Austria
-      - Marshall Islands
-      - Bangladesh
-      - Micronesia, Federated States of
-      - Bhutan
-      - Netherlands
-      - Fiji
-      - Pakistan
-      - France
-      - Palau
-      - Greece
-      - Papua New Guinea
-      - India
-      - Slovenia
-      - Ireland
-      - Spain
-      - Japan
-      - Zimbabwe
-      - Lithuania …
-
-      Postal data last updated as of 20 August 2025. …
-
-      The option to correct an invalidly submitted ballot (‘curing the ballot’) is uncommon globally.
-    title: 'Global postal voting: Special Voting Arrangements data'
-    url: https://www.idea.int/sites/default/files/2025-09/2025-International-IDEA-Special-Voting-Arrangements-postal-voting-data.pdf
-    publisher: International IDEA
-    date: '2025-08'
-  # 4
-  - stance: supports
-    quote: |-
-      International IDEA's comparative SVA data provides insight into postal, early, mobile and proxy voting for in-country voting in 204 countries. …
-
-      In OECD countries, the use of in-country postal voting is much more widespread compared to non-OECD countries. 27% of OECD countries allow in-country postal voting for all voters, while only one country (Liechtenstein) in non-OECD group does the same. In-country postal voting is available for some voters in 24% of OECD countries, while this figure is only 9% in non-OECD countries.
-    title: Special Voting Arrangements
-    url: https://www.idea.int/data-tools/tools/special-voting-arrangements
-    publisher: International IDEA
-    date: '2023-11'
+  - international-idea-countries-allow-country-postal
+  - international-idea-international-ideas-comparative-sva
 figure:
   kind: map
   title: 'Who can vote by post'

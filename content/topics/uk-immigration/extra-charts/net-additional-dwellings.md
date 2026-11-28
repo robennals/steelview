@@ -1,38 +1,10 @@
 ---
 formerly: immigration-housing-and-public-services/series
 sources:
-  - stance: supports
-    quote: >-
-      The projected increase of 10.3% equates to an average of 242,000 additional households per year. For the same period (2022 to 2032) in the 2018-based projections, we projected an average of 158,000 additional households per year.
-    title: 'Household projections for England: 2022-based'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/householdprojectionsforengland/2022based
-    publisher: Office for National Statistics
-    date: '2025-10-28'
-  - stance: supports
-    quote: >-
-      Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25, a 6% decrease on 2023-24.
-    title: 'Housing supply: net additional dwellings, England: 2024 to 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2024-to-2025/housing-supply-net-additional-dwellings-england-2024-to-2025
-    publisher: 'Ministry of Housing, Communities and Local Government'
-    date: '2025-11-20'
-  - stance: supports
-    quote: >-
-      As can be seen from Figure 1 and Table 1 below, net additional dwellings reached a previous peak of 223,530 in 2007-08 and then decreased to 130,610 in 2012-13 with the economic downturn. Net additions then increased to a peak of 248,590 in 2019-20, before falling to 217,750 in 2020-21, the lowest level for 5 years.
-    title: 'Housing supply: net additional dwellings, England: 2024 to 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2024-to-2025/housing-supply-net-additional-dwellings-england-2024-to-2025
-    publisher: 'Ministry of Housing, Communities and Local Government'
-    date: '2025-11-20'
-  - stance: supports
-    quote: >-
-      Net migration in YE December 2025 was 171,000. This was down from the peak of 944,000 in YE March 2023.
-    title: 'Long-term international migration, provisional: year ending December 2025'
-    url: >-
-      https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025
-    publisher: Office for National Statistics
-    date: '2026-05-21'
+  - office-national-projected-increase-equates-average
+  - ministry-housing-annual-housing-supply-england
+  - ministry-housing-can-seen-figure-table
+  - office-national-net-migration-ye-december
 series:
   title: 'Net additional dwellings'
   subtitle: 'England, financial years 1991-92 to 2024-25'
@@ -53,15 +25,7 @@ series:
       label: Figures recalibrated to the 2021 Census
       note: >-
         MHCLG: "Figures for 2011-12 to 2020-21 have been previously revised, as scheduled, to calibrate to the Census 2021 dwelling count."
-  source:
-    stance: supports
-    quote: >-
-      Table 1. Net additional dwellings, England, 1991-92 to 2024-25
-    title: 'Housing supply: net additional dwellings, England: 2024 to 2025'
-    url: >-
-      https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2024-to-2025/housing-supply-net-additional-dwellings-england-2024-to-2025
-    publisher: 'Ministry of Housing, Communities and Local Government'
-    date: '2025-11-20'
+  source: ministry-housing-table-net-additional-dwellings
   readings:
     - id: dwellings
       label: Net additional dwellings

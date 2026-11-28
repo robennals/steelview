@@ -15,11 +15,11 @@ cards:
       title: Not at all confident in the vote
     citations:
       - phrase: The share of Americans with no confidence at all in the vote has roughly tripled in 20 years, to about one in five
-        href: "#chart-not-at-all-confident/no-confidence-tripled"
+        href: "#quote-gallup-fifty-seven-percent-americans"
       - phrase: in 2024 the gap between the parties hit a record 56 points
-        href: "#chart-gallup-accuracy/gallup-gap-record-2024"
+        href: "#quote-gallup-fifty-seven-percent-americans"
       - phrase: after each presidential election, the winning side grows more confident and the losing side less
-        href: "#chart-spae-nationwide/post-election-winner-swing"
+        href: "#quote-mit-election-partisan-gap-confidence-narrowed,caltech-mit-using-approximately-national-surveys,election-updates-past-two-decades-americans"
     verification:
       status: verified
       textHash: 3c3d032071ac
@@ -31,7 +31,7 @@ cards:
       title: What local election officials report
     citations:
       - phrase: About a third of local election officials report threats, harassment or abuse because of their job
-        href: "#chart-election-officials-2026/officials-threatened"
+        href: "#quote-brennan-center-brennan-center-research-department,brennan-center-brennan-center-research-department-3,brennan-center-brennan-center-research-department-2"
     verification:
       status: verified
       textHash: ca10e1e6542d
@@ -43,11 +43,11 @@ cards:
       title: Confidence in voter eligibility checks
     citations:
       - phrase: Republicans doubt non-citizens will be stopped
-        href: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
+        href: "#quote-pew-research-we-surveyed-u-s"
       - phrase: Republicans have also grown more likely to expect ineligible people to vote
-        href: "#chart-gallup-concerns/different-fears"
+        href: "#quote-gallup-fifty-seven-percent-americans,pew-research-we-surveyed-u-s"
       - phrase: at least 85% of Americans call each goal important
-        href: "#chart-shared-goals-importance/shared-goals"
+        href: "#quote-pew-research-narrow-majority-americans-confident"
     verification:
       status: verified
       textHash: 0a6b3fa8b4fa
@@ -59,15 +59,15 @@ cards:
       title: "Georgia: SB 202's effect on confidence"
     citations:
       - phrase: most Republicans said the 2021 election law raised their trust
-        href: "#chart-sb202-effect-on-confidence/sb202-self-reported"
+        href: "#quote-mit-election-there-were-few-reports"
       - phrase: voters trust results less when they oppose the rules used, even allowing for who won, and especially for voter ID
-        href: "#chart-id-and-confidence-studies/procedures-they-oppose"
+        href: "#quote-election-law-prior-research-demonstrates-voters"
       - phrase: one would require proof of citizenship and photo ID
-        href: "#chart-federal-laws/save-america-act-provisions"
+        href: "#quote-just-news-house-representatives-wednesday-night"
       - phrase: the other would have required early voting and made ID states accept alternatives
-        href: "#chart-federal-laws/freedom-to-vote-act-provisions"
+        href: "#quote-congressional-research-september-senator-klobuchar-introduce"
       - phrase: both stalled in the Senate
-        href: "#chart-senate-votes/national-bills-stalled"
+        href: "#quote-united-states-not-agreed-motion-invoke,united-states-vote-number-vote-date,congressional-research-september-senator-klobuchar-introduce"
     verification:
       status: verified
       textHash: 3e013a48570b
@@ -79,11 +79,11 @@ cards:
       title: Support for photo ID and automatic registration
     citations:
       - phrase: 83% of adults back photo ID
-        href: "#chart-support-for-photo-id-and-automatic-registration/photo-id-83-percent"
+        href: "#quote-pew-research-among-most-supported-proposals"
       - phrase: 80% back two weeks of early voting
-        href: "#chart-pew-early-voting-series/overlap-not-published"
+        href: "#quote-pew-research-among-most-supported-proposals,pew-research-note-survey-conducted-primarily"
       - phrase: Republican support for two weeks of early voting has risen since Pew first asked in 2021
-        href: "#chart-pew-early-voting-series/republicans-moved-toward-early-voting"
+        href: "#quote-pew-research-among-most-supported-proposals,gallup-u-s-adults-favor,gallup-washington-d-c-midterm"
     verification:
       status: verified
       textHash: f8ff857700f8
@@ -95,13 +95,13 @@ cards:
       title: Early voting in strict-photo-ID states
     citations:
       - phrase: eight of the 10 strict photo-ID states also let everyone vote early, starting two to four weeks before Election Day
-        href: "#chart-early-voting-strict-states/strict-states-early-voting"
+        href: "#quote-national-conference-april-states-district-columbia"
       - phrase: paired photo ID with free cards
-        href: "#chart-carter-baker/carter-baker-bargain"
+        href: "#quote-commission-federal-prevent-id-being-barrier"
       - phrase: Texas's ID-number rule rejected more mail ballots, and Georgia's fewer
-        href: "#chart-share-of-mail-ballots-rejected/two-states-opposite"
+        href: "#quote-npr-via-during-states-primary-march,mit-election-within-context-republican-controlled"
       - phrase: Studies disagree on whether ID itself raises trust
-        href: "#chart-id-and-confidence-studies/studies-disagree"
+        href: "#quote-jeffrey-milyo-contrast-findings-previous-studies,stanford-law-we-demonstrate-once-again,national-bureau-using-difference-differences-design"
     verification:
       status: verified
       textHash: ecefe414052c

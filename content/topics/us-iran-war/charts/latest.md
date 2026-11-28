@@ -2,99 +2,16 @@
 formerly: decisions-law-and-diplomacy/latest
 sources:
   # 34
-  - stance: supports
-    quote: |-
-      The US-Iran ceasefire has effectively ended with relatively more intense and consistent exchanges of fire in the Persian Gulf. The Islamic Revolutionary Guards Corps (IRGC) Navy announced on July 11 that it closed the strait, struck a Cyprus-flagged vessel, and then struck a second unspecified vessel on July 12. The United States struck dozens of Iranian military targets on July 12 to degrade Iran’s ability to threaten shipping. ...
-
-      This is a new phase in the war, and both sides have had time to internalize lessons and reconstitute after the initial round of conflict. Iran has continuously made efforts to reconstitute its ballistic missile and drone programs since the ceasefire on April 8. The United States has presumably also had time to undertake reconstitution tasks and apply lessons learned. ...
-
-      The United States will resume its blockade of Iranian ports beginning on July 14 at 4:00 PM ET.
-    title: 'Iran Update Special Report, July 13, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-special-report-july-13-2026
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-07-13'
-  # 35
-  - stance: supports
-    quote: >-
-      The Iranian regime's appointment of Mehrdad Akhlaghi, who has extensive experience in missile technology, as Iran's new defense minister indicates that the regime is prioritizing the reconstitution of its missile program. ... stated on October 19 that Iran will not rebuild defense industrial facilities at old locations but will instead construct them 'in mountains and security structures.'
-    title: 'Iran Update, October 19, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-october-19-2026
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-10-19'
-  # 42
-  - stance: supports
-    quote: >-
-      But Trump in a social media post on Thursday said the U.S. "will not be attacking Iran at any time prior to the Midterm Elections to be held in the United States on November 3rd." Trump added that his team has been "having productive discussions with the Islamic Republic of Iran." ... Negotiations had appeared at a standstill since Trump late last month publicly rejected Iran's proposal to reopen the Strait of Hormuz within seven days if the U.S. met certain conditions.
-    title: 'Trump says US will not resume military strikes on Iran before midterm elections'
-    url: https://www.wcax.com/2026/10/08/trump-says-us-will-not-resume-military-strikes-iran-before-midterm-elections/
-    publisher: Associated Press (via WCAX)
-    date: '2026-10-08'
-  # 43
-  - stance: supports
-    quote: >-
-      Several shipping and maritime security officials told Bloomberg on October 20 that at least five of the 23 recorded attacks on vessels in or near the Strait of Hormuz in the first two weeks of October struck commercial vessels' engine rooms.
-    title: 'Iran Update, October 21, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-october-21-2026
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-10-21'
-  # 44
-  - stance: supports
-    quote: >-
-      The New York Times reported on October 21 that the US and Israeli militaries have developed specific plans for a short and intensive operation against Iran after the US midterm elections on November 3, citing US officials and other people briefed on the deliberations.
-    title: 'Iran Update, October 22, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-october-22-2026
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-10-22'
-  # 45
-  - stance: supports
-    quote: >-
-      Director of National Intelligence Jay Clayton warned on October 23 that US intelligence assessments indicate that Iran is in the "advanced stages" of planning attacks against US targets in the region.
-    title: 'Iran Update, October 24, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-october-24-2026-6add17463a4cf
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-10-24'
-  # 46
-  - stance: supports
-    quote: >-
-      The Houthis have fired at least 12 missiles and two drones targeting Saudi Arabia since October 24
-    title: 'Iran Update, October 25, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-october-25-2026
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-10-25'
-  # 47
-  - stance: supports
-    quote: |-
-      Senior officials from the Mecca Pact’s three signatories met with senior Iranian officials in Tehran on October 26 to discuss a new US-Iran ceasefire amid reported US and Israeli preparations for another round of strikes in Iran. ...
-
-      Two diplomats briefed on the ongoing talks told the New York Times on October 26 that Qatari mediators are trying to secure an agreement in which the United States and Iran would make "a series of concessions over a five-day period." The diplomats added that those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports. An unspecified Gulf official told the New York Times that the Mecca Pact signatories’ talks with Iran intended to ”urge Iran to show flexibility.” The United States and Iran reportedly continue to disagree on the sequencing of the agreement.
-    title: 'Iran Update, October 26, 2026'
-    url: https://www.criticalthreats.org/analysis/iran-update-october-26-2026
-    publisher: Institute for the Study of War and AEI's Critical Threats Project
-    date: '2026-10-26'
-  # 49
-  - stance: supports
-    quote: |-
-      U.S. officials have told several Middle East countries and regional allies to be prepared for potential renewed military action against Iran after next week’s midterm elections in the United States — as well as the possibility that Iran will attempt to retaliate against them, according to two diplomats briefed on the matter. ...
-
-      President Donald Trump has not made a final decision on whether to carry out new strikes against Iran, the diplomats stressed. ...
-
-      Iranian Foreign Minister Abbas Araghchi said Wednesday in a post on X that Tehran “continues to give diplomacy a chance to succeed” ...
-
-      the United Arab Emirates foreign ministry issued a statement urging the sides to “exercise wisdom and pursue political solutions to help contain tensions” ...
-
-      While the U.S. has not carried out a strike against Iran since early September, the situation in the Middle East has become more complicated.
-    title: 'US warns allies to prepare for possible Iran strikes, retaliation after elections, AP sources say'
-    url: https://www.wcax.com/2026/10/29/us-warns-allies-prepare-possible-iran-strikes-retaliation-after-elections-ap-sources-say/
-    publisher: Associated Press (via WCAX)
-    date: '2026-10-29'
-  # 50
-  - stance: supports
-    quote: >-
-      CENTCOM forces resumed America’s blockade against all ships entering or departing Iranian ports on July 14. Four commercial vessels have been disabled and 135 ships have been turned around during three months of strict enforcement.
-    title: 'U.S. Forces Disable Cargo Vessel Attempting to Violate Blockade'
-    url: https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4623817/us-forces-disable-cargo-vessel-attempting-to-violate-blockade/
-    publisher: US Central Command
-    date: '2026-10-10'
+  - institute-study-us-iran-ceasefire-has
+  - institute-study-iranian-regimes-appointment-mehrdad
+  - associated-press-but-trump-social-media-2
+  - institute-study-several-shipping-maritime-security-2
+  - institute-study-new-york-times-reported
+  - institute-study-director-national-intelligence-jay
+  - institute-study-houthis-have-fired-least
+  - institute-study-senior-officials-mecca-pacts
+  - associated-press-u-s-officials-have
+  - us-central-centcom-forces-resumed-americas-2
 figure:
   kind: "timeline"
   title: The latest events in the war

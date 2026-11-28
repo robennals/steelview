@@ -2,21 +2,7 @@
 formerly: iran-actions-abroad/series
 sources:
   # 9
-  - stance: supports
-    quote: |-
-      In 2023, Iran remained the leading state sponsor of terrorism ...
-
-      Iran has provided hundreds of millions of dollars in support of Hizballah and trained thousands of its fighters at camps in Iran. ...
-
-      Since the end of the 2006 Israeli-Hizballah conflict, Iran has supplied Hizballah in Lebanon with thousands of rockets, missiles, and small arms in violation of UNSCR 1701. ...
-
-      Although there is no evidence that Iran knew about Hamas’s October 7 attacks on Israel in advance, its long-standing material, financial, and training support to Hamas enabled Hamas to execute the attack.
-
-      In Iraq and Syria, Iran supported various IAMGs in 2023, including the U.S.-designated terrorist groups Kata’ib Hizballah, Harakat al-Nujaba, and Asa’ib Ahl al-Haq, with sophisticated weapons – including increasingly accurate and lethal unmanned aerial systems (UAS) – support, funding, and training. On October 18, IAMGs restarted attacks against US military and diplomatic facilities, which came after an 18-month general pause in attacks in Iraq and a six-month pause in attacks in Syria. By the end of 2023, IAMGs had attacked US facilities in Iraq and Syria more than 100 times.
-    title: 'Country Reports on Terrorism 2023'
-    url: https://www.state.gov/reports/country-reports-on-terrorism-2023/
-    publisher: US Department of State
-    date: '2025-03'
+  - us-department-iran-remained-leading-state
 series:
   title: 'Attacks on US forces in Iraq and Syria'
   subtitle: 'Confirmed attacks a month by Iran-aligned militias, Oct 2023 – Dec 2024'
@@ -37,27 +23,7 @@ series:
       label: 'Temporary cessation of anti-US attacks'
       note: 'The tracker describes "the temporary cessation of anti-U.S. attacks in February-July 2024".'
       source: 2
-  source:
-    stance: supports
-    quote: |-
-      Attacks fall into two categories:
-
-      Claimed attacks on U.S. and coalition bases in Iraq and Syria, which were the predominant category until the temporary cessation of anti-U.S. attacks in February-July 2024. When we can confirm attacks, we have given them a serial number in the lefthand column. We can have very high confidence these claimed anti-coalition attacks actually occurred. Since September 2024, the number of anti-U.S. strikes in Syria seems to be increasing again, but it is very hard to get high-confidence evidence of these attacks.
-
-      Claimed attacks on Israel, which have been by far the most prominent Iraqi attacks reported since February 2024. These attacks do not receive a serial number. …
-
-      Serial Number | Date | Target | Claimed By | Weapons System | Notes
-      223 | Dec 3 | Conoco, Syria |  | Unspecified rockets and mortar | U.S. airstrikes and counter-battery fire on a mobile artillery group.
-      182 | Feb 4 | Omar, Syria | The Islamic Resistance in Iraq War Media (new) | Unspecified drones | Some reporting suggests six Syrian Democratic Forces (SDF) special forces killed and numerous wounded, perhaps a deliberate lethal attack on non-Americans collocated near US troops in the coalition complex in the Omar oilfield. IRI claimed this as an attack on "a U.S. base".
-      180 | Jan 28 | Erbil, Iraq | The Islamic Resistance in Iraq War Media | Unspecified drones | There are unconfirmed reports of a drone impact near a compound on the Coalition military side of the airport that houses the small Hungarian CJTF-OIR contingent. The KDP’s Counter-Terrorism Directorate (CTD) denied any attack took place.
-      128 | Dec 31 | Erbil, Iraq | The Islamic Resistance in Iraq War Media | Unspecified drone | Launch image showed Shahed-101. Possibe targeting of Kurdistan leadership villa in Pirmam, Erbil.
-      90 | Nov 23 | al-Asad and Erbil, Iraq | The Islamic Resistance in Iraq War Media | Unspecified number of drones in 3-4 separate attacks | Unusual format - suggests 2x attacks on al-Asad, and 2x on Erbil International Airport, all using drones, but unclear how many. Could be hinting at swarm operations. Odd format to bundle all claims together.
-      32 | Oct 31 | al-Asad, Iraq | The Islamic Resistance in Iraq War Media | Unspecified rockets |
-      1 | Oct 18 | al-Asad, Iraq | The Islamic Resistance in Iraq War Media | 3x drones | DoD announces 4 minor injuries and destruction of aircraft hangar/small plane.
-    title: 'Tracking Anti-U.S. and Anti-Israel Strikes From Iraq and Syria During the Gaza Crisis'
-    url: https://www.washingtoninstitute.org/policy-analysis/tracking-anti-us-and-anti-israel-strikes-iraq-and-syria-during-gaza-crisis
-    publisher: The Washington Institute for Near East Policy (Michael Knights, Amir al-Kaabi and Hamdi Malik, Militia Spotlight)
-    date: '2024-12-03'
+  source: washington-institute-attacks-fall-into-two
   readings:
     - id: confirmed-attacks
       label: 'Confirmed attacks on US and coalition forces'

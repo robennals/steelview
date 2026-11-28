@@ -1,24 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/albania-claims
 sources:
-  - stance: complicates
-    quote: >-
-      On 13 December 2022, the UK and Albanian governments signed a Joint Communique to fast-track the removal of Albanian nationals arriving without authorisation. The ability to remove Albanian citizens was not new, however: Albania had long been one of the countries that accepted substantial numbers of removals and deportations from the UK.
-    title: 'Albanian asylum seekers in the UK and EU: a look at recent data'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/albanian-asylum-seekers-in-the-uk-and-eu-a-look-at-recent-data/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2025-10-22'
-  - stance: supports
-    quote: >-
-      Asy_D01: Asylum claims, 2001 Q1 to 2026 Q2 - dataset
-    title: >-
-      Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  - migration-observatory-december-uk-albanian-governments
+  - home-office-asy-d01-asylum-claims
 series:
   title: 'Albanian asylum claims'
   subtitle: 'People claiming asylum in the UK by any route, by quarter, 2001–2026'
@@ -35,17 +19,7 @@ series:
       label: UK–Albania returns agreement signed
       note: Signed on 13 December 2022, in the last month of this point's quarter.
       source: 1
-  source:
-    stance: supports
-    quote: >-
-      Asy_D01: Asylum claims, 2001 Q1 to 2026 Q2 - dataset
-    title: >-
-      Asylum claims and initial decisions detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c2d7c9205b515d421eeb/asylum-claims-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/asylum-claims-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-asy-d01-asylum-claims
   readings:
     - id: albania-claims-people
       label: People

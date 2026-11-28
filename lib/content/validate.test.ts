@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { compositionSumError, evidenceErrors, normaliseQuote, validateTopic } from './validate';
-import type { Topic, Fact, Viewpoint, Crux, Series, FigureKind, FigureOf } from './types';
+import type { Topic, Fact, Viewpoint, Crux, Series, FigureKind, FigureOf, TopicQuote } from './types';
 import { figureExamplesFact, figureExamplesTopic } from './__fixtures__/figure-examples';
 import { factSources } from './sources';
 import { US_STATE_TILES } from '../../components/report/geo/tiles';
@@ -21,6 +21,11 @@ function fact(over: Partial<Fact> & { id: string }): Fact {
     body: 'What it measures, how it compares, how confident to be.',
     ...over,
   };
+}
+
+/** A quote file, as the loader reads it, under `id`. */
+function quote(id: string, over: Partial<TopicQuote> = {}): TopicQuote {
+  return { id, stance: 'supports', quote: `The words of ${id}.`, title: 't', url: `https://example.org/${id}`, publisher: 'p', date: '2024', ...over };
 }
 
 function viewpoint(over: Partial<Viewpoint> & { id: string }): Viewpoint {
@@ -54,6 +59,7 @@ function soundTopic(): Topic {
     firstPublished: '2026-08-18',
     intro: 'Intro.',
     facts: [fact({ id: 'alpha' }), fact({ id: 'gamma' })],
+    quotes: [quote('alpha-q'), quote('gamma-q')],
     viewpoints: [
       viewpoint({ id: 'one' }),
       viewpoint({ id: 'two' }),
@@ -196,10 +202,26 @@ test('rule 12: a dead citation in a chart\'s body is reported too', () => {
   assert.ok(validateTopic(t).some((e) => e.includes('chart alpha') && e.includes('#chart-nope')));
 });
 
-test('rule 12: a citation of a real fact is accepted', () => {
+test('rule 12: a citation of quotes in quotes/ is accepted', () => {
   const t = soundTopic();
-  t.intro = 'See [alpha](#chart-alpha).';
+  t.intro = 'See [alpha](#quote-alpha-q,gamma-q).';
   assert.deepEqual(validateTopic(t), []);
+});
+
+test('rule 12: a citation of a quote that is not in quotes/ is reported, saying where it is', () => {
+  const t = soundTopic();
+  t.extraQuotes = [quote('spare-q')];
+  t.viewpoints[0].body = 'See [this](#quote-spare-q) and [that](#quote-ghost).';
+  assert.deepEqual(validateTopic(t), [
+    'viewpoint one: cites quote "spare-q", which is in extra-quotes/ — move it to quotes/ to use it',
+    'viewpoint one: cites quote "ghost", which is not a quote in this topic',
+  ]);
+});
+
+test('rule 12: a viewpoint cites quotes, not a chart, whose card names it in its links file', () => {
+  const t = soundTopic();
+  t.viewpoints[0].body = 'It rests on [alpha](#chart-alpha).';
+  assert.deepEqual(validateTopic(t), ['viewpoint one: cites "#chart-alpha" — cite the quotes that back the claim, and name a card\'s chart in its links file']);
 });
 
 test('a body may not link to a principle: values are stated in prose and weighed in cruxes', () => {
@@ -234,33 +256,7 @@ test('a researchNeeded claim with no #needed mark is reported', () => {
   ]);
 });
 
-test('rule 13: a viewpoint may cite a fact it lists', () => {
-  const t = soundTopic();
-  t.viewpoints[0].body = 'It rests on [alpha](#chart-alpha) and concedes [gamma](#chart-gamma).';
-  assert.deepEqual(validateTopic(t), []);
-});
-
-test('rule 13: a viewpoint may cite a fact it only sets aside', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'delta' }));
-  t.viewpoints[0].setsAside = ['delta'];
-  t.viewpoints[0].body = 'It does not lean on [delta](#chart-delta).';
-  assert.deepEqual(validateTopic(t), []);
-});
-
-test.skip('rule 13: a viewpoint may not cite a fact missing from all three lists', () => {
-  const t = soundTopic();
-  t.facts.push(fact({ id: 'delta' }));
-  t.viewpoints[1].setsAside = ['delta']; // referenced somewhere, so not an orphan
-  t.viewpoints[0].body = 'It leans on [delta](#chart-delta).';
-  const errors = validateTopic(t);
-  assert.ok(
-    errors.some((e) => e.includes('viewpoint one') && e.includes('delta') && e.includes('citesFacts')),
-    errors.join('\n')
-  );
-});
-
-test('rule 13 does not apply to fact bodies', () => {
+test('a chart\'s own text may link another chart', () => {
   const t = soundTopic();
   t.facts[0].body = 'Compare [gamma](#chart-gamma).';
   assert.deepEqual(validateTopic(t), []);
@@ -475,9 +471,9 @@ test('rule 14: mixed period granularity orders the way a reader would order it',
 test('evidence targets and source footnotes must resolve', () => {
   const topic = soundTopic();
   topic.facts[0].body = '### Context {#alpha--context}\n\nMeasured. [1](#source-alpha-1)';
-  topic.viewpoints[0].body = '### A step\n\n[finding](#chart-alpha/context)';
+  topic.facts[1].body = 'Compare [the context](#chart-alpha/context).';
   assert.deepEqual(validateTopic(topic), []);
-  topic.viewpoints[0].body = '### A step\n\n[finding](#chart-alpha/missing)';
+  topic.facts[1].body = 'Compare [the context](#chart-alpha/missing).';
   assert.ok(validateTopic(topic).some(error => error.includes('unknown section')));
   topic.facts[0].body += '\n[9](#source-alpha-9)';
   assert.ok(validateTopic(topic).some(error => error.includes('unknown source reference')));
@@ -1099,19 +1095,22 @@ test('scatter plot: highlight ids are point ids', () => {
 
 test('a figure\'s replaced anchors are link targets, and may not clash with another id', () => {
   const { topic, fact } = figuresTopic();
-  topic.viewpoints[0].body = 'See [the laws](#chart-figure-examples/federal-laws-list).';
+  const body = fact.body;
+  fact.body = `${body}\n\nSee [the laws](#chart-figure-examples/federal-laws-list).`;
   assert.deepEqual(validateTopic(topic), []);
+  fact.body = body;
   figureOf(fact, 'barChart').replaces = ['federal-laws-list', 'chart-federal-laws', 'older-law'];
   assert.ok(hasError(topic, 'figure wa-by-race: replaces "federal-laws-list", which another figure already replaces'));
   assert.ok(hasError(topic, 'figure wa-by-race: replaces "chart-federal-laws", which is the id of a chart or figure'));
   assert.ok(hasError(topic, 'figure wa-by-race: replaces "older-law", which is still an anchor in the body'));
 });
 
-test('a viewpoint may cite a component figure by its chart id', () => {
-  const { topic } = figuresTopic();
-  topic.viewpoints[0].body = 'See [the rates](#chart-figure-examples/chart-wa-by-race).';
+test('a chart\'s text may link a component figure by its chart id', () => {
+  const { topic, fact } = figuresTopic();
+  const body = fact.body;
+  fact.body = `${body}\n\nSee [the rates](#chart-figure-examples/chart-wa-by-race).`;
   assert.deepEqual(validateTopic(topic), []);
-  topic.viewpoints[0].body = 'See [the rates](#chart-figure-examples/chart-nope).';
+  fact.body = `${body}\n\nSee [the rates](#chart-figure-examples/chart-nope).`;
   assert.ok(hasError(topic, 'unknown section "chart-nope"'));
 });
 
@@ -1213,10 +1212,12 @@ function previewedTopic(): Topic {
   const t = soundTopic();
   t.facts[0].series = undefined;
   t.facts[0].comparisons = [{ id: 'alpha', title: 'Shares', description: 'd', unit: 'percent', valueLabel: 'v', sources: [1], items: [{ label: 'a', value: 1 }, { label: 'b', value: 2 }] }];
-  // A preview is a chart a viewpoint's card is made with: one cited in a card's line.
-  t.viewpoints[0].body = '### A point\n\nSee [the shares](#chart-alpha/chart-alpha).';
+  // The chart draws on a quote, which the second viewpoint cites.
+  t.facts[0].sources = [{ ...t.facts[0].sources[0], id: 'alpha-q' }];
+  // A preview is a chart a viewpoint's card is made with, as its links file names it.
+  t.viewpoints[0].body = '### A point\n\nSee [the shares](#quote-alpha-q).';
   t.viewpoints[0].visuals = new Map([['A point', { cite: '#chart-alpha/chart-alpha', kind: 'comparison', title: 'Shares' }]]);
-  t.viewpoints[1].body = 'See [the shares](#chart-alpha).';
+  t.viewpoints[1].body = 'See [the shares](#quote-alpha-q).';
   t.previewCharts = [{ chart: 'alpha' }];
   return t;
 }
@@ -1234,7 +1235,7 @@ test('preview charts: each must be a chart in charts/', () => {
 
 test('preview charts: each must be a chart a viewpoint\'s card is made with', () => {
   const t = previewedTopic();
-  t.viewpoints[0].body = 'See [the shares](#chart-alpha).';
+  t.viewpoints[0].visuals = undefined;
   const errors = validateTopic(t);
   assert.ok(errors.includes('topic: preview chart alpha is not on any viewpoint\'s card, and only those charts are on the topic page — preview one a card is made with'), errors.join('\n'));
 });
@@ -1245,10 +1246,12 @@ test('preview charts: the same chart may not be listed twice', () => {
   assert.ok(validateTopic(t).includes('topic: preview chart alpha is listed twice'));
 });
 
-test('preview charts: every viewpoint must cite at least one of them', () => {
+test('preview charts: every viewpoint shows one on a card, or cites a quote one draws on', () => {
   const t = previewedTopic();
-  t.viewpoints[1].body = 'No citations at all.';
-  assert.ok(validateTopic(t).includes('topic: viewpoint two cites none of the preview charts — add a chart it relies on to previewCharts'));
+  // The first shows it, the second rests on its quote.
+  assert.deepEqual(validateTopic(t), []);
+  t.viewpoints[1].body = 'See [gamma](#quote-gamma-q).';
+  assert.ok(validateTopic(t).includes('topic: viewpoint two neither shows a preview chart on a card nor cites a quote one draws on — add a chart it relies on to previewCharts'), validateTopic(t).join('\n'));
 });
 
 test('preview charts: a named reading must exist on that series, and only a series has readings', () => {
@@ -1283,17 +1286,17 @@ test('every observation on a chart that can show marks must say what it picks ou
   assert.deepEqual(errors({ up: { at: '1992' }, low: { whole: true } }), []);
 });
 
-test('a linked fact must be an observation of a chart that picks out where it is seen', () => {
-  const errors = (link: string, marks: Fact['observationMarks']) => evidenceErrors({
+test('a card\'s chart must open at observations of it', () => {
+  const errors = (cite: string) => evidenceErrors({
     ...soundTopic(),
     cruxes: [],
-    viewpoints: [{ ...soundTopic().viewpoints[0], summary: 'S', body: `### A step\n\n[Up](${link}).` }],
-    facts: [markedFact({ low: { rows: ['UK'] }, ...marks })],
+    viewpoints: [{ ...soundTopic().viewpoints[0], summary: 'S', body: '### A step\n\nUp.', visuals: new Map([['A step', { cite, kind: 'series', title: 't' }]]) }],
+    facts: [markedFact({ up: { at: '1992' }, low: { rows: ['UK'] } })],
   }).filter(error => error.startsWith('viewpoint'));
-  assert.deepEqual(errors('#chart-f/up', { up: { at: '1992' } }), []);
-  assert.match(errors('#chart-f/up', { up: { whole: true } })[0], /picks out no part of its chart/);
-  assert.match(errors('#chart-f', {})[0], /is not an observation of a chart/);
-  assert.match(errors('#chart-f/chart-c', {})[0], /is not an observation of a chart/);
+  assert.deepEqual(errors('#chart-f/up'), []);
+  assert.deepEqual(errors('#chart-f/up,low'), []);
+  assert.match(errors('#chart-f/up,nope')[0], /#chart-f\/nope is not an observation of a chart/);
+  assert.match(errors('#chart-f/chart-c')[0], /is not an observation of a chart/);
 });
 
 /** A row each kind that takes marks would name, from the figure fixture's example of it. */
@@ -1340,9 +1343,12 @@ function previewedFigures(previewCharts: NonNullable<Topic['previewCharts']>): T
   const example = figureExamplesFact();
   const t = figureExamplesTopic();
   t.facts = previewCharts.map(({ chart }) => ({ ...example, id: chart, series: undefined, comparisons: undefined, figures: example.figures!.filter(f => 'id' in f && f.id === chart), body: '', observationMarks: undefined }));
-  for (const v of t.viewpoints) v.body = previewCharts.map(({ chart }) => `See [it](#chart-${chart}).`).join(' ');
+  // Every chart draws on the fixture's first quote, which every viewpoint cites.
+  const quoteId = example.sources[0].id = 'fixture-quote';
+  t.quotes = [{ ...example.sources[0], id: quoteId }];
+  for (const v of t.viewpoints) v.body = `See [it](#quote-${quoteId}).`;
   // Each preview is on a card of the first viewpoint, as validation requires.
-  t.viewpoints[0].body = previewCharts.map(({ chart }) => `### On ${chart}\n\nSee [it](#chart-${chart}/chart-${chart}).`).join('\n\n');
+  t.viewpoints[0].body = previewCharts.map(({ chart }) => `### On ${chart}\n\nSee [it](#quote-${quoteId}).`).join('\n\n');
   t.viewpoints[0].visuals = new Map(previewCharts.map(({ chart }) => [`On ${chart}`, { cite: `#chart-${chart}/chart-${chart}`, kind: '', title: '' }]));
   t.previewCharts = previewCharts;
   return t;
@@ -1366,10 +1372,10 @@ test('preview charts: a figure has no readings to name', () => {
   assert.ok(errors.includes('topic: preview chart wa-by-race is not a series, so it cannot name a reading'), errors.join('\n'));
 });
 
-test('preview charts: a previewed figure counts towards every viewpoint citing it', () => {
+test('preview charts: a previewed figure counts towards every viewpoint citing a quote it draws on', () => {
   const t = previewedFigures([{ chart: 'wa-by-race' }]);
-  t.viewpoints[1].body = 'Cites no chart.';
-  assert.deepEqual(validateTopic(t), ['topic: viewpoint two cites none of the preview charts — add a chart it relies on to previewCharts']);
+  t.viewpoints[1].body = 'Cites nothing.';
+  assert.deepEqual(validateTopic(t), ['topic: viewpoint two neither shows a preview chart on a card nor cites a quote one draws on — add a chart it relies on to previewCharts']);
 });
 
 test('F11 reads a source quote\'s layout as spaces: a bullet\'s dash and a table\'s bars are not its words', () => {
@@ -1378,20 +1384,40 @@ test('F11 reads a source quote\'s layout as spaces: a bullet\'s dash and a table
 
 /* ---------------------------------------------- charts/ and extra-charts/ */
 
-test('a chart in charts/ that no preview, card or citation uses belongs in extra-charts/', () => {
+test('a chart in charts/ that no preview or card shows belongs in extra-charts/', () => {
   const t = soundTopic();
-  t.viewpoints[0].body = 'See [alpha](#chart-alpha).';
+  t.viewpoints[0].body = '### A point\n\nSee [alpha](#quote-alpha-q).';
+  t.viewpoints[0].visuals = new Map([['A point', { cite: '#chart-alpha/context', kind: 'comparison', title: 'a' }]]);
   const errors = evidenceErrors(t).filter(error => error.includes('extra-charts'));
-  assert.deepEqual(errors, ['chart gamma: no preview, card or citation uses it — move it to extra-charts/']);
+  assert.deepEqual(errors, ['chart gamma: no preview or card shows it — move it to extra-charts/']);
 });
 
-test('a chart the topic uses may not sit in extra-charts/', () => {
+test('a chart a card shows may not sit in extra-charts/', () => {
   const t = soundTopic();
-  const delta = fact({ id: 'delta' });
-  t.extraCharts = [delta];
-  t.viewpoints[0].body = 'See [alpha](#chart-alpha), [gamma](#chart-gamma) and [delta](#chart-delta).';
-  assert.ok(evidenceErrors(t).includes('chart delta: is used by the topic but is in extra-charts/ — move it to charts/'));
-  assert.ok(validateTopic(t).includes('viewpoint one: links to "#chart-delta", which is in extra-charts/ — move it to charts/ to use it'), validateTopic(t).join('\n'));
+  t.extraCharts = [fact({ id: 'delta' })];
+  t.viewpoints[0].visuals = new Map([['A point', { cite: '#chart-delta/context', kind: 'comparison', title: 'd' }]]);
+  assert.ok(evidenceErrors(t).includes('chart delta: a preview or card shows it, but it is in extra-charts/ — move it to charts/'), evidenceErrors(t).join('\n'));
+});
+
+test('quotes/ holds the quotes the topic uses, and extra-quotes/ the rest', () => {
+  const t = soundTopic();
+  t.facts[0].sources = [{ ...t.facts[0].sources[0], id: 'drawn-q' }];
+  t.quotes = [quote('alpha-q'), quote('unused-q'), quote('drawn-q')];
+  t.extraQuotes = [quote('spare-q')];
+  t.viewpoints[0].body = 'See [alpha](#quote-alpha-q) and [spare](#quote-spare-q).';
+  const errors = evidenceErrors(t).filter(error => error.startsWith('quote '));
+  // A quote a chart in charts/ draws on is used, as a cited one is.
+  assert.deepEqual(errors, [
+    'quote unused-q: no citation, card or chart in charts/ uses it — move it to extra-quotes/',
+    'quote spare-q: the topic uses it, but it is in extra-quotes/ — move it to quotes/',
+  ]);
+});
+
+test('a card of quotes uses the quotes it shows', () => {
+  const t = soundTopic();
+  t.quotes = [quote('alpha-q'), quote('gamma-q')];
+  t.viewpoints[0].visuals = new Map([['A point', { cite: '#quote-alpha-q,gamma-q', kind: 'quotes', title: 'q' }]]);
+  assert.deepEqual(evidenceErrors(t).filter(error => error.startsWith('quote ')), []);
 });
 
 test('a chart\'s own text may point to a chart held in reserve', () => {

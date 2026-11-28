@@ -1,69 +1,14 @@
 ---
 formerly: integration-outcomes/attitudes-homosexuality
 sources:
-  - stance: supports
-    quote: |-
-      52% do not believe that homosexuality should be legal in Britain
-
-      Q: To what extent you agree or disagree with each one: homosexuality should be legal in Britain?
-      Net agree 18% (strongly agree 8%, tend to agree 10%)
-      Net disagree: 52% (strongly disagree: 38%, tend to disagree: 14%)
-    title: 'C4 survey and documentary reveals What British Muslims Really Think'
-    url: https://www.channel4.com/press/news/c4-survey-and-documentary-reveals-what-british-muslims-really-think
-    publisher: Channel 4
-    date: '2016-04-11'
-  - stance: supports
-    quote: >-
-      39% agree that “wives should always obey their husbands”.
-    title: 'C4 survey and documentary reveals What British Muslims Really Think'
-    url: https://www.channel4.com/press/news/c4-survey-and-documentary-reveals-what-british-muslims-really-think
-    publisher: Channel 4
-    date: '2016-04-11'
-  - stance: complicates
-    quote: >-
-      A large majority of British Muslims feel a strong sense of belonging to Britain (86%). This is higher than the national average (83%)
-    title: 'C4 survey and documentary reveals What British Muslims Really Think'
-    url: https://www.channel4.com/press/news/c4-survey-and-documentary-reveals-what-british-muslims-really-think
-    publisher: Channel 4
-    date: '2016-04-11'
-  - stance: supports
-    quote: >-
-      Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)
-    title: 'British Muslims poll: methodology and summary of findings (J.L. Partners for the Henry Jackson Society)'
-    url: https://henryjacksonsociety.org/wp-content/uploads/2024/04/HJS-Deck-200324-Final.pdf
-    publisher: Henry Jackson Society
-    date: '2024-04'
-  - stance: complicates
-    quote: >-
-      Like other youth, Muslim youth show liberalizing social attitudes across generations on gay marriage and legal abortion.
-    title: 'British Muslim youth and religious fundamentalism: a quantitative investigation (accepted manuscript)'
-    url: https://ora.ox.ac.uk/objects/uuid:5ed689a8-9fb0-4aec-ac7f-8fee616b65d8
-    publisher: 'Kashyap and Lewis, Ethnic and Racial Studies 36(12)'
-    date: '2012-04-26'
-  - stance: supports
-    quote: >-
-      Notably, Muslim youth are the most conservative when it comes to the morality of homosexuality, falling even slightly more conservative than their elders. However, when it comes to the public policy question of gay marriage, a majority (74 percent) support legalizing either same-sex marriage or same-sex civil unions.
-    title: 'British Muslim youth and religious fundamentalism: a quantitative investigation (accepted manuscript)'
-    url: https://ora.ox.ac.uk/objects/uuid:5ed689a8-9fb0-4aec-ac7f-8fee616b65d8
-    publisher: 'Kashyap and Lewis, Ethnic and Racial Studies 36(12)'
-    date: '2012-04-26'
-  - stance: complicates
-    quote: |-
-      J.L. Partners polled two audiences in conjunction with Number Cruncher: a nationally representative sample of British Muslims and a nationally representative sample of the general public. Fieldwork dates of 14th February – 12th March 2024 for British Muslims, 4th – 6th March 2024 for General Public
-
-      [...] Sample of 1,000 for British Muslims, 2,013 for General Public
-
-      [...] Sample collected using online panel
-    title: "British Muslims poll: methodology and summary of findings (J.L. Partners for the Henry Jackson Society)"
-    url: https://henryjacksonsociety.org/wp-content/uploads/2024/04/HJS-Deck-200324-Final.pdf
-    publisher: Henry Jackson Society
-    date: 2024-04
-  - stance: complicates
-    quote: 40% of adults agreed that many of the people in their neighbourhood can be trusted, no significant change from 2023/24 (41%). Levels of trust have remained broadly consistent since 2016/17 (40% to 42%) but have decreased from rates in 2013/14 (48%) when push-to-web data collection commenced.
-    title: "Community Life Survey 2024/25: headline findings"
-    url: https://www.gov.uk/government/statistics/community-life-survey-202425-annual-publication/community-life-survey-202425-headline-findings
-    publisher: Department for Culture, Media and Sport
-    date: 2026-07-31
+  - channel-4-do-not-believe-homosexuality
+  - channel-4-agree-wives-should-always
+  - channel-4-large-majority-british-muslims
+  - henry-jackson-only-say-would-undesirable
+  - kashyap-lewis-like-other-youth-muslim
+  - kashyap-lewis-notably-muslim-youth-most
+  - henry-jackson-j-l-partners-polled
+  - department-culture-adults-agreed-many-people
 comparison:
   title: 'Views on outlawing homosexuality'
   subtitle: 'British Muslims and the general public, one 2024 poll'

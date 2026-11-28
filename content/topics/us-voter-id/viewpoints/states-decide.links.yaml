@@ -11,9 +11,9 @@ cards:
   - heading: The Constitution gives election rules to the states and Congress, not the President
     citations:
       - phrase: Each state's legislature decides when, where and how congressional elections are run, and Congress may change those rules
-        href: "#chart-elections-clause/elections-clause-text"
+        href: "#quote-legal-information-times-places-manner-holding,legal-information-every-bill-which-shall"
       - phrase: Congress's power covers how elections are held, not who may vote
-        href: "#chart-holdings/not-who-may-vote"
+        href: "#quote-supreme-court-arizona-correct-elections-clause,supreme-court-we-hold-u-s"
     verification:
       status: verified
       textHash: 622ec8624595
@@ -21,15 +21,15 @@ cards:
   - heading: A president has no power to set voting rules by order
     citations:
       - phrase: Two federal courts have permanently blocked the 2025 order's proof-of-citizenship rule
-        href: "#chart-holdings/two-courts-blocked-2025-order"
+        href: "#quote-u-s-permanently-enjoined-taking-any,civil-rights-however-remaining-states-court,civil-rights-july-district-judge-casper"
       - phrase: One held that it goes beyond a president's power
-        href: "#chart-holdings/two-courts-blocked-2025-order"
+        href: "#quote-u-s-permanently-enjoined-taking-any,civil-rights-however-remaining-states-court,civil-rights-july-district-judge-casper"
       - phrase: the Supreme Court let the 2026 order's citizenship lists go ahead
-        href: "#chart-live-measures/eo-14399-allowed"
+        href: "#quote-federal-register-shall-take-appropriate-action,supreme-court-order-internal-directive-president"
       - phrase: that order requires nothing of anyone outside the executive branch
-        href: "#chart-holdings/order-binds-no-state"
+        href: "#quote-supreme-court-order-internal-directive-president"
       - phrase: It did not rule on whether the order is lawful
-        href: "#chart-holdings/no-merits-ruling"
+        href: "#quote-supreme-court-courts-disposition-application-does,supreme-court-todays-decision-does-not,civil-rights-however-remaining-states-court"
     verification:
       status: verified
       textHash: b25dba05ff49
@@ -41,11 +41,11 @@ cards:
       title: Voter ID rules by state
     citations:
       - phrase: States differ on whether ID must have a photo, and on what happens to a voter without it
-        href: "#chart-us-rules-2026/rules-vary-widely"
+        href: "#quote-national-conference-thirty-six-states-have-2,national-conference-strict-voters-without-acceptable,national-conference-louisiana-enacted-sb-removes"
       - phrase: the number of strict photo-ID states fell as courts and legislatures eased laws, then rose again as others tightened theirs
-        href: "#chart-photo-and-strict/strict-count-fell-then-rose"
+        href: "#quote-national-conference-introduction-total-states-have,national-conference-introduction-total-states-have-2,national-conference-back-then-states-had,national-conference-total-states-have-laws,national-conference-thirty-six-states-have-3,national-conference-strict-voters-without-acceptable"
       - phrase: state courts can review a state's election rules
-        href: "#chart-holdings/moore-state-courts"
+        href: "#quote-supreme-court-we-asked-decide-whether"
     verification:
       status: verified
       textHash: f7a9cf13afa2
@@ -53,13 +53,13 @@ cards:
   - heading: National bills from either party would take away the states' choice
     citations:
       - phrase: The Republican bill would require proof of citizenship and photo ID
-        href: "#chart-federal-laws/save-america-act-provisions"
+        href: "#quote-just-news-house-representatives-wednesday-night"
       - phrase: The Democratic one would have required early voting and made ID states accept alternatives
-        href: "#chart-federal-laws/freedom-to-vote-act-provisions"
+        href: "#quote-congressional-research-september-senator-klobuchar-introduce"
       - phrase: Both stalled short of the 60 votes needed in the Senate
-        href: "#chart-senate-votes/national-bills-stalled"
+        href: "#quote-united-states-not-agreed-motion-invoke,united-states-vote-number-vote-date,congressional-research-september-senator-klobuchar-introduce"
       - phrase: The Democrats' bill got 49 votes, and a photo-ID version of the Republicans' got 52
-        href: "#chart-senate-votes/national-bills-stalled"
+        href: "#quote-united-states-not-agreed-motion-invoke,united-states-vote-number-vote-date,congressional-research-september-senator-klobuchar-introduce"
     verification:
       status: verified
       textHash: b507996c2687
@@ -71,15 +71,15 @@ cards:
       title: Black voter registration before 1965
     citations:
       - phrase: before the Voting Rights Act, Black registration in three Deep South states rose about five points or less
-        href: "#chart-pre-vra-registration/pre-vra-stagnation"
+        href: "#quote-supreme-court-according-estimates-attorney-general,supreme-court-following-chart-compiled-senate"
       - phrase: a national study found strict ID laws had no clear effect on registration or turnout
-        href: "#chart-turnout-overall/national-panel-no-turnout-effect"
+        href: "#quote-national-bureau-using-difference-differences-design-2"
       - phrase: it cannot rule out drops like those in Kansas and Tennessee
-        href: "#chart-turnout-overall/burden-without-turnout-effect"
+        href: "#quote-national-bureau-using-difference-differences-design-2,u-s-gao-conducted-quasi-experimental"
       - phrase: The Supreme Court calls Congress's power over elections "paramount"
-        href: "#chart-holdings/congress-power-paramount"
+        href: "#quote-supreme-court-power-congress-over-times,supreme-court-we-hold-u-s"
       - phrase: none of the three national laws in force requires ID or proof of citizenship of every voter
-        href: "#chart-federal-laws/laws-require-no-id-for-all"
+        href: "#quote-u-s-section-vra-nationwide-prohibition,u-s-national-voter-registration-act,u-s-help-america-vote-act,legal-information-individual-meets-requirements-paragraph"
     verification:
       status: verified
       textHash: 0844548f706a

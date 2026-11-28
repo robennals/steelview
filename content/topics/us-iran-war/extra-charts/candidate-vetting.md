@@ -2,39 +2,10 @@
 formerly: iran-government-and-its-people/candidate-vetting
 sources:
   # 18
-  - stance: supports
-    quote: >-
-      In January 2004, it rejected 3,600 out of 8,157 candidates for Majlis, including 83 sitting members. Ultimately, around a thousand of these were reinstated after one-third of the Majlis resigned in protest.
-    title: "Iran's Parliamentary Elections: Inside the Candidate Approval Process"
-    url: https://www.washingtoninstitute.org/policy-analysis/irans-parliamentary-elections-inside-candidate-approval-process
-    publisher: The Washington Institute for Near East Policy
-    date: '2016-01-22'
-  # 19
-  - stance: supports
-    quote: >-
-      A report on the Etemad Online website said that out of the 290 lawmakers, 275 had registered their candidacy for the upcoming elections but the qualifications of only 26 have been rejected.
-    title: 'Many Incumbent And Ex-Lawmakers Barred From Running In Iran Election'
-    url: https://www.iranintl.com/en/202401071665
-    publisher: Iran International
-    date: '2024-01-07'
-  # 20
-  - stance: supports
-    quote: |-
-      - Seven presidential candidates approved by Iran’s Guardian Council to run out of 592 who registered, with three later dropping out
-      - Zero women out of the 40 who registered approved to run for the presidency ...
-      - 73 percent turnout in Iran’s last presidential election in 2017
-    title: 'Iran’s election: By the numbers'
-    url: https://www.aljazeera.com/news/2021/6/18/irans-election-by-the-numbers
-    publisher: Al Jazeera
-    date: '2021-06-18'
-  # 23
-  - stance: supports
-    quote: >-
-      The Guardian Council, which vets candidates, approved only six out of more than 80 who registered to run. Key figures, including former parliament speaker Ali Larijani and former president Mahmoud Ahmadinejad, were disqualified.
-    title: 'Disqualified Presidential Candidates in Iran Lodge Protests'
-    url: https://www.iranintl.com/en/202406107353
-    publisher: Iran International
-    date: '2024-06-10'
+  - washington-institute-january-rejected-out-candidates
+  - iran-international-report-etemad-online-website
+  - al-jazeera-seven-presidential-candidates-approved
+  - iran-international-guardian-council-which-vets
 series:
   title: "Iran's presidential candidates"
   subtitle: 'How many registered and how many were allowed to run, 1980–2024'
@@ -50,30 +21,7 @@ series:
     - period: '2021-06'
       label: 'Source changes to news reports'
       note: 'The Iran Data Portal infographic ends in 2017; later counts are from news reports of the Guardian Council''s lists.'
-  source:
-    stance: supports
-    quote: |-
-      Presidential Elections in Iran Number of Candidates Registered and Allowed to Run ...
-      1st 1980 124 ...
-      2nd 1981 71 ...
-      3rd 1981 46 ...
-      4th 1985 50 ...
-      5th 1989 79 ...
-      6th 1993 128 ...
-      7th 1997 238 ...
-      8th 2001 814 ...
-      9th 2005 1014 ...
-      10th 2009 475 ...
-      11th 2013 686 ...
-      12th 2017 1636 ...
-
-      Candidates submitting their candidacy are first vetted by the Ministry of Interior and then by the Guardian Council. ...
-
-      Number of candidates allowed to run may be different from the number of candidates finally ran.
-    title: 'Presidential Elections in Iran: Number of Candidates Registered and Allowed to Run (infographic)'
-    url: https://irandataportal.syr.edu/wp-content/uploads/Review-of-Presidential-Elections.pdf
-    publisher: Iran Data Portal, Syracuse University
-    date: '2017-04'
+  source: iran-data-presidential-elections-iran-number
   readings:
     - id: candidates-counts
       label: 'Candidates registered and allowed'

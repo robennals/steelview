@@ -1,28 +1,7 @@
 ---
 formerly: safe-and-legal-routes/where-refugees-live
 sources:
-  - stance: supports
-    quote: "Country | Refugee Population as of Dec 2025 (pre & post 2023 refugees)
-
-      Central African Republic | 40,814
-
-      Chad | 1,312,633
-
-      Egypt | 1,560,779
-
-      Ethiopia | 94,082
-
-      Libya | 538,000
-
-      South Sudan | 711,497
-
-      Uganda | 91,963
-
-      TOTAL | 4,349,768"
-    title: "2026 Sudan Regional Refugee Response Plan, Population Planning Figures (country and refugee population columns)"
-    url: https://data.unhcr.org/fr/documents/download/121204
-    publisher: UNHCR and partners
-    date: 2026-02
+  - unhcr-partners-country-refugee-population-dec
 figure:
   kind: barChart
   title: Where Sudan's refugees live

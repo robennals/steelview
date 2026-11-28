@@ -1,132 +1,21 @@
 ---
 formerly: safe-and-legal-routes/routes-by-nationality
 sources:
-  - stance: supports
-    quote: >-
-      There were 15,595 grants of out-of-country visas under the Ukraine Schemes in the YE June 2026 (a 9% increase compared to the previous year), bringing the total grants to 290,044 visas since the schemes opened in March 2022.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      BN(O) out-of-country visas peaked in the YE March 2022, with 86,439 granted, soon after the scheme opened. The general trend since this period has seen BN(O) visa grants decrease each year since. There were 5,944 grants of BN(O) visas in the YE June 2026, bringing the total number of grants to 187,552 since the scheme opened.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      The Ukraine Sponsorship Scheme was introduced on 18 March 2022 and allows Ukrainian nationals and their family members to come to the UK if they have a named sponsor under the Homes for Ukraine Scheme.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      This route opened on 31 January 2021 and is open to individuals who hold a BN(O) passport and are, or have recently been, resident in Hong Kong, and their dependants.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Since the first arrivals in 2021, the Afghan Resettlement Programme has resettled a total of 39,058 people.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      On 4 September 2025, the Refugee Family Reunion route was paused, see ‘Appendix Family Reunion (Sponsors with Protection)’. Outstanding applications, submitted before the pause, will continue to be progressed under the rules in place prior to the pause, alongside cases resolved through appeal.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Refugee Family Reunion visas allow partners and children aged 17 and under to join those granted refugee status or humanitarian protection in the UK if they formed part of the family unit before their sponsor fled their country.
-    title: How many people come to the UK via safe and legal (humanitarian) routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      In addition, individuals in France can apply to come to the UK under a new safe route: the UK/ European Applicant Transfer Scheme.
-    title: >-
-      Letter from Lord Lemos to Lord German on UNHCR quotas for the UK Resettlement Scheme and the UK-France agreement (DEP2025-0620)
-    url: >-
-      https://data.parliament.uk/DepositedPapers/Files/DEP2025-0620/Letter_from_Lord_Lemos_to_Lord_German.pdf
-    publisher: Home Office
-    date: '2025-09-17'
-  - stance: supports
-    quote: >-
-      The top 5 most common nationalities (Eritrean, Sudanese, Afghan, Somali, and Iranian) arriving on small boats in the YE June 2026 accounted for two-thirds of all small boat arrivals in that period.
-    title: How many people come to the UK via illegal entry routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      Statistics on small boat arrivals include individuals who were detected on arrival to the UK, detected in the Channel and subsequently brought to the UK, and those encountered in the UK who were suspected of having arrived on a small boat within the previous 72 hours. They do not include any people who arrived on larger vessels (such as a ferry), those who arrived in the UK undetected, or those prevented from departing France or intercepted by French authorities and returned to France (see the ‘user guide’).
-    title: How many people come to the UK via illegal entry routes?
-    url: >-
-      https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Total 'out of country grants' relate to those offered safe and legal (humanitarian) routes outside of the UK, including Ukraine Visa Schemes grants, BN(O) Route visa grants, Refugee Family Reunion visa grants and the resettlement and relocation schemes.
-    title: 'Safe and legal (humanitarian) routes summary tables, year ending June 2026: Notes'
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c59054bcee010d514573/safe-legal-routes-summary-tables-jun-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/safe-legal-routes-summary-tables-jun-2026.ods
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      IER_D01: Number of detected arrivals via illegal routes to the UK, 2018 Q1 to 2026 Q2 - dataset
-    title: Illegal entry routes to the UK detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c41d3d82f78d5c514551/illegal-entry-routes-to-the-uk-dataset-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/illegal-entry-routes-to-the-uk-dataset-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Outcomes of applications for entry clearance visas, 2005 to 2026 Q2 - dataset
-    title: >-
-      Entry clearance visa applications and outcomes detailed datasets, year ending June 2026: Vis_D02
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c3741b45e4e555421eda/entry-clearance-visa-outcomes-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/entry-clearance-visa-outcomes-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: 'Res_D02: Resettlement, 2010 Q1 to 2026 Q2 - dataset'
-    title: Resettlement detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c4ddc9205b515d421eef/resettlement-scheme-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/resettlement-scheme-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      Fam_D01: Refugee Family Reunion visa grants, 2010 Q1 to 2026 Q2 - dataset
-    title: Refugee Family Reunion visa grants detailed datasets, year ending June 2026
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c40bc9205b515d421eed/family-reunion-visa-grants-datasets-jun-2026.xlsx
-    localFile: datasets/assets.publishing.service.gov.uk/family-reunion-visa-grants-datasets-jun-2026.xlsx
-    publisher: Home Office
-    date: '2026-08-27'
+  - home-office-there-were-grants-out
+  - home-office-bn-o-out-country
+  - home-office-ukraine-sponsorship-scheme-introduced
+  - home-office-route-opened-january-open
+  - home-office-since-first-arrivals-afghan
+  - home-office-september-refugee-family-reunion
+  - home-office-refugee-family-reunion-visas
+  - home-office-addition-individuals-france-can
+  - home-office-top-most-common-nationalities
+  - home-office-statistics-small-boat-arrivals
+  - home-office-total-out-country-grants
+  - home-office-ier-d01-number-detected
+  - home-office-outcomes-applications-entry-clearance
+  - home-office-res-d02-resettlement-q1
+  - home-office-fam-d01-refugee-family
 figure:
   kind: compositionBar
   title: 'How each nationality came to the UK'

@@ -2,37 +2,9 @@
 formerly: human-and-financial-costs-of-the-war/war-costs-for-scale
 sources:
   # 9
-  - stance: supports
-    quote: |-
-      The Pentagon's latest figure comprises $11.2 billion already obligated for operating expenses ... plus $32.4 billion in unfunded replacement costs for munitions, damaged aircraft and other assets …
-
-      The Pentagon’s new partial estimate is close to figures publicized earlier this week in separate reports from the department’s inspector general and the Congressional Budget Office, both of which cited U.S. military cost figures as the source of their estimates. The new Pentagon estimate of $43.6 billion is current as of Sept. 3, the document said — the most recent reckoning.
-
-      By comparison, the CBO said the war cost $38.1 billion through July …
-
-      The IG, meanwhile, put the figure at $33.4 billion. Its estimate ran through June. Defense Secretary Pete Hegseth testified in July that the war would cost $37.5 billion through the end of September. The Pentagon has asked Congress for $67.1 billion in supplemental spending
-    title: "Pentagon's latest Iran war cost estimate: $43.6 billion"
-    url: https://rollcall.com/2026/09/18/pentagons-latest-iran-war-cost-estimate-43-6-billion/
-    publisher: Roll Call
-    date: '2026-09-18'
-  # 17
-  - stance: supports
-    quote: |-
-      Congress has approved appropriations for the past 13 years of war that total $1.6 trillion ...
-      - $686 billion (43%) for Operation Enduring Freedom (OEF) for Afghanistan and other counterterror operations received;
-      - $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
-    title: 'The Cost of Iraq, Afghanistan, and Other Global War on Terror Operations Since 9/11 (RL33110)'
-    url: https://www.everycrsreport.com/reports/RL33110.html
-    publisher: Congressional Research Service
-    date: '2014-12-08'
-  # 22
-  - stance: supports
-    quote: >-
-      The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
-    title: US warns allies to prepare for possible Iran strikes, retaliation after elections, AP sources say
-    url: https://www.wcax.com/2026/10/29/us-warns-allies-prepare-possible-iran-strikes-retaliation-after-elections-ap-sources-say/
-    publisher: Associated Press (via WCAX)
-    date: '2026-10-29'
+  - roll-call-pentagons-latest-figure-comprises
+  - congressional-research-congress-has-approved-appropriations
+  - associated-press-cost-fighting-iran-war
 comparison:
   title: 'US war costs'
   subtitle: 'US$ billions: Iran war estimates; Iraq and Afghanistan to FY2014'

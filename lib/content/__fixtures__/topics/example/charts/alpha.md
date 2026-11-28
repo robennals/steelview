@@ -1,11 +1,5 @@
 ---
-sources:
-  - stance: supports
-    quote: Alpha is established.
-    title: A study of alpha
-    url: https://example.org/alpha
-    publisher: Example Institute
-    date: 2024-03
+sources: [alpha-study]
 comparison:
   title: Alpha by group
   description: Alpha in two groups, 2024.

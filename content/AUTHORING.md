@@ -48,14 +48,16 @@ settles it proves nothing about whether this format works. The disagreement
 should be real, the sides should be talking past each other, and the reader
 should arrive already holding a position.
 
-Five kinds of thing, all under `content/topics/<slug>/`:
+Seven kinds of thing, all under `content/topics/<slug>/`:
 
 | Kind | What it is |
 | --- | --- |
-| **Chart** | `charts/<id>.md`: one time series, comparison or figure, with the sources it cites and the observations made about it. Every chart the topic uses is here. |
-| **Extra chart** | `extra-charts/<id>.md`: a chart in the same format that the topic does not use yet, kept to the same standard so a viewpoint can take it up. |
-| **Observation** | An addressable finding about a chart, explaining what to notice and why. The target of a viewpoint's factual citation. |
-| **Viewpoint** | One side of the argument, written as well as it can be written: a short lead, then a slideshow of cards, each one point shown by at most one visual, whose points add up to its title, in plain language, citing inline the observations it rests on and concedes. |
+| **Chart** | `charts/<id>.md`: one time series, comparison or figure that a viewpoint's card shows, with the quotes it draws on and the observations made about it. |
+| **Extra chart** | `extra-charts/<id>.md`: a chart in the same format that no card shows yet, kept to the same standard so a viewpoint can take it up. |
+| **Quote** | `quotes/<id>.yaml`: one passage in a source's own words, with where to find it. A viewpoint's citation names the quotes that back what it says; a chart names the quotes it draws on. |
+| **Extra quote** | `extra-quotes/<id>.yaml`: a quote nothing uses yet, kept for later. |
+| **Observation** | An addressable finding about a chart, explaining what to notice and why. A card names the observations its chart opens at and picks out. |
+| **Viewpoint** | One side of the argument, written as well as it can be written: a short lead, then a slideshow of cards, each one point shown by at most one visual, whose points add up to its title, in plain language, citing inline the quotes it rests on and concedes. |
 | **Crux** | A tension at the heart of a disagreement between viewpoints: principles in conflict, different predictions, or missing data. |
 
 Beside them, `topic.md` holds the topic's title, dates, tags and home-page
@@ -63,23 +65,22 @@ preview charts, and `data-still-needed.yaml` lists the measurements the
 evidence still lacks, by area.
 
 **What a reader sees.** A topic page is its viewpoints, then its cruxes. The
-only charts on it are the ones the viewpoints' cards are made with, and each
-opens in full over the page. A chart has no page of its own: a viewpoint cites
-its observations, and a card is made with it. A chart a viewpoint cites but no
-card shows is not drawn; it supplies the sources behind the citation's
-footnote. **No pop-up holds text of ours.** A cited claim shows as plain text
-with a small footnote marker, which opens the quotes from the sources behind
-the cited observation: each source's own words, its title linked to the
-source, its publisher and date. The sentences that state a figure the
-observation states are highlighted, or failing that the one sentence sharing
-most words with it (`lib/content/quote-highlight.ts`), so quote the sentence
-that says the thing, in the words the observation uses. So the argument has to
-be made by the card's words and its graph.
+only charts on it are the ones the viewpoints' cards are made with, each of
+which opens in full over the page, and the topic's one chart of quotes: every
+quote in `quotes/`, in a list a reader can narrow. A chart has no page of its
+own. **No pop-up holds text of ours.** A cited claim shows as plain text with a
+small footnote marker, which opens the quotes it cites: each source's own
+words, its title linked to the source, its publisher and date, then a link to
+the whole list of quotes. In each quote the sentences that state a figure the
+claim states are highlighted, or failing that the one sentence sharing most
+words with it (`lib/content/quote-highlight.ts`), so cite the quote that says
+the thing, in the words the claim uses. So the argument has to be made by the
+card's words and its graph.
 
-The filename is the id. **Ids are permanent.** An id is the anchor a citation
-points at (`#chart-uk-migration/late-1990s-rise`), which ships as an
-address on the topic page
-(`/topics/uk-immigration#uk-migration--late-1990s-rise`). Renaming a file
+The filename is the id. **Ids are permanent.** A chart's id and an
+observation's form an address on the topic page
+(`/topics/uk-immigration#uk-migration--late-1990s-rise`) that opens the chart
+there; a quote's id is what a citation names (`#quote-<id>`). Renaming a file
 or a section breaks every inbound link from outside the repo, so a rename
 needs a redirect, not just a find-and-replace. A chart's `formerly`
 (`<report>/<chart>`) is one such redirect: it keeps the addresses the chart
@@ -93,38 +94,47 @@ Charts are read only on the cards that show them.
 
 ## Data
 
-### Charts, Extra Charts and Observations
+### Charts, Quotes and Their Extras
 
 A **chart** is one graph or table: a time series with its readings, a
 comparison, or a figure such as a map, timeline or table of rulings. Its file
-holds the chart, the sources it cites and the **observations** that explain
-findings in it. Readers meet a chart only through the viewpoints: the findings
-they cite and the cards made with it.
+holds the chart, the ids of the quotes it draws on and the **observations** that
+explain findings in it. A **quote** is one passage of a source, in its own
+words, in a file of its own ([Sourcing](#sourcing)). Readers meet charts on the
+cards made with them, and quotes behind each claim's footnote and in the
+topic's one list of quotes.
 
-**`charts/` holds what the topic uses; `extra-charts/` holds the rest.** A
-chart belongs in `charts/` when a viewpoint's card shows it, a home-page
-preview shows it, or a viewpoint or crux cites one of its observations. Every
-other chart belongs in `extra-charts/`. `check:integrity` fails on a chart in
-`charts/` that nothing uses, and on a citation of a chart in `extra-charts/`;
-move the file, keeping its name, when either changes. Do not delete a chart
+**`charts/` and `quotes/` hold what the topic uses; `extra-charts/` and
+`extra-quotes/` hold the rest.** A chart belongs in `charts/` when a viewpoint's
+card or a home-page preview shows it. A quote belongs in `quotes/` when a
+viewpoint cites it, a card shows it, or a chart in `charts/` draws on it.
+Everything else goes in the extra folders; an extra chart may draw on quotes in
+either. `check:integrity` fails on anything in the wrong folder: move the file,
+keeping its name, when what uses it changes. Do not delete a chart or a quote
 because no viewpoint uses it. Evidence gathered to answer a question one side
-raises is kept in `extra-charts/`, held to every rule a chart on a card meets,
-and **read it before researching anew** when choosing what a viewpoint should
-cite or show.
+raises is kept in the extra folders, held to every rule the rest meets, and
+**read it before researching anew** when choosing what a viewpoint should cite
+or show.
 
 Lead each chart with a short title and subtitle, then show the data with time,
 place and relevant group comparisons. Put the observations in the chart's file,
 under the chart they explain. Keep methods, useful subtleties and sources in
-their own expandos. Several observations of one chart can support different
-viewpoints.
+their own expandos.
 
-**Cite observations by default.** When a viewpoint makes a factual assertion,
-link its pill to the specific observation that supports or qualifies it. The
-reader sees the claim with a footnote marker, which opens the quotes from the
-sources that observation footnotes (or, if it footnotes none, those of its
-chart): footnote each observation with the sources that actually say what it
-claims. The observation's own text is never shown beside the viewpoint. Do not
-create a separate chart just to make a finding clickable.
+**Cite quotes.** When a viewpoint makes a factual assertion, link its pill to
+the quotes that state it, `#quote-<id>,<id>`: one quote, or the few that
+between them say what the pill says. The reader sees the claim with a footnote
+marker, which opens just those quotes, and from them the whole list. A
+viewpoint never cites a chart: its card shows one, named in its links file.
+
+**A card names what its chart picks out.** A card made with a chart names it by
+an observation, `#chart-<id>/<observation>`, and the chart opens at that
+observation with the rows it marks picked out. Name further observations,
+`#chart-<id>/<observation>,<observation>`, when the card's point rests on two
+findings of one chart, such as two cases on one timeline. A card made with
+quotes names them, `#quote-<id>,…`: the topic's chart of quotes, showing those
+quotes, headed with the question they share. The observation's own text is
+never shown beside the viewpoint.
 
 A point about the same plotted data belongs in that chart's observations, not in
 a second chart. A chart may link to another chart in its own text, including one
@@ -132,9 +142,10 @@ in `extra-charts/`, for a reader of the files; on the page, its text is read
 beside the chart, without links.
 
 **Compatibility terminology.** The code still calls a chart file a `Fact`
-(`topic.facts` holds `charts/`, `topic.extraCharts` holds `extra-charts/`), and
-its chart is the one entry of `additionalSeries`, `comparisons` or `figures`,
-under the file's id. In product copy, use **chart** and **observation**.
+(`topic.facts` holds `charts/` and the chart of quotes, `topic.extraCharts`
+holds `extra-charts/`), and its chart is the one entry of `additionalSeries`,
+`comparisons` or `figures`, under the file's id. In product copy, use
+**chart**, **quote** and **observation**.
 
 ### A Card's Chart Carries Its Own Context
 
@@ -161,10 +172,10 @@ Before considering the evidence complete:
 
 - Review every viewpoint’s claims and identify the measures, time periods,
   populations and comparisons needed to examine them.
-- Check that each relevant question has a chart and a linked observation, or a
+- Check that each relevant question has a chart or a quote that answers it, or a
   clear account of unavailable evidence in `data-still-needed.yaml`. Retain
-  relevant breakdowns even when they weaken a side's case: in `extra-charts/` if
-  no viewpoint cites them.
+  relevant breakdowns even when they weaken a side's case: in `extra-charts/` or
+  `extra-quotes/` if no viewpoint uses them.
 - Show changes over time, international comparisons and meaningful subgroups;
   distinguish aggregate effects from their distribution, counts from rates,
   and correlation from evidence of causation where these distinctions matter.
@@ -263,13 +274,8 @@ A chart file is frontmatter, then a body that holds the chart's text:
 ```markdown
 ---
 formerly: removals-and-what-stops-them/return-costs   # only on a chart that had another address
-sources:                                              # what the chart and its text cite, numbered from 1
-  - stance: supports
-    quote: …
-    title: …
-    url: …
-    publisher: …
-    date: '2026-03-31'
+sources:                                              # the quotes the chart and its text cite, numbered from 1
+  - migration-observatory-home-office-prefers-voluntary   # quotes/migration-observatory-home-office-prefers-voluntary.yaml
 figure:                                               # or series:, or comparison: — exactly one, with no id
   kind: barChart
   title: Average cost of a return
@@ -300,9 +306,11 @@ of what the evidence cannot establish, not a place for generic research wishes.
 
 **Every chart ends in a sources row.** One line, "Sources: Home Office, ONS and 2
 more", that opens to each source's title, publisher, date, link and quote. It
-lists what the chart draws and every source its observations, Subtleties and More
-text cite. A chart's `sources` hold only what it cites, so a source two charts
-rest on is listed in both files. `#source-<chart>-<n>` opens the row.
+lists what the chart draws and every quote its observations, Subtleties and More
+text cite. A chart's `sources` list the ids of the quotes it cites, in
+`quotes/` or `extra-quotes/`; a series, reading or line names its own source
+the same way, `source: <id>`. Two charts resting on one passage name the same
+quote file: never copy a quote. `#source-<chart>-<n>` opens the row.
 
 **Each chart has one More**, one line until opened: the description in full, a
 list of the chart's observations and Subtleties that goes straight to any of
@@ -378,8 +386,8 @@ The factual explanation. [1](#source-arrivals-1)
 ## Subtleties {#arrivals--subtleties-arrivals}
 ```
 
-Link a pill to `#chart-arrivals/why-arrivals-fell`; the claim gets a footnote
-marker opening that finding's sources. Keep IDs when rewriting headings, and when prose becomes a figure, list
+A card made with the chart names it as `#chart-arrivals/why-arrivals-fell`, and
+the chart opens at that finding. Keep IDs when rewriting headings, and when prose becomes a figure, list
 its old IDs in the figure's `replaces` (see [Figures](#figures)) so existing
 links still land.
 
@@ -388,13 +396,14 @@ redirects to its topic (`next.config.ts`). On the topic page,
 `#<chart>--chart-<id>` opens a card's chart in full (`<id>` is the chart's id
 or one of its series' readings), and `#<chart>--<observation>` opens the chart
 that observation is about. Old anchors listed in `replaces`, `movedAnchors` and
-`formerly` also work. Only a chart a card is made with has an address: any
-other is not on the page.
+`formerly` also work. Only a chart a card is made with, and the chart of quotes
+(`#quotes--chart-quotes`), have an address: any other is not on the page.
 
-Footnote-link each sourced statement or number where it appears, rather than
-leaving readers to infer which reference supports it. Source numbers follow the
-chart file's `sources`, then the series source, then each reading's additional
-source, then each line's. Update footnotes if that order changes.
+Footnote-link each sourced statement or number in a chart's text where it
+appears, rather than leaving readers to infer which reference supports it.
+Source numbers follow the chart file's `sources`, then the series source, then
+each reading's additional source, then each line's. Update footnotes if that
+order changes.
 
 ---
 
@@ -452,13 +461,34 @@ tripping the same rule. Either way the sourcing gate stops meaning anything:
 a page where everything has a citation, useful or not, teaches a reader to
 stop checking them.
 
-**Nothing should be presented as a fact without a quoted source.** Every chart
-carries at least one source, and the build requires it, in `charts/` and
-`extra-charts/` alike.
+**Nothing should be presented as a fact without a quoted source.** Every claim
+a viewpoint makes about the world cites a quote, and every chart cites at least
+one, in `charts/` and `extra-charts/` alike; the build requires both.
 
-A source is `stance` (`supports` / `contests` / `complicates`), `quote`,
-`title`, `url`, `publisher` and `date`. The quote is the load-bearing field:
-it is what a reader checks the claim against without leaving the page.
+**A quote is one file**, `quotes/<id>.yaml` or `extra-quotes/<id>.yaml`:
+
+```yaml
+quote: >-
+  The Home Office prefers voluntary returns, partly because they are much cheaper. …
+stance: supports
+title: Deportation and returns of unauthorised migrants from the UK
+url: https://migrationobservatory.ox.ac.uk/resources/briefings/returns-of-unauthorised-migrants-from-the-uk/
+publisher: 'The Migration Observatory, University of Oxford'
+date: '2026-03-31'
+```
+
+`quote`, `stance` (`supports` / `contests` / `complicates`), `title`, `url`,
+`publisher` and `date` are required; `fileUrl`, `localFile` and `quoteUnit`
+are optional, below. The quote is the load-bearing field: it is what a reader
+checks the claim against without leaving the page. A quote credits its
+publisher, unless someone the reader should see named said it: then it gives
+the `speaker`, and optionally their `role`, the `context` it was said in, the
+`question` it answers (what the list of quotes can be narrowed to), the
+`position` it speaks for, and for words not in English their `lang` and a
+`translation`. Name a quote file after who said it and what it says
+(`home-office-record-numbers-of-sponsor-licences-revoked`), and reuse an
+existing quote rather than copy one: a passage several charts or claims rest
+on is one file. The schema is strict (`quoteFileSchema`).
 
 **`url` must be a page a reader can open and see for themselves.** Never point
 it at a spreadsheet, CSV, zip, Word document, raw XML or JSON, or an API
@@ -497,8 +527,9 @@ Cut whole stretches that don't bear on the claim, not the lead-in to one that do
 **Every prose figure must be sourced or reproducibly derived.**
 `pnpm check:figures` checks prose numbers against source quotes and
 validated `derivedFigures` calculations. A chart's figures must be in that
-chart's own sources; a viewpoint's or the topic intro's must be in the
-sources of the charts it cites (inline `#chart-` links). Money in `£`, `$` or `€` and percentages written
+chart's own quotes; a viewpoint's or the topic intro's must be in the
+quotes it cites (inline `#quote-` links) or the quotes of the charts its cards
+show. Money in `£`, `$` or `€` and percentages written
 `%`, "percent" or "per cent" are all checked, and the forms match each other
 ("1.4 percent" matches a quoted "1.4%", "1.0%" matches "1%"). A range's scale
 word applies to both ends ("$2–3 billion" matches a quoted "$2 billion" and
@@ -1076,8 +1107,8 @@ quote's), deduplicated, in ascending order, each a link to the quoted
 reference. Every figure but a `caveatList` needs at least one citation.
 
 **A card shows a graph-like figure compactly.** A graph-like figure's card is
-its compact [preview](#home-page-preview-charts); a collection of quotes shows
-one quote at a time. Its description and About this data wait in its full
+its compact [preview](#home-page-preview-charts); a card of quotes shows the
+quotes it names. Its description and About this data wait in its full
 version, opened over the page, with its sources row under it. Only graph-like
 figures can be home-page preview charts.
 
@@ -1106,7 +1137,7 @@ reading's source line, and the chart-value audit traces that line's points to
 its quote as well as the reading's.
 
 **Observations attach by id.** A chart's DOM id is `<id>--chart-<id>`, where
-`<id>` is the file's name. Viewpoints and cruxes cite its observations, not the
+`<id>` is the file's name. A card names its observations, not the
 chart. `## Observations {#<id>--observations-<id>}` and
 `## Subtleties {#<id>--subtleties-<id>}` are stepped through in the chart's
 observation bar, and `## More {#<id>--more-<id>}` is read in its More. A
@@ -1151,14 +1182,13 @@ A `rows` entry names, exactly as written in the figure:
 | `estimateRange` | an estimate's `label` |
 | `smallMultiples` | a panel's `name` |
 | `timeline` | an event's `title` |
-| `quotes` | a quote's `speaker`, which picks out all of that speaker's quotes |
 | `map` | an area id, picked out in both the shapes and the tiles |
 
 Other kinds of figure cannot show marks yet, so an observation on one has no
 `observationMarks` entry and only its bar shows.
 
 **Every observation must have a mark.** Selecting an observation is how a reader
-sees the data behind it, and a claim in a step opens the observation it cites.
+sees the data behind it, and a card opens its chart at the observation it names.
 `check:integrity` fails on any observation or Subtlety with no mark, on a chart
 that can show them. Use `whole` only when an observation really is about all of
 its chart.
@@ -1346,37 +1376,19 @@ may: `chart-<id>` for the chart or one of its series' readings, or the id of
 any body heading written `{#<chart>--<id>}` (`### Why arrivals fell
 {#arrivals--why-arrivals-fell}` is `section: why-arrivals-fell`).
 
-**Quotes are verbatim.** A `quotes` or `pullQuote` text, or a
-`claimCheck` claim, must appear in a cited source's `quote`. Mark an
+**Quotes are verbatim.** A quote file's `quote` is the source's words, copied.
+A `claimCheck` claim must appear in a cited source's `quote`. Mark an
 omission with "…"; each fragment between omissions is checked on its own,
 ignoring case, curly quotes and spacing. A quote not in English is checked
 in its own language; its `translation` is our words (or a named
 translator's — say whose in it), audited as prose, and never set in
 quotation marks.
 
-**Quotes may be grouped.** `categories` on a `quotes` figure lists the
-groups its quotes fall in (`{ id, label }`, two or more); each quote's
-`stance` names one, and every category must have a quote. In a list of more
-than four the category chips are alphabetical, so no side is listed first by
-the order written; side by side, the quotes keep the order written.
-
-```yaml
-  - kind: quotes
-    id: postal-secrecy
-    question: Does postal voting give up the secrecy of the ballot?
-    categoryLabel: Who is speaking
-    categories:
-      - { id: court, label: Courts }
-      - { id: research, label: Researchers }
-    quotes:
-      - text: Bei der Briefwahl ist die öffentliche Kontrolle der Stimmabgabe zurückgenommen
-        lang: de
-        translation: With postal voting, public control of how the vote is cast is reduced. (Our translation.)
-        speaker: Federal Constitutional Court of Germany
-        stance: court
-        date: '2013-07-09'
-        source: 32
-```
+**Quotes live in quote files, not in charts.** A chart file holds no `quotes`
+figure: the topic's one chart of quotes is made from `quotes/`, with each
+quote's `speaker`, `question` and `position` as its filters, and a card names
+the quotes it shows. The `quotes` and `pullQuote` kinds remain for the
+component library and its fixtures.
 
 **A map shows a number or a category, never both.** A numeric map gives
 `data` (area id → number, or `{ value, asPublished }`) and `valueLabel`, with
@@ -1490,10 +1502,6 @@ argumentative force. If every viewpoint on the page sounds equally reasonable
 and equally mild, nothing has been steelmanned; the page has just been
 sanded.
 
-The build enforces that `acknowledges` is non-empty, with the message "a
-viewpoint that concedes nothing is advocacy, not a steelman". That is the
-floor, not the target.
-
 ### Lead with the data
 
 A viewpoint is read as a slideshow of cards, one per section, each making one
@@ -1510,48 +1518,46 @@ point of the argument with the evidence for it. A card is three things:
   uranium for a bomb" proves nothing without "enriching uranium is the hard
   part of making one". Brevity gives way to a complete argument, never the
   other way round.
-- **One visual: the graph or collection of quotes behind the line's first
-  citation of one.** It fills the rest of the card.
+- **One visual: a graph, or quotes.** The links file names it
+  (`visual.cite`). It fills the rest of the card.
 
 That combination is the whole card: a reader who reads the headings and lines,
 card after card, gets the whole argument, and sees on each card the data that
 backs it. A card made with a graph or quotes has no further paragraphs: what a
-doubting reader needs goes in the line, briefly, and the rest goes. The source
-quotes behind each claim's footnote marker are the way on to more.
+doubting reader needs goes in the line, briefly, and the rest goes. The quotes
+behind each claim's footnote marker, and the whole list of quotes they lead to,
+are the way on to more.
 `check:integrity` fails on a second paragraph (rule M5). A card of text, with
 no visual, may still run to a few short paragraphs.
 
 **Choose the visual first.** For each step, pick the graph that shows the
 step's claim on its face, then write the line around it. A graph is the
-default; a [collection of quotes](#figures) is for a point that rests on what
-people with standing have said, such as a government's own statement. The card
-shows only the quotes its point rests on: the speakers its observation marks.
-Every quote on the topic, from every collection, opens from the card as one list a
-reader can narrow to one question. If no chart, in `charts/` or `extra-charts/`,
-shows the claim, that is a gap to raise at stage 5, or a sign the step is not a
-data claim.
+default, named by the observation that shows the point
+(`#chart-<id>/<observation>`). Quotes are for a point that rests on what people
+with standing have said, such as a government's own statement: the card names
+the quotes it shows (`#quote-<id>,…`), and every quote on the topic opens from
+it as one list a reader can narrow to one question. If no chart, in `charts/` or
+`extra-charts/`, shows the claim, that is a gap to raise at stage 5, or a sign
+the step is not a data claim.
 
-**The line's first citation of a graph or quotes picks the visual.** A table,
-a timeline set as type or a passage of text never does: they read as more text,
-which the card already gives. So cite the observation that shows the point
-first, in the line. A line that cites no graph or quotes makes a card of text,
-which is right for a value, a legal reading or the conclusion, and should
-otherwise be rare. "The economy grew, but people did not get richer" must cite
-the GDP-per-head observation before the total-GDP one, or the reader sees total
-GDP rising beside a claim about people's incomes.
+**A table is never a card's visual.** A table, a timeline set as type or a
+passage of text reads as more text, which the card already gives. A card with
+no visual is a card of text, which is right for a value, a legal reading or the
+conclusion, and should otherwise be rare. Name the visual that shows the point
+the line makes: "The economy grew, but people did not get richer" is shown by
+GDP per head, not total GDP, or the reader sees total GDP rising beside a claim
+about people's incomes.
 
 **One visual, one card.** Two cards may not show the same graph or collection
 of quotes: the reader would be shown the same evidence twice as if it were new.
 Two points that need the same graph are one point; merge them.
 `check:integrity` fails on a repeat (rule M4).
 
-**Evidence that is not a number still gets a visual.** A court ruling, a law or
-a statement is shown as a `dataTable`, `timeline`, `periodTimeline` or
-`quotes` figure, with its observations attached by id. It then steps through
-like any chart, and a pill to it opens it there. On a card, a
-`quotes` figure shows the quotes the card's point rests on; a step that rests on
-a table or a timeline is a card of text. Do not leave such a record as a table in the body:
-there it has no place in the walkthrough.
+**Evidence that is not a number still gets a visual.** A court ruling or a law
+is shown as a `dataTable`, `timeline` or `periodTimeline` figure, with its
+observations attached by id; a statement is a quote, shown on a card of quotes.
+A step that rests on a table or a timeline is a card of text. Do not leave such
+a record as a table in the body: there it has no place in the walkthrough.
 
 **Everything a viewpoint says must be true.** A steelman makes its case only
 from true statements, and each is one of three things:
@@ -1584,22 +1590,21 @@ claim that holds for only part of the range says which part and what the rest
 shows ("over half up to 2013, under a third every year since 2015"). If the
 whole range does not support it, the claim goes.
 
-**Every link shows its fact on a chart.** A citation in a card's line chooses
-the graph the card is made with, and its mark picks out the data; a reader sees
-the claim, the graph and the source quotes behind its footnote marker, and
-nothing else of ours. So a link passes only if a reader can read the claim off
-the highlighted part of the chart, and the source quotes say it: the plotted values, a row's text, an event or a
-quote. Text in the observation's explanation does not count, nor does the chart's
-title. Every part of the claim must be there, for the same place, period and
-measure, and the numbers must match. Say which measure: "refused or
-withdrawn" is not "refused".
+**Every link is backed by the quotes it opens.** A reader sees the claim, the
+card's graph and the quotes behind its footnote marker, and nothing else of
+ours. So a citation passes only if the quotes it names say it: every part of
+the claim, for the same place, period and measure, with matching numbers. Say
+which measure: "refused or withdrawn" is not "refused". The card's chart shows
+the card's point on its face, in the part its named observations pick out:
+the plotted values, a row's text or an event. Text in the observation's
+explanation does not count, nor does the chart's title.
 
-If the chart does not show the claim, first link an observation whose chart does.
-If none exists, add one, or add the fact to a chart from a source the chart
-already cites. Failing that, say what the data does show. Argument is not linked.
-`check:integrity` fails on a link to a whole chart or a passage of text,
-and on a link whose observation picks out nothing. It cannot judge whether the
-highlighted data says what the claim says: read each link on the page.
+If no quote says the claim, find the source that does and add its passage as a
+quote; if none does, say what the evidence does show. Argument is not linked.
+`check:integrity` fails on a citation of a chart, or of a quote not in
+`quotes/`, and `check:figures` on a figure the cited quotes do not state. Neither
+can judge whether a quote says what the claim says: read each footnote on the
+page.
 
 **Leave definitions to the chart.** Do not stop the argument to define a term
 the chart draws. Give the chart's line a `glossary` entry instead, and its
@@ -1660,7 +1665,7 @@ it beyond punishment. …
 
 ### Iran had brought itself within reach of a bomb
 
-Iran is [the only state without nuclear weapons enriching uranium to 60%](#chart-…), …
+Iran is [the only state without nuclear weapons enriching uranium to 60%](#quote-…), …
 
 ### Iran had not earned the benefit of the doubt
 …
@@ -1885,8 +1890,8 @@ when the date matters), then give the reason it does not change the
 conclusion — ideally backed by evidence:
 
 > While [US intelligence judged in 2025 that Iran was not building a
-> bomb](#chart-…), [it warned that pressure to build one was probably
-> growing](#chart-…).
+> bomb](#quote-…), [it warned that pressure to build one was probably
+> growing](#quote-…).
 
 rather than
 
@@ -1971,9 +1976,10 @@ A viewpoint is two files beside each other in `viewpoints/`:
   The editor takes a viewpoint over by rewriting the text and deleting that
   line. **Any agent edit to the text, however small, puts `draft: ai` back.**
 - **`<id>.links.yaml` is the agent's**: for each card (matched by its
-  heading), the citations, each a phrase of the text and the target it links
-  to; each card's `visual`, the graph or quotes it is made
-  with, named by a citation target with its `kind` and `title`; and a
+  heading), the citations, each a phrase of the text and the quotes it links
+  to; each card's `visual`, the graph or quotes it is made with
+  (`#chart-<id>/<observation>` or `#quote-<id>,…`), with its `kind` and
+  `title`; and a
   `verification`, for the summary and each card, recording whether the agent
   has checked that passage's claims against what they cite, against a hash of
   the text it checked, with `notes` to the editor. The summary has no
@@ -1992,48 +1998,58 @@ into the text file is an error too: citations go in the links file.
 
 There are no `citesFacts`, `acknowledges` or `setsAside` lists. The citations
 themselves show what the argument builds on, concedes or sets aside. A citation
-of a chart in `extra-charts/` fails `check:integrity`: move the chart to
-`charts/` when a viewpoint starts to cite it, and back when nothing does.
+is a phrase and the quotes that back it:
+
+```yaml
+citations:
+  - phrase: a hotel place cost between £127 and £148 per person per night
+    href: "#quote-national-audit-between-april-january-cost"
+```
+
+Several quotes are one link, `#quote-<id>,<id>`, when the claim rests on them
+together. A citation of a quote in `extra-quotes/` fails `check:integrity`:
+move the quote to `quotes/` when a viewpoint starts to cite it, and back when
+nothing uses it. A viewpoint never cites a chart.
 
 Every empirical assertion in viewpoint prose **and summaries** should be a
-linked observation pill, including non-numeric statements and key premises that are not
-obviously true. Link the relevant phrase each time it appears; a list at the
+pill citing the quotes that state it, including non-numeric statements and key
+premises that are not obviously true. Link the relevant phrase each time it appears; a list at the
 bottom is not a substitute. Include essential qualifications inside the pill.
 Values, preferences and purely logical reasoning remain ordinary prose.
 
-**What the card's visual shows needs no further citation.** The line's first
-citation picks the card's graph or quotes, and puts them, with their sources,
-beside every sentence of the line. A claim a reader can read off that visual —
+**What the card's visual shows needs no further citation.** The card's graph
+or quotes, with their sources, sit beside every sentence of the line. A claim a
+reader can read off that visual —
 a later year on the same line, another bar, the trend across the whole range, a
-second speaker in the collection — is already backed on the card, so leave it
+second quote on a card of quotes — is already backed on the card, so leave it
 as plain prose. Cite only what the visual does not show: another chart's data,
 a figure from a source the visual does not draw, or a premise from elsewhere.
 The visual must really show the claim, by the standard of
-[Every link shows its fact on a chart](#lead-with-the-data): the same place,
+[Every link is backed by the quotes it opens](#lead-with-the-data): the same place,
 period and measure, and matching numbers. A card of text has no visual, so
 every empirical claim in it is still a pill.
 
-**Keep pill text to the point the argument needs.** The chart and its
-observations hold the exact figures, dates, sources and method, so the pill does not need to
-restate them. Write the claim as the argument uses it:
+**Keep pill text to the point the argument needs.** The quotes and the card's
+chart hold the exact figures, dates, sources and method, so the pill does not
+need to restate them. Write the claim as the argument uses it:
 
-> [Official estimates of the war's cost have nearly doubled](#chart-…)
+> [Official estimates of the war's cost have nearly doubled](#quote-…)
 
 rather than
 
-> [Official estimates of the war's cost have risen from about \$25 billion to \$47.1 billion](#chart-…)
+> [Official estimates of the war's cost have risen from about \$25 billion to \$47.1 billion](#quote-…)
 
 Keep a qualification inside the pill when dropping it would change what the
 claim says: whose assessment it is ("in ISW/CTP's assessment"), how firm it is
 ("reportedly", "by one minimum count"), or which sample it describes ("in
-GAMAAN's online survey"). Check every paraphrase against the observation it
-links to: "nearly doubled" must be true of the chart's figures, and a
+GAMAAN's online survey"). Check every paraphrase against the quotes it links
+to: "nearly doubled" must be true of their figures, and a
 paraphrase must not shift a date, scope or comparison.
 
 ### Research-needed citations
 
 An argument-first draft may contain an empirical premise that deserves research
-but does not yet have a chart. Cite the exact claim as `#needed` in the
+but has no quote yet. Cite the exact claim as `#needed` in the
 links file:
 
 ```yaml
@@ -2045,7 +2061,7 @@ citations:
 The mark is for the research queue, not for readers: the page renders the
 claim as plain prose, with no link, pill or popup. It is never styled as a data
 citation, so an unverified premise cannot be mistaken for evidence, and it is
-not counted as a chart citation or a viewpoint relationship.
+not counted as a citation or a viewpoint relationship.
 
 Also list the claim, exactly as its phrase reads, in the links file's
 `researchNeeded`. That list is where the research queue is read from, since
@@ -2058,24 +2074,15 @@ researchNeeded:
 
 `pnpm check:integrity` fails if a `#needed` citation is missing from the list,
 or the list names a claim no citation carries. Remove both together once a
-chart supports the claim and the citation points at it instead.
+quote supports the claim and the citation points at it instead.
 
-Use it for a concrete empirical claim that a future chart could confirm,
+Use it for a concrete empirical claim that a future quote or chart could confirm,
 qualify or disprove. Link the claim itself, not a vague sentence such as “more
 research is needed.” Do not use it for values, policy preferences, logic, or a
-fact already supported by an observation. It is a research queue: when evidence
-is found, replace it with the appropriate `#chart-...` observation link. When
+fact already supported by a quote. It is a research queue: when evidence
+is found, replace it with a `#quote-...` link to the quotes that state it. When
 evidence cuts the other way or
 cannot be found, rewrite or remove the premise.
-
-Cite observations with a link to the chart and the observation ID, in the
-links file's `href`:
-
-```markdown
-[net migration was negative in some years because of emigration](#chart-uk-migration/negative-years-came-from-emigration)
-```
-
-The build checks that the chart and the observation exist.
 
 ### Values
 
@@ -2257,7 +2264,9 @@ them.
 | Every cross-referenced id resolves to a real item | `lib/content/validate.ts:40` and throughout |
 | Every chart, in `charts/` or `extra-charts/`, has at least one source, and every rule on a chart holds for an extra chart too | `lib/content/validate.ts` (`chartErrors`) |
 | A chart file holds exactly one `series`, `comparison` or `figure`, with no `id`, and no report-level field | `lib/content/schema.ts` (`chartFileSchema`) |
-| Every chart in `charts/` is previewed, on a card or cited; no viewpoint, crux or intro cites a chart in `extra-charts/` | `lib/content/validate.ts` (`chartPlacementErrors`, `citationErrors`), run by `pnpm check:integrity` |
+| Every chart in `charts/` is previewed or on a card, and none in `extra-charts/` is; every quote in `quotes/` is cited, on a card or drawn on by a chart in `charts/`, and none in `extra-quotes/` is | `lib/content/validate.ts` (`placementErrors`), run by `pnpm check:integrity` |
+| A quote file has its required fields and no others; every quote id a chart names exists | `lib/content/schema.ts` (`quoteFileSchema`), `lib/content/load.ts` |
+| No chart file takes the id `quotes`, the topic's chart of quotes | `lib/content/validate.ts`, `validateTopic` |
 | Every crux divides ≥2 viewpoints and positions each one | `lib/content/validate.ts:169` |
 | A crux has a tension and no body; its tension is ≤45 words with no figures or links; each position is ≤25 words | `lib/content/validate.ts`, `tensionErrors` |
 | No body links to `#principle-…`: values are stated in prose and weighed in cruxes | `lib/content/validate.ts`, `citationErrors` |
@@ -2268,7 +2277,8 @@ them.
 | Forecast points are each line's tail, and need a `coverage.note` | `lib/content/validate.ts`, `seriesErrors` |
 | A series `focus` lies inside the coverage, runs forwards and holds two points of some line | `lib/content/validate.ts`, `seriesErrors` |
 | A `notMeasuredSince` band ends after the last point and not after `lastUpdated`, and cites a real source | `lib/content/validate.ts`, `seriesErrors` |
-| Inline `#chart-` citations resolve to a chart and a section of it | `lib/content/validate.ts`, `citationErrors` |
+| A viewpoint's citations name quotes in `quotes/`, never a chart; a chart's links to another chart resolve to it and a section of it | `lib/content/validate.ts`, `citationErrors` |
+| A card's visual is a graph on a chart in `charts/` at observations of it, or quotes in `quotes/`; its `kind` and `title` match | `lib/content/walkthrough.ts` (`cardVisualErrors`), `lib/content/validate.ts` (`citationTargetErrors`) |
 | Figure shapes: known `kind`, slug ids, `currency` only with unit `currency`, ≥2 table columns, a map's `data` and `valueLabel` (or its categories), a known `preset` and `default` view; `tileMap` and `geoMap` read as `map` | `lib/content/schema.ts` (`figureSchema`) |
 | Qualified numbers: a known `qualifier`, ranges with `low` ≤ `high` and no `value`, no unknown keys, no range on a scatter point | `lib/content/schema.ts` (`figureNumberSchema`) |
 | A key figure gives its qualifier in its `value` or beside it, not both | `lib/content/validate.ts` (F8) |
@@ -2290,12 +2300,12 @@ them.
 | Quotes and claim-check claims appear verbatim in the quote of one of their cited sources | `lib/content/validate.ts` (F11) |
 | A `quotes` figure has two or more quotes; a `stance` names one of its `categories`, category ids are unique and each has a quote | `lib/content/schema.ts`, `lib/content/validate.ts` (`kindErrors`) |
 | A claim check's evidence names a chart in `charts/`, and a section on it | `lib/content/validate.ts` (F12) |
-| Every prose figure is quoted in a source the item may use (its own, or its cited charts') or has a validated derivation | `scripts/check-figures.ts`, `scripts/derived-figures.ts` |
+| Every prose figure is quoted in a source the item may use (a chart's own quotes; a viewpoint's cited quotes and its cards' charts' quotes) or has a validated derivation | `scripts/check-figures.ts`, `scripts/derived-figures.ts` |
 | A topic has at least one unique tag and at least one preview chart | `lib/content/schema.ts` |
-| Preview charts (and any named `reading`) resolve to a chart or a graph-like figure, appear once, are each on a viewpoint's card, and every viewpoint cites one; text figures are rejected | `lib/content/validate.ts` (`previewChartErrors`) |
+| Preview charts (and any named `reading`) resolve to a chart or a graph-like figure, appear once, are each on a viewpoint's card, and every viewpoint shows one on a card or cites a quote one draws on; text figures are rejected | `lib/content/validate.ts` (`previewChartErrors`) |
 | Series and comparison prose (advisory): a figure in a series' or comparison's title, description, notes or labels is quoted like a component figure's | `scripts/check-figures.ts`, `lib/content/figure-text.ts` (`chartProse`) |
 | Chart values (advisory): a qualified value by its `asPublished`, both ends of a range, against any of the item's sources | `scripts/check-figures.ts`, `lib/content/figure-text.ts` |
-| A viewpoint shows each graph or collection of quotes on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
+| A viewpoint shows each graph, or each set of quotes, on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
 | A card made with a graph or quotes is one paragraph (M5) | `lib/content/walkthrough.ts` (`cardParagraphErrors`), run by `pnpm check:integrity` |
 
 **Everything else in this document is editorial judgement with no safety net.**
@@ -2320,7 +2330,7 @@ Run this before opening a pull request.
 
 **Every chart**
 
-- [ ] It is in `charts/` if a card, a preview or a citation uses it, and in
+- [ ] It is in `charts/` if a card or a preview shows it, and in
       `extra-charts/` otherwise.
 - [ ] Each observation states a claim narrowed until it clears the 90% test;
       a negation is restated as the positive finding that displaces it.
@@ -2338,8 +2348,8 @@ Run this before opening a pull request.
       series, not narrated.
 - [ ] It shows trends and meaningful international comparisons; missing
       comparisons have specific, defensible reasons.
-- [ ] Important sub-slices, especially those cited by viewpoints, are drawn on
-      the chart, and pills link to the observation about them.
+- [ ] Important sub-slices, especially those a viewpoint's card rests on, are
+      drawn on the chart, with an observation that picks them out.
 - [ ] Each Observation and Subtlety is a short, collapsed summary with details
       and citations on expansion.
 - [ ] Observations identifies important patterns, country differences and
@@ -2354,12 +2364,13 @@ Run this before opening a pull request.
 - [ ] Long sourcing, derivation and collation explanations are collapsed.
 - [ ] Footnotes sit beside each assertion, and every footnote reaches the
       right source in the file's `sources`.
-- [ ] Multiple findings have stable targets that pills scroll to and highlight.
+- [ ] Multiple findings have stable ids a card can open the chart at.
 - [ ] Its text covers what it measures and does not; how it compares across
       time and space; how confident to be; what it is commonly mistaken for,
       stated concretely.
-- [ ] Every source quote fetched and copied verbatim, with the right
-      publisher and date. None written from memory.
+- [ ] Every quote it names is a file in `quotes/` (or `extra-quotes/` for an
+      extra chart), fetched and copied verbatim, with the right publisher and
+      date. None written from memory, and none a copy of an existing quote.
 - [ ] Every figure is quoted or has a validated derivation (`pnpm check:figures`).
 - [ ] A number that varies over time is a series, or its More says why none
       exists.
@@ -2385,7 +2396,8 @@ Run this before opening a pull request.
 - [ ] No definition of a term the step's chart draws: its legend has a
       `glossary` entry instead.
 - [ ] Pill text states the point the argument needs; exact figures, dates and
-      sources stay on the chart unless the reasoning depends on them.
+      sources stay in the quotes and on the chart unless the reasoning depends
+      on them.
 - [ ] Plain English a middle-school reader can follow: short sentences, one
       idea each, everyday words, sources named plainly; no statistics
       inventory or methodological detours.
@@ -2398,8 +2410,8 @@ Run this before opening a pull request.
       them.
 - [ ] The conclusion follows from the reasons, with a concrete choice or judgment.
 - [ ] The values it applies are stated in its own words, not linked.
-- [ ] Each empirical premise maps to a chart Observation backed by credible evidence;
-      otherwise it is marked `#needed` and explicitly queued for research.
+- [ ] Each empirical premise cites the quotes from credible sources that state
+      it; otherwise it is marked `#needed` and explicitly queued for research.
 - [ ] Where it is milder than a partisan would put it, that traces to
       something they would concede.
 - [ ] Could be published standalone elsewhere, unchanged. No sentence refers
@@ -2409,9 +2421,11 @@ Run this before opening a pull request.
       say straight away why they do not change the conclusion. They cite the
       counter-point that contextualises them. No "what this view concedes"
       section.
-- [ ] Every empirical assertion in prose and summaries is a pill targeting the
-      relevant finding, is shown by its card's own visual, or is marked
+- [ ] Every empirical assertion in prose and summaries is a pill citing the
+      quotes that state it, is shown by its card's own visual, or is marked
       `#needed` (shown as plain prose) until the evidence audit is complete.
+- [ ] Each card names its visual: a chart at the observations that show its
+      point, or the quotes it rests on.
 
 **Every crux**
 
@@ -2426,8 +2440,8 @@ Run this before opening a pull request.
 
 **Whole topic**
 
-- [ ] The charts, with `extra-charts/`, answer every viewpoint's empirical
-      questions, including those that cut against it.
+- [ ] The charts and quotes, with their extra folders, answer every
+      viewpoint's empirical questions, including those that cut against it.
 - [ ] Viewpoint set matches what people actually argue and spans the real
       distribution.
 - [ ] Viewpoint `order` alternates across the spectrum and groups no side

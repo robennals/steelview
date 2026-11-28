@@ -1,84 +1,13 @@
 ---
 formerly: voter-id-rules-in-the-us-and-abroad/series
 sources:
-  - stance: supports
-    quote: >-
-      Thirty-six states have laws requesting or requiring voters to show some form of identification at the polls. The remaining 14 states and Washington, D.C., use other methods to verify the identity of voters. … Using this categorization for laws that are in effect as of August 2026, 24 states ask for a photo ID and 12 states also accept non-photo IDs.
-    title: Voter ID Laws
-    url: https://www.ncsl.org/elections-and-campaigns/voter-id
-    publisher: National Conference of State Legislatures
-    date: '2026-09-03'
-  # 5
-  - stance: supports
-    quote: |-
-      That was when South Carolina became the first state to request that voters show some kind of identification document at the polls. No photo was required—just a document bearing the voter’s name. In 1970, Hawaii joined South Carolina with a voter ID requirement. Texas (1971), Florida (1977), and Alaska (1980) rounded out the first five.
-
-      … By 2000, 14 states did so. These states had Democratic and Republican majorities.
-
-      … Soon thereafter, Georgia and Indiana pioneered a new, “strict” form of voter ID.
-
-      … These were first implemented in 2008 (after Indiana’s law was given the go-ahead by the U.S. Supreme Court, in Crawford v. Marion County). In 2011, 2012 and 2013, the pace of adoption accelerated.
-    title: History of Voter ID (archived copy)
-    url: https://web.archive.org/web/20200117072817/https://www.ncsl.org/research/elections-and-campaigns/voter-id-history.aspx
-    publisher: National Conference of State Legislatures
-    date: '2020-01-17'
-  # 6
-  - stance: supports
-    quote: |-
-      Back then, 13 states had voter ID requirements—by 2020, that number had nearly tripled to 34.
-
-      … Of the 21 states that started with non-photo, non-strict requirements, nine have made their laws stricter. Just two states have eased their ID requirements: Texas in 2017 and Virginia in 2020. The Texas change came after a 2011 voter ID bill was found to intentionally discriminate against Latino and Black voters
-
-      … Most notably, Wyoming enacted the state’s first voter ID law after similar bills failed in 2013, 2017 and 2020, bringing the total of states with voter ID laws to 35.
-
-      … Like virtually all bills to add voter ID requirements or make existing requirements stricter, the action this year has been in Republican-led states.
-    title: 'The Canvass: Voter ID: Where Are We Going, Where Have We Been?'
-    url: https://www.ncsl.org/news/details/the-canvass-october-2021
-    publisher: National Conference of State Legislatures
-    date: '2021-09-27'
-  # 8
-  - stance: supports
-    quote: >-
-      Twenty-six states have broader voter identification requirements than what HAVA mandates. In these states, all voters are asked to show identification prior to voting. Eight of these states specify that voters must show a photo ID; the other eighteen states accept additional forms of identification that do not necessarily include a photo (Table 1). … However, in Georgia and Indiana, voters without ID vote a provisional ballot, and must return to election officials within a few days and show a photo ID in order for their ballots to be counted.
-    title: Voter Identification Requirements (archived copy, October 2010)
-    url: https://web.archive.org/web/20101019113634/http://www.ncsl.org/default.aspx?tabid=16602
-    publisher: National Conference of State Legislatures
-    date: '2010-09-30'
-  # 10
-  - stance: supports
-    quote: |-
-      Introduction: A total of 34 states have passed laws requiring voters to show some form of identification at the polls. As of September 12, 2014, 32 of these voter identification laws are in force.
-
-      … Using this categorization for laws that are in effect in 2014, 16 states ask for a photo ID and 16 states also accept non-photo IDs.
-
-      … Table One: Voter Identification Laws In Force in 2014
-      … Strict
-      … Arkansas* Georgia Indiana Kansas Mississippi Tennessee Texas Virginia Wisconsin[1]
-    title: Voter Identification Requirements (archived copy, October 2014)
-    url: https://web.archive.org/web/20141002191057/http://www.ncsl.org/research/elections-and-campaigns/voter-id.aspx
-    publisher: National Conference of State Legislatures
-    date: '2014-10-02'
-  # 13
-  - stance: supports
-    quote: |-
-      Introduction: A total of 36 states have laws requesting or requiring voters to show some form of identification at the polls, 35 of which are in force in 2020. (North Carolina's law has a temporary injunction on it, as of Dec. 31, 2019.)
-
-      … Using this categorization for laws that are in effect in 2020, 18 states ask for a photo ID (althought North Carolina's is on hold based on a preliminary injunction from a federal judge) and 17 states also accept non-photo IDs.
-
-      … Strict
-      … Georgia Indiana Kansas Mississippi Tennessee Wisconsin [6]
-    title: Voter Identification Requirements (archived copy, October 2020)
-    url: https://web.archive.org/web/20201001132837/https://www.ncsl.org/research/elections-and-campaigns/voter-id.aspx
-    publisher: National Conference of State Legislatures
-    date: '2020-10-01'
-  # 16
-  - stance: complicates
-    quote: >-
-      As of October 13, 2014, 31 of these voter identification laws are in force. Pennsylvania's law has been struck down and will not be appealed; North Carolina's law, enacted in 2013, goes into effect in 2016; and Wisconsin has been blocked by the U.S. Supreme Court from implementing its law for 2014, pending a court case.
-    title: Voter Identification Requirements (archived copy, January 2015)
-    url: https://web.archive.org/web/20150101170756/http://www.ncsl.org/research/elections-and-campaigns/voter-id.aspx
-    publisher: National Conference of State Legislatures
-    date: '2014-06-25'
+  - national-conference-thirty-six-states-have-2
+  - national-conference-when-south-carolina-became
+  - national-conference-back-then-states-had
+  - national-conference-twenty-six-states-have
+  - national-conference-introduction-total-states-have
+  - national-conference-introduction-total-states-have-2
+  - national-conference-october-these-voter-identification
 series:
   title: 'States with voter ID laws'
   subtitle: 'Requesting or requiring ID at the polls, 1950–2026'
@@ -120,14 +49,7 @@ series:
       label: 'Wyoming enacts its first ID law'
       note: 'After similar bills failed in 2013, 2017 and 2020.'
       source: 3
-  source:
-    stance: supports
-    quote: >-
-      Requirements for voters to show some form of identification at the polls have become much more widespread since 2000. Back then, 13 states had voter ID requirements—by 2020, that number had nearly tripled to 34.
-    title: 'The Canvass: Voter ID: Where Are We Going, Where Have We Been?'
-    url: https://www.ncsl.org/news/details/the-canvass-october-2021
-    publisher: National Conference of State Legislatures
-    date: '2021-09-27'
+  source: national-conference-requirements-voters-show-some-2
   readings:
     - id: states-with-id
       label: 'States with an ID requirement in force'

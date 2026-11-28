@@ -10,12 +10,12 @@ summary:
 cards:
   - heading: Election Day should be the last day a ballot can arrive
     visual:
-      cite: "#chart-watson/watson-left-it-to-legislatures"
+      cite: "#quote-us-supreme-policy-arguments-properly-directed,us-supreme-election-day-deadline-avoids,us-supreme-question-today-not-whether"
       kind: quotes
       title: What did the Supreme Court say about ballot deadlines in Watson v. RNC?
     citations:
       - phrase: The Supreme Court left the choice of deadline to lawmakers
-        href: "#chart-watson/watson-left-it-to-legislatures"
+        href: "#quote-us-supreme-policy-arguments-properly-directed,us-supreme-election-day-deadline-avoids,us-supreme-question-today-not-whether"
     verification:
       status: verified
       textHash: 3dca00e07209
@@ -23,7 +23,7 @@ cards:
   - heading: Ballots that arrive late become something to fight over
     citations:
       - phrase: Pennsylvania's late-arriving ballots were kept apart on a Supreme Court justice's order, left out of the certified count, and fought over until 2021
-        href: "#chart-late-ballots/pennsylvania-2020-late-ballots-litigated"
+        href: "#quote-pbs-newshour-ordered-county-elections-officials,philadelphia-inquirer-about-pennsylvania-votes-still,scotusblog-petition-denied-justice-thomas"
     verification:
       status: verified
       textHash: 0a44e949a6cf
@@ -35,11 +35,11 @@ cards:
       title: Trust after a slow count, in an experiment
     citations:
       - phrase: In a survey experiment, people told that a race took six days to call trusted the result less than people told nothing
-        href: "#chart-delay-trust-experiment/delay-lowers-trust"
+        href: "#quote-pnas-nexus-using-preregistered-survey-experiment,psypost-karina-scientists-conducted-series-seven,association-psychological-just-way-vote-counts"
       - phrase: MIT found counts were slower where states let mail ballots arrive after Election Day
-        href: "#chart-count-speed-named/slowest-states-mostly-heavy-mail"
+        href: "#quote-mit-election-medsl-report-found-states"
       - phrase: the 2020 fall in Republican trust cannot be separated from losing
-        href: "#chart-spae-nationwide/count-length-not-separated"
+        href: "#quote-gallup-more-than-half-americans,mit-election-during-presidential-election-years"
     verification:
       status: verified
       textHash: 0367d9038803
@@ -51,9 +51,9 @@ cards:
       title: Deadlines for mail ballots to arrive
     citations:
       - phrase: The number of states counting ballots that arrive late peaked at 21 in 2020. It is down to 15, against 13 in 2016
-        href: "#chart-deadlines-for-mail-ballots-to-arrive/back-to-2016-level"
+        href: "#quote-national-conference-many-states-enacted-policies,national-conference-thirty-five-states-require"
       - phrase: states still counting late ballots include Texas, Alaska and Mississippi, as well as California and New York
-        href: "#chart-grace-windows/grace-states-mixed"
+        href: "#quote-national-conference-thirty-five-states-require"
     verification:
       status: verified
       textHash: 24e1214aeab7
@@ -65,11 +65,11 @@ cards:
       title: Late ballots among rejections
     citations:
       - phrase: late arrival has caused 12.1% to 26.9% of rejected mail ballots since 2016, depending on the election
-        href: "#chart-late-share-series/late-share-of-rejections"
+        href: "#quote-u-s-table-top-reasons-rejecting,u-s-other-common-reasons-rejection,u-s-table-most-common-reason,u-s-mail-ballots-were-returned-2"
       - phrase: Washington counts ballots that arrive weeks after Election Day
-        href: "#chart-grace-windows/fifteen-versus-thirty"
+        href: "#quote-supreme-court-mississippi-one-roughly-states,national-conference-thirty-five-states-require"
       - phrase: late rejections rose in its 2026 primary, as they did in Wisconsin and Michigan
-        href: "#chart-late-ballots/late-rejections-rising-2026"
+        href: "#quote-philadelphia-inquirer-rate-which-mail-votes,national-conference-thirty-five-states-require"
     verification:
       status: verified
       textHash: d5f03afdf862
@@ -81,11 +81,11 @@ cards:
       title: How long the count took
     citations:
       - phrase: In 2024, most swing states counted nearly all their votes within hours
-        href: "#chart-hours-to-count/most-votes-counted-within-hours"
+        href: "#quote-mit-election-medsl-report-found-states"
       - phrase: Texas and Florida each counted more than ten million votes in about a day
-        href: "#chart-count-speed-named/texas-florida-counted-fast"
+        href: "#quote-mit-election-medsl-report-found-states"
       - phrase: Arizona and Nevada still count slowly though they prepare ballots early
-        href: "#chart-processing-rules/prepare-early-still-slow"
+        href: "#quote-national-conference-forty-four-states-washington,mit-election-medsl-report-found-states"
     verification:
       status: verified
       textHash: 38907f0035a4
@@ -97,7 +97,7 @@ cards:
       title: Early processing and count speed
     citations:
       - phrase: Letting officials prepare mail ballots before Election Day speeds up the first hours of the count
-        href: "#chart-preprocessing-four-hours/preprocessing-speeds-first-hours"
+        href: "#quote-election-updates-statistical-analysis-performed-medsl"
     verification:
       status: verified
       textHash: 1446fa2b4a43

@@ -1,48 +1,13 @@
 ---
 formerly: immigration-economy-and-public-finances/wage-effects-by-percentile
 sources:
-  - stance: supports
-    quote: "In terms of wages the existing evidence and the analysis we present in the report suggests that migration is not a major determinate of the wages of UK-born workers. We found some evidence suggesting that lower-skilled workers face a negative impact while higher-skilled workers benefit, however the magnitude of the impacts are generally small."
-    title: "EEA migration in the UK: final report"
-    url: "https://assets.publishing.service.gov.uk/media/5ba26c1de5274a54d5c39be2/Final_EEA_report.PDF"
-    publisher: Migration Advisory Committee
-    date: "2018-09"
-  - stance: supports
-    quote: "Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively. As previously stated this type exercise should be interpreted with caution as the model only estimates the short-run response to migration."
-    title: "EEA migration in the UK: final report, paragraph 1.39"
-    url: "https://assets.publishing.service.gov.uk/media/5ba26c1de5274a54d5c39be2/Final_EEA_report.PDF"
-    publisher: Migration Advisory Committee
-    date: "2018-09"
-  - stance: supports
-    quote: "The 2015 paper estimated that a 10 percentage point rise in the proportion of migrants in this occupation group leads to a 1.9 per cent reduction in pay, compared to the earlier estimate of a 5.2 per cent fall."
-    title: "EEA migration in the UK: final report, paragraph 1.33"
-    url: "https://assets.publishing.service.gov.uk/media/5ba26c1de5274a54d5c39be2/Final_EEA_report.PDF"
-    publisher: Migration Advisory Committee
-    date: "2018-09"
-  - stance: supports
-    quote: "reduced the hourly wage of UK-born wage earners at the 5th percentile (i.e. the lowest earners in the labour market) by around half of one pence per year. The gains for top earners were also small: 1.7p per year for people at the 90th percentile of wage earners."
-    title: The labour market effects of immigration
-    url: "https://migrationobservatory.ox.ac.uk/resources/briefings/the-labour-market-effects-of-immigration/"
-    publisher: The Migration Observatory, University of Oxford
-    date: "2026-02-24"
-  - stance: supports
-    quote: "in low-wage service sector jobs, a 1 percentage point rise in the share of migrants reduced average wages in that occupation by about 0.2%."
-    title: The labour market effects of immigration
-    url: "https://migrationobservatory.ox.ac.uk/resources/briefings/the-labour-market-effects-of-immigration/"
-    publisher: The Migration Observatory, University of Oxford
-    date: "2026-02-24"
-  - stance: complicates
-    quote: "To our knowledge, there are not yet any similar studies on the impacts of post-Brexit migration."
-    title: The labour market effects of immigration
-    url: "https://migrationobservatory.ox.ac.uk/resources/briefings/the-labour-market-effects-of-immigration/"
-    publisher: The Migration Observatory, University of Oxford
-    date: "2026-02-24"
-  - stance: complicates
-    quote: "one study concludes that the main impact of increased immigration from 1975 to 2005 was on the wages of migrants already in the UK."
-    title: The labour market effects of immigration
-    url: "https://migrationobservatory.ox.ac.uk/resources/briefings/the-labour-market-effects-of-immigration/"
-    publisher: The Migration Observatory, University of Oxford
-    date: "2026-02-24"
+  - migration-advisory-terms-wages-existing-evidence
+  - migration-advisory-given-percentage-point-increase
+  - migration-advisory-paper-estimated-percentage-point
+  - migration-observatory-reduced-hourly-wage-uk
+  - migration-observatory-low-wage-service-sector
+  - migration-observatory-our-knowledge-there-not
+  - migration-observatory-one-study-concludes-main
 comparison:
   title: 'EU immigration and UK-born wages'
   subtitle: 'Implied effect by wage level, 1993–2017'

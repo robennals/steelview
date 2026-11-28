@@ -1,27 +1,9 @@
 ---
 formerly: deterrence-and-protection-policies/rwanda-spend
 sources:
-  - stance: supports
-    quote: >-
-      During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda.
-    title: 'Breakdown of Home Office costs associated with the MEDP with Rwanda and the Illegal Migration Act 2023'
-    url: 'https://www.gov.uk/government/publications/medp-with-rwanda-and-the-illegal-migration-act-associated-costs/breakdown-of-home-office-costs-associated-with-the-medp-with-rwanda-and-the-illegal-migration-act-2023'
-    publisher: 'Home Office'
-    date: '2024-12-02'
-  - stance: supports
-    quote: >-
-      The table below shows the total Home Office spend to date on the Migration and Economic Development Partnership (MEDP) and the IMA up until June 2024 - £715 million.
-    title: 'Breakdown of Home Office costs associated with the MEDP with Rwanda and the Illegal Migration Act 2023'
-    url: 'https://www.gov.uk/government/publications/medp-with-rwanda-and-the-illegal-migration-act-associated-costs/breakdown-of-home-office-costs-associated-with-the-medp-with-rwanda-and-the-illegal-migration-act-2023'
-    publisher: 'Home Office'
-    date: '2024-12-02'
-  - stance: complicates
-    quote: >-
-      This report does not conclude on value for money, given that this would rest on whether the partnership deters individuals from making illegal journeys to claim asylum in the UK.
-    title: 'The costs of the UK-Rwanda Partnership (press release)'
-    url: 'https://www.nao.org.uk/press-releases/the-costs-of-the-uk-rwanda-partnership/'
-    publisher: 'National Audit Office'
-    date: '2024-03-01'
+  - home-office-during-more-than-years
+  - home-office-table-below-shows-total
+  - national-audit-report-does-not-conclude
 comparison:
   title: 'Spending on the Rwanda partnership'
   subtitle: 'UK Home Office, by type, April 2022 to June 2024'

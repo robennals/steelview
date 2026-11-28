@@ -1,3 +1,4 @@
+import { QUOTES_CHART } from '@/lib/content/quotes';
 import type { ReactNode } from 'react';
 import {
   type FigurePreview,
@@ -125,7 +126,8 @@ export function FactFigure({ figure, context, page }: { figure: ComponentFigure;
     case 'estimateRange':
       return <EstimateRange {...estimateRangeProps(figure, context)} />;
     case 'quotes':
-      if (page.quotes && page.quotes.length > figure.quotes.length) {
+      // The topic's chart of quotes is the whole list, as is any collection opened in full beside it.
+      if (page.quotes && (context.fact.id === QUOTES_CHART || page.quotes.length > figure.quotes.length)) {
         return (
           <QuoteBrowser
             {...quoteBrowserProps(figure, context)}

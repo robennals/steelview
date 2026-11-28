@@ -15,11 +15,11 @@ cards:
       title: Deaths in Iran from the war, by counter
     citations:
       - phrase: One group counted at least 1,701 civilians killed by early April, at least 254 of them children
-        href: "#chart-iranian-deaths-by-counter/civilian-minimum-by-april"
+        href: "#quote-hrana-human-aggregated-data-since-beginning"
       - phrase: the outside counts stop in April
-        href: "#chart-counter-methods/no-count-after-april"
+        href: "#quote-hrana-human-aggregated-data-since-beginning,hengaw-organization-according-data-collected-hengaw,world-health-key-affected-countries-displaced,airwars-over-days-airwars-tracked"
       - phrase: Millions more have been forced from their homes
-        href: "#chart-displacement-and-population/displaced-millions"
+        href: "#quote-world-health-key-affected-countries-displaced,world-bank-population-total-iran-islamic"
     verification:
       status: verified
       textHash: dba010487b7f
@@ -31,65 +31,65 @@ cards:
       title: Iran's enriched-uranium stock
     citations:
       - phrase: Iran's uranium stock stayed under the 2015 deal's limit until about a year after the US left the deal, then rose far above it
-        href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
+        href: "#quote-international-atomic-iran-has-not-enriched-2,international-atomic-iran-has-not-enriched-3,international-atomic-iran-has-not-enriched,international-atomic-july-agency-verified-quantity,arms-control-iran-meeting-its-nuclear"
       - phrase: it began building up uranium enriched to 60% in 2021
-        href: "#chart-sixty-percent-stock/sixty-percent-growth"
+        href: "#quote-international-atomic-reporting-period-agency-has,international-atomic-agency-has-estimated-october,international-atomic-based-information-provided-iran"
       - phrase: US–Iran talks were under way in Geneva two days before the strikes
-        href: "#chart-negotiations/talks-under-way-when-strikes-came"
+        href: "#quote-international-atomic-director-general-attendance-indirect,wikipedia-third-round-high-level"
     verification:
       status: verified
       textHash: c5756edfac7f
       checkedAt: 2026-11-20
   - heading: Iran was not about to build a bomb
     visual:
-      cite: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025"
+      cite: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025,ata-2025-not-building"
       kind: timeline
       title: Official statements on weapons work
     citations:
       - phrase: In 2025, UN nuclear inspectors found no credible sign of an active weapons programme
-        href: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025"
+        href: "#quote-international-atomic-these-three-locations-other,international-atomic-agency-assesses-range-activities"
       - phrase: US intelligence judged that Iran was not building a bomb
-        href: "#chart-official-statements-on-weapons-work/ata-2025-not-building"
+        href: "#quote-office-director-we-continue-assess-iran"
       - phrase: Iran was the only country without nuclear weapons making 60% uranium
-        href: "#chart-enrichment-levels/only-non-weapon-state-at-60"
+        href: "#quote-international-atomic-these-three-locations-other,institute-science-iaea-conducted-inspection-div"
     verification:
       status: verified
       textHash: b8078290e36a
       checkedAt: 2026-11-20
   - heading: The war has blinded the inspectors, and bombs cannot do their job
     visual:
-      cite: "#chart-inspections/verification-stopped"
+      cite: "#chart-inspections/verification-stopped,stock-unaccounted-for,access-narrowed-in-steps"
       kind: timeline
       title: What IAEA inspectors could see in Iran
     citations:
       - phrase: Since the war began, inspectors have visited only one site in Iran, a power plant
-        href: "#chart-inspections/verification-stopped"
+        href: "#quote-international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div"
       - phrase: no inspector has seen Iran's 60% uranium since June 2025
-        href: "#chart-inspections/stock-unaccounted-for"
+        href: "#quote-international-atomic-based-information-provided-iran,international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div,congressional-research-status-irans-nuclear-program"
       - phrase: access had narrowed in steps since 2021
-        href: "#chart-inspections/access-narrowed-in-steps"
+        href: "#quote-international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div"
       - phrase: Experts see no way for Iran to make bomb-grade uranium for now, but give no estimate of how long that will last
-        href: "#chart-breakout/no-route-to-weapons-grade"
+        href: "#quote-institute-science-iaea-conducted-inspection-div"
       - phrase: past strikes on nuclear sites slowed programmes only a little
-        href: "#chart-strikes/strikes-delay-modestly"
+        href: "#quote-belfer-center-article-addresses-these-questions"
     verification:
       status: verified
       textHash: d1f753281b4e
       checkedAt: 2026-11-20
   - heading: Keeping Iran in check never needed Iran to become friendly
     visual:
-      cite: "#chart-openings-and-reversals/earlier-openings-reversed"
+      cite: "#chart-openings-and-reversals/earlier-openings-reversed,reformist-backed-president-2024,hijab-law-shelved"
       kind: timeline
       title: Openings and reversals in Iran
     citations:
       - phrase: Earlier openings in Iran were reversed
-        href: "#chart-openings-and-reversals/earlier-openings-reversed"
+        href: "#quote-committee-protect-new-york-april-hard,washington-institute-january-rejected-out-candidates,amnesty-international-amnesty-international-has-released"
       - phrase: executions rose fastest under the moderate president
-        href: "#chart-executions-per-president/execution-rate-by-president"
+        href: "#quote-iran-human-execution-trends-last-years"
       - phrase: in 2024 voters chose the one moderate candidate
-        href: "#chart-openings-and-reversals/reformist-backed-president-2024"
+        href: "#quote-al-jazeera-pezeshkian-acknowledges-difficult-path,al-jazeera-only-percent-more-than,iran-international-guardian-council-which-vets"
       - phrase: a harsher headscarf law was put on hold, most likely with the Supreme Leader's consent
-        href: "#chart-openings-and-reversals/hijab-law-shelved"
+        href: "#quote-iran-international-irans-supreme-national-security,rudaw-ghalibaf-told-lawmakers-during,freedom-house-freedom-world-iran-not"
     verification:
       status: verified
       textHash: 760a078d30ef
@@ -97,9 +97,9 @@ cards:
   - heading: So the US should stop bombing and go back to inspections
     citations:
       - phrase: Oman's foreign minister said the UN never approved it
-        href: "#chart-allies/no-un-authorisation-per-oman"
+        href: "#quote-badr-al-launched-without-united-nations"
       - phrase: Britain, France and Germany did not join the strikes
-        href: "#chart-allies/key-allies-did-not-join"
+        href: "#quote-uk-france-we-did-not-participate"
     verification:
       status: verified
       textHash: 9814f4e3e657

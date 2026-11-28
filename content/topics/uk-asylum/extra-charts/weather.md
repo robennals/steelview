@@ -1,32 +1,9 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/weather
 sources:
-  - stance: complicates
-    quote: >-
-      Weather conditions in the Channel are unlikely to have had a significant impact. While conditions can influence the timing of crossings in the short-term as people wait for an appropriate day to travel, they have less of an impact on arrivals over longer periods of time.
-    title: 'Q&A: Why have small boat arrivals declined in 2026?'
-    url: >-
-      https://migrationobservatory.ox.ac.uk/resources/commentaries/qa-why-have-small-boat-arrivals-declined-in-2026/
-    publisher: The Migration Observatory, University of Oxford
-    date: '2026-09-10'
-  - stance: complicates
-    quote: >-
-      This data shows that there have been more favourable crossing conditions so far this year than the same period in almost any year since 2020. Red days this year have already exceeded the 106 recorded in the whole of 2022, which saw a record 45,000 migrants arrive in small boats.
-    title: >-
-      Written question UIN 26940: Undocumented migrants: English Channel (answered by Anna Turley)
-    url: >-
-      https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26940
-    publisher: UK Parliament (Home Office answer)
-    date: '2026-09-10'
-  - stance: complicates
-    quote: >-
-      The average number of migrants arriving on red days between January and August has fallen by 38% from 232 to 144 over the past year. This represents a 43% drop from the peak of 251 in 2022.
-    title: >-
-      Written question UIN 26940: Undocumented migrants: English Channel (answered by Anna Turley)
-    url: >-
-      https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26940
-    publisher: UK Parliament (Home Office answer)
-    date: '2026-09-10'
+  - migration-observatory-weather-conditions-channel-unlikely
+  - uk-parliament-data-shows-there-have
+  - uk-parliament-average-number-migrants-arriving
 series:
   title: 'Channel crossing weather and arrivals'
   subtitle: 'Good-weather “red days” and arrivals per red day, Jan–Aug 2020–2026'
@@ -39,16 +16,7 @@ series:
     note: >-
       From a Home Office written answer of 10 September 2026, which gives red days by month from September 2019 to August 2026 and arrivals per red day for January–August of each year from 2020 (2019 is not available, because the Met Office assessment began that September). Red-day counts here are sums of the monthly figures in its Table 1.
   breaks: []
-  source:
-    stance: complicates
-    quote: >-
-      Table 2. Average number of small boat arrivals per red day per year to date (1 Jan - 31 Aug)
-    title: >-
-      Written question UIN 26940: Undocumented migrants: English Channel (answered by Anna Turley)
-    url: >-
-      https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26940
-    publisher: UK Parliament (Home Office answer)
-    date: '2026-09-10'
+  source: uk-parliament-table-average-number-small
   readings:
     - id: red-days
       label: Red days

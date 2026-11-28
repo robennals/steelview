@@ -15,13 +15,13 @@ cards:
       title: Twenty fraud cases by method
     citations:
       - phrase: People have voted several times, or in other people's names
-        href: "#chart-case-methods/in-person-ghost-voting"
+        href: "#quote-supreme-court-infamous-examples-abound-new,us-court-dead-awaken-just-time,supreme-court-while-brief-indicates-record"
       - phrase: frauds in Kansas City and Chicago led to hundreds of convictions
-        href: "#chart-cases/machine-fraud-real-and-prosecuted"
+        href: "#quote-us-attorneys-local-election-results-often,us-department-d-election-crimes-illinois,abraham-lincoln-fbi-conducted-extensive-investigation,us-district-ninth-series-similar-cases,us-court-ballots-cast-precinct-were"
       - phrase: modern counts find few cases of voting as someone else at the polls
-        href: "#chart-impersonation-counts/two-counts-rare"
+        href: "#quote-news21-news21-analysis-alleged-election,washington-post-requirements-show-id-polls"
       - phrase: said good ID could deter this fraud
-        href: "#chart-carter-baker-on-id/carter-baker-id-deters"
+        href: "#quote-commission-federal-there-no-evidence-extensive"
     verification:
       status: verified
       textHash: b53b684722c9
@@ -33,13 +33,13 @@ cards:
       title: Non-citizens found on voter rolls
     citations:
       - phrase: all five state reviews charted found or suspected non-citizens on the voter list
-        href: "#chart-registrants-found/found-on-rolls"
+        href: "#quote-associated-press-georgias-top-elections-official,associated-press-review-iowas-voter-rolls,louisiana-illuminator-louisianas-top-election-official,associated-press-ohios-elections-chief-wednesday,united-states-these-figures-amount-total"
       - phrase: Ohio referred apparent non-citizens for prosecution in 2019, 2021, 2022 and 2024
-        href: "#chart-ohio-referrals/ohio-recurs"
+        href: "#quote-associated-press-ohios-elections-chief-wednesday,statehouse-news-secretary-state-frank-larose"
       - phrase: The reviews that give a cause trace non-citizens on the lists to mistakes
-        href: "#chart-how-they-got-on/how-noncitizens-reach-rolls"
+        href: "#quote-texas-tribune-my-staff-has-informed,npr-via-tally-potential-noncitizens-about,votebeat-secretary-states-office-issued,north-carolina-even-assuming-all-ineligible,united-states-these-figures-amount-total,associated-press-georgias-top-elections-official"
       - phrase: the federal registration form asks people only to swear that they are citizens
-        href: "#chart-federal-laws/federal-form-sworn-citizenship"
+        href: "#quote-supreme-court-federal-form-developed-federal,just-news-house-representatives-wednesday-night,federal-register-i-within-days-date"
     verification:
       status: verified
       textHash: 47a85ca95f7c
@@ -47,13 +47,13 @@ cards:
   - heading: Even a few illegal votes matter when races turn on a handful
     citations:
       - phrase: Louisiana's top election official says some local elections are decided by a handful of votes
-        href: "#chart-officials-on-scale/close-local-races"
+        href: "#quote-louisiana-illuminator-louisianas-top-election-official"
       - phrase: The non-citizen votes found are at most about 22 per million ballots
-        href: "#chart-votes-found/votes-per-ballots"
+        href: "#quote-associated-press-review-iowas-voter-rolls,north-carolina-even-assuming-all-ineligible,brennan-center-across-jurisdictions-election-officials"
       - phrase: they are far fewer than the margins in recent close races
-        href: "#chart-against-margins/below-margins"
+        href: "#quote-associated-press-bidens-lead-dropped,associated-press-georgias-top-elections-official,atlanta-journal-u-s-department-homeland,iowa-capital-latest-updates-ap-miller,associated-press-review-iowas-voter-rolls,north-carolina-even-assuming-all-ineligible"
       - phrase: The checks rest on government records
-        href: "#chart-how-they-got-on/checks-rest-on-records"
+        href: "#quote-texas-secretary-after-running-entire-texas-2,associated-press-review-iowas-voter-rolls,associated-press-georgias-top-elections-official,north-carolina-even-assuming-all-ineligible"
     verification:
       status: verified
       textHash: 5130e12b2bbe
@@ -61,13 +61,13 @@ cards:
   - heading: Where photo ID came in after organised fraud, suspected fraud fell and turnout held
     citations:
       - phrase: Northern Ireland brought in ID after organised voting in other people's names
-        href: "#chart-adoption-reasons/northern-ireland-after-personation"
+        href: "#quote-house-commons-then-chief-electoral-officer,house-commons-voters-must-show-photo"
       - phrase: Once it required photo ID, suspected personation fell sharply
-        href: "#chart-ni-after-photo/ni-personation-fell"
+        href: "#quote-house-commons-then-chief-electoral-officer"
       - phrase: there was no evidence of a fall in turnout
-        href: "#chart-ni-after-photo/ni-after-photo-id"
+        href: "#quote-house-commons-then-chief-electoral-officer"
       - phrase: A national study found strict ID had no effect on fraud, actual or perceived
-        href: "#chart-id-and-confidence-studies/studies-find-no-effect"
+        href: "#quote-stanford-law-we-demonstrate-once-again,national-bureau-using-difference-differences-design,jeffrey-milyo-contrast-findings-previous-studies"
     verification:
       status: verified
       textHash: e5d58d3031be
@@ -79,13 +79,13 @@ cards:
       title: Gaps in adult citizens' ID
     citations:
       - phrase: Very few citizens have no photo ID at all; many more just have a licence with an old address
-        href: "#chart-documents-held/no-id-versus-outdated-id"
+        href: "#quote-center-democracy-nearly-million-voting-age"
       - phrase: A national study found strict ID laws had no clear effect on registration or turnout
-        href: "#chart-turnout-overall/national-panel-no-turnout-effect"
+        href: "#quote-national-bureau-using-difference-differences-design-2"
       - phrase: no extra effect on non-white voters compared with white voters
-        href: "#chart-turnout-by-group/no-extra-effect-non-white"
+        href: "#quote-national-bureau-using-difference-differences-design-2"
       - phrase: Texas's ID-number rule for mail ballots rejected one in eight in its first primary
-        href: "#chart-texas-march-2022/texas-march-2022-spike"
+        href: "#quote-npr-via-during-states-primary-march,npr-via-perhaps-most-notably-harris"
     verification:
       status: verified
       textHash: 454fd36b7020
@@ -97,15 +97,15 @@ cards:
       title: Support for photo ID and automatic registration
     citations:
       - phrase: large majorities in both parties support photo ID
-        href: "#chart-support-for-photo-id-and-automatic-registration/photo-id-majorities"
+        href: "#quote-pew-research-among-most-supported-proposals,gallup-u-s-adults-favor,mit-election-partisan-gap-confidence-narrowed"
       - phrase: 83% of adults favour proof of citizenship when people first register
-        href: "#chart-proof-of-citizenship-by-group/proof-of-citizenship-support"
+        href: "#quote-gallup-u-s-adults-favor,gallup-qn107b-favor-oppose-photo"
       - phrase: free to anyone without one, as in Georgia
-        href: "#chart-strict-state-exceptions/strict-states-exceptions"
+        href: "#quote-national-conference-georgia-free-voter-id"
       - phrase: The government says it has checked more than 65 million voters in 26 states against federal records
-        href: "#chart-live-measures/save-whole-rolls"
+        href: "#quote-opb-npr-his-appeal-sauer-wrote,opb-npr-then-dhs-overhauled-save"
       - phrase: Kansas, which asked for papers first, blocked 31,089 applicants without papers, against 39 confirmed non-citizens on its rolls
-        href: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
+        href: "#quote-united-states-march-before-preliminary-injunction,united-states-evidence-shows-noncitizen-individuals,united-states-bednasek-no-we-conclude"
     verification:
       status: verified
       textHash: e47c05efb387

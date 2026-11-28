@@ -15,11 +15,11 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: Skilled workers outside health and care add hundreds of thousands of pounds each
-        href: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
+        href: "#quote-migration-advisory-sw-excl-h-c"
       - phrase: among skilled workers outside health and care, the top tenth of earners provide almost two-fifths of it
-        href: "#chart-mac-who-adds-most/gain-from-top-earners-and-stayers"
+        href: "#quote-migration-advisory-we-estimate-top-earners"
       - phrase: for lower earners, a temporary stay is better for the public purse than a permanent one
-        href: "#chart-mac-who-adds-most/temporary-better-for-lower-earners"
+        href: "#quote-migration-advisory-among-lower-earning-skilled"
     verification:
       status: verified
       textHash: 36f97d801675
@@ -31,17 +31,17 @@ cards:
       title: UK work visas issued
     citations:
       - phrase: In 2020 the skill bar for a work visa was cut to A-level, and in 2022 care workers were added
-        href: "#chart-uk-work-visas-issued/skill-threshold-lowered-then-raised"
+        href: "#quote-home-office-recent-significant-increases-followed,home-office-figure-shows-between-ye,migration-advisory-july-government-raised-skill"
       - phrase: At the peak, health and care visas went to more family members than workers
-        href: "#chart-health-care-route/dependants-outnumbered-main-applicants"
+        href: "#quote-migration-advisory-between-october-september-latest"
       - phrase: The Home Office cancelled a record number of employers' licences to hire migrants
-        href: "#chart-sponsor-revocations/revocations-at-a-record"
+        href: "#quote-home-office-between-july-june-licences,home-office-licences-have-been-revoked"
       - phrase: adult social care among the worst sectors
-        href: "#chart-care-route-findings/social-care-among-worst-sectors"
+        href: "#quote-home-office-between-july-june-licences"
       - phrase: cancellations, as a share of employers with licences, are only back to their mid-2010s level
-        href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
+        href: "#quote-uk-visas-sc-action-taken-against,home-office-between-july-june-licences,home-office-licences-have-been-revoked,migration-advisory-underfunding-consequential-low-pay"
       - phrase: the number of those employers roughly quadrupled
-        href: "#chart-sponsor-revocations/skilled-sponsors-quadrupled"
+        href: "#quote-uk-visas-sp-number-sponsoring-organisations,uk-visas-sc-action-taken-against"
     verification:
       status: verified
       textHash: d0934178ec91
@@ -53,15 +53,15 @@ cards:
       title: Adult social care workforce
     citations:
       - phrase: care vacancies have not risen
-        href: "#chart-social-care-workforce/vacancies-held-as-recruitment-fell"
+        href: "#quote-skills-care-march-april-sol-replaced,skills-care-estimated-number-internationally-recruited,skills-care-between-april-june-there,skills-care-march-august-vacancy-rate"
       - phrase: care-worker visas collapsed in late 2023
-        href: "#chart-care-occupations/care-visas-collapsed-before-the-closure"
+        href: "#quote-home-office-number-work-visas-issued,home-office-impact-volume-health-care"
       - phrase: once officials checked employers more closely
-        href: "#chart-care-route-findings/scrutiny-began-the-fall"
+        href: "#quote-home-office-number-work-visas-issued"
       - phrase: the British share of care jobs is still falling
-        href: "#chart-social-care-workforce/british-share-still-falling"
+        href: "#quote-skills-care-domestic-recruitment-remains-challenging"
       - phrase: care pay sits just above the legal minimum
-        href: "#chart-social-care-workforce/care-pay-near-the-floor"
+        href: "#quote-skills-care-median-hourly-rate-care"
     verification:
       status: verified
       textHash: 4407d77684ab
@@ -73,9 +73,9 @@ cards:
       title: Asylum claims by route held before
     citations:
       - phrase: In 2025, almost two in five people claiming asylum had held a visa, up from under a third before 2020
-        href: "#chart-asylum-prior-route/visa-holders-two-in-five-claims"
+        href: "#quote-home-office-ye-june-people-claimed,home-office-asylum-seekers-held-visa,home-office-asylum-seekers-arrived-small,home-office-increase-claims-people-who"
       - phrase: Claims from people on the graduate visa more than doubled in a year
-        href: "#chart-asylum-prior-route/graduate-claims-doubled"
+        href: "#quote-home-office-number-people-who-held"
     verification:
       status: verified
       textHash: a8fd625becb1
@@ -83,11 +83,11 @@ cards:
   - heading: Settlement should follow contribution
     citations:
       - phrase: most of the benefits that people on temporary visas cannot claim
-        href: "#chart-no-recourse/settlement-unlocks-benefits"
+        href: "#quote-house-commons-immigrants-temporary-permission-uk"
       - phrase: Hundreds of thousands would not yet meet the proposed rule that they be in work
-        href: "#chart-not-working-by-group/hundreds-of-thousands-would-fail"
+        href: "#quote-migration-observatory-dependants-people-holding-worker"
       - phrase: a ten-year standard wait would make Britain an outlier among rich countries
-        href: "#chart-comparators/ten-year-baseline-outlier"
+        href: "#quote-house-commons-changes-will-make-uk,migration-observatory-several-other-european-countries"
     verification:
       status: verified
       textHash: d2d0ee09ae11
@@ -95,7 +95,7 @@ cards:
   - heading: So select hard, police each route, and make settlement earned
     citations:
       - phrase: The routes for the most talented are a small slice of work visas
-        href: "#chart-uk-work-visas-issued/talent-routes-are-small"
+        href: "#quote-home-office-outcomes-applications-entry-clearance,home-office-recent-significant-increases-followed,home-office-figure-shows-between-ye,migration-advisory-july-government-raised-skill,home-office-there-were-visas-issued"
     verification:
       status: verified
       textHash: 9154fe1e3bae

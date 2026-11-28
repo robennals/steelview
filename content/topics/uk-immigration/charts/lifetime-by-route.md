@@ -1,72 +1,17 @@
 ---
 formerly: immigration-economy-and-public-finances/lifetime-by-route
 sources:
-  - stance: supports
-    quote: "Overall, the SW visa route is clearly fiscally positive for the UK. This is almost inevitable given that main applicants on the route must have a job offer paying above a set of salary thresholds."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: supports
-    quote: "For the entire cohort of 329,200 arrivals, we estimate that they will contribute a net £47.1bn over their lifetime – or +£143,000 per migrant. This is almost entirely driven by main applicants working outside of Health and Care."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: supports
-    quote: "For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value (the cumulative total of £47.7bn divided by 69,200 main applicants)."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: supports
-    quote: "For the H&C main applicants (Figure 17), the lifetime fiscal contribution is positive (£54,000) but much smaller than for SW (excl. H&C) main applicants."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: supports
-    quote: "For care workers, the lifetime contribution is estimated to be -£36,000, whilst for the other occupations it is +£166,000. Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: supports
-    quote: "There average lifetime contributions are +£3,000 and -£67,000 respectively. This is in spite of being younger than the average UK resident – the age-adjusted UK comparators are +£107,000 (median of -£55,000) and +£84,000 (median of -£71,000) respectively."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: complicates
-    quote: "Recall that the UK resident population has a mean of -£39,000 overall lifetime contribution and a median of -£145,000. We can adjust the UK comparator group to have the same age distribution as the SW (excl. H&C) main applicants. This in effect compares the contribution of a migrant from 2022/23 onwards to that of a native with the same starting age. For this UK comparator group, the mean lifetime contribution is +£117,000 and median of -£47,000."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: complicates
-    quote: "To understand the role of real discounting, note that if we did not discount (i.e. 𝑟 = 0), the future fiscal contribution of a 25-year-old would be -£186,000 rather than +£184,000."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK, footnote 5"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: complicates
-    quote: "In our baseline, we discount future net contributions using a 3.0% real discount rate which is broadly in line with HMT Green Book (this is the 𝑟 in Equation (4))."
-    title: "The Fiscal Impact of Immigration: Static and Dynamic Estimates for the UK"
-    url: "https://assets.publishing.service.gov.uk/media/6938108633c7ace9c4a41e42/The_Fiscal_Impact_of_Immigration_Final__1_.pdf"
-    publisher: Migration Advisory Committee
-    date: "2025-12-11"
-  - stance: supports
-    quote: "Under the current immigration rules, we estimate that the 2022/23 cohort of successful applicants to the Partner route, which consists of the partners of British citizens and settled residents, will incur a net lifetime fiscal deficit of -£5.6bn in present value terms – an average of -£109,000 per applicant."
-    title: "Migration Advisory Committee (MAC) annual report, 2025 (accessible)"
-    url: "https://www.gov.uk/government/publications/migration-advisory-committee-annual-report-2025/migration-advisory-committee-mac-annual-report-2025-accessible"
-    publisher: Migration Advisory Committee
-    date: "2025-12-17"
-  - stance: supports
-    quote: "At the time of writing, the MAC has not yet evaluated the net lifetime fiscal impact of all migration routes. It has not assessed the impact of refugees, for example, a group that is likely to affect the public finances more negatively than the groups discussed above because they have lower employment rates and often require more support from the state."
-    title: The Fiscal Impact of Immigration in the UK
-    url: "https://migrationobservatory.ox.ac.uk/resources/briefings/the-fiscal-impact-of-immigration-in-the-uk/"
-    publisher: The Migration Observatory, University of Oxford
-    date: "2026-06-23"
+  - migration-advisory-overall-sw-visa-route
+  - migration-advisory-entire-cohort-arrivals-we
+  - migration-advisory-sw-excl-h-c
+  - migration-advisory-h-c-main-applicants
+  - migration-advisory-care-workers-lifetime-contribution
+  - migration-advisory-there-average-lifetime-contributions
+  - migration-advisory-recall-uk-resident-population
+  - migration-advisory-understand-role-real-discounting
+  - migration-advisory-our-baseline-we-discount
+  - migration-advisory-under-current-immigration-rules
+  - migration-observatory-time-writing-mac-has
 comparison:
   title: 'Lifetime fiscal contribution by visa route'
   subtitle: 'Modelled net contribution per person, against UK residents'

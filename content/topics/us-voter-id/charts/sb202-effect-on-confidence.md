@@ -2,19 +2,7 @@
 formerly: opinion-and-confidence-in-elections/sb202-effect-on-confidence
 sources:
   # 17
-  - stance: complicates
-    quote: |-
-      There were few reports of issues with voting during the 2022 midterm and this is reflected in the results of our survey. Overall, only 1.1% of survey respondents reported they encountered an issue while casting their ballot.
-
-      ... In 2020 state-level voter confidence for Republicans craters at only 26%, but rebounds to 70% in 2022. In contrast, Democratic voters’ confidence shows relatively little movement and is extremely high (94% in 2020 and 85% in 2022)
-
-      ... As expected, there are also some notable partisan differences relating to opinions on SB 202. Among Republicans, 59.1% indicated that SB 202 had increased (greatly or somewhat) their confidence in Georgia elections, as compared to 36.6% of Independents and a much lower 29.1% of Democrats holding this view. Conversely, a 46.8% plurality of Democrats expressed a decrease (greatly or somewhat) in confidence in Georgia elections because of SB 202
-
-      ... However, we cannot make any definitive statements from a causal standpoint as we are unable to completely rule out competing explanations. For example, it is possible that Republican confidence rebounded in 2022 because of the noted winner’s effect (the fact that the Georgia GOP won all statewide offices with the exception of a U.S. Senate seat).
-    title: 'Gauging the Effects of SB 202 on Voting in Georgia'
-    url: https://electionlab.mit.edu/sites/default/files/2024-05/5_sb202-MEDSLReport.pdf
-    publisher: MIT Election Data and Science Lab (M.V. Hood III and Seth C. McKee)
-    date: '2024-05'
+  - mit-election-there-were-few-reports
 comparison:
   title: "Georgia: SB 202's effect on confidence"
   subtitle: "2021 mail-ballot ID law; voters' view by party after the 2022 midterm"

@@ -1,11 +1,5 @@
 ---
-sources:
-  - stance: complicates
-    quote: Beta depends on how you count.
-    title: A note on beta
-    url: https://example.org/beta
-    publisher: Example Institute
-    date: 2024-05
+sources: [beta-note]
 comparison:
   title: Beta by definition
   description: Beta on two definitions, 2024.

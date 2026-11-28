@@ -15,11 +15,11 @@ cards:
       title: State rules on who may vote by mail
     citations:
       - phrase: By 2026, seven more states are expected to let every voter vote by mail than in 2016
-        href: "#chart-state-rules-on-who-may-vote-by-mail/no-excuse-states-grew"
+        href: "#quote-national-conference-table-absentee-mail-voting-2"
       - phrase: six of the nine mostly-mail states began it statewide in 2019 or later
-        href: "#chart-adoption/recent-adoptions"
+        href: "#quote-national-conference-eight-states-washington-d"
       - phrase: mail voting is still above its level before the pandemic
-        href: "#chart-how-voters-say-they-voted/mail-above-pre-pandemic"
+        href: "#quote-u-s-majority-voters-general-election,u-s-table-method-voting-selected-4"
     verification:
       status: verified
       textHash: c9d5c8af752c
@@ -27,9 +27,9 @@ cards:
   - heading: The secret ballot protects voters from being watched
     citations:
       - phrase: a vote buyer could hand a bribed voter a ballot and watch him cast it
-        href: "#chart-secret-ballot/secret-ballot-against-watching"
+        href: "#quote-supreme-court-opportunities-viva-voce-system"
       - phrase: In Chile, landlords lost their sway over how local people voted once ballots became secret
-        href: "#chart-secret-ballot/chile-secret-ballot-effect"
+        href: "#quote-american-economic-we-examine-effects-introduction"
     verification:
       status: verified
       textHash: 836f6b57bcb6
@@ -37,17 +37,17 @@ cards:
   - heading: A ballot filled in at home is not secret, and that changes how people vote
     citations:
       - phrase: In the best national survey, nearly a quarter of mail voters had someone else in the room
-        href: "#chart-privacy-surveys/mail-voters-often-not-alone"
+        href: "#quote-plos-one-investigate-these-questions-we"
       - phrase: mail voters were likelier to say their choices were not kept secret
-        href: "#chart-privacy-surveys/mail-voters-doubt-secrecy"
+        href: "#quote-plos-one-investigate-these-questions-we"
       - phrase: people who doubt their vote is secret are more swayed by others in how they vote
-        href: "#chart-privacy-surveys/secrecy-doubts-matter"
+        href: "#quote-national-bureau-particular-experiment-shows-providing,british-journal-novel-items-added-nationally"
       - phrase: in Oregon surveys 1% or fewer felt pressured
-        href: "#chart-privacy-surveys/pressure-rarely-reported"
+        href: "#quote-conversation-susan-there-not-lot-research,conversation-priscilla-some-concerned-system-provides"
       - phrase: in one Oregon pilot about 5% said others had marked their ballots
-        href: "#chart-privacy-surveys/pressure-may-be-underreported"
+        href: "#quote-uk-government-some-considered-postal-voting,los-angeles-pilot-study-rose-gathered"
       - phrase: some British postal voters said another adult insisted on helping them choose
-        href: "#chart-uk-2024/uk-postal-help-insisted"
+        href: "#quote-electoral-commission-data-provided-returning-officers"
     verification:
       status: verified
       textHash: 702af29a49bf
@@ -59,15 +59,15 @@ cards:
       title: Voided elections, by what was found
     citations:
       - phrase: most elections thrown out for fraud involved absentee ballots
-        href: "#chart-voided-elections/most-voidings-absentee"
+        href: "#quote-heritage-foundation-special-pennsylvania-state-senate,heritage-foundation-election-fraud-map-displays"
       - phrase: a bipartisan commission called absentee ballots "the largest source of potential voter fraud"
-        href: "#chart-carter-baker/carter-baker-largest-source"
+        href: "#quote-commission-federal-there-no-evidence-extensive"
       - phrase: Paterson's 2020 council election, held entirely by mail, was voided
-        href: "#chart-absentee-cases/paterson-was-all-mail"
+        href: "#quote-ballotpedia-news-conducted-election-entirely-mail,new-jersey-superior-court-judge-sohail"
       - phrase: the known cases are few against tens of millions of mail ballots
-        href: "#chart-cases-against-ballots/few-cases-against-ballots-cast"
+        href: "#quote-u-s-mail-ballots-were-returned"
       - phrase: in Cobb County, Georgia, an envelope signed by the voter's spouse passed the check
-        href: "#chart-cobb-audit/cobb-spouse-signature-passed"
+        href: "#quote-georgia-secretary-signature-match-audit-cobb"
     verification:
       status: verified
       textHash: 9c85b941a300
@@ -79,13 +79,13 @@ cards:
       title: Who can vote by post
     citations:
       - phrase: Only 11 countries let every voter vote by post from home
-        href: "#chart-idea-postal-voting/universal-postal-voting-is-rare"
+        href: "#quote-international-idea-countries-allow-country-postal,international-idea-international-ideas-comparative-sva"
       - phrase: After Britain let anyone vote by post, a court found thousands of postal votes falsified
-        href: "#chart-uk-election-courts/uk-fraud-under-on-demand"
+        href: "#quote-high-court-21st-century-however-combination,high-court-judgment-i-set-out"
       - phrase: France banned postal voting in 1975 because of serious fraud
-        href: "#chart-france-postal-voting/france-abolished-over-fraud"
+        href: "#quote-assemblee-nationale-lors-des-debats-qui,international-idea-france-introduced-personal-voting"
       - phrase: Britain kept postal voting for all, adding identity checks and banning campaigners from handling postal votes
-        href: "#chart-uk-election-courts/uk-kept-on-demand-added-checks"
+        href: "#quote-legislation-gov-paragraph-schedule-representation-people,legislation-gov-person-who-political-campaigner,legislation-gov-1a-any-grant-application,electoral-commission-data-provided-returning-officers"
     verification:
       status: verified
       textHash: 6c75cde2583a
@@ -97,11 +97,11 @@ cards:
       title: Effects of mail-voting rules
     citations:
       - phrase: Sending every voter a ballot raised turnout only about two points
-        href: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
+        href: "#quote-proceedings-national-looking-across-columns-we"
       - phrase: in every Pew poll since 2020, fewer voters trusted the mail count than the in-person count
-        href: "#chart-pew-count-by-mode/mail-below-in-person"
+        href: "#quote-pew-research-widespread-confidence-person-ballots"
       - phrase: no study tests whether limiting mail voting would raise losers' confidence
-        href: "#chart-rule-changes/would-restriction-raise-confidence"
+        href: "#quote-joshua-clinton-voters-less-likely-express,m-v-possible-republican-confidence-rebounded"
     verification:
       status: verified
       textHash: 0dda16c3abfb
@@ -113,7 +113,7 @@ cards:
       title: Mail voting and disability
     citations:
       - phrase: Voters with disabilities rely on mail ballots more than other voters
-        href: "#chart-mail-use-by-disability/disabled-voters-use-mail-more"
+        href: "#quote-u-s-more-than-people-disabilities"
     verification:
       status: verified
       textHash: 2a4fca3c0b14

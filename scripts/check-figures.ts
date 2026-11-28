@@ -48,7 +48,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
-import { citedFactIds } from '../lib/content/markdown';
+import { citedFactIds, citedQuotes } from '../lib/content/markdown';
 import { chartAsFact, loadTopic } from '../lib/content/load';
 import { factSchema } from '../lib/content/schema';
 import { chartProse, figureProse } from '../lib/content/figure-text';
@@ -114,12 +114,18 @@ function ownQuotes(data: Record<string, unknown>): string[] {
   return [...collectQuotes(data), ...verifiedDerivedFigures(data)];
 }
 
-/** Every chart an item leans on: inline `#chart-…` links, plus the legacy `citesFacts` list. */
+/**
+ * Every corpus an item leans on: the quotes it cites (`quote:<id>`, inline
+ * `#quote-…` links), the charts its cards show (`visuals`), and any chart it
+ * links (`#chart-…`, plus the legacy `citesFacts` list).
+ */
 function citedFacts(item: AuditItem): string[] {
   const legacy = Array.isArray(item.data.citesFacts)
     ? item.data.citesFacts.filter((id): id is string => typeof id === 'string')
     : [];
-  return [...new Set([...citedFactIds(item.body), ...legacy])];
+  const quotes = citedQuotes(item.body).flatMap(({ ids }) => ids.map(id => `quote:${id}`));
+  const visuals = item.data.visuals instanceof Map ? [...item.data.visuals.values()].flatMap((v: { cite: string }) => v.cite.match(/^#chart-([a-z0-9-]+)\//)?.[1] ?? []) : [];
+  return [...new Set([...quotes, ...visuals, ...citedFactIds(item.body), ...legacy])];
 }
 
 /** The corpus an item's figures are matched against, and the words a report line uses to name it. */
@@ -288,12 +294,16 @@ async function readTopic(slug: string): Promise<AuditItem[]> {
   const topicFile = matter(await readFile(path.join(dir, 'topic.md'), 'utf8'));
 
   const items: AuditItem[] = [{ kind: 'topic', id: slug, data: topicFile.data, body: topicFile.content }];
+  const topic = await loadTopic(slug);
+  const quotes = new Map([...(topic.quotes ?? []), ...(topic.extraQuotes ?? [])].map(quote => [quote.id, quote]));
   // A chart held in reserve is audited as one in use, so it is ready to use.
   for (const folder of ['charts', 'extra-charts']) {
-    for (const item of await readMarkdown(path.join(dir, folder))) items.push({ kind: 'fact', ...item, data: chartAsFact(item.data, item.id, path.join(dir, folder, `${item.id}.md`)) });
+    for (const item of await readMarkdown(path.join(dir, folder))) items.push({ kind: 'fact', ...item, data: chartAsFact(item.data, item.id, path.join(dir, folder, `${item.id}.md`), quotes) });
   }
+  // Each quote is a corpus a viewpoint citing it may lean on; it has no prose of its own.
+  for (const quote of quotes.values()) items.push({ kind: 'fact', id: `quote:${quote.id}`, data: { sources: [quote] }, body: '' });
   // A viewpoint's citations are in its links file; the loader joins them into its body.
-  for (const { id, body, ...data } of (await loadTopic(slug)).viewpoints) items.push({ kind: 'viewpoint', id, data, body });
+  for (const { id, body, ...data } of topic.viewpoints) items.push({ kind: 'viewpoint', id, data, body });
 
   return items;
 }

@@ -1,66 +1,14 @@
 ---
 formerly: removals-and-what-stops-them/fno-appeals-dataset
 sources:
-  - stance: supports
-    quote: >-
-      Home Office management information shows that, from April 2008 to June 2021, 21,521 appeals against deportation were lodged by FNOs, ranging from around 1,300 to 2,220 per year, with a reduction towards the end of the period linked to impact of the Covid-19 pandemic. Of the appeals that have been determined, 6,042 FNOs had their deportation appeal allowed at the First Tier Tribunal, with around 40% (2,392) of them doing so on Human Rights grounds.
-    title: 'Statistical note: FNO appeals lodged and allowed on human rights grounds, 2008 to 2021'
-    url: https://www.gov.uk/government/publications/foreign-national-offenders-appeals-on-human-rights-grounds-2008-to-2021/statistical-note-fno-appeals-lodged-and-allowed-on-human-rights-grounds-2008-to-2021
-    publisher: Home Office
-    date: '2022-02-24'
-  - stance: supports
-    quote: >-
-      During this roughly five year period, 922 foreign national offenders successfully challenged their deportation on human rights grounds in the First-tier Tribunal. During the same period, 26,091 foreign national offenders were deported. In other words, the number of human rights-based appeals allowed was 3.5% of the number of deportations. Again, this figure may be an overestimate since some of these First-tier Tribunal appeals might have been later overturned by the Upper Tribunal.
-    title: 'The European Convention on Human Rights and Immigration Control in the UK: Informing the Public Debate (Bonavero Report 3/2025)'
-    url: https://www.law.ox.ac.uk/sites/default/files/2025-09/European%20Convention%20on%20Human%20Rights%20and%20Immigration%20Control%20in%20the%20UK_4%20Sept%202025.pdf
-    publisher: 'Bonavero Institute of Human Rights, University of Oxford'
-    date: '2025-09-04'
-  - stance: complicates
-    quote: >-
-      From 2015/16 to 2020/21, the Home Office win rate in all First-tier Tribunal appeals against criminal deportation was 70% (5,900 out of 8,400). Of the appeals won by the person contesting deportation, around 1,000 were successful on ECHR grounds only, although some of the other 1,500 appeals won by migrants may have been a mix of ECHR and non-ECHR reasons.
-    title: Immigration and the ECHR (CBP-10376)
-    url: https://researchbriefings.files.parliament.uk/documents/CBP-10376/CBP-10376.pdf
-    publisher: House of Commons Library
-    date: '2025-10-27'
-  - stance: complicates
-    quote: >-
-      From 2015/16 to 2024/25, immigration judges granted 61,000 out of the 115,000 human rights appeals brought against the Home Office (53%).
-    title: Immigration and the ECHR (CBP-10376)
-    url: https://researchbriefings.files.parliament.uk/documents/CBP-10376/CBP-10376.pdf
-    publisher: House of Commons Library
-    date: '2025-10-27'
-  - stance: supports
-    quote: >-
-      In cases where the person has committed a criminal offence, legislation passed in 2014 has raised the bar for an appeal to succeed, although British judges still retain some discretion to block deportation in compelling cases.
-    title: Immigration and the ECHR (CBP-10376)
-    url: https://researchbriefings.files.parliament.uk/documents/CBP-10376/CBP-10376.pdf
-    publisher: House of Commons Library
-    date: '2025-10-27'
-  - stance: complicates
-    quote: >-
-      In 2017, the Supreme Court held that this obstructed appellants’ ability to effectively prepare and present their appeal. It highlighted the practical difficulties, at that time, of giving evidence from abroad by video link. Certifying cases when the resulting appeal would not be fair and effective would be unlawful. As a result of the judgment, the Home Office paused the ‘deport first, appeal later’ policy. Six years later, in June 2023, Home Secretary Suella Braverman restarted it for people being deported to countries where appropriate video link facilities are available.
-    title: Deportation of foreign national offenders (CBP-8062)
-    url: https://researchbriefings.files.parliament.uk/documents/CBP-8062/CBP-8062.pdf
-    publisher: House of Commons Library
-    date: '2024-08-02'
-  - stance: complicates
-    quote: >-
-      As a consequence, we see examples of foreign national offenders who are being allowed to stay in the UK on the basis of an Article 3 protection claim, despite committing serious criminal offences in the UK. Others have blocked a deportation because their healthcare needs, including mental healthcare, cannot be fully met in their country of origin.
-    title: 'Restoring Order and Control: A statement on the government’s asylum and returns policy (CP 1418)'
-    url: https://assets.publishing.service.gov.uk/media/691ae05b493305b49ce6e845/Restoring_Order_and_Control_-_A_statement_on_the_Government_s_asylum_and_returns_policy_final.pdf
-    publisher: Home Office
-    date: '2025-11-17'
-  - stance: supports
-    quote: |-
-      At the same time there has been a decrease in the proportion of detentions during which the person:
-      - applied on human rights or other right-based grounds (from 10% to 5%)
-      - lodged an appeal (from 6% to 3%)
-      - lodged a judicial review (from 20% to 9%)
-      - caused a return attempt to fail due to physical disruption (from 13% to 5%).
-    title: Issues raised by people facing return in immigration detention
-    url: https://www.gov.uk/government/publications/issues-raised-by-people-facing-return-in-immigration-detention/issues-raised-by-people-facing-return-in-immigration-detention
-    publisher: Home Office
-    date: 2021-07-19
+  - home-office-home-office-management-information
+  - bonavero-institute-during-roughly-five-year
+  - house-commons-home-office-win-rate
+  - house-commons-immigration-judges-granted-out
+  - house-commons-cases-where-person-has
+  - house-commons-supreme-court-held-obstructed
+  - home-office-consequence-we-see-examples
+  - home-office-same-time-there-has
 series:
   title: 'Foreign offenders’ deportation appeals'
   subtitle: 'Lodged and allowed, UK, financial years 2008/09 to 2020/21'
@@ -80,29 +28,7 @@ series:
       label: Supreme Court judgment pauses "deport first, appeal later"
       source: 6
   breaks: []
-  source:
-    stance: supports
-    quote: |-
-      Appeal Lodged Financial Year | Number of Appeals Lodged | of which Number of Appeals Allowed | of which Number of Appeals Allowed, Human Rights grounds only
-      2008/09 | 1,820 | 271 | 35
-      2009/10 | 1,744 | 389 | 186
-      2010/11 | 1,724 | 522 | 249
-      2011/12 | 1,613 | 549 | 323
-      2012/13 | 2,192 | 716 | 337
-      2013/14 | 2,210 | 622 | 150
-      2014/15 | 1,720 | 448 | 98
-      2015/16 | 1,280 | 368 | 92
-      2016/17 | 1,356 | 442 | 168
-      2017/18 | 2,051 | 616 | 285
-      2018/19 | 1,836 | 570 | 237
-      2019/20 | 1,326 | 399 | 187
-      2020/21 | 568 | 126 | 44
-      April to June 2021 | 81 | 4 | 1
-      Grand Total | 21,521 | 6,042 | 2,392
-    title: 'Statistical note: FNO appeals lodged and allowed on human rights grounds, 2008 to 2021'
-    url: https://www.gov.uk/government/publications/foreign-national-offenders-appeals-on-human-rights-grounds-2008-to-2021/statistical-note-fno-appeals-lodged-and-allowed-on-human-rights-grounds-2008-to-2021
-    publisher: Home Office
-    date: '2022-02-24'
+  source: home-office-appeal-lodged-financial-year
   readings:
     - id: fno-appeals
       label: Appeals against deportation

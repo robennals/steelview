@@ -1,47 +1,9 @@
 ---
 formerly: human-and-financial-costs-of-the-war/iranian-deaths-by-counter
 sources:
-  - stance: supports
-    quote: |-
-      Aggregated data since the beginning of the conflict on February 28, 2026, based on incidents recorded in the incident tab and using minimum values for figures marked "more than":
-      - Civilian fatalities: 1,701 people (including at least 254 children)
-      - Military fatalities: 1,221 people
-      - Unclassified fatalities (civilian/military): 714 people …
-
-      Delays in medical reporting, difficulties in confirming identities, and restricted access to certain provinces may result in temporary undercounting. …
-
-      they have not been included in the event-based calculations
-    title: 'Day 39 of U.S. and Israeli Attacks on Iran: Extensive Damage to the Rail Network and Roads'
-    url: https://www.en-hrana.org/day-39-of-u-s-and-israeli-attacks-on-iran-extensive-damage-to-the-rail-network-and-roads/
-    publisher: HRANA (Human Rights Activists News Agency)
-    date: '2026-04-07'
-  # 2
-  - stance: complicates
-    quote: |-
-      According to data collected by Hengaw, at least 7,650 people were killed during the recent war, of whom 1,030 (equivalent to 13.5%) were civilians. …
-
-      At least 6,620 military personnel were killed, the majority of whom were members of the Islamic Revolutionary Guard Corps (IRGC) and the army. …
-
-      Hengaw has repeatedly emphasized during the conflict that Iranian military forces abandoned official bases and were stationed in civilian locations, including schools, student dormitories, and mosques within residential areas. …
-
-      To date, no comprehensive official report on military casualties has been issued by state authorities.
-    title: 'At least 7,650 killed in 40 days of war, including 1,030 civilians — Hengaw’s tenth report'
-    url: https://hengaw.org/en/content/article-40331
-    publisher: Hengaw Organization for Human Rights
-    date: '2026-04-08'
-  # 3
-  - stance: supports
-    quote: |-
-      KEY AFFECTED COUNTRIES | Displaced | Injured | Deaths
-      Iran | 3 200 000 | 33 806 | 3 375
-
-      All numbers are estimates and may differ from other sources due to data cutoff times. Estimates may be revised upward or downward over time. …
-
-      Since the beginning of the hostilities on 28 February, national authorities reported 3375 deaths and 33 806 injuries in the Islamic Republic of Iran, including 15 injuries following strikes on 7 June. An additional 50 deaths and more than 517 injuries have been reported as occurring between 27 June – 19 July, with fatalities including five women and two children, while 35 women and 19 children have been reported injured. Cumulative figures since 28 February have yet to be reported.
-    title: 'Middle East escalation of conflict — Global external situation report #10 (data as of 21 July)'
-    url: https://cdn.who.int/media/docs/default-source/middle-east-situation-report/middle-east-conflict-global-situation-report-22-july-2026.pdf
-    publisher: World Health Organization
-    date: '2026-07-22'
+  - hrana-human-aggregated-data-since-beginning
+  - hengaw-organization-according-data-collected-hengaw
+  - world-health-key-affected-countries-displaced
 figure:
   kind: compositionBar
   title: Deaths in Iran from the war, by counter

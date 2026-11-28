@@ -1,64 +1,13 @@
 ---
 formerly: settlement-and-migrant-status/windrush-compensation
 sources:
-  - stance: supports
-    quote: "In line with the UK’s obligations under the Withdrawal Agreement, settled status under the EU Settlement Scheme (EUSS) is out of scope for both this consultation and the planned reforms. Grants of settlement related to the Windrush Scheme are also out of scope for both this consultation and the planned reforms. There will be no changes implemented for either scheme in relation to the settlement reforms."
-    title: "A Fairer Pathway to Settlement: a statement and accompanying consultation on earned settlement (CP 1448)"
-    url: "https://assets.publishing.service.gov.uk/media/691edda450b16caf978153d8/Command_Paper_final_-_reviewed7.pdf"
-    publisher: "Home Office"
-    date: '2025-11-20'
-  - stance: supports
-    quote: "It identified 164 people in the country before 1973 who’d either been detained or removed – or both – since 2002"
-    title: "Windrush Lessons Learned Review (HC 93)"
-    url: "https://assets.publishing.service.gov.uk/media/5e74984fd3bf7f4684279faa/6.5577_HO_Windrush_Lessons_Learned_Review_WEB_v2.pdf"
-    publisher: "Home Office (independent review by Wendy Williams)"
-    date: '2020-03-19'
-  - stance: supports
-    quote: |-
-      WCS_01: Windrush Overview
-
-      Quarter/Month | Total intake | Total WIP | Total Final Decisions* | Of which | Value offers | No. of zero entitlement claims | Eligibility refused / withdrawn | Suspended | Total Cases Fully Closed** | Of which | Value offers (includes zero entitlement claims that have had a payment on review) | No. of zero entitlement claims | Eligibility refused / withdrawn
-      Total | 12,414 | 591 | 11,690 |  | 4,009 | 6,741 | 940 | 133 | 10,068 |  | 3,438 | 5,690 | 940
-    title: "Windrush Compensation Scheme data: August 2026 (data tables)"
-    url: https://www.gov.uk/government/statistics/windrush-compensation-scheme-data-august-2026
-    fileUrl: https://assets.publishing.service.gov.uk/media/6ae1e5317fe45a08a4036e7b/windrush-compensation-scheme-data-tables-aug-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/windrush-compensation-scheme-data-tables-aug-2026.ods
-    publisher: "Home Office"
-    date: '2026-10-29'
-  - stance: supports
-    quote: |-
-      WCS_03: Value of Windrush Compensation Scheme payments made
-
-      Quarter/Month | Cumulative amount paid | Cumulative Number of Preliminary claims paid | Cumulative number of claims receiving payment* | Cumulative Number of Primary claims receiving payment | Cumulative Number of Estate claims receiving payment | Cumulative Number of Close Family claims receiving payment | Cumulative amount Offered | Cumulative Number of Preliminary offers made | Cumulative number claims receiving value offer | Cumulative No. of Primary claims receiving value offer | Cumulative No. of Estate claims receiving value offer | Cumulative No. of Close Family claims receiving value offer | Cumulative number claims receiving value offer or a zero entitlement | Cumulative No. of Primary claims receiving value offer or a zero entitlement | Cumulative No. of Estate claims receiving value offer or a zero entitlement | Cumulative No. of Close Family claims receiving value offer or a zero entitlement
-      Aug-2026 | £133,475,539.07 | 2,048 | 4,221 | 2,289 | 238 | 1,694 | £138,849,799.48 | 1,947 | 4,294 | 2,316 | 246 | 1,732 | 10,756 | 6,044 | 1,145 | 3,567
-    title: "Windrush Compensation Scheme data: August 2026 (data tables)"
-    url: https://www.gov.uk/government/statistics/windrush-compensation-scheme-data-august-2026
-    fileUrl: https://assets.publishing.service.gov.uk/media/6ae1e5317fe45a08a4036e7b/windrush-compensation-scheme-data-tables-aug-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/windrush-compensation-scheme-data-tables-aug-2026.ods
-    publisher: "Home Office"
-    date: '2026-10-29'
-  - stance: supports
-    quote: "the context of black people’s experience in the UK since the HMT Windrush brought the first post-war migrants from the Caribbean in 1948"
-    title: "Windrush Lessons Learned Review (HC 93)"
-    url: "https://assets.publishing.service.gov.uk/media/5e74984fd3bf7f4684279faa/6.5577_HO_Windrush_Lessons_Learned_Review_WEB_v2.pdf"
-    publisher: "Home Office (independent review by Wendy Williams)"
-    date: '2020-03-19'
-  - stance: supports
-    quote: "The 1971 Immigration Act entitled people who had arrived from Commonwealth countries before January 1973 to the “right of abode” or “deemed leave” to remain in the UK. But the government gave them no documents to demonstrate this status."
-    title: "Windrush Lessons Learned Review (HC 93)"
-    url: "https://assets.publishing.service.gov.uk/media/5e74984fd3bf7f4684279faa/6.5577_HO_Windrush_Lessons_Learned_Review_WEB_v2.pdf"
-    publisher: "Home Office (independent review by Wendy Williams)"
-    date: '2020-03-19'
-  - stance: supports
-    quote: |-
-      You can apply if:
-      - you came to the UK from a Commonwealth country before 1973;
-      - your parents or grandparents came to the UK from a Commonwealth country before 1973;
-      - you came to the UK from any country before 31 December 1988 and are now settled here
-    title: "Apply to the Windrush Compensation Scheme"
-    url: "https://www.gov.uk/guidance/windrush-compensation-scheme"
-    publisher: "GOV.UK"
-    date: '2026'
+  - home-office-line-uks-obligations-under
+  - home-office-identified-people-country-before
+  - home-office-wcs-windrush-overview-quarter
+  - home-office-wcs-value-windrush-compensation
+  - home-office-context-black-peoples-experience
+  - home-office-immigration-act-entitled-people
+  - gov-uk-you-can-apply-if
 series:
   title: 'Windrush compensation paid'
   subtitle: 'Cumulative total since the scheme opened, 2019–2026'
@@ -70,15 +19,7 @@ series:
     to: '2026-08'
     note: >-
       The table reports quarters from Q2 2019 to Q2 2020 and months from July 2020 to August 2026; each quarter is plotted at its last month. The data come from a live operational system, and earlier months are revised between releases.
-  source:
-    stance: supports
-    quote: "WCS_03: Value of Windrush Compensation Scheme payments made7-11"
-    title: "Windrush Compensation Scheme data: August 2026 (data tables)"
-    url: https://www.gov.uk/government/statistics/windrush-compensation-scheme-data-august-2026
-    fileUrl: https://assets.publishing.service.gov.uk/media/6ae1e5317fe45a08a4036e7b/windrush-compensation-scheme-data-tables-aug-2026.ods
-    localFile: datasets/assets.publishing.service.gov.uk/windrush-compensation-scheme-data-tables-aug-2026.ods
-    publisher: Home Office
-    date: '2026-10-29'
+  source: home-office-wcs-value-windrush-compensation-2
   readings:
     - id: windrush-paid
       label: Cumulative compensation paid

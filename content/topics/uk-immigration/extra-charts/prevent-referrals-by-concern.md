@@ -1,49 +1,9 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/prevent-referrals-by-concern
 sources:
-  - stance: supports
-    quote: >-
-      ‘Extreme Right-Wing’ concerns accounted for 21% (1,798) of referrals, higher than those related to ‘Islamist Extremism’ (10%; 870) … the majority of referrals that went on to be adopted as a Channel case were for ‘Extreme Right-Wing concerns’ (612 out of 1464 (total specified); 42%); while 226 (15%) were for concerns related to ‘Islamist Extremism’
-    title: >-
-      Individuals referred to and supported through the Prevent Programme, April 2024 to March 2025
-    url: >-
-      https://www.gov.uk/government/statistics/individuals-referred-to-prevent-to-march-2025/individuals-referred-to-and-supported-through-the-prevent-programme-april-2024-to-march-2025
-    publisher: Home Office
-    date: '2025-11-06'
-  - stance: complicates
-    quote: >-
-      In the year ending 31 March 2025, of the 8,769 referrals to Prevent where the type of concern is specified, 56% (4,917) were for individuals with no identified ideology … The new type of concern categories do not exactly match onto previous years’ categories, therefore, there is a break in the time series and trends by type of concern should be interpreted carefully.
-    title: >-
-      Individuals referred to and supported through the Prevent Programme, April 2024 to March 2025
-    url: >-
-      https://www.gov.uk/government/statistics/individuals-referred-to-prevent-to-march-2025/individuals-referred-to-and-supported-through-the-prevent-programme-april-2024-to-march-2025
-    publisher: Home Office
-    date: '2025-11-06'
-  - stance: supports
-    quote: |-
-      Table 6: Type of Concern of those referred, discussed at a Channel panel and adopted as a Channel case, 2024/25
-
-      Year | Stage of Prevent Programme[Note 1, 2] | Type of Concern[Note 4, 5] | Q1 | Q2 | Q3 | Q4 | Total
-      2024/25 | Prevent Referrals | *Total | 1,809 | 1,749 | 1,933 | 3,287 | 8,778
-      2024/25 | Prevent Referrals | Extreme Right Wing | 352 | 395 | 402 | 649 | 1,798
-      2024/25 | Prevent Referrals | Islamist Extremism | 219 | 195 | 213 | 243 | 870
-      2024/25 | Prevent Referrals | Left Wing Extremism | 9 | 4 | 1 | 7 | 21
-      2024/25 | Prevent Referrals | Anarchist Extremism | 2 | 2 | 3 | 6 | 13
-      2024/25 | Prevent Referrals | Northern Ireland Related – Dissident Republican Extremism | 6 | 5 | 2 | 3 | 16
-      2024/25 | Prevent Referrals | InCel | 19 | 12 | 10 | 25 | 66
-      2024/25 | Prevent Referrals | Fascination with extreme violence or mass casualty attacks (where no other ideology) | 43 | 65 | 82 | 279 | 469
-      2024/25 | Prevent Referrals | Multiple ideologies (with no dominant ideology) | 186 | 54 | 80 | 104 | 424
-      2024/25 | Prevent Referrals | No ideology – other susceptibility to radicalisation identified | 409 | 358 | 426 | 715 | 1,908
-      2024/25 | Prevent Referrals | No ideology identified | 530 | 623 | 671 | 1,185 | 3,009
-      2024/25 | Prevent Referrals | Other | 34 | 35 | 41 | 65 | 175
-      2024/25 | Prevent Referrals | Unspecified | 0 | 1 | 2 | 6 | 9
-    title: >-
-      Individuals referred to and supported through the Prevent Programme, April 2024 to March 2025: data tables
-    url: https://www.gov.uk/government/statistics/individuals-referred-to-prevent-to-march-2025
-    fileUrl: https://assets.publishing.service.gov.uk/media/6903b863e2ebc0fb39a52048/individuals-referred-to-and-supported-through-the-prevent-programme-apr2024-mar2025-data-tables.ods
-    localFile: datasets/assets.publishing.service.gov.uk/individuals-referred-to-and-supported-through-the-prevent-programme-apr2024-mar2025-data-tables.ods
-    publisher: Home Office
-    date: '2025-11-06'
+  - home-office-extreme-right-wing-concerns
+  - home-office-year-ending-march-referrals
+  - home-office-table-type-concern-those
 comparison:
   title: 'Prevent referrals by type of concern'
   subtitle: 'England and Wales, year to March 2025'

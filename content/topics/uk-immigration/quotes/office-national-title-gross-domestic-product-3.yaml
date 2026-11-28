@@ -1,0 +1,18 @@
+quote: |-
+  Title | Gross Domestic Product: chained volume measures: Seasonally adjusted £m
+  PreUnit | £
+  Unit | m
+  2019 | 2673465
+  2020 | 2404838
+  2021 | 2610286
+  2022 | 2744708
+  2023 | 2752164
+  2024 | 2780853
+  2025 | 2817414
+stance: supports
+title: "Gross Domestic Product: chained volume measures: Seasonally adjusted £m, series ABMI, dataset PN2 (rows 2019–2025)"
+url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/pn2
+fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2
+localFile: datasets/ons.gov.uk/timeseries-abmi-pn2.csv
+publisher: Office for National Statistics
+date: 2026-08-13

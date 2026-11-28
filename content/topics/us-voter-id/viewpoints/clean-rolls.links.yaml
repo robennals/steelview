@@ -15,11 +15,11 @@ cards:
       title: Registrations that shouldn't be on the rolls
     citations:
       - phrase: A national estimate, from data to March 2011, found about one record in eight wrong or out of date
-        href: "#chart-pew-2011-baseline/pew-only-direct-measure"
+        href: "#quote-pew-center-research-commissioned-pew-center,supreme-court-held-process-ohio-uses-2,electronic-registration-which-states-members-eric"
       - phrase: removing someone for a move can take through two federal general elections
-        href: "#chart-nvra-rules/removal-waits-two-elections"
+        href: "#quote-u-s-because-registration-removal-can"
       - phrase: Chicago's 1982 fraud cast ballots in the names of people who had died or moved
-        href: "#chart-cases/stale-rolls-enabled-fraud"
+        href: "#quote-us-court-october-appellant-other-election,us-court-including-defendant-cusack-falsely,us-court-ballots-cast-precinct-were,us-court-dead-awaken-just-time"
     verification:
       status: verified
       textHash: c2a46b8a4a7a
@@ -31,7 +31,7 @@ cards:
       title: Twenty fraud cases by method
     citations:
       - phrase: In 14 of 20 recorded cases, a polling-place ID check would not have reached the fraud
-        href: "#chart-case-methods/id-would-not-reach"
+        href: "#quote-washington-post-requirements-show-id-polls"
     verification:
       status: verified
       textHash: 3435d2a1402a
@@ -39,13 +39,13 @@ cards:
   - heading: Non-citizens show up in government records, not at the polls
     citations:
       - phrase: Reviews that give a cause trace non-citizens on the lists to clerks' errors, wrong licence records and confusion about the rules
-        href: "#chart-how-they-got-on/how-noncitizens-reach-rolls"
+        href: "#quote-texas-tribune-my-staff-has-informed,npr-via-tally-potential-noncitizens-about,votebeat-secretary-states-office-issued,north-carolina-even-assuming-all-ineligible,united-states-these-figures-amount-total,associated-press-georgias-top-elections-official"
       - phrase: transportation records and sworn jury excusals
-        href: "#chart-how-they-got-on/checks-rest-on-records"
+        href: "#quote-texas-secretary-after-running-entire-texas-2,associated-press-review-iowas-voter-rolls,associated-press-georgias-top-elections-official,north-carolina-even-assuming-all-ineligible"
       - phrase: The government says the federal SAVE database has now checked more than 65 million voters in 26 states
-        href: "#chart-live-measures/save-whole-rolls"
+        href: "#quote-opb-npr-his-appeal-sauer-wrote,opb-npr-then-dhs-overhauled-save"
       - phrase: Georgia held back applicants it could not verify
-        href: "#chart-how-they-got-on/georgia-2022-held-at-registration"
+        href: "#quote-georgia-secretary-review-found-people-who,npr-via-more-than-million-voters"
     verification:
       status: verified
       textHash: 2dd723b6147c
@@ -53,15 +53,15 @@ cards:
   - heading: Matching must be careful, because it also flags eligible voters
     citations:
       - phrase: Matching programs from Florida in 2000 to Alabama in 2024 and Texas in 2025–26 have flagged eligible voters
-        href: "#chart-bulk-errors/bulk-matching-errs"
+        href: "#quote-brennan-center-investigation-new-york-state,brennan-center-crosscheck-compares-voter-registration,campaign-legal-critically-while-applicants-failed"
       - phrase: Eleven voters flagged in Travis County, Texas, had already given the state licence agency proof of citizenship
-        href: "#chart-how-they-got-on/state-records-would-have-cleared"
+        href: "#quote-votebeat-texas-officials-have-now,texas-tribune-my-staff-has-informed"
       - phrase: Challengers say the government has not released an error rate for SAVE
-        href: "#chart-live-measures/save-database-revived"
+        href: "#quote-opb-npr-then-dhs-overhauled-save,opb-npr-siding-trump-administration-courts,opb-npr-his-appeal-sauer-wrote"
       - phrase: In 2024, the biggest reason for removal was an unanswered notice and two missed federal elections
-        href: "#chart-removal-reasons/nonresponse-largest"
+        href: "#quote-u-s-over-million-voters-were,u-s-between-close-registration-general-2,u-s-between-close-registration-general,u-s-page-death-other-percentages"
       - phrase: In Ohio, more of those who replied said they had not moved than said they had
-        href: "#chart-ohio-2012-notices/ohio-notice-replies"
+        href: "#quote-supreme-court-record-shows-ohio-identified,supreme-court-held-process-ohio-uses-2,supreme-court-amici-point-investigation-revealed"
     verification:
       status: verified
       textHash: bcdf1cd153c5
@@ -73,9 +73,9 @@ cards:
       title: Out-of-date records flagged by ERIC
     citations:
       - phrase: By October 2023, nine Republican-led states had left it
-        href: "#chart-eric-reports/eric-departures"
+        href: "#quote-npr-nine-states-all-republican,wikipedia-effective-june-iowa-ended,electronic-registration-which-states-members-eric"
       - phrase: ERIC's leads on voters who moved peaked at about 3.5 million in 2021, and have been about 0.7 million a year or fewer since 2024
-        href: "#chart-eric-reports/eric-reports-fell"
+        href: "#quote-electronic-registration-cross-state-movers-report"
     verification:
       status: verified
       textHash: 7e03e7e9b62f
@@ -83,9 +83,9 @@ cards:
   - heading: So states should clean their lists early, carefully, and together
     citations:
       - phrase: Federal law bars them in the 90 days before a federal election
-        href: "#chart-nvra-rules/ninety-day-limit"
+        href: "#quote-cornell-legal-conduct-general-program-makes"
       - phrase: courts have stopped late ones
-        href: "#chart-bulk-errors/nvra-90-day-rule"
+        href: "#quote-u-s-because-we-conclude-floridas,denver-gazette-allen-blew-deadline-when,cornell-legal-conduct-general-program-makes"
     verification:
       status: verified
       textHash: d0077bc4af53

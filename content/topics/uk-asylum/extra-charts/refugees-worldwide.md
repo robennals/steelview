@@ -1,0 +1,38 @@
+---
+formerly: safe-and-legal-routes/refugees-worldwide
+sources:
+  - united-nations-who-refugees-where-they
+figure:
+  kind: dataTable
+  title: Where refugees live, worldwide
+  subtitle: End of 2025, as the UN refugee agency reports
+  description: Where the world's refugees live, as the UN High Commissioner for Refugees summed it up in June 2026.
+  caption: One row per finding
+  sources:
+    - 1
+  columns:
+    - key: what
+      label: Finding
+      rowHeader: true
+    - key: says
+      label: What the source says
+      sortable: false
+  rows:
+    - what: In countries neighbouring their own
+      says:
+        value: Nearly two-thirds
+        sources:
+          - 1
+    - what: In the least developed countries
+      says:
+        value: More than a quarter
+        sources:
+          - 1
+observationMarks:
+  most-refugees-live-next-door: {"rows": ["In countries neighbouring their own"]}
+---
+## Observations {#refugees-worldwide--observations-refugees-worldwide}
+
+### Nearly two-thirds of the world's refugees live in countries next to their own {#refugees-worldwide--most-refugees-live-next-door}
+
+More than a quarter live in the least developed countries, the UN High Commissioner for Refugees said in June 2026. [1](#source-refugees-worldwide-1)

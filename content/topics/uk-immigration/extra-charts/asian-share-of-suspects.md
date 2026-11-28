@@ -1,132 +1,16 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/asian-share-of-suspects
 sources:
-  - stance: supports
-    quote: >-
-      We found that the ethnicity of perpetrators is shied away from and is still not recorded for two-thirds of perpetrators, so we are unable to provide any accurate assessment from the nationally collected data.
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: supports
-    quote: >-
-      Despite the lack of a full picture in the national data sets, there is enough evidence available in local police data in three police force areas which we examined which show disproportionate numbers of men from Asian ethnic backgrounds amongst suspects for group-based child sexual exploitation, as well as in the significant number of perpetrators of Asian ethnicity identified in local reviews and high-profile child sexual exploitation prosecutions across the country, to at least warrant further examination.
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: supports
-    quote: |-
-      These data show that child sexual exploitation suspects in Greater Manchester are more than twice as likely to be of Asian ethnicity compared to the proportion of the Asian population in the area (52% to 54% in GMP suspect data compared to 20.9% in Census 2021 data for Greater Manchester).
-
-      Child sexual exploitation suspects in Greater Manchester are also over seven times more likely to be of Asian ethnicity compared to all suspects of Asian ethnicity for group-based CSAE in COCAD data across England and Wales for whom ethnicity is recorded (52% to 54% compared to 7%), although the very low recording of ethnicity in the COCAD data is likely to have an impact on that comparison.
-
-      Notably, in relation to comparison with the COCAD data, the Greater Manchester data has recorded ethnicity for all suspects, compared with 34% for COCAD 2023 data.
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: complicates
-    quote: |-
-      This suggests that, in Greater Manchester at least, there is an over-representation of suspects of Asian ethnicity in cases of group-based child sexual exploitation, whereas when you look more broadly across all child sex abuse offences, the ethnicity profile is much closer to that of the local population.
-
-      Suspect Ethnicity | Total | % of Ethnicity
-      White - British, Irish, Gypsy or Irish Traveller, Roma, Other | 396 | 44%
-      Unknown ethnicity | 298 | 32%
-      Asian - British, Pakistani, Bangladeshi, Chinese, Other | 143 | 16%
-      Black - British, Caribbean, African, Other | 40 | 7%
-      Mixed/Multiple | 17 | 2%
-      Other - Any Other Ethnic Group | 14 | 2%
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: supports
-    quote: |-
-      This data reflects operational decision making. Self-defined ethnicity was recorded for a total of 1,173 suspects (just over three-quarters) identified over the period, of whom 1,061 were male and 106 female.
-
-      The high-level ethnicity groupings can be summarised as:
-
-      Suspect Ethnicity | Total | % of Ethnicity
-      Asian | 429 | 35%
-      White | 413 | 34%
-      Blank entry/ not stated | 281 | 24%
-      Black | 46 | 4%
-      Mixed | 33 | 3%
-      Arab and Other | 19 | 1%
-      Gypsy or Irish Traveller | 1 | 0%
-      Total [footnote 140] | 1222 | 100%
-
-      The percentage of suspects of Asian ethnicity (35%) and White ethnicity (34%) compares with an ethnicity profile for West Yorkshire … of 16% Asian and 77% White, suggesting a disproportionate over-representation of people of Asian ethnic background (roughly double) and disproportionately under-representation of people of White ethnicity (roughly half) amongst child sexual exploitation suspects in West Yorkshire over the period examined.
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: supports
-    quote: |-
-      The first pie chart below shows the ethnic breakdown for a total of 323 designated CSAE suspects in Operation Stovewood, with nearly two-thirds recorded as coming from a Pakistani ethnic background, significantly higher than the proportion of South Yorkshire’s or Rotherham’s Pakistani ethnic population (2.4% … and 4% … respectively):
-
-      323 Designated CSAE Suspects in Operation Stovewood: Ethnicity description
-
-      The second pie chart, below, shows the ethnic breakdown for a total of 42 individuals convicted for CSAE offences under Operation Stovewood, again with nearly two- thirds recorded as coming from a Pakistani ethnic background
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: supports
-    quote: |-
-      This audit took the same published data set and reconfigured it. If perpetrators for whom ethnicity was not known or declared are included in the data and percentage breakdowns, the figures look very different, with 28% of perpetrators identifying as White:
-
-      Ethnicity | Number | Percentage
-      White | 1,884 | 28%
-      Asian | 165 | 2%
-      Black | 110 | 2%
-      Mixed | 60 | <1%
-      Other | 47 | <1%
-      Not declared | 4,404 | 66%
-      Totals | 6,670 | 100%
-
-      … Presenting the data without the ‘unknowns’ where the identification of ethnicity is at such a low level is misleading.
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: complicates
-    quote: |-
-      The VKPP Report for 2023 … notes that ethnicity was recorded for only 31% of perpetrators, but goes on to record the ethnicity breakdown (88% ‘White’, 5% as ‘Asian’, 3% as ‘Black’, 2% as ‘Mixed’ and 1% as ‘Chinese or other’) and compare it with Census ethnic distribution in the general population.
-
-      In the November 2024 CSE Taskforce COCAD report, self-defined ethnicity data was published for all ‘contact’ group-based child sexual exploitation and abuse crimes in 2023 where two or more suspects had been identified (including offending in family, institutional and other settings). It also outlined an ethnicity profile for suspects that aligns fairly closely with 2021 Census data for the general population in England and Wales … (88% White, 7% Asian, 5% Black, 3% Mixed and 2% Other), with a caveat noted in the report that self-defined ethnicity was only recorded for 34% of suspects.
-    title: National Audit on Group-based Child Sexual Exploitation and Abuse
-    url: >-
-      https://www.gov.uk/government/publications/national-audit-on-group-based-child-sexual-exploitation-and-abuse/national-audit-on-group-based-child-sexual-exploitation-and-abuse-accessible
-    publisher: Home Office (Baroness Louise Casey)
-    date: '2025-06-16'
-  - stance: supports
-    quote: |-
-      GEOGRAPHY_NAME | C2021_ETH_20_NAME | MEASURES_NAME | OBS_VALUE
-      England and Wales | Asian, Asian British or Asian Welsh | Percent | 9.3
-      England and Wales | Asian, Asian British or Asian Welsh: Pakistani | Percent | 2.7
-    title: 'Census 2021, TS021 Ethnic group (England and Wales), via Nomis'
-    url: https://www.nomisweb.co.uk/datasets/c2021ts021
-    fileUrl: https://www.nomisweb.co.uk/api/v01/dataset/NM_2041_1.data.csv?date=latest&geography=E06000020,E08000005,E08000004,E08000018,K04000001&measures=20100,20301&select=geography_name,c2021_eth_20_name,measures_name,obs_value
-    localFile: datasets/nomisweb.co.uk/census-2021-ts021-selected-areas.csv
-    publisher: Office for National Statistics
-    date: '2022-11'
-  - stance: supports
-    quote: >-
-      5.5 million people (9.3%) were from Asian ethnic groups – 1.9 million of those identified with the Indian ethnic group (3.1%), and 1.6 million with the Pakistani ethnic group (2.7%)
-    title: Population of England and Wales
-    url: >-
-      https://www.ethnicity-facts-figures.service.gov.uk/uk-population-by-ethnicity/national-and-regional-populations/population-of-england-and-wales/latest/
-    publisher: Cabinet Office, Ethnicity facts and figures
-    date: '2022-12-22'
+  - home-office-we-found-ethnicity-perpetrators
+  - home-office-despite-lack-full-picture
+  - home-office-these-data-show-child
+  - home-office-suggests-greater-manchester-least
+  - home-office-data-reflects-operational-decision
+  - home-office-first-pie-chart-below
+  - home-office-audit-took-same-published
+  - home-office-vkpp-report-notes-ethnicity
+  - office-national-geography-name-c2021-eth-4
+  - cabinet-office-million-people-were-asian
 figure:
   kind: barChart
   title: 'Asian share of abuse suspects'

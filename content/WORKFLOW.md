@@ -12,7 +12,7 @@ charts, one file each; the two write the viewpoints together.
 | 2 | [Outline the viewpoints](#2-outline-the-viewpoints) | Agent drafts, human critiques | `outline.md` (viewpoints) | **Human signs off the viewpoint set** |
 | 3 | [Find candidate data](#3-find-candidate-data) | Agent | `content/drafts/<slug>/candidate-data.md` | — |
 | 4 | [Revise the outline and plan the charts](#4-revise-the-outline-and-plan-the-charts) | Agent | `outline.md` (revised), `candidate-data.md` (chart plan) | **Human reviews the revised outline, candidates and chart plan** |
-| 5 | [Build the charts](#5-build-the-charts) | Agent | `content/topics/<slug>/charts/*.md`, `extra-charts/*.md` | Figure checks pass; human skims the charts |
+| 5 | [Build the charts and quotes](#5-build-the-charts-and-quotes) | Agent | `content/topics/<slug>/charts/*.md`, `quotes/*.yaml` and their `extra-` folders | Figure checks pass; human skims the charts |
 | 6 | [Write the viewpoints](#6-write-the-viewpoints) | Both | `viewpoints/`, `cruxes/` | Human is happy with every viewpoint |
 | 7 | [Publish](#7-publish) | Agent, human approves | PR | Checklist and checks pass |
 
@@ -258,16 +258,16 @@ Each chart in the plan:
 
 - has a neutral title that says what it covers and where
   ([Charts](AUTHORING.md#charts));
-- says the direction it slices the data, and lists its observations and
-  **which viewpoint points at which observation**;
+- says the direction it slices the data, lists its observations, and says
+  **which viewpoint's card would show it and which claims its quotes back**;
 - belongs to a set **broad enough to hold the slices that best justify every
   viewpoint** that touches its area. If two viewpoints want different cuts of
   the same data, both cuts get built; a set built around one side's preferred
   conclusion is a sign of a missing slice
   ([The Charts Must Answer All Viewpoints’ Questions](AUTHORING.md#the-charts-must-answer-all-viewpoints-questions)).
 
-A chart no viewpoint is expected to cite may still be worth building, as
-context for the area; it goes in `extra-charts/` until one does.
+A chart no card is expected to show may still be worth building, as context
+for the area; it goes in `extra-charts/` until one does.
 
 **Gate: the human reviews the revised outline and `candidate-data.md`
 together.** They mark candidates to keep or drop, approve or regroup the
@@ -279,15 +279,24 @@ to be two — the outline is split first, each viewpoint keeps its id, and
 `candidate-data.md` is divided by tagging each candidate with the topic or
 topics it serves before the chart plans are redone.
 
-## 5. Build the charts
+## 5. Build the charts and quotes
 
 **The agent turns each approved chart into a chart file**,
 `content/topics/<slug>/charts/<id>.md`, following `AUTHORING.md` exactly:
-verbatim quoted sources, full-range series, the source's comparator set,
-observations beneath the chart, method changes. A file holds one chart and
-only the sources it and its observations cite. **A chart no viewpoint ends up
-citing moves to `extra-charts/`**, not the bin: it stays valid and checked,
-and is the first place to look when a viewpoint later needs evidence.
+full-range series, the source's comparator set, observations beneath the
+chart, method changes. A file holds one chart and names the quotes it and its
+observations cite, by id.
+
+**Every passage of a source is a quote file**, `quotes/<id>.yaml`, copied
+verbatim ([Sourcing](AUTHORING.md#sourcing)): the passages the charts draw on,
+and those a viewpoint's claims will cite. Before adding one, look for it in
+`quotes/` and `extra-quotes/`: a passage several charts or claims rest on is
+one file, named by every one of them, never a copy.
+
+**What no card shows or no claim cites moves to the extra folders**, not the
+bin: a chart to `extra-charts/`, a quote to `extra-quotes/`. They stay valid
+and checked, and are the first place to look when a viewpoint later needs
+evidence.
 
 **Every chart value is audited against its source** before the gate.
 `pnpm check:figures` lists every `series` point and `comparisons` value
@@ -311,20 +320,21 @@ text is easy to miss in the markdown and obvious on the page.
 
 Areas are independent, so **one agent per area can build its charts in
 parallel** from a shared brief (see [Brief for a chart
-builder](#brief-for-a-chart-builder)). Each returns its observation ids
-grouped by the viewpoints they serve, what it dropped or could not verify,
+builder](#brief-for-a-chart-builder)). Each returns its chart ids and quote
+ids grouped by the viewpoints they serve, what it dropped or could not verify,
 blocked sources and any decisive gaps; collect those in
 `content/drafts/<slug>/stage5-results.md`, which stage 6 links from.
 Quotes come from the raw page (`curl`), never from a summarising fetch tool.
 
 Then the agent runs a **coverage check** and writes the result at the bottom
-of `candidate-data.md`: every question in the stage-3 index maps to a named
-observation (`chart-id/observation-id`), or to an entry in
+of `candidate-data.md`: every question in the stage-3 index maps to a quote or
+a chart observation (`chart-id/observation-id`) that answers it, or to an entry in
 `data-still-needed.yaml` saying what is missing. A question that maps to nothing is either answered or
 explicitly given up, with the human told which.
 
 Run `pnpm check:figures`. `pnpm check:integrity` cannot pass yet, because no
-viewpoint cites the charts in `charts/`; run it after stage 6.
+card shows the charts in `charts/` and no viewpoint cites the quotes in
+`quotes/`; run it after stage 6.
 
 **If building a chart changes what the evidence shows** — a figure is
 weaker once quoted, a slice cuts the other way — repeat 4a for the
@@ -332,7 +342,7 @@ viewpoints that relied on it before writing them.
 
 **Gate: the human skims the charts** — especially their titles and
 observations — before viewpoints are written on top of them. A wrong finding
-found now costs one file; found later it costs every viewpoint that cites it.
+found now costs one file; found later it costs every viewpoint that rests on it.
 
 **Known rendering limits** (until the shared components change):
 
@@ -391,9 +401,10 @@ found now costs one file; found later it costs every viewpoint that cites it.
 The text file is plain prose; the agent never puts links in it. The editor
 writes it from the outline, or the agent drafts it first, marked `draft: ai`,
 for the editor to rewrite. Either way the agent then writes the links file:
-a citation for each empirical assertion, except one the card's own visual
-shows ([Citations](AUTHORING.md#citations)),
-the visual each card is made with, and a verification of each passage, with
+a citation of the quotes that back each empirical assertion, except one the
+card's own visual shows ([Citations](AUTHORING.md#citations)),
+the visual each card is made with (a chart at the observations that show its
+point, or quotes), and a verification of each passage, with
 notes to the editor on anything its evidence does not support or a holder
 would argue better. A claim with no data behind it becomes a note or a
 request to stage 5, never a quietly softened sentence. Any agent edit to the
@@ -406,8 +417,8 @@ one `###` section per outline argument. Each section is a card:
 - **the heading**, the argument's point in one sentence;
 - **the line**, the section's first paragraph: one to three sentences, about 25
   to 55 words, that complete the step and cite the data it rests on;
-- **one visual**: the graph or collection of quotes behind the line's first
-  citation of one, so cite the observation that shows the point first;
+- **one visual**: a graph, named by the observation that shows the point, or
+  the quotes the point rests on;
 - **the evidence**, the rest of the section, which opens under "More": the
   further facts and any concession, rarely more than about 80 words.
 
@@ -417,7 +428,7 @@ rests on. Everything a viewpoint says must be true and backed by what it cites
 ([Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow)).
 Write in short, plain sentences a middle-school reader can follow. Pill text states the
 point the argument needs and leaves exact figures, dates and sources to the
-chart it opens. The
+quotes it opens. The
 human and agent then edit together, one viewpoint at a time, until the
 holder of that view would find it better argued than their own version
 ([The bar](AUTHORING.md#the-bar)).
@@ -434,29 +445,31 @@ holder of that view would find it better argued than their own version
   each section answers the question the last raised, opens with its point and
   answers its caveats; the text meets the other viewpoints' best points
   without naming them; and nothing follows the conclusion. Use the findings
-  the charts hold, and list for the editor any premise that has none.
+  the charts and quotes hold, and list for the editor any premise that has none.
 - **Review each card's visual.** Step through each viewpoint on the topic page.
-  A visual that does not show its card's point means reordering the citations
-  in the line, choosing another observation, or going back to stage 5 for the
-  graph it needs. No two cards show the same visual.
+  A visual that does not show its card's point means choosing another
+  observation or chart, or going back to stage 5 for the graph it needs. No two
+  cards show the same visual.
 - **Check every claim against its evidence**, headings and lines included:
-  each is sourced, shown by the card's visual, a value, or follows from what is
-  cited, and a chart's whole range supports what is said about it. A pill to
-  data the card already shows is clutter; take it out.
+  each cites quotes that say it, is shown by the card's visual, is a value, or
+  follows from what is cited, and a chart's whole range supports what is said
+  about it. Open each footnote: its quotes must say what the pill says. A pill
+  to data the card already shows is clutter; take it out.
 - **Leave definitions to the legend.** Where a step would define a term its
   chart draws, give the chart's line a `glossary` entry instead.
 - **The agent proposes; the human decides** on every change of argument.
   Pure wording fixes against the [prose style](AUTHORING.md#prose-style)
   rules the agent can just make.
-- **Look in `extra-charts/` first.** Before researching a premise afresh,
-  check the topic's extra charts and `data-still-needed.yaml`; a chart a
-  viewpoint starts citing moves from `extra-charts/` to `charts/`, and one
-  that loses its last citation moves back. The build fails on either left in
-  the wrong place.
+- **Look in the extra folders first.** Before researching a premise afresh,
+  check `extra-quotes/`, `extra-charts/` and `data-still-needed.yaml`. A quote
+  a viewpoint starts citing moves to `quotes/`, a chart a card starts showing
+  moves to `charts/`, and either moves back when nothing uses it. The build
+  fails on anything left in the wrong place.
 - **A new empirical claim goes back to stage 5.** If a viewpoint needs a
-  finding no chart has, build the slice in the area's set of charts, for every
-  viewpoint that touches the area, rather than a chart cut for that viewpoint
-  alone.
+  finding no quote states, add the source's passage as a quote; if a card needs
+  a graph no chart draws, build the slice in the area's set of charts, for
+  every viewpoint that touches the area, rather than a chart cut for that
+  viewpoint alone.
 - **Cruxes are drafted after the viewpoints settle**, because they depend on
   where the viewpoints actually ended up disagreeing. Each names a tension and
   stops, without arguing the evidence or resolving it
@@ -471,7 +484,8 @@ opening each card's chart in full to check it carries its own context
 ([A Card's Chart Carries Its Own Context](AUTHORING.md#a-cards-chart-carries-its-own-context)):
 no page shows the topic's other charts. Check readability as for charts: look at each viewpoint rendered, and read it
 aloud for sentences that need a second reading. And `pnpm check:integrity`
-passes, so every passage is cited and verified as it now reads.
+passes, so every passage is cited and verified as it now reads, and every
+chart and quote is in the folder its use calls for.
 
 ## 7. Publish
 
@@ -486,8 +500,8 @@ human approves and merges.
 
 A topic about a live event — a war, a pending law — goes stale fast. When the
 facts move, rerun stage 3 for the changed questions only, repeat 4a for the
-viewpoints they touch, update the affected charts, then reread every
-viewpoint that cites them. A viewpoint whose
+viewpoints they touch, update the affected charts and quotes, then reread
+every viewpoint that rests on them. A viewpoint whose
 argument the news has overtaken is rewritten, not patched.
 
 ---
@@ -500,11 +514,14 @@ What each stage-5 agent is told, beyond its area's entry in 3c:
   `lib/content/schema.ts`; a few existing chart files of different kinds as
   worked examples; the topic's outline and `candidate-data.md` (its review
   decisions, the area's 3c entry, the candidates it lists, and 3d); and the
-  topic's `extra-charts/`, which may already hold what the plan asks for.
-- **Write the area's chart files**, one per chart, in
-  `content/topics/<slug>/charts/` (or `extra-charts/` for one no viewpoint is
-  planned to cite), and touch nothing else: no other area's charts, outline,
-  viewpoint, shared code (including the glossary) or commit. Glossary terms wanted are listed
+  topic's `extra-charts/`, `quotes/` and `extra-quotes/`, which may already
+  hold what the plan asks for.
+- **Write the area's chart files and quote files**, one per chart in
+  `content/topics/<slug>/charts/` (or `extra-charts/` for one no card is
+  planned to show) and one per passage in `quotes/` (or `extra-quotes/`),
+  reusing an existing quote file rather than copying it, and touch nothing
+  else: no other area's charts, outline, viewpoint, shared code (including the
+  glossary) or commit. Glossary terms wanted are listed
   in the reply.
 - **Verbatim or not at all.** Fetch every quote with `curl`; extract PDFs to
   text; never take a figure from memory or from the candidate file. A figure
@@ -524,12 +541,11 @@ What each stage-5 agent is told, beyond its area's entry in 3c:
   was calculated. A level the source does not publish is not read off its
   chart image — but check the page's chart data tables (often in the page
   text below or beside the chart) before concluding it is unpublished.
-- **One quote, one page.** A chart's source quote comes from the page its
-  URL names. When a series joins two releases, quote one and name the other
+- **One quote, one page.** A quote comes from the page its URL names. When a series joins two releases, quote one and name the other
   in the chart note, with its own citation.
 - **Checks:** `heavy run -- pnpm check:figures` and `heavy run -- pnpm
   test:unit`, fixing only the agent's own files; other builders' files may be
   mid-edit.
-- **Reply:** files written; observation ids by viewpoint; dropped and
+- **Reply:** files written; chart, observation and quote ids by viewpoint; dropped and
   unverified items; blocked sources; decisive gaps; glossary terms; anything
   in this document or `AUTHORING.md` that got in the way.

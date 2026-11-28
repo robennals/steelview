@@ -1,82 +1,16 @@
 ---
 formerly: immigration-housing-and-public-services/pupil-numbers
 sources:
-  - stance: complicates
-    quote: >-
-      In education, migrant children and the children of migrants are a higher fraction of the school population than migrants are of the school workforce. However, we find no evidence that migration has reduced parental choice in schools or the educational attainment of UK-born children.
-    title: 'EEA migration in the UK: Final report'
-    url: >-
-      https://assets.publishing.service.gov.uk/media/5ba26c1de5274a54d5c39be2/Final_EEA_report.PDF
-    publisher: Migration Advisory Committee
-    date: '2018-09'
-  - stance: supports
-    quote: >-
-      There has been a decrease of 112,200 (1.2%) pupils across all school types from the previous year, with a total of over 8.9 million pupils. This includes all state-funded and independent schools.
-    title: 'Schools, pupils and their characteristics: academic year 2025/26'
-    url: >-
-      https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2025-26
-    publisher: Department for Education
-    date: '2026-06-04'
-  - stance: supports
-    quote: >-
-      There are fewer pupils in primary, secondary and independent schools this year compared to last year. This is primarily driven by demographic changes, following a peak of births in 2012, as children move through secondary school age and lower numbers of pupils are moving into primary school age. The primary and secondary populations are projected to continue decreasing to the end of the projection period in 2030 (see the department's pupil projections release).
-    title: 'Schools, pupils and their characteristics: academic year 2025/26'
-    url: >-
-      https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2025-26
-    publisher: Department for Education
-    date: '2026-06-04'
-  - stance: complicates
-    quote: >-
-      A pupil is recorded to have English as an additional language if they are exposed to a language at home that is known or believed to be other than English. This measure is not a measure of English language proficiency or a good proxy for recent immigration. 21.6% of pupils were recorded as having a first language known or believed to be other than English.
-    title: 'Schools, pupils and their characteristics: academic year 2025/26'
-    url: >-
-      https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2025-26
-    publisher: Department for Education
-    date: '2026-06-04'
-  - stance: supports
-    quote: >-
-      Despite remaining below previous targets, the number of GPs continues to steadily increase, with 1,381 further GPs joining the workforce in the year to June 2026. The number of GPs employed directly by PCNs is also increasing. As of June 2026, 1,175 were employed by PCNs, an increase of 121% compared to the previous year. This brought the total number of fully qualified GPs in England to 30,183.
-    title: 'NHS staffing tracker: General practice'
-    url: https://www.nuffieldtrust.org.uk/nhs-staffing-tracker/general-practice
-    publisher: Nuffield Trust
-    date: '2026-10-20'
-  - stance: supports
-    quote: >-
-      GPs themselves make up only a minority (around one in six) of the general practice workforce. The number of doctors training to become GPs (GP registrars) has increased by 3,309 compared to pre-pandemic levels, and the number of GPs have increased by 2,382 over the same period.
-    title: 'NHS staffing tracker: General practice'
-    url: https://www.nuffieldtrust.org.uk/nhs-staffing-tracker/general-practice
-    publisher: Nuffield Trust
-    date: '2026-10-20'
-  - stance: complicates
-    quote: >-
-      When taking account of the relative needs of a ICB’s patient population, the number of patients per one GP as of June 2026 varied from 2,566 patients in North East London ICB to 1,798 patients in Bristol, North Somerset and South Gloucestershire ICB.
-    title: 'NHS staffing tracker: General practice'
-    url: https://www.nuffieldtrust.org.uk/nhs-staffing-tracker/general-practice
-    publisher: Nuffield Trust
-    date: '2026-10-20'
-  - stance: complicates
-    quote: >-
-      The publication includes an Excel Bulletin file containing full-time equivalent (FTE) and headcount figures by gender and role, age band and work commitment at England-level, along with patient counts. ... As a result, the main time series in these statistics begins in September 2015 and the earlier figures that were calculated from the previous data source are not comparable although the publications are listed below for reference.
-    title: General Practice Workforce (series page)
-    url: >-
-      https://digital.nhs.uk/data-and-information/publications/statistical/general-and-personal-medical-services
-    publisher: NHS England Digital
-    date: '2026-10-22'
-  - stance: complicates
-    quote: >-
-      The steep rises in health spending described above mean the UK spent almost £3,500 per person (in 2015 real-terms prices) on health in 2022 – almost double real per-person spending at the turn of the century. Across the 19 advanced economies analysed in Chart 3.9, the UK still ranked below the average per-person total health spend of £3,880 in 2022 (the UK was fifth from bottom in 2000 and the same position in 2022), even after seeing one of the larger pandemic-related spikes.
-    title: Fiscal risks and sustainability – September 2024
-    url: https://obr.uk/frs/fiscal-risks-and-sustainability-september-2024/
-    publisher: Office for Budget Responsibility
-    date: '2024-09'
-  - stance: complicates
-    quote: >-
-      After adjusting for inflation, funding per pupil was broadly flat between 2010-11 and 2015-16 at around £7,700 in 2025-26 prices. It then fell by 3.6% over the period 2016-17 to 2018-19, but subsequently increased by 4.6% over the years 2019-20, 2020-21 and 2021-22. Since then, funding has increased by a further 7.1% (after adjusting for inflation), including small falls of 0.2% in 2022-23 and 0.1% in 2026-27, and stands at £8,390 in 2026-27 (in 2025-26 prices).
-    title: 'School funding statistics: financial year 2025-26'
-    url: >-
-      https://explore-education-statistics.service.gov.uk/find-statistics/school-funding-statistics/2025-26
-    publisher: Department for Education
-    date: '2026-01-29'
+  - migration-advisory-education-migrant-children-children
+  - department-education-there-has-been-decrease
+  - department-education-there-fewer-pupils-primary
+  - department-education-pupil-recorded-have-english
+  - nuffield-trust-despite-remaining-below-previous
+  - nuffield-trust-gps-themselves-make-up
+  - nuffield-trust-when-taking-account-relative
+  - nhs-england-publication-includes-excel-bulletin
+  - office-budget-steep-rises-health-spending
+  - department-education-after-adjusting-inflation-funding
 series:
   title: 'Pupils in state-funded schools'
   subtitle: 'England, January census, 2016 to 2026'
@@ -88,16 +22,7 @@ series:
     to: '2026'
     note: >-
       The data set published with the 2025/26 release covers 2015/16 to 2025/26 (census years 2016 to 2026). "Nursery, special and alternative provision" is the published state-funded total minus primary and secondary, and covers state-funded nursery, special and alternative provision schools and non-maintained special schools. The 112,200 fall quoted by DfE includes independent schools.
-  source:
-    stance: supports
-    quote: >-
-      Pupil characteristics - number of pupils by fsm eligibility ... Pupils in state-funded nursery, primary, secondary and special schools, non-maintained special schools, pupil referral units and independent schools.
-    title: 'Schools, pupils and their characteristics: academic year 2025/26 (data set)'
-    url: https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2025-26
-    fileUrl: https://api.education.gov.uk/statistics/v1/data-sets/019e7404-df19-71ce-90a8-f2e3db7dd7fa/csv
-    localFile: datasets/api.education.gov.uk/pupil-characteristics-fsm-eligibility.csv
-    publisher: Department for Education
-    date: '2026-06-04'
+  source: department-education-pupil-characteristics-number-pupils
   readings:
     - id: pupils
       label: Pupils by phase

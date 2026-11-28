@@ -2,36 +2,8 @@
 formerly: voter-id-rules-in-the-us-and-abroad/dpoc-status-2026
 sources:
   # 17
-  - stance: supports
-    quote: |-
-      States with Laws Requiring Documentary Proof of Citizenship to Register to Vote
-      - … Alabama … Enacted in 2011. Not currently in effect.
-      - … Arizona … Enacted in 2004.
-      - … Florida … Enacted 2026, effective Jan. 1, 2027
-      - … Georgia … Enacted in 2010.
-      - … Indiana … Enacted in 2024.
-      - … Kansas … Enacted in 2011. Not currently in effect due to court decision.
-      - … Louisiana … Enacted in 2024.
-      - … Mississippi … Enacted in 2026.
-      - … New Hampshire … Enacted in 2024. On May 28, 2026, a federal judge issued an injunction ruling that removal of the qualified voter affidavit is unconstitutional.
-      - … South Dakota … Enacted in 2026.
-      - … Tennessee … Enacted in 2011.
-      - … Utah … Enacted in 2026.
-      - … Wyoming … Enacted in 2025.
-    title: Requiring Documentary Proof of Citizenship
-    url: https://www.ncsl.org/elections-and-campaigns/requiring-documentary-proof-of-citizenship
-    publisher: National Conference of State Legislatures
-    date: '2026-09-01'
-  # 18
-  - stance: supports
-    quote: |-
-      This year, four states required documentary proof of citizenship, or DPOC, to register to vote, bringing the total number of states with such laws to 13 (though not all are in effect due to past court decisions). Laws in Utah and South Dakota establish bifurcated systems where eligible voters who have not provided documentary proof of citizenship at some point in the registration process are placed on a “federal only” list allowing them to cast ballots in federal but not state elections.
-
-      … Once the law is effective, Louisiana will become the 11th state to have what NCSL defines as a “strict” photo ID law.
-    title: Voter Citizenship Bills Top Lawmaker To-Do Lists in 2026
-    url: https://www.ncsl.org/resources/details/voter-citizenship-bills-top-lawmaker-to-do-lists-in-2026
-    publisher: National Conference of State Legislatures
-    date: '2026-07-24'
+  - national-conference-states-laws-requiring-documentary
+  - national-conference-year-four-states-required-2
 figure:
   kind: map
   title: 'Proof-of-citizenship laws by state'

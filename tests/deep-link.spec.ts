@@ -260,16 +260,20 @@ test('a malformed hash does not break the page', async ({ page }) => {
 });
 
 // A figure's controls are one line of dropdowns (control-bar.tsx), with a
-// search icon first and whatever does not fit in "More".
-// Its old address, in the report it was split out of, still opens it.
-const removals = 'removals-and-what-stops-them';
-const echr = 'said-about-the-echr';
-const echrQuotes = `/topics/uk-asylum/facts/${removals}#${removals}--chart-${echr}`;
+// search icon first and whatever does not fit in "More". The topic's one list
+// of quotes opens at its address over the topic page.
+const quotesId = 'quotes--chart-quotes';
+const asylumQuotes = `/topics/uk-asylum#${quotesId}`;
+const status = /^Showing (\d+) of (\d+) quotes$/;
+const shownOf = async (quotes: Locator) => {
+  const [, shown, total] = (await quotes.locator('.sv-control__status').innerText()).match(status)!;
+  return { shown: Number(shown), total: Number(total) };
+};
 
 test('on a phone, a quote list\'s filters are one line of dropdowns, and ticking one keeps every name in its list', async ({ page }) => {
   await page.setViewportSize({ width: 380, height: 800 });
-  await page.goto(echrQuotes);
-  const quotes = page.locator(`[id="${echr}--chart-${echr}"]`);
+  await page.goto(asylumQuotes);
+  const quotes = page.locator(`dialog.sv-modal [id="${quotesId}"]`);
   const row = quotes.locator('.sv-bar__row');
   const buttons = row.locator(':scope > .sv-bar__button');
   // Search, Speaker and Order, side by side: one row.
@@ -280,43 +284,54 @@ test('on a phone, a quote list\'s filters are one line of dropdowns, and ticking
 
   await quotes.getByRole('button', { name: 'Speaker: All' }).click();
   const speakers = quotes.locator('.sv-bar__pop:popover-open');
-  await speakers.getByRole('button', { name: /House of Commons Library/ }).click();
+  const nameButtons = speakers.getByRole('button').filter({ hasNotText: /^Show all$/ });
+  const names = await nameButtons.count();
+  const library = speakers.getByRole('button', { name: /^House of Commons Library/ });
+  await library.click();
   // Ticking a speaker ticks it; the list stays open with every name in it.
-  await expect(speakers.getByRole('button', { name: /House of Commons Library/ })).toHaveAttribute('aria-pressed', 'true');
-  await expect(speakers.getByRole('button')).toHaveText([/Home Office/, /House of Commons Library/, /Migration Observatory/, 'Show all']);
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 3 of 6 quotes');
+  await expect(library).toHaveAttribute('aria-pressed', 'true');
+  await expect(nameButtons).toHaveCount(names);
+  await expect(speakers.getByRole('button', { name: 'Show all' })).toBeVisible();
+  await expect(quotes.locator('.sv-control__status')).toHaveText(status);
+  const { shown, total } = await shownOf(quotes);
+  expect(shown).toBeGreaterThan(0);
+  expect(shown).toBeLessThan(total);
   // The button says what is set, cut short rather than pushing Order into "More".
   await expect(quotes.getByRole('button', { name: 'Speaker: House of Commons Library' })).toBeVisible();
   await expect(quotes.getByRole('button', { name: 'Order: Oldest first' })).toBeVisible();
 });
 
 test('a quote list\'s search opens as a row of its own, under filters that stay put', async ({ page }) => {
-  await page.goto(echrQuotes);
-  const quotes = page.locator(`[id="${echr}--chart-${echr}"]`);
+  await page.goto(asylumQuotes);
+  const quotes = page.locator(`dialog.sv-modal [id="${quotesId}"]`);
   await expect(quotes.getByRole('searchbox')).toHaveCount(0);
+  const before = await shownOf(quotes);
   await quotes.getByRole('button', { name: 'Search quotes and speakers' }).click();
   const search = quotes.getByRole('searchbox', { name: 'Search quotes and speakers' });
   await expect(search).toBeFocused();
   await search.fill('Article 3');
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 1 of 6 quotes');
+  await expect(quotes.locator('.sv-control__status')).not.toHaveText(`Showing ${before.total} of ${before.total} quotes`);
+  const found = await shownOf(quotes);
+  expect(found.shown).toBeGreaterThan(0);
+  expect(found.shown).toBeLessThan(found.total);
   const speaker = quotes.getByRole('button', { name: 'Speaker: All' });
   await expect(speaker).toBeVisible();
   expect((await search.boundingBox())!.y).toBeGreaterThan((await speaker.boundingBox())!.y);
   // Closing the search clears it, so no hidden search keeps filtering.
   await quotes.getByRole('button', { name: 'Close search' }).click();
   await expect(quotes.getByRole('searchbox')).toHaveCount(0);
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 6 of 6 quotes');
+  await expect(quotes.locator('.sv-control__status')).toHaveText(`Showing ${before.total} of ${before.total} quotes`);
 });
 
 test('dropdowns that do not fit move into "More"', async ({ page }) => {
   await page.setViewportSize({ width: 250, height: 800 });
-  await page.goto(echrQuotes);
-  const quotes = page.locator(`[id="${echr}--chart-${echr}"]`);
+  await page.goto(asylumQuotes);
+  const quotes = page.locator(`dialog.sv-modal [id="${quotesId}"]`);
   await expect(quotes.getByRole('button', { name: /^Speaker:/ })).toHaveCount(0);
   await quotes.getByRole('button', { name: 'More' }).click();
   const more = quotes.locator('.sv-bar__pop:popover-open');
   await expect(more.getByRole('heading')).toHaveText(['Speaker', 'Order']);
-  await more.getByRole('button', { name: /Home Office/ }).click();
+  await more.getByRole('button', { name: /^Home Office/ }).first().click();
   await expect(quotes.getByRole('button', { name: 'More: 1 set' })).toBeVisible();
 });
 

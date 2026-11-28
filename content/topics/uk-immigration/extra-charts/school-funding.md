@@ -1,14 +1,7 @@
 ---
 formerly: immigration-housing-and-public-services/school-funding
 sources:
-  - stance: complicates
-    quote: >-
-      After adjusting for inflation, funding per pupil was broadly flat between 2010-11 and 2015-16 at around £7,700 in 2025-26 prices. It then fell by 3.6% over the period 2016-17 to 2018-19, but subsequently increased by 4.6% over the years 2019-20, 2020-21 and 2021-22. Since then, funding has increased by a further 7.1% (after adjusting for inflation), including small falls of 0.2% in 2022-23 and 0.1% in 2026-27, and stands at £8,390 in 2026-27 (in 2025-26 prices).
-    title: 'School funding statistics: financial year 2025-26'
-    url: >-
-      https://explore-education-statistics.service.gov.uk/find-statistics/school-funding-statistics/2025-26
-    publisher: Department for Education
-    date: '2026-01-29'
+  - department-education-after-adjusting-inflation-funding
 series:
   title: 'School funding per pupil'
   subtitle: 'England, real-terms change since 2010-11, to 2026-27'
@@ -20,16 +13,7 @@ series:
     to: '2027'
     note: >-
       The whole DfE time series, which starts at 2010-11. 2026-27 is based on allocations and the 2025 Spending Review rather than outturn, and excludes SEND reform funding not yet announced. This is funding allocated, not money spent. 2010-11 is the base year, so its value is zero by definition.
-  source:
-    stance: supports
-    quote: >-
-      School revenue funding for 5-16 year olds for 2010-11 to 2026-27
-    title: 'School funding statistics: financial year 2025-26 (Tab1 data file)'
-    url: https://explore-education-statistics.service.gov.uk/find-statistics/school-funding-statistics/2025-26
-    fileUrl: https://content.explore-education-statistics.service.gov.uk/api/releases/411975aa-f198-46f7-a860-e9e896a4b710/files?fromPage=ReleaseDownloads
-    localFile: datasets/content.explore-education-statistics.service.gov.uk/school-funding-statistics-2025-26.zip
-    publisher: Department for Education
-    date: '2026-01-29'
+  source: department-education-school-revenue-funding-year
   readings:
     - id: school-funding-per-pupil
       label: Real funding per pupil, change since 2010-11

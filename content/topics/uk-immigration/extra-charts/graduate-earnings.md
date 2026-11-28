@@ -1,30 +1,9 @@
 ---
 formerly: work-and-study-routes/graduate-earnings
 sources:
-  - stance: supports
-    quote: >-
-      The median monthly income of the matched cohort who are in work is £1,750 (equivalent to £21,000 annually). The median monthly income, when looking at only the last 3 months of the first year on the Graduate route, is £2,020 (equivalent to £24,240 annually).
-    title: Rapid Review of the Graduate Route
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6745b2eecdd295aea88098b6/MAC+Rapid+Review+of+Graduate+Route+-+FINAL+Nov+24__1_.pdf
-    publisher: Migration Advisory Committee
-    date: '2024-05-14'
-  - stance: complicates
-    quote: >-
-      For domestic graduates it is estimated at £26,000 15 months after graduation, from the Graduate Outcomes Survey (UK domicile 1st degree in 2020/21). Despite a greater proportion of Graduate visa holders being postgraduates compared to domestic graduates, the difference between the 2 median income figures can be expected given that international students are likely to have less experience in the UK labour market.
-    title: Rapid Review of the Graduate Route
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6745b2eecdd295aea88098b6/MAC+Rapid+Review+of+Graduate+Route+-+FINAL+Nov+24__1_.pdf
-    publisher: Migration Advisory Committee
-    date: '2024-05-14'
-  - stance: supports
-    quote: >-
-      It is interesting to note, in this context, that 19% of Graduate visa holders earn at least £2,500 in their first full month after obtaining the visa. This increases to 38% by the 12th month.
-    title: Rapid Review of the Graduate Route
-    url: >-
-      https://assets.publishing.service.gov.uk/media/6745b2eecdd295aea88098b6/MAC+Rapid+Review+of+Graduate+Route+-+FINAL+Nov+24__1_.pdf
-    publisher: Migration Advisory Committee
-    date: '2024-05-14'
+  - migration-advisory-median-monthly-income-matched
+  - migration-advisory-domestic-graduates-estimated-months
+  - migration-advisory-interesting-note-context-graduate
 comparison:
   title: 'Graduate route earnings'
   subtitle: 'First year on the visa, against UK graduates'

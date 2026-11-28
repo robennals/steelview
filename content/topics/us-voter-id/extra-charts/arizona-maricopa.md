@@ -2,35 +2,8 @@
 formerly: burdens-of-id-and-citizenship-rules/arizona-maricopa
 sources:
   # 11
-  - stance: supports
-    quote: |-
-      New information obtained by Votebeat this week showed that the MVD has historically categorized anyone with a pre-1996 license as a U.S. citizen, even though the agency has not obtained their proof of citizenship, such as a birth certificate or passport.
-
-      … That’s not the case: All of the voters attested to their U.S. citizenship under penalty of perjury when they registered to vote, as required by federal law. Only two on the list have so far been identified as noncitizens.
-
-      How, and how many, voters were miscategorized
-
-      Overall, at least 696,713 residents in Arizona received their license prior to 1996 and have been categorized in state records as U.S. citizens, without providing proof of citizenship. At least 218,000 of them are voters, according to data provided by the Secretary of State’s Office.
-
-      … The problem has been occurring since 2004, when Arizona enacted a unique law requiring documented proof of citizenship to vote.
-
-      … Under the law, Arizona driver’s licenses issued after October 1996 count as proof of citizenship for someone registering to vote.
-    title: 'Arizona labeled longtime residents as citizens without proof for years, leading to voter roll errors'
-    url: https://votebeat.org/arizona/2024/10/03/citizenship-proof-error-federal-only-voter-registration-drivers-license-records
-    publisher: Votebeat
-    date: '2024-10-03'
-  # 12
-  - stance: complicates
-    quote: |-
-      The Maricopa County Recorder’s Office referred 207 people registered to vote who were suspected of not being U.S. citizens to the attorney’s office, according to Mitchell. Sixty of those had voted in at least one election. During their investigation, the attorney’s office found that eight of those 60 were not US citizens.
-
-      … All eight received their driver’s license before Oct. 1, 1996, when the MVD started requiring proof of citizenship for a driver’s license, according to Mitchell.
-
-      … More than 2.5 million people are registered to vote in Maricopa County.
-    title: Investigation into 200+ names finds 8 non-citizens voted in Maricopa County since 2012
-    url: https://www.azfamily.com/2026/09/28/8-noncitizens-voted-maricopa-county-due-systemic-flaw-official-says/
-    publisher: AZFamily (KTVK/KPHO)
-    date: '2026-09-28'
+  - votebeat-new-information-obtained-votebeat
+  - azfamily-ktvk-maricopa-county-recorders-office
 comparison:
   title: 'Maricopa County non-citizen referrals'
   subtitle: 'Arizona, registrants referred for investigation, 2026'

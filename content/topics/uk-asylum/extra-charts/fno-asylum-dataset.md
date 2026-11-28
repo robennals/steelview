@@ -1,34 +1,10 @@
 ---
 formerly: removals-and-what-stops-them/fno-asylum-dataset
 sources:
-  - stance: supports
-    quote: >-
-      Returns of FNOs averaged around 5,500 per year during the period from 2010 to 2019. FNO returns reached a peak in 2016 at 6,437, subsequently falling to below 3,000 per year in 2020 to 2021. Since then, returns of FNOs have been gradually increasing, although in the latest year were still 7% below the 2016 peak.
-    title: 'Immigration system statistics, year ending June 2026: How many people are returned from the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-returned-from-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: supports
-    quote: >-
-      In the YE June 2026, there were 12,568 asylum-related returns, 14% more than in YE June 2025. Nearly a third (31%) of total enforced and voluntary returns were asylum-related – a proportion that has risen steadily from 15% in 2021. Asylum-related returns in the YE June 2026 are the highest volume in this statistical series (starting YE December 2010).
-    title: 'Immigration system statistics, year ending June 2026: How many people are returned from the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-returned-from-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      A total of 9,694 people who arrived on a small boat between 2018 and the YE June 2026 have been returned from the UK. A vast majority of small boat arrivals claim asylum and there will be a period of time for their claim to be assessed, prior to it being known whether they will be subject to return.
-    title: 'Immigration system statistics, year ending June 2026: How many people are returned from the UK?'
-    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-are-returned-from-the-uk
-    publisher: Home Office
-    date: '2026-08-27'
-  - stance: complicates
-    quote: >-
-      The government does not publish data on either the proportion of FNOs removed or the status of those removed. However, available figures show that the number of FNO removals declined between 2017 and 2021. The Home Office has attributed this fall to several factors, including a 2017 Supreme Court judgement that prevented FNOs from being returned before appeals had been reviewed by the courts, a 2019 legal challenge that led to charter flights being suspended, and removal restrictions implemented during the pandemic.
-    title: Migrants and crime in the UK
-    url: https://migrationobservatory.ox.ac.uk/resources/briefings/migrants-and-crime-in-the-uk/
-    publisher: 'The Migration Observatory, University of Oxford'
-    date: '2026-08-18'
+  - home-office-returns-fnos-averaged-around
+  - home-office-ye-june-there-were-3
+  - home-office-total-people-who-arrived
+  - migration-observatory-government-does-not-publish
 series:
   title: 'Offender and asylum-related returns'
   subtitle: 'Foreign offenders and people who claimed asylum, UK, 2010–2025'
@@ -45,31 +21,13 @@ series:
       label: Asylum-related returns recorded differently from October 2020
       note: >-
         Home Office: "The way asylum-related returns are recorded has changed meaning data for asylum-related returns is not comparable before and after October 2020."
-  source:
-    stance: supports
-    quote: >-
-      Ret_02a: Returns of foreign national offenders from the UK, year ending December 2010 to year ending June 2026
-    title: 'Returns summary tables, year ending June 2026 (Ret_02a and Ret_05)'
-    url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-    fileUrl: https://assets.publishing.service.gov.uk/media/6a85c576b0504df9f2c89805/returns-summary-jun-2026-tables.ods
-    localFile: datasets/assets.publishing.service.gov.uk/returns-summary-jun-2026-tables.ods
-    publisher: Home Office
-    date: '2026-08-27'
+  source: home-office-ret-02a-returns-foreign
   readings:
     - id: fno-asylum
       label: Offender and asylum-related returns
       unit: count
       valueLabel: Returns recorded that year
-      source:
-        stance: supports
-        quote: >-
-          Ret_05: Returns from the UK, by type of return, and asylum and non-asylum, year ending December 2010 to year ending June 2026
-        title: 'Returns summary tables, year ending June 2026 (Ret_05)'
-        url: https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables
-        fileUrl: https://assets.publishing.service.gov.uk/media/6a85c576b0504df9f2c89805/returns-summary-jun-2026-tables.ods
-        localFile: datasets/assets.publishing.service.gov.uk/returns-summary-jun-2026-tables.ods
-        publisher: Home Office
-        date: '2026-08-27'
+      source: home-office-ret-returns-uk-type-2
       lines:
         - name: Foreign national offenders returned
           points:

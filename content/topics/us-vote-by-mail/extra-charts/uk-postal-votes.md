@@ -2,54 +2,10 @@
 formerly: secret-ballot-and-postal-voting-abroad/uk-postal-votes
 sources:
   # 9
-  - stance: supports
-    quote: |-
-      Anybody who has sat through the case I have just tried and listened to evidence of electoral fraud that would disgrace a banana republic would find this statement surprising. To assert that "The systems already in place to deal with the allegations of electoral fraud are clearly working" indicates a state not simply of complacency but of denial. …
-
-      All political parties welcomed and supported postal voting on demand. Until very recently, none has treated electoral fraud as representing a problem.
-    title: Election Petition Judgment, Bordesley Green and Aston Wards, Birmingham (Richard Mawrey QC), Afterword
-    url: https://web.archive.org/web/20160304132104/http://law.slough.info/law44/law44p072.php
-    publisher: Election Court (unofficial mirror, law.slough.info)
-    date: '2005-04-04'
-  # 10
-  - stance: supports
-    quote: |-
-      In that judgment I set out in detail the opportunities for fraud that had arisen from the introduction of postal voting on demand. I identified some fourteen different ways in which the system could be successfully defrauded: indeed, to illustrate the point, I set out in ‘Janet-and-John’ terms exactly how one could go about using false postal votes to secure election to a local authority (or to Parliament).
-
-      In that judgment I held that in the two wards concerned (and in all probability in a number of other Birmingham wards) the Labour party candidates and their associates had falsified literally thousands of votes to secure election to the City Council. In the two wards challenged it seemed likely that as many as half the votes cast for the winning candidates had been the product of fraud.
-
-      In the judgment (as Election Commissioners are required to do by the 1983 Act) I expressed the view that this was a disquieting state of affairs, by no means confined to Birmingham or confined to members of the particular ethnic minority involved (Muslim Asians). The problem was universal and had the potential to undermine the democratic process. …
-
-      In 2008 I heard the Slough Election Case. Again it is unnecessary to go into detail. Although many of the surviving thirteen types of fraud were around, the main fraud was a fifteenth, the use of false names on the electoral register for which I borrowed the Australian term ‘roll-stuffing’ (the ‘roll’ being, of course, the electoral register). In short, the successful candidate and his team had registered several hundred voters in the Central Ward who did not reside at the addresses stated and who, in many cases, were the figments of the candidate’s imagination.
-
-      As a result, the judgment found the candidate and his associates guilty of corrupt and illegal practices and ordered a new election to be held. …
-
-      His advisers had identified some 257 voters on the register who might be considered suspect and the Scrutiny was conducted on the basis of that list. As related above, the winnowing process of the Scrutiny produced a list of 22 suspect personal votes for Mr Bashir and 64 suspect postal votes. …
-
-      Consequently I declare the election of Mr Bashir as councillor for the Maybury and Sheerwater Ward of Woking to have been avoided by such corrupt or illegal practices pursuant to s.159(1) of the 1983 Act and also to have been avoided on the ground of general corruption pursuant to s.164(1)(a) of the 1983 Act.
-    title: Ali v Bashir [2013] EWHC 2572 (QB) (Woking)
-    url: https://caselaw.nationalarchives.gov.uk/ewhc/qb/2013/2572
-    publisher: High Court, Election Court (The National Archives, Find Case Law)
-    date: '2013-07-29'
-  # 11
-  - stance: supports
-    quote: |-
-      By the 21st century, however, a combination of the extremely lax rules relating to the registration of electors and the introduction of postal voting on demand made personation once again viable. The ease of postal vote fraud and the difficulty of policing it led to such a great upsurge in personation that, in the Birmingham Case, the number of false votes was virtually half of all votes recorded as having been cast for the winning candidates. …
-
-      Their effect is firstly that Mr Rahman’s election as Mayor on 22 May 2014 was void, that is to say, it is as if it had never taken place.
-    title: Erlam v Rahman [2015] EWHC 1215 (QB) (Tower Hamlets)
-    url: https://caselaw.nationalarchives.gov.uk/ewhc/qb/2015/1215
-    publisher: High Court, Election Court (The National Archives, Find Case Law)
-    date: '2015-04-23'
-  # 12
-  - stance: supports
-    quote: |-
-      (1) In paragraph 3 of Schedule 4 to the Representation of the People Act 2000 (c. 2) (application for absent vote for definite or indefinite period)—
-      - (a) in sub-paragraph (1)(b), after “application” insert “ contains the applicant's signature and date of birth and ”;
-    title: Electoral Administration Act 2006, section 14 (Absent voting personal identifiers)
-    url: https://www.legislation.gov.uk/ukpga/2006/22/section/14
-    publisher: legislation.gov.uk
-    date: '2006'
+  - election-court-anybody-who-has-sat
+  - high-court-judgment-i-set-out
+  - high-court-21st-century-however-combination
+  - legislation-gov-paragraph-schedule-representation-people
 series:
   title: 'United Kingdom: postal votes'
   subtitle: 'Share of valid votes, general elections, 1945–2019'
@@ -85,39 +41,7 @@ series:
     - period: '2015-04'
       label: Tower Hamlets mayoral election voided
       source: 3
-  source:
-    stance: supports
-    quote: |-
-      Since February 2001 it is possible to get a postal vote on demand; electors no longer have to state a reason for applying for an absent vote or to obtain attestation of illness (etc.) from a medical practitioner or employer. …
-
-      Table 4: Postal Ballot Papers in UK Elections, 1945-2019
-
-      | Number of postal ballot papers issued | Covering envelopes returned before close of poll | Postal votes included in count: Number | Postal votes included in count: % of all postal ballot papers issued | Postal votes as % of total valid votes
-      1945 | 1,219,519 | 1,032,688 | 1,018,329 | 83.5% | 3.9%
-      1950 | 507,717 | 478,038 | 466,347 | 91.9% | 1.6%
-      1951 | 831,877 | 756,967 | 742,574 | 89.3% | 2.5%
-      1955 | 595,000 | 526,904 | 515,593 | 86.7% | 1.9%
-      1959 | 692,827 | 612,231 | 598,559 | 86.4% | 2.1%
-      1964 | 818,901 | 723,927 | 707,636 | 86.4% | 2.5%
-      1966 | 617,481 | 528,006 | 513,041 | 83.1% | 1.8%
-      1970 | 731,249 | 639,674 | 625,355 | 85.5% | 2.2%
-      1974 Feb | 743,441 | 645,080 | 628,907 | 84.6% | 2.0%
-      1974 Oct | 1,075,131 | 875,324 | 850,105 | 79.1% | 2.8%
-      1979 | 847,335 | 714,892 | 691,969 | 81.7% | 2.2%
-      1983 | 757,604 | 643,634 | 623,554 | 82.3% | 2.0%
-      1987 | 947,948 | 818,349 | 793,062 | 83.7% | 2.4%
-      1992 | 835,074 | 714,895 | 692,139 | 82.9% | 2.0%
-      1997 | 937,205 | 764,366 | 738,614 | 78.8% | 2.3%
-      2001 | 1,758,055 | 1,402,073 | 1,402,073 | 79.8% | 5.0%
-      2005 | 5,362,501 | 4,110,039 | 3,963,792 | 73.9% | 12.7%
-      2010 | 6,996,006 | 5,818,853 | 5,596,865 | 80.0% | 18.8%
-      2015 | 7,592,735 | 6,516,228 | 6,302,073 | 83.0% | 20.5%
-      2017 | 8,412,060 | 7,155,315 | 6,986,581 | 83.1% | 21.7%
-      2019 | 8,034,718 | 6,866,494 | 6,717,670 | 83.6% | 21.0%
-    title: 'UK Election Statistics: 1918-2023, A Long Century of Elections (CBP-7529), Table 4'
-    url: https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf
-    publisher: House of Commons Library
-    date: '2023-08-09'
+  source: house-commons-since-february-possible-get
   readings:
     - id: uk-postal-share
       label: Postal votes as a share of valid votes

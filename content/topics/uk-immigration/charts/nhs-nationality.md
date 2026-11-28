@@ -1,20 +1,8 @@
 ---
 formerly: work-and-study-routes/nhs-nationality
 sources:
-  - stance: supports
-    quote: >-
-      Overall, 21.3% of staff report a nationality other than British. For doctors this figure is 36.3%, and for nurses it is 30.0%.
-    title: 'NHS staff from overseas: statistics'
-    url: https://commonslibrary.parliament.uk/research-briefings/cbp-7783/
-    publisher: House of Commons Library
-    date: 2025-11
-  - stance: supports
-    quote: >-
-      In the early 2010s there was a rise in the proportion of staff reporting EU nationality. After the EU referendum this increase stopped and the proportion has fallen slightly. In recent years there has been a sharp increase in the proportion of NHS staff reporting an Asian or African nationality.
-    title: 'NHS staff from overseas: statistics'
-    url: https://commonslibrary.parliament.uk/research-briefings/cbp-7783/
-    publisher: House of Commons Library
-    date: 2025-11
+  - house-commons-overall-staff-report-nationality
+  - house-commons-early-2010s-there-rise
 series:
   title: 'NHS staff without British nationality'
   subtitle: 'Share of staff with known nationality, England, 2010–2025'
@@ -27,14 +15,7 @@ series:
     note: >-
       The House of Commons Library tables give eight dates from September 2010 to June 2025, unevenly spaced; NHS Digital’s monthly series behind them could not be downloaded. Each value is 100 minus the Library’s "UK as % of known". Excludes GPs and social care. The share of staff with unknown nationality fell from about one in six in 2010 to about one in eighty in 2025, so early figures are less certain.
   breaks: []
-  source:
-    stance: supports
-    quote: >-
-      As of June 2025, 78.7% of NHS staff in England are British. 9.9% report an Asian nationality, 5.2% are EU nationals and 4.2% are African.
-    title: 'NHS staff from overseas: statistics'
-    url: https://commonslibrary.parliament.uk/research-briefings/cbp-7783/
-    publisher: House of Commons Library
-    date: 2025-11
+  source: house-commons-june-nhs-staff-england
   readings:
     - id: non-british-share
       label: Non-British share of staff

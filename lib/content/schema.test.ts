@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   factSchema,
+  quoteFileSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
   topicFrontmatterSchema,
@@ -514,4 +515,14 @@ test('an estimate chart on a log axis or switching groups checks its settings', 
   assert.match(messages({ switchGroups: true, estimates: [row('a', 2, 'A'), row('b', 3)] }).join(), /every estimate needs a `group`/);
   assert.match(messages({ switchGroups: true, defaultGroup: 'C', estimates: [row('a', 2, 'A'), row('b', 3, 'B')] }).join(), /not one of the estimates' groups/);
   assert.match(messages({ groupLabel: 'Compare', estimates: [row('a', 2, 'A'), row('b', 3, 'B')] }).join(), /needs `switchGroups`/);
+});
+
+test('a quote file gives a source\'s words and where they are from; a speaker is optional, and nothing else is accepted', () => {
+  const quote = { quote: 'Words.', stance: 'supports', title: 't', url: 'https://example.org/a', publisher: 'p', date: '2024' };
+  assert.equal(quoteFileSchema.safeParse(quote).success, true);
+  assert.equal(quoteFileSchema.safeParse({ ...quote, speaker: 'A minister', question: 'Is it so?', position: 'Government' }).success, true);
+  assert.equal(quoteFileSchema.safeParse({ ...quote, claim: 'c' }).success, false, 'strict');
+  assert.equal(quoteFileSchema.safeParse({ ...quote, id: 'a' }).success, false, 'its id is its file name');
+  assert.equal(quoteFileSchema.safeParse({ ...quote, url: 'https://example.org/data.xlsx' }).success, false, 'a page, not a data file');
+  assert.equal(quoteFileSchema.safeParse({ ...quote, quote: undefined }).success, false, 'the words are required');
 });

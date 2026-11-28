@@ -1,0 +1,11 @@
+quote: |-
+  freq,unit,citizen,sex,age,decision,geo\TIME_PERIOD | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025
+  A,PER,EXT_EU27_2020,T,TOTAL,POS,DK | 730 | 790 | 1345 | 1310 | 1695 | 2810 | 5480 | 9995 | 7125 | 2365 | 1315 | 1575 | 420 | 775 | 515 | 990 | 715 | 420
+  A,PER,EXT_EU27_2020,T,TOTAL,POS,EU27_2020 | : | : | : | : | 83165 | 99060 | 157265 | 293700 | 662955 | 428715 | 207495 | 206865 | 212840 | 202980 | 312055 | 358275 | 387610 | 325935
+  A,PER,EXT_EU27_2020,T,TOTAL,TOTAL,DK | 1240 | 1645 | 3280 | 3565 | 4680 | 6965 | 8055 | 12300 | 10410 | 6880 | 2625 | 3030 | 1185 | 1525 | 985 | 1570 | 1485 | 1170
+  A,PER,EXT_EU27_2020,T,TOTAL,TOTAL,EU27_2020 | : | : | : | : | 260310 | 291800 | 341035 | 558590 | 1075490 | 933295 | 556390 | 546440 | 528165 | 531315 | 639150 | 677625 | 753970 | 833380
+stance: complicates
+title: First instance decisions on applications by type of decision, citizenship, age and sex - annual aggregated data (migr_asydcfsta)
+url: https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfsta/default/table
+publisher: Eurostat
+date: 2026-10-28
