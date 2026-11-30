@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { citedFactIds, citedQuotes, neededClaims, renderMarkdown } from './markdown';
+import type { CitationTarget } from './markdown';
 
 // Citations render as links to the fact's page inside this topic, so every
 // call names the topic the body belongs to.
@@ -61,9 +62,9 @@ test('a #needed link renders as its plain text, with no link', async () => {
 
 test('a citation can take a footnote marker, once per finding in a paragraph, after its last citation', async () => {
   const keys = new Map<string, number>();
-  const citationMarker = (quotes: string[]) => {
-    if (quotes.includes('none')) return undefined;
-    const key = quotes.join(',');
+  const citationMarker = (target: CitationTarget) => {
+    if (!('quotes' in target) || target.quotes.includes('none')) return undefined;
+    const key = target.quotes.join(',');
     if (!keys.has(key)) keys.set(key, keys.size + 1);
     return { key, label: String(keys.get(key)) };
   };
@@ -72,10 +73,15 @@ test('a citation can take a footnote marker, once per finding in a paragraph, af
   assert.equal(html, `<p>One, two${marker('a', 1)} and three${marker('b,c', 2)}, but four.</p>\n<p>Again five${marker('a', 1)}.</p>`);
 });
 
-test('a marker is given the quotes a citation names and the words it links', async () => {
-  const seen: Array<[string[], string]> = [];
-  await renderMarkdown('Arrivals [rose *sharply*](#quote-home-office-arrivals,unhcr-arrivals).', SLUG, { citationMarker: (quotes, phrase) => { seen.push([quotes, phrase]); return undefined; } });
-  assert.deepEqual(seen, [[['home-office-arrivals', 'unhcr-arrivals'], 'rose sharply']]);
+test('a marker is given what a citation names — its quotes, or a chart\'s observation — and the words it links', async () => {
+  const seen: Array<[CitationTarget, string]> = [];
+  await renderMarkdown('Arrivals [rose *sharply*](#quote-home-office-arrivals,unhcr-arrivals), then [fell](#chart-arrivals/fall).', SLUG, { citationMarker: (target, phrase) => { seen.push([target, phrase]); return undefined; } });
+  assert.deepEqual(seen, [[{ quotes: ['home-office-arrivals', 'unhcr-arrivals'] }, 'rose sharply'], [{ chart: 'arrivals', section: 'fall' }, 'fell']]);
+});
+
+test('a citation of a chart\'s observation is marked with a link that opens the chart there', async () => {
+  const html = await renderMarkdown('Arrivals [fell](#chart-arrivals/fall).', SLUG, { citationMarker: () => ({ key: 'chart:arrivals--fall', label: '1', href: '#arrivals--fall' }) });
+  assert.equal(html, '<p>Arrivals fell<a href="#arrivals--fall" class="sv-source-marker" aria-label="Chart 1">1</a>.</p>');
 });
 
 test('citedQuotes lists each quote citation in order, with the quotes it names and its words', () => {

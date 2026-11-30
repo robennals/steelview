@@ -13,7 +13,9 @@ cards:
       title: Alpha by group
     citations:
       - phrase: Alpha is higher in the first group
-        href: "#quote-alpha-study"
+        quotes:
+          - id: alpha-study
+            highlight: "It is higher in the first group"
     verification:
       status: verified
       textHash: 6ca7ab2e1b2f

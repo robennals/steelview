@@ -133,9 +133,10 @@ the zod schema shape, it enforces and unit-tests these rules:
   `content/AUTHORING.md`.
 - Every chart needs at least one source — nothing is presented as a fact
   without a quoted source — and every source footnote in its body resolves.
-- Every citation names quotes in `quotes/`, never a chart; every card's
-  visual names a chart in `charts/` at an observation of it, or quotes in
-  `quotes/`.
+- Every citation names quotes in `quotes/`, with the words of each that back
+  it, which must hold every figure the claim states; or a chart a card shows,
+  at one of its observations. Every card's visual names a chart in `charts/`
+  at an observation of it, or quotes in `quotes/`.
 - Every chart in `charts/` is shown by a preview or a card, and none in
   `extra-charts/` is; every quote in `quotes/` is cited, shown on a card or
   drawn on by a chart in `charts/`, and none in `extra-quotes/` is. Extra

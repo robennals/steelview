@@ -121,11 +121,15 @@ place and relevant group comparisons. Put the observations in the chart's file,
 under the chart they explain. Keep methods, useful subtleties and sources in
 their own expandos.
 
-**Cite quotes.** When a viewpoint makes a factual assertion, link its pill to
-the quotes that state it, `#quote-<id>,<id>`: one quote, or the few that
-between them say what the pill says. The reader sees the claim with a footnote
-marker, which opens just those quotes, and from them the whole list. A
-viewpoint never cites a chart: its card shows one, named in its links file.
+**Cite quotes, and say what in them backs the claim.** When a viewpoint makes a
+factual assertion, its citation names the quotes that state it — one quote, or
+the few that between them say what the pill says — and, for each, the exact
+words of it the claim rests on. The reader sees the claim with a footnote
+marker, which opens just those quotes with those words picked out, and from
+them the whole list. A table quote is shown cut to its header row and the rows
+the chosen words fall in. A claim about data a card's chart already draws may
+cite that chart instead, at the observation that shows it; its marker opens the
+chart there. No citation opens a chart no card shows.
 
 **A card names what its chart picks out.** A card made with a chart names it by
 an observation, `#chart-<id>/<observation>`, and the chart opens at that
@@ -485,10 +489,13 @@ publisher, unless someone the reader should see named said it: then it gives
 the `speaker`, and optionally their `role`, the `context` it was said in, the
 `question` it answers (what the list of quotes can be narrowed to), the
 `position` it speaks for, and for words not in English their `lang` and a
-`translation`. Name a quote file after who said it and what it says
-(`home-office-record-numbers-of-sponsor-licences-revoked`), and reuse an
-existing quote rather than copy one: a passage several charts or claims rest
-on is one file. The schema is strict (`quoteFileSchema`).
+`translation`. **Name a quote file `<publisher>-<year>-<what it says>`**: a
+short slug for who said it (the publisher, or the speaker), the year of its
+`date`, and three to six words saying what it says or shows — its finding, not
+its opening words (`home-office-2025-sponsor-licence-revocations-doubled`).
+The `title` stays the source document's own, since a reader sees and follows
+it. Reuse an existing quote rather than copy one: a passage several charts or
+claims rest on is one file. The schema is strict (`quoteFileSchema`).
 
 **`url` must be a page a reader can open and see for themselves.** Never point
 it at a spreadsheet, CSV, zip, Word document, raw XML or JSON, or an API
@@ -1998,18 +2005,34 @@ into the text file is an error too: citations go in the links file.
 
 There are no `citesFacts`, `acknowledges` or `setsAside` lists. The citations
 themselves show what the argument builds on, concedes or sets aside. A citation
-is a phrase and the quotes that back it:
+is a phrase, the quotes that back it, and the words of each that do:
 
 ```yaml
 citations:
   - phrase: a hotel place cost between £127 and £148 per person per night
-    href: "#quote-national-audit-between-april-january-cost"
+    quotes:
+      - id: national-audit-office-2025-hotel-cost-per-night
+        highlight: "between £127 and £148 per person per night"
+  - phrase: three states ended their extra days for late ballots in 2025
+    href: "#chart-deadlines-for-mail-ballots-to-arrive/<observation>"
 ```
 
-Several quotes are one link, `#quote-<id>,<id>`, when the claim rests on them
-together. A citation of a quote in `extra-quotes/` fails `check:integrity`:
-move the quote to `quotes/` when a viewpoint starts to cite it, and back when
-nothing uses it. A viewpoint never cites a chart.
+- **`highlight` is the quote's own words**, copied from its file: a string, or
+  a list when the claim rests on several passages. `…` stands for words left
+  out between two parts. For a table, highlight the row the claim reads, as
+  written (`United Kingdom | 49 | 13 | 1 | 63`).
+- **Every figure the phrase states must be in its highlights**, and the
+  highlights must say what the phrase says: its place, period, measure and
+  scope. If no quote does, change the claim to what the evidence says, or find
+  the quote that says it; never leave a claim the highlights do not back.
+- **A chart citation** (`href: "#chart-<id>/<observation>"`) names a chart a
+  card shows, at an observation whose marks pick out what the claim reads off
+  it. Use it for a claim about data that chart draws, instead of citing the
+  table it is drawn from.
+
+A citation of a quote in `extra-quotes/` fails `check:integrity`: move the
+quote to `quotes/` when a viewpoint starts to cite it, and back when nothing
+uses it.
 
 Every empirical assertion in viewpoint prose **and summaries** should be a
 pill citing the quotes that state it, including non-numeric statements and key
@@ -2080,7 +2103,7 @@ Use it for a concrete empirical claim that a future quote or chart could confirm
 qualify or disprove. Link the claim itself, not a vague sentence such as “more
 research is needed.” Do not use it for values, policy preferences, logic, or a
 fact already supported by a quote. It is a research queue: when evidence
-is found, replace it with a `#quote-...` link to the quotes that state it. When
+is found, replace it with the quotes that state it and the words of each that do. When
 evidence cuts the other way or
 cannot be found, rewrite or remove the premise.
 
@@ -2277,7 +2300,8 @@ them.
 | Forecast points are each line's tail, and need a `coverage.note` | `lib/content/validate.ts`, `seriesErrors` |
 | A series `focus` lies inside the coverage, runs forwards and holds two points of some line | `lib/content/validate.ts`, `seriesErrors` |
 | A `notMeasuredSince` band ends after the last point and not after `lastUpdated`, and cites a real source | `lib/content/validate.ts`, `seriesErrors` |
-| A viewpoint's citations name quotes in `quotes/`, never a chart; a chart's links to another chart resolve to it and a section of it | `lib/content/validate.ts`, `citationErrors` |
+| A viewpoint's citations name quotes in `quotes/`, or a chart a card shows at one of its observations; a chart's links to another chart resolve to it and a section of it | `lib/content/validate.ts`, `citationErrors` |
+| Every quote a citation names has a highlight; each highlight is the quote's own words; together they hold every figure the claim states | `lib/content/validate.ts`, `highlightErrors`, run by `pnpm check:integrity` |
 | A card's visual is a graph on a chart in `charts/` at observations of it, or quotes in `quotes/`; its `kind` and `title` match | `lib/content/walkthrough.ts` (`cardVisualErrors`), `lib/content/validate.ts` (`citationTargetErrors`) |
 | Figure shapes: known `kind`, slug ids, `currency` only with unit `currency`, ≥2 table columns, a map's `data` and `valueLabel` (or its categories), a known `preset` and `default` view; `tileMap` and `geoMap` read as `map` | `lib/content/schema.ts` (`figureSchema`) |
 | Qualified numbers: a known `qualifier`, ranges with `low` ≤ `high` and no `value`, no unknown keys, no range on a scatter point | `lib/content/schema.ts` (`figureNumberSchema`) |

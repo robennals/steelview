@@ -203,10 +203,10 @@ test('rule 12: a citation of a quote that is not in quotes/ is reported, saying 
   ]);
 });
 
-test('rule 12: a viewpoint cites quotes, not a chart, whose card names it in its links file', () => {
+test('a viewpoint may cite a chart only if a card shows it, and only at one of its observations', () => {
   const t = soundTopic();
   t.viewpoints[0].body = 'It rests on [alpha](#chart-alpha).';
-  assert.deepEqual(validateTopic(t), ['viewpoint one: cites "#chart-alpha" — cite the quotes that back the claim, and name a card\'s chart in its links file']);
+  assert.deepEqual(validateTopic(t), ['viewpoint one: cites "#chart-alpha", which no card shows — cite the quotes that back the claim']);
 });
 
 test('a body may not link to a principle: values are stated in prose and weighed in cruxes', () => {

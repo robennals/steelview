@@ -3,6 +3,9 @@ import { appliedFilters, slice } from '@/components/report/slice';
 import { observationTargets } from './chart-observations';
 import { citedFactTargets, citedQuotes, neededClaims } from './markdown';
 import { QUOTES_CHART } from './quotes';
+import { findPassage } from './quote-highlight';
+import { figuresIn, quoteCorpus, quotedSomewhere } from './quoted-figures';
+import { citationKey } from './viewpoint-links';
 import { mapAreaIds, mapAreas } from './map-presets';
 import { PARTIAL_DATE, comparePeriods, datePlacement } from './period';
 import { PREVIEW_FIGURE_KINDS, factSlides, isPreviewable, previewTarget, slideGroups } from './preview';
@@ -1122,7 +1125,13 @@ function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
   const readerFacing: Array<[string, string]> = [['topic intro', topic.intro], ...topic.viewpoints.map((v): [string, string] => [`viewpoint ${v.id}`, v.body])];
   for (const [what, body] of readerFacing) {
     check(what, body, factById);
-    for (const { id } of citedFactTargets(body)) errors.push(`${what}: cites "#chart-${id}" — cite the quotes that back the claim, and name a card's chart in its links file`);
+    // A claim about data a card's chart draws may open that chart, at the observation that shows it.
+    const shown = usedChartIds(topic);
+    for (const { id, section } of citedFactTargets(body)) {
+      const fact = factById.get(id);
+      if (!shown.has(id)) errors.push(`${what}: cites "#chart-${id}", which no card shows — cite the quotes that back the claim`);
+      else if (!fact || !section || !observationGroups(fact).has(section)) errors.push(`${what}: cites "#chart-${id}/${section ?? ''}", which is not an observation of that chart`);
+    }
     for (const id of citedQuotes(body).flatMap(({ ids }) => ids)) {
       if (quotes.has(id)) continue;
       errors.push(extraQuotes.has(id)
@@ -1139,8 +1148,41 @@ function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
  * links to. Separate from `validateTopic`, whose fixtures exercise other rules
  * with citations of bare reports.
  */
+/**
+ * A quote citation shows the reader the words it rests on, so it must say
+ * which: every quote it names has a passage picked out, each passage is the
+ * quote's own words, and between them they hold every figure the claim states.
+ */
+function highlightErrors(topic: Topic): string[] {
+  const quotes = new Map((topic.quotes ?? []).map(q => [q.id, q]));
+  return topic.viewpoints.flatMap(v => citedQuotes(v.body).flatMap(({ ids, phrase }) => {
+    const chosen = v.highlights?.get(citationKey(ids, phrase));
+    const where = `viewpoint ${v.id}: "${phrase}"`;
+    const errors: string[] = [];
+    const passages: string[] = [];
+    for (const id of ids) {
+      const quote = quotes.get(id);
+      const picked = chosen?.get(id) ?? [];
+      if (!quote) continue; // citationErrors reports it
+      if (picked.length === 0) errors.push(`${where} names quote ${id} with no highlight — give the words of it the claim rests on`);
+      for (const passage of picked) {
+        if (findPassage(quote.quote, passage)) passages.push(passage);
+        else errors.push(`${where} highlights "${passage}", which is not in quote ${id}`);
+      }
+    }
+    if (passages.length > 0) {
+      const corpus = quoteCorpus(passages);
+      for (const figure of figuresIn(phrase)) {
+        if (!quotedSomewhere(figure, corpus)) errors.push(`${where} states ${figure}, which none of its highlights holds`);
+      }
+    }
+    return errors;
+  }));
+}
+
 export function evidenceErrors(topic: Topic): string[] {
   return [
+    ...highlightErrors(topic),
     ...citationTargetErrors(topic, new Map(topic.facts.map(fact => [fact.id, fact]))),
     ...[...topic.facts, ...(topic.extraCharts ?? [])].flatMap(unmarkedObservationErrors),
     ...placementErrors(topic),

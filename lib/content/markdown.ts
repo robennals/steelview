@@ -76,9 +76,12 @@ function remarkMarkFactCitations({ footnotes, citationMarker }: Required<Pick<Re
       const quoteIds = citedQuoteIds(node.url);
       if (node.url === NEEDED_HREF || factId || quoteIds) {
         if (!parent || index === undefined) return;
-        const marker = quoteIds ? citationMarker?.(quoteIds, plainText(node)) : undefined;
+        const section = factId ? node.url.slice(FACT_HREF_PREFIX.length).split('/')[1] : undefined;
+        const target: CitationTarget | undefined = quoteIds ? { quotes: quoteIds } : factId && section ? { chart: factId, section } : undefined;
+        const marker = target ? citationMarker?.(target, plainText(node)) : undefined;
+        // A claim about data a card's chart draws opens that chart; any other opens its quotes.
         const markers: Link[] = marker
-          ? [{ type: 'link', url: `#${marker.key}`, data: { hProperties: { className: ['sv-source-marker'], 'data-sources': marker.key, 'aria-label': `Source ${marker.label}` } }, children: [{ type: 'text', value: marker.label }] }]
+          ? [{ type: 'link', url: marker.href ?? `#${marker.key}`, data: { hProperties: { className: ['sv-source-marker'], ...(marker.href ? {} : { 'data-sources': marker.key }), 'aria-label': `${marker.href ? 'Chart' : 'Source'} ${marker.label}` } }, children: [{ type: 'text', value: marker.label }] }]
           : [];
         if (marker) markerKeys.set(markers[0], marker.key);
         parent.children.splice(index, 1, ...node.children, ...markers);
@@ -137,12 +140,16 @@ export type PanelTarget = {
   observation: string;
 };
 
+/** What a reader-facing citation names: the quotes that back it, or a chart's observation that shows it. */
+export type CitationTarget = { quotes: string[] } | { chart: string; section: string };
+
 type RenderOptions = {
   /**
-   * A cited claim's footnote marker, if it has one, given the quotes it cites
-   * and its words: the key its quotes are read under, and the number it shows.
+   * A cited claim's footnote marker, if it has one, given what it cites and
+   * its words: the key its quotes are read under, the number it shows, and,
+   * for a chart, the address it opens instead.
    */
-  citationMarker?: (quotes: string[], phrase: string) => { key: string; label: string } | undefined;
+  citationMarker?: (target: CitationTarget, phrase: string) => { key: string; label: string; href?: string } | undefined;
   /**
    * False leaves out `[n](#source-…)` footnotes: for a fact's prose shown away
    * from the fact, where the sources they point to are not on the page.

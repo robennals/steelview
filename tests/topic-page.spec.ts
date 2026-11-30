@@ -494,11 +494,13 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await page.locator(`${SLIDES_VIEWPOINT} .sv-row__toggle`).click(headCorner);
     const line = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).first().locator('.sv-deck__reasoning');
     await expect(line.locator('a.sv-cite')).toHaveCount(0);
-    const marker = line.locator('a.sv-source-marker').first();
-    await expect(marker).toHaveText('1');
+    // A claim citing quotes; one about data a card's chart draws opens that chart instead (below).
+    const marker = line.locator('a.sv-source-marker[data-sources]').first();
+    await expect(marker).toHaveText(/^\d+$/);
     await marker.click();
     const popup = page.locator('dialog[open]');
     await expect(popup.locator('.sv-modal__eyebrow')).toHaveText(/^Sources?$/);
+    await expect(popup.locator('blockquote mark').first()).toBeVisible();
     await expect(popup.locator('blockquote').first()).not.toBeEmpty();
     await expect(popup.locator('figcaption a').first()).toHaveAttribute('href', /^https?:/);
     await page.keyboard.press('Escape');
@@ -506,6 +508,21 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await expect(marker).toBeFocused();
   });
 
+
+  test('a claim about data a card\'s chart draws opens that chart, at the observation that shows it', async ({ page }) => {
+    await page.goto(SLIDES_TOPIC);
+    await page.locator(`${SLIDES_VIEWPOINT} .sv-row__toggle`).click(headCorner);
+    const marker = page.locator(`${SLIDES_VIEWPOINT} a.sv-source-marker:not([data-sources])`).first();
+    const address = (await marker.getAttribute('href'))!;
+    expect(address).toMatch(/^#[a-z0-9-]+--[a-z0-9-]+$/);
+    await marker.evaluate(element => (element as HTMLElement).click());
+    const [chart] = address.slice(1).split('--');
+    const sheet = page.locator('dialog.sv-modal');
+    await expect(sheet.locator(`[id="${chart}--chart-${chart}"]`)).toBeVisible();
+    // It opens alone, at the observation the claim cites, as a card's "Explore this data" does.
+    await expectChartAlone(sheet);
+    await expect(page).toHaveURL(new RegExp(`${address}$`));
+  });
 
   test('a card\'s point about a trend is drawn as a line over every year', async ({ page }) => {
     await page.goto(SLIDES_TOPIC);

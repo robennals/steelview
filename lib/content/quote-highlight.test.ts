@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { highlightQuote } from './quote-highlight';
+import { findPassage, highlightQuote, isTableQuote, markPassages, tableExcerpt } from './quote-highlight';
 
 const picked = (parts: ReturnType<typeof highlightQuote>) => parts.filter(part => part.key).map(part => part.text.trim());
 
@@ -25,4 +25,32 @@ test('a quote that matches too little, or is one sentence, is picked out nowhere
 test('a quoted sentence ends at its closing quotation mark', () => {
   const quote = '“The figure was 12%.” Then other things happened. And more.';
   assert.deepEqual(picked(highlightQuote(quote, 'It was 12%.')), ['“The figure was 12%.”']);
+});
+
+test('a chosen passage is found as F11 compares quotes, in order around any …', () => {
+  const quote = 'Returns rose.\nIn the year to June 2026, there were 9,669 “enforced” returns — 7% higher.';
+  assert.ok(findPassage(quote, 'there were 9,669 "enforced" returns'));
+  assert.ok(findPassage(quote, 'In the year … 7% higher'));
+  assert.equal(findPassage(quote, '7% higher … there were'), undefined, 'parts are found in order');
+  assert.equal(findPassage(quote, 'there were 9,700'), undefined);
+});
+
+test('a citation\'s chosen passages are what its quote picks out, and nothing else', () => {
+  const parts = markPassages('One. Two is the point. Three. Four too.', ['Two is the point.', 'Four too']);
+  assert.deepEqual(parts, [
+    { text: 'One. ', key: false },
+    { text: 'Two is the point.', key: true },
+    { text: ' Three. ', key: false },
+    { text: 'Four too', key: true },
+    { text: '.', key: false },
+  ]);
+  assert.deepEqual(markPassages('Unchanged.', ['not there']), [{ text: 'Unchanged.', key: false }]);
+});
+
+test('a table quote is cut to its header and the rows a passage falls in', () => {
+  const table = 'Requests by state\nSTATE | REFUSED | GRANTED\nFrance | 40 | 2\nUnited Kingdom | 13 | 1\nItaly | 9 | 0';
+  assert.ok(isTableQuote(table));
+  assert.equal(tableExcerpt(table, ['United Kingdom | 13 | 1']), 'Requests by state\nSTATE | REFUSED | GRANTED\n…\nUnited Kingdom | 13 | 1\n…');
+  assert.equal(tableExcerpt(table, ['Requests by state']), table, 'a passage in no row leaves the table whole');
+  assert.equal(tableExcerpt('Not a table. It has | one bar.', ['one bar']), 'Not a table. It has | one bar.');
 });

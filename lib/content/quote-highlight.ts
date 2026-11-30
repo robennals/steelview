@@ -1,4 +1,5 @@
 import { canonical, figuresIn } from './quoted-figures';
+import { normaliseWithOffsets } from './source-passage';
 
 /** A run of a source's quote, picked out when it is a passage the finding rests on. */
 export type QuotePart = { text: string; key: boolean };
@@ -61,4 +62,73 @@ function merge(parts: QuotePart[]): QuotePart[] {
     else runs.push({ ...part });
     return runs;
   }, []);
+}
+
+/**
+ * Where `passage` sits in `quote`, compared as F11 compares quotes (case,
+ * spacing, curly quotes and layout marks aside), or undefined if it is not
+ * there. A `…` in the passage stands for words left out, so each part between
+ * them is found in turn.
+ */
+export function findPassage(quote: string, passage: string): Array<{ start: number; end: number }> | undefined {
+  const source = normaliseWithOffsets(quote);
+  const ranges: Array<{ start: number; end: number }> = [];
+  let from = 0;
+  for (const fragment of passage.split('…').map(part => normaliseWithOffsets(part).text).filter(Boolean)) {
+    const at = source.text.indexOf(fragment, from);
+    if (at === -1) return undefined;
+    ranges.push({ start: source.offsets[at], end: source.offsets[at + fragment.length - 1] + 1 });
+    from = at + fragment.length;
+  }
+  return ranges.length > 0 ? ranges : undefined;
+}
+
+/**
+ * A quote with the passages a citation chose picked out. A passage that is
+ * not in the quote picks out nothing: the build reports it
+ * (`highlightErrors`, validate.ts).
+ */
+export function markPassages(quote: string, passages: readonly string[]): QuotePart[] {
+  const ranges = passages.flatMap(passage => findPassage(quote, passage) ?? []).sort((a, b) => a.start - b.start);
+  const parts: QuotePart[] = [];
+  let at = 0;
+  for (const { start, end } of ranges) {
+    if (end <= at) continue;
+    if (start > at) parts.push({ text: quote.slice(at, start), key: false });
+    parts.push({ text: quote.slice(Math.max(start, at), end), key: true });
+    at = end;
+  }
+  if (at < quote.length) parts.push({ text: quote.slice(at), key: false });
+  return parts.length > 0 ? parts : [{ text: quote, key: false }];
+}
+
+/** Whether a quote is a source's table: two or more rows of cells (`QuoteText`). */
+export function isTableQuote(quote: string): boolean {
+  return quote.split('\n').filter(line => line.includes(' | ')).length >= 2;
+}
+
+/**
+ * A table quote cut to what a claim rests on: its lines of text, the table's
+ * header row and the rows holding a chosen passage, so a reader sees the row
+ * the claim reads, not the whole table. Rows left out are marked `…`. Any
+ * other quote, or a table none of whose rows holds a passage, is whole.
+ */
+export function tableExcerpt(quote: string, passages: readonly string[]): string {
+  if (!isTableQuote(quote) || passages.length === 0) return quote;
+  const lines = quote.split('\n');
+  const header = lines.findIndex(line => line.includes(' | '));
+  const holds = (line: string) => passages.some(passage => findPassage(line, passage) !== undefined);
+  if (!lines.some((line, i) => i > header && line.includes(' | ') && holds(line))) return quote;
+  const kept: string[] = [];
+  let skipped = false;
+  lines.forEach((line, i) => {
+    const keep = !line.includes(' | ') || i === header || holds(line);
+    if (keep) {
+      if (skipped) kept.push('…');
+      kept.push(line);
+      skipped = false;
+    } else skipped = true;
+  });
+  if (skipped) kept.push('…');
+  return kept.join('\n');
 }

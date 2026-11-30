@@ -1,14 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cardText, joinViewpoint, linkify, passageHash, splitPassages, unlinkify, verificationProblem, viewpointLinksSchema } from './viewpoint-links';
+import { cardText, citationKey, joinViewpoint, linkify, passageHash, splitPassages, unlinkify, verificationProblem, viewpointLinksSchema } from './viewpoint-links';
 
 test('unlinkify and linkify round-trip a passage, counting which appearance of a phrase is cited', () => {
   const linked = 'ID is common. [ID](#quote-x) laws vary, and [laws vary](#quote-y) widely.';
   const { text, citations } = unlinkify(linked);
   assert.equal(text, 'ID is common. ID laws vary, and laws vary widely.');
   assert.deepEqual(citations, [
-    { phrase: 'ID', href: '#quote-x', occurrence: 2 },
-    { phrase: 'laws vary', href: '#quote-y', occurrence: 2 },
+    { phrase: 'ID', quotes: [{ id: 'x' }], occurrence: 2 },
+    { phrase: 'laws vary', quotes: [{ id: 'y' }], occurrence: 2 },
   ]);
   assert.deepEqual(linkify(text, citations), { linked, errors: [] });
 });
@@ -53,7 +53,7 @@ test('a passage is verified only for the text it was checked on', () => {
   const card = splitPassages(body).cards[0];
   const links = viewpointLinksSchema.parse({
     summary: { verification: { status: 'verified', textHash: passageHash('Summary.') } },
-    cards: [{ heading: 'First', citations: [{ phrase: 'One in eight', href: '#quote-x' }], verification: { status: 'verified', textHash: passageHash(cardText(card)) } }],
+    cards: [{ heading: 'First', citations: [{ phrase: 'One in eight', quotes: [{ id: 'x', highlight: 'one in eight' }] }], verification: { status: 'verified', textHash: passageHash(cardText(card)) } }],
   });
   const checked = joinViewpoint(body, links);
   assert.deepEqual(checked.unverified, []);
@@ -103,4 +103,15 @@ test('two links-file entries for one heading are reported, rather than one silen
   const links = viewpointLinksSchema.parse({ cards: [{ heading: 'First', visual: visual('One') }, { heading: 'First', visual: visual('Two') }] });
   const { linkErrors } = joinViewpoint('Summary.\n\n### First\n\nOne.', links);
   assert.deepEqual(linkErrors, ['the links file has two entries for "First"']);
+});
+
+test('a citation names quotes or an href, not both, and its highlights are kept by citation', () => {
+  const card = { heading: 'First', verification: { status: 'unverified' as const } };
+  assert.equal(viewpointLinksSchema.safeParse({ cards: [{ ...card, citations: [{ phrase: 'p', quotes: [{ id: 'x' }], href: '#needed' }] }] }).success, false);
+  assert.equal(viewpointLinksSchema.safeParse({ cards: [{ ...card, citations: [{ phrase: 'p' }] }] }).success, false);
+  assert.equal(viewpointLinksSchema.safeParse({ cards: [{ ...card, citations: [{ phrase: 'p', href: '#chart-c/o' }] }] }).success, true);
+  assert.equal(viewpointLinksSchema.safeParse({ cards: [{ ...card, citations: [{ phrase: 'p', href: '#quote-x' }] }] }).success, false, 'quotes are named in `quotes`');
+  const links = viewpointLinksSchema.parse({ cards: [{ ...card, citations: [{ phrase: 'One in eight', quotes: [{ id: 'x', highlight: ['one in', 'eight'] }, { id: 'y' }] }] }] });
+  const joined = joinViewpoint('Summary.\n\n### First\n\nOne in eight records.', links);
+  assert.deepEqual([...joined.highlights.get(citationKey(['x', 'y'], 'One in eight'))!], [['x', ['one in', 'eight']], ['y', []]]);
 });

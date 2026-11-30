@@ -1,12 +1,12 @@
 import { QUOTES_CHART, sharedQuestion } from './quotes';
-import { createHash } from 'node:crypto';
-import { citedQuotes, renderMarkdown, type PanelTarget } from './markdown';
+import { citationKey } from './viewpoint-links';
+import { citedQuotes, renderMarkdown, type CitationTarget, type PanelTarget } from './markdown';
 import { alongsideOf, plotReadingId, plottedReadings } from '@/lib/chart/series-chart';
 import { chartCitations, footnotesIn } from './sources';
 import { componentFigure, figureLabel, isComponentFigure, topicPath } from './types';
 import type { Fact, ObservationMark, Source, Topic, Viewpoint } from './types';
 import { factSlides, isPreviewable, previewTarget, slideGroups, type PreviewSlide } from './preview';
-import { highlightQuote, type QuotePart } from './quote-highlight';
+import { highlightQuote, markPassages, tableExcerpt, type QuotePart } from './quote-highlight';
 
 /** One step of a viewpoint's walkthrough: one `###` section, beside the chart it leans on. */
 export type WalkthroughStep = {
@@ -321,41 +321,30 @@ export type CardVisual = {
  */
 export type QuotedSource = Pick<Source, 'title' | 'url' | 'publisher' | 'date'> & { id?: string; quote: QuotePart[] };
 
-/**
- * The key a claim's quotes are read under, behind its footnote marker: the
- * quotes it cites and, since each quote is highlighted where it says what the
- * claim says, the claim's words.
- */
-export function citationKey(quotes: readonly string[], phrase: string): string {
-  return `${quotes.join(',')}~${createHash('sha256').update(phrase).digest('hex').slice(0, 8)}`;
-}
+/** The key a claim's quotes are read under (`viewpoint-links.ts`). */
+export { citationKey };
 
 /**
  * The quotes behind each claim the viewpoints cite, keyed by `citationKey`:
- * each in its source's own words, with the sentences that say what the claim
- * says picked out — those matching the sentence the claim is in, or failing
- * that its card's text, since a cited phrase alone is often too short to match.
- * A citation naming no quote of the topic has no entry, and its claim no marker.
+ * each in its source's own words, with the passages the citation chose picked
+ * out (a table cut to its header and the rows holding them), or, where it
+ * chose none yet, the sentence that says what the claim says. A citation
+ * naming no quote of the topic has no entry, and its claim no marker.
  */
 export function citedSources(topic: Topic): Record<string, QuotedSource[]> {
   const sources: Record<string, QuotedSource[]> = {};
   const byId = new Map((topic.quotes ?? []).map(q => [q.id, q]));
-  const plain = (markdown: string) => markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');
-  for (const card of topic.viewpoints.flatMap(v => v.body.split(/^### /m))) {
-    const cardText = plain(card);
-    for (const paragraph of card.split(/\n\s*\n/)) {
-      const sentences = plain(paragraph).split(/(?<=[.!?])\s+/);
-      for (const { ids, phrase } of citedQuotes(paragraph)) {
-        const key = citationKey(ids, phrase);
-        if (key in sources) continue;
-        const sentence = sentences.filter(s => s.includes(phrase)).join(' ') || phrase;
-        const highlight = (quote: string) => {
-          const bySentence = highlightQuote(quote, sentence);
-          return bySentence.some(part => part.key) ? bySentence : highlightQuote(quote, cardText);
-        };
-        const quoted = ids.flatMap(id => byId.get(id) ?? []).map(({ id, quote, title, url, publisher, date }) => ({ id, quote: highlight(quote), title, url, publisher, date }));
-        if (quoted.length > 0) sources[key] = quoted;
-      }
+  for (const viewpoint of topic.viewpoints) {
+    for (const { ids, phrase } of citedQuotes(viewpoint.body)) {
+      const key = citationKey(ids, phrase);
+      if (key in sources) continue;
+      const chosen = viewpoint.highlights?.get(key);
+      const quoted = ids.flatMap(id => byId.get(id) ?? []).map(({ id, quote, title, url, publisher, date }) => {
+        const passages = chosen?.get(id) ?? [];
+        const shown = tableExcerpt(quote, passages);
+        return { id, quote: passages.length > 0 ? markPassages(shown, passages) : highlightQuote(shown, phrase), title, url, publisher, date };
+      });
+      if (quoted.length > 0) sources[key] = quoted;
     }
   }
   return sources;
@@ -387,17 +376,20 @@ export type RenderedWalkthrough = { steps: RenderedStep[] };
 export async function renderWalkthroughs(topic: Topic): Promise<Map<string, RenderedWalkthrough>> {
   const rendered = new Map<string, RenderedWalkthrough>();
   const sources = citedSources(topic);
+  const featured = featuredSlides(topic);
   for (const viewpoint of topic.viewpoints) {
     const { steps } = viewpointWalkthrough(topic, viewpoint);
     rendered.set(viewpoint.id, {
       steps: await Promise.all(steps.map(async ({ heading, markdown, cardVisual }) => {
         // A card numbers its markers from 1, a finding cited twice keeping its number.
         const numbers = new Map<string, number>();
-        const citationMarker = (quotes: string[], phrase: string) => {
-          const key = citationKey(quotes, phrase);
-          if (!(key in sources)) return undefined;
+        const citationMarker = (target: CitationTarget, phrase: string) => {
+          // A chart's observation opens over the page, where `featuredSlides` puts every chart a card shows.
+          const chart = 'chart' in target && featured.has(target.chart) ? `${target.chart}--${target.section}` : undefined;
+          const key = 'quotes' in target ? citationKey(target.quotes, phrase) : `chart:${chart}`;
+          if ('quotes' in target ? !(key in sources) : !chart) return undefined;
           if (!numbers.has(key)) numbers.set(key, numbers.size + 1);
-          return { key, label: String(numbers.get(key)) };
+          return { key, label: String(numbers.get(key)), href: chart && `#${chart}` };
         };
         const render = (md: string) => renderMarkdown(md, topic.slug, { citationMarker });
         const [reasoning, evidence] = splitFirstParagraph(markdown);

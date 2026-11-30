@@ -90,7 +90,7 @@ test('a viewpoint joins its text with its links file, and reports a link left in
   await writeFile(path.join(dir, 'one.md'), '---\nname: One\ndraft: ai\n---\nLead.\n\n### A card\n\nAlpha is cited. [Beta](#quote-beta-note) is not.\n');
   await writeFile(
     path.join(dir, 'one.links.yaml'),
-    'cards:\n  - heading: A card\n    citations:\n      - phrase: Alpha\n        href: "#quote-alpha-study"\n'
+    'cards:\n  - heading: A card\n    citations:\n      - phrase: Alpha\n        quotes:\n          - id: alpha-study\n'
   );
   const one = (await loadTopic('example', root)).viewpoints.find((v) => v.id === 'one')!;
   assert.equal(one.draft, 'ai');
@@ -102,7 +102,7 @@ test('a viewpoint joins its text with its links file, and reports a link left in
 test('cross-reference integrity is deferred until the publication check', async () => {
   const root = await fixtureCopy();
   const links = path.join(root, 'example', 'viewpoints', 'one.links.yaml');
-  await writeFile(links, (await readFile(links, 'utf8')).replace('href: "#quote-alpha-study"', 'href: "#quote-ghost"'));
+  await writeFile(links, (await readFile(links, 'utf8')).replace('- id: alpha-study', '- id: ghost'));
   await assert.doesNotReject(() => loadTopic('example', root));
   await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), (e: Error) => {
     assert.ok(e instanceof ContentError);
@@ -294,7 +294,7 @@ test('the topic\'s quotes load from quotes/ and extra-quotes/, and a chart of th
   assert.deepEqual(topic.quotes?.map(q => q.id), ['alpha-study']);
   assert.deepEqual(topic.extraQuotes?.map(q => q.id), ['beta-note', 'delta-study', 'gamma-study']);
   assert.ok(topic.facts.some(f => f.id === 'quotes'));
-  assert.equal(topic.facts.find(f => f.id === 'alpha')?.sources[0].quote, 'Alpha is established.');
+  assert.equal(topic.facts.find(f => f.id === 'alpha')?.sources[0].quote, 'Alpha is established. It is higher in the first group, at 60%, than in the second, at 40%.');
 });
 
 test('a quote file is strict: an unknown field fails, naming the file', async () => {
@@ -302,4 +302,42 @@ test('a quote file is strict: an unknown field fails, naming the file', async ()
   const file = path.join(root, 'example', 'quotes', 'alpha-study.yaml');
   await writeFile(file, `${await readFile(file, 'utf8')}claim: not a quote field\n`);
   await assert.rejects(() => loadTopic('example', root), /alpha-study\.yaml/);
+});
+
+test('a quote citation must say what of each quote backs it, in the quote\'s own words, holding the claim\'s figures', async () => {
+  const problems = async (from: string, to: string) => {
+    const root = await fixtureCopy();
+    const links = path.join(root, 'example', 'viewpoints', 'one.links.yaml');
+    await writeFile(links, (await readFile(links, 'utf8')).replace(from, to));
+    try {
+      await loadTopic('example', root, { validateIntegrity: true });
+      return [];
+    } catch (e) {
+      return (e as Error).message.split('\n').slice(1).map(line => line.replace(/^\s+- /, ''));
+    }
+  };
+  assert.deepEqual(await problems('            highlight: "It is higher in the first group"\n', ''), [
+    'viewpoint one: "Alpha is higher in the first group" names quote alpha-study with no highlight — give the words of it the claim rests on',
+  ]);
+  assert.deepEqual(await problems('It is higher in the first group', 'It is lower in the first group'), [
+    'viewpoint one: "Alpha is higher in the first group" highlights "It is lower in the first group", which is not in quote alpha-study',
+  ]);
+  const root = await fixtureCopy();
+  const dir = path.join(root, 'example', 'viewpoints');
+  await writeFile(path.join(dir, 'one.md'), (await readFile(path.join(dir, 'one.md'), 'utf8')).replace('Alpha is higher in the first group', 'Alpha is higher in the first group, at 70%'));
+  const links = path.join(dir, 'one.links.yaml');
+  await writeFile(links, (await readFile(links, 'utf8')).replace('phrase: Alpha is higher in the first group', 'phrase: Alpha is higher in the first group, at 70%'));
+  await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), (e: Error) => e.message.includes('states 70%, which none of its highlights holds'));
+});
+
+test('a claim about data a card\'s chart draws may open that chart, at one of its observations', async () => {
+  const root = await fixtureCopy();
+  const links = path.join(root, 'example', 'viewpoints', 'one.links.yaml');
+  const text = await readFile(links, 'utf8');
+  const asChart = (observation: string) => text.replace(/        quotes:\n          - id: alpha-study\n            highlight: "It is higher in the first group"\n/, `        href: "#chart-alpha/${observation}"\n`);
+  await writeFile(links, asChart('first-group-higher'));
+  const topic = await loadTopic('example', root, { validateIntegrity: true });
+  assert.match(topic.viewpoints.find(v => v.id === 'one')!.body, /\[Alpha is higher in the first group\]\(#chart-alpha\/first-group-higher\)/);
+  await writeFile(links, asChart('no-such-observation'));
+  await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), (e: Error) => e.message.includes('cites "#chart-alpha/no-such-observation", which is not an observation of that chart'));
 });
