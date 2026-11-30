@@ -42,7 +42,7 @@ cards:
       kind: barChart
       title: Immigration and house prices and rents
     citations:
-      - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by about 0.65%, and rents by a little more
+      - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more
         quotes:
           - id: migration-advisory-committee-2026-uk-estimates-negative
             highlight:
@@ -64,7 +64,7 @@ cards:
               - Social Rent | [note 4] | 25,705 | 57,023 | 48,941 | 52,190 | 56,949 | 42,465 | 35,780 | 33,579 | 28,794 | 27,087 | 26,810 | 23,955 | 22,661 | 21,674 | 23,633 | 24,683 | 29,643 | 31,122 | 33,491 | 39,562 | 37,677 | 17,580 | 10,924 | 9,331 | 6,803 | 5,827 | 7,049 | 6,363 | 6,766 | 6,051 | 7,661 | 9,458 | 10,325 | 12,267
     verification:
       status: verified
-      textHash: e5de0f94441b
+      textHash: fed11ee3a433
       checkedAt: 2026-11-29
   - heading: Migrants staff the NHS and care homes, and care is short because it is underfunded
     visual:
@@ -88,13 +88,11 @@ cards:
             highlight:
               - the underlying cause of these workforce difficulties is the underfunding of the social care sector
               - We were clear that immigration could not solve these workforce issues alone.
-      - phrase: care pay sits only 39p an hour above the legal minimum
-        quotes:
-          - id: skills-for-care-2026-care-pay-39p-above-minimum
-            highlight: The median hourly rate for care workers and support workers in March 2026 was £12.60, which was 39p higher than the National Living Wage (NLW) (£12.21).
+      - phrase: care pay sits only about 5% above the legal minimum
+        href: "#chart-social-care-workforce/care-pay-near-the-floor"
     verification:
       status: verified
-      textHash: d70e0b6d60dc
+      textHash: a2a3c1c3bcef
       checkedAt: 2026-11-29
   - heading: Checks meant for illegal migrants harmed people with every right to be here
     visual:

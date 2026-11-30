@@ -538,7 +538,10 @@ chart's own quotes; a viewpoint's or the topic intro's must be in the
 quotes it cites (inline `#quote-` links) or the quotes of the charts its cards
 show. Money in `£`, `$` or `€` and percentages written
 `%`, "percent" or "per cent" are all checked, and the forms match each other
-("1.4 percent" matches a quoted "1.4%", "1.0%" matches "1%"). A range's scale
+("1.4 percent" matches a quoted "1.4%", "1.0%" matches "1%"). Prose may round
+a quoted figure, and is matched to it at the precision it is written to
+("about 5%" matches 5.2%); a bound ("under 1%", "more than 200") matches a
+quoted figure on its side of it, within a factor of ten. A range's scale
 word applies to both ends ("$2–3 billion" matches a quoted "$2 billion" and
 "$3 billion"). When a quote is a table of bare numbers whose unit the source
 gives in a heading, set `quoteUnit: $` or `quoteUnit: '%'` on that source; the
@@ -2021,9 +2024,11 @@ citations:
   a list when the claim rests on several passages. `…` stands for words left
   out between two parts. For a table, highlight the row the claim reads, as
   written (`United Kingdom | 49 | 13 | 1 | 63`).
-- **Every figure the phrase states must be in its highlights**, and the
-  highlights must say what the phrase says: its place, period, measure and
-  scope. If no quote does, change the claim to what the evidence says, or find
+- **Every figure the phrase states must be in its highlights**, though it may
+  be rounded for readability: "about 5%" for a quoted 5.2%, "46,000" for
+  45,755, "under 1%" for 0.65%. Readability matters more than the last
+  digit, but the rounding must not change the point. The highlights must say
+  what the phrase says: its place, period, measure and scope. If no quote does, change the claim to what the evidence says, or find
   the quote that says it; never leave a claim the highlights do not back.
 - **A chart citation** (`href: "#chart-<id>/<observation>"`) names a chart a
   card shows, at an observation whose marks pick out what the claim reads off
@@ -2301,7 +2306,7 @@ them.
 | A series `focus` lies inside the coverage, runs forwards and holds two points of some line | `lib/content/validate.ts`, `seriesErrors` |
 | A `notMeasuredSince` band ends after the last point and not after `lastUpdated`, and cites a real source | `lib/content/validate.ts`, `seriesErrors` |
 | A viewpoint's citations name quotes in `quotes/`, or a chart a card shows at one of its observations; a chart's links to another chart resolve to it and a section of it | `lib/content/validate.ts`, `citationErrors` |
-| Every quote a citation names has a highlight; each highlight is the quote's own words; together they hold every figure the claim states | `lib/content/validate.ts`, `highlightErrors`, run by `pnpm check:integrity` |
+| Every quote a citation names has a highlight; each highlight is the quote's own words; together they hold every figure the claim states, allowing for rounding | `lib/content/validate.ts`, `highlightErrors`, run by `pnpm check:integrity` |
 | A card's visual is a graph on a chart in `charts/` at observations of it, or quotes in `quotes/`; its `kind` and `title` match | `lib/content/walkthrough.ts` (`cardVisualErrors`), `lib/content/validate.ts` (`citationTargetErrors`) |
 | Figure shapes: known `kind`, slug ids, `currency` only with unit `currency`, ≥2 table columns, a map's `data` and `valueLabel` (or its categories), a known `preset` and `default` view; `tileMap` and `geoMap` read as `map` | `lib/content/schema.ts` (`figureSchema`) |
 | Qualified numbers: a known `qualifier`, ranges with `low` ≤ `high` and no `value`, no unknown keys, no range on a scatter point | `lib/content/schema.ts` (`figureNumberSchema`) |

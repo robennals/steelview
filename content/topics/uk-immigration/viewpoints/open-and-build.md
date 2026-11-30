@@ -14,7 +14,7 @@ About a fifth of NHS staff in England are not British, and over a third of docto
 
 ### Immigration adds a little to housing costs; cheap borrowing drove most of the rise
 
-In countries like Britain, raising the immigrant share by one point raises house prices by about 0.65%, and rents by a little more. But Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985, and the government's advisers put immigration's share of the long rise at about 4–6%. The extra demand is real: migration is just over half of expected household growth. More people need more homes. That is a reason to build them, not to shut the door.
+In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more. But Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985, and the government's advisers put immigration's share of the long rise at about 4–6%. The extra demand is real: migration is just over half of expected household growth. More people need more homes. That is a reason to build them, not to shut the door.
 
 ### Building more homes needs migrant workers
 
@@ -22,7 +22,7 @@ Immigration is more likely to raise prices where planning rules hold back buildi
 
 ### Immigration has moved wages, and output per person, by only a few percent
 
-The government's advisers estimate that 24 years of EU immigration cut the lowest wages by 5.2%, and raised wages from the middle up. The budget watchdog puts migration's effect on output per person at under 1%, up or down, and output per person has barely grown since 2019. So immigration has barely changed how well off the average person is, while in one count of a hundred fast-growing firms, over half had a founder born abroad.
+The government's advisers estimate that 24 years of EU immigration cut the lowest wages by about 5%, and raised wages from the middle up. The budget watchdog puts migration's effect on output per person at under 1%, up or down, and output per person has barely grown since 2019. So immigration has barely changed how well off the average person is, while in one count of a hundred fast-growing firms, over half had a founder born abroad.
 
 ### So keep the door open, and spend the gains on homes and services
 

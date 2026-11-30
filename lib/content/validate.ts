@@ -4,7 +4,7 @@ import { observationTargets } from './chart-observations';
 import { citedFactTargets, citedQuotes, neededClaims } from './markdown';
 import { QUOTES_CHART } from './quotes';
 import { findPassage } from './quote-highlight';
-import { figuresIn, quoteCorpus, quotedSomewhere } from './quoted-figures';
+import { backedRoughly, figuresIn, quoteCorpus } from './quoted-figures';
 import { citationKey } from './viewpoint-links';
 import { mapAreaIds, mapAreas } from './map-presets';
 import { PARTIAL_DATE, comparePeriods, datePlacement } from './period';
@@ -1173,7 +1173,8 @@ function highlightErrors(topic: Topic): string[] {
     if (passages.length > 0) {
       const corpus = quoteCorpus(passages);
       for (const figure of figuresIn(phrase)) {
-        if (!quotedSomewhere(figure, corpus)) errors.push(`${where} states ${figure}, which none of its highlights holds`);
+        const before = phrase.slice(0, phrase.indexOf(figure));
+        if (!backedRoughly(figure, before, corpus)) errors.push(`${where} states ${figure}, which none of its highlights holds, even rounded`);
       }
     }
     return errors;

@@ -10,11 +10,11 @@ The UK government invested a smaller share of GDP than the typical rich country 
 
 ### Cheap borrowing, not immigration, drove most of the rise in house prices
 
-In countries like Britain, raising the immigrant share by one point raises house prices by about 0.65%, and rents by a little more. So more people do push housing costs up, a little. But Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985, and the government's advisers put immigration's share of the long rise at about 4–6%. Building fell short too: for over a decade, England has built fewer homes for social rent each year than in any year of the two decades before.
+In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more. So more people do push housing costs up, a little. But Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985, and the government's advisers put immigration's share of the long rise at about 4–6%. Building fell short too: for over a decade, England has built fewer homes for social rent each year than in any year of the two decades before.
 
 ### Migrants staff the NHS and care homes, and care is short because it is underfunded
 
-About a fifth of NHS staff in England are not British, and over a third of doctors. About 150,000 care jobs are done by people on health and care visas. The government's migration advisers found that the root cause of care's staff shortages is underfunding, which immigration could not solve alone, and care pay sits only 39p an hour above the legal minimum. Cutting the migrants who do the work would leave the shortage and lose the staff.
+About a fifth of NHS staff in England are not British, and over a third of doctors. About 150,000 care jobs are done by people on health and care visas. The government's migration advisers found that the root cause of care's staff shortages is underfunding, which immigration could not solve alone, and care pay sits only about 5% above the legal minimum. Cutting the migrants who do the work would leave the shortage and lose the staff.
 
 ### Checks meant for illegal migrants harmed people with every right to be here
 

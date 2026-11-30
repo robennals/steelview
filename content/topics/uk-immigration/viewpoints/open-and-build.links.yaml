@@ -77,7 +77,7 @@ cards:
       kind: barChart
       title: Immigration and house prices and rents
     citations:
-      - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by about 0.65%, and rents by a little more
+      - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more
         quotes:
           - id: migration-advisory-committee-2026-uk-estimates-negative
             highlight:
@@ -95,7 +95,7 @@ cards:
         href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
     verification:
       status: verified
-      textHash: bdc03b6eca88
+      textHash: 09db8c49158a
       checkedAt: 2026-11-29
   - heading: Building more homes needs migrant workers
     citations:
@@ -117,7 +117,7 @@ cards:
       kind: comparison
       title: EU immigration and UK-born wages
     citations:
-      - phrase: The government's advisers estimate that 24 years of EU immigration cut the lowest wages by 5.2%, and raised wages from the middle up
+      - phrase: The government's advisers estimate that 24 years of EU immigration cut the lowest wages by about 5%, and raised wages from the middle up
         quotes:
           - id: migration-advisory-committee-2018-eu-wage-effect-by-percentile
             highlight: Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
@@ -139,7 +139,7 @@ cards:
             highlight: Our latest analysis reveals that 54 of the UK’s 100 fastest-growing companies have a foreign-born founder or co-founder.
     verification:
       status: verified
-      textHash: 096d96b2c953
+      textHash: c35092833427
       checkedAt: 2026-11-29
   - heading: So keep the door open, and spend the gains on homes and services
     citations: []

@@ -54,7 +54,7 @@ import { factSchema } from '../lib/content/schema';
 import { chartProse, figureProse } from '../lib/content/figure-text';
 import { isComponentFigure } from '../lib/content/types';
 import { auditValue, chartValues, isWeakMatch, type ValueVerdict } from './chart-values';
-import { canonical, collectQuotes, figuresIn, quoteCorpus, quotedSomewhere, type QuoteCorpus } from '@/lib/content/quoted-figures';
+import { backedRoughly, canonical, collectQuotes, figuresIn, quoteCorpus, quotedSomewhere, type QuoteCorpus } from '@/lib/content/quoted-figures';
 
 import { checkDerivedFigures, verifiedDerivedFigures } from './derived-figures';
 
@@ -181,7 +181,8 @@ export function auditTopic(items: readonly AuditItem[]): {
     for (const figure of figuresIn(item.body)) {
       if (seen.has(canonical(figure))) continue;
       seen.add(canonical(figure));
-      if (!quotedSomewhere(figure, corpus)) {
+      // Prose may round a source's figure for readability, or bound it ("under 1%").
+      if (!backedRoughly(figure, item.body.slice(0, item.body.indexOf(figure)), corpus)) {
         unmatched.push({ item: label, figure, context: contextFor(item.body, figure), corpus: missing });
       }
     }
