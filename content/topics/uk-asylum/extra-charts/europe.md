@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/europe
 sources:
-  - frontex-number-irregular-border-crossings
-  - migration-observatory-factors-external-uk-may
+  - frontex-2026-eu-irregular-crossings-down-a-third
+  - migration-observatory-2026-external-factors-in-decline
 series:
   title: 'Irregular crossings into the EU'
   subtitle: 'Detected at the EU''s external borders, by Frontex, 2009–2026'
@@ -19,7 +19,7 @@ series:
       label: 2026 is January to August only
       note: >-
         Frontex's file ends in August 2026; its figures are preliminary for recent months.
-  source: frontex-data-refer-detections-illegal
+  source: frontex-2026-detections-not-persons
   readings:
     - id: europe-crossings
       label: Crossings

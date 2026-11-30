@@ -2,8 +2,8 @@
 formerly: opinion-and-confidence-in-elections/pew-fair-accurate
 sources:
   # 13
-  - pew-research-narrow-majority-americans-confident
-  - gallup-forty-nine-percent-confident
+  - pew-2026-55-percent-confident-midterms
+  - gallup-2026-49-percent-trust-honesty
 series:
   title: 'Confidence in fair, accurate elections'
   subtitle: 'The coming November elections, by party (Pew), 2020–2026'
@@ -22,7 +22,7 @@ series:
     - period: '2025-01'
       label: 'Trump returns to office'
       source: 2
-  source: pew-research-confidence-fairness-accuracy-elections
+  source: pew-2026-confidence-by-party-table
   readings:
     - id: pew-fair-accurate-party
       label: 'Very or somewhat confident'

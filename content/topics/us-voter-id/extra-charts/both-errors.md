@@ -1,9 +1,9 @@
 ---
 formerly: non-citizens-on-voter-rolls/both-errors
 sources:
-  - texas-secretary-office-texas-secretary-state
-  - npr-via-tally-potential-noncitizens-about
-  - associated-press-under-august-initiative-secretary
+  - texas-sos-2026-refers-117-cases
+  - npr-2025-texas-flags-citizens-cancelled
+  - ap-2024-alabama-purge-flagged-3251
 figure:
   kind: dataTable
   title: 'Non-citizens found and citizens flagged'

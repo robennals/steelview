@@ -1,9 +1,9 @@
 ---
 formerly: asylum-claims-and-decisions/small-boat-decisions
 sources:
-  - home-office-since-people-arriving-small
-  - home-office-table-small-boat-arrivals
-  - home-office-some-nationalities-have-relatively
+  - home-office-2026-95pc-of-boat-arrivals-claim
+  - home-office-2026-boat-claims-decisions-table
+  - home-office-2026-86pc-eritrean-boat-arrivals-granted
 figure:
   kind: barChart
   title: 'Initial decisions on small-boat arrivals'

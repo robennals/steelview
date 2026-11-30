@@ -2,9 +2,9 @@
 formerly: human-and-financial-costs-of-the-war/war-costs-for-scale
 sources:
   # 9
-  - roll-call-pentagons-latest-figure-comprises
-  - congressional-research-congress-has-approved-appropriations
-  - associated-press-cost-fighting-iran-war
+  - roll-call-2026-war-cost-43-6-billion
+  - crs-2014-war-on-terror-cost-1-6-trillion
+  - ap-2026-war-cost-47-billion
 comparison:
   title: 'US war costs'
   subtitle: 'US$ billions: Iran war estimates; Iraq and Afghanistan to FY2014'

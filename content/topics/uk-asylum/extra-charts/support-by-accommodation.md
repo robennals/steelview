@@ -1,11 +1,11 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/support-by-accommodation
 sources:
-  - home-office-figure-shows-number-people
-  - home-office-end-june-there-were-2
-  - home-office-were-non-hotel-accommodation
-  - home-office-end-june-people-were
-  - home-office-end-june-people-receiving
+  - home-office-2026-awaiting-decision-down-77pc
+  - home-office-2026-support-down-12pc
+  - home-office-2026-73068-in-non-hotel
+  - home-office-2026-93293-on-support
+  - home-office-2026-5pc-on-section-4-support
 series:
   title: 'People on asylum support'
   subtitle: 'By type of support, UK, March 2014 to June 2026'
@@ -26,7 +26,7 @@ series:
       label: Hotels counted separately
       note: >-
         From 31 December 2022 the dataset splits initial and contingency accommodation into hotels, other contingency accommodation, initial accommodation and other accommodation. Before then they were one Section 98 group. The Home Office also notes that "All Section 4 recipients prior to 31 March 2023 are shown in the tables as within ‘Dispersal accommodation’. However, since March 2020, where dispersal accommodation was not available some individuals in receipt of Section 4 support have been housed in contingency hotels to prevent destitution."
-  source: home-office-asy-d09-asylum-seekers
+  source: home-office-2026-asylum-support-dataset
   readings:
     - id: support
       label: People on asylum support

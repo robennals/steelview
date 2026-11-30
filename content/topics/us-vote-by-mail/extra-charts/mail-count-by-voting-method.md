@@ -1,7 +1,7 @@
 ---
 formerly: confidence-and-disputed-results/mail-count-by-voting-method
 sources:
-  - pew-research-we-surveyed-u-s
+  - pew-2026-mail-voters-trust-mail-count
 comparison:
   title: 'Mail-count confidence, by voting method'
   subtitle: 'Registered voters, by how they vote, Pew, October 2026'

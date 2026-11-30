@@ -1,12 +1,12 @@
 ---
 formerly: asylum-law-and-the-echr/tca-part-three
 sources:
-  - foreign-commonwealth-however-if-part-terminated
-  - foreign-commonwealth-without-prejudice-article-each
-  - foreign-commonwealth-cooperation-provided-part-based
-  - lord-wolfson-part-three-tca-concerns
-  - committee-administration-article-enables-eu-use
-  - lord-wolfson-conclusion-there-no-escaping
+  - fcdo-2021-tca-part-three-ends-on-echr-denunciation
+  - fcdo-2021-tca-either-party-may-terminate-part
+  - fcdo-2021-tca-part-three-rests-on-echr
+  - lord-wolfson-2025-tca-part-three-cooperation
+  - caj-2025-eu-could-terminate-tca-part-on-withdrawal
+  - lord-wolfson-2025-eu-could-end-tca-part-3
 figure:
   kind: dataTable
   title: 'Leaving the ECHR and EU policing ties'

@@ -1,14 +1,14 @@
 ---
 formerly: public-opinion-on-asylum-and-the-echr/series
 sources:
-  - yougov-do-you-think-britain
-  - yougov-should-remain-member-should
-  - yougov-now-new-yougov-survey
-  - yougov-while-seven-ten-those
-  - yougov-yougov-polling-sunday-times
-  - full-fact-instead-respondents-were-asked
-  - irish-news-some-respondents-believed-uk
-  - conversation-june-yougov-poll-issue
+  - yougov-2025-echr-membership-question
+  - yougov-2025-51pc-remain-27pc-withdraw
+  - yougov-2025-46pc-remain-29pc-withdraw
+  - yougov-2025-72pc-reform-back-withdrawal
+  - yougov-2014-public-divided-on-echr
+  - full-fact-2024-poll-asked-about-british-law
+  - irish-news-2025-48pc-stay-26pc-leave-echr
+  - the-conversation-2025-echr-views-split-by-party
 series:
   title: 'Polls on ECHR membership'
   subtitle: 'British adults saying remain or withdraw, 2013–2025'
@@ -21,7 +21,7 @@ series:
     note: >-
       The review starts with a 2013 poll and ends with YouGov's October 2025 survey. It gives 2023 only as "half" remaining and "around a quarter" leaving, so 2023 is not plotted. The 2013, 2014 and both 2025 points are YouGov; the review does not name the 2016 pollster. No 2026 YouGov reading was found.
   breaks: []
-  source: conversation-we-examined-more-than
+  source: the-conversation-2025-decade-of-echr-polls
   readings:
     - id: echr-membership
       label: Remain or withdraw

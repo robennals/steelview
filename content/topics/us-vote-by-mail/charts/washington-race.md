@@ -2,9 +2,9 @@
 formerly: mail-ballot-rejection-and-signature-checks/washington-race
 sources:
   # 18
-  - office-washington-although-county-election-officials
-  - office-washington-exhibit-ballots-younger-voters
-  - office-washington-rejection-rate-ballots-cast
+  - washington-auditor-2022-rejection-rates-by-county
+  - washington-auditor-2022-rejections-by-age-and-race
+  - washington-auditor-2022-first-time-voters-rejected-more
 comparison:
   title: 'Washington: rejections by race'
   subtitle: 'Share of ballots cast that were rejected, by race and ethnicity, 2020'

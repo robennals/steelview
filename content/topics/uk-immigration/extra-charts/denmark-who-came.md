@@ -1,7 +1,7 @@
 ---
 formerly: integration-outcomes/denmark-who-came
 sources:
-  - finansministeriet-danish-indvandrere-med-asyl-som
+  - danish-finance-ministry-2023-asylum-net-cost-work-net-gain
 figure:
   kind: dataTable
   title: 'Denmark: why immigrants came'

@@ -1,10 +1,10 @@
 ---
 formerly: removals-and-what-stops-them/fno-asylum-dataset
 sources:
-  - home-office-returns-fnos-averaged-around
-  - home-office-ye-june-there-were-3
-  - home-office-total-people-who-arrived
-  - migration-observatory-government-does-not-publish
+  - home-office-2026-fno-returns-5500-a-year
+  - home-office-2026-12568-asylum-related-returns
+  - home-office-2026-9694-boat-arrivals-returned
+  - migration-observatory-2026-fno-removals-fell
 series:
   title: 'Offender and asylum-related returns'
   subtitle: 'Foreign offenders and people who claimed asylum, UK, 2010–2025'
@@ -21,13 +21,13 @@ series:
       label: Asylum-related returns recorded differently from October 2020
       note: >-
         Home Office: "The way asylum-related returns are recorded has changed meaning data for asylum-related returns is not comparable before and after October 2020."
-  source: home-office-ret-02a-returns-foreign
+  source: home-office-2026-fno-returns-table
   readings:
     - id: fno-asylum
       label: Offender and asylum-related returns
       unit: count
       valueLabel: Returns recorded that year
-      source: home-office-ret-returns-uk-type-2
+      source: home-office-2026-returns-asylum-non-asylum-table
       lines:
         - name: Foreign national offenders returned
           points:

@@ -1,9 +1,9 @@
 ---
 formerly: immigration-economy-and-public-finances/mac-who-adds-most
 sources:
-  - migration-advisory-lifetime-net-contribution-those
-  - migration-advisory-we-estimate-top-earners
-  - migration-advisory-among-lower-earning-skilled
+  - migration-advisory-committee-2025-stayers-add-931000
+  - migration-advisory-committee-2025-top-tenth-give-39-percent
+  - migration-advisory-committee-2025-temporary-better-for-lower-earners
 figure:
   kind: dataTable
   title: 'Skilled workers'' fiscal gain'

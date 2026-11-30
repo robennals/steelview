@@ -2,12 +2,12 @@
 formerly: decisions-law-and-diplomacy/ceasefire-incidents
 sources:
   # 14
-  - white-house-i-write-today-apprise
-  - white-house-i-write-today-apprise-2
-  - white-house-i-write-apprise-you
-  - institute-study-us-iran-ceasefire-has
-  - congressional-research-june-memorandum-understanding-mou
-  - us-central-centcom-forces-resumed-americas-2
+  - white-house-2026-war-powers-letter-june-9
+  - white-house-2026-war-powers-letter-june-26-28
+  - white-house-2026-war-powers-letter-july-7
+  - isw-2026-ceasefire-effectively-ended
+  - crs-2026-mou-iran-shall-not-develop-weapons
+  - centcom-2026-blockade-135-ships-turned-back
 figure:
   kind: "timeline"
   title: The US–Iran ceasefire record

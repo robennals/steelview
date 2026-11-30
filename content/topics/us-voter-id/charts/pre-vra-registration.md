@@ -1,9 +1,9 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/pre-vra-registration
 sources:
-  - supreme-court-according-estimates-attorney-general
-  - supreme-court-following-chart-compiled-senate
-  - hmso-via-most-glaring-case-londonderry
+  - scotus-1966-katzenbach-black-registration-low
+  - scotus-2013-shelby-registration-1965-vs-2004
+  - cameron-report-1969-derry-franchise-gerrymander
 figure:
   kind: barChart
   title: Black voter registration before 1965

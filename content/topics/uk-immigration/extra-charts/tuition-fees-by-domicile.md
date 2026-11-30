@@ -1,7 +1,7 @@
 ---
 formerly: immigration-economy-and-public-finances/tuition-fees-by-domicile
 sources:
-  - hesa-office-total
+  - office-for-students-2026-tuition-fee-income-totals
 comparison:
   title: 'Who pays UK universities'' course fees'
   subtitle: 'Fee income by where students are domiciled, 2024/25'

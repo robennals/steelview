@@ -2,8 +2,8 @@
 formerly: opinion-and-confidence-in-elections/proof-of-citizenship-by-group
 sources:
   # 5
-  - gallup-u-s-adults-favor
-  - gallup-qn107b-favor-oppose-photo
+  - gallup-2024-84-percent-favor-photo-id
+  - gallup-2024-photo-id-support-by-group
 comparison:
   title: 'Support for proof of citizenship'
   subtitle: 'At first registration, by party and race (Gallup), October 2024'

@@ -1,10 +1,10 @@
 ---
 formerly: immigration-economy-and-public-finances/fast-growth-founders
 sources:
-  - entrepreneurs-network-our-latest-analysis-reveals
-  - entrepreneurs-network-among-founders-co-founders
-  - entrepreneurs-network-nevertheless-migration-observatory-ana
-  - entrepreneurs-network-we-established-list-companies
+  - entrepreneurs-network-2025-54-of-top-100-firms-foreign-founder
+  - entrepreneurs-network-2025-42-percent-of-founders-born-abroad
+  - entrepreneurs-network-2025-foreign-born-16-percent-of-population
+  - entrepreneurs-network-2025-how-top-100-firms-were-chosen
 figure:
   kind: barChart
   title: 'Foreign-born founders of fast-growing firms'

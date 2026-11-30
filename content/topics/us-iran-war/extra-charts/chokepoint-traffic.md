@@ -1,7 +1,7 @@
 ---
 formerly: oil-shipping-and-prices/chokepoint-traffic
 sources:
-  - imf-portwatch-attributes-date-year-month
+  - imf-portwatch-2026-hormuz-daily-transits
 figure:
   kind: smallMultiples
   title: 'Ships a day through each chokepoint'

@@ -2,7 +2,7 @@
 formerly: burdens-of-id-and-citizenship-rules/texas-what-next
 sources:
   # 18
-  - votebeat-study-found-voters-primary
+  - votebeat-2025-texas-mail-rejections-cut-voting
 figure:
   kind: barChart
   title: What rejected Texas mail voters did next

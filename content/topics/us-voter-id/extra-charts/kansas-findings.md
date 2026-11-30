@@ -2,9 +2,9 @@
 formerly: burdens-of-id-and-citizenship-rules/kansas-findings
 sources:
   # 14
-  - united-states-march-before-preliminary-injunction
-  - united-states-evidence-shows-noncitizen-individuals
-  - united-states-there-little-admissible-evidence
+  - kansas-district-court-2018-14770-on-suspense-list
+  - kansas-district-court-2018-67-noncitizens-found
+  - kansas-district-court-2018-little-evidence-on-dpoc
 figure:
   kind: dataTable
   title: 'Kansas: what the court found'

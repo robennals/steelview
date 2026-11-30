@@ -1,10 +1,10 @@
 ---
 formerly: integration-outcomes/gcse-by-ethnicity
 sources:
-  - department-education-pupils-chinese-ethnic-group
-  - department-education-report-education-policy-institute
-  - department-education-students-chinese-ethnic-group
-  - department-education-data-includes-students-state
+  - dfe-2024-gcse-attainment-by-ethnic-group
+  - dfe-2024-white-british-pupils-attainment-gap
+  - dfe-2025-chinese-highest-white-lowest-entry-rate
+  - dfe-2025-higher-education-entry-data-scope
 comparison:
   title: 'GCSE results by ethnic group'
   subtitle: 'Attainment 8 score, England, 2022/23'

@@ -2,7 +2,7 @@
 formerly: voter-id-rules-in-the-us-and-abroad/strict-state-exceptions
 sources:
   # 3
-  - national-conference-georgia-free-voter-id
+  - ncsl-2026-georgia-free-voter-id
 figure:
   kind: dataTable
   title: Free ID and exceptions in strict states

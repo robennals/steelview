@@ -1,14 +1,14 @@
 ---
 formerly: immigration-against-the-long-run/nationality
 sources:
-  - migration-observatory-net-migration-lower-than
-  - office-national-net-migration-eu-nationals
-  - office-national-most-people-immigrating-into
-  - office-national-freedom-movement-between-eu
-  - migration-observatory-although-policy-towards-eu
-  - migration-observatory-because-eu-emigration-driven
-  - office-national-provisionally-estimated-people-made
-  - office-national-provisional-net-migration-non
+  - migration-observatory-2026-net-migration-171000-in-2025
+  - ons-2026-eu-net-migration-minus-42000
+  - ons-2026-non-eu-immigration-627000
+  - ons-2026-free-movement-ended-2021
+  - migration-observatory-2026-eu-net-migration-fell-after-referendum
+  - migration-observatory-2026-eu-emigration-from-pre-brexit-arrivals
+  - ons-2026-immigration-813000-in-2025
+  - ons-2026-non-eu-net-migration-350000
 series:
   title: 'Arrivals by nationality'
   subtitle: 'EU+, non-EU+ and British nationals moving to the UK, 2012–2025'
@@ -25,7 +25,7 @@ series:
       label: '"EU" becomes "EU+", and the method changes'
       note: >-
         ONS: "For estimates up to YE March 2021 this category includes nationals of the countries of the European Union (EU) for each given time period (excluding British nationals)." From year ending June 2021 the same category also includes Norwegian, Icelandic, Liechtenstein and Swiss nationals, and ONS adds: "Comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology."
-  source: office-national-comparisons-between-estimates-before
+  source: ons-2026-pre-2021-comparisons-caution-provisional
   events:
     - period: '2016-06'
       label: EU referendum

@@ -2,7 +2,7 @@
 formerly: voter-id-rules-in-the-us-and-abroad/gb-awareness
 sources:
   # 29
-  - electoral-commission-means-one-voters-who
+  - electoral-commission-2024-one-in-1200-turned-away
 figure:
   kind: barChart
   title: 'UK: awareness of the photo-ID rule'

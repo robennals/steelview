@@ -2,7 +2,7 @@
 formerly: secret-ballot-and-postal-voting-abroad/series
 sources:
   # 17
-  - bundesverfassungsgericht-federal-damit-bedarf-die-erteilung
+  - german-constitutional-court-2013-postal-voting-upheld
 series:
   title: 'Germany: postal voting'
   subtitle: 'Share of Bundestag voters who voted by post, 1957–2025'
@@ -59,7 +59,7 @@ series:
             - {period: '2017', value: 28.6}
             - {period: '2021', value: 47.3}
             - {period: '2025', value: 37.0}
-  source: die-bundeswahlleiterin-wahlberechtigte-mit-wahlschein-wahlen
+  source: bundeswahlleiterin-2025-german-postal-vote-share-since-1957
 observationMarks:
   germany-postal-share-rose: {lines: ["Germany"], at: "2021"}
   germany-no-reason-since-2008: {lines: ["Germany"], from: "2005", to: "2021"}

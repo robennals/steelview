@@ -2,8 +2,8 @@
 formerly: human-and-financial-costs-of-the-war/displacement-and-population
 sources:
   # 3
-  - world-health-key-affected-countries-displaced
-  - world-bank-population-total-iran-islamic
+  - who-2026-iran-displaced-injured-deaths
+  - world-bank-2026-iran-population-92-million
 comparison:
   title: 'People displaced inside Iran'
   subtitle: "WHO's estimate as of 21 July 2026, against Iran's population"

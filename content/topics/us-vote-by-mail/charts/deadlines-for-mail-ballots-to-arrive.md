@@ -1,11 +1,11 @@
 ---
 formerly: ballot-deadlines-and-counting-speed/series
 sources:
-  - national-conference-thirty-five-states-require
-  - supreme-court-mississippi-one-roughly-states
-  - pahrump-valley-ballots-received-clark-washoe
-  - nevada-independent-less-than-percent-ballots
-  - u-s-mail-ballots-were-returned-2
+  - ncsl-2026-mail-ballot-receipt-deadlines
+  - supreme-court-2026-watson-late-ballots-for-legislatures
+  - pahrump-valley-times-2026-nevada-late-ballots-two-percent
+  - nevada-independent-2025-late-ballots-under-one-percent
+  - eac-2025-mail-ballots-swing-states-2024
 series:
   title: 'Deadlines for mail ballots to arrive'
   subtitle: 'Number of states under each deadline rule, 2016–2026'
@@ -34,7 +34,7 @@ series:
       label: 'Kansas deadline blocked'
       note: 'A court injunction keeps Kansas''s three-day window.'
       source: 1
-  source: national-conference-many-states-enacted-policies
+  source: ncsl-2026-receipt-deadline-states-by-year
   readings:
     - id: receipt-deadline-states
       label: 'Number of states'

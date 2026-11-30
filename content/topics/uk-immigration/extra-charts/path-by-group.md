@@ -1,8 +1,8 @@
 ---
 formerly: settlement-and-migrant-status/path-by-group
 sources:
-  - migration-observatory-dependants-people-holding-worker
-  - migration-observatory-worker-visa-main-applicants
+  - migration-observatory-2026-hundreds-of-thousands-fail-work-rule
+  - migration-observatory-2026-756000-worker-main-applicants
 comparison:
   title: 'People on a five-year path to settlement'
   subtitle: 'By visa group, end of 2024, Migration Observatory'

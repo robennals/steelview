@@ -2,13 +2,13 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/in-person
 sources:
   # 4
-  - nbc-news-forty-seven-people-either
-  - us-department-illinois-n-d-investigation
-  - abraham-lincoln-fbi-conducted-extensive-investigation
-  - us-court-day-general-election-hicks
-  - us-attorneys-local-election-results-often
-  - us-court-hayde-succeeded-getting-upon
-  - us-department-alice-mae-yarborough-her
+  - nbc-2008-absentee-fraud-47-convicted
+  - doj-1985-chicago-vote-fraud-convictions
+  - lincoln-library-2016-chicago-vote-fraud-63-convicted
+  - seventh-circuit-1985-election-judges-cast-phantom-votes
+  - us-attorney-missouri-2015-kansas-city-259-convictions
+  - eighth-circuit-1939-kansas-city-ghost-votes
+  - doj-1984-poll-officials-multiple-voting
 figure:
   kind: dataTable
   title: In-person and machine fraud cases

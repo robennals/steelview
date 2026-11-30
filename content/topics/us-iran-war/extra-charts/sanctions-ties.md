@@ -2,11 +2,11 @@
 formerly: outside-attempts-to-change-hostile-regimes/sanctions-ties
 sources:
   # 11
-  - peterson-institute-observations-world-war-i
-  - belfer-center-robert-pape-dartmouth-college
-  - white-rose-new-version-threat-imposition
-  - austrian-institute-covering-period-contains-sanction
-  - drexel-university-among-other-things-they
+  - piie-2008-sanctions-succeed-one-third
+  - belfer-1998-sanctions-success-disputed
+  - white-rose-2014-1412-sanctions-cases
+  - wifo-2024-1547-sanction-cases
+  - drexel-2021-sanctions-succeed-30-50-percent
 figure:
   kind: barChart
   title: How often sanctions succeed

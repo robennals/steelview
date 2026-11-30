@@ -2,9 +2,9 @@
 formerly: decisions-law-and-diplomacy/war-powers-reports-1975-2017
 sources:
   # 11
-  - congressional-research-through-march-presidents-have
-  - white-house-i-acted-pursuant-my
-  - white-house-i-write-today-apprise-3
+  - crs-2019-168-war-powers-reports-one-cited-4a1
+  - white-house-2026-war-powers-letter-march
+  - white-house-2026-war-powers-letter-september
 comparison:
   title: 'War Powers reports to Congress'
   subtitle: 'All reports, and those that started the 60-day clock, 1975–March 2017'

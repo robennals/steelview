@@ -1,7 +1,7 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/aid-at-home
 sources:
-  - foreign-commonwealth-refugees-donor-countries-sector
+  - fcdo-2026-in-donor-refugee-costs-defined
 series:
   title: UK aid spent on refugees in the UK
   subtitle: Share of the overseas aid budget, 2021–2025
@@ -12,7 +12,7 @@ series:
     to: "2025"
     note: Table C11 begins in 2021.
   breaks: []
-  source: foreign-commonwealth-year-total-idrc-oda
+  source: fcdo-2026-in-donor-refugee-costs-by-year
   readings:
     - id: aid-at-home-share
       valuesFrom: FCDO, Statistics on International Development 2025 chart tables, Table C11

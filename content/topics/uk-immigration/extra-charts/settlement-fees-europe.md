@@ -1,10 +1,10 @@
 ---
 formerly: settlement-and-migrant-status/settlement-fees-europe
 sources:
-  - royal-society-visa-holders-incur-when
-  - royal-society-settlement-fees-payable-applicant
-  - royal-society-costs-settlement-across-leading
-  - home-office-country-overseas-fee-category
+  - royal-society-2025-uk-settlement-336-percent-dearer
+  - royal-society-2025-uk-settlement-fee-3029
+  - royal-society-2025-settlement-costs-europe-table
+  - home-office-2026-ilr-fee-3226
 comparison:
   title: 'Cost of permanent residence'
   subtitle: 'Applicant fees, UK and European science nations, 2025'

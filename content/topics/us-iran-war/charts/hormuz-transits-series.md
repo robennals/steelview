@@ -2,17 +2,17 @@
 formerly: oil-shipping-and-prices/hormuz-transits-series
 sources:
   # 8
-  - us-energy-oil-flow-through-strait
-  - us-central-commander-u-s-central
-  - institute-study-several-shipping-maritime-security
-  - reuters-via-us-began-enforcing-blockade
-  - robert-strauss-percent-ships-attacked-during
-  - hengaw-organization-war-began-morning-saturday
-  - institute-study-iran-has-continuously-made
-  - white-house-these-efforts-led-my
-  - white-house-military-action-commenced-september
-  - associated-press-but-trump-social-media
-  - us-energy-table-volume-crude-oil
+  - eia-2025-hormuz-carries-20-percent-of-oil
+  - centcom-2026-1-5-billion-barrels-escorted
+  - isw-2026-ship-attacks-pressure-on-us
+  - reuters-2026-blockade-cuts-iran-oil-exports
+  - strauss-center-2026-tanker-war-few-sunk
+  - hengaw-2026-war-began-28-february
+  - isw-2026-blockade-resumes-helped-secure-mou
+  - white-house-2026-mou-signed-june-17
+  - white-house-2026-september-strikes-on-tankers
+  - ap-2026-trump-no-strikes-before-midterms
+  - eia-2026-hormuz-flows-by-quarter
 series:
   title: 'Ships passing through the Strait of Hormuz'
   subtitle: 'Ships a day, monthly average, January 2019 – October 2026'
@@ -51,7 +51,7 @@ series:
     - period: '2026-10-08'
       label: 'President pledges no strikes before the midterms'
       source: 10
-  source: imf-portwatch-attributes-date-year-month
+  source: imf-portwatch-2026-hormuz-daily-transits
   readings:
     - id: hormuz-transits
       label: 'Ships a day, monthly average'

@@ -1,7 +1,7 @@
 ---
 formerly: safe-and-legal-routes/refugees-worldwide
 sources:
-  - united-nations-who-refugees-where-they
+  - united-nations-2026-most-refugees-in-neighbouring-countries
 figure:
   kind: dataTable
   title: Where refugees live, worldwide

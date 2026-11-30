@@ -1,17 +1,17 @@
 ---
 formerly: removals-and-what-stops-them/series
 sources:
-  - home-office-returns-uk-latest-year
-  - home-office-there-were-enforced-returns
-  - home-office-ye-june-there-were-2
-  - home-office-ye-june-there-were-3
-  - home-office-statistics-section-show-number
-  - migration-observatory-around-people-without-right
-  - migration-observatory-initial-decline-returns-late
-  - migration-observatory-higher-enforcement-costs-fewer
-  - migration-observatory-legal-challenges-increase-legal
-  - migration-observatory-cooperation-origin-countries-often
-  - migration-observatory-formal-deal-however-neither
+  - home-office-2026-76pc-of-returns-voluntary
+  - home-office-2026-enforced-returns-up-7pc
+  - home-office-2026-voluntary-returns-up-9pc
+  - home-office-2026-12568-asylum-related-returns
+  - home-office-2026-returns-counts-events
+  - migration-observatory-2026-38000-left-in-2025
+  - migration-observatory-2026-returns-decline-causes
+  - migration-observatory-2026-enforcement-resources-fell
+  - migration-observatory-2026-legal-challenges-cut-returns
+  - migration-observatory-2026-origin-cooperation-essential
+  - migration-observatory-2026-return-deals-little-effect
 series:
   title: 'Returns from the UK, by type'
   subtitle: '2004–2025'
@@ -32,7 +32,7 @@ series:
       label: One-off data matching of voluntary returns
       note: >-
         Home Office: "For the financial year 2016/17 (from 1st April 2016 to 31st March 2017), 'other verified returns' include non-visa nationals matched against records with no valid leave in the UK to establish as a proxy those leaving the UK without informing the immigration authorities. These returns have been included as part of a one-off data matching exercise."
-  source: home-office-ret-returns-uk-type
+  source: home-office-2026-returns-by-type-table
   readings:
     - id: returns
       label: Returns by type

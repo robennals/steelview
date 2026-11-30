@@ -2,9 +2,9 @@
 formerly: voter-id-rules-in-the-us-and-abroad/canada-nonvoters
 sources:
   # 34
-  - statistics-canada-during-federal-election-non
-  - statistics-canada-among-canadians-who-did
-  - statistics-canada-among-canadians-who-did-2
+  - statcan-2016-8-percent-process-reasons
+  - statcan-2020-5-percent-process-reasons
+  - statcan-2022-7-percent-process-reasons
 series:
   title: 'Canada: non-voters citing process reasons'
   subtitle: 'Main reason for not voting, federal elections 2015–2021'
@@ -17,7 +17,7 @@ series:
     note: >-
       Statistics Canada's Labour Force Survey supplement for Elections Canada. The 2011 release did not report an electoral-process category, and no release for the April 2025 election was found. The ID-only share is not published in these releases.
   breaks: []
-  source: statistics-canada-among-canadians-who-did-2
+  source: statcan-2022-7-percent-process-reasons
   readings:
     - id: canada-process-reasons
       label: 'Share of non-voters'

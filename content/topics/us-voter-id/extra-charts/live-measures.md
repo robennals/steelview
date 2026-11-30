@@ -2,21 +2,21 @@
 formerly: federal-and-state-power-over-voting-rules/live-measures
 sources:
   # 25
-  - just-news-house-representatives-wednesday-night
-  - united-states-vote-number-vote-date
-  - federal-register-i-within-days-date
-  - u-s-permanently-enjoined-taking-any
-  - civil-rights-however-remaining-states-court
-  - civil-rights-july-district-judge-casper
-  - federal-register-shall-take-appropriate-action
-  - supreme-court-order-internal-directive-president
-  - opb-npr-siding-trump-administration-courts
-  - opb-npr-his-appeal-sauer-wrote
-  - opb-npr-then-dhs-overhauled-save
-  - national-conference-requirements-voters-show-some
-  - national-conference-thirty-six-states-have
-  - national-conference-year-four-states-required
-  - american-democracy-oct-u-s-supreme
+  - just-the-news-2026-house-passes-save-america
+  - senate-2026-voter-id-bill-cloture-fails
+  - federal-register-2025-eo-requires-dpoc-on-form
+  - dc-district-court-2025-eo-form-change-enjoined
+  - clearinghouse-2026-eo-exceeded-president-authority
+  - clearinghouse-2026-eo-dpoc-permanently-enjoined
+  - federal-register-2026-eo-citizen-lists-to-states
+  - scotus-2026-trump-v-california-internal-directive
+  - npr-2026-court-allows-save-inquiries
+  - npr-2026-sauer-says-order-hinders-checks
+  - npr-2026-save-linked-to-social-security
+  - ncsl-2021-canvass-13-to-34-states
+  - ncsl-2026-14-states-no-id-request
+  - ncsl-2026-four-states-added-dpoc
+  - american-democracy-minute-2026-nh-student-id-ban-allowed
 figure:
   kind: dataTable
   title: Live federal measures on ID

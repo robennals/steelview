@@ -1,18 +1,18 @@
 ---
 formerly: settlement-and-migrant-status/universal-credit-by-status
 sources:
-  - department-work-july-people-uc-were
-  - department-work-there-were-million-people
-  - department-work-cta-uk-ireland-right
-  - department-work-overall-employment-rate-uc
-  - department-work-immigration-nationality-section-these
-  - migration-observatory-our-estimates-non-eu
-  - home-office-department-work-pensions-dwp
-  - ministry-housing-most-lead-tenants-households
-  - ministry-housing-lead-tenants-nationality-outside
-  - ministry-housing-households-housing-register-had
-  - migration-observatory-more-conservative-estimate-can
-  - migration-observatory-precise-number-non-eu
+  - dwp-2025-universal-credit-share-by-immigration-status
+  - dwp-2025-8-million-on-universal-credit
+  - dwp-2025-96-percent-of-uc-british-or-settled
+  - dwp-2025-uc-employment-rate-by-status
+  - dwp-2025-immigration-data-in-development
+  - migration-observatory-2025-ilr-estimates-not-comparable-to-uc
+  - home-office-2025-213000-settled-migrants-on-uc
+  - mhclg-2025-89-percent-of-new-tenants-uk-nationals
+  - mhclg-2025-non-eea-new-tenants-rose-to-9-percent
+  - mhclg-2025-3-percent-of-register-under-immigration-control
+  - migration-observatory-2025-conservative-settlement-estimate-method
+  - migration-observatory-2025-622000-to-820000-non-eu-settled
 comparison:
   title: 'Universal Credit by immigration status'
   subtitle: 'People receiving it, Great Britain, July 2025'

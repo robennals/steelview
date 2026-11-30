@@ -1,17 +1,17 @@
 ---
 formerly: immigration-economy-and-public-finances/earnings-by-route
 sources:
-  - home-office-financial-year-median-annual
-  - home-office-table-median-annual-adjusted
-  - home-office-financial-year-median-annual-2
-  - home-office-financial-year-least-main
-  - home-office-caution-advised-when-comparing
-  - office-national-median-gross-annual-earnings
-  - migration-observatory-most-recent-very-large
-  - migration-observatory-example-while-non-eu
-  - migration-observatory-entry-year-earnings-then
-  - migration-observatory-includes-both-full-time
-  - migration-observatory-eu-origin-migrants-who
+  - home-office-2025-median-earnings-by-work-route
+  - home-office-2025-care-worker-earnings-by-occupation
+  - home-office-2025-family-visa-median-earnings-20200
+  - home-office-2025-share-of-workers-with-paye-earnings
+  - home-office-2025-caution-comparing-earnings-by-route
+  - ons-2024-median-full-time-pay-37430
+  - migration-observatory-2026-recent-cohorts-earn-95-percent-average
+  - migration-observatory-2026-recent-entrants-pass-median-faster
+  - migration-observatory-2026-entry-earnings-fell-in-2025
+  - migration-observatory-2026-earnings-data-mix-full-and-part-time
+  - migration-observatory-2026-60-percent-non-eu-2015-still-on-payroll
 comparison:
   title: 'Median earnings by visa route'
   subtitle: 'People granted UK entry visas, against UK full-time median, 2023/24'

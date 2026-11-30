@@ -1,14 +1,14 @@
 ---
 formerly: integration-outcomes/attitudes-homosexuality
 sources:
-  - channel-4-do-not-believe-homosexuality
-  - channel-4-agree-wives-should-always
-  - channel-4-large-majority-british-muslims
-  - henry-jackson-only-say-would-undesirable
-  - kashyap-lewis-like-other-youth-muslim
-  - kashyap-lewis-notably-muslim-youth-most
-  - henry-jackson-j-l-partners-polled
-  - department-culture-adults-agreed-many-people
+  - channel-4-2016-52-percent-oppose-legal-homosexuality
+  - channel-4-2016-39-percent-say-wives-should-obey
+  - channel-4-2016-86-percent-of-muslims-feel-belonging
+  - henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
+  - kashyap-lewis-2012-muslim-youth-liberalising-attitudes
+  - kashyap-lewis-2012-muslim-youth-conservative-on-homosexuality
+  - henry-jackson-society-2024-muslim-poll-method
+  - dcms-2026-40-percent-trust-neighbours
 comparison:
   title: 'Views on outlawing homosexuality'
   subtitle: 'British Muslims and the general public, one 2024 poll'

@@ -2,23 +2,23 @@
 formerly: federal-and-state-power-over-mail-voting/federal-actions
 sources:
   # 5
-  - supreme-court-we-asked-decide-whether
-  - congressional-research-september-senator-klobuchar-introduce
-  - united-states-not-agreed-motion-invoke
-  - just-news-house-representatives-wednesday-night
-  - american-democracy-july-22nd-house-passed
-  - united-states-vote-number-vote-date
-  - federal-register-united-states-postal-service
-  - supreme-court-order-internal-directive-president
-  - supreme-court-courts-disposition-application-does
-  - supreme-court-todays-decision-does-not
-  - supreme-court-application-stay-presented-justice
-  - brennan-center-august-district-court-granted
-  - supreme-court-mississippi-one-roughly-states-2
-  - civil-rights-july-district-judge-casper
-  - national-conference-thirty-five-states-require-2
-  - national-conference-eight-states-washington-d-2
-  - national-conference-table-absentee-mail-voting
+  - supreme-court-2023-legislatures-subject-to-state-courts
+  - crs-2021-freedom-to-vote-act-cloture-failed
+  - senate-2022-voting-rights-cloture-failed
+  - just-the-news-2026-house-passes-save-america-act
+  - american-democracy-minute-2026-save-act-would-end-all-mail
+  - senate-2026-voter-id-cloture-failed
+  - federal-register-2026-postal-ballot-rule-order
+  - supreme-court-2026-order-is-internal-directive
+  - supreme-court-2026-order-stay-lawfulness-undecided
+  - supreme-court-2026-dissent-lawfulness-not-addressed
+  - supreme-court-2026-postal-rule-stay-denied
+  - brennan-center-2026-postal-ballot-rule-blocked
+  - supreme-court-2026-watson-holding-late-ballots-allowed
+  - clearinghouse-2026-deadline-order-permanently-enjoined
+  - ncsl-2026-states-ending-late-ballot-windows
+  - ncsl-2026-oregon-all-mail-by-initiative
+  - ncsl-2026-no-excuse-and-deadline-states-by-year
 figure:
   kind: timeline
   title: 'Federal moves on mail voting'

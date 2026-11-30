@@ -2,8 +2,8 @@
 formerly: voter-id-rules-in-the-us-and-abroad/early-voting-strict-states
 sources:
   # 2
-  - national-conference-strict-voters-without-acceptable
-  - national-conference-april-states-district-columbia
+  - ncsl-2026-id-laws-by-state
+  - ncsl-2026-47-states-offer-early-voting
 comparison:
   title: Early voting in strict-photo-ID states
   subtitle: 'Days before Election Day it can start, 2026 general-election rules'

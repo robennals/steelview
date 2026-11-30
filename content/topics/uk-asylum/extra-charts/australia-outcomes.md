@@ -1,10 +1,10 @@
 ---
 formerly: deterrence-and-protection-policies/australia-outcomes
 sources:
-  - kaldor-centre-table-location-people-transferred
-  - kaldor-centre-australia-transferred-approximately-people
-  - kaldor-centre-since-its-reintroduction-eighteen
-  - refugee-council-table-what-has-happened
+  - kaldor-centre-2021-people-transferred-offshore-table
+  - kaldor-centre-2021-4180-transferred-offshore
+  - kaldor-centre-2021-eighteen-died-offshore
+  - refugee-council-of-australia-2026-offshore-outcomes-table
 comparison:
   title: 'Australia: people sent offshore'
   subtitle: 'Sent to Nauru or Papua New Guinea in 2012–2014, as of January 2021'

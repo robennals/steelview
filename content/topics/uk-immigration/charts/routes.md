@@ -1,16 +1,16 @@
 ---
 formerly: immigration-against-the-long-run/routes
 sources:
-  - office-national-provisionally-estimated-people-made
-  - migration-observatory-net-migration-lower-than
-  - home-office-health-care-worker-visas
-  - office-national-net-migration-eu-nationals
-  - office-national-provisional-net-migration-non
-  - office-national-when-looking-reasons-immigration
-  - office-national-ye-december-non-eu
-  - office-national-number-people-immigrating-asylum
-  - migration-observatory-asylum-accounted-further-non
-  - migration-observatory-ons-estimates-dating-back
+  - ons-2026-immigration-813000-in-2025
+  - migration-observatory-2026-net-migration-171000-in-2025
+  - home-office-2026-care-visas-fell-before-changes
+  - ons-2026-eu-net-migration-minus-42000
+  - ons-2026-non-eu-net-migration-350000
+  - ons-2026-47-percent-non-eu-came-to-study
+  - ons-2026-159000-former-students-emigrated
+  - ons-2026-asylum-immigration-stable-88000
+  - migration-observatory-2026-asylum-14-percent-of-non-eu-inflow
+  - migration-observatory-2026-british-net-emigration-136000
 series:
   title: 'Net migration by route and nationality'
   subtitle: 'Non-EU+ by reason for coming, EU+ and British, 2019–2025'
@@ -27,7 +27,7 @@ series:
       label: '"EU" becomes "EU+", and the method changes'
       note: >-
         ONS: "Comparisons between estimates before and after June 2021 should be treated with caution because of changes in methodology." British estimates before this date rest on the International Passenger Survey, which ONS says undercounted British emigration.
-  source: office-national-table-4b-long-term
+  source: ons-2026-non-eu-migration-by-reason-table
   events:
     - period: '2022'
       label: Ukraine routes open
@@ -46,7 +46,7 @@ series:
       valueLabel: Net long-term migration (arrivals minus departures)
       note: >-
         Non-EU+ lines come from Table 4b, by the reason a person originally came, so a student who leaves counts against Study. "Ukraine scheme" and "BN(O) route" are Table 4b's humanitarian sub-columns; "Other non-EU+" combines its resettlement and "other" columns. EU+ and British lines and the total come from Table 1. All values are rounded to the nearest thousand by ONS, so the parts can differ from the total by up to 2,000. Figures for the last four periods are provisional.
-      source: office-national-table-long-term-international
+      source: ons-2026-migration-by-nationality-table
       lines:
         - name: Work
           points:

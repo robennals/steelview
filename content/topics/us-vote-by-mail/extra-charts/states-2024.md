@@ -1,10 +1,10 @@
 ---
 formerly: mail-ballot-rejection-and-signature-checks/states-2024
 sources:
-  - u-s-states-reported-transmitting-mail
-  - u-s-overview-table-mail-voting-2
-  - national-conference-thirty-two-states-puerto
-  - national-conference-eight-states-washington-d-3
+  - eac-2025-all-mail-states-rejection-no-different
+  - eac-2025-mail-rejections-by-state-2024
+  - ncsl-2026-how-states-verify-mail-ballots
+  - ncsl-2026-eight-all-mail-states
 comparison:
   title: Mail ballots not counted, by state
   subtitle: Share of returned mail ballots, 2024 general election

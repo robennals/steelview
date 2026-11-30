@@ -2,9 +2,9 @@
 formerly: decisions-law-and-diplomacy/gallup-june-by-party
 sources:
   # 28
-  - pew-research-around-two-thirds-americans
-  - gallup-results-based-telephone-interviews
-  - quinnipiac-university-fifty-three-percent-voters
+  - pew-2026-65-percent-disapprove-october
+  - gallup-2026-63-percent-disapprove-of-war
+  - quinnipiac-2026-53-percent-oppose-war
 figure:
   kind: compositionBar
   valuesFrom: "Gallup's final topline, question 24, party table"

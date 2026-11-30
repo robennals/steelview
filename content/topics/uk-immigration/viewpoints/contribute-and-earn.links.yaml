@@ -15,11 +15,17 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: Skilled workers outside health and care add hundreds of thousands of pounds each
-        href: "#quote-migration-advisory-sw-excl-h-c"
+        quotes:
+          - id: migration-advisory-committee-2025-skilled-workers-plus-689000
+            highlight: "For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value"
       - phrase: among skilled workers outside health and care, the top tenth of earners provide almost two-fifths of it
-        href: "#quote-migration-advisory-we-estimate-top-earners"
+        quotes:
+          - id: migration-advisory-committee-2025-top-tenth-give-39-percent
+            highlight: "We estimate that the top 10% of earners in the SW (excl. H&C) cohort … account for 39% of the total contribution of this cohort"
       - phrase: for lower earners, a temporary stay is better for the public purse than a permanent one
-        href: "#quote-migration-advisory-among-lower-earning-skilled"
+        quotes:
+          - id: migration-advisory-committee-2025-temporary-better-for-lower-earners
+            highlight: Among the lower-earning skilled worker groups, temporary migration will be more beneficial than permanent migration from a fiscal perspective.
     verification:
       status: verified
       textHash: 36f97d801675
@@ -31,17 +37,29 @@ cards:
       title: UK work visas issued
     citations:
       - phrase: In 2020 the skill bar for a work visa was cut to A-level, and in 2022 care workers were added
-        href: "#quote-home-office-recent-significant-increases-followed,home-office-figure-shows-between-ye,migration-advisory-july-government-raised-skill"
+        quotes:
+          - id: home-office-2025-2020-system-cut-skills-threshold
+            highlight: "new immigration policies in 2020 … reducing the overall skills threshold for migration from degree-level (Regulated Qualifications Framework Level 6 or RQF 6) to A-Level-equivalent (RQF 3)"
+          - id: home-office-2026-work-visas-peaked-at-613627
+            highlight: Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce
       - phrase: At the peak, health and care visas went to more family members than workers
-        href: "#quote-migration-advisory-between-october-september-latest"
+        quotes:
+          - id: migration-advisory-committee-2023-care-visa-dependant-ratio-1-21
+            highlight: Between October 2022 to September 2023 (the latest available data point), there have been 173,900 dependants on the H&CW visa. Over this period, the dependant ratio for those on the H&CW visa was 1.21 compared to 0.77 for other occupations on the SW visa
       - phrase: The Home Office cancelled a record number of employers' licences to hire migrants
-        href: "#quote-home-office-between-july-june-licences,home-office-licences-have-been-revoked"
+        quotes:
+          - id: home-office-2025-1948-sponsor-licences-revoked
+            highlight:
+              - Between July 2024 and June 2025, 1,948 licences allowing companies to bring in migrant workers were revoked – more than double the number in the previous 12 months (937).
+              - Based on current trends, sponsor revocations for this year are expected to exceed the record high once again.
       - phrase: adult social care among the worst sectors
-        href: "#quote-home-office-between-july-june-licences"
+        quotes:
+          - id: home-office-2025-1948-sponsor-licences-revoked
+            highlight: Adult social care, hospitality, retail and construction are among the sectors with the highest levels of abuse, data shows.
       - phrase: cancellations, as a share of employers with licences, are only back to their mid-2010s level
-        href: "#quote-uk-visas-sc-action-taken-against,home-office-between-july-june-licences,home-office-licences-have-been-revoked,migration-advisory-underfunding-consequential-low-pay"
+        href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
       - phrase: the number of those employers roughly quadrupled
-        href: "#quote-uk-visas-sp-number-sponsoring-organisations,uk-visas-sc-action-taken-against"
+        href: "#chart-sponsor-revocations/skilled-sponsors-quadrupled"
     verification:
       status: verified
       textHash: d0934178ec91
@@ -53,15 +71,29 @@ cards:
       title: Adult social care workforce
     citations:
       - phrase: care vacancies have not risen
-        href: "#quote-skills-care-march-april-sol-replaced,skills-care-estimated-number-internationally-recruited,skills-care-between-april-june-there,skills-care-march-august-vacancy-rate"
+        quotes:
+          - id: skills-for-care-2026-2024-sponsorship-restrictions
+            highlight: Following these changes, the estimated number of people starting direct care providing roles in the independent sector, after having arrived in the UK, showed a large decrease from 105,000 in 2023/24, to 30,000 in 2025/26.
+          - id: skills-for-care-2026-vacancy-rate-steady-near-6-percent
+            highlight: From March to August 2026, the vacancy rate has stayed consistently between 6.4% and 6.1%.
       - phrase: care-worker visas collapsed in late 2023
-        href: "#quote-home-office-number-work-visas-issued,home-office-impact-volume-health-care"
+        quotes:
+          - id: home-office-2026-work-visas-fell-after-scrutiny
+            highlight: The number of work visas issued began to fall towards the end of 2023, driven by a decrease in Health and Care Worker visas
+          - id: home-office-2025-care-visas-fell-68-percent
+            highlight: total visas issued for main applicants and dependants fell by 68% to 110,800 from 2023 to 2024
       - phrase: once officials checked employers more closely
-        href: "#quote-home-office-number-work-visas-issued"
+        quotes:
+          - id: home-office-2026-work-visas-fell-after-scrutiny
+            highlight: due to more scrutiny applied by the Home Office to employers in the health and social care sector
       - phrase: the British share of care jobs is still falling
-        href: "#quote-skills-care-domestic-recruitment-remains-challenging"
+        quotes:
+          - id: skills-for-care-2026-british-share-fell-to-67-percent
+            highlight: The overall number of posts filled by British workers across all job roles decreased from 85% of the workforce in 2020/21, to 67% in 2025/26. This is a decrease of 130,000 posts over the period, including 40,000 over the last year.
       - phrase: care pay sits just above the legal minimum
-        href: "#quote-skills-care-median-hourly-rate-care"
+        quotes:
+          - id: skills-for-care-2026-care-pay-39p-above-minimum
+            highlight: The median hourly rate for care workers and support workers in March 2026 was £12.60, which was 39p higher than the National Living Wage (NLW) (£12.21).
     verification:
       status: verified
       textHash: 4407d77684ab
@@ -73,9 +105,11 @@ cards:
       title: Asylum claims by route held before
     citations:
       - phrase: In 2025, almost two in five people claiming asylum had held a visa, up from under a third before 2020
-        href: "#quote-home-office-ye-june-people-claimed,home-office-asylum-seekers-held-visa,home-office-asylum-seekers-arrived-small,home-office-increase-claims-people-who"
+        href: "#chart-asylum-prior-route/visa-holders-two-in-five-claims"
       - phrase: Claims from people on the graduate visa more than doubled in a year
-        href: "#quote-home-office-number-people-who-held"
+        quotes:
+          - id: home-office-2026-study-claims-fell-graduate-doubled
+            highlight: Most of this increase was driven by claims from Graduate visas, which more than doubled to 5,130 while claims from all other work visas fell 9% to 9,021.
     verification:
       status: verified
       textHash: a8fd625becb1
@@ -83,11 +117,19 @@ cards:
   - heading: Settlement should follow contribution
     citations:
       - phrase: most of the benefits that people on temporary visas cannot claim
-        href: "#quote-house-commons-immigrants-temporary-permission-uk"
+        quotes:
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits. Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
       - phrase: Hundreds of thousands would not yet meet the proposed rule that they be in work
-        href: "#quote-migration-observatory-dependants-people-holding-worker"
+        quotes:
+          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
+            highlight: Hundreds of thousands of migrants would therefore currently not be eligible for settlement under the proposed mandatory employment rule.
       - phrase: a ten-year standard wait would make Britain an outlier among rich countries
-        href: "#quote-house-commons-changes-will-make-uk,migration-observatory-several-other-european-countries"
+        quotes:
+          - id: home-affairs-committee-2026-ten-years-makes-uk-an-outlier
+            highlight: The changes will make the UK an outlier among most high-income countries, where the standard settlement period is usually five years for those who have a path to settlement
+          - id: migration-observatory-2026-ten-years-more-restrictive-than-most
+            highlight: For those who do have a path to permanent status, a ten-year standard route to settlement for most migrants would make the UK more restrictive than most other high-income countries, though comparable to Switzerland and Japan.
     verification:
       status: verified
       textHash: d2d0ee09ae11
@@ -95,7 +137,7 @@ cards:
   - heading: So select hard, police each route, and make settlement earned
     citations:
       - phrase: The routes for the most talented are a small slice of work visas
-        href: "#quote-home-office-outcomes-applications-entry-clearance,home-office-recent-significant-increases-followed,home-office-figure-shows-between-ye,migration-advisory-july-government-raised-skill,home-office-there-were-visas-issued"
+        href: "#chart-uk-work-visas-issued/talent-routes-are-small"
     verification:
       status: verified
       textHash: 9154fe1e3bae

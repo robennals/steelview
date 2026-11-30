@@ -2,9 +2,9 @@
 formerly: iran-government-and-its-people/iran-execution-counters
 sources:
   # 25
-  - amnesty-international-amnesty-international-recorded-executi
-  - amnesty-international-iran-executed-more-individuals
-  - iran-human-execution-trends-last-years
+  - amnesty-2026-executions-highest-since-1981
+  - amnesty-2025-iran-executed-972
+  - ihrngo-2026-executions-by-year-2008-2025
 figure:
   kind: barChart
   title: Executions in Iran, by counter

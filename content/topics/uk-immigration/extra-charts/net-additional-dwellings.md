@@ -1,10 +1,10 @@
 ---
 formerly: immigration-housing-and-public-services/series
 sources:
-  - office-national-projected-increase-equates-average
-  - ministry-housing-annual-housing-supply-england
-  - ministry-housing-can-seen-figure-table
-  - office-national-net-migration-ye-december
+  - ons-2025-242000-extra-households-a-year
+  - mhclg-2025-208600-net-additional-dwellings
+  - mhclg-2025-net-additions-history
+  - ons-2026-net-migration-down-from-944000-peak
 series:
   title: 'Net additional dwellings'
   subtitle: 'England, financial years 1991-92 to 2024-25'
@@ -25,7 +25,7 @@ series:
       label: Figures recalibrated to the 2021 Census
       note: >-
         MHCLG: "Figures for 2011-12 to 2020-21 have been previously revised, as scheduled, to calibrate to the Census 2021 dwelling count."
-  source: ministry-housing-table-net-additional-dwellings
+  source: mhclg-2025-net-additional-dwellings-table
   readings:
     - id: dwellings
       label: Net additional dwellings

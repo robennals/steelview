@@ -1,8 +1,8 @@
 ---
 formerly: immigration-housing-and-public-services/government-investment-oecd-2024
 sources:
-  - oecd-annual-government-non-financial
-  - oecd-annual-gdp-components-expenditure
+  - oecd-2026-government-investment-national-currency
+  - oecd-2026-gdp-expenditure-dataset
 comparison:
   title: 'Government investment across the OECD'
   subtitle: 'Share of GDP, 2024'

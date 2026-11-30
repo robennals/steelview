@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/georgia-confidence
 sources:
   # 17
-  - mit-election-there-were-few-reports
+  - mit-election-lab-2024-georgia-few-voting-problems
 series:
   title: 'Georgia: confidence in the statewide count'
   subtitle: 'Vote counted as intended, by party, 2020–2022'
@@ -18,7 +18,7 @@ series:
       label: 'Georgia SB 202 enacted'
       note: 'Tightened ID rules for mail ballots.'
       source: 1
-  source: mit-election-figure-state-level-voter
+  source: mit-election-lab-2024-georgia-gop-confidence-rebounds
   readings:
     - id: georgia-statewide-count
       label: 'Confident in the statewide count'

@@ -1,8 +1,8 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/black-registration-2004
 sources:
-  - supreme-court-following-chart-compiled-senate
-  - georgia-public-final-day-voter-registration
+  - scotus-2013-shelby-registration-1965-vs-2004
+  - gpb-2018-53000-registrations-on-hold
 figure:
   kind: barChart
   title: Black and white registration, 2004

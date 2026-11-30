@@ -15,7 +15,9 @@ cards:
       title: Settled, and on a path to settlement
     citations:
       - phrase: About 2.2 million people were on a five-year path to it at the end of 2024
-        href: "#quote-migration-observatory-around-million-people-all,migration-observatory-around-million-people-held"
+        quotes:
+          - id: migration-observatory-2026-2-2-million-on-5-year-paths
+            highlight: Around 2.2 million people – 53% of all those on temporary visas at the end of 2024 – held temporary visas that currently have a 5-year path to settlement.
     verification:
       status: verified
       textHash: 81ca6a91d720
@@ -23,13 +25,21 @@ cards:
   - heading: The government now proposes to make them wait longer, part-way through
     citations:
       - phrase: The government proposes applying a longer wait to everyone here who has not yet settled
-        href: "#quote-home-office-crucially-these-every-other,home-office-we-will-not-would,electronic-immigration-i-am-very-aware"
+        quotes:
+          - id: home-office-2025-changes-apply-to-everyone-without-ilr
+            highlight: we propose to apply these changes to everyone in the country today who has not already received indefinite leave to remain. This would mean that those who are due to reach settlement in the coming months and years would be subject to the new requirements for earned settlement
       - phrase: Most adult dependants of skilled workers would face the ten-year route
-        href: "#quote-migration-observatory-median-earnings-were-among"
+        quotes:
+          - id: migration-observatory-2026-dependant-earnings-imply-ten-year-route
+            highlight: Median earnings were £30,200 among employed Skilled Worker dependants in 2023/4, and £22,100 for Health & Care dependants. Most would thus be expected to face a ten-year route.
       - phrase: Hundreds of thousands would not yet meet the proposed rule that they be in work
-        href: "#quote-migration-observatory-dependants-people-holding-worker"
+        quotes:
+          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
+            highlight: Hundreds of thousands of migrants would therefore currently not be eligible for settlement under the proposed mandatory employment rule.
       - phrase: the Home Secretary is still deciding whether to protect some of them
-        href: "#quote-electronic-immigration-i-am-very-aware"
+        quotes:
+          - id: ein-2026-home-secretary-on-2022-arrivals-certainty
+            highlight: Later this year we will set out the new policy on settlement, taking into account all the consultation responses we have had, as well as any transitional arrangements we might decide to implement.
     verification:
       status: verified
       textHash: acbde29a18e5
@@ -37,15 +47,29 @@ cards:
   - heading: Britain has usually let people already on a route finish it
     citations:
       - phrase: The High Court ruled in 2008 that changing the scheme midway was "conspicuous unfairness and an abuse of power"
-        href: "#quote-high-court-i-do-not-accept,high-court-i-find-terms-scheme,high-court-i-am-unable-see"
+        quotes:
+          - id: high-court-2008-hsmp-made-clear-representation
+            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
+          - id: high-court-2008-no-public-interest-outweighs-unfairness
+            highlight: I am unable to see a sufficient public interest which outweighs the unfairness, which I am satisfied the changes visit upon those already admitted under the programme. … Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
       - phrase: MPs found it "common" for the Home Office to protect people already on a route
-        href: "#quote-house-commons-common-home-office-apply,house-commons-we-agree-government-needs"
+        quotes:
+          - id: home-affairs-committee-2026-transitional-protection-is-common
+            highlight: It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules—so that immigrants are covered by the rules that were in place at the time they received their visa
       - phrase: For Hong Kong's British Nationals (Overseas), the government called the route a "historic and moral commitment"
-        href: "#quote-legislation-gov-secretary-state-may-revoke,legislation-gov-secretary-state-may-revoke-2,high-court-i-find-terms-scheme,high-court-i-am-unable-see,home-office-spike-settlement-due-large,home-office-changes-introduced-which-extended,home-office-united-kingdom-will-create,home-office-after-years-uk-provided,gov-uk-after-years-you-may,home-office-crucially-these-every-other,home-office-we-will-not-would,house-commons-common-home-office-apply,house-commons-not-unprecedented-apply-changes,house-commons-not-clear-applying-these,electronic-immigration-i-am-very-aware,high-court-i-do-not-accept,house-commons-we-agree-government-needs"
+        quotes:
+          - id: home-office-2020-bno-route-historic-moral-commitment
+            highlight: The United Kingdom will create a new bespoke immigration route for British Nationals (Overseas) (BN(O) citizens) from Hong Kong, reflecting the unique and unprecedented circumstances in Hong Kong and the UK’s historic and moral commitment to BN(O) citizens.
       - phrase: the skilled-worker guidance says only that people "may be able to apply"
-        href: "#quote-gov-uk-after-years-you-may,home-office-united-kingdom-will-create,home-office-after-years-uk-provided"
+        quotes:
+          - id: ukvi-2026-skilled-worker-may-settle-after-5-years
+            highlight: After 5 years, you may be able to apply to settle permanently in the UK
       - phrase: rules have sometimes been changed for people already here
-        href: "#quote-house-commons-common-home-office-apply,house-commons-we-agree-government-needs"
+        quotes:
+          - id: home-affairs-committee-2026-transitional-protection-is-common
+            highlight: but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
+          - id: home-affairs-committee-2026-retrospective-change-not-unprecedented
+            highlight: It is not unprecedented to apply changes to people who are already in the immigration system.
     verification:
       status: verified
       textHash: 158f217f14b5
@@ -57,13 +81,21 @@ cards:
       title: Median earnings by visa route
     citations:
       - phrase: Skilled workers on the main visa earn a median of £56,600 a year
-        href: "#quote-home-office-financial-year-median-annual,home-office-table-median-annual-adjusted,home-office-financial-year-median-annual-2,office-national-median-gross-annual-earnings,home-office-financial-year-least-main,home-office-caution-advised-when-comparing"
+        quotes:
+          - id: home-office-2025-median-earnings-by-work-route
+            highlight: median annual adjusted earnings for main applicants granted entry clearance visas were £56,600 for Skilled Workers
       - phrase: skilled workers who stay are worth far more to the public purse than those who leave
-        href: "#quote-migration-advisory-lifetime-net-contribution-those"
+        quotes:
+          - id: migration-advisory-committee-2025-stayers-add-931000
+            highlight: The lifetime net contribution of those who remain in the UK is +£931,000, whilst it is only +£174,000 for those who leave.
       - phrase: the evidence on whether longer waits drive people away is limited
-        href: "#quote-migration-observatory-there-limited-evidence-how,migration-observatory-such-incentives-seem-work"
+        quotes:
+          - id: migration-observatory-2026-little-evidence-on-deterrence
+            highlight: There is limited evidence on how more stringent requirements and a longer path to ILR may affect immigration and emigration.
       - phrase: around half of adult skilled-worker dependants were not working
-        href: "#quote-migration-observatory-dependants-people-holding-worker"
+        quotes:
+          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
+            highlight: HMRC data from 2023/24 show that around half of adult Skilled Worker dependants were not working
     verification:
       status: verified
       textHash: c583796e424b
@@ -71,17 +103,29 @@ cards:
   - heading: A longer wait would cost these families more, for years longer
     citations:
       - phrase: A single skilled worker pays about £9,900 in fees before settling after five years, and would pay £16,900 over ten
-        href: "#quote-gov-uk-per-year-all-other,migration-observatory-example-migrant-no-dependants"
-      - phrase: they are barred from most benefits
-        href: "#quote-house-commons-immigrants-temporary-permission-uk"
+        quotes:
+          - id: migration-observatory-2026-skilled-worker-fees-9900
+            highlight:
+              - For example, a migrant with no dependants who comes to the UK on a three-year Skilled Worker visa currently pays a total of around £9,900 in fees before obtaining settlement in five years, not including the employer’s Immigration Skills Charge.
+              - If the same person instead waited for ten years, fees would increase to a total of £16,900, mostly because the Immigration Health Surcharge is paid for every year of residence.
+      - phrase: they are usually barred from most benefits
+        quotes:
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
       - phrase: A ten-year wait would make Britain an outlier among rich countries, where five years is usual
-        href: "#quote-house-commons-changes-will-make-uk,migration-observatory-several-other-european-countries"
+        quotes:
+          - id: home-affairs-committee-2026-ten-years-makes-uk-an-outlier
+            highlight: The changes will make the UK an outlier among most high-income countries, where the standard settlement period is usually five years for those who have a path to settlement
+          - id: migration-observatory-2026-ten-years-more-restrictive-than-most
+            highlight: For those who do have a path to permanent status, a ten-year standard route to settlement for most migrants would make the UK more restrictive than most other high-income countries, though comparable to Switzerland and Japan.
       - phrase: people with every right to be here were detained, removed and denied work and homes
-        href: "#quote-home-office-however-despite-scandal-taking,home-office-removed-detained-others-through,home-office-wcs-value-windrush-compensation,home-office-wcs-windrush-overview-quarter"
+        quotes:
+          - id: wendy-williams-2020-lawful-residents-denied-services
+            highlight: It removed and detained others. And through policies designed to combat illegal migration, it denied people access to work, housing and services, even though they were here lawfully and therefore lawfully entitled to access them.
     verification:
       status: verified
-      textHash: 493acae52903
-      checkedAt: 2026-11-20
+      textHash: 865058f3ca0d
+      checkedAt: 2026-11-29
   - heading: So change the terms only for people who have not yet come
     visual:
       cite: "#chart-ilr-polling/revoking-opposed-58-29"
@@ -89,9 +133,15 @@ cards:
       title: Polling on indefinite leave
     citations:
       - phrase: most people oppose taking settlement away from those who hold it
-        href: "#quote-yougov-majority-britons-opposed-removing,yougov-if-ending-granting-ilr,yougov-two-thirds-support-ending,yougov-when-comes-ending-granting"
+        quotes:
+          - id: yougov-2025-58-percent-oppose-removing-ilr
+            highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
+          - id: yougov-2025-29-percent-back-removing-ilr-from-holders
+            highlight: Support for removing ILR from those who have already been given permission to reside permanently in the UK falls to 29%
       - phrase: majorities want to keep it for full-time workers and NHS staff
-        href: "#quote-yougov-three-way-choice-whether"
+        quotes:
+          - id: yougov-2025-most-want-ilr-holders-to-stay
+            highlight: "the majority of the public want to continue allowing permanent residency for: … those in full time work and paying taxes; … NHS workers;"
     verification:
       status: verified
       textHash: f9f4e0a43706

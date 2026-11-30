@@ -1,23 +1,23 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/series
 sources:
-  - home-office-end-june-there-were
-  - home-office-figure-shows-number-people
-  - home-office-hmcts-published-data-shows-2
-  - ministry-justice-financial-year-quarter-total
-  - ministry-justice-fttiac-mean-time-taken
-  - ministry-justice-disposals-made-fttiac-quarter
-  - ministry-justice-after-period-stability-following
-  - national-audit-home-office-made-more
-  - national-audit-evidence-home-office-suggests
-  - home-office-number-cases-asylum-system
-  - home-office-breakdown-number-cases-awaiting
-  - home-office-increase-number-decisions-ye
-  - home-office-initial-decisions-could-not
-  - home-office-october-december-caseload-asylum
-  - national-audit-our-sample-people-who
-  - home-office-were-hotel-accommodation-lower
-  - home-office-number-people-claiming-asylum
+  - home-office-2026-40168-awaiting-initial-decision
+  - home-office-2026-awaiting-decision-down-77pc
+  - home-office-2026-tribunal-asylum-caseload-up
+  - ministry-of-justice-2026-open-caseload-by-type-table
+  - ministry-of-justice-2026-appeals-take-65-weeks
+  - ministry-of-justice-2026-45pc-disposals-determined
+  - ministry-of-justice-2026-tribunal-receipts-rose-steeply
+  - nao-2025-decisions-quadrupled-2023
+  - nao-2025-68pc-of-refused-appeal
+  - home-office-2026-cases-in-system-fourfold
+  - home-office-2026-appeal-breakdown-unavailable
+  - home-office-2026-more-decision-makers-more-decisions
+  - home-office-2026-ima-put-claims-on-hold
+  - home-office-2026-appeals-caseload-80333
+  - nao-2025-41pc-of-sample-still-open
+  - home-office-2026-16021-in-hotels-down-50pc
+  - home-office-2026-claims-rise-grew-backlog
 series:
   title: 'Waiting for an asylum decision or appeal'
   subtitle: 'Initial decisions and open tribunal appeals, UK, 2015–2026'
@@ -34,7 +34,7 @@ series:
       label: Home Office moves to a new casework system
       note: >-
         Home Office Asy_D03 note: "For data snapshots up to (and including) December 2022, the data extracted includes any claims (still under consideration) which were lodged since 1 April 2006. Due to immigration data being extracted from a new case working system, for data snapshots from (and including) March 2023 onwards, the data extracted includes any claims (still under consideration) which were lodged since 5 March 2007."
-  source: home-office-asy-d03-asylum-claims
+  source: home-office-2026-claims-awaiting-decision-dataset
   readings:
     - id: queue
       label: People and appeals waiting
@@ -42,7 +42,7 @@ series:
       valueLabel: Waiting at the end of the quarter
       note: >-
         The initial-decision line is people; the appeals line is open appeals. They are shown together to show where the queue sits, not to be added into one total.
-      source: ministry-justice-table-fia-first-tier-2
+      source: ministry-of-justice-2026-open-caseload-dataset
       lines:
         - name: People awaiting an initial decision
           glossary: initial-decision

@@ -2,14 +2,14 @@
 formerly: decisions-law-and-diplomacy/war-powers-letters-said
 sources:
   # 10
-  - lawfare-past-friday-may-president
-  - white-house-i-acted-pursuant-my
-  - executive-functions-hostilities-began-feb-had
-  - white-house-i-write-today-apprise
-  - white-house-i-write-today-apprise-2
-  - white-house-i-write-apprise-you
-  - white-house-i-write-apprise-you-2
-  - white-house-i-write-today-apprise-3
+  - lawfare-2026-trump-says-60-day-limit-met
+  - white-house-2026-war-powers-letter-march
+  - goldsmith-2026-hostilities-terminated-claim-misleading
+  - white-house-2026-war-powers-letter-june-9
+  - white-house-2026-war-powers-letter-june-26-28
+  - white-house-2026-war-powers-letter-july-7
+  - white-house-2026-war-powers-letter-iraq-july-27
+  - white-house-2026-war-powers-letter-september
 figure:
   kind: "timeline"
   title: What the War Powers letters said

@@ -1,13 +1,13 @@
 ---
 formerly: work-and-study-routes/series
 sources:
-  - home-office-there-were-visas-issued
-  - home-office-figure-shows-between-ye
-  - home-office-dependants-accounted-health-care
-  - home-office-recent-significant-increases-followed
-  - migration-advisory-july-government-raised-skill
-  - migration-advisory-between-october-september-latest
-  - skills-care-march-april-sol-replaced
+  - home-office-2026-work-visas-down-18-percent-to-234841
+  - home-office-2026-work-visas-peaked-at-613627
+  - home-office-2026-dependants-79-percent-of-care-visas
+  - home-office-2025-2020-system-cut-skills-threshold
+  - migration-advisory-committee-2025-skill-bar-raised-to-degree-2025
+  - migration-advisory-committee-2023-care-visa-dependant-ratio-1-21
+  - skills-for-care-2026-2024-sponsorship-restrictions
 series:
   title: 'UK work visas issued'
   subtitle: 'To people applying from abroad, with dependants, 2005–2025'
@@ -32,7 +32,7 @@ series:
       label: EU nationals start needing work visas
       note: >-
         Home Office: "During this time the UK was a member of the European Union (EU) and, as such, EU nationals did not require a visa to work in the UK due to freedom of movement." Free movement ended on 1 January 2021, so from 2021 the count covers EU workers too.
-  source: home-office-outcomes-applications-entry-clearance
+  source: home-office-2026-entry-clearance-outcomes-dataset
   readings:
     - id: routes
       label: By route

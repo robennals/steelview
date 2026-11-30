@@ -1,11 +1,11 @@
 ---
 formerly: iran-government-and-its-people/hrana-monthly-series
 sources:
-  - hrana-human-report-adopts-disciplined-human
-  - international-atomic-february-united-states-america
-  - institute-study-iran-has-continuously-made-3
-  - us-house-these-efforts-led-my
-  - hrana-human-ten-year-trend-executions
+  - hrana-2026-protest-crackdown-deaths
+  - iaea-2026-verification-stopped-february
+  - isw-2026-iran-reconstitutes-missiles-and-drones
+  - us-house-2026-mou-signed-june-17
+  - hrana-2026-executions-ten-year-trend
 series:
   title: 'Executions per month in Iran'
   subtitle: 'All and political or security-related, by HRANA, Oct 2025 – Oct 2026'
@@ -33,7 +33,7 @@ series:
     - period: '2026-07'
       label: 'US blockade resumes (14 Jul)'
       source: 3
-  source: hrana-human-highest-number-executions-recorded
+  source: hrana-2026-executions-by-month
   readings:
     - id: hrana-monthly-total
       label: 'All executions'

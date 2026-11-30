@@ -1,16 +1,16 @@
 ---
 formerly: settlement-and-migrant-status/settled-and-on-a-path
 sources:
-  - home-office-ye-june-there-were
-  - home-office-since-scheme-launched-just
-  - migration-observatory-precise-number-non-eu
-  - migration-observatory-more-conservative-estimate-can
-  - migration-observatory-around-million-people-all
-  - migration-observatory-both-data-sources-have
-  - migration-observatory-around-million-people-held
-  - migration-observatory-roughly-children-held-temporary
-  - home-office-line-uks-obligations-under
-  - home-office-euss-qtr-quarterly-applications
+  - home-office-2026-settlement-grants-up-24-percent
+  - home-office-2026-euss-4-6-million-grants
+  - migration-observatory-2025-622000-to-820000-non-eu-settled
+  - migration-observatory-2025-conservative-settlement-estimate-method
+  - migration-observatory-2026-2-2-million-on-5-year-paths
+  - migration-observatory-2025-settlement-data-limitations
+  - migration-observatory-2026-4-2-million-on-temporary-visas
+  - migration-observatory-2026-430000-to-520000-children-on-paths
+  - home-office-2025-euss-and-windrush-out-of-scope
+  - home-office-2026-euss-applications-concluded
 figure:
   kind: barChart
   title: 'Settled, and on a path to settlement'

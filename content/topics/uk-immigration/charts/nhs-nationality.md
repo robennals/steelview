@@ -1,8 +1,8 @@
 ---
 formerly: work-and-study-routes/nhs-nationality
 sources:
-  - house-commons-overall-staff-report-nationality
-  - house-commons-early-2010s-there-rise
+  - commons-library-2025-21-percent-of-nhs-staff-not-british
+  - commons-library-2025-nhs-staff-nationality-trend
 series:
   title: 'NHS staff without British nationality'
   subtitle: 'Share of staff with known nationality, England, 2010–2025'
@@ -15,7 +15,7 @@ series:
     note: >-
       The House of Commons Library tables give eight dates from September 2010 to June 2025, unevenly spaced; NHS Digital’s monthly series behind them could not be downloaded. Each value is 100 minus the Library’s "UK as % of known". Excludes GPs and social care. The share of staff with unknown nationality fell from about one in six in 2010 to about one in eighty in 2025, so early figures are less certain.
   breaks: []
-  source: house-commons-june-nhs-staff-england
+  source: commons-library-2025-78-7-percent-of-nhs-staff-british
   readings:
     - id: non-british-share
       label: Non-British share of staff

@@ -2,11 +2,11 @@
 formerly: mail-ballot-rejection-and-signature-checks/rejection-gaps
 sources:
   # 19
-  - office-washington-exhibit-ballots-younger-voters
-  - office-washington-rejection-rate-ballots-cast
-  - office-washington-general-election-county-where
-  - election-law-motivates-our-examination-over
-  - dartmouth-program-our-analysis-ballot-rejections
+  - washington-auditor-2022-rejections-by-age-and-race
+  - washington-auditor-2022-first-time-voters-rejected-more
+  - washington-auditor-2022-county-biggest-rejection-factor
+  - election-law-blog-2020-florida-young-voters-rejected-more
+  - dartmouth-2020-inexperienced-mail-voters-rejected-more
 figure:
   kind: dataTable
   title: 'Mail-ballot rejections, by group'

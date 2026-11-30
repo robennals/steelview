@@ -1,14 +1,14 @@
 ---
 formerly: deterrence-and-protection-policies/residence-status
 sources:
-  - empirical-economics-while-proponents-temporary-protection
-  - comparative-migration-one-hand-we-find
-  - journal-international-results-show-reform-did
-  - iza-institute-kilstrom-larsen-olme-evaluate
-  - iza-institute-they-find-reform-contrary
-  - iza-institute-blomqvist-thoursie-tyrefors-utilize
-  - uk-parliament-under-these-changes-adults
-  - house-commons-november-policy-statement-outlined
+  - empirical-economics-2023-temporary-protection-outcomes
+  - comparative-migration-studies-2020-temporary-residents-earn-more
+  - jimi-2026-german-reform-no-employment-gain
+  - iza-2022-danish-permanent-residency-reform
+  - iza-2022-reform-cut-work-hours-30pc
+  - iza-2022-temporary-residency-cuts-participation
+  - home-secretary-2026-30-month-protection
+  - house-of-commons-library-2026-protection-not-exceed-obligations
 figure:
   kind: dataTable
   title: 'Temporary status and refugees'' work'

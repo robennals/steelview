@@ -15,11 +15,19 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: Skilled workers outside health and care add hundreds of thousands of pounds each over their lives
-        href: "#quote-migration-advisory-sw-excl-h-c"
+        quotes:
+          - id: migration-advisory-committee-2025-skilled-workers-plus-689000
+            highlight: For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value
       - phrase: the government's migration advisers expect one year's skilled workers to add tens of billions of pounds to the public purse
-        href: "#quote-migration-advisory-entire-cohort-arrivals-we"
+        quotes:
+          - id: migration-advisory-committee-2025-cohort-adds-47-billion
+            highlight: For the entire cohort of 329,200 arrivals, we estimate that they will contribute a net £47.1bn over their lifetime
       - phrase: in the budget watchdog's scenarios, lower migration raises borrowing within five years
-        href: "#quote-office-budget-overall-borrowing-estimated-billion,office-budget-adjusting-we-estimate-providing"
+        quotes:
+          - id: obr-2024-high-migration-cuts-borrowing-19-9-billion
+            highlight: The lower migration scenario is symmetric to this, with lower receipts and spending, meaning that borrowing is £19.9 billion higher and debt 3.1 per cent of GDP higher in 2028-29.
+          - id: obr-2024-6-1-billion-to-serve-extra-migrants
+            highlight: The lower migration scenario has the opposite effect with borrowing and debt £13.1 billion and 2.5 per cent of GDP higher.
     verification:
       status: verified
       textHash: de68c84d0013
@@ -31,43 +39,74 @@ cards:
       title: NHS staff without British nationality
     citations:
       - phrase: About a fifth of NHS staff in England are not British, and over a third of doctors
-        href: "#quote-house-commons-overall-staff-report-nationality,house-commons-early-2010s-there-rise"
+        quotes:
+          - id: commons-library-2025-21-percent-of-nhs-staff-not-british
+            highlight: Overall, 21.3% of staff report a nationality other than British. For doctors this figure is 36.3%
       - phrase: Students from abroad pay close to half of university course fees
-        href: "#quote-hesa-office-total"
+        quotes:
+          - id: office-for-students-2026-tuition-fee-income-totals
+            highlight: '"","Total","","784,383","638,072","14,364,460","106,136","1,528,591","1,664,067","10,626,703","26,761,366","433,859","942,152","143,485","28,280,862","438,145"'
       - phrase: over a third of English universities are already in deficit
-        href: "#quote-office-students-data-published-today-shows,office-students-well-general-recruitment-challenges"
-      - phrase: with no net migration, there would be 641 people aged 65 or over for every 1,000 of working age by 2074, against 525 on the main projection
-        href: "#quote-office-national-population-numbers-mid-year,office-national-common-measure-old-age"
-      - phrase: migrants grow old too, which reverses much of their early gain
-        href: "#quote-office-budget-average-high-wage-representative,office-budget-given-wide-range-possible,office-budget-chart-cumulative-fiscal-impact"
+        quotes:
+          - id: office-for-students-2026-36-percent-of-universities-in-deficit
+            highlight: more than a third (35.8 per cent) of institutions reported a deficit for 2024-25
+      - phrase: on the main projection there will be 329 people of pensionable age for every 1,000 of working age by 2049, up from 280 in 2024
+        quotes:
+          - id: ons-2026-old-age-dependency-ratio-rising
+            highlight: A common measure is the old-age-dependency ratio (OADR), which is the number of people of pensionable age for every 1,000 people of working age. It is projected that OADR will increase from 280 in mid-2024 to 310 in mid-2034, and reach 329 by mid-2049.
+      - phrase: with no net migration the population would shrink by 3.8 million by then
+        quotes:
+          - id: ons-2026-zero-migration-variant
+            highlight:
+              - "Table 2: Projected population change, UK, mid-2024 to mid-2049"
+              - "| Mid-2049 population (millions) | Population change (millions) | Percentage change"
+              - "Zero net migration | 65.5 | -3.8 | -5.5"
+      - phrase: migrants grow old too, which only delays some of the costs of ageing
+        quotes:
+          - id: migration-observatory-2026-migration-delays-ageing-costs
+            highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
+          - id: migration-observatory-2026-short-forecasts-miss-later-costs
+            highlight: because they do not account for the costs that come later as migrants age
     verification:
       status: verified
-      textHash: 2b2ab0814369
-      checkedAt: 2026-11-20
+      textHash: b973af4bf12c
+      checkedAt: 2026-11-29
   - heading: Immigration adds a little to housing costs; cheap borrowing drove most of the rise
     visual:
       cite: "#chart-house-price-and-rent-effects/rent-effects"
       kind: barChart
       title: Immigration and house prices and rents
     citations:
-      - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by under 1%, and rents by a little more
-        href: "#quote-migration-advisory-figure-summarises-comparable-baseline,migration-advisory-figure-summarises-semi-elasticity,migration-advisory-uk-based-estimates-impact"
+      - phrase: In countries like Britain, raising the immigrant share by one point raises house prices by about 0.65%, and rents by a little more
+        quotes:
+          - id: migration-advisory-committee-2026-uk-estimates-negative
+            highlight:
+              - "When we look at countries most similar to the UK in terms of housing market indicators, the estimated effects show a modest increase, with a median house-price effect of 0.65% (mean: 0.97%)."
+              - "In UK-like countries, the median estimate is 0.81% (mean: 0.89%)"
       - phrase: Bank of England economists find that falling interest rates more than account for the rise in house prices against incomes since 1985
-        href: "#quote-bank-england-shows-rise-house-prices"
+        quotes:
+          - id: bank-of-england-2019-falling-interest-rates-explain-house-prices
+            highlight: It shows that the rise in house prices relative to incomes between 1985 and 2018 can be more than accounted for by the substantial decline in the real risk-free interest rate observed over the period.
       - phrase: the government's advisers put immigration's share of the long rise at about 4–6%
-        href: "#quote-migration-advisory-median-mean-estimates-suggest,migration-advisory-uk-based-estimates-impact,migration-advisory-overall-evidence-does-not"
+        quotes:
+          - id: migration-advisory-committee-2026-explains-4-6-percent-of-prices
+            highlight: Taken at face value, this implies that immigration can explain approximately 4-6% of the total increase in UK house prices over the last three decades.
       - phrase: migration is just over half of expected household growth
-        href: "#quote-office-national-over-years-mid-number,office-national-table-430a-household-projection,office-national-code-area-name-age"
+        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
     verification:
       status: verified
-      textHash: 09db8c49158a
-      checkedAt: 2026-11-20
+      textHash: bdc03b6eca88
+      checkedAt: 2026-11-29
   - heading: Building more homes needs migrant workers
     citations:
       - phrase: Immigration is more likely to raise prices where planning rules hold back building
-        href: "#quote-migration-advisory-housing-supply-responsiveness-plays,migration-advisory-example-uk-sa-finds"
+        quotes:
+          - id: migration-advisory-committee-2026-housing-supply-shapes-price-effect
+            highlight: "Housing supply responsiveness plays a key role: in dense areas or where planning constraints limit construction, immigration-driven demand shocks are more likely to raise prices."
       - phrase: migrants are almost half of London's construction workers
-        href: "#quote-migration-advisory-however-there-substantial-regional"
+        quotes:
+          - id: migration-advisory-committee-2026-46-percent-london-builders-migrants
+            highlight: Migrants make up around 46% of construction employment in London
     verification:
       status: verified
       textHash: a9a04627a0d8
@@ -78,18 +117,30 @@ cards:
       kind: comparison
       title: EU immigration and UK-born wages
     citations:
-      - phrase: The government's advisers estimate that 24 years of EU immigration cut the lowest wages by about 5%, and raised wages from the middle up
-        href: "#quote-migration-advisory-terms-wages-existing-evidence,migration-advisory-given-percentage-point-increase"
+      - phrase: The government's advisers estimate that 24 years of EU immigration cut the lowest wages by 5.2%, and raised wages from the middle up
+        quotes:
+          - id: migration-advisory-committee-2018-eu-wage-effect-by-percentile
+            highlight: Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
       - phrase: The budget watchdog puts migration's effect on output per person at under 1%, up or down
-        href: "#quote-office-budget-while-level-net-migration,office-budget-overall-medium-term-net,office-budget-high-migration-scenario-net,office-budget-yellow-triangles-show-what,office-budget-boosts-impact-gdp-per"
-      - phrase: output per person has barely grown since 2019, though Canada and Germany did worse
-        href: "#quote-office-national-title-gross-domestic-product"
+        quotes:
+          - id: obr-2026-gdp-per-person-effect-uncertain
+            highlight: Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction
+          - id: obr-2024-high-scenario-net-migration-515000
+            highlight: Based on these assumptions, GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged.
+          - id: obr-2024-fixed-capital-lowers-productivity
+            highlight: GDP in 2028-29 is still higher but by a smaller amount (1 per cent), but GDP per person is then 0.4 per cent below our central forecast.
+          - id: obr-2024-high-migration-gdp-per-person-up-0-8
+            highlight: This boosts the impact on GDP to 2.2 per cent in 2028-29 and raises GDP per person 0.8 per cent above our forecast. The impacts in the lower migration scenario, in which net migration settles at 115,000 in 2028-29, are symmetric.
+      - phrase: output per person has barely grown since 2019
+        href: "#chart-uk-gdp/gdp-per-head-barely-grew"
       - phrase: in one count of a hundred fast-growing firms, over half had a founder born abroad
-        href: "#quote-entrepreneurs-network-our-latest-analysis-reveals,entrepreneurs-network-among-founders-co-founders,entrepreneurs-network-nevertheless-migration-observatory-ana,entrepreneurs-network-we-established-list-companies"
+        quotes:
+          - id: entrepreneurs-network-2025-54-of-top-100-firms-foreign-founder
+            highlight: Our latest analysis reveals that 54 of the UK’s 100 fastest-growing companies have a foreign-born founder or co-founder.
     verification:
       status: verified
-      textHash: d9d2b4d69105
-      checkedAt: 2026-11-20
+      textHash: 096d96b2c953
+      checkedAt: 2026-11-29
   - heading: So keep the door open, and spend the gains on homes and services
     citations: []
     verification:

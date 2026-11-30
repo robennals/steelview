@@ -1,11 +1,11 @@
 ---
 formerly: asylum-claims-and-decisions/recognition-2025
 sources:
-  - eurostat-recognition-rate-eu-level
-  - migration-observatory-overall-uks-grant-rate
-  - eurostat-first-instance-decisions-applications
-  - home-office-asy-d02-asylum-initial
-  - migration-observatory-upward-trend-ended-when
+  - eurostat-2026-eu-recognition-rate-39pc
+  - migration-observatory-2026-uk-grant-rate-47pc-vs-eu-51pc
+  - eurostat-2026-first-instance-decisions-dataset
+  - home-office-2026-initial-decisions-dataset
+  - migration-observatory-2026-grant-rate-fell-to-42pc
 comparison:
   title: 'Asylum grant rates across Europe'
   subtitle: 'First decisions, all EU+ countries, the EU27 and the UK, 2025'

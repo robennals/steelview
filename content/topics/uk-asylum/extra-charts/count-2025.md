@@ -1,8 +1,8 @@
 ---
 formerly: asylum-claims-and-decisions/count-2025
 sources:
-  - home-office-asy-d01-asylum-claims
-  - eurostat-asylum-applicants-type-citizenship
+  - home-office-2026-asylum-claims-dataset
+  - eurostat-2026-asylum-applicants-dataset
 comparison:
   title: 'Asylum claims by country'
   subtitle: 'All 31 EU+ countries and the UK, 2025'

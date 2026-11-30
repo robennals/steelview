@@ -1,10 +1,10 @@
 ---
 formerly: non-citizens-on-voter-rolls/ohio-referrals
 sources:
-  - statehouse-news-secretary-state-frank-larose
-  - associated-press-ohios-elections-chief-wednesday
-  - associated-press-republican-secretary-state-frank
-  - highland-county-total-ohios-final-voter
+  - statehouse-news-2025-ohio-1084-noncitizens-registered
+  - ap-2024-ohio-refers-597-noncitizens
+  - ap-2021-ohio-117-noncitizens-13-voted
+  - highland-county-press-2024-ohio-turnout-71-percent
 comparison:
   title: Ohio's non-citizen referrals
   subtitle: 'Apparent non-citizens referred for prosecution, by year announced'

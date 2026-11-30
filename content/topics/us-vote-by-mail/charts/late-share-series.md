@@ -2,11 +2,11 @@
 formerly: ballot-deadlines-and-counting-speed/late-share-series
 sources:
   # 3
-  - u-s-mail-ballots-were-returned-2
-  - u-s-other-common-reasons-rejection
-  - u-s-table-top-reasons-rejecting
-  - national-conference-many-states-enacted-policies
-  - u-s-mail-ballots-were-returned-3
+  - eac-2025-mail-ballots-swing-states-2024
+  - eac-2021-late-ballots-share-of-rejections-2020
+  - eac-2017-absentee-rejection-reasons-2016
+  - ncsl-2026-receipt-deadline-states-by-year
+  - eac-2023-mail-rejection-reasons-2022
 series:
   title: 'Late ballots among rejections'
   subtitle: 'Share of rejected mail ballots rejected as late, 2016–2024'
@@ -18,7 +18,7 @@ series:
     to: '2024'
     note: >-
       Each value is from that cycle's EAVS report (2016 and 2018 Table 1, 2020 Table 2, 2022 and 2024 Table 1). Earlier EAVS reports, from 2004, also tabulate rejection reasons but were not compiled for this report. Shares are of rejected ballots, not of all ballots, and the EAC calculates them with casewise deletion, so states that did not report a reason drop out of that reason's share.
-  source: u-s-table-most-common-reason
+  source: eac-2025-mail-rejection-reasons-2024
   readings:
     - id: late-share
       label: 'Rejected because not received on time'

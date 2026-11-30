@@ -1,8 +1,8 @@
 ---
 formerly: ballot-deadlines-and-counting-speed/grace-windows
 sources:
-  - national-conference-thirty-five-states-require
-  - supreme-court-mississippi-one-roughly-states
+  - ncsl-2026-mail-ballot-receipt-deadlines
+  - supreme-court-2026-watson-late-ballots-for-legislatures
 comparison:
   title: 'Grace periods for postmarked ballots'
   subtitle: 'Days after Election Day a ballot may arrive, by state, 2026'

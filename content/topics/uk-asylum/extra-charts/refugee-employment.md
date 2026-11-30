@@ -1,7 +1,7 @@
 ---
 formerly: deterrence-and-protection-policies/refugee-employment
 sources:
-  - home-office-rate-employment-reached-around
+  - home-office-2025-refugee-employment-45-to-48pc
 figure:
   kind: barChart
   title: Refugees' employment in England and Wales

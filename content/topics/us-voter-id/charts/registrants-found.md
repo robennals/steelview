@@ -1,17 +1,17 @@
 ---
 formerly: non-citizens-on-voter-rolls/registrants-found
 sources:
-  - texas-secretary-after-running-entire-texas-2
-  - npr-via-tally-potential-noncitizens-about
-  - associated-press-review-iowas-voter-rolls
-  - statehouse-news-secretary-state-frank-larose
-  - associated-press-ohios-elections-chief-wednesday
-  - highland-county-total-ohios-final-voter
-  - louisiana-illuminator-louisianas-top-election-official
-  - associated-press-georgias-top-elections-official
-  - north-carolina-even-assuming-all-ineligible
-  - united-states-these-figures-amount-total
-  - npr-via-his-appeal-sauer-wrote
+  - texas-sos-2025-save-flags-2724
+  - npr-2025-texas-flags-citizens-cancelled
+  - ap-2025-iowa-35-noncitizens-voted
+  - statehouse-news-2025-ohio-1084-noncitizens-registered
+  - ap-2024-ohio-refers-597-noncitizens
+  - highland-county-press-2024-ohio-turnout-71-percent
+  - louisiana-illuminator-2025-79-noncitizens-voted
+  - ap-2024-georgia-audit-finds-20-noncitizens
+  - nc-board-2017-ineligible-votes-changed-no-race
+  - kansas-district-court-2018-31089-denied-registration
+  - npr-2026-save-flagged-28635-of-65-million
 comparison:
   title: 'Non-citizens found on voter rolls'
   subtitle: 'Per million registered voters, by state review'

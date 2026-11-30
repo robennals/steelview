@@ -1,9 +1,9 @@
 ---
 formerly: deterrence-and-protection-policies/what-stopped-australia
 sources:
-  - kaldor-centre-during-second-phase-july
-  - kaldor-centre-rather-better-attributed-changes
-  - kaldor-centre-practice-however-australia-has
+  - kaldor-centre-2021-boats-kept-arriving-after-rudd
+  - kaldor-centre-2021-drop-due-to-turnbacks
+  - kaldor-centre-2021-australia-violated-obligations
 figure:
   kind: dataTable
   title: What stopped Australia's boats

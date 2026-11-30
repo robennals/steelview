@@ -1,23 +1,23 @@
 ---
 formerly: settlement-and-migrant-status/rules
 sources:
-  - home-office-spike-settlement-due-large
-  - gov-uk-after-years-you-may
-  - home-office-united-kingdom-will-create
-  - home-office-after-years-uk-provided
-  - legislation-gov-secretary-state-may-revoke
-  - legislation-gov-secretary-state-may-revoke-2
-  - high-court-i-find-terms-scheme
-  - high-court-i-am-unable-see
-  - high-court-i-do-not-accept
-  - house-commons-common-home-office-apply
-  - house-commons-not-unprecedented-apply-changes
-  - home-office-changes-introduced-which-extended
-  - home-office-crucially-these-every-other
-  - home-office-we-will-not-would
-  - house-commons-not-clear-applying-these
-  - house-commons-we-agree-government-needs
-  - electronic-immigration-i-am-very-aware
+  - home-office-2025-2010-settlement-spike-discretionary
+  - ukvi-2026-skilled-worker-may-settle-after-5-years
+  - home-office-2020-bno-route-historic-moral-commitment
+  - home-office-2020-bno-settlement-after-5-years
+  - legislation-2002-grounds-to-revoke-ilr
+  - legislation-2002-ilr-revocable-if-refugee-status-ends
+  - high-court-2008-hsmp-made-clear-representation
+  - high-court-2008-no-public-interest-outweighs-unfairness
+  - high-court-2008-no-expectation-rules-stay-fixed
+  - home-affairs-committee-2026-transitional-protection-is-common
+  - home-affairs-committee-2026-retrospective-change-not-unprecedented
+  - home-office-2026-2012-family-settlement-wait-extended
+  - home-office-2025-changes-apply-to-everyone-without-ilr
+  - home-office-2025-will-never-remove-settled-status
+  - home-affairs-committee-2026-pre-2021-arrivals-need-not-change
+  - home-affairs-committee-2026-weigh-fairness-to-british-people
+  - ein-2026-home-secretary-on-2022-arrivals-certainty
 figure:
   kind: dataTable
   replaces: ["rules"]

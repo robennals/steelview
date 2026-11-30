@@ -1,9 +1,9 @@
 ---
 formerly: immigration-housing-and-public-services/homes-against-households
 sources:
-  - office-national-projected-increase-equates-average
-  - office-national-household-projections-not-prediction
-  - ministry-housing-annual-housing-supply-england
+  - ons-2025-242000-extra-households-a-year
+  - ons-2025-household-projections-not-build-targets
+  - mhclg-2025-208600-net-additional-dwellings
 figure:
   kind: barChart
   title: 'Homes added against households projected'

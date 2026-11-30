@@ -1,10 +1,10 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/non-citizen-shares
 sources:
-  - migration-observatory-most-offences-never-lead
-  - migration-observatory-there-currently-no-official
-  - migration-observatory-foreign-nationals-made-up
-  - office-national-geography-name-c2021-eth-3
+  - migration-observatory-2026-non-citizens-13-percent-of-convictions
+  - migration-observatory-2026-non-citizens-13-5-percent-of-adults
+  - migration-observatory-2026-foreigners-18-7-percent-prison-entries
+  - ons-2022-oldham-ethnic-groups
 comparison:
   title: 'Non-UK citizens in criminal justice'
   subtitle: 'Their share of cases and of adults, England and Wales, 2024–2025'

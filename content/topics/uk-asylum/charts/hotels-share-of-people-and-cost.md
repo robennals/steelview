@@ -1,10 +1,10 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/hotels-share-of-people-and-cost
 sources:
-  - national-audit-originally-estimated-total-contract
-  - national-audit-people-accommodated-hotels-account
-  - national-audit-data-reported-suppliers-suggests
-  - national-audit-between-april-january-cost
+  - nao-2025-contracts-4-5bn-to-15-3bn
+  - nao-2025-hotels-35pc-people-76pc-cost
+  - nao-2025-hotels-more-profitable
+  - nao-2024-hotels-127-to-148-a-night
 figure:
   kind: barChart
   title: 'Hotels'' share of people and cost'

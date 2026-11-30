@@ -1,14 +1,14 @@
 ---
 formerly: removals-and-what-stops-them/refused-cohorts
 sources:
-  - home-office-total-people-who-arrived
-  - migration-observatory-theory-people-who-refused
-  - migration-observatory-around-refused-asylum-seekers
-  - home-office-however-between-june-june
-  - home-office-between-uk-asylum-claims
-  - migration-observatory-between-people-applied-asylum
-  - migration-observatory-some-departures-will-not
-  - home-office-asy-d04-outcome-analysis
+  - home-office-2026-9694-boat-arrivals-returned
+  - migration-observatory-2026-refused-liable-for-removal
+  - migration-observatory-2026-72pc-of-2010-refused-returned
+  - home-office-2025-58000-refused-11000-removed
+  - home-office-2026-446000-claims-33000-returns
+  - migration-observatory-2026-177000-refused-after-appeal
+  - migration-observatory-2026-unrecorded-departures
+  - home-office-2026-outcome-analysis-dataset
 series:
   title: 'Asylum claims and later returns'
   subtitle: 'Enforced or voluntary returns, by year of claim, UK, 2007–2025'
@@ -21,7 +21,7 @@ series:
     note: >-
       Asy_D04 covers claims made from 2007 to 2025, with outcomes as at July 2026, main applicants only (dependants are not counted). Returns are counted for the whole year's claims, whatever the latest outcome, so the share is returns as a proportion of refused plus withdrawn claims, not a matched rate. The Home Office warns that outcomes for recent years are not comparable over time because many are not yet known.
   breaks: []
-  source: home-office-asy-d04-outcome-analysis
+  source: home-office-2026-outcome-analysis-dataset
   readings:
     - id: cohort-counts
       label: In claims

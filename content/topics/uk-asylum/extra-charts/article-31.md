@@ -1,14 +1,14 @@
 ---
 formerly: asylum-law-and-the-echr/article-31
 sources:
-  - legislation-gov-refugee-not-taken-have
-  - kirsten-mcconnachie-some-element-choice-indeed
-  - kirsten-mcconnachie-counsel-crown-representing-secretary
-  - kirsten-mcconnachie-brown-ljs-interpretation-scope
-  - kirsten-mcconnachie-lord-bingham-recognised-asfaw
-  - kirsten-mcconnachie-few-refugees-able-enter
-  - legislation-gov-s-force-s-i
-  - kirsten-mcconnachie-enacted-precluded-defence-being
+  - legislation-gov-uk-2022-naba-s37-coming-directly
+  - kirsten-mcconnachie-2025-stopover-keeps-protection
+  - kirsten-mcconnachie-2025-crown-argued-narrow-reading
+  - kirsten-mcconnachie-2025-adimi-influential
+  - kirsten-mcconnachie-2025-1999-act-narrowed-article-31
+  - kirsten-mcconnachie-2025-few-reach-uk-directly
+  - legislation-gov-uk-2022-naba-s37-in-force-june-2022
+  - kirsten-mcconnachie-2025-1999-act-barred-stopovers
 figure:
   kind: dataTable
   title: 'Article 31 and "coming directly"'

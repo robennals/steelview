@@ -1,11 +1,11 @@
 ---
 formerly: asylum-claims-and-decisions/grant-rate-series
 sources:
-  - home-office-figure-shows-grant-rate
-  - home-office-overall-grant-rate-can
-  - migration-observatory-share-asylum-applications-main
-  - migration-observatory-upward-trend-ended-when
-  - migration-observatory-decline-overall-grant-rates
+  - home-office-2026-grant-rate-38pc
+  - home-office-2026-grant-rate-varies-with-mix
+  - migration-observatory-2026-grant-rate-record-76pc-2022
+  - migration-observatory-2026-grant-rate-fell-to-42pc
+  - migration-observatory-2026-naba-may-cut-grant-rates
 series:
   title: 'Share of asylum claims granted'
   subtitle: 'At the first decision, UK, 2001–2025'
@@ -31,7 +31,7 @@ series:
       label: New forms of other leave
       note: >-
         Home Office: grants under family and private life rules from 9 July 2012, and "Leave Outside the Rules" and "UASC leave" from 1 April 2013, are counted as other grants.
-  source: home-office-asy-d02-asylum-initial
+  source: home-office-2026-initial-decisions-dataset
   readings:
     - id: grant-rate
       label: Initial grant rate

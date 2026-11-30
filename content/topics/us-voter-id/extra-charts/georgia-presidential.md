@@ -2,7 +2,7 @@
 formerly: burdens-of-id-and-citizenship-rules/georgia-presidential
 sources:
   # 35
-  - brennan-center-one-takeaway-gap-turnout
+  - brennan-center-2024-georgia-racial-gap-grew
 series:
   title: 'Georgia turnout by race'
   subtitle: 'White and Black Georgians, presidential elections 2016–2024'
@@ -15,7 +15,7 @@ series:
     note: >-
       These are the three presidential elections the analysis covers. Its 2024 denominator is projected forward from 2022 Census estimates.
   breaks: []
-  source: brennan-center-generally-brennan-center-calculates
+  source: brennan-center-2024-georgia-turnout-gap-methods
   readings:
     - id: georgia-presidential-turnout
       label: Turnout by race

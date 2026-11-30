@@ -2,8 +2,8 @@
 formerly: iran-government-and-its-people/executions-per-president
 sources:
   # 22
-  - al-jazeera-pezeshkian-acknowledges-difficult-path
-  - iran-human-execution-trends-last-years
+  - al-jazeera-2024-pezeshkian-wins-run-off
+  - ihrngo-2026-executions-by-year-2008-2025
 comparison:
   title: "Executions per month, by Iran's president"
   subtitle: "Monthly average under each president, IHRNGO's count, 2005–2025"

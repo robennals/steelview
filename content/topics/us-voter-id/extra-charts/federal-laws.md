@@ -2,21 +2,21 @@
 formerly: federal-and-state-power-over-voting-rules/federal-laws
 sources:
   # 5
-  - supreme-court-we-hold-u-s
-  - supreme-court-federal-form-developed-federal
-  - u-s-section-vra-nationwide-prohibition
-  - u-s-national-voter-registration-act
-  - u-s-help-america-vote-act
-  - legal-information-individual-meets-requirements-paragraph
-  - legal-information-application-voter-registration-election
-  - legal-information-state-shall-complete-not
-  - congressional-research-september-senator-klobuchar-introduce
-  - united-states-not-agreed-motion-invoke
-  - nbc-news-lawmakers-approved-safeguard-american
-  - just-news-house-representatives-wednesday-night
-  - american-democracy-july-22nd-house-passed
-  - united-states-vote-number-vote-date
-  - federal-register-i-within-days-date
+  - scotus-2013-itca-arizona-cannot-add-to-form
+  - scotus-2013-itca-federal-form-attestation-only
+  - doj-2024-vra-section-2-nationwide
+  - doj-2024-nvra-requirements
+  - doj-2024-hava-sets-minimum-standards
+  - lii-2002-hava-first-time-mail-id
+  - lii-2002-hava-registration-id-numbers
+  - lii-1993-nvra-90-day-rule
+  - crs-2021-freedom-to-vote-act-provisions
+  - senate-2022-freedom-to-vote-cloture-fails
+  - nbc-2025-house-passes-save-act
+  - just-the-news-2026-house-passes-save-america
+  - american-democracy-minute-2026-house-passes-save-america
+  - senate-2026-voter-id-bill-cloture-fails
+  - federal-register-2025-eo-requires-dpoc-on-form
 figure:
   kind: dataTable
   title: 'Federal voting laws and bills'

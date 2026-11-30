@@ -1,11 +1,11 @@
 ---
 formerly: settlement-and-migrant-status/comparators
 sources:
-  - house-commons-changes-will-make-uk
-  - migration-observatory-several-other-european-countries
-  - ministry-manpower-not-marry-singapore-citizen
-  - migration-observatory-there-limited-evidence-how
-  - migration-observatory-such-incentives-seem-work
+  - home-affairs-committee-2026-ten-years-makes-uk-an-outlier
+  - migration-observatory-2026-ten-years-more-restrictive-than-most
+  - singapore-manpower-ministry-2026-work-permit-marriage-ban
+  - migration-observatory-2026-little-evidence-on-deterrence
+  - migration-observatory-2026-settlement-incentive-evidence-mixed
 figure:
   kind: dataTable
   replaces: ["comparators"]

@@ -1,9 +1,9 @@
 ---
 formerly: mail-voting-use-and-effects/eavs-mode
 sources:
-  - u-s-majority-voters-general-election
-  - u-s-voting-methods-also-varied
-  - u-s-percent-all-ballots-were
+  - eac-2025-mail-share-above-pre-pandemic
+  - census-2025-voting-method-shares-2024
+  - eac-2017-mail-share-2016
 series:
   title: 'How Americans cast their ballots'
   subtitle: 'Share of ballots by method, official counts, 2016–2024'
@@ -15,7 +15,7 @@ series:
     to: '2024'
     note: >-
       The EAC's 2020, 2022 and 2024 reports print national shares by method from 2016, using one formula for every year; the 2022 report does not print an Election Day share, so that line has a gap. The 2016 report itself printed different 2016 shares (23.7 percent by mail, 17.2 percent early), from an earlier calculation. The 2026 survey is due in mid-2027.
-  source: u-s-source-election-day-turnout
+  source: eac-2021-voting-mode-definitions
   readings:
     - id: eavs-method
       label: 'Share of counted ballots, by method'

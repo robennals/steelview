@@ -2,7 +2,7 @@
 formerly: iran-actions-abroad/series
 sources:
   # 9
-  - us-department-iran-remained-leading-state
+  - state-dept-2025-iran-leading-terror-sponsor
 series:
   title: 'Attacks on US forces in Iraq and Syria'
   subtitle: 'Confirmed attacks a month by Iran-aligned militias, Oct 2023 – Dec 2024'
@@ -23,7 +23,7 @@ series:
       label: 'Temporary cessation of anti-US attacks'
       note: 'The tracker describes "the temporary cessation of anti-U.S. attacks in February-July 2024".'
       source: 2
-  source: washington-institute-attacks-fall-into-two
+  source: winep-2024-militia-attacks-on-us-bases
   readings:
     - id: confirmed-attacks
       label: 'Confirmed attacks on US and coalition forces'

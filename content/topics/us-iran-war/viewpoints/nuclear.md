@@ -6,7 +6,7 @@ Iran must never get a nuclear weapon, and its past shows why.
 
 ### Iran was close to having enough uranium for a bomb
 
-Iran built up its uranium enriched to 60% for four years, and fastest just before the June 2025 strikes. The hardest step in building a nuclear bomb is enriching uranium, which means making it purer. Bombs need about 90%, and little extra work gets there from 60%. Nuclear power plants need uranium enriched to only a few percent. In May 2025, US intelligence judged Iran probably under a week from enough bomb-grade uranium for one bomb. Iran is the only country without nuclear weapons making 60% uranium.
+Iran built up its uranium enriched to 60% for four years, and fastest just before the June 2025 strikes. The hardest step in building a nuclear bomb is enriching uranium, which means making it purer. Bombs need about 90%, and a 2024 US intelligence report said Iran's stock, if further enriched, would have been enough for more than a dozen. Nuclear power plants need uranium enriched to only a few percent. In May 2025, US intelligence judged Iran probably under a week from enough bomb-grade uranium for one bomb. Iran is the only country without nuclear weapons making 60% uranium.
 
 ### Inspectors could not vouch that Iran's programme was peaceful
 
@@ -14,7 +14,7 @@ In 2025, UN inspectors said they could not assure the world that Iran's programm
 
 ### Iran already attacks its enemies, and a bomb would let it do so more freely
 
-A court in Argentina held Iran-backed Hezbollah responsible for two bombings in Buenos Aires. Men hired by Iran's Revolutionary Guards plotted to kill a journalist in America, and US courts have sentenced them. Groups allied with Iran attacked US and coalition forces more than 200 times in 2023 and 2024. Today Iran must fear being hit back. With a bomb, other countries would fear using force against it, so it could attack more freely.
+A court in Argentina held Iran-backed Hezbollah responsible for two bombings. Men hired by Iran's Revolutionary Guards plotted to kill a journalist, and US courts have sentenced them. Groups allied with Iran attacked US and coalition forces more than 200 times in 2023 and 2024. Today Iran must fear being hit back. With a bomb, other countries would fear using force against it, so it could attack more freely.
 
 ### An Iranian bomb could lead others in the region to build their own
 
@@ -22,7 +22,7 @@ Saudi Arabia's crown prince has said his country would build a bomb if Iran did.
 
 ### The strikes have stopped Iran making bomb-grade uranium, for now
 
-US officials, Iran and an independent institute all say Iran's enrichment has stopped. For the first time in 20 years, that institute sees no way for Iran to make bomb-grade uranium, where before the first strikes US intelligence judged it under a week away. No inspector has checked these claims, no one can say where Iran's most enriched uranium is, and past strikes on nuclear sites delayed programmes only modestly. On the accounts we have, Iran has been set back, though perhaps not for long.
+US and Iranian officials say Iran has not resumed enriching uranium, and an independent institute reports massive destruction of its centrifuges. For the first time in 20 years, that institute sees no way for Iran to make bomb-grade uranium, where before the first strikes US intelligence judged it under a week away. No inspector has checked these claims, no one can say where Iran's most enriched uranium is, and past strikes on nuclear sites delayed programmes only modestly. On the accounts we have, Iran has been set back, though perhaps not for long.
 
 ### So the US was right to strike, and must not let Iran rebuild
 

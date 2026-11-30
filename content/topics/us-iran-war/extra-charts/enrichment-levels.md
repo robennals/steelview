@@ -2,10 +2,10 @@
 formerly: iran-nuclear-programme/enrichment-levels
 sources:
   # 2
-  - institute-science-iaea-conducted-inspection-div
-  - congressional-research-status-irans-nuclear-program
-  - international-atomic-these-three-locations-other
-  - arms-control-years-operating-centrifuges-reduced
+  - science-security-institute-2026-iaea-inspected-only-unaffected-sites
+  - crs-2026-status-of-nuclear-programme-unclear
+  - iaea-2025-undeclared-programme-until-2000s
+  - aca-2025-jcpoa-limits-at-a-glance
 figure:
   kind: "dataTable"
   title: "What uranium enrichment levels mean"

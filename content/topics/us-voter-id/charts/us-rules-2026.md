@@ -1,10 +1,10 @@
 ---
 formerly: voter-id-rules-in-the-us-and-abroad/us-rules-2026
 sources:
-  - national-conference-thirty-six-states-have-2
-  - national-conference-strict-voters-without-acceptable
-  - national-conference-louisiana-enacted-sb-removes
-  - national-conference-year-four-states-required-2
+  - ncsl-2026-36-states-have-id-laws
+  - ncsl-2026-id-laws-by-state
+  - ncsl-2026-louisiana-ends-id-affidavit
+  - ncsl-2026-13-states-require-dpoc
 figure:
   kind: map
   title: 'Voter ID rules by state'

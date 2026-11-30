@@ -1,7 +1,7 @@
 ---
 formerly: deterrence-and-protection-policies/grant-rates
 sources:
-  - eurostat-freq-unit-citizen-sex
+  - eurostat-2026-positive-decisions-eu
 series:
   title: 'Asylum grant rates'
   subtitle: 'Denmark, Sweden and Germany, first-instance decisions, 2008–2025'
@@ -13,7 +13,7 @@ series:
     to: '2025'
     note: >-
       Eurostat migr_asydcfsta, as updated on 28 October 2026. Share calculated by this report from Eurostat's counts of positive and total decisions. The EU27 aggregate starts in 2012, so the EU rate is given in the Observations.
-  source: eurostat-freq-unit-citizen-sex-2
+  source: eurostat-2026-positive-decisions-de-se
   readings:
     - id: grant-rate
       label: Positive decisions

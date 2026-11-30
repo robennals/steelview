@@ -1,8 +1,8 @@
 ---
 formerly: voter-roll-maintenance/state-removal-rates
 sources:
-  - u-s-between-close-registration-general-3
-  - u-s-eavs-added-duplicate-voter
+  - eac-2025-21-million-removed-2022-2024
+  - eac-2025-duplicate-reason-added
 comparison:
   title: Removal rates by state
   subtitle: 'Records removed, % of registered voters, states and territories, 2022–24'

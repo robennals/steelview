@@ -1,16 +1,16 @@
 ---
 formerly: voter-id-rules-in-the-us-and-abroad/photo-and-strict
 sources:
-  - national-conference-thirty-six-states-have-2
-  - national-conference-strict-voters-without-acceptable
-  - national-conference-louisiana-enacted-sb-removes
-  - national-conference-back-then-states-had
-  - national-conference-twenty-five-states-have
-  - national-conference-introduction-total-states-have
-  - national-conference-introduction-total-states-have-2
-  - national-conference-total-states-have-laws
-  - national-conference-thirty-six-states-have-3
-  - national-conference-year-four-states-required-2
+  - ncsl-2026-36-states-have-id-laws
+  - ncsl-2026-id-laws-by-state
+  - ncsl-2026-louisiana-ends-id-affidavit
+  - ncsl-2021-id-states-tripled-since-2000
+  - ncsl-2009-25-states-ask-id
+  - ncsl-2014-34-states-passed-id-laws
+  - ncsl-2020-36-states-have-id-laws
+  - ncsl-2022-35-states-have-id-laws
+  - ncsl-2024-36-states-have-id-laws
+  - ncsl-2026-13-states-require-dpoc
 series:
   title: States by type of ID rule
   subtitle: 'Photo, non-photo and strict-photo ID, as NCSL counted, 2009–2026'
@@ -46,7 +46,7 @@ series:
     - period: '2026'
       label: 'New Hampshire drops student IDs'
       source: 3
-  source: national-conference-ncsl-categorizes-voter-id
+  source: ncsl-2026-id-law-categories
   readings:
     - id: photo-split
       label: 'By type of ID'

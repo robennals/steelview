@@ -10,7 +10,7 @@ Most Americans disapprove of the war. On election night in 2024, the President s
 
 ### US intelligence said Iran was not building a bomb, and its allies attacked troops nearby
 
-Groups allied with Iran attacked US and coalition bases in Iraq and Syria more than 200 times in 2023 and 2024: those Americans were in danger because they were stationed there. In 2025, US intelligence judged that Iran was not building a nuclear weapon. While Iran has plotted killings on US soil, none of the US cases led to a killing, and that is work for police and courts. And while in 2026 US intelligence said Iran had been intending to try to recover its nuclear infrastructure, that is a reason for inspectors, not for a war.
+Groups allied with Iran attacked US and coalition bases in Iraq and Syria more than 200 times in 2023 and 2024: those Americans were in danger because they were stationed there. In 2025, US intelligence judged that Iran was not building a nuclear weapon. While Iran has plotted killings that US prosecutors have charged, none of the US cases led to a killing, and that is work for police and courts. And while in 2026 US intelligence said Iran had been intending to try to recover its nuclear infrastructure, that is a reason for inspectors, not for a war.
 
 ### The war is costing Americans billions, and the bill keeps growing
 

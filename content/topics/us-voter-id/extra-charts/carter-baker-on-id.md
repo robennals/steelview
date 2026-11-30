@@ -1,7 +1,7 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/carter-baker-on-id
 sources:
-  - commission-federal-there-no-evidence-extensive
+  - carter-baker-2005-no-evidence-extensive-fraud
 figure:
   kind: dataTable
   title: 'Carter–Baker Commission on ID and fraud'

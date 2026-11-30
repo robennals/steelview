@@ -2,9 +2,9 @@
 formerly: iran-government-and-its-people/freedom-house-2026
 sources:
   # 7
-  - freedom-house-freedom-world-iran-not
-  - freedom-house-freedom-world-saudi-arabia
-  - freedom-house-freedom-house-rates-peoples
+  - freedom-house-2026-iran-not-free-10-of-100
+  - freedom-house-2026-saudi-not-free-9-of-100
+  - freedom-house-2026-country-scores
 comparison:
   title: 'Freedom in the World scores'
   subtitle: 'Freedom House, 195 countries, 2026 edition (covering 2025)'

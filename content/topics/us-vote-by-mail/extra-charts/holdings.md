@@ -1,21 +1,21 @@
 ---
 formerly: federal-and-state-power-over-mail-voting/holdings
 sources:
-  - legal-information-times-places-manner-holding
-  - legal-information-every-bill-which-shall
-  - supreme-court-power-congress-over-times
-  - supreme-court-arizona-correct-elections-clause
-  - supreme-court-we-asked-decide-whether
-  - supreme-court-order-internal-directive-president
-  - supreme-court-courts-disposition-application-does
-  - supreme-court-application-stay-presented-justice
-  - supreme-court-justice-alito-whom-justice
-  - supreme-court-mississippi-one-roughly-states-2
-  - supreme-court-finally-not-case-about
-  - supreme-court-uocava-confirms-while-congress
-  - supreme-court-state-legislatures-may-have
-  - civil-rights-however-remaining-states-court
-  - civil-rights-july-district-judge-casper
+  - us-constitution-1788-elections-clause
+  - us-constitution-1788-presentment-clause
+  - supreme-court-2013-congress-power-paramount
+  - supreme-court-2013-congress-regulates-how-elections-held
+  - supreme-court-2023-legislatures-subject-to-state-courts
+  - supreme-court-2026-order-is-internal-directive
+  - supreme-court-2026-order-stay-lawfulness-undecided
+  - supreme-court-2026-postal-rule-stay-denied
+  - supreme-court-2026-alito-dissent-postal-rule
+  - supreme-court-2026-watson-holding-late-ballots-allowed
+  - supreme-court-2026-watson-fraud-for-democratic-process
+  - supreme-court-2026-states-set-receipt-date
+  - supreme-court-2026-watson-syllabus-policy-for-legislatures
+  - clearinghouse-2026-deadline-order-exceeded-authority
+  - clearinghouse-2026-deadline-order-permanently-enjoined
 figure:
   kind: dataTable
   title: Who may set mail-voting rules

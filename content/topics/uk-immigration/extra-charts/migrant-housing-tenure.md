@@ -1,8 +1,8 @@
 ---
 formerly: immigration-housing-and-public-services/migrant-housing-tenure
 sources:
-  - migration-observatory-around-third-people-living
-  - migration-observatory-only-foreign-born-people
+  - migration-observatory-2024-third-of-private-renters-non-uk-born
+  - migration-observatory-2024-homeownership-rises-with-time-in-uk
 figure:
   kind: dataTable
   title: 'Migrants and housing tenure'

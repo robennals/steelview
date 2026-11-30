@@ -2,7 +2,7 @@
 formerly: oil-shipping-and-prices/cpi-september-2026
 sources:
   # 4
-  - us-bureau-all-items-index-rose
+  - bls-2026-cpi-up-3-7-percent
 comparison:
   title: 'US consumer prices'
   subtitle: 'Change over the 12 months to September 2026'

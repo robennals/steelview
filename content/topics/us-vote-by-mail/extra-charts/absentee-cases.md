@@ -1,21 +1,21 @@
 ---
 formerly: absentee-fraud-and-manipulation-of-the-count/absentee-cases
 sources:
-  - north-carolina-after-general-election-districtwide
-  - wsoc-tv-wake-county-district-attorney
-  - supreme-court-votes-personally-cast-election
-  - nbc-news-forty-seven-people-either
-  - new-jersey-judge-ernest-caposela-today
-  - new-jersey-superior-court-judge-sohail
-  - new-jersey-while-vacating-charges-against
-  - ct-mirror-ganim-defeated-gomes-votes
-  - heritage-foundation-special-pennsylvania-state-senate
-  - commission-federal-there-no-evidence-extensive
-  - rasmussen-reports-new-national-telephone-online
-  - factcheck-org-t-he-vast-majority
-  - us-department-alice-mae-yarborough-her
-  - us-court-one-occasion-wellington-hamilton
-  - ballotpedia-news-conducted-election-entirely-mail
+  - nc-board-of-elections-2019-cd9-absentee-fraud
+  - wsoc-2025-nc9-fraud-guilty-pleas
+  - indiana-supreme-court-2004-east-chicago-absentee-fraud-rerun
+  - nbc-2008-absentee-fraud-47-convicted
+  - nj-globe-2020-paterson-new-election-ordered
+  - nj-globe-2026-paterson-fraud-charges-dropped
+  - nj-globe-2026-paterson-charges-appeal
+  - ct-mirror-2023-bridgeport-primary-rerun-ordered
+  - heritage-2026-overturned-elections-cases
+  - carter-baker-2005-absentee-ballots-largest-fraud-risk
+  - rasmussen-2023-mail-voters-filled-others-ballots
+  - factcheck-2024-rasmussen-mail-poll-unreliable
+  - doj-1984-poll-officials-multiple-voting
+  - eighth-circuit-1988-st-louis-absentee-ballots-punched
+  - ballotpedia-2020-paterson-all-mail-election-voided
 figure:
   kind: dataTable
   title: Organised absentee and mail-ballot cases

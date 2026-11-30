@@ -1,7 +1,7 @@
 ---
 formerly: immigration-housing-and-public-services/school-funding
 sources:
-  - department-education-after-adjusting-inflation-funding
+  - dfe-2026-real-school-funding-per-pupil
 series:
   title: 'School funding per pupil'
   subtitle: 'England, real-terms change since 2010-11, to 2026-27'
@@ -13,7 +13,7 @@ series:
     to: '2027'
     note: >-
       The whole DfE time series, which starts at 2010-11. 2026-27 is based on allocations and the 2025 Spending Review rather than outturn, and excludes SEND reform funding not yet announced. This is funding allocated, not money spent. 2010-11 is the base year, so its value is zero by definition.
-  source: department-education-school-revenue-funding-year
+  source: dfe-2026-school-revenue-funding-series
   readings:
     - id: school-funding-per-pupil
       label: Real funding per pupil, change since 2010-11

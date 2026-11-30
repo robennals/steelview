@@ -1,14 +1,14 @@
 ---
 formerly: immigration-against-the-long-run/pledges
 sources:
-  - full-fact-conservative-manifesto-stated-we
-  - electronic-immigration-manifesto-states-our-objective
-  - conservative-party-there-will-fewer-lower
-  - migration-observatory-conservative-labour-parties-both
-  - ipsos-four-ten-people-want
-  - migration-observatory-around-opposition-immigrants-immigrati
-  - office-national-provisionally-estimated-people-made
-  - office-national-long-term-international-net
+  - full-fact-2015-tens-of-thousands-pledge
+  - ein-2017-tens-of-thousands-objective
+  - conservatives-2019-fewer-lower-skilled-migrants-pledge
+  - migration-observatory-2024-both-parties-pledge-lower-migration
+  - ipsos-2025-41-percent-want-big-reduction
+  - migration-observatory-2026-opposition-fell-from-2013
+  - ons-2026-immigration-813000-in-2025
+  - ons-2026-net-migration-nearly-halved-to-171000
 figure:
   kind: dataTable
   replaces: ["pledges"]

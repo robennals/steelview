@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/who-crosses
 sources:
-  - migration-observatory-majority-those-arriving-small
-  - home-office-ier-d01-number-detected-2
+  - migration-observatory-2026-76pc-boat-arrivals-adult-men
+  - home-office-2026-illegal-arrivals-table
 figure:
   kind: compositionBar
   title: Who crosses by small boat

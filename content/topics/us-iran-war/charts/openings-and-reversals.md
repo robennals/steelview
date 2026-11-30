@@ -1,19 +1,19 @@
 ---
 formerly: iran-government-and-its-people/openings-and-reversals
 sources:
-  - hrana-human-report-adopts-disciplined-human
-  - un-human-january-foundation-martyrs-veterans
-  - amnesty-international-amnesty-international-has-released
-  - freedom-house-freedom-world-iran-not
-  - iran-international-irans-supreme-national-security
-  - rudaw-ghalibaf-told-lawmakers-during
-  - iran-international-irans-assembly-experts-announced
-  - ifes-electionguide-description-government-structure-chief
-  - committee-protect-new-york-april-hard
-  - washington-institute-january-rejected-out-candidates
-  - al-jazeera-only-percent-more-than
-  - al-jazeera-pezeshkian-acknowledges-difficult-path
-  - iran-international-guardian-council-which-vets
+  - hrana-2026-protest-crackdown-deaths
+  - un-hrc-2026-official-protest-toll-3117
+  - amnesty-2020-304-protest-deaths-in-2019
+  - freedom-house-2026-iran-not-free-10-of-100
+  - iran-international-2024-hijab-law-shelved
+  - rudaw-2025-security-council-halts-hijab-law
+  - iran-international-2026-mojtaba-named-leader
+  - ifes-2026-iran-government-and-elections
+  - cpj-2000-reformist-papers-shut-down
+  - winep-2016-3600-majlis-candidates-rejected
+  - al-jazeera-2024-presidential-turnout-record-low-40
+  - al-jazeera-2024-pezeshkian-wins-run-off
+  - iran-international-2024-six-of-80-candidates-approved
 figure:
   kind: "timeline"
   title: Openings and reversals in Iran

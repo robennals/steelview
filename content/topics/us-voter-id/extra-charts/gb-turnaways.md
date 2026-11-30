@@ -2,12 +2,12 @@
 formerly: voter-id-rules-in-the-us-and-abroad/gb-turnaways
 sources:
   # 24
-  - house-commons-electoral-commission-has-found
-  - house-commons-general-election-least-electors
-  - house-commons-not-possible-attribute-change
-  - electoral-commission-means-one-voters-who
-  - electoral-commission-these-generally-positive-perceptions
-  - electoral-commission-least-people-who-tried
+  - commons-library-2025-little-uk-personation
+  - commons-library-2025-16000-did-not-return
+  - commons-library-2025-3-percent-lacked-id
+  - electoral-commission-2024-one-in-1200-turned-away
+  - electoral-commission-2024-87-percent-think-safe
+  - electoral-commission-2023-14000-not-given-ballot
 series:
   title: 'Britain: voters turned away for no ID'
   subtitle: 'Share of in-person voters, 2023–2024 elections'
@@ -28,7 +28,7 @@ series:
       label: 'Local elections to a general election'
       note: >-
         The July 2024 figure covers the UK Parliament election across Great Britain, including Scotland. Turnout and the voters taking part differ between the two kinds of election.
-  source: electoral-commission-table-polling-station-voters
+  source: electoral-commission-2024-turned-away-table
   readings:
     - id: gb-turnaway-share
       label: 'Share of people trying to vote in person'

@@ -1,8 +1,8 @@
 ---
 formerly: settlement-and-migrant-status/forecast-drivers
 sources:
-  - home-office-first-people-granted-hong
-  - home-office-finally-number-granted-skilled
+  - home-office-2025-154000-bno-visas-due-to-settle
+  - home-office-2025-344000-skilled-worker-visas-2022-2024
 figure:
   kind: dataTable
   title: 'What drives the forecast rise in settlement'

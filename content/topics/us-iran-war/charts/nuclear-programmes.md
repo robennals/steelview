@@ -2,9 +2,9 @@
 formerly: outside-attempts-to-change-hostile-regimes/nuclear-programmes
 sources:
   # 9
-  - belfer-center-attack-had-mixed-effects
-  - belfer-center-thirty-one-countries-least
-  - peterson-institute-observations-world-war-i
+  - belfer-2011-osirak-triggered-covert-programme
+  - belfer-2017-few-states-acquired-nuclear-weapons
+  - piie-2008-sanctions-succeed-one-third
 figure:
   kind: periodTimeline
   title: States that explored nuclear weapons

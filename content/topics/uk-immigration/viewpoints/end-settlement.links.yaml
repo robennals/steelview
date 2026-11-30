@@ -15,15 +15,27 @@ cards:
       title: People expected to settle
     citations:
       - phrase: The Home Office expects about 1.6 million people to settle by 2030
-        href: "#quote-home-office-while-significant-uncertainty-exists,home-office-first-people-granted-hong,home-office-finally-number-granted-skilled"
-      - phrase: mostly from health and care, skilled-worker and Hong Kong visas issued since 2021
-        href: "#quote-home-office-first-people-granted-hong,home-office-finally-number-granted-skilled"
+        quotes:
+          - id: home-office-2025-1-6-million-to-settle-2026-2030
+            highlight: the Home Office estimates that between 1.3 million and 2.2 million people will settle in the UK between 2026 and 2030 (central estimate 1.6m)
+      - phrase: many of them from health and care, skilled-worker and Hong Kong visas issued since 2021
+        quotes:
+          - id: home-office-2025-154000-bno-visas-due-to-settle
+            highlight:
+              - the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022 will become eligible to settle in 2026 and 2027. The Home Office forecasts 92,000 additional settlement applications from this cohort in 2026 and 54,000 in 2027.
+              - the significant increase in people granted a Health and Care entry clearance visa, including a significant cohort working in the care sector, totalling 616,000 between 2022 and 2024 will become eligible for settlement between 2027 and 2029. The Home Office estimates that the UK will see 384,000 additional settlement applications from this cohort over this period
+          - id: home-office-2025-344000-skilled-worker-visas-2022-2024
+            highlight: the number of granted Skilled Worker entry clearance visas also spiked between 2022 and 2024, totalling 344,000. These visas will also become eligible for settlement between 2027 and 2029, and the Home Office estimates that this cohort will account for around 222,000 settlement applications over this period.
       - phrase: Once settled, a person can claim most of the benefits that people on temporary visas cannot
-        href: "#quote-house-commons-immigrants-temporary-permission-uk"
+        quotes:
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight:
+              - Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
+              - Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
     verification:
       status: verified
-      textHash: 8c3f64962a82
-      checkedAt: 2026-11-20
+      textHash: cc74675e36e8
+      checkedAt: 2026-11-29
   - heading: Settling low earners turns a working stay into a lifetime cost
     visual:
       cite: "#chart-lifetime-by-route/care-route-net-cost"
@@ -31,11 +43,17 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: care workers, and the adult family members of health and care workers, cost more than they pay over a lifetime
-        href: "#quote-migration-advisory-care-workers-lifetime-contribution,migration-advisory-there-average-lifetime-contributions"
+        href: "#chart-lifetime-by-route/care-route-net-cost"
       - phrase: for lower earners, a temporary stay is better for the public purse than a permanent one
-        href: "#quote-migration-advisory-among-lower-earning-skilled"
+        quotes:
+          - id: migration-advisory-committee-2025-temporary-better-for-lower-earners
+            highlight: Among the lower-earning skilled worker groups, temporary migration will be more beneficial than permanent migration from a fiscal perspective.
       - phrase: About half of adult skilled-worker dependants were not working, and so were a third of adults on family visas by their fifth year
-        href: "#quote-migration-observatory-dependants-people-holding-worker"
+        quotes:
+          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
+            highlight:
+              - HMRC data from 2023/24 show that around half of adult Skilled Worker dependants were not working
+              - The Migration Advisory Committee (MAC) found in 2025 that around a third of adults on family visas were not working by their fifth year in the UK.
     verification:
       status: verified
       textHash: 486135cd00c5
@@ -43,11 +61,19 @@ cards:
   - heading: Skilled workers were never promised settlement, and the rules have changed before
     citations:
       - phrase: The official guidance said only that workers "may be able to apply"
-        href: "#quote-gov-uk-after-years-you-may,home-office-united-kingdom-will-create,home-office-after-years-uk-provided"
+        quotes:
+          - id: ukvi-2026-skilled-worker-may-settle-after-5-years
+            highlight: After 5 years, you may be able to apply to settle permanently in the UK (also known as ‘indefinite leave to remain’).
       - phrase: Rule changes have been applied before to people already in Britain
-        href: "#quote-house-commons-common-home-office-apply,house-commons-we-agree-government-needs"
+        quotes:
+          - id: home-affairs-committee-2026-transitional-protection-is-common
+            highlight: there is also precedent for changes to Immigration Rules being applied to people already in the UK.
       - phrase: the family route's wait for settlement went from two years to five in 2012
-        href: "#quote-home-office-spike-settlement-due-large,home-office-changes-introduced-which-extended"
+        quotes:
+          - id: home-office-2025-2010-settlement-spike-discretionary
+            highlight: a 2012 policy change that increased the residence requirement for Family visas from 2 to 5 years
+          - id: home-office-2026-2012-family-settlement-wait-extended
+            highlight: Changes introduced in 2012, which extended the qualifying period for settlement from 2 to 5 years, mean that individuals who arrived for Family reasons after this policy change typically take longer to reach settlement
     verification:
       status: verified
       textHash: a8c6dfcf70f4
@@ -55,13 +81,30 @@ cards:
   - heading: Taking settlement back would need a new law, passed openly by Parliament
     citations:
       - phrase: Today's law lets settlement be revoked only on individual grounds
-        href: "#quote-legislation-gov-secretary-state-may-revoke,legislation-gov-secretary-state-may-revoke-2"
+        quotes:
+          - id: legislation-2002-grounds-to-revoke-ilr
+            highlight:
+              - (1)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person—
+              - (a)is liable to deportation, but
+              - (b)cannot be deported for legal reasons.
+              - (2)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if—
+              - (a)the leave was obtained by deception,
+          - id: legislation-2002-ilr-revocable-if-refugee-status-ends
+            highlight: (3)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person, or someone of whom he is a dependant, ceases to be a refugee as a result of—
       - phrase: people with settlement outside the EU scheme were 2.7% of those on Universal Credit
-        href: "#quote-department-work-july-people-uc-were"
+        quotes:
+          - id: dwp-2025-universal-credit-share-by-immigration-status
+            highlight: 2.7% of people on UC were in the “Indefinite Leave to Remain (not EU Settlement Scheme)” group.
       - phrase: people with EU settled status far outnumber other holders
-        href: "#quote-home-office-since-scheme-launched-just,migration-observatory-precise-number-non-eu,migration-observatory-more-conservative-estimate-can,home-office-line-uks-obligations-under"
+        quotes:
+          - id: migration-observatory-2025-622000-to-820000-non-eu-settled
+            highlight: The precise number of non-EU citizens with settlement is not known, but our estimates suggest it was likely to have been between 622,000 and 820,000 at the end of 2024. These estimates do not include the approximately 4 million EU citizens who were living in the UK before January 2021 and hold settled or pre-settled status under the EU Settlement Scheme.
+          - id: home-office-2026-euss-4-6-million-grants
+            highlight: Since the scheme was launched in 2018, just under 4.6 million settled status grants have been issued.
       - phrase: are outside the reforms under the Brexit treaty
-        href: "#quote-home-office-line-uks-obligations-under"
+        quotes:
+          - id: home-office-2025-euss-and-windrush-out-of-scope
+            highlight: In line with the UK’s obligations under the Withdrawal Agreement, settled status under the EU Settlement Scheme (EUSS) is out of scope for both this consultation and the planned reforms.
     verification:
       status: verified
       textHash: 372436d7a9fb
@@ -73,27 +116,45 @@ cards:
       title: UK migration
     citations:
       - phrase: Net migration added about 2.5 million people in 2021–24
-        href: "#quote-office-national-due-changes-methodology-comparisons,office-national-provisional-net-migration-non"
+        href: "#chart-uk-migration/four-years-gross-and-net"
       - phrase: England is adding fewer homes each year than the households it expects
-        href: "#quote-ministry-housing-annual-housing-supply-england,office-national-projected-increase-equates-average,office-national-household-projections-not-prediction"
+        quotes:
+          - id: mhclg-2025-208600-net-additional-dwellings
+            highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
+          - id: ons-2025-242000-extra-households-a-year
+            highlight: The projected increase of 10.3% equates to an average of 242,000 additional households per year.
       - phrase: British citizens already leave on net
-        href: "#quote-office-national-provisional-net-migration-non,office-national-net-migration-eu-nationals"
-      - phrase: the population ages fastest with no net migration
-        href: "#quote-office-national-population-numbers-mid-year,office-national-common-measure-old-age"
+        quotes:
+          - id: ons-2026-non-eu-net-migration-350000
+            highlight: The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
+      - phrase: higher migration delays some of the costs of an ageing population
+        quotes:
+          - id: migration-observatory-2026-migration-delays-ageing-costs
+            highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population
       - phrase: most people wanted immigration reduced
-        href: "#quote-ipsos-four-ten-people-want,migration-observatory-around-opposition-immigrants-immigrati"
+        quotes:
+          - id: ipsos-2025-41-percent-want-big-reduction
+            highlight: Four in ten people (41%) want immigration numbers reduced ‘a lot’, with a further 16% wanting more modest reductions.
     verification:
       status: verified
-      textHash: 6b2a0e393414
-      checkedAt: 2026-11-20
+      textHash: 284874a0884a
+      checkedAt: 2026-11-29
   - heading: So replace settlement with renewable visas and keep benefits for citizens
     citations:
       - phrase: most people oppose taking settlement from those who hold it
-        href: "#quote-yougov-majority-britons-opposed-removing,yougov-if-ending-granting-ilr,yougov-two-thirds-support-ending,yougov-when-comes-ending-granting"
+        quotes:
+          - id: yougov-2025-58-percent-oppose-removing-ilr
+            highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
+          - id: yougov-2025-29-percent-back-removing-ilr-from-holders
+            highlight: Support for removing ILR from those who have already been given permission to reside permanently in the UK falls to 29%
       - phrase: ending it for new arrivals already splits the country evenly
-        href: "#quote-yougov-new-yougov-survey-finds,yougov-three-way-choice-whether"
+        quotes:
+          - id: yougov-2025-public-split-on-ending-ilr
+            highlight: "the prospect of ending the granting of ILR divides the public: 44% say they support doing so, while 43% are opposed."
       - phrase: most Reform UK voters back taking it from those who hold it
-        href: "#quote-yougov-two-thirds-support-ending"
+        quotes:
+          - id: yougov-2025-64-percent-back-ending-ilr
+            highlight: Two thirds (64%) support ending the granting of ILR, while 54% back removing it from those who already have it.
     verification:
       status: verified
       textHash: a2b9e3eed413

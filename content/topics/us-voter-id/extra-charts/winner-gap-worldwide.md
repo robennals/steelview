@@ -2,8 +2,8 @@
 formerly: opinion-and-confidence-in-elections/winner-gap-worldwide
 sources:
   # 15
-  - gallup-forty-nine-percent-confident
-  - electoral-integrity-there-were-noticeable-declines
+  - gallup-2026-49-percent-trust-honesty
+  - electoral-integrity-project-2025-us-scores-fell
 comparison:
   title: 'Approvers vs disapprovers, world and US'
   subtitle: 'Confident in election honesty: world median 2025 and the US (Gallup)'

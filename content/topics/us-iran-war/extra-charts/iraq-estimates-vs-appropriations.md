@@ -2,8 +2,8 @@
 formerly: human-and-financial-costs-of-the-war/iraq-estimates-vs-appropriations
 sources:
   # 17
-  - congressional-research-congress-has-approved-appropriations
-  - council-foreign-september-white-house-economic
+  - crs-2014-war-on-terror-cost-1-6-trillion
+  - cfr-2005-iraq-war-cost-forecast
 comparison:
   title: 'Iraq war: cost estimates and appropriations'
   subtitle: 'US$ billions: estimates made in 2002–03, against appropriations to FY2014'

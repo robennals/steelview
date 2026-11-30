@@ -1,12 +1,12 @@
 ---
 formerly: asylum-claims-and-decisions/per-head-2025
 sources:
-  - eurostat-there-were-first-time
-  - home-office-compared-other-european-countries
-  - migration-observatory-uk-received-around-asylum-2
-  - home-office-asy-d01-asylum-claims
-  - eurostat-asylum-applicants-type-citizenship
-  - eurostat-population-change-demographic-balance
+  - eurostat-2026-eu-1-5-applicants-per-1000
+  - home-office-2026-uk-fifth-largest-in-europe
+  - migration-observatory-2026-uk-5th-most-applicants
+  - home-office-2026-asylum-claims-dataset
+  - eurostat-2026-asylum-applicants-dataset
+  - eurostat-2026-population-dataset
 comparison:
   title: 'Claims per 1,000 residents, by country'
   subtitle: 'All 31 EU+ countries and the UK, 2025'

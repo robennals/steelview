@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/latest-year-and-cause
 sources:
-  - home-office-small-boat-arrivals-ye
-  - migration-observatory-both-uk-policy-non
+  - home-office-2026-boat-arrivals-down-23pc-full
+  - migration-observatory-2026-boat-decline-causes-unclear
 figure:
   kind: dataTable
   title: The latest year of crossings

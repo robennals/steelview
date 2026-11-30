@@ -1,24 +1,24 @@
 ---
 formerly: immigration-economy-and-public-finances/headline-estimates
 sources:
-  - migration-advisory-entire-cohort-arrivals-we
-  - migration-advisory-under-current-immigration-rules
-  - office-budget-average-high-wage-representative
-  - migration-observatory-while-there-no-fiscal
-  - migration-observatory-despite-differences-methods-some
-  - migration-observatory-static-estimates-fiscal-effects
-  - migration-observatory-static-estimates-fiscal-effects-2
-  - centre-policy-our-central-model-using
-  - centre-policy-note-office-budget-responsibility
-  - centre-policy-after-cps-report-published
-  - full-fact-not-what-figure-refers
-  - reform-uk-total-lifetime-cost-migrants
-  - reform-uk-due-lack-microdata-migrant
-  - reform-uk-primary-source-difference-lack
-  - byline-times-main-reason-headline-figures
-  - byline-times-there-not-yet-high
-  - byline-times-reform-have-simply-invented
-  - byline-times-reform-uk-spokesperson-denied
+  - migration-advisory-committee-2025-cohort-adds-47-billion
+  - migration-advisory-committee-2025-partner-route-fiscal-deficit
+  - obr-2024-low-wage-migrant-less-beneficial
+  - migration-observatory-2026-no-post-brexit-fiscal-analysis
+  - migration-observatory-2026-fiscal-impacts-under-1-percent-gdp
+  - migration-observatory-2026-static-fiscal-estimates-table
+  - migration-observatory-2026-static-fiscal-estimates-table-b
+  - centre-for-policy-studies-2025-ilr-cohort-costs-234-billion-short
+  - centre-for-policy-studies-2025-obr-data-disputed-note
+  - centre-for-policy-studies-2025-cost-estimates-withdrawn-short
+  - full-fact-2025-reform-figure-is-overall-savings
+  - reform-uk-2026-ilr-cohort-costs-622-billion
+  - reform-uk-2026-migrants-mapped-to-income-quintiles
+  - reform-uk-2026-difference-is-discounting
+  - byline-times-2026-reform-estimate-skips-discounting
+  - byline-times-2026-no-good-post-brexit-fiscal-estimate
+  - byline-times-2026-reform-invented-earnings
+  - byline-times-2026-reform-defends-method
 figure:
   kind: dataTable
   title: 'Estimates of immigration''s fiscal effect'

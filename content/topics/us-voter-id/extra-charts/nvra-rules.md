@@ -1,12 +1,12 @@
 ---
 formerly: voter-roll-maintenance/nvra-rules
 sources:
-  - u-s-because-registration-removal-can
-  - supreme-court-held-process-ohio-uses-2
-  - supreme-court-record-shows-ohio-identified
-  - cornell-legal-conduct-general-program-makes
-  - supreme-court-application-stay-presented-chief
-  - campaign-legal-critically-while-applicants-failed
+  - eac-2025-removals-take-two-cycles
+  - scotus-2018-husted-ohio-process-upheld
+  - scotus-2018-husted-ohio-flagged-1-5-million
+  - lii-2026-nvra-list-maintenance-rules
+  - scotus-2024-beals-stay-granted
+  - clc-2024-virginia-purge-removed-citizens
 figure:
   kind: dataTable
   title: Federal rules for removing voters

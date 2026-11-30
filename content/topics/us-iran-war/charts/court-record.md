@@ -1,14 +1,14 @@
 ---
 formerly: iran-actions-abroad/court-record
 sources:
-  - buenos-aires-argentinas-federal-criminal-cassation
-  - todojujuy-amia-procesaron-siete-iranies
-  - bbc-news-france-bomb-plot-iran
-  - us-department-iranian-government-hired-polad
-  - us-department-today-convicted-murderer-carlisle
-  - us-department-shakeri-tasked-iranian-regime
-  - us-department-two-individuals-have-been
-  - al-jazeera-around-million-people-participated
+  - buenos-aires-times-2024-court-holds-iran-behind-amia
+  - todojujuy-2026-iranians-charged-amia-bombing
+  - bbc-2021-iran-diplomat-convicted-france-bomb-plot
+  - doj-2025-iran-hired-mob-to-kill-alinejad
+  - doj-2026-rivera-sentenced-alinejad-plot
+  - doj-2024-irgc-plot-against-trump
+  - doj-2011-plot-to-kill-saudi-ambassador
+  - al-jazeera-2024-majlis-25-million-voted-41-percent
 figure:
   kind: "timeline"
   title: Court cases over Iran-linked plots

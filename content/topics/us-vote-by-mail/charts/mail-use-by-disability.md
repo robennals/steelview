@@ -2,7 +2,7 @@
 formerly: mail-voting-use-and-effects/mail-use-by-disability
 sources:
   # 14
-  - u-s-more-than-people-disabilities
+  - eac-2021-disabled-voters-mail-use-and-difficulty
 figure:
   kind: barChart
   title: Mail voting and disability

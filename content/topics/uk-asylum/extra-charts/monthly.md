@@ -1,7 +1,7 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/monthly
 sources:
-  - home-office-small-boat-arrival-numbers
+  - home-office-2026-boat-numbers-follow-weather
 series:
   title: 'Small-boat arrivals by month'
   subtitle: 'UK, January 2018 to 22 October 2026'
@@ -13,7 +13,7 @@ series:
     to: 2026-10
     note: Monthly sums of the daily series (1 January 2018 to 22 October 2026).
   breaks: []
-  source: home-office-these-statistics-taken-provisional
+  source: home-office-2026-weekly-data-provisional
   readings:
     - id: monthly-people
       label: People

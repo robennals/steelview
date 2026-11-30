@@ -2,17 +2,17 @@
 formerly: confidence-and-disputed-results/disputes
 sources:
   # 3
-  - gallup-more-than-half-americans
-  - supreme-court-supreme-court-held-vice
-  - congressional-research-second-instance-related-reported
-  - georgia-public-abrams-said-there-no
-  - supreme-court-state-texass-motion-leave
-  - office-clerk-1st-u-s-house
-  - office-clerk-1st-u-s-house-2
-  - arizona-supreme-issue-number-six-asks
-  - associated-press-maricopa-county-superior-court
-  - ct-mirror-ganim-defeated-gomes-votes
-  - cbs-new-bridgeport-mayor-joe-ganim
+  - gallup-2022-incumbent-party-more-confident
+  - supreme-court-2000-bush-v-gore-recount
+  - crs-2020-ohio-electoral-vote-objection-2005
+  - gpb-2018-abrams-ends-run-without-conceding
+  - supreme-court-2020-texas-v-pennsylvania-denied
+  - house-clerk-2021-arizona-objection-failed
+  - house-clerk-2021-pennsylvania-objection-failed
+  - arizona-supreme-court-2023-lake-signature-claim-remanded
+  - ap-2023-lake-did-not-contest-signature-matches
+  - ct-mirror-2023-bridgeport-primary-rerun-ordered
+  - cbs-2024-ganim-wins-bridgeport-rerun
 figure:
   kind: dataTable
   title: Disputed US election results

@@ -1,14 +1,14 @@
 ---
 formerly: removals-and-what-stops-them/fno-appeals-dataset
 sources:
-  - home-office-home-office-management-information
-  - bonavero-institute-during-roughly-five-year
-  - house-commons-home-office-win-rate
-  - house-commons-immigration-judges-granted-out
-  - house-commons-cases-where-person-has
-  - house-commons-supreme-court-held-obstructed
-  - home-office-consequence-we-see-examples
-  - home-office-same-time-there-has
+  - home-office-2022-21521-fno-appeals-lodged
+  - bonavero-institute-2025-922-fnos-won-human-rights-appeals
+  - house-of-commons-library-2025-home-office-wins-70pc
+  - house-of-commons-library-2025-53pc-rights-appeals-won
+  - house-of-commons-library-2025-2014-law-raised-bar
+  - house-of-commons-library-2024-out-of-country-appeals-unfair
+  - home-office-2025-fnos-stay-on-article-3-full
+  - home-office-2021-fewer-detainees-rights-claims
 series:
   title: 'Foreign offenders’ deportation appeals'
   subtitle: 'Lodged and allowed, UK, financial years 2008/09 to 2020/21'
@@ -28,7 +28,7 @@ series:
       label: Supreme Court judgment pauses "deport first, appeal later"
       source: 6
   breaks: []
-  source: home-office-appeal-lodged-financial-year
+  source: home-office-2022-fno-appeals-by-year-table
   readings:
     - id: fno-appeals
       label: Appeals against deportation

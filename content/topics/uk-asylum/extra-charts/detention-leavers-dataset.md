@@ -1,11 +1,11 @@
 ---
 formerly: removals-and-what-stops-them/detention-leavers-dataset
 sources:
-  - national-audit-months-end-december-released
-  - home-office-there-were-people-being
-  - home-office-just-under-half-people
-  - home-office-detained-individuals-who-claim
-  - home-office-people-entering-detention-fell
+  - nao-2020-62pc-detainees-released
+  - home-office-2026-2152-in-detention
+  - home-office-2026-46pc-detention-leavers-returned
+  - home-office-2026-detainee-claims-may-release
+  - home-office-2026-detention-entries-fell-2015-19
 series:
   title: 'Leaving immigration detention'
   subtitle: 'By outcome, UK, 2010–2025'
@@ -18,7 +18,7 @@ series:
     note: >-
       Table Det_04a runs from 2010 to the year ending June 2026; the chart stops at the last complete calendar year. "Bailed" combines the Secretary of State and immigration judge bail columns; "Other" combines "granted leave to enter / remain" and "other". Counts are exits, so one person detained twice in a year is counted twice. In 2021 many exits were small-boat arrivals detained only for initial processing.
   breaks: []
-  source: home-office-det-04a-number-occurrences
+  source: home-office-2026-detention-leavers-table
   readings:
     - id: detention-leavers
       label: Exits from detention

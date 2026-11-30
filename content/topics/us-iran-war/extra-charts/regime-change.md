@@ -1,15 +1,15 @@
 ---
 formerly: outside-attempts-to-change-hostile-regimes/regime-change
 sources:
-  - h-diplo-marshaling-new-dataset-cases
-  - belfer-center-new-dataset-analysis-foreign
-  - belfer-center-statistical-examination-seventy-instances
-  - h-diplo-they-have-collected-data
-  - boston-college-u-s-covert-operations
-  - war-rocks-orourke-compiled-original-dataset
-  - h-war-covert-operations-most-likely
-  - h-diplo-millers-analysis-shows-once
-  - belfer-center-our-findings-show-major
+  - h-diplo-2025-regime-change-often-civil-war
+  - belfer-2016-regime-change-damages-relations
+  - belfer-2013-regime-change-rarely-democratizes
+  - h-diplo-2014-107-foreign-imposed-regime-changes
+  - boston-college-2019-covert-operations-mostly-failed
+  - war-on-the-rocks-2019-64-covert-regime-changes
+  - h-war-2024-covert-ops-succeed-against-weak
+  - h-diplo-2019-sanctions-stop-3-of-22-programmes
+  - belfer-2008-nonviolent-campaigns-succeed-more
 figure:
   kind: "dataTable"
   title: "Studies of outside regime change"

@@ -2,16 +2,16 @@
 formerly: decisions-law-and-diplomacy/latest
 sources:
   # 34
-  - institute-study-us-iran-ceasefire-has
-  - institute-study-iranian-regimes-appointment-mehrdad
-  - associated-press-but-trump-social-media-2
-  - institute-study-several-shipping-maritime-security-2
-  - institute-study-new-york-times-reported
-  - institute-study-director-national-intelligence-jay
-  - institute-study-houthis-have-fired-least
-  - institute-study-senior-officials-mecca-pacts
-  - associated-press-u-s-officials-have
-  - us-central-centcom-forces-resumed-americas-2
+  - isw-2026-ceasefire-effectively-ended
+  - isw-2026-new-defence-minister-missile-focus
+  - ap-2026-trump-no-strikes-productive-talks
+  - isw-2026-23-attacks-on-hormuz-vessels
+  - isw-2026-plans-for-post-midterm-strikes
+  - isw-2026-dni-iran-planning-attacks
+  - isw-2026-houthis-fire-on-saudi-arabia
+  - isw-2026-mecca-pact-seeks-new-ceasefire
+  - ap-2026-allies-told-prepare-renewed-strikes
+  - centcom-2026-blockade-135-ships-turned-back
 figure:
   kind: "timeline"
   title: The latest events in the war

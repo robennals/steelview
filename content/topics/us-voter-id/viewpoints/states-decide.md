@@ -22,7 +22,7 @@ States differ on whether ID must have a photo, and on what happens to a voter wi
 
 ### National bills from either party would take away the states' choice
 
-The Republican bill would require proof of citizenship and photo ID. The Democratic one would have required early voting and made ID states accept alternatives. Either would force one side's choice on every state, and the next majority would force its own.
+The Republican bill would require proof of citizenship and voter ID. The Democratic one would have required early voting and made ID states accept alternatives. Either would force one side's choice on every state, and the next majority would force its own.
 
 Both stalled short of the 60 votes needed in the Senate. The Democrats' bill got 49 votes, and a photo-ID version of the Republicans' got 52.
 

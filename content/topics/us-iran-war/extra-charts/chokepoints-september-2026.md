@@ -1,7 +1,7 @@
 ---
 formerly: oil-shipping-and-prices/chokepoints-september-2026
 sources:
-  - imf-portwatch-attributes-date-year-month
+  - imf-portwatch-2026-hormuz-daily-transits
 comparison:
   title: 'Ship traffic through world chokepoints'
   subtitle: "September 2026, as a share of each one's 2025 average (IMF PortWatch)"

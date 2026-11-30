@@ -1,17 +1,17 @@
 ---
 formerly: non-citizens-on-voter-rolls/how-they-got-on
 sources:
-  - texas-secretary-after-running-entire-texas-2
-  - npr-via-tally-potential-noncitizens-about
-  - npr-via-more-than-million-voters
-  - votebeat-texas-officials-have-now
-  - texas-tribune-my-staff-has-informed
-  - associated-press-review-iowas-voter-rolls
-  - associated-press-georgias-top-elections-official
-  - north-carolina-even-assuming-all-ineligible
-  - united-states-these-figures-amount-total
-  - votebeat-secretary-states-office-issued
-  - georgia-secretary-review-found-people-who
+  - texas-sos-2025-save-flags-2724
+  - npr-2025-texas-flags-citizens-cancelled
+  - npr-2025-save-47-million-checked
+  - votebeat-2025-travis-flagged-voters-were-citizens
+  - texas-tribune-2026-nelson-warns-save-errors
+  - ap-2025-iowa-35-noncitizens-voted
+  - ap-2024-georgia-audit-finds-20-noncitizens
+  - nc-board-2017-ineligible-votes-changed-no-race
+  - kansas-district-court-2018-31089-denied-registration
+  - votebeat-2024-arizona-218000-lacked-proof
+  - georgia-sos-2022-1634-noncitizens-tried-registering
 figure:
   kind: dataTable
   title: How non-citizens reached the rolls

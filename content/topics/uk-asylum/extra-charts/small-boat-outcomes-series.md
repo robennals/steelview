@@ -1,8 +1,8 @@
 ---
 formerly: asylum-claims-and-decisions/small-boat-outcomes-series
 sources:
-  - home-office-since-people-arriving-small
-  - home-office-table-small-boat-arrivals-2
+  - home-office-2026-95pc-of-boat-arrivals-claim
+  - home-office-2026-boat-claims-and-withdrawals-table
 series:
   title: 'Outcomes of small-boat claims by year'
   subtitle: 'Initial outcome, UK, by year of arrival, as recorded in mid-2026'
@@ -15,7 +15,7 @@ series:
     note: >-
       The full range of IER_D03 in the year ending June 2026 release, which re-extracts the 2018–2025 arrivals and so differs slightly from the Home Office's published Table 1 (178,845 claims). Appeals are not included: a refusal here may since have been overturned. "Granted" includes refugee status, humanitarian protection and other leave.
   breaks: []
-  source: home-office-ier-d03-initial-decisions
+  source: home-office-2026-boat-decisions-dataset
   readings:
     - id: small-boat-outcomes
       label: People by initial outcome

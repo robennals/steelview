@@ -2,7 +2,7 @@
 formerly: iran-actions-abroad/yemen-panel-matched-materiel
 sources:
   # 10
-  - un-security-information-gathered-panel-indicates
+  - un-yemen-panel-2024-iran-arms-houthis
 comparison:
   title: 'Houthi materiel inspected by UN experts'
   subtitle: 'By where similar items are developed or operated, UN panel, 2023–24'

@@ -1,8 +1,8 @@
 ---
 formerly: deterrence-and-protection-policies/turnback-definitions
 sources:
-  - parliamentary-library-operation-sovereign-borders-osb
-  - uk-parliament-however-there-limited-circumstances
+  - australian-parliamentary-library-2017-turnbacks-defined
+  - home-office-2022-boat-turnaround-policy-withdrawn
 figure:
   kind: dataTable
   title: 'Turning boats back: Australia and Britain'

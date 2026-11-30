@@ -1,13 +1,13 @@
 ---
 formerly: iran-nuclear-programme/inspections
 sources:
-  - international-atomic-these-attacks-took-place
-  - institute-science-iaea-conducted-inspection-div
-  - congressional-research-status-irans-nuclear-program
-  - arms-control-years-operating-centrifuges-reduced
-  - international-atomic-iran-has-not-enriched
-  - international-atomic-reporting-period-agency-has
-  - international-atomic-based-information-provided-iran
+  - iaea-2026-cannot-verify-enriched-stock
+  - science-security-institute-2026-iaea-inspected-only-unaffected-sites
+  - crs-2026-status-of-nuclear-programme-unclear
+  - aca-2025-jcpoa-limits-at-a-glance
+  - iaea-2018-within-jcpoa-limits
+  - iaea-2021-cannot-verify-stockpile
+  - iaea-2026-last-estimate-of-60-percent-stock
 figure:
   kind: "timeline"
   title: What IAEA inspectors could see in Iran

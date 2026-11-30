@@ -2,8 +2,8 @@
 formerly: voter-id-rules-in-the-us-and-abroad/dpoc-laws
 sources:
   # 17
-  - national-conference-states-laws-requiring-documentary
-  - national-conference-year-four-states-required-2
+  - ncsl-2026-dpoc-states-list
+  - ncsl-2026-13-states-require-dpoc
 series:
   title: Proof-of-citizenship laws enacted
   subtitle: 'States requiring documents to register, cumulative, 2004–2026'
@@ -21,7 +21,7 @@ series:
       label: 'Judge reinstates New Hampshire''s affidavit alternative'
       note: 'A federal injunction on 28 May 2026 ruled that removing the qualified voter affidavit is unconstitutional.'
       source: 1
-  source: national-conference-thirteen-states-guam-have
+  source: ncsl-2026-13-states-and-guam-dpoc
   readings:
     - id: dpoc-states
       label: 'States with a law enacted'

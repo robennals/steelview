@@ -1,17 +1,17 @@
 ---
 formerly: iran-nuclear-programme/series
 sources:
-  - international-atomic-these-attacks-took-place
-  - arms-control-iran-meeting-its-nuclear
-  - international-atomic-july-agency-verified-quantity
-  - international-atomic-july-agency-using-its
-  - international-atomic-iran-has-not-enriched-2
-  - international-atomic-iran-has-not-enriched
-  - international-atomic-iran-has-not-enriched-3
-  - international-atomic-august-agency-verified-irans
-  - international-atomic-february-agency-verified-based
-  - international-atomic-reporting-period-agency-has
-  - international-atomic-agency-has-estimated-august
+  - iaea-2026-cannot-verify-enriched-stock
+  - aca-2023-iran-meeting-nuclear-obligations
+  - iaea-2019-stockpile-exceeds-300-kg-cap
+  - iaea-2019-enriching-above-3-67-percent
+  - iaea-2017-within-jcpoa-limits
+  - iaea-2018-within-jcpoa-limits
+  - iaea-2019-within-jcpoa-limits-may
+  - iaea-2019-stockpile-241-kg-august
+  - iaea-2020-stockpile-1020-kg
+  - iaea-2021-cannot-verify-stockpile
+  - iaea-2021-stockpile-2441-kg
 series:
   title: "Iran's enriched-uranium stock"
   subtitle: 'All enrichment levels, from under 2% to 60%, February 2017 – 13 June 2025'
@@ -60,7 +60,7 @@ series:
       note: >-
         Attacks on Iran's nuclear facilities ran from 13 to 24 June 2025. The IAEA stopped verification and had withdrawn its inspectors by the end of June.
       source: 1
-  source: international-atomic-based-information-provided-iran
+  source: iaea-2026-last-estimate-of-60-percent-stock
   readings:
     - id: total-stock
       label: Total enriched stock, kg of uranium

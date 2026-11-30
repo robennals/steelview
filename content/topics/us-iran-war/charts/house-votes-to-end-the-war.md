@@ -1,12 +1,12 @@
 ---
 formerly: decisions-law-and-diplomacy/series
 sources:
-  - office-clerk-roll-call-bill-number-6
-  - office-clerk-roll-call-bill-number-7
-  - office-clerk-roll-call-bill-number
-  - office-clerk-roll-call-bill-number-8
-  - office-clerk-roll-call-bill-number-9
-  - pew-research-around-two-thirds-americans
+  - house-clerk-2026-war-powers-fails-march
+  - house-clerk-2026-war-powers-ties-may
+  - house-clerk-2026-war-powers-passes-june
+  - house-clerk-2026-war-powers-passes-july
+  - house-clerk-2026-war-powers-passes-september
+  - pew-2026-65-percent-disapprove-october
 series:
   title: 'House votes to end the war'
   subtitle: 'Each House vote on withdrawing US forces, March–September 2026'
@@ -28,7 +28,7 @@ series:
     - period: '2026-09-15'
       label: 'House passes H.Con.Res.93'
       source: 5
-  source: office-clerk-roll-call-bill-number-10
+  source: house-clerk-2026-war-powers-votes-latest
   readings:
     - id: house-votes
       label: 'Yes and no votes'

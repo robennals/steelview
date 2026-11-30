@@ -1,11 +1,11 @@
 ---
 formerly: immigration-against-the-long-run/projections
 sources:
-  - office-national-net-migration-projected-only
-  - office-national-based-npps-long-term
-  - office-national-common-measure-old-age
-  - office-national-demographic-behaviour-inherently-uncertain
-  - office-national-zero-net-migration-fertility
+  - ons-2026-migration-only-source-of-growth
+  - ons-2026-long-term-net-migration-assumption-230000
+  - ons-2026-old-age-dependency-ratio-rising
+  - ons-2026-migration-assumption-not-forecast
+  - ons-2026-zero-migration-variant
 series:
   title: 'UK population projections'
   subtitle: 'Population and old-age ratio under four migration levels, 2024–2124'
@@ -18,7 +18,7 @@ series:
     note: >-
       The full 100-year horizon ONS publishes for the 2024-based projections. The further from 2024, the more the lines show the arithmetic of the assumptions rather than a likely future.
   breaks: []
-  source: office-national-population-numbers-mid-year
+  source: ons-2026-population-projection-by-age-table
   readings:
     - id: projected-population
       label: Projected population

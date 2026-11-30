@@ -1,14 +1,14 @@
 ---
 formerly: removals-and-what-stops-them/removal-scale
 sources:
-  - home-office-there-were-enforced-returns
-  - migration-observatory-home-office-prefers-voluntary
-  - home-office-there-were-people-being
-  - city-am-tories-will-pledge-create
-  - city-am-tory-plans-announced-sunday
-  - migration-policy-dhs-ice-cbp-combined
-  - migration-policy-other-percent-deportations-were
-  - eurostat-third-country-nationals-returned
+  - home-office-2026-enforced-returns-up-7pc
+  - migration-observatory-2026-enforced-return-48800
+  - home-office-2026-2152-in-detention
+  - city-am-2025-tories-pledge-removals-force-150000
+  - city-am-2025-removals-force-1-6-billion
+  - migration-policy-institute-2026-us-980000-deportations
+  - migration-policy-institute-2026-31pc-arrested-inside-us
+  - eurostat-2026-returns-after-order-to-leave-dataset
 comparison:
   title: 'Removals a year'
   subtitle: 'UK record and target, beside the EU and US'

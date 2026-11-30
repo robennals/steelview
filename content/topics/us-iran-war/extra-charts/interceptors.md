@@ -2,8 +2,8 @@
 formerly: human-and-financial-costs-of-the-war/interceptors
 sources:
   # 14
-  - center-strategic-has-required-extensive-use
-  - center-strategic-total-deliveries-percent-deducted
+  - csis-2026-interceptor-stocks-diminished
+  - csis-2026-munitions-stockpile-method
 figure:
   kind: "dataTable"
   title: "US interceptor stocks"

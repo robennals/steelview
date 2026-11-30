@@ -1,20 +1,20 @@
 ---
 formerly: mail-ballot-rejection-and-signature-checks/series
 sources:
-  - u-s-states-reported-transmitting-mail
-  - u-s-table-most-common-reason-2
-  - u-s-according-policy-survey-states
-  - u-s-mail-ballots-were-returned-4
-  - u-s-means-transmitted-mailed-ballots
-  - u-s-these-returned-ballots-percent
-  - u-s-table-top-reasons-rejecting-2
-  - u-s-states-reported-counting-absentee
-  - u-s-states-reported-counting-absentee-2
-  - mit-election-epis-mail-ballots-rejected
-  - u-s-will-become-evident-signature
-  - u-s-because-texass-strong-interest
-  - supreme-court-reasons-follow-we-conclude
-  - georgia-secretary-signature-match-audit-cobb
+  - eac-2025-all-mail-states-rejection-no-different
+  - eac-2025-signature-mismatch-top-rejection-reason
+  - eac-2025-mail-ballots-cured-2024
+  - eac-2023-other-top-rejection-reason-2022
+  - eac-2021-mail-rejection-rate-and-reasons-2020
+  - eac-2019-mail-rejection-reasons-2018
+  - eac-2017-absentee-rejection-reasons-2016-with-other
+  - eac-2015-absentee-rejection-reasons-2014
+  - eac-2013-absentee-rejection-reasons-2012
+  - mit-election-lab-2026-mail-rejections-share-of-votes
+  - nh-district-court-2018-signature-matching-flawed
+  - fifth-circuit-2020-texas-signature-checks-stay
+  - pa-supreme-court-2020-no-signature-match-rejections
+  - georgia-sos-2020-cobb-signature-audit
 series:
   title: 'Rejected mail ballots'
   subtitle: 'Share of returned mail ballots rejected, and why, 2012–2024'
@@ -48,7 +48,7 @@ series:
       label: 'Pennsylvania: no rejection on signature comparison'
       note: 'The state supreme court held that the Election Code does not let county boards reject mail ballots on a signature comparison.'
       source: 13
-  source: u-s-data-number-mail-ballots
+  source: eac-2023-mail-rate-definitions
   readings:
     - id: rejection-rate
       label: Share of returned mail ballots rejected

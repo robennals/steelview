@@ -1,10 +1,10 @@
 ---
 formerly: immigration-housing-and-public-services/investment
 sources:
-  - migration-advisory-eea-migrants-contribute-much
-  - office-budget-chart-b-shows-uks
-  - oecd-annual-government-non-financial
-  - oecd-annual-gdp-components-expenditure
+  - migration-advisory-committee-2018-eea-migrants-give-more-to-nhs
+  - obr-2020-uk-bottom-quarter-for-public-investment
+  - oecd-2026-government-investment-national-currency
+  - oecd-2026-gdp-expenditure-dataset
 series:
   title: 'Government investment as a share of GDP'
   subtitle: 'UK and the OECD median, 1995–2024'
@@ -16,7 +16,7 @@ series:
     to: '2024'
     note: >-
       Calculated here from OECD national accounts: general government gross fixed capital formation (Table 0200) divided by GDP (Table 0102), both at current prices in national currency. Before 1995 only a handful of countries report; 2025 is missing for nine members, so the chart stops at 2024. The median covers the OECD members with data each year: 31 in 1995, 36 or 37 from 2005. Chile and Türkiye have no general government investment series in 2024. This is the internationally comparable general government measure, not the UK's own public sector net investment.
-  source: oecd-annual-government-non-financial-2
+  source: oecd-2026-government-investment-dataset
   readings:
     - id: government-investment
       label: Government investment, % of GDP

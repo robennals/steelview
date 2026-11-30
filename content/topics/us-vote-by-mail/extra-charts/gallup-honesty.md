@@ -2,7 +2,7 @@
 formerly: confidence-and-disputed-results/gallup-honesty
 sources:
   # 4
-  - gallup-forty-nine-percent-confident
+  - gallup-2026-half-confident-in-election-honesty
 series:
   title: 'Confidence in honest elections'
   subtitle: 'US adults, Gallup World Poll, 2006–2026'
@@ -26,7 +26,7 @@ series:
     - period: '2025'
       label: 'Trump returns to office'
       source: 1
-  source: gallup-americans-divided-honesty-elections
+  source: gallup-2026-election-honesty-trend
   readings:
     - id: gallup-honesty-total
       label: 'Confident in the honesty of elections'

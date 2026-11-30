@@ -2,7 +2,7 @@
 formerly: mail-voting-use-and-effects/mail-use-by-party
 sources:
   # 13
-  - mit-election-thirty-seven-percent-democrats
+  - mit-election-lab-2025-mail-use-by-party
 comparison:
   title: Who voted by mail, by party
   subtitle: Share of each party's voters, MIT survey, November 2024

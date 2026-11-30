@@ -2,11 +2,11 @@
 formerly: confidence-and-disputed-results/spae-nationwide
 sources:
   # 3
-  - gallup-more-than-half-americans
-  - mit-election-during-presidential-election-years
-  - caltech-mit-using-approximately-national-surveys
-  - election-updates-past-two-decades-americans
-  - yale-institution-second-literature-voter-confidence
+  - gallup-2022-incumbent-party-more-confident
+  - mit-election-lab-2025-winner-loser-confidence-effect
+  - caltech-mit-vtp-2014-winners-more-confident
+  - election-updates-2018-winners-effect-broke
+  - yale-isps-2018-winner-effect-confidence
 series:
   title: 'Post-election confidence, by party'
   subtitle: 'Votes nationwide counted as intended, MIT survey, 2012–2024'
@@ -18,7 +18,7 @@ series:
     to: '2024'
     note: >-
       Survey of the Performance of American Elections, as charted in Figure 25 of How We Voted in 2024. The source's chart has no 2018 point, and its 2014 Democratic point is unlabelled, so 2014 is omitted. Values are the labels printed on the source chart.
-  source: mit-election-confidence-among-democrats-rose
+  source: mit-election-lab-2025-nationwide-confidence-by-party
   readings:
     - id: spae-nationwide-party
       label: 'Very or somewhat confident (voters, post-election)'

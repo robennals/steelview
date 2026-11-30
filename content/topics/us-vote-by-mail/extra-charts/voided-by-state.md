@@ -2,7 +2,7 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/voided-by-state
 sources:
   # 10
-  - heritage-foundation-special-pennsylvania-state-senate
+  - heritage-2026-overturned-elections-cases
 figure:
   kind: dataTable
   title: Voided elections, by state

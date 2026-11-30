@@ -2,9 +2,9 @@
 formerly: mail-ballot-rejection-and-signature-checks/washington-recheck
 sources:
   # 22
-  - office-washington-determine-whether-ballots-were
-  - office-washington-unlike-other-main-reasons
-  - office-washington-we-found-no-evidence
+  - washington-auditor-2022-lenient-counties-accept-weaker-matches
+  - washington-auditor-2022-signature-matching-subjective
+  - washington-auditor-2022-no-bias-in-decisions
 figure:
   kind: dataTable
   title: 'Washington''s signature re-check'

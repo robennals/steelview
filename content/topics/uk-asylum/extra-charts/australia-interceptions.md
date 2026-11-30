@@ -1,8 +1,8 @@
 ---
 formerly: deterrence-and-protection-policies/australia-interceptions
 sources:
-  - kaldor-centre-table-boat-arrivals-since
-  - refugee-council-transfers-resumed-nauru-late
+  - kaldor-centre-2021-boat-arrivals-since-2013-table
+  - refugee-council-of-australia-2026-nauru-transfers-resumed
 series:
   title: 'Australia: boats intercepted since 2013'
   subtitle: 'People on boats after September 2013, by outcome'
@@ -14,7 +14,7 @@ series:
     to: '2019'
     note: >-
       Australian Department of Home Affairs answers to Senate questions on notice, as reproduced in the Kaldor Centre's Policy Brief 11 (Table 2). The 2013 figure covers September to December only. The Kaldor Centre opposes offshore processing; the numbers are the government's. Neither source publishes later years in this form.
-  source: kaldor-centre-table-boat-arrivals-since
+  source: kaldor-centre-2021-boat-arrivals-since-2013-table
   readings:
     - id: after-sovereign-borders
       label: People by outcome

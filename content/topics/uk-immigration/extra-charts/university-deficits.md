@@ -1,8 +1,8 @@
 ---
 formerly: immigration-economy-and-public-finances/university-deficits
 sources:
-  - office-students-data-published-today-shows
-  - office-students-well-general-recruitment-challenges
+  - office-for-students-2026-36-percent-of-universities-in-deficit
+  - office-for-students-2026-overreliance-on-international-fees
 figure:
   kind: barChart
   title: 'Universities reporting a deficit'

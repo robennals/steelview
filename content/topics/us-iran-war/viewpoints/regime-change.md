@@ -10,7 +10,7 @@ In the crackdown of winter 2025–26, thousands of people were killed, most of t
 
 ### The killing goes on between protests, whoever wins elections
 
-In 2025, Iran put more people to death than in any year since 1989, and executions rose under every recent president, fastest under the moderate one. So voting in a new president has not stopped the killing. Iran carried out most of the world's known executions in 2025, and it goes after critics abroad too: most recent Iranian plots in Europe targeted opponents of the government.
+In 2025, Iran put more people to death than in any year since 1989, and the monthly rate of executions has been higher under each recent president than the last, and highest under the moderate one. So voting in a new president has not stopped the killing. Iran carried out most of the world's known executions in 2025, and it goes after critics abroad too: most recent Iranian plots in Europe targeted opponents of the government.
 
 ### Iranians are turning away from their government
 

@@ -2,8 +2,8 @@
 formerly: burdens-of-id-and-citizenship-rules/licence-by-group
 sources:
   # 3
-  - center-democracy-over-quarter-black-adult
-  - center-democracy-twenty-three-percent-democrats
+  - umd-cdce-2024-licence-gaps-by-race
+  - umd-cdce-2024-licence-gaps-by-party
 comparison:
   title: Licence problems by race and party
   subtitle: 'No licence, or one lacking current name or address, 2023'

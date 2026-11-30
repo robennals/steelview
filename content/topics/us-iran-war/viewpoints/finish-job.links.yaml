@@ -17,11 +17,29 @@ cards:
       title: What IAEA inspectors could see in Iran
     citations:
       - phrase: No inspector has seen Iran's 60% uranium since June 2025
-        href: "#quote-international-atomic-based-information-provided-iran,international-atomic-these-attacks-took-place,institute-science-iaea-conducted-inspection-div,congressional-research-status-irans-nuclear-program"
+        quotes:
+          - id: iaea-2026-last-estimate-of-60-percent-stock
+            highlight:
+              - "- 440.9 kg of HEU – uranium enriched up to 60% U-235."
+              - the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
+          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
+            highlight: The IAEA emphasizes that “Iran is the only NPT non-nuclear-weapon State to have produced and accumulated uranium enriched up to 60% U-235…The Agency’s lack of access to verify the previously declared HEU and LEU, for nearly a year – which is long overdue according to standard safeguards practice – is a matter of proliferation concern and of compliance with the NPT Safeguards Agreement.”
       - phrase: Iran says it is buried under rubble
-        href: "#quote-abbas-araghchi-under-rubble"
+        quotes:
+          - id: araghchi-2026-uranium-under-the-rubble
+            highlight: under the rubble
       - phrase: Iran has hidden nuclear weapons work before
-        href: "#quote-international-atomic-after-assessing-carefully-critically,international-atomic-agency-assesses-range-activities,international-atomic-these-three-locations-other"
+        quotes:
+          - id: iaea-2011-weapons-work-information-credible
+            highlight: The information also indicates that prior to the end of 2003, these activities took place under a structured programme, and that some activities may still be ongoing.
+          - id: iaea-2015-weapons-work-before-2003
+            highlight: The Agency assesses that a range of activities relevant to the development of a nuclear explosive device were conducted in Iran prior to the end of 2003 as a coordinated effort, and some activities took place after 2003.
+          - id: iaea-2025-undeclared-programme-until-2000s
+            highlight:
+              - these three locations, and other possible related locations, were part of an undeclared structured nuclear programme carried out by Iran until the early 2000s and that some activities used undeclared nuclear material.
+              - has sanitised locations as listed in this report, which has impeded Agency verification activities.
     verification:
       status: verified
       textHash: 61f3e73a825a
@@ -33,9 +51,15 @@ cards:
       title: The latest events in the war
     citations:
       - phrase: Experts at two US research groups say Iran has been rebuilding its missiles and drones since the April ceasefire
-        href: "#quote-institute-study-us-iran-ceasefire-has,institute-study-iranian-regimes-appointment-mehrdad"
+        quotes:
+          - id: isw-2026-ceasefire-effectively-ended
+            highlight: Iran has continuously made efforts to reconstitute its ballistic missile and drone programs since the ceasefire on April 8.
+          - id: isw-2026-new-defence-minister-missile-focus
+            highlight: indicates that the regime is prioritizing the reconstitution of its missile program
       - phrase: The top US intelligence official reportedly warned that Iran is planning attacks on US targets
-        href: "#quote-institute-study-director-national-intelligence-jay"
+        quotes:
+          - id: isw-2026-dni-iran-planning-attacks
+            highlight: Director of National Intelligence Jay Clayton warned on October 23 that US intelligence assessments indicate that Iran is in the "advanced stages" of planning attacks against US targets in the region.
     verification:
       status: verified
       textHash: 77b7c75fb47a
@@ -47,27 +71,39 @@ cards:
       title: States that explored nuclear weapons
     citations:
       - phrase: Iraq's nuclear programme ended only after a war and years of close inspection
-        href: "#quote-belfer-center-thirty-one-countries-least"
+        href: "#chart-nuclear-programmes/iraq-ended-after-war-and-inspection"
       - phrase: Libya gave up its programme and let inspectors in
-        href: "#quote-belfer-center-thirty-one-countries-least,peterson-institute-observations-world-war-i"
+        href: "#chart-nuclear-programmes/libya-2003-with-inspections"
       - phrase: Countries give up a programme most often when threatened with sanctions, with force on the table, and offered face-saving rewards
-        href: "#quote-lawrence-livermore-important-role-external-incentives"
+        quotes:
+          - id: llnl-2020-incentives-drive-nuclear-reversal
+            highlight:
+              - especially when the threat to use force remains 'on the table'
+              - Specifically, this book argues that nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards that help them withstand domestic political opposition.
       - phrase: Bombing alone makes a country give in only about a third of the time
-        href: "#quote-reason-ronald-our-cases-air-power,ideas-repec-multivariate-probit-analysis-used"
+        quotes:
+          - id: reason-2013-air-power-coercion-36-percent
+            highlight: Of our 53 cases of air power coercion, 19 (36 percent) were successes and 34 (64 percent) were failures,
     verification:
       status: verified
       textHash: ce7a75752e95
       checkedAt: 2026-11-20
   - heading: Backing down now could make Iran and its allies bolder
     visual:
-      cite: "#quote-press-were-still-taken-seriously,weisiger-yarhi-past-action-closely-connected"
+      cite: "#quote-press-2006-backers-down-still-taken-seriously,weisiger-yarhi-milo-2015-past-action-matters"
       kind: quotes
       title: Does backing down cost credibility?
     citations:
       - phrase: Researchers disagree on whether backing down makes enemies bolder
-        href: "#quote-press-were-still-taken-seriously,weisiger-yarhi-past-action-closely-connected"
+        quotes:
+          - id: press-2006-backers-down-still-taken-seriously
+            highlight: were still taken seriously in the future
+          - id: weisiger-yarhi-milo-2015-past-action-matters
+            highlight: past action is closely connected to subsequent dispute initiation
       - phrase: the Houthis in Yemen fired missiles and drones at Saudi Arabia in October
-        href: "#quote-institute-study-houthis-have-fired-least"
+        quotes:
+          - id: isw-2026-houthis-fire-on-saudi-arabia
+            highlight: The Houthis have fired at least 12 missiles and two drones targeting Saudi Arabia since October 24
     verification:
       status: verified
       textHash: 0a8777ec0da1
@@ -75,9 +111,13 @@ cards:
   - heading: Finishing the job means limited goals, not overthrowing Iran's government
     citations:
       - phrase: When outsiders overthrow a government, the risk of civil war more than doubles
-        href: "#quote-h-diplo-marshaling-new-dataset-cases"
+        quotes:
+          - id: h-diplo-2025-regime-change-often-civil-war
+            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
       - phrase: Demanding new leaders makes bombing less likely to work
-        href: "#quote-ideas-repec-multivariate-probit-analysis-used"
+        quotes:
+          - id: repec-2001-when-air-power-coercion-works
+            highlight: success is less likely when the attacker demands the target change its leadership
     verification:
       status: verified
       textHash: 63e6befe6920
@@ -89,11 +129,15 @@ cards:
       title: The US–Iran ceasefire record
     citations:
       - phrase: Both sides fired during the ceasefire
-        href: "#quote-white-house-i-write-today-apprise,white-house-i-write-today-apprise-2"
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-9
+            highlight: On June 8, 2026, despite these good-faith diplomatic efforts and the ongoing ceasefire, Iran engaged a United States Army AH-64 Apache helicopter, forcing its crash landing. In response, at my direction, on June 9, 2026, United States Armed Forces commenced precision strikes against numerous targets within Iran
       - phrase: researchers said in 2011 that Iran lacked the conditions of past successful strikes
-        href: "#quote-belfer-center-article-addresses-these-questions"
+        quotes:
+          - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
+            highlight: In our concluding section we show that many of the conditions that were conducive to past success are not present in the contemporary Iran case.
       - phrase: most Americans disapprove of the war
-        href: "#quote-gallup-results-based-telephone-interviews,pew-research-around-two-thirds-americans"
+        href: "#chart-gallup-june-by-party/most-disapprove-gallup"
     verification:
       status: verified
       textHash: 7830c3f47224

@@ -1,11 +1,11 @@
 ---
 formerly: settlement-and-migrant-status/windrush-findings
 sources:
-  - home-office-however-despite-scandal-taking
-  - home-office-removed-detained-others-through
-  - home-office-identified-people-country-before
-  - home-office-wcs-windrush-overview-quarter
-  - home-office-wcs-value-windrush-compensation
+  - wendy-williams-2020-windrush-foreseeable-and-avoidable
+  - wendy-williams-2020-lawful-residents-denied-services
+  - wendy-williams-2020-164-detained-or-removed
+  - home-office-2026-windrush-claims-overview
+  - home-office-2026-windrush-compensation-paid-by-quarter
 figure:
   kind: dataTable
   title: 'What the Windrush review found'

@@ -1,7 +1,7 @@
 ---
 formerly: asylum-claims-and-decisions/asylum-share-of-migration
 sources:
-  - migration-observatory-only-major-migration-category
+  - migration-observatory-2025-asylum-net-migration-not-down
 figure:
   kind: barChart
   title: Asylum's share of migration to the UK

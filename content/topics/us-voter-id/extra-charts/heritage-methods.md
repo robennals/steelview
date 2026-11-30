@@ -1,9 +1,9 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/heritage-methods
 sources:
-  - supreme-court-only-kind-voter-fraud
-  - heritage-foundation-id-full-name-year
-  - heritage-foundation-election-fraud-map-displays
+  - scotus-2008-crawford-no-indiana-impersonation
+  - heritage-2026-fraud-map-case-data
+  - heritage-2025-fraud-map-proven-cases
 comparison:
   title: Heritage Foundation fraud list by type
   subtitle: 'Election Fraud Map entries, outcomes 1982–2025'

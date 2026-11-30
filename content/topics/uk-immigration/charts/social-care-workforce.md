@@ -1,19 +1,19 @@
 ---
 formerly: work-and-study-routes/social-care-workforce
 sources:
-  - skills-care-march-april-sol-replaced
-  - skills-care-vacancy-rate-reached-peak
-  - skills-care-march-august-vacancy-rate
-  - skills-care-between-there-were-substantially
-  - skills-care-recent-years-changes-economic
-  - skills-care-between-april-june-there
-  - skills-care-estimated-number-internationally-recruited
-  - skills-care-vacancy-rate-employers-direct
-  - skills-care-domestic-recruitment-remains-challenging
-  - skills-care-proportion-workers-british-nationality
-  - skills-care-median-hourly-rate-care
-  - migration-advisory-however-we-stated-time
-  - migration-observatory-december-quarter-jobs-held
+  - skills-for-care-2026-2024-sponsorship-restrictions
+  - skills-for-care-2026-vacancy-rate-down-to-6-1-percent
+  - skills-for-care-2026-vacancy-rate-steady-near-6-percent
+  - skills-for-care-2026-overseas-recruits-cut-vacancies
+  - skills-for-care-2026-inactivity-and-wider-vacancies-matter
+  - skills-for-care-2026-2000-recruited-abroad-april-june
+  - skills-for-care-2026-overseas-recruits-fell-to-30000
+  - skills-for-care-2026-overseas-recruiters-vacancies-fell-to-5-6
+  - skills-for-care-2026-british-share-fell-to-67-percent
+  - skills-for-care-2026-british-share-83-to-65-percent
+  - skills-for-care-2026-care-pay-39p-above-minimum
+  - migration-advisory-committee-2023-care-underfunding-root-cause
+  - migration-observatory-2026-quarter-of-migrant-jobs-in-health-care
 series:
   title: 'Adult social care workforce'
   subtitle: 'England, financial years 2016/17–2025/26'
@@ -26,7 +26,7 @@ series:
     note: >-
       Each point is a financial year from April to March, labelled by the year it ends: 2026 is 2025/26. The statistical appendix publishes these trend tables from 2016/17 on the method revised in October 2026; earlier editions ran back to 2012/13 on the old method and are not joined on. Figures cover England only.
   breaks: []
-  source: skills-care-table-vacancy-rate-trend
+  source: skills-for-care-2026-vacancy-rate-trend-table
   readings:
     - id: vacancy-rate
       label: Vacancy rate
@@ -152,7 +152,7 @@ series:
               value: 29
       note: >-
         All sectors and job roles, from appendix table 4.8.1, which publishes shares rounded to whole percentages. The three groups sum to 100% in every year.
-      source: skills-care-table-nationality-trends-sector
+      source: skills-for-care-2026-nationality-trends-table
     - id: pay-premium
       label: Care worker pay above the minimum wage
       unit: percent
@@ -182,7 +182,7 @@ series:
               value: 5.2
       note: >-
         Derived by us from appendix table 5.4.1: the independent-sector mean hourly rate for care workers and support workers, minus the National Minimum Wage or National Living Wage in force during the year, divided by that wage. The inputs run from £7.77 against £7.20 in 2016/17 to £12.84 against £12.21 in 2025/26. A mean, not the median the report quotes in its text.
-      source: skills-care-table-mean-hourly-pay
+      source: skills-for-care-2026-mean-hourly-pay-table
 observationMarks:
   care-pay-near-the-floor: {lines: ["Care workers and support workers, independent sector"], from: "2023", to: "2026", at: "2026"}
   vacancies-held-as-recruitment-fell: {lines: ["All job roles"], from: "2024", to: "2026"}

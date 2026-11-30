@@ -1,17 +1,17 @@
 ---
 formerly: integration-outcomes/series
 sources:
-  - office-national-out-million-usual-residents
-  - office-national-migration-important-driver-population
-  - office-national-those-who-listed-romania
-  - office-national-high-proportion-migrants-had
-  - department-work-biggest-increases-employment-rates
-  - finansministeriet-danish-tabel-nettobidrag-til-de
-  - finansministeriet-danish-indvandrere-med-asyl-som
-  - statistics-norway-immigrants-country-groups-r1
-  - department-education-report-education-policy-institute
-  - catney-lloyd-looking-across-all-four
-  - migration-observatory-however-most-research-analyses
+  - ons-2022-10-million-born-outside-uk
+  - ons-2013-migration-half-of-population-growth
+  - ons-2022-romania-born-rose-to-539000
+  - ons-2023-most-migrants-speak-english-well
+  - dwp-2023-pakistani-bangladeshi-employment-rose-most
+  - danish-finance-ministry-2023-net-contribution-by-origin-2019
+  - danish-finance-ministry-2023-asylum-net-cost-work-net-gain
+  - statistics-norway-2014-country-group-definitions
+  - dfe-2024-white-british-pupils-attainment-gap
+  - catney-2023-segregation-declined-for-all-groups
+  - migration-observatory-2019-research-measures-diversity-not-immigration
 series:
   title: 'Foreign-born share of the population'
   subtitle: 'England and Wales, census years 1951–2021'
@@ -24,13 +24,13 @@ series:
     note: >-
       The ONS states the 1951, 2001 and 2011 shares in its 2013 Census analysis and the 2011 and 2021 shares in its 2021 Census bulletin. The 1961, 1971, 1981 and 1991 Census shares appear only in an ONS chart image, with no published table, so those years are left out rather than read off a picture. 2011 uses the 13.4% stated in the 2021 bulletin; the 2013 article rounds it to 13 per cent.
   breaks: []
-  source: office-national-reflected-increase-proportion-usually
+  source: ons-2013-foreign-born-4-3-to-13-percent
   readings:
     - id: foreign-born-share
       label: Born outside the UK
       unit: percent
       valueLabel: Share of usual residents born outside the UK
-      source: office-national-one-six-usual-residents
+      source: ons-2022-one-in-six-born-abroad
       lines:
         - name: Born outside the UK
           points:

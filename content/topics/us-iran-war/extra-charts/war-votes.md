@@ -1,13 +1,13 @@
 ---
 formerly: decisions-law-and-diplomacy/war-votes
 sources:
-  - office-clerk-roll-call-bill-number-6
-  - office-clerk-roll-call-bill-number-11
-  - office-clerk-roll-call-bill-number-7
-  - office-clerk-roll-call-bill-number
-  - office-clerk-roll-call-bill-number-8
-  - office-clerk-roll-call-bill-number-9
-  - united-states-vote-tally-result-question
+  - house-clerk-2026-war-powers-fails-march
+  - house-clerk-2026-war-powers-fails-april
+  - house-clerk-2026-war-powers-ties-may
+  - house-clerk-2026-war-powers-passes-june
+  - house-clerk-2026-war-powers-passes-july
+  - house-clerk-2026-war-powers-passes-september
+  - senate-2026-war-powers-votes-list
 figure:
   kind: "dataTable"
   title: Every vote Congress held on the war

@@ -2,15 +2,15 @@
 formerly: iran-government-and-its-people/series
 sources:
   # 6
-  - amnesty-international-amnesty-international-has-released
-  - freedom-house-freedom-world-iran-not
-  - gamaan-group-which-form-political-system
-  - committee-protect-new-york-april-hard
-  - washington-institute-january-rejected-out-candidates
-  - al-jazeera-only-percent-more-than
-  - al-jazeera-country-saw-voter-turnout
-  - iran-human-execution-trends-last-years
-  - al-jazeera-pezeshkian-acknowledges-difficult-path
+  - amnesty-2020-304-protest-deaths-in-2019
+  - freedom-house-2026-iran-not-free-10-of-100
+  - gamaan-2026-preferred-political-system
+  - cpj-2000-reformist-papers-shut-down
+  - winep-2016-3600-majlis-candidates-rejected
+  - al-jazeera-2024-presidential-turnout-record-low-40
+  - al-jazeera-2024-majlis-turnout-lowest-since-1979
+  - ihrngo-2026-executions-by-year-2008-2025
+  - al-jazeera-2024-pezeshkian-wins-run-off
 series:
   title: "Turnout in Iran's presidential elections"
   subtitle: 'First or only round, 1980–2024'
@@ -45,7 +45,7 @@ series:
     - period: '2024-05'
       label: 'President Raisi dies; early election'
       source: 8
-  source: iran-data-province-iran-total-no
+  source: iran-data-portal-2017-presidential-turnout
   readings:
     - id: presidential-turnout
       label: 'Turnout, first or only round'

@@ -2,11 +2,11 @@
 formerly: burdens-of-id-and-citizenship-rules/turnout-overall
 sources:
   # 27
-  - national-bureau-using-difference-differences-design-2
-  - u-s-gao-conducted-quasi-experimental
-  - u-s-another-studies-gao-reviewed
-  - u-s-gaos-estimates-limited-turnout
-  - electoral-commission-only-people-were-aware
+  - nber-2021-strict-id-no-turnout-effect
+  - gao-2014-id-laws-cut-turnout-kansas-tennessee
+  - gao-2014-ten-studies-mixed-effects
+  - gao-2014-estimates-limited-states-disagree
+  - electoral-commission-2024-58-percent-knew-certificate
 figure:
   kind: estimateRange
   title: Effect of strict ID laws on turnout

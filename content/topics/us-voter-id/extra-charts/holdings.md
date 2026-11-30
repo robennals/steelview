@@ -2,26 +2,26 @@
 formerly: federal-and-state-power-over-voting-rules/holdings
 sources:
   # 3
-  - supreme-court-power-congress-over-times
-  - supreme-court-arizona-correct-elections-clause
-  - supreme-court-we-hold-u-s
-  - supreme-court-federal-form-developed-federal
-  - supreme-court-stevens-j-announced-judgment
-  - supreme-court-requirement-does-not-apply
-  - supreme-court-while-interest-closely-related
-  - supreme-court-sum-basis-record-has
-  - supreme-court-she-estimated-when-statute
-  - supreme-court-threatens-impose-nontrivial-burdens
-  - supreme-court-burden-acquiring-possessing-showing
-  - supreme-court-we-asked-decide-whether
-  - supreme-court-held-process-ohio-uses
-  - u-s-permanently-enjoined-taking-any
-  - civil-rights-however-remaining-states-court
-  - civil-rights-july-district-judge-casper
-  - supreme-court-order-internal-directive-president
-  - supreme-court-courts-disposition-application-does
-  - supreme-court-todays-decision-does-not
-  - opb-npr-siding-trump-administration-courts
+  - scotus-2013-itca-congress-power-paramount
+  - scotus-2013-itca-congress-cannot-set-who-votes
+  - scotus-2013-itca-arizona-cannot-add-to-form
+  - scotus-2013-itca-federal-form-attestation-only
+  - scotus-2008-crawford-opinions-lineup
+  - scotus-2008-crawford-free-id-no-impersonation
+  - scotus-2008-crawford-confidence-independent-interest
+  - scotus-2008-crawford-not-excessively-burdensome
+  - scotus-2008-crawford-43000-lacked-id
+  - scotus-2008-crawford-souter-burdens-thousands
+  - scotus-2008-crawford-scalia-burden-not-severe
+  - scotus-2023-moore-state-courts-review-legislatures
+  - scotus-2018-husted-syllabus-ohio-upheld
+  - dc-district-court-2025-eo-form-change-enjoined
+  - clearinghouse-2026-eo-exceeded-president-authority
+  - clearinghouse-2026-eo-dpoc-permanently-enjoined
+  - scotus-2026-trump-v-california-internal-directive
+  - scotus-2026-trump-v-california-states-not-harmed
+  - scotus-2026-trump-v-california-dissent
+  - npr-2026-court-allows-save-inquiries
 figure:
   kind: dataTable
   title: Court rulings on who sets voting rules

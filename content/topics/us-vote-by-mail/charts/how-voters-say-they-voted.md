@@ -1,18 +1,18 @@
 ---
 formerly: mail-voting-use-and-effects/series
 sources:
-  - u-s-majority-voters-general-election
-  - u-s-eavs-voters-cast-their
-  - u-s-percent-all-ballots-were
-  - u-s-voting-methods-also-varied
-  - u-s-table-method-voting-selected
-  - u-s-table-method-voting-selected-2
-  - u-s-table-method-voting-selected-3
-  - congressional-research-according-national-conference-state
-  - national-conference-eight-states-washington-d
-  - pew-research-april-during-early-months
-  - u-s-source-election-day-turnout
-  - national-conference-table-absentee-mail-voting-2
+  - eac-2025-mail-share-above-pre-pandemic
+  - eac-2021-voting-mode-shares-2016-2020
+  - eac-2017-mail-share-2016
+  - census-2025-voting-method-shares-2024
+  - census-2023-voting-method-by-age-region-2022
+  - census-2021-voting-method-by-age-region-2020
+  - census-2019-voting-method-by-age-region-2018
+  - crs-2026-states-mail-voting-rules-overview
+  - ncsl-2026-all-mail-states-year-adopted
+  - pew-2025-support-for-mail-voting-by-party
+  - eac-2021-voting-mode-definitions
+  - ncsl-2026-no-excuse-states-by-year
 series:
   title: 'How voters say they voted'
   subtitle: 'By method, age and region, Census survey, 2018–2024'
@@ -68,7 +68,7 @@ series:
           points: [{period: '2018', value: 14.6}, {period: '2020', value: 37.6}, {period: '2022', value: 20.6}, {period: '2024', value: 18}]
         - name: South
           points: [{period: '2018', value: 9.7}, {period: '2020', value: 23.6}, {period: '2022', value: 13.5}, {period: '2024', value: 11.4}]
-  source: u-s-table-method-voting-selected-4
+  source: census-2025-voting-method-by-age-region-2024
 observationMarks:
   older-voters-use-mail-most: {lines: ["18 to 24", "25 to 44", "45 to 64", "65 and over"], at: "2024"}
   west-votes-by-mail: {lines: ["West", "Northeast", "Midwest", "South"], at: "2024"}

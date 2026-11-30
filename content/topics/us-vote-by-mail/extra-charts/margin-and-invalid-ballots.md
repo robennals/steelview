@@ -1,10 +1,10 @@
 ---
 formerly: absentee-fraud-and-manipulation-of-the-count/margin-and-invalid-ballots
 sources:
-  - north-carolina-after-general-election-districtwide
-  - supreme-court-votes-personally-cast-election
-  - ct-mirror-ganim-defeated-gomes-votes
-  - heritage-foundation-special-pennsylvania-state-senate
+  - nc-board-of-elections-2019-cd9-absentee-fraud
+  - indiana-supreme-court-2004-east-chicago-absentee-fraud-rerun
+  - ct-mirror-2023-bridgeport-primary-rerun-ordered
+  - heritage-2026-overturned-elections-cases
 figure:
   kind: barChart
   title: Winning margins and invalid ballots

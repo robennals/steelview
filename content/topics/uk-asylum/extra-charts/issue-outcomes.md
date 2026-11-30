@@ -1,8 +1,8 @@
 ---
 formerly: removals-and-what-stops-them/issue-outcomes
 sources:
-  - home-office-where-none-these-issues
-  - home-office-looking-back-issues-raised
+  - home-office-2021-no-issue-67pc-returned
+  - home-office-2021-12pc-positive-decision-after-issue
 figure:
   kind: barChart
   title: 'Outcomes of issues raised in detention'

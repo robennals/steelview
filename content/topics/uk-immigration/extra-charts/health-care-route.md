@@ -1,13 +1,13 @@
 ---
 formerly: work-and-study-routes/health-care-route
 sources:
-  - home-office-figure-shows-between-ye
-  - home-office-visas-issued-health-care
-  - home-office-contrast-graduate-route-health
-  - migration-advisory-between-october-september-latest
-  - home-office-after-expanding-health-care
-  - skills-care-march-april-sol-replaced
-  - skills-care-estimated-number-internationally-recruited
+  - home-office-2026-work-visas-peaked-at-613627
+  - home-office-2026-care-visas-peaked-at-145823
+  - home-office-2026-care-extensions-up-19-percent
+  - migration-advisory-committee-2023-care-visa-dependant-ratio-1-21
+  - home-office-2025-care-visas-fell-68-percent
+  - skills-for-care-2026-2024-sponsorship-restrictions
+  - skills-for-care-2026-overseas-recruits-fell-to-30000
 series:
   title: 'Health and Care Worker visas'
   subtitle: 'Issued each quarter to applicants abroad, 2020–2026'
@@ -32,7 +32,7 @@ series:
     note: >-
       The route opened in August 2020 and its first grants fall in the last quarter of 2020; the dataset runs to the second quarter of 2026. Figures from the first quarter of 2026 are provisional.
   breaks: []
-  source: home-office-outcomes-applications-entry-clearance
+  source: home-office-2026-entry-clearance-outcomes-dataset
   readings:
     - id: health-care-visas
       label: Main applicants and dependants

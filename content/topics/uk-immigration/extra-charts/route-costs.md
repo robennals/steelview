@@ -1,9 +1,9 @@
 ---
 formerly: settlement-and-migrant-status/route-costs
 sources:
-  - gov-uk-per-year-all-other
-  - electronic-immigration-equality-impact-assessment-explains
-  - migration-observatory-example-migrant-no-dependants
+  - ukvi-2026-health-surcharge-1035-a-year
+  - ein-2024-surcharge-ignores-individual-use
+  - migration-observatory-2026-skilled-worker-fees-9900
 figure:
   kind: dataTable
   title: 'What a Skilled Worker pays to settle'

@@ -1,8 +1,8 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/terrorism-arrests
 sources:
-  - home-office-june-majority-persons-custody
-  - home-office-there-were-arrests-terrorism
+  - home-office-2026-terror-prisoners-82-percent-british
+  - home-office-2026-terror-arrests-up-to-3867
 series:
   title: 'Terrorism-related arrests'
   subtitle: 'Great Britain, years to June, 2002–2026'
@@ -15,7 +15,7 @@ series:
     note: >-
       The year to June 2002 includes arrests from 11 September 2001. Arrests are not published by ideology. Arrests linked to supporting Palestine Action are zero before the year to June 2026 because the group was proscribed on 5 July 2025.
   breaks: []
-  source: home-office-01b-number-percentage-change
+  source: home-office-2026-palestine-action-arrests-table
   readings:
     - id: arrests-excluding-palestine-action
       label: Excluding Palestine Action

@@ -1,9 +1,9 @@
 ---
 formerly: deterrence-and-protection-policies/rwanda-spend
 sources:
-  - home-office-during-more-than-years
-  - home-office-table-below-shows-total
-  - national-audit-report-does-not-conclude
+  - home-office-2024-only-four-volunteers-sent-rwanda
+  - home-office-2024-rwanda-and-ima-715-million
+  - nao-2024-rwanda-value-rests-on-deterrence
 comparison:
   title: 'Spending on the Rwanda partnership'
   subtitle: 'UK Home Office, by type, April 2022 to June 2024'

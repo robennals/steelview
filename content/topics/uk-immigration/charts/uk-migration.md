@@ -1,18 +1,18 @@
 ---
 formerly: immigration-against-the-long-run/series
 sources:
-  - office-national-provisionally-estimated-people-made
-  - office-national-late-1960s-early-1980s
-  - migration-observatory-net-migration-lower-than
-  - home-office-health-care-worker-visas
-  - office-national-net-migration-non-eu
-  - migration-observatory-economic-growth-structural-demand
-  - office-national-number-non-eu-nationals
-  - office-national-long-term-international-net
-  - office-national-provisional-net-migration-non
-  - migration-observatory-ons-estimates-dating-back
-  - migration-observatory-may-publication-made-further
-  - full-fact-conservative-manifesto-stated-we
+  - ons-2026-immigration-813000-in-2025
+  - ons-2025-net-migration-negative-1960s-1980s
+  - migration-observatory-2026-net-migration-171000-in-2025
+  - home-office-2026-care-visas-fell-before-changes
+  - ons-2015-non-eu-net-migration-peaked-2004
+  - migration-observatory-2017-growth-drives-migrant-demand
+  - ons-2026-non-eu-work-arrivals-down-47-percent
+  - ons-2026-net-migration-nearly-halved-to-171000
+  - ons-2026-non-eu-net-migration-350000
+  - migration-observatory-2026-british-net-emigration-136000
+  - migration-observatory-2026-2024-net-migration-revised-down
+  - full-fact-2015-tens-of-thousands-pledge
 series:
   title: 'UK migration'
   subtitle: 'Immigration, emigration and net migration, 1964–2025'
@@ -37,7 +37,7 @@ series:
       label: Administrative data replaces the IPS outright
       note: >-
         ONS: "Due to changes in methodology, comparisons between pre-June 2021 and post-June 2021 estimates should be treated with caution."
-  source: office-national-due-changes-methodology-comparisons
+  source: ons-2026-pre-2021-comparisons-caution
   events:
     - period: '2004'
       label: EU enlargement
@@ -255,7 +255,7 @@ series:
       valueLabel: Percentage of the UK population that year
       note: >-
         Derived, not published: ONS publishes no share-of-population migration series, so each year's flow here is divided by the ONS mid-year UK population estimate for the same year. Denominators for 1971–2025 are the UKPOP series in its October 2026 vintage, which revised mid-2022 to mid-2024; those for 1964–1970 come from an older ONS vintage that predates the Census 2021 rebasing, and differ from the current one by a few thousand where the two overlap. The denominator is not innocent either: the UK population grew from 54.0 million to 69.5 million across this series and immigration is part of why, so dividing by a population that immigration inflated understates the change slightly. Emigration has no share line because the derivation covers immigration and net migration.
-      source: office-national-mid-year-population-estimates
+      source: ons-2026-mid-year-estimates-definition
       lines:
         - name: Immigration
           glossary: gross-arrivals

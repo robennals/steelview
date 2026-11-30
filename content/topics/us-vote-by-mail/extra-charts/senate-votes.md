@@ -2,10 +2,10 @@
 formerly: federal-and-state-power-over-mail-voting/senate-votes
 sources:
   # 10
-  - congressional-research-september-senator-klobuchar-introduce
-  - united-states-not-agreed-motion-invoke
-  - united-states-vote-number-vote-date
-  - congressional-research-president-donald-trump-issued
+  - crs-2021-freedom-to-vote-act-cloture-failed
+  - senate-2022-voting-rights-cloture-failed
+  - senate-2026-voter-id-cloture-failed
+  - crs-2026-executive-orders-and-mail-bills
 comparison:
   title: Senate votes on national voting rules
   subtitle: Senators voting yes, against the 60 needed, 2022 and 2026

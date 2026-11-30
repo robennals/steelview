@@ -1,15 +1,15 @@
 ---
 formerly: asylum-law-and-the-echr/chisinau-declaration
 sources:
-  - electronic-immigration-member-states-council-europe
-  - council-europe-minimum-level-severity-ill
-  - council-europe-where-individual-being-expelled
-  - council-europe-according-case-law-court
-  - council-europe-states-parties-may-establish
-  - council-europe-recourse-diplomatic-assurances-may
-  - echr-blog-regarding-content-declaration-migration
-  - euronews-document-published-thursday-part
-  - euronews-important-assess-whether-some
+  - ein-2026-46-states-adopt-declaration
+  - council-of-europe-2026-article-3-threshold-high
+  - council-of-europe-2026-healthcare-removal-threshold
+  - council-of-europe-2026-respect-national-balancing
+  - council-of-europe-2026-third-country-cooperation
+  - council-of-europe-2026-diplomatic-assurances
+  - echr-blog-2026-spain-dissents-from-declaration
+  - euronews-2025-nine-states-letter-on-echr
+  - euronews-2025-court-over-extended-convention
 figure:
   kind: dataTable
   title: 'The Chişinău Declaration on the ECHR'

@@ -2,22 +2,22 @@
 formerly: federal-and-state-power-over-mail-voting/federal-laws
 sources:
   # 6
-  - u-s-uniformed-overseas-citizens-absentee
-  - legal-information-each-state-shall-permit
-  - u-s-national-voter-registration-act
-  - u-s-help-america-vote-act
-  - congressional-research-september-senator-klobuchar-introduce
-  - united-states-not-agreed-motion-invoke
-  - just-news-house-representatives-wednesday-night
-  - american-democracy-july-22nd-house-passed
-  - united-states-vote-number-vote-date
-  - fox-news-process-how-republicans-hope
-  - congressional-research-president-donald-trump-issued
-  - federal-register-united-states-postal-service
-  - supreme-court-order-internal-directive-president
-  - supreme-court-application-stay-presented-justice
-  - brennan-center-august-district-court-granted
-  - civil-rights-july-district-judge-casper
+  - doj-2024-uocava-military-overseas-voting
+  - us-code-2009-uocava-state-duties
+  - doj-2024-nvra-registration-rules
+  - doj-2024-hava-minimum-standards
+  - crs-2021-freedom-to-vote-act-cloture-failed
+  - senate-2022-voting-rights-cloture-failed
+  - just-the-news-2026-house-passes-save-america-act
+  - american-democracy-minute-2026-save-act-would-end-all-mail
+  - senate-2026-voter-id-cloture-failed
+  - fox-news-2026-save-act-budget-route-delayed
+  - crs-2026-executive-orders-and-mail-bills
+  - federal-register-2026-postal-ballot-rule-order
+  - supreme-court-2026-order-is-internal-directive
+  - supreme-court-2026-postal-rule-stay-denied
+  - brennan-center-2026-postal-ballot-rule-blocked
+  - clearinghouse-2026-deadline-order-permanently-enjoined
 figure:
   kind: dataTable
   title: 'Federal laws and bills on mail voting'

@@ -1,13 +1,13 @@
 ---
 formerly: settlement-and-migrant-status/series
 sources:
-  - home-office-ye-june-settlement-granted
-  - home-office-settlement-grants-individuals-whose
-  - home-office-contrast-settlement-granted-individuals
-  - home-office-number-people-granted-settlement
-  - home-office-spike-settlement-due-large
-  - house-commons-immigrants-temporary-permission-uk
-  - home-office-changes-introduced-which-extended
+  - home-office-2026-work-route-settlement-up-36-percent
+  - home-office-2026-other-category-settlement-tripled
+  - home-office-2026-refugee-settlement-down-40-percent
+  - home-office-2025-settlement-averaged-111000-a-year
+  - home-office-2025-2010-settlement-spike-discretionary
+  - home-affairs-committee-2026-ilr-opens-most-benefits
+  - home-office-2026-2012-family-settlement-wait-extended
 series:
   title: 'People granted settlement in the UK'
   subtitle: '2010–2025'
@@ -32,7 +32,7 @@ series:
       label: EEA and Swiss nationals enter the count
       note: >-
         Home Office: the table "Excludes EEA and Swiss nationals before 2021 with nationals of EU accession countries included or excluded according to their accession date."
-  source: home-office-se-grants-settlement-category
+  source: home-office-2026-settlement-grants-by-category-dataset
   readings:
     - id: grants
       label: Grants of settlement

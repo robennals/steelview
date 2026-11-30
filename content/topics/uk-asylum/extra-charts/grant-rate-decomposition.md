@@ -1,9 +1,9 @@
 ---
 formerly: asylum-claims-and-decisions/grant-rate-decomposition
 sources:
-  - home-office-overall-grant-rate-can
-  - migration-observatory-decline-overall-grant-rates
-  - home-office-asy-d02-asylum-initial
+  - home-office-2026-grant-rate-varies-with-mix
+  - migration-observatory-2026-naba-may-cut-grant-rates
+  - home-office-2026-initial-decisions-dataset
 comparison:
   title: 'Nationality mix and the UK grant rate'
   subtitle: 'Initial decisions, main applicants, 2022 and 2025, with two what-ifs'

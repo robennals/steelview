@@ -2,15 +2,15 @@
 formerly: federal-and-state-power-over-voting-rules/senate-votes
 sources:
   # 22
-  - congressional-research-september-senator-klobuchar-introduce
-  - united-states-not-agreed-motion-invoke
-  - nbc-news-lawmakers-approved-safeguard-american
-  - just-news-house-representatives-wednesday-night
-  - american-democracy-july-22nd-house-passed
-  - united-states-vote-number-vote-date
-  - fox-news-process-how-republicans-hope
-  - national-conference-requirements-voters-show-some
-  - national-conference-thirty-six-states-have
+  - crs-2021-freedom-to-vote-act-provisions
+  - senate-2022-freedom-to-vote-cloture-fails
+  - nbc-2025-house-passes-save-act
+  - just-the-news-2026-house-passes-save-america
+  - american-democracy-minute-2026-house-passes-save-america
+  - senate-2026-voter-id-bill-cloture-fails
+  - fox-news-2026-save-america-budget-route
+  - ncsl-2021-canvass-13-to-34-states
+  - ncsl-2026-14-states-no-id-request
 comparison:
   title: Senate votes on national voting rules
   subtitle: 'Yes votes in 2022 and 2026, against the 60 needed to end debate'

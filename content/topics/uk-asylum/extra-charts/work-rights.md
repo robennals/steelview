@@ -1,15 +1,15 @@
 ---
 formerly: deterrence-and-protection-policies/work-rights
 sources:
-  - iza-institute-we-find-strongest-pull
-  - iza-institute-one-percent-increase-cumulative
-  - journal-european-we-find-exposure-ban
-  - science-advances-temporary-employment-bans-asylum
-  - science-advances-refugees-waiting-additional-year
-  - migration-advisory-context-we-urge-government
-  - migration-observatory-home-office-may-grant
-  - hansard-uk-hon-gentleman-said-he
-  - hansard-uk-reducing-waiting-period-three
+  - iza-2023-networks-strongest-pull-factor
+  - iza-2023-past-applications-drive-new-claims
+  - jeea-2021-work-ban-cuts-employment-15pc
+  - science-advances-2018-work-bans-lasting-harm
+  - science-advances-2016-year-waiting-cuts-employment-20pc
+  - migration-advisory-committee-2021-review-work-ban
+  - migration-observatory-2026-work-permission-after-12-months
+  - home-secretary-2025-right-to-work-pull-factor
+  - lord-hanson-2025-three-months-pull-factor
 figure:
   kind: dataTable
   title: 'Work rights while waiting on a claim'

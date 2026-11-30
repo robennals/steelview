@@ -1,14 +1,14 @@
 ---
 formerly: integration-outcomes/denmark
 sources:
-  - finansministeriet-danish-nar-man-ser-pa
-  - finansministeriet-danish-tabel-nettobidrag-til-de
-  - finansministeriet-danish-indvandrere-med-asyl-som
-  - finansministeriet-danish-beregningerne-viser-det-gennemsnitl
-  - finansministeriet-danish-opgjort-med-samme-aldersfordeling
-  - finansministeriet-danish-fra-til-er-den
-  - finansministeriet-danish-opg-relsen-er-i
-  - finansministeriet-danish-et-regneeksempel-viser-fx
+  - danish-finance-ministry-2023-menapt-net-cost-16-billion-kroner
+  - danish-finance-ministry-2023-net-contribution-by-origin-2019
+  - danish-finance-ministry-2023-asylum-net-cost-work-net-gain
+  - danish-finance-ministry-2023-menapt-gap-from-residence-basis
+  - danish-finance-ministry-2023-age-adjusted-net-contribution
+  - danish-finance-ministry-2023-menapt-net-cost-fell-since-2014
+  - danish-finance-ministry-2023-menapt-country-definition
+  - danish-finance-ministry-2023-menapt-gap-from-employment-rate
 series:
   title: 'Denmark: net fiscal contribution by origin'
   subtitle: 'DKK thousand per person per year, 2019 prices, 2014–2019'
@@ -21,7 +21,7 @@ series:
     note: >-
       The full range of the Ministry of Finance's register-based series in its latest edition (May 2023). Earlier years are uprated to 2019 prices with nominal GDP. A 2020–2021 update had not been found published. Read from the Internet Archive copy, because fm.dk refused automated fetching.
   breaks: []
-  source: finansministeriet-danish-tabel-nettobidrag-til-de-2
+  source: danish-finance-ministry-2023-net-contribution-by-origin-2014-2019
   readings:
     - id: denmark-net-contribution
       label: Net contribution per person

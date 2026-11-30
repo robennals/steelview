@@ -1,8 +1,8 @@
 ---
 formerly: integration-outcomes/segregation-index
 sources:
-  - catney-lloyd-looking-across-all-four
-  - catney-lloyd-white-british-segregation-not
+  - catney-2023-segregation-declined-for-all-groups
+  - catney-2023-white-british-segregation-fell-slightly
 figure:
   kind: dataTable
   title: 'Residential segregation'

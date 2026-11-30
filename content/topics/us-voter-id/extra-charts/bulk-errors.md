@@ -1,25 +1,25 @@
 ---
 formerly: voter-roll-maintenance/bulk-errors
 sources:
-  - u-s-citizens-percent-all-registrants
-  - cornell-legal-conduct-general-program-makes
-  - u-s-because-we-conclude-floridas
-  - brennan-center-investigation-new-york-state
-  - brennan-center-crosscheck-compares-voter-registration
-  - u-s-moreover-african-americans-have
-  - harvard-kennedy-felons-exclusion-list-had
-  - manhattan-institute-misleading-analysis-errors-purge
-  - georgia-public-final-day-voter-registration
-  - wosu-public-ohio-democrat-party-last
-  - wvxu-larose-said-those-initial
-  - denver-gazette-allen-blew-deadline-when
-  - supreme-court-application-stay-presented-chief
-  - campaign-legal-critically-while-applicants-failed
-  - texas-secretary-after-running-entire-texas
-  - votebeat-texas-election-officials-across-state
-  - opb-npr-tool-has-mistakenly-flagged
-  - npr-via-tally-potential-noncitizens-about-2
-  - texas-secretary-review-narrowed-number-potential
+  - eac-2017-16-7-million-removed-2014-2016
+  - lii-2026-nvra-list-maintenance-rules
+  - eleventh-circuit-2014-florida-purge-broke-90-day-rule
+  - brennan-center-2018-purges-removed-eligible-voters
+  - brennan-center-2018-crosscheck-false-matches
+  - civil-rights-commission-2001-black-voters-wrongly-listed
+  - harvard-kennedy-2002-felon-list-racially-biased
+  - manhattan-institute-2001-purge-list-misread
+  - gpb-2018-53000-registrations-on-hold
+  - wosu-2019-ohio-purge-4000-wrongly-listed
+  - wvxu-2019-ohio-14000-restored
+  - denver-gazette-2024-alabama-purge-blew-deadline
+  - scotus-2024-beals-stay-granted
+  - clc-2024-virginia-purge-removed-citizens
+  - texas-sos-2025-save-flags-2724-notices
+  - votebeat-2026-texas-orders-reinstatement
+  - npr-2026-save-flagged-eligible-voters
+  - npr-2025-texas-save-flags-0-015-percent
+  - texas-sos-2026-578-proved-citizenship
 figure:
   kind: dataTable
   title: Bulk removals that reached eligible voters

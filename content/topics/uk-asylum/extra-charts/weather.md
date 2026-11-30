@@ -1,9 +1,9 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/weather
 sources:
-  - migration-observatory-weather-conditions-channel-unlikely
-  - uk-parliament-data-shows-there-have
-  - uk-parliament-average-number-migrants-arriving
+  - migration-observatory-2026-weather-unlikely-cause
+  - home-office-2026-crossing-weather-favourable
+  - home-office-2026-red-day-arrivals-down-38pc
 series:
   title: 'Channel crossing weather and arrivals'
   subtitle: 'Good-weather “red days” and arrivals per red day, Jan–Aug 2020–2026'
@@ -16,7 +16,7 @@ series:
     note: >-
       From a Home Office written answer of 10 September 2026, which gives red days by month from September 2019 to August 2026 and arrivals per red day for January–August of each year from 2020 (2019 is not available, because the Met Office assessment began that September). Red-day counts here are sums of the monthly figures in its Table 1.
   breaks: []
-  source: uk-parliament-table-average-number-small
+  source: home-office-2026-red-day-arrivals-table
   readings:
     - id: red-days
       label: Red days

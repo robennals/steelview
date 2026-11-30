@@ -1,8 +1,8 @@
 ---
 formerly: secret-ballot-and-postal-voting-abroad/secret-ballot
 sources:
-  - supreme-court-opportunities-viva-voce-system
-  - american-economic-we-examine-effects-introduction
+  - supreme-court-1992-secret-ballot-stopped-vote-buying
+  - aer-2008-chile-secret-ballot-ended-landlord-sway
 figure:
   kind: dataTable
   title: 'Adoption of the secret ballot'

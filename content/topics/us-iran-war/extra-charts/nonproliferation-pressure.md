@@ -2,9 +2,9 @@
 formerly: outside-attempts-to-change-hostile-regimes/nonproliferation-pressure
 sources:
   # 18
-  - h-diplo-millers-analysis-shows-once
-  - lawrence-livermore-important-role-external-incentives
-  - princeton-university-strong-agreements-markedly-lessen
+  - h-diplo-2019-sanctions-stop-3-of-22-programmes
+  - llnl-2020-incentives-drive-nuclear-reversal
+  - princeton-2004-strong-ceasefires-last
 figure:
   kind: "dataTable"
   title: "Studies of nuclear pressure and ceasefires"

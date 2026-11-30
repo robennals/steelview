@@ -1,7 +1,7 @@
 ---
 formerly: removals-and-what-stops-them/detention-issues-return
 sources:
-  - home-office-table-4a-number-proportion
+  - home-office-2021-issues-in-returned-detentions-table
 comparison:
   title: 'Detentions ending in return, by issue'
   subtitle: 'UK immigration detentions, 2019'

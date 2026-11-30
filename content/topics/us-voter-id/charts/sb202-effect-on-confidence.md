@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/sb202-effect-on-confidence
 sources:
   # 17
-  - mit-election-there-were-few-reports
+  - mit-election-lab-2024-georgia-few-voting-problems
 comparison:
   title: "Georgia: SB 202's effect on confidence"
   subtitle: "2021 mail-ballot ID law; voters' view by party after the 2022 midterm"

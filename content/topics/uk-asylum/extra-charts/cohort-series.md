@@ -1,12 +1,12 @@
 ---
 formerly: asylum-claims-and-decisions/cohort-series
 sources:
-  - home-office-claims-between-grant-rate
-  - home-office-figure-shows-grant-rate-2
-  - home-office-hm-courts-tribunal-service
-  - home-office-data-appeals-not-available
-  - home-office-ye-june-people-had
-  - migration-observatory-although-withdrawn-cases-have
+  - home-office-2026-final-grant-rate-20-points-higher
+  - home-office-2026-final-grant-rate-8-29-points-higher
+  - home-office-2026-appeal-waits-growing
+  - home-office-2026-appeals-data-unavailable
+  - home-office-2026-16265-claims-withdrawn
+  - migration-observatory-2026-withdrawals-resolved-faster
 series:
   title: 'What happened to UK asylum claims'
   subtitle: 'Main applicants by year of claim, 2007–2025, outcomes as at July 2026'
@@ -19,7 +19,7 @@ series:
     note: >-
       The full range of the Home Office outcome analysis table. Recent cohorts are incomplete: many claims are still awaiting a decision or an appeal, and appeals data after March 2023 had not been loaded for this release, so the latest-outcome figures for claims made since 2022 will rise as appeals are recorded.
   breaks: []
-  source: home-office-asy-d04-outcome-analysis-2
+  source: home-office-2026-outcome-analysis-datasets
   readings:
     - id: cohort-grant-rate
       label: Grant rate, initial and latest

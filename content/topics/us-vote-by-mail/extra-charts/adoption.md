@@ -2,10 +2,10 @@
 formerly: mail-voting-use-and-effects/adoption
 sources:
   # 5
-  - u-s-overview-table-mail-voting
-  - congressional-research-according-national-conference-state
-  - national-conference-eight-states-washington-d
-  - utah-state-voting-mail-requires-registered
+  - eac-2025-mail-share-by-state-2024
+  - crs-2026-states-mail-voting-rules-overview
+  - ncsl-2026-all-mail-states-year-adopted
+  - utah-legislature-2025-mail-ballots-on-request
 figure:
   kind: dataTable
   title: When all-mail voting came in

@@ -1,10 +1,10 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/remedies
 sources:
-  - supreme-court-congress-reauthorized-act-another
-  - us-department-president-johnson-signed-resulting
-  - us-department-national-voter-registration-act
-  - supreme-court-state-attempts-standardize-ballots
+  - scotus-2013-shelby-tests-banned-nationwide
+  - doj-2015-vra-signed-poll-tax-struck
+  - doj-2024-nvra-and-hava-enacted
+  - scotus-1992-burson-vote-buying-history
 figure:
   kind: timeline
   title: US remedies for fraud and exclusion

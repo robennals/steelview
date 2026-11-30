@@ -2,9 +2,9 @@
 formerly: burdens-of-id-and-citizenship-rules/why-no-licence
 sources:
   # 8
-  - center-democracy-some-people-do-not
-  - u-s-another-studies-gao-reviewed
-  - npr-via-perhaps-most-notably-harris
+  - umd-cdce-2024-reasons-for-no-licence
+  - gao-2014-ten-studies-mixed-effects
+  - npr-2022-harris-county-19-percent-rejected
 comparison:
   title: Why citizens have no driver's licence
   subtitle: 'Reasons given by US adult citizens without one, 2023'

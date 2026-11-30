@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/crossing-risk-and-price
 sources:
-  - migration-observatory-there-were-confirmed-deaths
-  - migration-observatory-there-some-evidence-price
+  - migration-observatory-2026-24-channel-deaths-2025
+  - migration-observatory-2026-crossing-price-fell
 figure:
   kind: dataTable
   title: Deaths and prices on the Channel route

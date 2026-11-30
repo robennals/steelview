@@ -1,17 +1,17 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/large-sites
 sources:
-  - home-office-home-office-uses-former
-  - national-audit-home-offices-analysis-suggests
-  - national-audit-home-office-no-longer
-  - national-audit-napier-wethersfield-only-sites
-  - home-office-planning-permission-currently-being
-  - home-office-meanwhile-government-seeking-extend
-  - cherwell-district-what-known-home-office
-  - home-office-following-first-arrivals-january
-  - home-office-site-would-used-minimum
-  - national-audit-asylum-seekers-germany-housed
-  - national-audit-early-about-people-were
+  - home-office-2026-744-at-wethersfield
+  - nao-2024-large-sites-cost-more
+  - nao-2025-no-large-sites-but-wethersfield
+  - nao-2025-napier-wethersfield-remain
+  - home-office-2026-new-military-sites-planned
+  - home-office-2026-military-sites-extended
+  - cherwell-council-2026-bicester-garrison-site-plan
+  - home-office-2026-crowborough-540-capacity
+  - home-office-2026-bicester-site-10-years
+  - nao-2025-germany-reception-centres
+  - nao-2025-netherlands-emergency-sites
 figure:
   kind: dataTable
   title: 'Large asylum accommodation sites'

@@ -2,15 +2,15 @@
 formerly: confidence-and-disputed-results/series
 sources:
   # 2
-  - gallup-fifty-seven-percent-americans
-  - gallup-more-than-half-americans
-  - gallup-forty-nine-percent-confident
-  - mit-election-during-presidential-election-years
-  - caltech-mit-using-approximately-national-surveys
-  - congressional-research-second-instance-related-reported
-  - georgia-public-abrams-said-there-no
-  - office-clerk-1st-u-s-house
-  - associated-press-maricopa-county-superior-court
+  - gallup-2024-vote-confidence-partisan-gap
+  - gallup-2022-incumbent-party-more-confident
+  - gallup-2026-half-confident-in-election-honesty
+  - mit-election-lab-2025-winner-loser-confidence-effect
+  - caltech-mit-vtp-2014-winners-more-confident
+  - crs-2020-ohio-electoral-vote-objection-2005
+  - gpb-2018-abrams-ends-run-without-conceding
+  - house-clerk-2021-arizona-objection-failed
+  - ap-2023-lake-did-not-contest-signature-matches
 series:
   title: 'Pre-election confidence, by party'
   subtitle: 'Votes nationwide accurately cast and counted, Gallup, 2004–2024'
@@ -46,7 +46,7 @@ series:
     - period: '2023-05'
       label: 'Lake''s signature claim dismissed'
       source: 9
-  source: gallup-americans-confidence-accuracy-u
+  source: gallup-2022-election-confidence-by-party-table
   readings:
     - id: gallup-accuracy-party
       label: 'Very or somewhat confident'

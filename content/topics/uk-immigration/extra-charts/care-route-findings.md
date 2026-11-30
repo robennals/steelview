@@ -1,15 +1,15 @@
 ---
 formerly: work-and-study-routes/care-route-findings
 sources:
-  - home-office-number-work-visas-issued
-  - skills-care-estimated-number-internationally-recruited
-  - skills-care-domestic-recruitment-remains-challenging
-  - skills-care-these-figures-indicate-decreasing
-  - migration-advisory-however-we-stated-time
-  - migration-advisory-underfunding-consequential-low-pay
-  - home-office-between-july-june-licences
-  - home-office-licences-have-been-revoked
-  - migration-advisory-almost-half-student-switchers
+  - home-office-2026-work-visas-fell-after-scrutiny
+  - skills-for-care-2026-overseas-recruits-fell-to-30000
+  - skills-for-care-2026-british-share-fell-to-67-percent
+  - skills-for-care-2026-fewer-british-starters
+  - migration-advisory-committee-2023-care-underfunding-root-cause
+  - migration-advisory-committee-2023-low-pay-drives-care-exploitation
+  - home-office-2025-1948-sponsor-licences-revoked
+  - home-office-2025-reasons-licences-revoked
+  - migration-advisory-committee-2024-half-of-student-switchers-in-care
 figure:
   kind: dataTable
   title: 'Official findings on the care route'

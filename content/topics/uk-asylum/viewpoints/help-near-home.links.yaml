@@ -15,20 +15,28 @@ cards:
       title: Where Sudan's refugees live
     citations:
       - phrase: Most of the world's refugees stay in the countries next to the one they fled
-        href: "#quote-united-nations-who-refugees-where-they"
+        quotes:
+          - id: united-nations-2026-most-refugees-in-neighbouring-countries
+            highlight: Nearly two-thirds live in countries neighbouring their own.
       - phrase: paying smugglers for the crossing
-        href: "#quote-migration-observatory-there-some-evidence-price"
-      - phrase: most of those who manage it are young men
-        href: "#quote-home-office-ier-d01-number-detected-2,migration-observatory-majority-those-arriving-small"
+        quotes:
+          - id: migration-observatory-2026-crossing-price-fell
+            highlight: There is some evidence that the price of crossing the Channel declined over time
+          - id: migration-observatory-2026-shift-to-belgium-departures
+            highlight: A longstanding trend of smugglers using increasingly larger and more crowded boats
+      - phrase: most of those who manage it are adult men
+        quotes:
+          - id: migration-observatory-2026-76pc-boat-arrivals-adult-men
+            highlight: The majority of those arriving in small boats are men over the age of 18 – around 76% of 2025 arrivals for whom this information was recorded.
       - phrase: a camp on Sudan's border
-        href: "#quote-unhcr-partners-country-refugee-population-dec"
+        href: "#chart-where-refugees-live/sudanese-refugees-next-door"
     verification:
       status: verified
-      textHash: 8c2da85971bc
-      checkedAt: 2026-11-22
+      textHash: f17caffc0e42
+      checkedAt: 2026-11-29
       notes:
         - No source says why refugees stay next door ("the people without the money or the strength to go further"); many may choose to.
-        - Most adult men crossing are aged 18 to 39.
+        - "\"Young men\" became \"adult men\": the source gives men over 18 (76% of 2025 arrivals), not their ages."
   - heading: By the time someone reaches the Channel, the danger is behind them
     visual:
       cite: "#chart-where-the-boats-leave-from/boats-leave-from-france-and-belgium"
@@ -36,19 +44,28 @@ cards:
       title: Where the small boats leave from
     citations:
       - phrase: The boats set off from France and Belgium
-        href: "#quote-migration-observatory-factors-external-uk-may,migration-observatory-first-half-there-shift"
+        quotes:
+          - id: migration-observatory-2026-external-factors-in-decline
+            highlight: most small boat migrants travel through the EU before reaching beaches in Northern France
+          - id: migration-observatory-2026-shift-to-belgium-departures
+            highlight: In the first half of 2026, there was a shift towards more small boats leaving from Belgium
       - phrase: most people who arrived by small boat and got a decision were granted protection
-        href: "#quote-home-office-since-people-arriving-small,home-office-table-small-boat-arrivals,home-office-some-nationalities-have-relatively"
-      - phrase: people drown in the Channel
-        href: "#quote-migration-observatory-there-were-confirmed-deaths"
+        href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
+      - phrase: people die in the Channel
+        quotes:
+          - id: migration-observatory-2026-24-channel-deaths-2025
+            highlight: A total of 162 people died in the Channel between 2018 and 2025.
       - phrase: the strongest pull to a country is people from home who are already there
-        href: "#quote-iza-institute-we-find-strongest-pull"
+        quotes:
+          - id: iza-2023-networks-strongest-pull-factor
+            highlight: We find that the strongest pull factor for asylum seekers to a destination is social networks both in terms of previous asylum applicants as well as stock of previous migrants.
     verification:
       status: verified
-      textHash: 85f4874b3acf
-      checkedAt: 2026-11-22
+      textHash: d0377198027d
+      checkedAt: 2026-11-29
       notes:
         - The study finds an association across EU countries; "each arrival makes the next more likely" is its plain reading, not a measured effect of one arrival.
+        - "\"Drown\" became \"die\": the source counts deaths in the Channel without saying how people died."
   - heading: The same money would protect many more people near home
     visual:
       cite: "#chart-aid-at-home/aid-spent-in-britain"
@@ -56,13 +73,21 @@ cards:
       title: UK aid spent on refugees in the UK
     citations:
       - phrase: Supporting asylum seekers in Britain costs about £4 billion a year
-        href: "#quote-national-audit-largest-contributing-element-costs,national-audit-financial-year-home-office,national-audit-based-actual-costs-we,national-audit-government-expects-reforms-reduce"
+        quotes:
+          - id: nao-2025-asylum-support-4-billion
+            highlight: direct spending on asylum support, on which the Home Office spent around £4.0 billion in 2024-25
       - phrase: A hotel place cost between £127 and £148 per person per night
-        href: "#quote-unhcr-partners-regional-refugee-response-plan,national-audit-data-reported-suppliers-suggests,migration-observatory-average-daily-cost-housing,national-audit-between-april-january-cost"
+        quotes:
+          - id: nao-2024-hotels-127-to-148-a-night
+            highlight: Between April 2023 and January 2024, the cost of hotels ranged from around £127 to £148 per person per night.
       - phrase: Sheltering and feeding a refugee in a country next to the conflict costs a small part of that
-        href: "#quote-unhcr-partners-regional-refugee-response-plan,national-audit-data-reported-suppliers-suggests,migration-observatory-average-daily-cost-housing,national-audit-between-april-january-cost"
+        quotes:
+          - id: unhcr-2026-sudan-plan-1-6-billion
+            highlight: In 2026, the Regional Refugee Response Plan calls for USD 1.6 billion to support 5.9 million refugees and their host communities across the Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, and Uganda.
+          - id: nao-2024-hotels-127-to-148-a-night
+            highlight: the cost of hotels ranged from around £127 to £148 per person per night
       - phrase: nearly a fifth of Britain's overseas aid is now spent inside Britain
-        href: "#quote-foreign-commonwealth-refugees-donor-countries-sector,foreign-commonwealth-year-total-idrc-oda"
+        href: "#chart-aid-at-home/aid-spent-in-britain"
     verification:
       status: verified
       textHash: 0a5d785bccf6
@@ -76,18 +101,31 @@ cards:
       kind: barChart
       title: Who people would require to leave
     citations:
-      - phrase: Britain took in hundreds of thousands of Ukrainians and Hong Kongers on visas
-        href: "#quote-home-office-there-were-grants-out,home-office-bn-o-out-country,home-office-ier-d01-number-detected,home-office-ukraine-sponsorship-scheme-introduced,home-office-route-opened-january-open"
-      - phrase: its people opened their homes to them
-        href: "#quote-office-national-around-half-homes-ukraine"
+      - phrase: Britain gave visas to hundreds of thousands of Ukrainians and Hong Kongers
+        quotes:
+          - id: home-office-2026-ukraine-grants-up-9pc
+            highlight: bringing the total grants to 290,044 visas since the schemes opened in March 2022
+          - id: home-office-2026-bno-visas-peaked-2022
+            highlight: bringing the total number of grants to 187,552 since the scheme opened
+      - phrase: its people opened their homes to Ukrainians
+        quotes:
+          - id: home-office-2026-ukraine-sponsorship-scheme
+            highlight: allows Ukrainian nationals and their family members to come to the UK if they have a named sponsor under the Homes for Ukraine Scheme
+          - id: ons-2023-half-of-sponsors-still-hosting
+            highlight: Around half (48%) of Homes for Ukraine scheme sponsors were providing accommodation at the time of the survey
       - phrase: 38% of adults wanted recent small-boat arrivals made to leave, but only 16% said the same of asylum seekers who came through the legal process
-        href: "#quote-yougov-if-we-recalculate-those"
+        quotes:
+          - id: yougov-2025-deportation-support-whole-population
+            highlight:
+              - the number of Britons who answered that they want deportations AND that this includes small boat asylum seekers stands at the equivalent of 38% of the general public
+              - that equivalent national figure falls to 16% for asylum seekers following the correct legal process
     verification:
       status: verified
-      textHash: 9d7123ebcb5d
-      checkedAt: 2026-11-22
+      textHash: ebfa68e4f621
+      checkedAt: 2026-11-29
       notes:
-        - Homes for Ukraine was for Ukrainians only. 60% of its sponsors said they would consider hosting people from other countries.
+        - Homes for Ukraine was for Ukrainians only, so the text now says people opened their homes to Ukrainians. 60% of its sponsors said they would consider hosting people from other countries.
+        - The visa figures are grants; not everyone granted a visa came.
   - heading: A country can end the boats and still protect refugees
     visual:
       cite: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
@@ -95,33 +133,65 @@ cards:
       title: "Australia: asylum-seeker boat arrivals"
     citations:
       - phrase: Australia turned asylum boats back at sea from late 2013, and arrivals fell to almost none
-        href: "#quote-parliamentary-library-year-number-boats-crew,parliamentary-library-october-these-figures-were"
+        href: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       - phrase: staying in the Refugee Convention
-        href: "#quote-kaldor-centre-practice-however-australia-has"
-      - phrase: it went on bringing in refugees it had chosen from camps abroad
-        href: "#quote-unhcr-year-coa-name-resettlement"
+        quotes:
+          - id: kaldor-centre-2021-australia-violated-obligations
+            highlight: its ratification of core international human rights treaties and the 1951 Convention relating to the Status of Refugees and its 1967 Protocol
+      - phrase: it went on resettling refugees from abroad
+        quotes:
+          - id: unhcr-2026-resettlement-by-country-and-year
+            highlight:
+              - 2014 | Australia | 11573
+              - 2015 | Australia | 9386
+              - 2016 | Australia | 10586
+              - 2017 | Australia | 15115
       - phrase: Denmark now receives about a fifth as many asylum claims per head as Britain
-        href: "#quote-eurostat-asylum-applicants-type-citizenship,eurostat-population-change-demographic-balance"
+        quotes:
+          - id: eurostat-2026-first-time-applicants-by-country
+            highlight: A,EXT_EU27_2020,FRST,T,PER,TOTAL,DK | 2350 | 3720 | 5065 | 3945 | 6045 | 7170 | 14535 | 20825 | 6055 | 3125 | 3465 | 2605 | 1420 | 1995 | 4475 | 2355 | 2180 | 1835
+          - id: eurostat-2026-population-by-country
+            highlight: A,JAN,DK | 5475791 | 5511451 | 5534738 | 5560628 | 5580516 | 5602628 | 5627235 | 5659715 | 5707251 | 5748769 | 5781190 | 5806081 | 5822763 | 5840045 | 5873420 | 5932654 | 5961249 | 5992734
+          - id: migration-observatory-2026-uk-5th-most-applicants
+            highlight: "When adjusted for population size, it received the 12th-highest number of applications: 15 per 10,000 residents."
       - phrase: it grants protection at about the same rate as the rest of the EU
-        href: "#quote-eurostat-first-instance-decisions-applications"
+        quotes:
+          - id: eurostat-2026-positive-decisions-eu
+            highlight:
+              - A,PER,EXT_EU27_2020,T,TOTAL,POS,DK | 730 | 790 | 1345 | 1310 | 1695 | 2810 | 5480 | 9995 | 7125 | 2365 | 1315 | 1575 | 420 | 775 | 515 | 990 | 715 | 420
+              - 'A,PER,EXT_EU27_2020,T,TOTAL,POS,EU27_2020 | : | : | : | : | 83165 | 99060 | 157265 | 293700 | 662955 | 428715 | 207495 | 206865 | 212840 | 202980 | 312055 | 358275 | 387610 | 325935'
+              - A,PER,EXT_EU27_2020,T,TOTAL,TOTAL,DK | 1240 | 1645 | 3280 | 3565 | 4680 | 6965 | 8055 | 12300 | 10410 | 6880 | 2625 | 3030 | 1185 | 1525 | 985 | 1570 | 1485 | 1170
+              - 'A,PER,EXT_EU27_2020,T,TOTAL,TOTAL,EU27_2020 | : | : | : | : | 260310 | 291800 | 341035 | 558590 | 1075490 | 933295 | 556390 | 546440 | 528165 | 531315 | 639150 | 677625 | 753970 | 833380'
       - phrase: Britain dropped its own turnback policy as rarely safe in the Channel
-        href: "#quote-uk-parliament-however-there-limited-circumstances"
-      - phrase: Denmark changed several rules at once
-        href: "#quote-uk-parliament-since-denmark-has-made,eurostat-freq-citizen-applicant-sex"
+        quotes:
+          - id: home-office-2022-boat-turnaround-policy-withdrawn
+            highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
+      - phrase: Denmark has changed several rules since 2015
+        quotes:
+          - id: home-secretary-2026-denmark-made-status-temporary
+            highlight: Since 2015, Denmark has made refugee status temporary – subject to review every 2 years – introduced restrictions on family reunion and increased the wait for permanent settlement to 8 years
     verification:
       status: verified
-      textHash: b08f8eccde91
-      checkedAt: 2026-11-22
+      textHash: ff5b6c161151
+      checkedAt: 2026-11-29
       notes:
-        - The resettlement data do not say Australia's refugees came from camps. Denmark's changes came over several years from 2015.
+        - "Per head in 2025: Denmark 1,835 first-time applicants among 5,992,734 residents, about 3.1 per 10,000, against the UK's 15 per 10,000, about a fifth. The UK figure counts all applicants, not only first-time ones."
+        - "First-instance decisions in 2025: Denmark granted 420 of 1,170 (36%), the EU27 325,935 of 833,380 (39%)."
+        - The resettlement data do not say Australia's refugees came from camps, so the text now says only that it resettled refugees from abroad. Denmark's changes came over several years from 2015, and the text now says so.
   - heading: So Britain should stop granting asylum to those who cross, and spend the savings where the refugees are
     citations:
       - phrase: which shelter most of the refugees
-        href: "#quote-united-nations-who-refugees-where-they"
+        quotes:
+          - id: united-nations-2026-most-refugees-in-neighbouring-countries
+            highlight: Nearly two-thirds live in countries neighbouring their own.
       - phrase: Rwanda took no asylum seekers
-        href: "#quote-home-office-during-more-than-years"
+        quotes:
+          - id: home-office-2024-only-four-volunteers-sent-rwanda
+            highlight: only four volunteers and no asylum seekers were sent to Rwanda
       - phrase: The government plans a few hundred places at first
-        href: "#quote-home-office-government-expects-total-arrivals,home-office-small-boat-arrivals-ye-2,home-office-total-grants-year-ending,home-office-appendix-also-known-refugee"
+        quotes:
+          - id: home-office-2026-resettlement-hundreds-at-first
+            highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first
     verification:
       status: verified
       textHash: 979285fd6790

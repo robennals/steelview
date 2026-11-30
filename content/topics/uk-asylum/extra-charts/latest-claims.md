@@ -1,9 +1,9 @@
 ---
 formerly: asylum-claims-and-decisions/latest-claims
 sources:
-  - home-office-ye-june-people-claimed
-  - home-office-figure-shows-initial-peak
-  - migration-observatory-changes-over-time-number
+  - home-office-2026-85891-claimed-asylum
+  - home-office-2026-claims-peaked-2002-then-fell
+  - migration-observatory-2026-claims-driven-by-events
 figure:
   kind: dataTable
   title: The latest asylum claims, and the rise

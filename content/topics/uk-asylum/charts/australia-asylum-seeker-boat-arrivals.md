@@ -1,20 +1,20 @@
 ---
 formerly: deterrence-and-protection-policies/series
 sources:
-  - parliamentary-library-year-number-boats-crew
-  - parliamentary-library-october-these-figures-were
-  - parliamentary-library-notes-arrivals-include-medical
-  - kaldor-centre-during-first-phase-august
-  - kaldor-centre-there-no-noticeable-change
-  - kaldor-centre-during-second-phase-july
-  - kaldor-centre-table-boat-arrivals-since
-  - kaldor-centre-rather-better-attributed-changes
-  - kaldor-centre-table-shows-number-boat
-  - kaldor-centre-during-period-no-new
-  - kaldor-centre-while-intercepting-turning-back
-  - kaldor-centre-fact-people-smugglers-looking
-  - kaldor-centre-practice-however-australia-has
-  - kaldor-centre-marked-distinction-other-liberal
+  - australian-parliamentary-library-2017-boat-arrivals-by-year
+  - australian-parliamentary-library-2017-740-people-turned-back
+  - australian-parliamentary-library-2017-arrival-table-notes
+  - kaldor-centre-2021-first-phase-offshore-processing
+  - kaldor-centre-2021-no-change-in-arrival-rate
+  - kaldor-centre-2021-boats-kept-arriving-after-rudd
+  - kaldor-centre-2021-boat-arrivals-since-2013-table
+  - kaldor-centre-2021-drop-due-to-turnbacks
+  - kaldor-centre-2021-arrivals-fell-after-interceptions
+  - kaldor-centre-2021-none-sent-offshore-since-2014
+  - kaldor-centre-2021-turnbacks-primary-deterrent
+  - kaldor-centre-2021-smugglers-watch-manus
+  - kaldor-centre-2021-australia-violated-obligations
+  - kaldor-centre-2021-australia-no-bill-of-rights
 series:
   title: 'Australia: asylum-seeker boat arrivals'
   subtitle: 'People arriving by boat each year, 1976–2016'
@@ -40,7 +40,7 @@ series:
       label: Customs and Border Protection figures
       note: >-
         From 2009 to 2014 the guide uses a single source, advice from the Australian Customs and Border Protection Service in August 2014, and reports crew separately; the people count still excludes crew.
-  source: parliamentary-library-however-our-calendar-year
+  source: australian-parliamentary-library-2017-figures-single-source
   readings:
     - id: arrivals
       label: People arriving by boat

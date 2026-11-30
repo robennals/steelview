@@ -1,8 +1,8 @@
 ---
 formerly: settlement-and-migrant-status/ilr-poll-detail
 sources:
-  - yougov-two-thirds-support-ending
-  - yougov-three-way-choice-whether
+  - yougov-2025-64-percent-back-ending-ilr
+  - yougov-2025-most-want-ilr-holders-to-stay
 figure:
   kind: dataTable
   title: 'Indefinite leave poll by group'

@@ -1,14 +1,14 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/routes
 sources:
-  - home-office-ye-june-there-were-4
-  - home-office-not-all-people-arriving
-  - home-office-ye-june-people-were
-  - migration-observatory-increased-enforcement-other-unauthoris
-  - full-fact-between-nearly-attempts-clandestine
-  - full-fact-however-these-attempts-werent
-  - full-fact-key-word-here-attempts
-  - motor-transport-border-force-prevented-weekly
+  - home-office-2026-38086-illegal-arrivals-down-22pc
+  - home-office-2026-not-all-illegal-arrivals-detected
+  - home-office-2026-1962-detected-within-72-hours
+  - migration-observatory-2026-lorry-enforcement-fed-boats
+  - full-fact-2016-164000-entry-attempts
+  - full-fact-2016-attempts-peaked-2015
+  - full-fact-2016-attempts-not-people
+  - motor-transport-2017-56000-attempts-prevented
 series:
   title: 'Detected illegal arrivals by method'
   subtitle: 'Small boats, air, lorries and ports, UK, 2018–2025'
@@ -29,7 +29,7 @@ series:
       label: Enhanced record matching from 2025
       note: >-
         Home Office: "Data for January 2025 onwards for small boat arrivals, October 2025 onwards for recorded detections in the UK and at UK ports, and 2023 onwards for IER_D02 to IER_D05 have been produced using enhanced data processing and matching methods at the individual record level."
-  source: home-office-these-statistics-do-not
+  source: home-office-2026-detections-not-full-picture
   readings:
     - id: route-people
       label: People

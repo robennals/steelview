@@ -2,8 +2,8 @@
 formerly: mail-voting-use-and-effects/state-rules
 sources:
   # 11
-  - national-conference-eight-states-washington-d
-  - utah-state-voting-mail-requires-registered
+  - ncsl-2026-all-mail-states-year-adopted
+  - utah-legislature-2025-mail-ballots-on-request
 series:
   title: 'State rules on who may vote by mail'
   subtitle: 'Number of states under each rule, 2016–2026'
@@ -33,7 +33,7 @@ series:
       label: 'Utah votes to end automatic mail ballots from 2029'
       note: 'From 2029 a Utah voter gets a mail ballot only on request; a request lasts eight years.'
       source: 2
-  source: national-conference-table-absentee-mail-voting-2
+  source: ncsl-2026-no-excuse-states-by-year
   readings:
     - id: state-rule-counts
       label: 'Number of states'

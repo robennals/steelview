@@ -1,10 +1,10 @@
 ---
 formerly: voter-roll-maintenance/eric-reports
 sources:
-  - electronic-registration-cross-state-movers-report
-  - electronic-registration-which-states-members-eric
-  - npr-nine-states-all-republican
-  - wikipedia-effective-june-iowa-ended
+  - eric-2026-report-types-explained
+  - eric-2026-member-states
+  - npr-2023-nine-states-left-eric
+  - wikipedia-2026-iowa-left-eric
 series:
   title: Out-of-date records flagged by ERIC
   subtitle: 'Electronic Registration Information Center, by report type, 2013–2026'
@@ -29,7 +29,7 @@ series:
       label: Virginia ordered to rejoin ERIC
       note: 'Governor Abigail Spanberger signed an executive order directing the Commissioner of Elections to rejoin (from a secondary source).'
       source: 4
-  source: electronic-registration-table-below-provides-total
+  source: eric-2026-records-flagged-by-year
   readings:
     - id: eric-count
       label: Records flagged

@@ -2,7 +2,7 @@
 formerly: voter-id-rules-in-the-us-and-abroad/ni-after-photo
 sources:
   # 27
-  - house-commons-then-chief-electoral-officer
+  - commons-library-2025-ni-organised-personation-1980s
 figure:
   kind: dataTable
   title: Northern Ireland after photo ID

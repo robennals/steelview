@@ -1,8 +1,8 @@
 ---
 formerly: integration-outcomes/women-employment
 sources:
-  - department-work-report-cites-cultural-religious
-  - department-work-percentages-worked-out-using
+  - dwp-2023-pakistani-bangladeshi-gender-gap
+  - dwp-2023-employment-rate-definition
 figure:
   kind: barChart
   title: 'Employment by sex and ethnic group'

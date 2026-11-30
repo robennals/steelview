@@ -1,8 +1,8 @@
 ---
 formerly: federal-and-state-power-over-voting-rules/elections-clause
 sources:
-  - legal-information-times-places-manner-holding
-  - legal-information-every-bill-which-shall
+  - lii-1788-elections-clause
+  - lii-1788-presentment-clause
 figure:
   kind: pullQuote
   description: The Elections Clause of the US Constitution, the source of state and congressional power over election rules.

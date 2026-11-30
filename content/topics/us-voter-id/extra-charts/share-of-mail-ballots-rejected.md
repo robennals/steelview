@@ -2,18 +2,18 @@
 formerly: burdens-of-id-and-citizenship-rules/series
 sources:
   # 15
-  - united-states-evidence-shows-noncitizen-individuals
-  - npr-via-during-states-primary-march
-  - u-s-mail-ballots-transmitted-transmitted
-  - u-s-mail-voting-mail-ballots
-  - u-s-mail-ballots-transmitted-transmitted-2
-  - u-s-mail-ballots-transmitted-transmitted-3
-  - u-s-returned-mail-ballots-counted
-  - u-s-mail-voting-mail-ballots-2
-  - u-s-means-transmitted-mailed-ballots
-  - u-s-these-returned-ballots-percent
-  - national-bureau-using-difference-differences-design-2
-  - mit-election-within-context-republican-controlled
+  - kansas-district-court-2018-67-noncitizens-found
+  - npr-2022-texas-primary-12-percent-rejected
+  - eac-2023-texas-2022-mail-ballots
+  - eac-2025-texas-2024-mail-ballots
+  - eac-2023-georgia-2022-mail-ballots
+  - eac-2025-georgia-2024-mail-ballots
+  - eac-2023-us-2022-mail-ballots
+  - eac-2025-us-2024-mail-ballots
+  - eac-2021-mail-ballots-2020-by-state
+  - eac-2019-mail-ballots-2018-by-state
+  - nber-2021-strict-id-no-turnout-effect
+  - mit-election-lab-2024-sb202-officials-views
 series:
   title: 'Share of mail ballots rejected'
   subtitle: 'Texas and Georgia against the US, general elections 2016–2024'
@@ -43,7 +43,7 @@ series:
       label: Counted share only
       note: >-
         The 2024 state data briefs publish the share of returned mail ballots counted but not the share rejected. The 2024 points are 100 minus the counted share, which also includes any ballots neither counted nor rejected, so they slightly overstate rejection.
-  source: u-s-overview-table-absentee-voting
+  source: eac-2017-absentee-ballots-2016-by-state
   readings:
     - id: rejection-rate
       label: Share of returned mail ballots rejected

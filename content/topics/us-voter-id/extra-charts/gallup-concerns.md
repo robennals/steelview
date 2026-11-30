@@ -2,8 +2,8 @@
 formerly: opinion-and-confidence-in-elections/gallup-concerns
 sources:
   # 8
-  - gallup-fifty-seven-percent-americans
-  - pew-research-we-surveyed-u-s
+  - gallup-2024-57-percent-confident-record-gap
+  - pew-2026-partisans-split-on-eligibility-confidence
 series:
   title: 'Expected voting problems'
   subtitle: 'Share calling each a major problem, by party (Gallup), 2008–2024'
@@ -14,7 +14,7 @@ series:
     from: '2008'
     to: '2024'
     note: 'All years Gallup publishes by party for these two items: 2008, 2016, 2020 and 2024.'
-  source: gallup-gallup-has-asked-about
+  source: gallup-2024-ineligible-vs-denied-concerns
   readings:
     - id: gallup-ineligible-voting
       label: 'Votes cast by people not eligible to vote'

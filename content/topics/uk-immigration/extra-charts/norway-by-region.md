@@ -1,10 +1,10 @@
 ---
 formerly: integration-outcomes/norway-by-region
 sources:
-  - statistics-norway-present-value-increased-net
-  - statistics-norway-calculations-commented-below-immigrants
-  - statistics-norway-immigrants-country-groups-r1
-  - office-national-high-proportion-migrants-had
+  - statistics-norway-2014-rest-of-world-migrant-costs-4-1-million
+  - statistics-norway-2014-childrens-behaviour-assumption
+  - statistics-norway-2014-country-group-definitions
+  - ons-2023-most-migrants-speak-english-well
 comparison:
   title: 'Norway: fiscal effect of extra immigrants'
   subtitle: 'NOK million per immigrant arriving in 2015, by country group'

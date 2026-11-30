@@ -1,7 +1,7 @@
 ---
 formerly: removals-and-what-stops-them/return-costs
 sources:
-  - migration-observatory-home-office-prefers-voluntary
+  - migration-observatory-2026-enforced-return-48800
 figure:
   kind: barChart
   title: 'Average cost of a return'

@@ -2,7 +2,7 @@
 formerly: mail-ballot-rejection-and-signature-checks/reasons-2024
 sources:
   # 2
-  - u-s-table-most-common-reason-2
+  - eac-2025-signature-mismatch-top-rejection-reason
 comparison:
   title: Why mail ballots were rejected
   subtitle: Share of rejections given each reason, 2024 general election

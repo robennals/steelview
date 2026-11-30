@@ -1,9 +1,9 @@
 ---
 formerly: integration-outcomes/fastest-changing-areas
 sources:
-  - office-national-dataset-provides-census-estimates
-  - office-national-dataset-provides-estimates-classify
-  - office-national-out-million-usual-residents
+  - ons-2022-country-of-birth-dataset
+  - ons-2013-country-of-birth-dataset
+  - ons-2022-10-million-born-outside-uk
 comparison:
   title: 'Rise in the foreign-born share, by area'
   subtitle: 'Percentage points, local areas, England and Wales, 2011–2021'

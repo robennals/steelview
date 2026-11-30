@@ -2,11 +2,11 @@
 formerly: oil-shipping-and-prices/blockade-tallies
 sources:
   # 9
-  - us-central-marines-rappelled-onto-iranian
-  - us-central-oct-u-s-central
-  - us-central-centcom-forces-resumed-americas
-  - us-central-commander-u-s-central
-  - white-house-military-action-commenced-september
+  - centcom-2026-marines-board-touska
+  - centcom-2026-130th-vessel-redirected
+  - centcom-2026-blockade-tankers-destroyed
+  - centcom-2026-1-5-billion-barrels-escorted
+  - white-house-2026-september-strikes-on-tankers
 figure:
   kind: "dataTable"
   title: The US blockade of Iranian ports

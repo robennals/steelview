@@ -2,10 +2,10 @@
 formerly: burdens-of-id-and-citizenship-rules/georgia-midterm-gap
 sources:
   # 32
-  - mit-election-our-post-election-telephone
-  - brennan-center-turnout-georgia-especially-worthy
-  - brennan-center-one-takeaway-gap-turnout
-  - u-s-overview-table-absentee-voting
+  - mit-election-lab-2024-georgia-survey-1-percent-issues
+  - brennan-center-2022-georgia-racial-gap-grew
+  - brennan-center-2024-georgia-racial-gap-grew
+  - eac-2017-absentee-ballots-2016-by-state
 series:
   title: 'Racial turnout gaps in Georgia'
   subtitle: 'Percentage points, white minus nonwhite and Black turnout, 2014–2022'
@@ -18,7 +18,7 @@ series:
     note: >-
       Every general election in the analysis is shown. The Brennan Center's later 2024 analysis uses a different turnout estimate and is shown separately; the two cannot be joined into one line.
   breaks: []
-  source: brennan-center-estimate-racial-turnout-rate
+  source: brennan-center-2022-georgia-turnout-gap-methods
   readings:
     - id: georgia-gap
       label: Turnout gap

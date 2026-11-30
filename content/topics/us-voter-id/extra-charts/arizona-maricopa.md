@@ -2,8 +2,8 @@
 formerly: burdens-of-id-and-citizenship-rules/arizona-maricopa
 sources:
   # 11
-  - votebeat-new-information-obtained-votebeat
-  - azfamily-ktvk-maricopa-county-recorders-office
+  - votebeat-2024-arizona-mvd-pre-1996-licences
+  - azfamily-2026-maricopa-8-noncitizens-voted
 comparison:
   title: 'Maricopa County non-citizen referrals'
   subtitle: 'Arizona, registrants referred for investigation, 2026'

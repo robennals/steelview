@@ -1,21 +1,21 @@
 ---
 formerly: safe-and-legal-routes/routes-by-nationality
 sources:
-  - home-office-there-were-grants-out
-  - home-office-bn-o-out-country
-  - home-office-ukraine-sponsorship-scheme-introduced
-  - home-office-route-opened-january-open
-  - home-office-since-first-arrivals-afghan
-  - home-office-september-refugee-family-reunion
-  - home-office-refugee-family-reunion-visas
-  - home-office-addition-individuals-france-can
-  - home-office-top-most-common-nationalities
-  - home-office-statistics-small-boat-arrivals
-  - home-office-total-out-country-grants
-  - home-office-ier-d01-number-detected
-  - home-office-outcomes-applications-entry-clearance
-  - home-office-res-d02-resettlement-q1
-  - home-office-fam-d01-refugee-family
+  - home-office-2026-ukraine-grants-up-9pc
+  - home-office-2026-bno-visas-peaked-2022
+  - home-office-2026-ukraine-sponsorship-scheme
+  - home-office-2026-bno-route-opened-2021
+  - home-office-2026-afghan-resettlement-39058
+  - home-office-2026-family-reunion-paused-sept-2025
+  - home-office-2026-family-reunion-visas-explained
+  - home-office-2025-uk-european-transfer-scheme-route
+  - home-office-2026-top-5-nationalities-two-thirds
+  - home-office-2026-boat-arrival-counting-rules
+  - home-office-2026-out-of-country-grants-defined
+  - home-office-2026-illegal-arrivals-dataset
+  - home-office-2026-entry-clearance-dataset
+  - home-office-2026-resettlement-dataset
+  - home-office-2026-family-reunion-dataset
 figure:
   kind: compositionBar
   title: 'How each nationality came to the UK'

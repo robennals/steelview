@@ -2,8 +2,8 @@
 formerly: iran-actions-abroad/plot-counts
 sources:
   # 11
-  - combating-terrorism-study-draws-unclassified-open
-  - international-centre-plots-overall-dataset-covering
+  - ctc-2022-98-iranian-external-plots
+  - icct-2024-102-iranian-plots-in-europe
 figure:
   kind: "dataTable"
   title: "Plots abroad attributed to Iran"

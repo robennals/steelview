@@ -1,23 +1,23 @@
 ---
 formerly: safe-and-legal-routes/reopening
 sources:
-  - home-office-there-were-grants-out
-  - home-office-ukraine-sponsorship-scheme-introduced
-  - home-office-ukraine-family-scheme-closed
-  - home-office-route-opened-january-open
-  - home-office-july-government-confirmed-there
-  - home-office-september-refugee-family-reunion
-  - home-office-total-grants-year-ending
-  - home-office-appendix-also-known-refugee
-  - home-office-given-immediate-pressures-result
-  - home-office-correct-there-currently-no
-  - home-office-home-secretary-has-announced
-  - home-office-around-referrals-will-afghan
-  - home-office-government-expects-total-arrivals
-  - home-office-those-who-come-britain
-  - home-office-october-charities-non-profits
-  - home-office-small-boat-arrivals-ye-2
-  - home-office-z-table-indicate-scheme
+  - home-office-2026-ukraine-grants-up-9pc
+  - home-office-2026-ukraine-sponsorship-scheme
+  - home-office-2026-ukraine-family-scheme-closed
+  - home-office-2026-bno-route-opened-2021
+  - home-office-2026-afghan-schemes-closed
+  - home-office-2026-family-reunion-paused-sept-2025
+  - home-office-2026-family-reunion-grants-down-38pc
+  - home-office-2025-family-reunion-closed-pending-review
+  - home-office-2025-family-reunion-pause-reason
+  - home-office-2025-no-ukrs-quota-for-2025-26
+  - home-office-2026-ukrs-reopens-for-referrals
+  - home-office-2026-ukrs-quarter-afghan-women-palestinians
+  - home-office-2026-resettlement-hundreds-at-first
+  - home-office-2026-safe-routes-5-year-settlement
+  - home-office-2026-community-sponsorship-routes
+  - home-office-2026-boat-arrivals-down-23pc
+  - home-office-2026-safe-routes-table-notes
 figure:
   kind: timeline
   title: 'Safe route openings and closures'

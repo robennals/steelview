@@ -2,7 +2,7 @@
 formerly: iran-government-and-its-people/gamaan-war-views
 sources:
   # 11
-  - gamaan-group-findings-report-based-weighted
+  - gamaan-2026-iranians-split-on-the-war
 comparison:
   title: 'Views in Iran of the war and the regime'
   subtitle: 'GAMAAN online survey of people inside Iran, June 2026'

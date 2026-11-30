@@ -1,7 +1,7 @@
 ---
 formerly: settlement-and-migrant-status/not-working-by-group
 sources:
-  - migration-observatory-dependants-people-holding-worker
+  - migration-observatory-2026-hundreds-of-thousands-fail-work-rule
 figure:
   kind: dataTable
   title: 'Not working, on a path to settlement'

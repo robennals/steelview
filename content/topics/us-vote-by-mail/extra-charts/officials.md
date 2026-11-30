@@ -2,13 +2,13 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/officials
 sources:
   # 10
-  - heritage-foundation-special-pennsylvania-state-senate
-  - us-department-illinois-n-d-investigation
-  - us-court-day-general-election-hicks
-  - us-court-johnson-also-filed-under
-  - kob-4-standoff-ended-friday-when
-  - votebeat-theyre-part-what-led
-  - associated-press-thompson-said-lake-failed
+  - heritage-2026-overturned-elections-cases
+  - doj-1985-chicago-vote-fraud-convictions
+  - seventh-circuit-1985-election-judges-cast-phantom-votes
+  - fifth-circuit-1948-johnson-stevenson-disputed-votes
+  - kob-2022-otero-county-certifies-after-standoff
+  - votebeat-2025-cochise-certification-delay
+  - ap-2023-lake-signature-claim-dismissed
 figure:
   kind: dataTable
   title: Officials and the count

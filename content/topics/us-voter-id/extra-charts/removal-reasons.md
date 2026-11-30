@@ -1,12 +1,12 @@
 ---
 formerly: voter-roll-maintenance/removal-reasons
 sources:
-  - u-s-page-death-other-percentages
-  - u-s-between-close-registration-general
-  - u-s-between-close-registration-general-2
-  - u-s-over-million-voters-were
-  - u-s-states-responded-portion-survey
-  - u-s-eavs-added-duplicate-voter
+  - eac-2026-removal-reasons-2024
+  - eac-2021-18-million-removed-2018-2020
+  - eac-2019-17-million-removed-2016-2018
+  - eac-2011-15-million-removed-2008-2010
+  - eac-2007-13-million-removed-2004-2006
+  - eac-2025-duplicate-reason-added
 series:
   title: Why voter records were removed
   subtitle: 'By reason, per two-year cycle, US, 2006–2024'
@@ -23,7 +23,7 @@ series:
       label: Duplicate records become their own reason
       note: >-
         The 2024 EAVS added "duplicate voter registration record" as a removal reason (8.1% of removals; 50.9% in Texas). Before 2024, duplicates were reported under "other". They are in the residual line here.
-  source: u-s-most-common-reasons-removal
+  source: eac-2025-most-common-removal-reasons
   readings:
     - id: reasons-count
       label: Records removed, by reason

@@ -2,10 +2,10 @@
 formerly: opinion-and-confidence-in-elections/id-and-confidence-studies
 sources:
   # 18
-  - jeffrey-milyo-contrast-findings-previous-studies
-  - stanford-law-we-demonstrate-once-again
-  - national-bureau-using-difference-differences-design
-  - election-law-prior-research-demonstrates-voters
+  - milyo-2025-strict-id-raises-confidence
+  - stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain
+  - nber-2019-strict-id-no-turnout-effect
+  - clinton-2026-rules-voters-oppose-lower-confidence
 figure:
   kind: dataTable
   title: Studies of ID rules and confidence

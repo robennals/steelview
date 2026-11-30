@@ -1,12 +1,12 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/modern-results
 sources:
-  - supreme-court-only-kind-voter-fraud
-  - supreme-court-votes-personally-cast-election
-  - north-carolina-yet-substantial-record-before
-  - new-jersey-judge-ernest-caposela-today
-  - kob-4-standoff-ended-friday-when
-  - votebeat-claims-labs-test-voting
+  - scotus-2008-crawford-no-indiana-impersonation
+  - indiana-supreme-court-2004-east-chicago-absentee-fraud
+  - nc-board-2019-ninth-district-corrupted-by-fraud
+  - nj-globe-2020-paterson-new-election-ordered
+  - kob-2022-otero-county-certifies
+  - votebeat-2025-cochise-delayed-certification
 figure:
   kind: dataTable
   title: Modern US results voided or rerun

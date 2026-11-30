@@ -1,9 +1,9 @@
 ---
 formerly: deterrence-and-protection-policies/australia-offshore-cost
 sources:
-  - kaldor-centre-nevertheless-both-sets-show
-  - kaldor-centre-consistently-high-annual-expenditure
-  - refugee-council-australia-has-spent-more
+  - kaldor-centre-2021-offshore-a1-billion-a-year
+  - kaldor-centre-2021-high-cost-despite-fewer-held
+  - refugee-council-of-australia-2026-offshore-13-billion
 series:
   title: 'Australia: cost of offshore processing'
   subtitle: 'Nauru and Papua New Guinea, A$ million, 2012-13 to 2024-25'
@@ -15,7 +15,7 @@ series:
     to: '2025'
     note: >-
       Compiled by the Refugee Council of Australia (Appendix A of its February 2026 Senate submission) from budget papers: the estimated actual cost reported at each year end, which sums to A$12,771.7m for July 2012 to June 2025. The Refugee Council opposes offshore processing; the figures are budget figures. For 2014-15 to 2020-21 they are close to the budget-statement figures in the Kaldor Centre's Table 3. For 2012-13 and 2013-14 they differ sharply from Home Affairs answers to Senate questions (A$358.8m and A$1,307m), so the split between those two years is uncertain. Costs such as aid to Nauru and Papua New Guinea, legal settlements and charter flights may be excluded.
-  source: refugee-council-since-australias-offshore-detention
+  source: refugee-council-of-australia-2026-13-35-billion-spent
   readings:
     - id: offshore-cost
       label: Cost in A$ million

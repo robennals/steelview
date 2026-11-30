@@ -1,7 +1,7 @@
 ---
 formerly: safe-and-legal-routes/boats-and-routes
 sources:
-  - home-office-year-q1-q2-only
+  - home-office-2026-out-of-country-grants-by-year
 series:
   title: 'Small-boat arrivals and safe-route grants'
   subtitle: 'People each year, all nationalities, UK, 2018–2025'
@@ -14,7 +14,7 @@ series:
     note: >-
       The small-boat series in IER_D01 begins in 2018 Q1, so the comparison starts there; the last complete calendar year is 2025. The safe-route line is the out-of-country total from the chart above.
   breaks: []
-  source: home-office-small-boat-arrivals-were
+  source: home-office-2026-29000-46000-boat-arrivals-a-year
   readings:
     - id: boats-against-routes
       label: People

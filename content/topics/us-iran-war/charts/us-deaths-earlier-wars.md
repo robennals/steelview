@@ -2,9 +2,9 @@
 formerly: human-and-financial-costs-of-the-war/us-deaths-earlier-wars
 sources:
   # 11
-  - congressional-budget-cbo-estimates-august-armed
-  - congressional-research-table-operation-iraqi-freedom
-  - us-department-operation-epic-fury-monthly
+  - cbo-2026-war-cost-dod-38-billion
+  - crs-2020-iraq-war-us-casualties
+  - dod-2026-us-casualties-by-month
 comparison:
   title: 'US military deaths'
   subtitle: 'The Iran war, to 28 October 2026, beside the US wars in the region since 1990'

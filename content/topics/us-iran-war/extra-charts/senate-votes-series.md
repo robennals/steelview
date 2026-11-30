@@ -2,10 +2,10 @@
 formerly: decisions-law-and-diplomacy/senate-votes-series
 sources:
   # 7
-  - united-states-vote-tally-result-question
-  - united-states-question-concurrent-resolution-h
-  - govtrack-us-nomination-pn1129-keith-sonderling
-  - senate-democrats-vote-senate-did-not
+  - senate-2026-war-powers-votes-list
+  - senate-2026-war-powers-agreed-50-48
+  - govtrack-2026-senate-rejects-war-powers-49-50
+  - senate-democrats-2025-war-powers-fails-47-53
 series:
   title: 'Senate votes to end the war'
   subtitle: 'Each war-powers roll call, by party, March–September 2026'
@@ -21,7 +21,7 @@ series:
     - period: '2026-06-23'
       label: 'Senate agrees to the House''s H.Con.Res.86, 50–48'
       source: 1
-  source: united-states-vote-tally-result-question-4
+  source: senate-2026-war-powers-votes-incl-june
   readings:
     - id: senate-votes
       label: 'Yes and no votes'

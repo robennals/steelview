@@ -1,10 +1,10 @@
 ---
 formerly: removals-and-what-stops-them/france-pilot-dataset
 sources:
-  - home-office-june-there-were-individuals
-  - euronews-most-recent-home-office
-  - euronews-governments-pilot-france-remove
-  - euronews-home-secretary-shabana-mahmood
+  - home-office-2026-1117-in-1087-out-france
+  - euronews-2026-1087-returned-to-france
+  - euronews-2026-france-pilot-no-new-cases
+  - euronews-2026-return-costs-56000-each
 series:
   title: 'UK–France "one in, one out" pilot'
   subtitle: 'People moved each month, August 2025 to June 2026'
@@ -17,7 +17,7 @@ series:
     note: >-
       Ad hoc release from operational systems, reconciled with the quarterly statistics. "Out" counts completed returns; a person returned twice is counted once. No monthly figures after June 2026 have been published.
   breaks: []
-  source: home-office-table-number-individuals-per
+  source: home-office-2026-france-transfers-by-month
   readings:
     - id: france-pilot
       label: People moved each month

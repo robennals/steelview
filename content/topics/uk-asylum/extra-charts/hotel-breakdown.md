@@ -1,10 +1,10 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/hotel-breakdown
 sources:
-  - home-office-were-hotel-accommodation-lower
-  - home-office-home-office-uses-former
-  - home-office-todays-announcement-follows-closely
-  - home-office-progress-stands-stark-contrast
+  - home-office-2026-16021-in-hotels-down-50pc
+  - home-office-2026-744-at-wethersfield
+  - home-office-2026-under-160-hotels-remain
+  - home-office-2026-400-hotels-9-million-a-day
 series:
   title: 'Where people on asylum support live'
   subtitle: 'By accommodation, including hotels, UK, December 2022 to June 2026'
@@ -16,7 +16,7 @@ series:
     to: 2026-06
     note: >-
       Same dataset as the previous chart (Asy_D09). Hotels are the dataset's "Contingency Accommodation - Hotel". The second line adds other contingency accommodation, initial accommodation and "other accommodation", which the Home Office defines as "alternative sites including Bibby Stockholm, Wethersfield and Crowborough plus a very small number of people for whom the accommodation type could not be determined". The breakdown starts in December 2022 because hotels were not recorded separately before then.
-  source: home-office-asy-d09-asylum-seekers
+  source: home-office-2026-asylum-support-dataset
   readings:
     - id: hotels
       label: People on asylum support, by accommodation

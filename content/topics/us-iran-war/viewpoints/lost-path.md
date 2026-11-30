@@ -6,7 +6,7 @@ The war killed Iranians and threw away a slower plan that had worked.
 
 ### The war has killed thousands of Iranians who had no say in it
 
-One group counted at least 1,701 civilians killed by early April, at least 254 of them children, and the outside counts stop in April, so they miss any deaths since. Millions more have been forced from their homes. These people had no say in their government's choices, and the people who suffer most should count the most.
+One group counted at least 1,701 civilians killed by early April, at least 254 of them children, and the independent counts cover mainly the war's first 40 days, before US strikes began again in June. Millions more have been forced from their homes. These people had no say in their government's choices, and the people who suffer most should count the most.
 
 ### The 2015 deal kept Iran's uranium in check until the US walked away
 

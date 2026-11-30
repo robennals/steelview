@@ -1,9 +1,9 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/denmark-offending-by-origin
 sources:
-  - justitsministeriets-forskningsenhed-figur-alderskorrigeret-k
-  - justitsministeriets-forskningsenhed-det-fremgar-af-pr
-  - justitsministeriets-forskningsenhed-det-er-s-rligt
+  - danish-justice-ministry-2025-age-adjusted-crime-index
+  - danish-justice-ministry-2025-descendants-overrepresented-caveats
+  - danish-justice-ministry-2025-non-western-sons-overrepresented
 comparison:
   title: 'Denmark: convictions by origin'
   subtitle: 'Men aged 15–79, age-corrected index, 2023'

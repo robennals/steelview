@@ -1,7 +1,7 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/aid-level
 sources:
-  - foreign-commonwealth-uk-spent-per-cent
+  - fcdo-2026-aid-cut-from-0-7pc
 series:
   title: The UK overseas aid budget
   subtitle: Aid as a share of national income, UK, 1970–2025
@@ -12,7 +12,7 @@ series:
     to: "2025"
     note: The whole of Table C1.
   breaks: []
-  source: foreign-commonwealth-year-total-oda-million
+  source: fcdo-2026-total-aid-by-year
   readings:
     - id: aid-share-of-income
       valuesFrom: FCDO, Statistics on International Development 2025 chart tables, Table C1

@@ -1,12 +1,12 @@
 ---
 formerly: asylum-law-and-the-echr/refugee-convention
 sources:
-  - lord-wolfson-clear-then-stringent-regime
-  - lord-wolfson-under-article-refugee-convention
-  - house-commons-uk-people-who-argue
-  - kirsten-mcconnachie-central-obligation-contracting-states
-  - kirsten-mcconnachie-european-union-introduced-concept
-  - supreme-court-asylum-seekers-thus-protected
+  - lord-wolfson-2025-stringent-regime-outside-echr
+  - lord-wolfson-2025-refugee-convention-non-refoulement
+  - house-of-commons-library-2025-article-3-claims-via-asylum
+  - kirsten-mcconnachie-2025-article-31-no-penalties
+  - kirsten-mcconnachie-2025-first-country-of-asylum-concept
+  - uk-supreme-court-2023-refoulement-barred-by-statute
 figure:
   kind: dataTable
   title: 'What the Refugee Convention says'

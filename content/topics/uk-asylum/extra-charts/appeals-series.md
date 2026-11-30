@@ -1,9 +1,9 @@
 ---
 formerly: asylum-claims-and-decisions/appeals-series
 sources:
-  - ministry-justice-around-two-fifths-cases
-  - ministry-justice-fttiac-mean-time-taken
-  - home-office-hmcts-published-data-shows
+  - ministry-of-justice-2026-38pc-appeals-allowed
+  - ministry-of-justice-2026-appeals-take-65-weeks
+  - home-office-2026-tribunal-asylum-caseload-rose
 series:
   title: 'Asylum appeals decided and allowed'
   subtitle: 'First-tier Tribunal, UK, financial years 2007/08 to 2025/26'
@@ -24,7 +24,7 @@ series:
       label: Immigration Act 2014 appeal categories
       note: >-
         Ministry of Justice: "The Immigration Act 2014 removed a number of appeal rights against Home Office and introduced new categories: Protection, Human Rights, EEA Free Movement and Revocation of Protection." From 2015/16 this series includes protection and revocation-of-protection appeals.
-  source: ministry-justice-table-fia-first-tier
+  source: ministry-of-justice-2026-appeals-determined-dataset
   readings:
     - id: appeals-allowed
       label: Share of appeals allowed

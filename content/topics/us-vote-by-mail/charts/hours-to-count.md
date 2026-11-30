@@ -2,8 +2,8 @@
 formerly: ballot-deadlines-and-counting-speed/hours-to-count
 sources:
   # 10
-  - mit-election-medsl-report-found-states
-  - electoral-integrity-there-were-noticeable-declines
+  - mit-election-lab-2024-hours-to-count-vote
+  - electoral-integrity-project-2025-us-count-rated-strong
 figure:
   kind: barChart
   title: 'How long the count took'

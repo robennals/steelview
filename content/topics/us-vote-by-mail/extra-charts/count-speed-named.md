@@ -2,7 +2,7 @@
 formerly: ballot-deadlines-and-counting-speed/count-speed-named
 sources:
   # 10
-  - mit-election-medsl-report-found-states
+  - mit-election-lab-2024-hours-to-count-vote
 figure:
   kind: dataTable
   title: 'Fast and slow counts, in MIT''s words'

@@ -1,9 +1,9 @@
 ---
 formerly: integration-outcomes/attitude-polls
 sources:
-  - channel-4-icm-unlimited-interviewed-random
-  - henry-jackson-j-l-partners-polled
-  - kashyap-lewis-census-super-output-areas
+  - channel-4-2016-icm-poll-of-1081-muslims-method
+  - henry-jackson-society-2024-muslim-poll-method
+  - kashyap-lewis-2012-survey-sample-method
 figure:
   kind: dataTable
   title: 'Polls of British Muslim attitudes'

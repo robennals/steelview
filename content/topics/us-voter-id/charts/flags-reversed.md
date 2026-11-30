@@ -1,18 +1,18 @@
 ---
 formerly: non-citizens-on-voter-rolls/flags-reversed
 sources:
-  - texas-secretary-office-texas-secretary-state
-  - texas-secretary-after-running-entire-texas-2
-  - npr-via-tally-potential-noncitizens-about
-  - npr-via-more-than-million-voters
-  - votebeat-adkins-said-state-still
-  - associated-press-review-iowas-voter-rolls
-  - associated-press-under-august-initiative-secretary
-  - supreme-court-critically-while-applicants-failed
-  - supreme-court-application-stay-presented-chief-2
-  - united-states-after-consulting-these-sources
-  - npr-via-his-appeal-sauer-wrote
-  - texas-tribune-three-months-after-first
+  - texas-sos-2026-refers-117-cases
+  - texas-sos-2025-save-flags-2724
+  - npr-2025-texas-flags-citizens-cancelled
+  - npr-2025-save-47-million-checked
+  - votebeat-2026-texas-reinstates-dps-citizens
+  - ap-2025-iowa-35-noncitizens-voted
+  - ap-2024-alabama-purge-flagged-3251
+  - scotus-2024-beals-respondents-citizens-removed
+  - scotus-2024-beals-stay-granted-dissents
+  - fourth-circuit-2021-nc-dmv-save-flags-mostly-citizens
+  - npr-2026-save-flagged-28635-of-65-million
+  - texas-tribune-2019-flawed-review-ended
 comparison:
   title: Flagged voters later shown to be citizens
   subtitle: 'Share of those a database match flagged as possible non-citizens'

@@ -1,17 +1,17 @@
 ---
 formerly: settlement-and-migrant-status/proposal
 sources:
-  - home-office-line-uks-obligations-under
-  - home-office-specifically-proposes-benefits-should
-  - migration-observatory-second-standard-waiting-period
-  - migration-observatory-years-less-migrants-taxable
-  - migration-observatory-would-also-require-migrants
-  - house-commons-home-office-recently-held
-  - house-commons-changes-english-language-requirements
-  - electronic-immigration-i-am-very-aware
-  - electronic-immigration-everything-passporting-certain-cohort
-  - uk-visas-added-link-statement-changes
-  - migration-observatory-median-earnings-were-among
+  - home-office-2025-euss-and-windrush-out-of-scope
+  - home-office-2025-benefits-may-require-citizenship
+  - migration-observatory-2026-standard-wait-five-to-ten-years
+  - migration-observatory-2026-shorter-waits-for-high-earners
+  - migration-observatory-2026-three-years-national-insurance-rule
+  - home-affairs-committee-2026-consultation-closed-february
+  - home-affairs-committee-2026-english-rules-from-2027
+  - ein-2026-home-secretary-on-2022-arrivals-certainty
+  - ein-2026-options-include-passporting-cohorts
+  - ukvi-2026-statement-of-changes-hc-584
+  - migration-observatory-2026-dependant-earnings-imply-ten-year-route
 figure:
   kind: dataTable
   replaces: ["proposal"]

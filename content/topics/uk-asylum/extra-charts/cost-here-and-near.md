@@ -1,10 +1,10 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/cost-here-and-near
 sources:
-  - national-audit-data-reported-suppliers-suggests
-  - unhcr-partners-regional-refugee-response-plan
-  - migration-observatory-average-daily-cost-housing
-  - national-audit-between-april-january-cost
+  - nao-2025-hotels-more-profitable
+  - unhcr-2026-sudan-plan-1-6-billion
+  - migration-observatory-2026-hotel-170-vs-27-a-day
+  - nao-2024-hotels-127-to-148-a-night
 figure:
   kind: dataTable
   title: Support in Britain and near Sudan

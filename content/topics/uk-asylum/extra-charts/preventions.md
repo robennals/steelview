@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/preventions
 sources:
-  - home-office-data-preventions-operational-estimates
-  - migration-observatory-also-negotiated-change-french
+  - home-office-2026-preventions-french-estimates
+  - migration-observatory-2026-french-sea-interceptions
 series:
   title: 'Crossings stopped by French authorities'
   subtitle: 'People arrived and stopped, by month, May 2024 to October 2026'
@@ -15,7 +15,7 @@ series:
     note: >-
       The weekly preventions series begins with the week ending 5 May 2024 (covering 29 April onwards) and the latest file runs to the week ending 18 October 2026. Weeks are assigned to the month in which they end, so a month's figures can include a few days of the previous month. 'Events stopped' include finds of maritime equipment and arrests of facilitators as well as boats stopped, so the event share is not a pure share of boats. The two shares are derived here; the Home Office does not publish them.
   breaks: []
-  source: home-office-data-table-sb-covers
+  source: home-office-2026-sb-tables-coverage
   readings:
     - id: prevented-people
       label: People

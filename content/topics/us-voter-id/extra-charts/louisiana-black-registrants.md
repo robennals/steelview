@@ -1,8 +1,8 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/louisiana-black-registrants
 sources:
-  - supreme-court-beginning-adoption-louisiana-constitution
-  - us-department-president-johnson-signed-resulting
+  - scotus-1965-louisiana-denied-black-voters
+  - doj-2015-vra-signed-poll-tax-struck
 figure:
   kind: barChart
   title: "Louisiana: Black share of registered voters"

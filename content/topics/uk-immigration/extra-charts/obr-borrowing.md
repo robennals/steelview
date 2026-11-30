@@ -1,15 +1,15 @@
 ---
 formerly: immigration-economy-and-public-finances/obr-borrowing
 sources:
-  - office-budget-overall-borrowing-estimated-billion
-  - office-budget-adjusting-we-estimate-providing
-  - migration-observatory-short-term-forecasts-like
-  - migration-observatory-example-projected-primary-budget
-  - migration-observatory-concluded-higher-migration-could
-  - oxford-economics-if-official-forecast-office
-  - office-budget-shorter-length-stay-scenario
-  - office-budget-primary-balance-worsens-per
-  - office-budget-reflecting-revision-we-have
+  - obr-2024-high-migration-cuts-borrowing-19-9-billion
+  - obr-2024-6-1-billion-to-serve-extra-migrants
+  - migration-observatory-2026-short-forecasts-miss-later-costs
+  - migration-observatory-2026-higher-migration-lowers-2072-deficit
+  - migration-observatory-2026-migration-delays-ageing-costs
+  - oxford-economics-2026-lower-migration-raises-borrowing
+  - obr-2024-shorter-stays-lower-debt-23-percent
+  - obr-2024-debt-reaches-351-percent-of-gdp
+  - obr-2026-net-migration-forecast-cut-60000
 comparison:
   title: 'Borrowing under higher or lower migration'
   subtitle: 'Office for Budget Responsibility scenarios for 2028-29'

@@ -2,8 +2,8 @@
 formerly: secret-ballot-and-postal-voting-abroad/idea-postal-voting
 sources:
   # 3
-  - international-idea-countries-allow-country-postal
-  - international-idea-international-ideas-comparative-sva
+  - idea-2025-countries-allowing-postal-voting
+  - idea-2023-postal-voting-oecd-comparison
 figure:
   kind: map
   title: 'Who can vote by post'

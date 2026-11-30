@@ -1,15 +1,15 @@
 ---
 formerly: immigration-economy-and-public-finances/obr-cumulative-by-age
 sources:
-  - office-budget-illustrative-migrant-worker-arriving
-  - office-budget-earnings-due-differences-taxes
-  - office-budget-however-illustrative-low-wage
-  - office-budget-average-high-wage-representative
-  - office-budget-given-wide-range-possible
-  - office-budget-chart-cumulative-fiscal-impact
-  - centre-policy-example-graph-below-shows
-  - centre-policy-our-central-model-using
-  - reform-uk-total-lifetime-cost-migrants
+  - obr-2024-average-wage-migrant-net-contributor
+  - obr-2024-high-wage-migrant-more-beneficial
+  - obr-2024-low-wage-migrant-worse-by-early-40s
+  - obr-2024-low-wage-migrant-less-beneficial
+  - obr-2024-models-single-work-visa-migrant
+  - obr-2024-cumulative-fiscal-impact-by-wage
+  - centre-for-policy-studies-2025-average-wage-migrant-adds-405000
+  - centre-for-policy-studies-2025-ilr-cohort-costs-234-billion-short
+  - reform-uk-2026-ilr-cohort-costs-622-billion
 figure:
   kind: barChart
   replaces: ["chart-obr-cumulative-age-66", "chart-obr-cumulative-age-82", "chart-obr-cumulative-age-100"]

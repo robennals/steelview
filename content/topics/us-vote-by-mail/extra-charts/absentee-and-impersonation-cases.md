@@ -2,13 +2,13 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/absentee-and-impersonation-cases
 sources:
   # 9
-  - ct-mirror-ganim-defeated-gomes-votes
-  - heritage-foundation-special-pennsylvania-state-senate
-  - heritage-foundation-election-fraud-map-displays
-  - news21-news21-analysis-alleged-election
-  - georgia-secretary-signature-match-audit-cobb-2
-  - uk-government-ability-prove-undue-influence
-  - u-s-mail-ballots-were-returned
+  - ct-mirror-2023-bridgeport-primary-rerun-ordered
+  - heritage-2026-overturned-elections-cases
+  - heritage-2025-fraud-map-proven-cases
+  - news21-2012-fraud-rare-more-in-absentee
+  - georgia-sos-2020-cobb-audit-no-fraud-found
+  - uk-cabinet-office-2016-household-influence-underreported
+  - eac-2025-mail-rejection-rate-2024
 comparison:
   title: Absentee fraud and impersonation cases
   subtitle: As counted in two compilations, Heritage and News21

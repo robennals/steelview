@@ -1,8 +1,8 @@
 ---
 formerly: non-citizens-on-voter-rolls/officials-on-scale
 sources:
-  - statehouse-news-secretary-state-frank-larose
-  - louisiana-illuminator-louisianas-top-election-official
+  - statehouse-news-2025-ohio-1084-noncitizens-registered
+  - louisiana-illuminator-2025-79-noncitizens-voted
 figure:
   kind: dataTable
   title: Election officials on scale

@@ -1,10 +1,10 @@
 ---
 formerly: immigration-housing-and-public-services/affordable-homes
 sources:
-  - migration-observatory-these-or-had-non
-  - ministry-housing-live-table-additional-affordable
-  - ministry-housing-there-were-new-social
-  - office-national-table-430a-household-projection
+  - migration-observatory-2024-22-percent-social-lets-non-uk-head
+  - mhclg-2026-affordable-homes-by-tenure-table
+  - mhclg-2025-12198-social-rent-homes
+  - ons-2025-household-projection-migration-variants
 series:
   title: 'Affordable and social rent homes'
   subtitle: 'Completed in England, financial years 1991-92 to 2024-25'
@@ -21,7 +21,7 @@ series:
       label: Affordable rent introduced
       note: >-
         MHCLG: "Up to 2011-12, social rent was the most common affordable housing tenure for new supply, but affordable rent has become the most common since 2023-14, following its introduction in 2011-12."
-  source: ministry-housing-live-table-additional-affordable-2
+  source: mhclg-2026-affordable-homes-by-tenure-table-2
   readings:
     - id: affordable-completions
       label: Completions by tenure

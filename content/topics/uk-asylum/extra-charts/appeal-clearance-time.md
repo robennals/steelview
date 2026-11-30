@@ -1,7 +1,7 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/appeal-clearance-time
 sources:
-  - ministry-justice-fttiac-mean-time-taken
+  - ministry-of-justice-2026-appeals-take-65-weeks
 figure:
   kind: barChart
   title: 'Time to clear an immigration appeal'

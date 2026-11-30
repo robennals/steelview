@@ -1,8 +1,8 @@
 ---
 formerly: settlement-and-migrant-status/no-recourse
 sources:
-  - house-commons-immigrants-temporary-permission-uk
-  - house-commons-local-authorities-provided-data
+  - home-affairs-committee-2026-ilr-opens-most-benefits
+  - home-affairs-committee-2026-councils-spent-94-million-on-nrpf
 figure:
   kind: dataTable
   title: 'No recourse to public funds'

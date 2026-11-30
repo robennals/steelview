@@ -1,20 +1,20 @@
 ---
 formerly: settlement-and-migrant-status/fees-and-costs
 sources:
-  - home-office-enabling-provision-fees-order
-  - home-office-country-overseas-fee-category
-  - home-office-country-overseas-fee-category-2
-  - home-office-country-overseas-fee-category-3
-  - home-office-country-overseas-fee-category-4
-  - home-office-country-overseas-fee-category-5
-  - home-office-enabling-provision-fees-order-2
-  - home-office-enabling-provision-fees-order-3
-  - home-office-country-overseas-fee-category-6
-  - home-office-enabling-provision-fees-order-4
-  - house-commons-uk-visas-immigration-had
-  - electronic-immigration-committee-also-found-home
-  - migration-observatory-example-migrant-no-dependants
-  - house-commons-while-there-considerable-uncertainty
+  - home-office-2026-fees-table-header
+  - home-office-2026-ilr-fee-3226
+  - home-office-2026-skilled-worker-visa-fee
+  - home-office-2026-health-care-visa-fee
+  - home-office-2026-student-visa-fee
+  - home-office-2026-graduate-route-fee
+  - home-office-2026-leave-to-remain-fee
+  - home-office-2026-visitor-visa-fee
+  - home-office-2026-global-talent-visa-fee
+  - home-office-2026-naturalisation-fee
+  - home-affairs-committee-2026-ukvi-surplus-1-8-billion
+  - ein-2024-health-surcharge-overstated
+  - migration-observatory-2026-skilled-worker-fees-9900
+  - home-affairs-committee-2026-likely-more-child-poverty
 figure:
   kind: barChart
   title: 'Home Office fees against unit cost'

@@ -1,13 +1,13 @@
 ---
 formerly: settlement-and-migrant-status/settlement-forecast
 sources:
-  - home-office-while-significant-uncertainty-exists
-  - home-office-first-people-granted-hong
-  - home-office-finally-number-granted-skilled
-  - home-office-these-estimates-based-published
-  - centre-policy-our-base-case-scenario
-  - centre-policy-our-central-model-using-2
-  - centre-policy-after-cps-report-published-2
+  - home-office-2025-1-6-million-to-settle-2026-2030
+  - home-office-2025-154000-bno-visas-due-to-settle
+  - home-office-2025-344000-skilled-worker-visas-2022-2024
+  - home-office-2025-settlement-forecast-assumptions
+  - centre-for-policy-studies-2025-801000-migrants-would-get-ilr
+  - centre-for-policy-studies-2025-ilr-cohort-costs-234-billion
+  - centre-for-policy-studies-2025-cost-estimates-withdrawn
 figure:
   kind: estimateRange
   title: 'People expected to settle'

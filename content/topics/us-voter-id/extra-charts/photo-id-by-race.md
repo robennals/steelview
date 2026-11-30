@@ -1,9 +1,9 @@
 ---
 formerly: opinion-and-confidence-in-elections/photo-id-by-race
 sources:
-  - pew-research-among-most-supported-proposals
-  - pew-research-much-larger-share-republicans
-  - gallup-qn107b-favor-oppose-photo
+  - pew-2025-83-percent-back-photo-id
+  - pew-2021-republicans-back-roll-removals
+  - gallup-2024-photo-id-support-by-group
 figure:
   kind: dataTable
   title: Support for photo ID by race

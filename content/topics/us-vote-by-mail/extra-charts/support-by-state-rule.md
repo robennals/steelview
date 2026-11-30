@@ -2,7 +2,7 @@
 formerly: mail-voting-use-and-effects/support-by-state-rule
 sources:
   # 20
-  - pew-research-april-during-early-months
+  - pew-2025-support-for-mail-voting-by-party
 figure:
   kind: barChart
   title: 'Support for mail voting, by state rule'

@@ -2,7 +2,7 @@
 formerly: decisions-law-and-diplomacy/quinnipiac-congress-approval
 sources:
   # 31
-  - quinnipiac-university-fifty-three-percent-voters
+  - quinnipiac-2026-53-percent-oppose-war
 figure:
   kind: compositionBar
   valuesFrom: "Quinnipiac's release of 9 March 2026, question 15"

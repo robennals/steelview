@@ -1,17 +1,17 @@
 ---
 formerly: integration-outcomes/cohesion
 sources:
-  - catney-lloyd-index-dissimilarity-d-which
-  - schooldash-school-deemed-segregated-if
-  - schooldash-perhaps-unsurprisingly-highest-levels
-  - department-culture-adults-agreed-many-people
-  - department-culture-adults-agreed-their-local
-  - department-culture-adults-living-least-deprived
-  - department-culture-compared-average-adults-england
-  - migration-observatory-most-empirical-literature-subject
-  - migration-observatory-laurence-heath-letki-looking
-  - migration-observatory-most-recently-sturgis-et
-  - migration-observatory-however-most-research-analyses
+  - catney-2023-index-of-dissimilarity-method
+  - schooldash-2017-segregated-school-definition
+  - schooldash-2017-faith-schools-most-segregated
+  - dcms-2026-40-percent-trust-neighbours
+  - dcms-2026-81-percent-say-backgrounds-get-along
+  - dcms-2026-trust-higher-in-least-deprived-areas
+  - dcms-2026-trust-by-religion
+  - migration-observatory-2019-diversity-linked-to-lower-trust
+  - migration-observatory-2019-no-strong-diversity-erosion-effect
+  - migration-observatory-2019-london-diversity-linked-to-cohesion
+  - migration-observatory-2019-research-measures-diversity-not-immigration
 series:
   title: 'Neighbourhood trust and cohesion'
   subtitle: 'Share of adults in England agreeing, 2018/19–2024/25'
@@ -24,7 +24,7 @@ series:
     note: >-
       The full range of the time-series table in the 2024/25 release. There is no 2022/23 survey year in the table. The survey began its push-to-web method in 2013/14, when 48% said many neighbours could be trusted; those earlier years are in earlier releases and are not plotted here. The survey covers England only and replaced the face-to-face Citizenship Survey, which is not comparable.
   breaks: []
-  source: department-culture-time-series-headline-indicators
+  source: dcms-2026-community-life-headline-series
   readings:
     - id: cohesion-and-trust
       label: Share of adults agreeing

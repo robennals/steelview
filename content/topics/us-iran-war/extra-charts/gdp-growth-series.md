@@ -2,9 +2,9 @@
 formerly: iran-government-and-its-people/gdp-growth-series
 sources:
   # 31
-  - arms-control-january-implementation-day
-  - arms-control-may-president-trump-announces
-  - world-bank-inflation-consumer-prices-annual
+  - aca-2025-jcpoa-implementation-day
+  - aca-2023-trump-withdraws-from-jcpoa
+  - world-bank-2026-iran-inflation-42
 series:
   title: 'Economic growth in Iran'
   subtitle: 'Change in real GDP on the previous year, 1961–2025'
@@ -22,7 +22,7 @@ series:
     - period: '2018-05'
       label: 'US withdraws from the deal'
       source: 2
-  source: world-bank-gdp-growth-annual-iran
+  source: world-bank-2026-iran-gdp-fell-2-8
   readings:
     - id: gdp-growth
       label: 'Real GDP growth'

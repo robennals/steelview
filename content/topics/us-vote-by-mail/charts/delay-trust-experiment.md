@@ -2,9 +2,9 @@
 formerly: confidence-and-disputed-results/delay-trust-experiment
 sources:
   # 21
-  - pnas-nexus-using-preregistered-survey-experiment
-  - association-psychological-just-way-vote-counts
-  - psypost-karina-scientists-conducted-series-seven
+  - pnas-nexus-2024-count-delay-lowers-trust
+  - aps-2025-count-progression-fuels-fraud-beliefs
+  - psypost-2025-late-comebacks-raise-fraud-suspicion
 comparison:
   title: 'Trust after a slow count, in an experiment'
   subtitle: 'Share trusting Arizona election results, by what respondents were told, 2023 survey experiment'

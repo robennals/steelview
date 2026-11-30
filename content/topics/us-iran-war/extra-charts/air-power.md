@@ -2,8 +2,8 @@
 formerly: outside-attempts-to-change-hostile-regimes/air-power
 sources:
   # 16
-  - ideas-repec-multivariate-probit-analysis-used
-  - reason-ronald-our-cases-air-power
+  - repec-2001-when-air-power-coercion-works
+  - reason-2013-air-power-coercion-36-percent
 comparison:
   title: Air-power coercion attempts
   subtitle: By outcome, 1917–1999, as counted by Horowitz and Reiter

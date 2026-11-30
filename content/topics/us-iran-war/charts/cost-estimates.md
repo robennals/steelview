@@ -2,12 +2,12 @@
 formerly: human-and-financial-costs-of-the-war/cost-estimates
 sources:
   # 9
-  - roll-call-pentagons-latest-figure-comprises
-  - npr-via-twenty-five-billion-dollars
-  - congressional-budget-cbo-estimates-august-armed
-  - center-strategic-csis-estimates-war-costs
-  - american-enterprise-we-estimate-incremental-cost
-  - associated-press-cost-fighting-iran-war
+  - roll-call-2026-war-cost-43-6-billion
+  - npr-2026-war-cost-25-billion
+  - cbo-2026-war-cost-dod-38-billion
+  - csis-2026-war-cost-around-40-billion
+  - aei-2026-war-cost-25-to-35-billion
+  - ap-2026-war-cost-47-billion
 figure:
   kind: estimateRange
   title: "Estimates of the Iran war's cost"

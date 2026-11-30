@@ -1,16 +1,16 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/asian-share-of-suspects
 sources:
-  - home-office-we-found-ethnicity-perpetrators
-  - home-office-despite-lack-full-picture
-  - home-office-these-data-show-child
-  - home-office-suggests-greater-manchester-least
-  - home-office-data-reflects-operational-decision
-  - home-office-first-pie-chart-below
-  - home-office-audit-took-same-published
-  - home-office-vkpp-report-notes-ethnicity
-  - office-national-geography-name-c2021-eth-4
-  - cabinet-office-million-people-were-asian
+  - casey-2025-ethnicity-unrecorded-for-two-thirds
+  - casey-2025-local-data-show-asian-overrepresentation
+  - casey-2025-greater-manchester-suspects-twice-as-asian
+  - casey-2025-greater-manchester-asian-overrepresentation
+  - casey-2025-1173-suspects-ethnicity-recorded
+  - casey-2025-stovewood-two-thirds-pakistani
+  - casey-2025-ethnicity-unknown-changes-breakdown
+  - casey-2025-vkpp-ethnicity-recorded-for-31-percent
+  - ons-2022-england-wales-asian-9-3-percent
+  - cabinet-office-2022-asian-groups-9-3-percent
 figure:
   kind: barChart
   title: 'Asian share of abuse suspects'

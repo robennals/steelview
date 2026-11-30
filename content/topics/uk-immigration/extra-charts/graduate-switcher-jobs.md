@@ -1,9 +1,9 @@
 ---
 formerly: work-and-study-routes/graduate-switcher-jobs
 sources:
-  - migration-advisory-amongst-those-switching-graduate
-  - migration-advisory-almost-half-student-switchers
-  - home-office-within-study-route-across
+  - migration-advisory-committee-2024-69-percent-switchers-go-skilled
+  - migration-advisory-committee-2024-half-of-student-switchers-in-care
+  - home-office-2026-2020-study-cohort-most-still-here
 comparison:
   title: 'Jobs taken by switchers into sponsored work'
   subtitle: 'Share in graduate-level jobs, by earlier visa, against UK graduates'

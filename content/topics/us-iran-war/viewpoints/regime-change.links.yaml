@@ -15,13 +15,33 @@ cards:
       title: Deaths in Iran's 2025–26 protests
     citations:
       - phrase: In the crackdown of winter 2025–26, thousands of people were killed, most of them protesters
-        href: "#quote-hrana-human-report-adopts-disciplined-human,un-human-january-foundation-martyrs-veterans"
+        quotes:
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight:
+              - "Protesters killed: 6,488"
+              - "Total fatalities: 7,007"
+          - id: un-hrc-2026-official-protest-toll-3117
+            highlight: one credible human rights organization had estimated that over 7,000 people, including up to 6,500 protesters, over 230 children and at least 200 members of the security forces had been killed
       - phrase: the authorities arrested more than 50,000
-        href: "#quote-hrana-human-report-adopts-disciplined-human"
+        quotes:
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight: "Total arrests: 53,777"
+          - id: un-hrc-2026-official-protest-toll-3117
+            highlight: A credible human rights organization estimated that by mid-February, over 50,000 people had been arrested
       - phrase: A UN team found crimes against humanity
-        href: "#quote-un-human-january-foundation-martyrs-veterans"
+        quotes:
+          - id: un-hrc-2026-official-protest-toll-3117
+            highlight: It also finds that many gross human rights violations committed by the Islamic Republic of Iran amount to the crimes against humanity of murder, imprisonment, torture, sexual violence, gender persecution, enforced disappearance and other inhumane acts
       - phrase: each of the last three waves of protest was crushed with deadly force
-        href: "#quote-amnesty-international-amnesty-international-has-released,freedom-house-freedom-world-iran-not"
+        quotes:
+          - id: amnesty-2020-304-protest-deaths-in-2019
+            highlight: Amnesty International has released details of the deaths of 304 men, women and children killed by Iran's security forces during last November's ruthless crackdown
+          - id: freedom-house-2026-iran-not-free-10-of-100
+            highlight:
+              - To suppress the demonstrations, security forces used lethal force
+              - In early 2024, a United Nations fact-finding mission reported that at least 551 protesters had been killed.
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight: "Protesters killed: 6,488"
     verification:
       status: verified
       textHash: 9301d9172034
@@ -33,17 +53,27 @@ cards:
       title: Executions per year in Iran
     citations:
       - phrase: In 2025, Iran put more people to death than in any year since 1989
-        href: "#quote-iran-human-execution-trends-last-years,amnesty-international-amnesty-international-recorded-executi"
-      - phrase: executions rose under every recent president, fastest under the moderate one
-        href: "#quote-iran-human-execution-trends-last-years"
+        quotes:
+          - id: ihrngo-2026-executions-by-year-2008-2025
+            highlight: At least 1,639 people were executed, marking the highest number of recorded executions since 1989
+      - phrase: the monthly rate of executions has been higher under each recent president than the last, and highest under the moderate one
+        quotes:
+          - id: ihrngo-2026-executions-by-year-2008-2025
+            highlight: The average number of monthly executions under Pezeshkian reached 135 (more than four executions per day), compared to 51 per month during Raisi’s tenure, 44 under Rouhani, and 35 under Ahmadinejad.
+          - id: al-jazeera-2024-presidential-turnout-record-low-40
+            highlight: the moderate Pezeshkian received more than 10.41 million votes
       - phrase: Iran carried out most of the world's known executions in 2025
-        href: "#quote-amnesty-international-amnesty-international-recorded-executi"
+        quotes:
+          - id: amnesty-2026-executions-highest-since-1981
+            highlight: The rise in executions was primarily linked to a spike in executions in Iran, where the country total reached at least 2,159, more than doubling the 2024 figure of at least 972; and accounting for 80% of all recorded executions.
       - phrase: most recent Iranian plots in Europe targeted opponents of the government
-        href: "#quote-international-centre-plots-overall-dataset-covering,combating-terrorism-study-draws-unclassified-open"
+        quotes:
+          - id: icct-2024-102-iranian-plots-in-europe
+            highlight: The pace of Iranian operational activity in Europe has spiked, with over half of these plots (54 cases) occurring between 2021 and 2024. These operations have focused on targeting Iranian dissidents (34 cases)
     verification:
       status: verified
-      textHash: d6d8671026b1
-      checkedAt: 2026-11-20
+      textHash: 65111411cfac
+      checkedAt: 2026-11-29
   - heading: Iranians are turning away from their government
     visual:
       cite: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
@@ -51,13 +81,26 @@ cards:
       title: Turnout in Iran's presidential elections
     citations:
       - phrase: Turnout in the last two presidential elections was the lowest since the revolution
-        href: "#quote-al-jazeera-only-percent-more-than,al-jazeera-country-saw-voter-turnout,iran-data-province-iran-total-no"
+        href: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
       - phrase: In one online survey, few Iranians said they want the current system of government
-        href: "#quote-gamaan-group-which-form-political-system"
+        quotes:
+          - id: gamaan-2026-preferred-political-system
+            highlight:
+              - Islamic Republic (I.R.) %13.4
+              - about 13% chose the “Islamic Republic,” indicating a decline of about 7 percentage points compared with last year
+              - about 97% received the survey link through Psiphon
       - phrase: most said they were glad to see it weakened during the war
-        href: "#quote-gamaan-group-findings-report-based-weighted"
+        quotes:
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight: about 60% felt satisfaction at the weakening of the Islamic Republic during the war
       - phrase: the new Supreme Leader is the son of the old one
-        href: "#quote-iran-international-irans-assembly-experts-announced,ifes-electionguide-description-government-structure-chief"
+        quotes:
+          - id: iran-international-2026-mojtaba-named-leader
+            highlight:
+              - Iran's Assembly of Experts announced in a statement on Sunday that Mojtaba Khamenei has been chosen as the country's new supreme leader
+              - the Assembly of Experts, by the decisive vote of its members, selected and introduced Ayatollah Seyed Mojtaba Hosseini Khamenei as the third leader of the sacred system of the Islamic Republic of Iran
+          - id: ifes-2026-iran-government-and-elections
+            highlight: "Chief of State: Leader of the Islamic Revolution Ayatollah Mojtaba KHAMENEI (since 8 March 2026)"
     verification:
       status: verified
       textHash: c4e240f3155c
@@ -65,17 +108,31 @@ cards:
   - heading: Iranians must win this themselves, and outsiders can only stand with them
     citations:
       - phrase: Peaceful uprisings have won far more often when the security forces turned against the government
-        href: "#quote-belfer-center-our-findings-show-major"
+        quotes:
+          - id: belfer-2008-nonviolent-campaigns-succeed-more
+            highlight: the security force defections make nonviolent campaigns forty-six times more likely to succeed than nonviolent campaigns where defections do not occur
       - phrase: Outside backing has made no difference to whether peaceful uprisings win
-        href: "#quote-belfer-center-our-findings-show-major"
+        quotes:
+          - id: belfer-2008-nonviolent-campaigns-succeed-more
+            highlight: Overt external state support for a campaign has no effect on the success of nonviolent campaigns.
       - phrase: overthrowing a government from outside more than doubles the risk of civil war
-        href: "#quote-h-diplo-marshaling-new-dataset-cases"
+        quotes:
+          - id: h-diplo-2025-regime-change-often-civil-war
+            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
       - phrase: Democracy has followed only where conditions helped it
-        href: "#quote-belfer-center-statistical-examination-seventy-instances,h-diplo-they-have-collected-data"
+        quotes:
+          - id: belfer-2013-regime-change-rarely-democratizes
+            highlight: interveners will meet with little success unless conditions in the target state—in the form of high levels of economic development and societal homogeneity, and previous experience with representative governance—are favorable to democracy
       - phrase: In one survey, about as many Iranians called the strikes an attack on Iran as called them humanitarian help
-        href: "#quote-gamaan-group-findings-report-based-weighted"
+        quotes:
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight:
+              - 42% considered the U.S. and Israeli military action to be 'military aggression against Iran,'
+              - About 40% viewed the U.S. and Israeli military operation as a form of 'humanitarian intervention' (R2P)
       - phrase: more than 20,000 people were arrested after the June 2025 war
-        href: "#quote-amnesty-international-since-june-iranian-authorities"
+        quotes:
+          - id: amnesty-2025-20000-arrested-after-june-war
+            highlight: Since 13 June, Iranian authorities have arrested over 20,000 people, including dissidents, human rights defenders, journalists, social media users, families of victims unlawfully killed in nationwide protests and foreign nationals.
     verification:
       status: verified
       textHash: 02c018a9e7e5

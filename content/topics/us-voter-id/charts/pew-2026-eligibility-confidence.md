@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/pew-2026-eligibility-confidence
 sources:
   # 14
-  - pew-research-we-surveyed-u-s
+  - pew-2026-partisans-split-on-eligibility-confidence
 comparison:
   title: 'Confidence in voter eligibility checks'
   subtitle: 'Ineligible stopped, eligible able to vote, by candidate backed, Oct 2026'

@@ -1,7 +1,7 @@
 ---
 formerly: offending-by-nationality/conflict-exposure
 sources:
-  - american-economic-we-study-empirically-how
+  - american-economic-review-2019-conflict-exposure-raises-violent-crime
 figure:
   kind: dataTable
   title: Childhood war and later violent crime

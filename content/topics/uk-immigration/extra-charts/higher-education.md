@@ -1,8 +1,8 @@
 ---
 formerly: integration-outcomes/higher-education
 sources:
-  - department-education-students-chinese-ethnic-group
-  - department-education-recent-research-shows-young
+  - dfe-2025-chinese-highest-white-lowest-entry-rate
+  - dfe-2025-minorities-more-likely-to-go-to-university
 series:
   title: 'Higher education entry at 18'
   subtitle: 'By ethnic group, English state-school pupils, 2006–2024'
@@ -15,7 +15,7 @@ series:
     note: >-
       The full range of the published series. Students whose ethnicity is not known are excluded, and students who do not match across school and UCAS records are dropped, which the publisher says makes the estimates likely to be lower than the real value.
   breaks: []
-  source: department-education-percentages-number-state-school
+  source: dfe-2025-higher-education-entry-by-ethnicity-table
   readings:
     - id: higher-education-entry
       label: Entry rate at 18

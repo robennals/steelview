@@ -1,9 +1,9 @@
 ---
 formerly: work-and-study-routes/foreign-trained-doctors
 sources:
-  - oecd-foreign-trained-doctors-represented
-  - oecd-united-kingdom-admitted-more
-  - oecd-growing-reliance-foreign-trained
+  - oecd-2025-foreign-trained-doctors-20-percent
+  - oecd-2025-uk-record-18000-foreign-doctors
+  - oecd-2025-domestic-training-drove-doctor-growth
 comparison:
   title: 'Foreign-trained doctors across the OECD'
   subtitle: 'Share trained abroad, 2023 or the latest year'

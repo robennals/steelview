@@ -1,11 +1,11 @@
 ---
 formerly: voter-roll-maintenance/bloated-roll-claims
 sources:
-  - u-s-because-registration-removal-can
-  - judicial-watch-our-newly-released-study
-  - snopes-american-community-survey-sample
-  - factcheck-org-alleged-more-than-voters
-  - washington-examiner-long-term-campaign-conservative
+  - eac-2025-removals-take-two-cycles
+  - judicial-watch-2020-353-counties-over-100-percent
+  - snopes-2020-ghost-voter-claim-flawed
+  - factcheck-2020-pennsylvania-dead-voter-claim
+  - washington-examiner-2025-5-million-names-removed
 figure:
   kind: dataTable
   title: Claims of bloated voter rolls

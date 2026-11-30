@@ -2,10 +2,10 @@
 formerly: burdens-of-id-and-citizenship-rules/kansas-dpoc
 sources:
   # 13
-  - united-states-secretary-also-identified-incident
-  - united-states-march-before-preliminary-injunction
-  - united-states-evidence-shows-noncitizen-individuals
-  - united-states-bednasek-no-we-conclude
+  - tenth-circuit-2020-hog-farm-registration-incident
+  - kansas-district-court-2018-14770-on-suspense-list
+  - kansas-district-court-2018-67-noncitizens-found
+  - tenth-circuit-2020-kansas-dpoc-unconstitutional
 figure:
   kind: barChart
   title: 'Kansas: blocked applicants and non-citizens'

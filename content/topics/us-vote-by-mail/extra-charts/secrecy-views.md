@@ -2,13 +2,13 @@
 formerly: secret-ballot-and-postal-voting-abroad/secrecy-views
 sources:
   # 9
-  - election-court-anybody-who-has-sat
-  - bundesverfassungsgericht-federal-damit-bedarf-die-erteilung
-  - swi-swissinfo-its-estimated-over-voters
-  - conversation-priscilla-some-concerned-system-provides
-  - democracy-volunteers-unsupervised-route-voting-postal
-  - uk-government-some-considered-postal-voting
-  - university-essex-birch-produced-article-political
+  - election-court-2005-birmingham-banana-republic-fraud
+  - german-constitutional-court-2013-postal-voting-upheld
+  - swissinfo-2026-swiss-postal-voting-uncontroversial
+  - conversation-2020-no-undue-influence-in-oregon
+  - democracy-volunteers-2024-postal-voters-unsupervised
+  - uk-cabinet-office-2016-postal-voting-secrecy-concerns
+  - essex-2014-postal-voting-loses-secrecy
 figure:
   kind: dataTable
   title: Does postal voting weaken secrecy?

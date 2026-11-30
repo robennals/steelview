@@ -1,7 +1,7 @@
 ---
 formerly: integration-outcomes/gcse-fsm
 sources:
-  - department-education-every-ethnic-group-pupils
+  - dfe-2024-free-meals-pupils-score-lower
 comparison:
   title: 'GCSE results of free-school-meal pupils'
   subtitle: 'By ethnic group, Attainment 8 score, England, 2022/23'

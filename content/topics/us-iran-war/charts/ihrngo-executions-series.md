@@ -2,9 +2,9 @@
 formerly: iran-government-and-its-people/ihrngo-executions-series
 sources:
   # 4
-  - un-human-january-foundation-martyrs-veterans
-  - freedom-house-freedom-world-iran-not
-  - amnesty-international-amnesty-international-recorded-executi
+  - un-hrc-2026-official-protest-toll-3117
+  - freedom-house-2026-iran-not-free-10-of-100
+  - amnesty-2026-executions-highest-since-1981
 series:
   title: 'Executions per year in Iran'
   subtitle: 'As counted by the group Iran Human Rights (IHRNGO), 2008–2025'
@@ -38,7 +38,7 @@ series:
     - period: '2025'
       label: 'Highest number of recorded executions since 1989'
       source: 4
-  source: iran-human-execution-trends-last-years
+  source: ihrngo-2026-executions-by-year-2008-2025
   readings:
     - id: ihrngo-executions
       label: 'Executions recorded by IHRNGO'

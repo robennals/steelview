@@ -1,10 +1,10 @@
 ---
 formerly: immigration-against-the-long-run/immigration-preferences
 sources:
-  - ipsos-four-ten-people-want
-  - migration-observatory-around-opposition-immigrants-immigrati
-  - office-national-ye-december-non-eu
-  - migration-observatory-may-publication-made-further
+  - ipsos-2025-41-percent-want-big-reduction
+  - migration-observatory-2026-opposition-fell-from-2013
+  - ons-2026-159000-former-students-emigrated
+  - migration-observatory-2026-2024-net-migration-revised-down
 figure:
   kind: barChart
   title: 'What people want for immigration numbers'

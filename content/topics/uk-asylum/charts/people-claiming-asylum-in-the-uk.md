@@ -1,14 +1,14 @@
 ---
 formerly: asylum-claims-and-decisions/series
 sources:
-  - home-office-ye-june-people-claimed
-  - home-office-figure-shows-initial-peak
-  - migration-observatory-around-people-claimed-asylum
-  - migration-observatory-changes-over-time-number
-  - home-office-however-illegal-entry-routes
-  - home-office-asylum-seekers-held-visa
-  - eurostat-first-time-asylum-applicants
-  - home-office-data-relates-main-applicants
+  - home-office-2026-85891-claimed-asylum
+  - home-office-2026-claims-peaked-2002-then-fell
+  - migration-observatory-2026-record-105000-claims-2024
+  - migration-observatory-2026-claims-driven-by-events
+  - home-office-2026-illegal-entry-most-common-route
+  - home-office-2026-41pc-of-claimants-held-visa
+  - eurostat-2026-eu-first-time-applicants-down-27pc
+  - home-office-2026-2001-data-main-applicants-only
 series:
   title: 'People claiming asylum in the UK'
   subtitle: '2001–2025'
@@ -29,7 +29,7 @@ series:
       label: Earlier totals are not comparable with the old tables
       note: >-
         Home Office: "Due to improvements in data quality and processing, the totals for 2001-2009, while largely similar, should not be directly compared to those found in the previously published as_01_q, as_02_q, and as_08_q."
-  source: home-office-asy-d01-asylum-claims
+  source: home-office-2026-asylum-claims-dataset
   readings:
     - id: people
       label: People claiming asylum

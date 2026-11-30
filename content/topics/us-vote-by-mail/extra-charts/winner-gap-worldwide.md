@@ -2,7 +2,7 @@
 formerly: confidence-and-disputed-results/winner-gap-worldwide
 sources:
   # 4
-  - gallup-forty-nine-percent-confident
+  - gallup-2026-half-confident-in-election-honesty
 figure:
   kind: barChart
   title: 'Election confidence, by view of leaders'

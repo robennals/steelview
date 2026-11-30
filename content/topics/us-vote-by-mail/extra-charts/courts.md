@@ -2,12 +2,12 @@
 formerly: mail-ballot-rejection-and-signature-checks/courts
 sources:
   # 28
-  - national-conference-thirty-two-states-puerto
-  - u-s-will-become-evident-signature
-  - u-s-because-texass-strong-interest
-  - u-s-i-concur-only-decision
-  - supreme-court-reasons-follow-we-conclude
-  - associated-press-thompson-said-lake-failed
+  - ncsl-2026-how-states-verify-mail-ballots
+  - nh-district-court-2018-signature-matching-flawed
+  - fifth-circuit-2020-texas-signature-checks-stay
+  - fifth-circuit-2020-texas-5000-signature-rejections
+  - pa-supreme-court-2020-no-signature-match-rejections
+  - ap-2023-lake-signature-claim-dismissed
 figure:
   kind: dataTable
   title: Court rulings on signature rejections

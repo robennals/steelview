@@ -1,10 +1,10 @@
 ---
 formerly: integration-outcomes/english-proficiency
 sources:
-  - office-national-high-proportion-migrants-had
-  - office-national-census-residents-who-arrived
-  - office-national-further-million-overall-population
-  - office-national-english-proficiency-non-uk
+  - ons-2023-most-migrants-speak-english-well
+  - ons-2023-english-main-language-by-arrival
+  - ons-2022-english-proficiency-census-2021
+  - ons-2023-english-proficiency-by-arrival-table
 comparison:
   title: 'English proficiency by arrival period'
   subtitle: 'Residents born abroad, England and Wales, Census 2021'

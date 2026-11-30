@@ -1,9 +1,9 @@
 ---
 formerly: removals-and-what-stops-them/fnos-community-dataset
 sources:
-  - migration-observatory-government-does-not-publish
-  - migration-observatory-one-indication-fno-removals
-  - home-office-latest-statistics-fnos-community
+  - migration-observatory-2026-fno-removals-fell
+  - migration-observatory-2026-deportable-fnos-in-community-up
+  - home-office-2026-21294-fnos-in-community
 series:
   title: 'Foreign offenders in the community'
   subtitle: 'Liable to deportation, out of prison or detention, UK, 2012–2026'
@@ -20,7 +20,7 @@ series:
       label: Non-criteria cases added
       note: >-
         Home Office: "These figures include ‘criteria’ cases which meet the legislative criteria for automatic deportation and ‘non-criteria’ cases, which don’t. For non-criteria cases, removal is nevertheless being pursued by the Home Office due to wider considerations. These figures are not directly comparable to those produced historically, as these included criteria cases only."
-  source: home-office-fno-fnos-subject-deportation
+  source: home-office-2026-fnos-in-community-table
   readings:
     - id: fnos-community
       label: Offenders in the community

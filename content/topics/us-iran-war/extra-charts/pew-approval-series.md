@@ -2,23 +2,23 @@
 formerly: decisions-law-and-diplomacy/pew-approval-series
 sources:
   # 10
-  - lawfare-past-friday-may-president
-  - white-house-i-acted-pursuant-my
-  - white-house-i-write-today-apprise
-  - white-house-i-write-today-apprise-2
-  - white-house-i-write-apprise-you
-  - white-house-i-write-apprise-you-2
-  - white-house-i-write-today-apprise-3
-  - pew-research-around-two-thirds-americans
-  - pew-research-about-six-ten-americans
-  - gallup-results-based-telephone-interviews
-  - quinnipiac-university-fifty-three-percent-voters
-  - associated-press-but-trump-social-media-2
-  - institute-study-new-york-times-reported
-  - institute-study-director-national-intelligence-jay
-  - institute-study-senior-officials-mecca-pacts
-  - associated-press-u-s-officials-have
-  - us-central-centcom-forces-resumed-americas-2
+  - lawfare-2026-trump-says-60-day-limit-met
+  - white-house-2026-war-powers-letter-march
+  - white-house-2026-war-powers-letter-june-9
+  - white-house-2026-war-powers-letter-june-26-28
+  - white-house-2026-war-powers-letter-july-7
+  - white-house-2026-war-powers-letter-iraq-july-27
+  - white-house-2026-war-powers-letter-september
+  - pew-2026-65-percent-disapprove-october
+  - pew-2026-61-percent-disapprove-march
+  - gallup-2026-63-percent-disapprove-of-war
+  - quinnipiac-2026-53-percent-oppose-war
+  - ap-2026-trump-no-strikes-productive-talks
+  - isw-2026-plans-for-post-midterm-strikes
+  - isw-2026-dni-iran-planning-attacks
+  - isw-2026-mecca-pact-seeks-new-ceasefire
+  - ap-2026-allies-told-prepare-renewed-strikes
+  - centcom-2026-blockade-135-ships-turned-back
 series:
   title: 'US approval of the Iran war'
   subtitle: "Pew's surveys, March and October 2026, with the war's main events"
@@ -90,7 +90,7 @@ series:
       label: 'US tells allies to prepare for possible renewed strikes'
       note: 'AP, citing two diplomats; no final decision by the President.'
       source: 16
-  source: pew-research-who-say-they-approve
+  source: pew-2026-approval-by-party
   readings:
     - id: pew-handling
       label: 'Approve of Trump''s handling'

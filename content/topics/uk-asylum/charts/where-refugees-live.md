@@ -1,7 +1,7 @@
 ---
 formerly: safe-and-legal-routes/where-refugees-live
 sources:
-  - unhcr-partners-country-refugee-population-dec
+  - unhcr-2026-sudanese-refugees-by-host-country
 figure:
   kind: barChart
   title: Where Sudan's refugees live

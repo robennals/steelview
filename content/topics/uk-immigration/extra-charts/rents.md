@@ -1,11 +1,11 @@
 ---
 formerly: immigration-housing-and-public-services/rents
 sources:
-  - migration-observatory-note-however-recent-migrants
-  - office-national-average-uk-monthly-private
-  - office-national-england-private-rent-annual
-  - office-national-net-migration-ye-december
-  - office-national-table-430a-household-projection
+  - migration-observatory-2024-recent-migrants-mostly-rent-privately
+  - ons-2026-rents-up-3-8-percent-to-1406
+  - ons-2026-rent-inflation-by-region
+  - ons-2026-net-migration-down-from-944000-peak
+  - ons-2025-household-projection-migration-variants
 series:
   title: 'Private rent growth'
   subtitle: 'Annual change each month, UK, January 2016 to September 2026'
@@ -17,7 +17,7 @@ series:
     to: 2026-09
     note: >-
       The Price Index of Private Rents starts in January 2015, so its annual change starts in January 2016. ONS publishes a chain-linked historical series back to 2005 but advises caution across the January 2015 method change, so it is not joined on. August and September 2026 are provisional. Values are rounded here to one decimal place.
-  source: office-national-spreadsheet-includes-price-index
+  source: ons-2026-private-rents-index-scope
   readings:
     - id: rent-growth
       label: Annual change in average private rent

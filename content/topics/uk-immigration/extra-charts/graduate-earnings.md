@@ -1,9 +1,9 @@
 ---
 formerly: work-and-study-routes/graduate-earnings
 sources:
-  - migration-advisory-median-monthly-income-matched
-  - migration-advisory-domestic-graduates-estimated-months
-  - migration-advisory-interesting-note-context-graduate
+  - migration-advisory-committee-2024-graduate-route-median-21000
+  - migration-advisory-committee-2024-domestic-graduates-earn-26000
+  - migration-advisory-committee-2024-38-percent-graduates-earn-2500
 comparison:
   title: 'Graduate route earnings'
   subtitle: 'First year on the visa, against UK graduates'

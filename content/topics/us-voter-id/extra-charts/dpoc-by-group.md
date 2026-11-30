@@ -2,7 +2,7 @@
 formerly: burdens-of-id-and-citizenship-rules/dpoc-by-group
 sources:
   # 4
-  - center-democracy-disproportionately-affects-marginalized-rac
+  - umd-cdce-2024-dpoc-gaps-by-race
 comparison:
   title: Proof of citizenship by race and party
   subtitle: 'Adult citizens without it readily available, 2023'

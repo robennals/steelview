@@ -1,12 +1,12 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/support-spending
 sources:
-  - national-audit-largest-contributing-element-costs
-  - national-audit-based-actual-costs-we
-  - national-audit-government-expects-reforms-reduce
-  - national-audit-financial-year-home-office
-  - national-audit-billion-spent-hotels-average
-  - home-office-asylum-support-system-which
+  - nao-2025-asylum-support-4-billion
+  - nao-2025-asylum-costs-4-9-billion
+  - nao-2025-reforms-to-save-1-billion
+  - nao-2024-support-spend-739m-to-3-6bn
+  - nao-2025-hotels-2-1-billion-2024-25
+  - home-office-2026-support-spend-peaked-2023-24
 comparison:
   title: 'Spending on asylum support'
   subtitle: 'Home Office, by financial year, 2019-20 to 2024-25, in cash'

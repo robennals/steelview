@@ -2,8 +2,8 @@
 formerly: burdens-of-id-and-citizenship-rules/texas-march-2022
 sources:
   # 16
-  - npr-via-during-states-primary-march
-  - npr-via-perhaps-most-notably-harris
+  - npr-2022-texas-primary-12-percent-rejected
+  - npr-2022-harris-county-19-percent-rejected
 figure:
   kind: barChart
   title: Texas primary mail ballots rejected

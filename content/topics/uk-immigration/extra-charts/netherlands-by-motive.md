@@ -1,7 +1,7 @@
 ---
 formerly: integration-outcomes/netherlands-by-motive
 sources:
-  - jan-van-only-labour-migration-generates
+  - van-de-beek-2021-only-labour-migration-net-positive
 comparison:
   title: 'Netherlands: fiscal contribution by motive'
   subtitle: '€ thousand per immigrant over a lifetime, by reason for migrating'

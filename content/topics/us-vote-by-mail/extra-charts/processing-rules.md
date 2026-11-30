@@ -1,10 +1,10 @@
 ---
 formerly: ballot-deadlines-and-counting-speed/processing-rules
 sources:
-  - national-conference-thirty-five-states-require
-  - u-s-mail-ballots-were-returned-2
-  - mit-election-medsl-report-found-states
-  - national-conference-forty-four-states-washington
+  - ncsl-2026-mail-ballot-receipt-deadlines
+  - eac-2025-mail-ballots-swing-states-2024
+  - mit-election-lab-2024-hours-to-count-vote
+  - ncsl-2026-states-allowing-early-processing
 figure:
   kind: dataTable
   title: When states may start processing

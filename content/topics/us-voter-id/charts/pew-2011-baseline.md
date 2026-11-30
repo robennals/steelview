@@ -1,12 +1,12 @@
 ---
 formerly: voter-roll-maintenance/pew-2011-baseline
 sources:
-  - u-s-page-death-other-percentages
-  - supreme-court-held-process-ohio-uses-2
-  - electronic-registration-which-states-members-eric
-  - pew-center-research-commissioned-pew-center
-  - npr-theres-little-evidence-has
-  - louisiana-illuminator-louisianas-top-election-official
+  - eac-2026-removal-reasons-2024
+  - scotus-2018-husted-ohio-process-upheld
+  - eric-2026-member-states
+  - pew-center-2012-24-million-records-inaccurate
+  - npr-2012-dead-registrants-little-fraud
+  - louisiana-illuminator-2025-79-noncitizens-voted
 comparison:
   title: Registrations that shouldn't be on the rolls
   subtitle: 'Per 1,000 registrations, from Pew (data to 2011) and state reviews'

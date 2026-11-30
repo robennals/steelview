@@ -1,13 +1,13 @@
 ---
 formerly: immigration-against-the-long-run/international-immigration
 sources:
-  - eurostat-poland-slovakia-did-not
-  - eurostat-immigration-age-group-sex
-  - office-national-provisional-net-migration-non
-  - office-national-due-changes-methodology-comparisons
-  - office-national-mid-year-population-estimates
-  - office-national-common-measure-old-age
-  - office-national-most-people-immigrating-into
+  - eurostat-2026-poland-slovakia-exclude-ukrainians
+  - eurostat-2026-immigration-by-citizenship-dataset
+  - ons-2026-non-eu-net-migration-350000
+  - ons-2026-pre-2021-comparisons-caution
+  - ons-2026-mid-year-estimates-definition
+  - ons-2026-old-age-dependency-ratio-rising
+  - ons-2026-non-eu-immigration-627000
 comparison:
   title: 'Arrivals per head by nationality'
   subtitle: 'UK and EU and EFTA countries, 2024'

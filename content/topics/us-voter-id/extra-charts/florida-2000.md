@@ -1,9 +1,9 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/florida-2000
 sources:
-  - us-commission-moreover-african-americans-have
-  - harvard-kennedy-felons-exclusion-list-had-2
-  - manhattan-institute-their-own-data-purge
+  - civil-rights-commission-2001-miami-dade-reinstated
+  - harvard-kennedy-2002-florida-felon-list-errors
+  - manhattan-institute-2001-whites-wrongly-listed-more
 figure:
   kind: dataTable
   title: Florida's first voter-removal list

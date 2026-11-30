@@ -2,7 +2,7 @@
 formerly: outside-attempts-to-change-hostile-regimes/strikes
 sources:
   # 8
-  - belfer-center-article-addresses-these-questions
+  - belfer-2011-strikes-on-nuclear-sites-mixed-record
 figure:
   kind: "dataTable"
   title: "Strikes on nuclear sites"

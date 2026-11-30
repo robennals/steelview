@@ -1,9 +1,9 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/hate-crime-monthly
 sources:
-  - home-office-these-spikes-coincided-certain
-  - home-office-however-mentioned-above-known
-  - home-office-trends-police-recorded-csew
+  - home-office-2026-hate-crime-spikes-follow-events
+  - home-office-2026-police-hate-crime-recording-changed
+  - home-office-2025-police-and-survey-hate-trends-differ
 series:
   title: 'Hate crime in England and Wales'
   subtitle: 'Recorded by police, 2015–2026, and reported by victims, 2007–2025'
@@ -22,7 +22,7 @@ series:
     note: >-
       Police figures are the full monthly range the Home Office publishes, April 2015 to March 2026; the Home Office says police data have been "heavily affected by improvements in crime recording". Crime Survey figures are every estimate the Home Office has published, each the average of the survey years it pools, plotted at the middle of them.
   breaks: []
-  source: home-office-appendix-table-number-racially
+  source: home-office-2026-racially-aggravated-offences-monthly
   readings:
     - id: hate-monthly
       label: Recorded by police, offences a month
@@ -304,7 +304,7 @@ series:
       valueLabel: Hate crime incidents a year, thousands, three-year averages
       note: >-
         Estimates from the Crime Survey for England and Wales, all five monitored strands of hate crime. Each pools survey years, plotted at the middle of them: April 2007 to March 2009 at 2008, then April 2009 to March 2012 at 2010, April 2012 to March 2015 at 2013, April 2015 to March 2018 at 2016, April 2017 to March 2020 at 2018 and April 2022 to March 2025 at 2023. There is no estimate for the pandemic years.
-      source: home-office-figure-estimated-number-annual
+      source: home-office-2025-csew-hate-crime-estimates
       lines:
         - name: Hate crime incidents
           coverage:

@@ -2,12 +2,12 @@
 formerly: opinion-and-confidence-in-elections/gallup-accuracy
 sources:
   # 8
-  - gallup-fifty-seven-percent-americans
-  - gallup-more-than-half-americans
-  - caltech-mit-using-approximately-national-surveys
-  - election-updates-past-two-decades-americans
-  - gallup-forty-nine-percent-confident
-  - yale-institution-second-literature-voter-confidence
+  - gallup-2024-57-percent-confident-record-gap
+  - gallup-2022-majority-confident-in-accuracy
+  - caltech-mit-2014-winners-more-confident
+  - stewart-2018-winners-effect-faded
+  - gallup-2026-49-percent-trust-honesty
+  - yale-isps-2018-winner-effect-2016
 series:
   title: 'Confidence votes are counted accurately'
   subtitle: 'Nationwide, asked before each election, by party (Gallup), 2004–2024'
@@ -33,7 +33,7 @@ series:
     - period: '2021'
       label: 'Biden takes office'
       source: 5
-  source: gallup-americans-confidence-accuracy-u
+  source: gallup-2022-accuracy-confidence-trend
   readings:
     - id: gallup-accuracy-party
       label: 'Very or somewhat confident'

@@ -1,15 +1,15 @@
 ---
 formerly: removals-and-what-stops-them/charter-failures
 sources:
-  - migration-observatory-legal-challenges-increase-legal
-  - national-audit-however-our-analysis-available
-  - national-audit-immigration-enforcement-tells-us
-  - national-audit-there-many-reasons-why
-  - independent-chief-figure-outcome-planned-fno
-  - independent-chief-during-focus-groups-interviews
-  - independent-chief-figure-jamaica-charter-flights
-  - independent-chief-figure-most-common-reasons
-  - independent-chief-review-case-progress-showed
+  - migration-observatory-2026-legal-challenges-cut-returns
+  - nao-2020-removal-directions-cancelled
+  - nao-2020-return-failures-outside-control
+  - nao-2020-reasons-returns-impossible
+  - icibi-2017-planned-fno-removals-30pc-failed
+  - icibi-2017-many-fno-removals-failed
+  - icibi-2017-jamaica-charter-removals-table
+  - icibi-2017-failed-removal-reasons-table
+  - icibi-2017-80pc-cases-had-barriers
 comparison:
   title: 'Failed removals on Jamaica charters'
   subtitle: 'Foreign offenders, flights of September 2016 and March 2017'

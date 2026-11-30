@@ -2,11 +2,11 @@
 formerly: secret-ballot-and-postal-voting-abroad/france-postal-voting
 sources:
   # 3
-  - international-idea-countries-allow-country-postal
-  - assemblee-nationale-lors-des-debats-qui
-  - assemblee-nationale-proposition-de-loi-rejetee
-  - senat-cette-proposition-de-loi
-  - international-idea-france-introduced-personal-voting
+  - idea-2025-countries-allowing-postal-voting
+  - assemblee-nationale-1988-postal-vote-abolished-for-fraud
+  - assemblee-nationale-2022-postal-vote-revival-rejected
+  - french-senate-2026-postal-vote-bill-lapsed
+  - idea-2013-france-abolished-postal-voting
 figure:
   kind: dataTable
   title: 'France: the end of postal voting'

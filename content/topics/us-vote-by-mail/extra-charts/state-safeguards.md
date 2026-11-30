@@ -2,9 +2,9 @@
 formerly: mail-ballot-rejection-and-signature-checks/state-safeguards
 sources:
   # 25
-  - office-washington-counties-lower-rejection-rates
-  - national-conference-election-officials-compare-signature
-  - national-conference-thirty-five-states-washington
+  - washington-auditor-2022-low-rejection-counties-cure-more
+  - ncsl-2026-washington-colorado-signature-review
+  - ncsl-2026-35-states-require-cure-notice
 figure:
   kind: dataTable
   title: 'Safeguards on signature checks'

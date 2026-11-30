@@ -1,10 +1,10 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/hate-crime-survey
 sources:
-  - home-office-over-longer-term-csew
-  - home-office-trends-police-recorded-csew
-  - home-office-appendix-table-number-csew
-  - home-office-these-first-published-estimates
+  - home-office-2025-csew-hate-crime-down-43-percent
+  - home-office-2025-police-and-survey-hate-trends-differ
+  - home-office-2025-csew-hate-crime-incidents-table
+  - home-office-2025-first-csew-hate-estimates-since-2020
 figure:
   kind: barChart
   title: 'Hate crime in the crime survey'

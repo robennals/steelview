@@ -2,12 +2,12 @@
 formerly: voter-id-rules-in-the-us-and-abroad/adoption-reasons
 sources:
   # 23
-  - house-commons-voters-must-show-photo
-  - house-commons-electoral-commission-has-found
-  - house-commons-however-recommended-voter-id
-  - house-commons-then-chief-electoral-officer
-  - electoral-commission-personation-polling-stations-has
-  - library-parliament-changes-proposed-bill-response
+  - commons-library-2025-uk-photo-id-rules
+  - commons-library-2025-little-uk-personation
+  - commons-library-2025-why-id-introduced
+  - commons-library-2025-ni-organised-personation-1980s
+  - electoral-commission-2003-ni-personation-unquantified
+  - canada-library-parliament-2007-bill-c31-id
 figure:
   kind: dataTable
   title: 'Why three places adopted voter ID'

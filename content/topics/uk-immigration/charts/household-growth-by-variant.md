@@ -1,11 +1,11 @@
 ---
 formerly: immigration-housing-and-public-services/household-growth-by-variant
 sources:
-  - office-national-over-years-mid-number
-  - office-national-table-430a-household-projection
-  - office-national-code-area-name-age
-  - office-national-household-projections-not-prediction
-  - office-national-net-migration-ye-december
+  - ons-2025-households-up-2-4-million-by-2032
+  - ons-2025-household-projection-migration-variants
+  - ons-2025-england-households-2022
+  - ons-2025-household-projections-not-build-targets
+  - ons-2026-net-migration-down-from-944000-peak
 comparison:
   title: 'Projected household growth'
   subtitle: 'England, 2022 to 2032, by migration assumption'

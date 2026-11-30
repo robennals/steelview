@@ -1,14 +1,14 @@
 ---
 formerly: public-opinion-on-asylum-and-the-echr/removals
 sources:
-  - yougov-do-you-think-britain
-  - yougov-should-remain-member-should
-  - conversation-conversely-when-respondents-were
-  - full-fact-instead-respondents-were-asked
-  - yougov-specifically-whether-people-coming
-  - yougov-while-conservative-voters-identical
-  - yougov-however-new-yougov-poll
-  - yougov-if-we-recalculate-those
+  - yougov-2025-echr-membership-question
+  - yougov-2025-51pc-remain-27pc-withdraw
+  - the-conversation-2025-nuanced-options-cut-leave-support
+  - full-fact-2024-poll-asked-about-british-law
+  - yougov-2023-immediate-removal-question
+  - yougov-2023-63pc-tories-back-removal
+  - yougov-2025-45pc-back-no-new-migrants
+  - yougov-2025-deportation-support-whole-population
 figure:
   kind: dataTable
   title: 'Polls on the ECHR and removals'

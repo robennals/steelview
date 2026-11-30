@@ -1,13 +1,13 @@
 ---
 formerly: immigration-economy-and-public-finances/wage-effects-by-percentile
 sources:
-  - migration-advisory-terms-wages-existing-evidence
-  - migration-advisory-given-percentage-point-increase
-  - migration-advisory-paper-estimated-percentage-point
-  - migration-observatory-reduced-hourly-wage-uk
-  - migration-observatory-low-wage-service-sector
-  - migration-observatory-our-knowledge-there-not
-  - migration-observatory-one-study-concludes-main
+  - migration-advisory-committee-2018-migration-not-major-wage-factor
+  - migration-advisory-committee-2018-eu-wage-effect-by-percentile
+  - migration-advisory-committee-2018-1-9-percent-pay-cut-low-skilled
+  - migration-observatory-2026-tiny-wage-effects-by-percentile
+  - migration-observatory-2026-low-wage-services-wages-down-0-2-percent
+  - migration-observatory-2026-no-post-brexit-wage-studies
+  - migration-observatory-2026-immigration-hit-earlier-migrants-wages
 comparison:
   title: 'EU immigration and UK-born wages'
   subtitle: 'Implied effect by wage level, 1993–2017'

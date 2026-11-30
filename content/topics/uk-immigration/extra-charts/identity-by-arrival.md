@@ -1,7 +1,7 @@
 ---
 formerly: integration-outcomes/identity-by-arrival
 sources:
-  - office-national-both-eu-born-non
+  - ons-2023-earlier-arrivals-identify-as-british
 figure:
   kind: barChart
   title: 'UK-only national identity by arrival'

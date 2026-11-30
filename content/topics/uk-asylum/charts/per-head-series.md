@@ -1,8 +1,8 @@
 ---
 formerly: asylum-claims-and-decisions/per-head-series
 sources:
-  - eurostat-there-were-first-time
-  - migration-observatory-uk-received-around-asylum-2
+  - eurostat-2026-eu-1-5-applicants-per-1000
+  - migration-observatory-2026-uk-5th-most-applicants
 series:
   title: 'Asylum claims per 1,000 residents'
   subtitle: 'UK, EU27, Germany, France, Spain and Italy, 2014–2025'
@@ -15,7 +15,7 @@ series:
     note: >-
       Eurostat's EU27 aggregate of first-time applicants begins in 2014, so every line starts there. Spain's 2025 figures are provisional.
   breaks: []
-  source: eurostat-asylum-applicants-type-citizenship
+  source: eurostat-2026-asylum-applicants-dataset
   readings:
     - id: per-head
       label: Claims per 1,000 residents
@@ -23,7 +23,7 @@ series:
       valueLabel: Asylum applicants per 1,000 residents
       note: >-
         Derived. EU lines divide Eurostat first-time applicants by Eurostat population on 1 January of the same year. The UK line divides Home Office people claiming asylum (Asy_D01, main applicants and dependants) by the UK population on 1 January in the same Eurostat population table, because Eurostat stopped publishing UK asylum applicants after 2019. Over 2014–2019, when both exist, Eurostat's UK first-time applicants and the Home Office count differ by under 3%. Neither count includes repeat applications.
-      source: eurostat-population-change-demographic-balance
+      source: eurostat-2026-population-dataset
       lines:
         - name: United Kingdom
           points:

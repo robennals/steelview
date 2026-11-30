@@ -2,8 +2,8 @@
 formerly: burdens-of-id-and-citizenship-rules/turnout-by-group
 sources:
   # 27
-  - national-bureau-using-difference-differences-design-2
-  - u-s-age-kansas-turnout-effect
+  - nber-2021-strict-id-no-turnout-effect
+  - gao-2014-turnout-drop-by-age
 figure:
   kind: estimateRange
   title: Effect of strict ID laws by group

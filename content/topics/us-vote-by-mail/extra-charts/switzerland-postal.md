@@ -2,9 +2,9 @@
 formerly: secret-ballot-and-postal-voting-abroad/switzerland-postal
 sources:
   # 18
-  - swi-swissinfo-its-estimated-over-voters
-  - swi-swissinfo-cantons-report-around-citizens
-  - swi-swissinfo-anfang-september-verurteilte-das
+  - swissinfo-2026-swiss-postal-voting-uncontroversial
+  - swissinfo-2020-swiss-vote-90-percent-by-post
+  - swissinfo-2018-valais-postal-vote-forger-convicted
 figure:
   kind: dataTable
   title: 'Switzerland: postal voting and fraud'

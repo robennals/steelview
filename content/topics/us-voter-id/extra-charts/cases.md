@@ -1,36 +1,36 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/cases
 sources:
-  - us-department-d-election-crimes-illinois
-  - abraham-lincoln-fbi-conducted-extensive-investigation
-  - us-court-october-appellant-other-election
-  - us-court-including-defendant-cusack-falsely
-  - us-court-dead-awaken-just-time
-  - supreme-court-thus-certification-revealed-republican
-  - us-attorneys-local-election-results-often
-  - us-court-ballots-cast-precinct-were
-  - us-court-about-evening-half-hour
-  - us-court-she-saw-drummond-put
-  - us-district-ninth-series-similar-cases
-  - supreme-court-petitioners-case-albert-siebold
-  - supreme-court-infamous-examples-abound-new
-  - supreme-court-while-brief-indicates-record
-  - supreme-court-first-charges-conspiracy-two
-  - supreme-court-first-count-indictment-alleged
-  - supreme-court-indictment-charged-general-election
-  - supreme-court-now-appears-however-out
-  - us-court-johnson-also-filed-under
-  - jstor-daily-when-kennedy-won-state
-  - us-department-e-election-fraud-cases
-  - us-court-appeal-followed-reasons-stated
-  - supreme-court-votes-personally-cast-election
-  - nbc-news-forty-seven-people-either
-  - north-carolina-yet-substantial-record-before
-  - wsoc-tv-wake-county-district-attorney
-  - new-jersey-judge-ernest-caposela-today
-  - new-jersey-superior-court-judge-sohail
-  - new-jersey-while-vacating-charges-against
-  - heritage-foundation-u-s-attorney-chicago
+  - doj-1985-chicago-58-convicted
+  - lincoln-library-2016-webb-prosecuted-chicago-vote-fraud
+  - seventh-circuit-1985-olinger-judges-cast-ballots
+  - seventh-circuit-1985-howard-false-registrations
+  - seventh-circuit-1987-chicago-ghost-voters
+  - illinois-supreme-court-1983-thompson-won-by-5074
+  - us-attorney-wdmo-2015-milligan-259-convictions
+  - eighth-circuit-1939-devoe-returns-falsified
+  - eighth-circuit-1937-luteran-150-names-added
+  - eighth-circuit-1937-walker-ballot-stuffing
+  - wdmo-district-court-1937-kansas-city-fraud-series
+  - scotus-1879-siebold-baltimore-ballot-stuffing
+  - scotus-2008-crawford-tammany-repeat-voting
+  - scotus-2008-crawford-scattered-in-person-fraud
+  - scotus-1915-mosley-officials-discarded-votes
+  - scotus-1941-classic-louisiana-primary-fraud
+  - scotus-1944-saylor-ballot-stuffing-kentucky
+  - scotus-1974-anderson-west-virginia-vote-fraud
+  - fifth-circuit-1948-johnson-claims-more-illegal-votes
+  - jstor-daily-2016-illinois-1960-recount-findings
+  - doj-1984-election-fraud-cases
+  - eighth-circuit-1988-townsley-absentee-fraud
+  - indiana-supreme-court-2004-east-chicago-absentee-fraud
+  - nbc-2008-47-convicted-absentee-fraud
+  - nc-board-2019-ninth-district-corrupted-by-fraud
+  - wsoc-2025-nc9-guilty-pleas
+  - nj-globe-2020-paterson-new-election-ordered
+  - nj-globe-2026-paterson-charges-dismissed
+  - nj-globe-2026-prosecutors-appeal-mendez
+  - heritage-2008-100000-stolen-chicago-votes
 figure:
   kind: dataTable
   title: Twenty documented fraud cases

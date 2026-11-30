@@ -2,12 +2,12 @@
 formerly: mail-voting-use-and-effects/effect-estimates
 sources:
   # 13
-  - mit-election-thirty-seven-percent-democrats
-  - proceedings-national-looking-across-columns-we
-  - proceedings-national-specification-we-estimate-democratic
-  - proceedings-national-while-standard-errors-these
-  - stanford-democracy-focusing-natural-experiments-texas
-  - stanford-democracy-while-rates-absentee-voting
+  - mit-election-lab-2025-mail-use-by-party
+  - pnas-2020-universal-mail-raises-turnout-two-points
+  - pnas-2020-universal-mail-democratic-share-tiny
+  - pnas-2020-universal-mail-vote-share-null
+  - stanford-dpl-2021-no-excuse-absentee-no-turnout-gain
+  - stanford-dpl-2021-absentee-replaced-early-voting
 figure:
   kind: estimateRange
   title: 'Effects of mail-voting rules'

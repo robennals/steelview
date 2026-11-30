@@ -1,10 +1,10 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/recorded-abuse-scale
 sources:
-  - home-office-around-children-year-likely
-  - home-office-therefore-there-were-child
-  - office-national-crime-survey-england-wales
-  - office-national-women-were-around-five
+  - casey-2025-500000-children-abused-a-year
+  - casey-2025-102878-child-abuse-offences-in-2024
+  - ons-2020-7-5-percent-abused-before-16
+  - ons-2020-women-five-times-stepfather-abuse
 comparison:
   title: 'Recorded child sexual abuse'
   subtitle: 'All offences beside group-based exploitation, England and Wales'

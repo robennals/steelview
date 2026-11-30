@@ -2,12 +2,12 @@
 formerly: human-and-financial-costs-of-the-war/series
 sources:
   # 8
-  - task-purpose-since-feb-service-members
-  - congressional-research-congress-has-approved-appropriations
-  - council-foreign-september-white-house-economic
-  - institute-study-iran-has-continuously-made-2
-  - white-house-military-action-commenced-july
-  - associated-press-but-trump-social-media
+  - task-purpose-2026-865-us-wounded
+  - crs-2014-war-on-terror-cost-1-6-trillion
+  - cfr-2005-iraq-war-cost-forecast
+  - isw-2026-iran-rebuilds-missiles-blockade-resumes
+  - white-house-2026-july-7-action-began
+  - ap-2026-trump-no-strikes-before-midterms
 series:
   title: 'US military casualties in the Iran war'
   subtitle: 'Wounded and deaths by month, February–October 2026 (Defense Department)'
@@ -37,7 +37,7 @@ series:
     - period: '2026-10-08'
       label: 'President pledges no strikes before the midterms'
       source: 6
-  source: us-department-operation-epic-fury-monthly
+  source: dod-2026-us-casualties-by-month
   readings:
     - id: us-wounded
       label: 'Wounded in action'

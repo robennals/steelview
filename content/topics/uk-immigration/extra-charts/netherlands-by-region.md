@@ -1,10 +1,10 @@
 ---
 formerly: integration-outcomes/netherlands-by-region
 sources:
-  - jan-van-there-also-considerable-differences
-  - jan-van-migrant-groups-which-first
-  - jan-van-current-report-update-public
-  - jan-van-dr-jan-van-de
+  - van-de-beek-2021-non-western-immigrants-cost-275000-euros
+  - van-de-beek-2021-negative-contribution-persists-second-generation
+  - van-de-beek-2021-generational-accounting-method
+  - van-de-beek-2021-author-affiliations
 comparison:
   title: 'Netherlands: fiscal contribution by origin'
   subtitle: '€ thousand per immigrant over a lifetime, by region of origin'

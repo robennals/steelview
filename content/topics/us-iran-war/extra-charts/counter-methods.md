@@ -1,12 +1,12 @@
 ---
 formerly: human-and-financial-costs-of-the-war/counter-methods
 sources:
-  - hrana-human-aggregated-data-since-beginning
-  - hengaw-organization-according-data-collected-hengaw
-  - world-health-key-affected-countries-displaced
-  - airwars-over-days-airwars-tracked
-  - airwars-least-civilians-have-been
-  - un-human-march-iranian-red-crescent
+  - hrana-2026-war-deaths-by-day-39
+  - hengaw-2026-7650-killed-in-40-days
+  - who-2026-iran-displaced-injured-deaths
+  - airwars-2026-civilian-harm-incidents-tracked
+  - airwars-2026-1443-civilians-killed-first-month
+  - un-hrc-2026-red-crescent-787-killed
 figure:
   kind: "dataTable"
   title: "How each count of Iranian deaths works"

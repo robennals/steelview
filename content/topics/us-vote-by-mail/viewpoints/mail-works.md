@@ -16,7 +16,7 @@ Oregon, Washington, Utah and Colorado cast more than nine in ten ballots by mail
 
 ### Every mail ballot is checked before it counts, and known schemes were caught
 
-Every state checks returned envelopes before the ballot counts, though the checks differ, and known schemes that overturned elections were exposed, and most of those elections were rerun. That includes an election held entirely by mail: in Paterson's 2020 council election, postal inspectors found bundled ballots and nearly a quarter of the ward's mail ballots were rejected, and it was rerun. Checks need not cost honest voters their vote: where voters can fix mistakes, more than half the ballots set aside were corrected and counted.
+Every state checks returned envelopes before the ballot counts, though the checks differ, and known schemes that overturned elections were exposed, and several of those elections were rerun. That includes an election held entirely by mail: in Paterson's 2020 council election, postal inspectors found bundled ballots and nearly a quarter of the ward's mail ballots were rejected, and it was rerun. Checks need not cost honest voters their vote: where voters can fix mistakes, more than half the ballots set aside were corrected and counted.
 
 ### Mail helps voters who struggle at polling places, and mailing everyone a ballot adds voters
 

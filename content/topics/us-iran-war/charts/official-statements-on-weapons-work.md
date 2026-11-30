@@ -2,12 +2,12 @@
 formerly: iran-nuclear-programme/statements
 sources:
   # 3
-  - congressional-research-status-irans-nuclear-program
-  - office-director-we-continue-assess-iran
-  - office-director-prior-operation-epic-fury
-  - international-atomic-these-three-locations-other
-  - international-atomic-agency-assesses-range-activities
-  - international-atomic-after-assessing-carefully-critically
+  - crs-2026-status-of-nuclear-programme-unclear
+  - odni-2025-iran-not-building-a-weapon
+  - odni-2026-iran-intended-to-recover-nuclear
+  - iaea-2025-undeclared-programme-until-2000s
+  - iaea-2015-weapons-work-before-2003
+  - iaea-2011-weapons-work-information-credible
 figure:
   kind: "timeline"
   title: "Official statements on weapons work"

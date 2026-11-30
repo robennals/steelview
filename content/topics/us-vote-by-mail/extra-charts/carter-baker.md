@@ -2,7 +2,7 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/carter-baker
 sources:
   # 13
-  - commission-federal-there-no-evidence-extensive
+  - carter-baker-2005-absentee-ballots-largest-fraud-risk
 figure:
   kind: dataTable
   title: 'The Carter–Baker commission on mail fraud'

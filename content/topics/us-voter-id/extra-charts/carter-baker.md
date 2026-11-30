@@ -2,10 +2,10 @@
 formerly: voter-id-rules-in-the-us-and-abroad/carter-baker
 sources:
   # 3
-  - national-conference-georgia-free-voter-id
-  - commission-federal-prevent-id-being-barrier
-  - commission-federal-call-states-use-new
-  - pbs-newshour-georgia-legislation-which-i
+  - ncsl-2026-georgia-free-voter-id
+  - carter-baker-2005-states-should-reach-non-drivers
+  - carter-baker-2005-daschle-dissent-on-real-id
+  - pbs-2005-carter-calls-georgia-id-poll-tax
 figure:
   kind: dataTable
   title: 'Carter–Baker Commission''s ID bargain'

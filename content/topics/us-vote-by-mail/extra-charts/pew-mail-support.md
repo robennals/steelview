@@ -2,9 +2,9 @@
 formerly: mail-voting-use-and-effects/pew-mail-support
 sources:
   # 20
-  - pew-research-april-during-early-months
-  - pew-research-pew-research-center-survey
-  - gallup-more-than-half-americans-2
+  - pew-2025-support-for-mail-voting-by-party
+  - pew-2024-republican-mail-support-fell
+  - gallup-2022-confidence-gap-largest-since-2004
 series:
   title: 'Support for letting anyone vote by mail'
   subtitle: 'US adults and each party, Pew surveys, 2020–2025'
@@ -21,7 +21,7 @@ series:
       label: 'Some interviews by telephone'
       note: >-
         Pew: "This survey was conducted primarily online, with some interviews conducted by live telephone." Earlier waves from October 2016 to June 2024 "were conducted fully online".
-  source: pew-research-note-survey-conducted-primarily
+  source: pew-2025-mail-voting-support-topline
   readings:
     - id: pew-mail
       label: 'Favour letting any voter vote by mail'

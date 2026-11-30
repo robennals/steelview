@@ -2,8 +2,8 @@
 formerly: iran-government-and-its-people/amnesty-executions-2025
 sources:
   # 25
-  - amnesty-international-amnesty-international-recorded-executi
-  - world-bank-indicator-id-sp-pop
+  - amnesty-2026-executions-highest-since-1981
+  - world-bank-2026-populations-by-country
 figure:
   kind: barChart
   title: Executions by country

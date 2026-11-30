@@ -1,9 +1,9 @@
 ---
 formerly: iran-nuclear-programme/board-votes
 sources:
-  - international-atomic-these-attacks-took-place
-  - international-atomic-resolution-adopted-favour-against
-  - international-atomic-resolution-adopted-favour-against-2
+  - iaea-2026-cannot-verify-enriched-stock
+  - iaea-board-2026-resolution-21-3-june
+  - iaea-board-2026-resolution-23-3-september
 figure:
   kind: compositionBar
   title: IAEA Board votes on Iran

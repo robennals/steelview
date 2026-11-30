@@ -2,16 +2,16 @@
 formerly: mail-ballot-rejection-and-signature-checks/texas-georgia
 sources:
   # 6
-  - u-s-means-transmitted-mailed-ballots
-  - u-s-these-returned-ballots-percent
-  - npr-via-during-states-primary-march
-  - u-s-mail-ballots-transmitted-transmitted-2
-  - u-s-mail-ballots-transmitted-transmitted
-  - u-s-mail-ballots-transmitted-transmitted-3
-  - u-s-mail-ballots-transmitted-transmitted-4
-  - mit-election-within-context-republican-controlled
-  - u-s-table-most-common-reason-2
-  - u-s-overview-table-mail-voting-2
+  - eac-2021-mail-rejection-rate-and-reasons-2020
+  - eac-2019-mail-rejection-reasons-2018
+  - npr-2022-texas-mail-rejections-spiked
+  - eac-2023-texas-mail-ballots-2022
+  - eac-2025-texas-mail-ballots-2024
+  - eac-2023-georgia-mail-ballots-2022
+  - eac-2025-georgia-mail-ballots-2024
+  - mit-election-lab-2024-georgia-sb202-id-number-check
+  - eac-2025-signature-mismatch-top-rejection-reason
+  - eac-2025-mail-rejections-by-state-2024
 series:
   title: 'Texas and Georgia rejection rates'
   subtitle: 'Returned mail ballots rejected, against the US rate, 2016–2024'
@@ -45,7 +45,7 @@ series:
       label: 'Texas primary under SB 1: 12.38% rejected'
       note: 'The first election under the new rule; 24,636 mail ballots were rejected. Primaries are not part of this series.'
       source: 3
-  source: u-s-overview-table-absentee-voting
+  source: eac-2017-absentee-rejections-by-state-2016
   readings:
     - id: tx-ga-rate
       label: Share of returned mail ballots rejected

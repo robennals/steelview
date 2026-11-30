@@ -1,8 +1,8 @@
 ---
 formerly: public-opinion-on-asylum-and-the-echr/removal-by-group
 sources:
-  - yougov-if-we-recalculate-those
-  - yougov-however-new-yougov-poll
+  - yougov-2025-deportation-support-whole-population
+  - yougov-2025-45pc-back-no-new-migrants
 figure:
   kind: barChart
   title: 'Who people would require to leave'

@@ -1,11 +1,11 @@
 ---
 formerly: asylum-law-and-the-echr/leaving-the-echr
 sources:
-  - policy-exchange-report-shows-belfast-agreement
-  - committee-administration-conclusion-clear-withdrawal-echr
-  - committee-administration-express-legislative-commitment-uk
-  - committee-administration-irish-government-meanwhile-has
-  - lord-wolfson-addition-would-make-no
+  - policy-exchange-2025-gfa-does-not-require-echr
+  - caj-2025-echr-withdrawal-would-breach-gfa
+  - caj-2025-gfa-express-commitment-to-echr
+  - caj-2025-ireland-rejects-echr-withdrawal
+  - lord-wolfson-2025-gfa-no-duty-to-incorporate-echr
 figure:
   kind: dataTable
   title: 'The ECHR and the Good Friday Agreement'

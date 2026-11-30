@@ -1,13 +1,13 @@
 ---
 formerly: voter-id-rules-in-the-us-and-abroad/series
 sources:
-  - national-conference-thirty-six-states-have-2
-  - national-conference-when-south-carolina-became
-  - national-conference-back-then-states-had
-  - national-conference-twenty-six-states-have
-  - national-conference-introduction-total-states-have
-  - national-conference-introduction-total-states-have-2
-  - national-conference-october-these-voter-identification
+  - ncsl-2026-36-states-have-id-laws
+  - ncsl-2020-south-carolina-first-id-1950
+  - ncsl-2021-id-states-tripled-since-2000
+  - ncsl-2010-26-states-ask-id
+  - ncsl-2014-34-states-passed-id-laws
+  - ncsl-2020-36-states-have-id-laws
+  - ncsl-2014-31-id-laws-in-force
 series:
   title: 'States with voter ID laws'
   subtitle: 'Requesting or requiring ID at the polls, 1950–2026'
@@ -49,7 +49,7 @@ series:
       label: 'Wyoming enacts its first ID law'
       note: 'After similar bills failed in 2013, 2017 and 2020.'
       source: 3
-  source: national-conference-requirements-voters-show-some-2
+  source: ncsl-2021-13-to-34-states
   readings:
     - id: states-with-id
       label: 'States with an ID requirement in force'

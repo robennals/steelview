@@ -2,16 +2,16 @@
 formerly: secret-ballot-and-postal-voting-abroad/uk-election-courts
 sources:
   # 9
-  - election-court-anybody-who-has-sat
-  - high-court-judgment-i-set-out
-  - high-court-21st-century-however-combination
-  - legislation-gov-paragraph-schedule-representation-people
-  - legislation-gov-1a-any-grant-application
-  - legislation-gov-person-who-political-campaigner
-  - electoral-commission-past-years-there-no
-  - electoral-commission-data-provided-returning-officers
-  - uk-government-some-considered-postal-voting
-  - house-commons-since-february-possible-get
+  - election-court-2005-birmingham-banana-republic-fraud
+  - election-court-2013-birmingham-thousands-votes-falsified
+  - election-court-2015-postal-fraud-tower-hamlets
+  - uk-legislation-2006-postal-vote-identifiers
+  - uk-legislation-2022-postal-vote-three-year-limit
+  - uk-legislation-2022-campaigners-banned-handling-postal-votes
+  - electoral-commission-2024-no-large-scale-fraud
+  - electoral-commission-2024-uk-postal-rejections-and-help
+  - uk-cabinet-office-2016-postal-voting-secrecy-concerns
+  - commons-library-2023-uk-postal-votes-since-1945
 figure:
   kind: timeline
   title: 'Britain: election-court cases'

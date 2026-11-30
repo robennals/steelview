@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/pew-count-by-mode
 sources:
   # 14
-  - pew-research-we-surveyed-u-s
+  - pew-2026-partisans-split-on-eligibility-confidence
 series:
   title: 'Confidence in mail and in-person counts'
   subtitle: 'Votes counted as intended, by candidate supported (Pew), 2020–2026'
@@ -13,7 +13,7 @@ series:
     from: '2020-10'
     to: '2026-10'
     note: 'Pew''s four October readings. "All voters" includes registered voters who back neither party''s candidates.'
-  source: pew-research-widespread-confidence-person-ballots
+  source: pew-2026-in-person-vs-mail-confidence
   readings:
     - id: pew-count-in-person
       label: 'Votes cast in person'

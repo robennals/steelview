@@ -2,7 +2,7 @@
 formerly: mail-ballot-rejection-and-signature-checks/cobb-audit
 sources:
   # 37
-  - georgia-secretary-signature-match-audit-cobb
+  - georgia-sos-2020-cobb-signature-audit
 figure:
   kind: dataTable
   title: 'Cobb County, Georgia signature audit'

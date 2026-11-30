@@ -2,18 +2,18 @@
 formerly: secret-ballot-and-postal-voting-abroad/privacy-surveys
 sources:
   # 21
-  - plos-one-investigate-these-questions-we
-  - national-bureau-particular-experiment-shows-providing
-  - british-journal-novel-items-added-nationally
-  - rasmussen-reports-new-national-telephone-online-2
-  - rasmussen-reports-did-you-vote-absentee
-  - factcheck-org-t-he-vast-majority-2
-  - los-angeles-pilot-study-rose-gathered
-  - conversation-susan-there-not-lot-research
-  - conversation-priscilla-some-concerned-system-provides
-  - democracy-volunteers-our-team-saw-family
-  - democracy-volunteers-unsupervised-route-voting-postal
-  - uk-government-some-considered-postal-voting
+  - plos-one-2019-mail-voting-not-private
+  - nber-2011-secrecy-letters-raised-turnout
+  - bjps-2013-secrecy-doubters-swayed-by-others
+  - rasmussen-2023-poll-margin-of-error-stated
+  - rasmussen-2023-mail-voters-ballot-filled-by-others
+  - factcheck-2024-rasmussen-biased-subset-of-voters
+  - la-times-2000-oregon-pilot-others-marked-ballots
+  - conversation-2020-oregon-few-felt-pressured
+  - conversation-2020-no-undue-influence-in-oregon
+  - democracy-volunteers-2024-family-voting-at-polling-stations
+  - democracy-volunteers-2024-postal-voters-unsupervised
+  - uk-cabinet-office-2016-postal-voting-secrecy-concerns
 figure:
   kind: dataTable
   title: How private is a mail ballot?

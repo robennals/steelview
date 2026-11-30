@@ -1,12 +1,12 @@
 ---
 formerly: settlement-and-migrant-status/ilr-polling
 sources:
-  - yougov-new-yougov-survey-finds
-  - yougov-if-ending-granting-ilr
-  - yougov-majority-britons-opposed-removing
-  - yougov-two-thirds-support-ending
-  - yougov-when-comes-ending-granting
-  - yougov-three-way-choice-whether
+  - yougov-2025-public-split-on-ending-ilr
+  - yougov-2025-29-percent-back-removing-ilr-from-holders
+  - yougov-2025-58-percent-oppose-removing-ilr
+  - yougov-2025-64-percent-back-ending-ilr
+  - yougov-2025-ilr-views-by-party
+  - yougov-2025-most-want-ilr-holders-to-stay
 comparison:
   title: 'Polling on indefinite leave'
   subtitle: 'Ending new grants and removing it, Great Britain, September 2025'

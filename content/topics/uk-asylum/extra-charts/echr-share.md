@@ -1,20 +1,20 @@
 ---
 formerly: removals-and-what-stops-them/echr-share
 sources:
-  - migration-observatory-response-freedom-information-requests
-  - home-office-asylum-applications-were-most
-  - home-office-same-time-there-has
-  - home-office-article-rights-also-used
-  - national-audit-there-many-reasons-why
-  - independent-chief-figure-most-common-reasons
-  - home-office-period-april-november-appeals
-  - bonavero-institute-during-roughly-five-year
-  - bonavero-institute-number-remains-very-small
-  - house-commons-same-period-home-office
-  - house-commons-article-prohibits-torture-inhuman
-  - home-office-would-not-appropriate-set
-  - european-court-rule-requests-listed-respondent
-  - house-commons-european-court-human-rights
+  - migration-observatory-2026-home-office-lacks-removal-data
+  - home-office-2021-asylum-claims-top-detention-issue
+  - home-office-2021-fewer-detainees-rights-claims
+  - home-office-2025-86pc-rights-claims-released-full
+  - nao-2020-reasons-returns-impossible
+  - icibi-2017-failed-removal-reasons-table
+  - home-office-2022-fno-appeals-allowed-article-8
+  - bonavero-institute-2025-922-fnos-won-human-rights-appeals
+  - bonavero-institute-2025-successful-challenges-2-5pc-of-deportations
+  - house-of-commons-library-2025-31400-fnos-removed
+  - house-of-commons-library-2025-article-3-absolute
+  - home-office-2026-no-fixed-article-8-target
+  - ecthr-2026-rule-39-requests-by-state
+  - home-secretary-2022-ecthr-halted-three-rwanda-removals
 figure:
   kind: dataTable
   title: 'Measures of the ECHR''s role in removals'

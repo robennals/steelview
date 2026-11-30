@@ -17,9 +17,15 @@ cards:
       title: UK migration
     citations:
       - phrase: More people moved to Britain in each year from 2021 to 2024 than in any year since the record began in 1964
-        href: "#quote-office-national-due-changes-methodology-comparisons"
+        href: "#chart-uk-migration/record-immigration-2021-to-2024"
       - phrase: Migration now makes up almost all of the country's population growth
-        href: "#quote-office-national-population-uk-continued-grow,migration-observatory-population-estimates-show-net"
+        quotes:
+          - id: ons-2026-population-69-5-million-slowest-growth
+            highlight:
+              - net international migration to the UK was 222,900
+              - natural change, the difference between births and deaths, contributed an increase in population of 4,900
+          - id: migration-observatory-2026-net-migration-68-percent-of-growth
+            highlight: As a result, net migration has accounted for 99% of population growth since 2020.
     verification:
       status: verified
       textHash: 50f403f46c51
@@ -31,19 +37,29 @@ cards:
       title: UK GDP
     citations:
       - phrase: Since 2019, output per person has barely moved
-        href: "#quote-office-national-title-gross-domestic-product-2"
+        href: "#chart-uk-gdp/gdp-per-head-barely-grew"
       - phrase: in its scenarios, migration moves output per person by under 1%, up or down
-        href: "#quote-office-budget-while-level-net-migration,office-budget-overall-medium-term-net,office-budget-high-migration-scenario-net,office-budget-yellow-triangles-show-what,office-budget-boosts-impact-gdp-per"
+        quotes:
+          - id: obr-2024-high-scenario-net-migration-515000
+            highlight: Based on these assumptions, GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged.
+          - id: obr-2024-fixed-capital-lowers-productivity
+            highlight: GDP in 2028-29 is still higher but by a smaller amount (1 per cent), but GDP per person is then 0.4 per cent below our central forecast.
+          - id: obr-2024-high-migration-gdp-per-person-up-0-8
+            highlight: raises GDP per person 0.8 per cent above our forecast. The impacts in the lower migration scenario, in which net migration settles at 115,000 in 2028-29, are symmetric.
       - phrase: extra migrants leave output per person lower if buildings and equipment do not keep up
-        href: "#quote-office-budget-high-migration-scenario-net,office-budget-yellow-triangles-show-what,office-budget-boosts-impact-gdp-per"
+        quotes:
+          - id: obr-2024-fixed-capital-lowers-productivity
+            highlight:
+              - The yellow triangles show what would happen if the capital stock did not adjust at all in response to higher migration, making less capital available per worker and reducing overall productivity.
+              - GDP per person is then 0.4 per cent below our central forecast.
       - phrase: public investment does not do straight away
-        href: "#quote-office-budget-addition-significant-proportion-public"
-      - phrase: Canada and Germany stalled too
-        href: "#quote-office-national-title-gross-domestic-product"
+        quotes:
+          - id: obr-2026-public-investment-fixed-in-cash
+            highlight: a significant proportion of public investment is fixed in nominal terms up to the end of a Spending Review period, so does not respond immediately to changes in the size of the population.
     verification:
       status: verified
-      textHash: a23818cf4073
-      checkedAt: 2026-11-20
+      textHash: 53faafe7146b
+      checkedAt: 2026-11-29
   - heading: Migration is expected to add half of England's new households, and building falls short
     visual:
       cite: "#chart-household-growth-by-variant/migration-share-of-household-growth"
@@ -51,21 +67,39 @@ cards:
       title: Projected household growth
     citations:
       - phrase: Migration accounts for just over half of the extra households expected in England
-        href: "#quote-office-national-over-years-mid-number,office-national-table-430a-household-projection,office-national-code-area-name-age"
+        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
       - phrase: England is adding fewer homes each year than the households projected
-        href: "#quote-ministry-housing-annual-housing-supply-england,office-national-projected-increase-equates-average,office-national-household-projections-not-prediction"
+        quotes:
+          - id: mhclg-2025-208600-net-additional-dwellings
+            highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
+          - id: ons-2025-242000-extra-households-a-year
+            highlight: The projected increase of 10.3% equates to an average of 242,000 additional households per year.
       - phrase: About a third of private renters were born abroad
-        href: "#quote-migration-observatory-around-third-people-living"
-      - phrase: rent growth dropped to less than half its peak as net migration fell
-        href: "#quote-office-national-average-uk-monthly-private,office-national-net-migration-ye-december"
+        quotes:
+          - id: migration-observatory-2024-third-of-private-renters-non-uk-born
+            highlight: Around a third of people living in privately rented households in England and Wales were non-UK born
+      - phrase: rents rose 3.8% in the year to September 2026, after net migration fell
+        quotes:
+          - id: ons-2026-rents-up-3-8-percent-to-1406
+            highlight: Average UK monthly private rent increased by 3.8%, to £1,406, in the 12 months to September 2026
+          - id: ons-2026-net-migration-down-from-944000-peak
+            highlight: Net migration in YE December 2025 was 171,000. This was down from the peak of 944,000 in YE March 2023.
       - phrase: immigration explains only a small part of the long rise in house prices
-        href: "#quote-migration-advisory-median-mean-estimates-suggest,migration-advisory-uk-based-estimates-impact,migration-advisory-overall-evidence-does-not"
+        quotes:
+          - id: migration-advisory-committee-2026-explains-4-6-percent-of-prices
+            highlight: Taken at face value, this implies that immigration can explain approximately 4-6% of the total increase in UK house prices over the last three decades.
+          - id: migration-advisory-committee-2026-housing-effects-small
+            highlight: Immigration, therefore, appears unlikely to be a dominant driver of rising housing costs in the UK.
       - phrase: in countries like Britain it raises rents more than prices
-        href: "#quote-migration-advisory-figure-summarises-comparable-baseline,migration-advisory-figure-summarises-semi-elasticity,migration-advisory-uk-based-estimates-impact"
+        quotes:
+          - id: migration-advisory-committee-2026-uk-estimates-negative
+            highlight:
+              - "When we look at countries most similar to the UK in terms of housing market indicators, the estimated effects show a modest increase, with a median house-price effect of 0.65% (mean: 0.97%)."
+              - "In UK-like countries, the median estimate is 0.81% (mean: 0.89%)"
     verification:
       status: verified
-      textHash: 9deb1dc7910b
-      checkedAt: 2026-11-20
+      textHash: 5957cca9e3c5
+      checkedAt: 2026-11-29
   - heading: Low-paid routes bring people who cost more than they pay in
     visual:
       cite: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
@@ -73,13 +107,23 @@ cards:
       title: Lifetime fiscal contribution by visa route
     citations:
       - phrase: Skilled workers outside health and care are a large gain to the public purse
-        href: "#quote-migration-advisory-sw-excl-h-c"
+        quotes:
+          - id: migration-advisory-committee-2025-skilled-workers-plus-689000
+            highlight: For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value
       - phrase: lower migration raises borrowing within five years
-        href: "#quote-office-budget-overall-borrowing-estimated-billion,office-budget-adjusting-we-estimate-providing"
+        quotes:
+          - id: obr-2024-high-migration-cuts-borrowing-19-9-billion
+            highlight: The lower migration scenario is symmetric to this, with lower receipts and spending, meaning that borrowing is £19.9 billion higher and debt 3.1 per cent of GDP higher in 2028-29.
+          - id: obr-2024-6-1-billion-to-serve-extra-migrants
+            highlight: The lower migration scenario has the opposite effect with borrowing and debt £13.1 billion and 2.5 per cent of GDP higher.
       - phrase: the costs that come as migrants grow old
-        href: "#quote-office-budget-average-high-wage-representative,office-budget-given-wide-range-possible,office-budget-chart-cumulative-fiscal-impact"
+        quotes:
+          - id: migration-observatory-2026-short-forecasts-miss-later-costs
+            highlight: Short-term forecasts like these are particularly likely to find a positive impact from migration, because they do not account for the costs that come later as migrants age.
       - phrase: lower migration raises public spending per person
-        href: "#quote-office-budget-shown-chart-real-per"
+        quotes:
+          - id: obr-2026-real-per-person-spending-highest-in-20-years
+            highlight: Since then, a lower population growth forecast, largely due to lower projected net migration, has increased projected real spending per person to around £7,800 in 2028-29.
     verification:
       status: verified
       textHash: 01370cbebb7f
@@ -91,15 +135,25 @@ cards:
       title: Net migration by route and nationality
     citations:
       - phrase: Net migration has fallen by about four-fifths from its peak
-        href: "#quote-office-national-provisionally-estimated-people-made,migration-observatory-net-migration-lower-than"
-      - phrase: since the 2010 pledge, net migration has reached the promised "tens of thousands" only in 2020, during Covid
-        href: "#quote-office-national-due-changes-methodology-comparisons,full-fact-conservative-manifesto-stated-we,office-national-long-term-international-net"
-      - phrase: later Conservative and Labour pledges named no number
-        href: "#quote-conservative-party-there-will-fewer-lower,migration-observatory-conservative-labour-parties-both"
+        quotes:
+          - id: ons-2026-immigration-813000-in-2025
+            highlight: Net migration in YE December 2025 was 171,000. This was down from the peak of 944,000 in YE March 2023.
+      - phrase: the 2010 pledge
+        quotes:
+          - id: full-fact-2015-tens-of-thousands-pledge
+            highlight: In the 2010 Conservative manifesto it was stated that "we will take steps to take net migration back to the levels of the 1990s—tens of thousands a year, not hundreds of thousands".
+      - phrase: net migration has reached the promised "tens of thousands" only in 2020, during Covid
+        href: "#chart-uk-migration/tens-of-thousands-met-only-in-covid"
+      - phrase: Conservative and Labour pledges since 2019 named no number
+        quotes:
+          - id: conservatives-2019-fewer-lower-skilled-migrants-pledge
+            highlight: There will be fewer lower-skilled migrants and overall numbers will come down.
+          - id: migration-observatory-2024-both-parties-pledge-lower-migration
+            highlight: The Conservative and Labour parties both say they want to reduce legal migration from its historically high levels.
     verification:
       status: verified
-      textHash: ec41d486d986
-      checkedAt: 2026-11-20
+      textHash: 98b7d5a94ddd
+      checkedAt: 2026-11-29
   - heading: So Parliament should set a binding cap and lengthen the wait to settle
     visual:
       cite: "#chart-immigration-preferences/public-preferences"
@@ -107,11 +161,19 @@ cards:
       title: What people want for immigration numbers
     citations:
       - phrase: Most people want immigration reduced
-        href: "#quote-ipsos-four-ten-people-want,migration-observatory-around-opposition-immigrants-immigrati"
+        quotes:
+          - id: ipsos-2025-41-percent-want-big-reduction
+            highlight: Four in ten people (41%) want immigration numbers reduced ‘a lot’, with a further 16% wanting more modest reductions.
       - phrase: about 1.6 million people are expected to settle by 2030
-        href: "#quote-home-office-while-significant-uncertainty-exists,home-office-first-people-granted-hong,home-office-finally-number-granted-skilled"
+        quotes:
+          - id: home-office-2025-1-6-million-to-settle-2026-2030
+            highlight: the Home Office estimates that between 1.3 million and 2.2 million people will settle in the UK between 2026 and 2030 (central estimate 1.6m)
       - phrase: once settled, they can claim most of the benefits that people on temporary visas cannot
-        href: "#quote-house-commons-immigrants-temporary-permission-uk"
+        quotes:
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight:
+              - Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
+              - Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
     verification:
       status: verified
       textHash: da5af0fe16e3

@@ -2,13 +2,13 @@
 formerly: oil-shipping-and-prices/gasoline-monthly-series
 sources:
   # 3
-  - us-energy-weekly-u-s-regular
-  - reuters-via-us-began-enforcing-blockade
-  - hengaw-organization-war-began-morning-saturday
-  - institute-study-iran-has-continuously-made
-  - white-house-these-efforts-led-my
-  - white-house-military-action-commenced-september
-  - associated-press-but-trump-social-media
+  - eia-2026-gasoline-price-weekly
+  - reuters-2026-blockade-cuts-iran-oil-exports
+  - hengaw-2026-war-began-28-february
+  - isw-2026-blockade-resumes-helped-secure-mou
+  - white-house-2026-mou-signed-june-17
+  - white-house-2026-september-strikes-on-tankers
+  - ap-2026-trump-no-strikes-before-midterms
 series:
   title: 'US petrol (gasoline) prices'
   subtitle: 'US$ a gallon, regular retail, monthly average, 1990–2026'
@@ -45,7 +45,7 @@ series:
     - period: '2026-10-08'
       label: 'President pledges no strikes before the midterms'
       source: 7
-  source: us-energy-u-s-regular-all
+  source: eia-2026-gasoline-price-monthly
   readings:
     - id: gasoline-monthly
       label: 'Regular gasoline, US$ a gallon'

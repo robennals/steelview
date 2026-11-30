@@ -1,9 +1,9 @@
 ---
 formerly: human-and-financial-costs-of-the-war/iranian-deaths-by-counter
 sources:
-  - hrana-human-aggregated-data-since-beginning
-  - hengaw-organization-according-data-collected-hengaw
-  - world-health-key-affected-countries-displaced
+  - hrana-2026-war-deaths-by-day-39
+  - hengaw-2026-7650-killed-in-40-days
+  - who-2026-iran-displaced-injured-deaths
 figure:
   kind: compositionBar
   title: Deaths in Iran from the war, by counter

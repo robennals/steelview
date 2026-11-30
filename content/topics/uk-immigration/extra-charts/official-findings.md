@@ -1,20 +1,20 @@
 ---
 formerly: immigration-housing-and-public-services/official-findings
 sources:
-  - migration-advisory-median-mean-estimates-suggest
-  - migration-advisory-overall-evidence-does-not
-  - migration-advisory-housing-supply-responsiveness-plays
-  - migration-advisory-uk-based-estimates-impact
-  - migration-advisory-example-uk-sa-finds
-  - migration-advisory-however-there-substantial-regional
-  - ministry-housing-live-table-additional-affordable
-  - ministry-housing-or-all-new-affordable
-  - ministry-housing-there-were-new-social
-  - oecd-between-average-annual-capital
-  - office-budget-steep-rises-health-spending
-  - office-budget-shown-chart-real-per
-  - office-budget-addition-significant-proportion-public
-  - bank-england-shows-rise-house-prices
+  - migration-advisory-committee-2026-explains-4-6-percent-of-prices
+  - migration-advisory-committee-2026-housing-effects-small
+  - migration-advisory-committee-2026-housing-supply-shapes-price-effect
+  - migration-advisory-committee-2026-uk-estimates-negative
+  - migration-advisory-committee-2026-sa-immigration-lowers-house-prices
+  - migration-advisory-committee-2026-46-percent-london-builders-migrants
+  - mhclg-2026-affordable-homes-by-tenure-table
+  - mhclg-2025-councils-built-16-percent-of-affordable-homes
+  - mhclg-2025-12198-social-rent-homes
+  - oecd-2025-health-capital-spending-by-country
+  - obr-2024-health-spending-3500-per-person
+  - obr-2026-real-per-person-spending-highest-in-20-years
+  - obr-2026-public-investment-fixed-in-cash
+  - bank-of-england-2019-falling-interest-rates-explain-house-prices
 figure:
   kind: dataTable
   title: 'Official findings on housing and services'

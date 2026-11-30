@@ -1,10 +1,10 @@
 ---
 formerly: non-citizens-on-voter-rolls/multi-election-counts
 sources:
-  - texas-secretary-office-texas-secretary-state
-  - texas-secretary-after-running-entire-texas-2
-  - npr-via-more-than-million-voters
-  - associated-press-ohios-elections-chief-wednesday
+  - texas-sos-2026-refers-117-cases
+  - texas-sos-2025-save-flags-2724
+  - npr-2025-save-47-million-checked
+  - ap-2024-ohio-refers-597-noncitizens
 figure:
   kind: dataTable
   title: Non-citizen voters across elections

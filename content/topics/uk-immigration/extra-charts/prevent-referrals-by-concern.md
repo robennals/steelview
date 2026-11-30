@@ -1,9 +1,9 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/prevent-referrals-by-concern
 sources:
-  - home-office-extreme-right-wing-concerns
-  - home-office-year-ending-march-referrals
-  - home-office-table-type-concern-those
+  - home-office-2025-prevent-far-right-21-percent
+  - home-office-2025-prevent-56-percent-no-ideology
+  - home-office-2025-prevent-referrals-by-concern-table
 comparison:
   title: 'Prevent referrals by type of concern'
   subtitle: 'England and Wales, year to March 2025'

@@ -1,7 +1,7 @@
 ---
 formerly: immigration-economy-and-public-finances/g7-growth
 sources:
-  - office-national-title-gross-domestic-product
+  - ons-2026-real-gdp-series-title
 comparison:
   title: 'Change in GDP per head across the G7'
   subtitle: 'Real terms, 2019 to 2025'

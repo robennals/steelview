@@ -1,13 +1,13 @@
 ---
 formerly: work-and-study-routes/care-occupations
 sources:
-  - home-office-figure-shows-between-ye
-  - home-office-number-work-visas-issued
-  - home-office-visas-issued-health-care
-  - home-office-number-health-care-worker
-  - home-office-impact-volume-health-care
-  - skills-care-march-april-sol-replaced
-  - skills-care-estimated-number-internationally-recruited
+  - home-office-2026-work-visas-peaked-at-613627
+  - home-office-2026-work-visas-fell-after-scrutiny
+  - home-office-2026-care-visas-peaked-at-145823
+  - home-office-2026-nurse-visas-down-95-percent
+  - home-office-2025-care-route-closure-cuts-7000
+  - skills-for-care-2026-2024-sponsorship-restrictions
+  - skills-for-care-2026-overseas-recruits-fell-to-30000
 series:
   title: 'Visas for care workers, nurses and doctors'
   subtitle: 'Sponsored work main applicants each quarter, 2021–2026'
@@ -36,7 +36,7 @@ series:
       label: Recorded SOC 2020 codes replace modelled estimates
       note: >-
         Home Office: "Data between Q1 2021 and Q3 2024 are modelled estimates, based on converting occupations under the Office for National Statistics' (ONS) Standard Occupational Classification (SOC) 2010 framework for classifying occupations, and converting these to occupations under the SOC 2020 framework."
-  source: home-office-grants-entry-clearance-visas
+  source: home-office-2026-work-visas-by-occupation-dataset
   readings:
     - id: occupations
       label: By occupation

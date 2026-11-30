@@ -2,10 +2,10 @@
 formerly: iran-government-and-its-people/candidate-vetting
 sources:
   # 18
-  - washington-institute-january-rejected-out-candidates
-  - iran-international-report-etemad-online-website
-  - al-jazeera-seven-presidential-candidates-approved
-  - iran-international-guardian-council-which-vets
+  - winep-2016-3600-majlis-candidates-rejected
+  - iran-international-2024-26-lawmakers-barred
+  - al-jazeera-2021-seven-of-592-candidates-approved
+  - iran-international-2024-six-of-80-candidates-approved
 series:
   title: "Iran's presidential candidates"
   subtitle: 'How many registered and how many were allowed to run, 1980–2024'
@@ -21,7 +21,7 @@ series:
     - period: '2021-06'
       label: 'Source changes to news reports'
       note: 'The Iran Data Portal infographic ends in 2017; later counts are from news reports of the Guardian Council''s lists.'
-  source: iran-data-presidential-elections-iran-number
+  source: iran-data-portal-2017-candidates-registered-approved
   readings:
     - id: candidates-counts
       label: 'Candidates registered and allowed'

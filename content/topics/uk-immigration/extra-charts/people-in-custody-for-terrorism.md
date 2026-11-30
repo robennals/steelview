@@ -1,10 +1,10 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/series
 sources:
-  - home-office-june-there-were-persons
-  - home-office-june-majority-persons-custody
-  - techuk-headline-split-mi5s-counter
-  - office-national-there-were-increases-number
+  - home-office-2026-275-in-custody-for-terrorism
+  - home-office-2026-terror-prisoners-82-percent-british
+  - techuk-2024-mi5-work-75-percent-islamist
+  - ons-2022-muslims-6-5-percent
 series:
   title: 'People in custody for terrorism'
   subtitle: 'By ideology, Great Britain, at 30 June each year, 2013–2026'
@@ -21,7 +21,7 @@ series:
       label: Terrorism-connected offenders added
       note: >-
         Home Office: "for figures at 30 September 2020 onwards, we have adopted the definition ‘Terrorism-connected offender’ to replace the previously used definition ‘Terrorism-related offender’ for this time-series. Due to this change in definition, figures for 30 September 2020 onwards are not comparable to previous periods."
-  source: home-office-p-01a-number-persons
+  source: home-office-2026-terror-prisoners-by-ideology-table
   readings:
     - id: prisoners
       label: People in custody

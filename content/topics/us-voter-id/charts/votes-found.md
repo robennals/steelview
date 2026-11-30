@@ -1,12 +1,12 @@
 ---
 formerly: non-citizens-on-voter-rolls/votes-found
 sources:
-  - associated-press-review-iowas-voter-rolls
-  - statehouse-news-secretary-state-frank-larose
-  - associated-press-republican-secretary-state-frank
-  - associated-press-georgias-top-elections-official
-  - north-carolina-even-assuming-all-ineligible
-  - brennan-center-across-jurisdictions-election-officials
+  - ap-2025-iowa-35-noncitizens-voted
+  - statehouse-news-2025-ohio-1084-noncitizens-registered
+  - ap-2021-ohio-117-noncitizens-13-voted
+  - ap-2024-georgia-audit-finds-20-noncitizens
+  - nc-board-2017-ineligible-votes-changed-no-race
+  - brennan-center-2017-30-suspected-noncitizen-votes
 comparison:
   title: Non-citizen votes found
   subtitle: 'Per million ballots cast, by election review'

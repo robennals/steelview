@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/where-the-boats-leave-from
 sources:
-  - migration-observatory-factors-external-uk-may
-  - migration-observatory-first-half-there-shift
+  - migration-observatory-2026-external-factors-in-decline
+  - migration-observatory-2026-shift-to-belgium-departures
 figure:
   kind: map
   title: 'Where the small boats leave from'

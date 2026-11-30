@@ -2,9 +2,9 @@
 formerly: iran-nuclear-programme/breakout
 sources:
   # 2
-  - institute-science-iaea-conducted-inspection-div
-  - congressional-research-status-irans-nuclear-program
-  - foundation-defense-u-s-intelligence-assessments
+  - science-security-institute-2026-iaea-inspected-only-unaffected-sites
+  - crs-2026-status-of-nuclear-programme-unclear
+  - fdd-2026-iran-9-12-months-from-weapon
 figure:
   kind: "dataTable"
   title: "How close Iran was to a weapon"

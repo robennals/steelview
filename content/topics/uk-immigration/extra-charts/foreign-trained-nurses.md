@@ -1,9 +1,9 @@
 ---
 formerly: work-and-study-routes/foreign-trained-nurses
 sources:
-  - oecd-oecd-countries-tend-rely
-  - oecd-their-contribution-especially-marked
-  - oecd-main-comparability-limitation-relates
+  - oecd-2025-8-8-percent-of-nurses-trained-abroad
+  - oecd-2025-foreign-nurses-83-percent-of-uk-growth
+  - oecd-2025-nurse-data-comparability
 comparison:
   title: 'Foreign-trained nurses across the OECD'
   subtitle: 'Share trained abroad, 2023 or the latest year'

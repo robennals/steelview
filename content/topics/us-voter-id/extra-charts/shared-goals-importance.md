@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/shared-goals-importance
 sources:
   # 13
-  - pew-research-narrow-majority-americans-confident
+  - pew-2026-55-percent-confident-midterms
 figure:
   kind: barChart
   title: Election goals Americans call important

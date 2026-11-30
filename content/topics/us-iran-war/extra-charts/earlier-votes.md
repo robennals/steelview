@@ -2,20 +2,20 @@
 formerly: decisions-law-and-diplomacy/earlier-votes
 sources:
   # 4
-  - office-clerk-roll-call-bill-number
-  - united-states-vote-tally-result-question
-  - lawfare-past-friday-may-president
-  - congressional-research-through-march-presidents-have
-  - congressional-research-following-list-reviews-hundreds
-  - office-clerk-roll-call-bill-number-2
-  - office-clerk-roll-call-bill-number-3
-  - office-clerk-roll-call-bill-number-4
-  - united-states-vote-tally-result-question-2
-  - office-clerk-roll-call-bill-number-5
-  - united-states-vote-tally-result-question-3
-  - senate-democrats-vote-senate-did-not
-  - university-chicago-kriner-expertly-demonstrates-full
-  - u-s-section-congress-shall-have
+  - house-clerk-2026-war-powers-passes-june
+  - senate-2026-war-powers-votes-list
+  - lawfare-2026-trump-says-60-day-limit-met
+  - crs-2019-168-war-powers-reports-one-cited-4a1
+  - crs-2023-hundreds-of-uses-of-force-abroad
+  - house-clerk-2011-libya-authorization-fails
+  - house-clerk-2011-libya-funding-limit-fails
+  - house-clerk-2019-yemen-war-powers-passes
+  - senate-2019-yemen-veto-sustained
+  - house-clerk-2020-iran-war-powers-passes
+  - senate-2020-iran-veto-sustained
+  - senate-democrats-2025-war-powers-fails-47-53
+  - chicago-press-2010-congress-shapes-wars
+  - constitution-1787-war-and-commander-powers
 figure:
   kind: "dataTable"
   title: Congress and unauthorised uses of force

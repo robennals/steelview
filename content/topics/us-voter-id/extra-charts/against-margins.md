@@ -1,12 +1,12 @@
 ---
 formerly: non-citizens-on-voter-rolls/against-margins
 sources:
-  - associated-press-review-iowas-voter-rolls
-  - associated-press-georgias-top-elections-official
-  - atlanta-journal-u-s-department-homeland
-  - north-carolina-even-assuming-all-ineligible
-  - associated-press-bidens-lead-dropped
-  - iowa-capital-latest-updates-ap-miller
+  - ap-2025-iowa-35-noncitizens-voted
+  - ap-2024-georgia-audit-finds-20-noncitizens
+  - ajc-2026-dhs-georgia-flags-mostly-not-voters
+  - nc-board-2017-ineligible-votes-changed-no-race
+  - ap-2020-georgia-recount-biden-lead-dropped
+  - iowa-capital-dispatch-2024-miller-meeks-wins-by-798
 comparison:
   title: Non-citizen voters against close margins
   subtitle: 'Two close US races, beside non-citizen voters states found'

@@ -2,7 +2,7 @@
 formerly: oil-shipping-and-prices/real-crude-price-series
 sources:
   # 16
-  - hengaw-organization-war-began-morning-saturday
+  - hengaw-2026-war-began-28-february
 series:
   title: 'Real price of US crude oil imports'
   subtitle: 'US$ a barrel at Oct 2026 prices, monthly, 1974–2027, with EIA forecast'
@@ -18,7 +18,7 @@ series:
     - period: '2026-02-28'
       label: 'US and Israeli strikes on Iran begin'
       source: 1
-  source: us-energy-eia-short-term-energy
+  source: eia-2026-imported-crude-price-monthly
   readings:
     - id: real-crude-price
       label: 'Imported crude, October 2026 US$ a barrel'

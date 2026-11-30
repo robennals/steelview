@@ -1,14 +1,14 @@
 ---
 formerly: offending-by-nationality/conviction-rates-asylum-nationalities
 sources:
-  - telegraph-via-afghans-seven-times-more
-  - telegraph-via-produced-sex-crime-rate
-  - economist-how-disproportionate-england-wales
-  - migration-observatory-difficult-compare-conviction-rates
-  - migration-observatory-there-no-published-data
-  - information-commissioners-complainant-requested-various-info
-  - london-loves-ministry-justice-has-launched
-  - migration-observatory-note-naturalised-citizens-i
+  - telegraph-2026-afghans-seven-times-sex-crime-rate
+  - telegraph-2026-sex-crime-figure-uncertain
+  - economist-2026-sex-offence-conviction-rates-by-nationality
+  - migration-observatory-2026-conviction-rates-hard-to-compare
+  - migration-observatory-2026-no-data-offender-status
+  - ico-2026-convictions-by-nationality-request
+  - london-loves-business-2026-moj-fights-crime-data-release
+  - migration-observatory-2026-naturalised-counted-british
 figure:
   kind: estimateRange
   title: 'Conviction rates for nationalities that claim asylum'

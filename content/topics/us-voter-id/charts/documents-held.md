@@ -1,11 +1,11 @@
 ---
 formerly: burdens-of-id-and-citizenship-rules/documents-held
 sources:
-  - center-democracy-nearly-million-voting-age
-  - center-democracy-over-voting-age-citizens
-  - center-democracy-voteriders-public-wise-center
-  - center-democracy-more-males-over-million
-  - brennan-center-many-united-states-citizens
+  - umd-cdce-2024-21-million-lack-licence
+  - umd-cdce-2024-21-million-lack-dpoc
+  - umd-cdce-2024-survey-methods
+  - umd-cdce-2025-dpoc-lacking-by-sex
+  - brennan-center-2006-millions-lack-id-documents
 comparison:
   title: 'Gaps in adult citizens'' ID'
   subtitle: 'US, 2023: from no photo ID at all to an old address on a licence'

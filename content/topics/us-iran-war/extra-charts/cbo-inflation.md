@@ -2,9 +2,9 @@
 formerly: oil-shipping-and-prices/cbo-inflation
 sources:
   # 4
-  - us-bureau-all-items-index-rose
-  - congressional-budget-first-quarter-inflation-measured
-  - board-governors-committee-decided-raise-target
+  - bls-2026-cpi-up-3-7-percent
+  - cbo-2026-war-raises-inflation-projection
+  - fed-2026-rate-raised-to-3-75-4-percent
 figure:
   kind: "dataTable"
   title: "Higher US inflation, by CBO's estimate"

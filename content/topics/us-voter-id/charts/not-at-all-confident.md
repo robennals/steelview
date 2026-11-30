@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/not-at-all-confident
 sources:
   # 8
-  - gallup-fifty-seven-percent-americans
+  - gallup-2024-57-percent-confident-record-gap
 figure:
   kind: barChart
   title: Not at all confident in the vote

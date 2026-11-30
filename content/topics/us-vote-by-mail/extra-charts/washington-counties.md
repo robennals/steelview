@@ -2,8 +2,8 @@
 formerly: mail-ballot-rejection-and-signature-checks/washington-counties
 sources:
   # 18
-  - office-washington-although-county-election-officials
-  - office-washington-counties-lower-rejection-rates
+  - washington-auditor-2022-rejection-rates-by-county
+  - washington-auditor-2022-low-rejection-counties-cure-more
 comparison:
   title: 'Washington: rejections by county'
   subtitle: 'Share of ballots cast that were rejected, 39 counties, 2020'

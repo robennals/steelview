@@ -2,7 +2,7 @@
 formerly: secret-ballot-and-postal-voting-abroad/france-abstention
 sources:
   # 5
-  - assemblee-nationale-lors-des-debats-qui
+  - assemblee-nationale-1988-postal-vote-abolished-for-fraud
 figure:
   kind: barChart
   title: 'France: abstention and postal voting'

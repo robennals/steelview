@@ -18,11 +18,11 @@ Republicans doubt non-citizens will be stopped, and Democrats are less sure than
 
 ### Beyond who wins, rules passed by one side lower the other side's trust
 
-In Georgia, most Republicans said the 2021 election law raised their trust, and the largest group of Democrats said it lowered theirs. Across states, voters trust results less when they oppose the rules used, even allowing for who won, and especially for voter ID. So the rules are one part of trust that lawmakers can change. Each party's national bill would split the country on a bigger scale: one would require proof of citizenship and photo ID, the other would have required early voting and made ID states accept alternatives, and both stalled in the Senate.
+In Georgia, most Republicans said the 2021 election law raised their trust, and the largest group of Democrats said it lowered theirs. Across states, voters trust results less when they oppose the rules used, even allowing for who won, and especially for voter ID. So the rules are one part of trust that lawmakers can change. Each party's national bill would split the country on a bigger scale: one would require proof of citizenship and voter ID, the other would have required early voting and made ID states accept alternatives, and both stalled in the Senate.
 
 ### Most Americans back both photo ID and early voting
 
-83% of adults back photo ID, and 80% back two weeks of early voting. No poll publishes how many back both, but with shares that high, at least six in ten must. Support crosses party lines: large majorities in both parties back photo ID, Democratic support is higher than when Pew first asked in 2018, and Republican support for two weeks of early voting has risen since Pew first asked in 2021.
+83% of adults back photo ID, and 80% back two weeks of early voting. No poll publishes how many back both, but with shares that high, at least six in ten must. Support crosses party lines: large majorities in both parties back photo ID, Democratic support is higher than when Pew first asked in 2018, and Republican support for two weeks of early voting has risen since 2024.
 
 ### So both parties should pass free ID and early voting together
 

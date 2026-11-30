@@ -2,10 +2,10 @@
 formerly: secret-ballot-and-postal-voting-abroad/uk-postal-votes
 sources:
   # 9
-  - election-court-anybody-who-has-sat
-  - high-court-judgment-i-set-out
-  - high-court-21st-century-however-combination
-  - legislation-gov-paragraph-schedule-representation-people
+  - election-court-2005-birmingham-banana-republic-fraud
+  - election-court-2013-birmingham-thousands-votes-falsified
+  - election-court-2015-postal-fraud-tower-hamlets
+  - uk-legislation-2006-postal-vote-identifiers
 series:
   title: 'United Kingdom: postal votes'
   subtitle: 'Share of valid votes, general elections, 1945–2019'
@@ -41,7 +41,7 @@ series:
     - period: '2015-04'
       label: Tower Hamlets mayoral election voided
       source: 3
-  source: house-commons-since-february-possible-get
+  source: commons-library-2023-uk-postal-votes-since-1945
   readings:
     - id: uk-postal-share
       label: Postal votes as a share of valid votes

@@ -2,8 +2,8 @@
 formerly: oil-shipping-and-prices/hormuz-flows-series
 sources:
   # 7
-  - us-energy-we-assess-crude-oil
-  - hengaw-organization-war-began-morning-saturday
+  - eia-2026-oil-shut-ins-falling
+  - hengaw-2026-war-began-28-february
 series:
   title: 'Oil and LNG through the Strait of Hormuz'
   subtitle: "EIA's estimates, quarterly, 1Q 2025 – 2Q 2026"
@@ -19,7 +19,7 @@ series:
     - period: '2026-02-28'
       label: 'US and Israeli strikes on Iran begin'
       source: 2
-  source: us-energy-table-volume-crude-oil
+  source: eia-2026-hormuz-flows-by-quarter
   readings:
     - id: hormuz-oil-flows
       label: 'Oil, million barrels a day'

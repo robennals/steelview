@@ -1,10 +1,10 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/europe-change
 sources:
-  - frontex-central-mediterranean-saw-steepest
-  - home-office-asy-d01-asylum-claims
-  - home-office-these-statistics-taken-provisional
-  - frontex-attempts-detected-exit-towards
+  - frontex-2026-central-med-down-56pc
+  - home-office-2026-asylum-claims-dataset
+  - home-office-2026-weekly-data-provisional
+  - frontex-2026-channel-exit-attempts-down-43pc
 comparison:
   title: 'Change in irregular crossings'
   subtitle: 'January to August 2026 against the same months of 2025, EU and UK'

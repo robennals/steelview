@@ -2,8 +2,8 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/voided-elections
 sources:
   # 10
-  - heritage-foundation-special-pennsylvania-state-senate
-  - heritage-foundation-election-fraud-map-displays
+  - heritage-2026-overturned-elections-cases
+  - heritage-2025-fraud-map-proven-cases
 comparison:
   title: Voided elections, by what was found
   subtitle: 'At least 32, 1992–2023, from a collection of reported cases'

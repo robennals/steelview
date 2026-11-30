@@ -1,8 +1,8 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/albania-claims
 sources:
-  - migration-observatory-december-uk-albanian-governments
-  - home-office-asy-d01-asylum-claims
+  - migration-observatory-2025-uk-albania-returns-deal
+  - home-office-2026-asylum-claims-dataset
 series:
   title: 'Albanian asylum claims'
   subtitle: 'People claiming asylum in the UK by any route, by quarter, 2001–2026'
@@ -19,7 +19,7 @@ series:
       label: UK–Albania returns agreement signed
       note: Signed on 13 December 2022, in the last month of this point's quarter.
       source: 1
-  source: home-office-asy-d01-asylum-claims
+  source: home-office-2026-asylum-claims-dataset
   readings:
     - id: albania-claims-people
       label: People

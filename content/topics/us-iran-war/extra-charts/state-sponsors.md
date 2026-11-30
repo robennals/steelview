@@ -2,8 +2,8 @@
 formerly: iran-actions-abroad/state-sponsors
 sources:
   # 8
-  - us-department-currently-there-four-countries
-  - us-department-iran-remained-leading-state
+  - state-dept-2025-four-terror-sponsors
+  - state-dept-2025-iran-leading-terror-sponsor
 figure:
   kind: "timeline"
   title: US list of state sponsors of terrorism

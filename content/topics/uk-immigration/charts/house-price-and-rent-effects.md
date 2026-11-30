@@ -1,16 +1,16 @@
 ---
 formerly: immigration-housing-and-public-services/house-price-and-rent-effects
 sources:
-  - migration-advisory-median-mean-estimates-suggest
-  - migration-advisory-overall-evidence-does-not
-  - migration-advisory-figure-summarises-comparable-baseline
-  - migration-advisory-figure-summarises-semi-elasticity
-  - migration-advisory-uk-based-estimates-impact
-  - migration-observatory-share-new-social-housing
-  - migration-observatory-general-migrants-living-uk
-  - migration-observatory-while-some-non-uk
-  - migration-advisory-migrants-small-fraction-people
-  - office-national-table-430a-household-projection
+  - migration-advisory-committee-2026-explains-4-6-percent-of-prices
+  - migration-advisory-committee-2026-housing-effects-small
+  - migration-advisory-committee-2026-house-price-estimates-summary
+  - migration-advisory-committee-2026-rent-estimates-summary
+  - migration-advisory-committee-2026-uk-estimates-negative
+  - migration-observatory-2024-non-uk-share-new-social-lets-10-percent
+  - migration-observatory-2024-temporary-migrants-no-social-housing
+  - migration-observatory-2024-non-uk-underrepresented-in-social-housing
+  - migration-advisory-committee-2018-migrants-rising-share-new-tenants
+  - ons-2025-household-projection-migration-variants
 figure:
   kind: barChart
   title: 'Immigration and house prices and rents'

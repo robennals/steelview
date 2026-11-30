@@ -1,10 +1,10 @@
 ---
 formerly: integration-outcomes/employment-by-religion
 sources:
-  - office-national-people-who-identified-muslim
-  - office-national-females-were-more-likely
-  - office-national-among-people-who-identified
-  - office-national-religion-economic-activity-england
+  - ons-2023-muslim-employment-51-percent
+  - ons-2023-women-looking-after-home-by-religion
+  - ons-2023-25-percent-of-muslims-no-qualifications
+  - ons-2023-economic-activity-by-religion-table
 comparison:
   title: 'Employment rate by religion'
   subtitle: 'Ages 16 to 64, England and Wales, Census 2021'

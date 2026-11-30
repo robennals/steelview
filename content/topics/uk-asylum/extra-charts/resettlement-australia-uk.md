@@ -11,7 +11,7 @@ series:
     note: The whole of UNHCR's data for both countries. The UK figures begin in 1979, and none are published for 1997 to 2003. The UK query is the same as Australia's with coa=GBR.
   breaks: []
   events: []
-  source: unhcr-year-coa-name-resettlement
+  source: unhcr-2026-resettlement-by-country-and-year
   readings:
     - id: resettled-people
       label: People

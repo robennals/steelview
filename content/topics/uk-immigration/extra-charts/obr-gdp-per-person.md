@@ -1,14 +1,14 @@
 ---
 formerly: immigration-economy-and-public-finances/obr-gdp-per-person
 sources:
-  - office-budget-high-migration-scenario-net
-  - office-budget-yellow-triangles-show-what
-  - office-budget-boosts-impact-gdp-per
-  - office-budget-while-level-net-migration
-  - office-budget-reflecting-revision-we-have
-  - office-budget-productivity-participation-rate-effects
-  - office-budget-overall-medium-term-net
-  - migration-observatory-most-recent-very-large
+  - obr-2024-high-scenario-net-migration-515000
+  - obr-2024-fixed-capital-lowers-productivity
+  - obr-2024-high-migration-gdp-per-person-up-0-8
+  - obr-2026-gdp-per-person-effect-uncertain
+  - obr-2026-net-migration-forecast-cut-60000
+  - obr-2026-output-per-person-broadly-unchanged
+  - obr-2026-migration-boosts-participation
+  - migration-observatory-2026-recent-cohorts-earn-95-percent-average
 figure:
   kind: barChart
   replaces: ["chart-obr-gdp"]

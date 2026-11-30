@@ -1,10 +1,10 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/asylum-budget-line
 sources:
-  - home-office-total-departmental-spending-resource
-  - home-office-total-departmental-spending-resource-2
-  - home-office-home-office-costs-afghan
-  - ministry-justice-disposals-made-fttiac-quarter
+  - home-office-2026-asylum-spending-lines-table
+  - home-office-2026-total-resource-spending-table
+  - home-office-2026-afghan-resettlement-222-million
+  - ministry-of-justice-2026-45pc-disposals-determined
 figure:
   kind: compositionBar
   title: 'Asylum in the Home Office budget'

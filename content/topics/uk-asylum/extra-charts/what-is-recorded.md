@@ -1,8 +1,8 @@
 ---
 formerly: offending-by-nationality/what-is-recorded
 sources:
-  - migration-observatory-there-no-published-data
-  - london-loves-ministry-justice-has-launched
+  - migration-observatory-2026-no-data-offender-status
+  - london-loves-business-2026-moj-fights-crime-data-release
 figure:
   kind: dataTable
   title: What crime statistics record

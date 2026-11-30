@@ -1,7 +1,7 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/black-registration-1965
 sources:
-  - supreme-court-following-chart-compiled-senate
+  - scotus-2013-shelby-registration-1965-vs-2004
 figure:
   kind: barChart
   title: Black and white registration, 1965

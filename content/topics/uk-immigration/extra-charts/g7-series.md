@@ -1,7 +1,7 @@
 ---
 formerly: immigration-economy-and-public-finances/g7-series
 sources:
-  - office-national-title-gross-domestic-product
+  - ons-2026-real-gdp-series-title
 series:
   title: 'GDP per head across the G7'
   subtitle: 'US dollars at 2015 prices, 1960–2025'
@@ -12,7 +12,7 @@ series:
     to: "2025"
     note: "World Bank World Development Indicators, NY.GDP.PCAP.KD, last updated 8 October 2026. The series starts in 1960 for all seven countries. Market exchange rates, not purchasing-power parities, so levels across countries are only roughly comparable; changes within a country are the more reliable reading."
   breaks: []
-  source: world-bank-gdp-per-capita-constant
+  source: world-bank-2026-gdp-per-capita-dataset
   readings:
     - id: g7-gdp-per-head
       label: GDP per head, G7

@@ -2,8 +2,8 @@
 formerly: iran-actions-abroad/mi5
 sources:
   # 13
-  - mi5-security-other-state-keen-subcontracting
-  - mi5-security-irans-autocratic-regime-likewise
+  - mi5-2026-iran-uses-criminal-proxies
+  - mi5-2025-twenty-iran-plots-in-uk
 figure:
   kind: "keyFigures"
   title: "MI5 on Iran-backed plots in the UK"

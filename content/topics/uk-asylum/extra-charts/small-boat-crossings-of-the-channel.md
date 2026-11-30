@@ -1,20 +1,20 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/series
 sources:
-  - migration-observatory-inclusive-around-people-were
-  - home-office-small-boat-arrivals-ye
-  - migration-observatory-numbers-fell-considerably-first
-  - frontex-attempts-detected-exit-towards
-  - migration-observatory-both-uk-policy-non
-  - home-office-not-all-people-arriving
-  - home-office-small-boat-arrival-numbers
-  - frontex-number-irregular-border-crossings
-  - migration-observatory-factors-external-uk-may
-  - uk-parliament-average-number-migrants-arriving
-  - home-office-data-preventions-operational-estimates
-  - migration-observatory-around-people-were-returned
-  - migration-observatory-first-half-there-shift
-  - home-office-average-number-people-per
+  - migration-observatory-2026-193000-crossed-2018-25
+  - home-office-2026-boat-arrivals-down-23pc-full
+  - migration-observatory-2026-arrivals-down-47pc-to-sept
+  - frontex-2026-channel-exit-attempts-down-43pc
+  - migration-observatory-2026-boat-decline-causes-unclear
+  - home-office-2026-not-all-illegal-arrivals-detected
+  - home-office-2026-boat-numbers-follow-weather
+  - frontex-2026-eu-irregular-crossings-down-a-third
+  - migration-observatory-2026-external-factors-in-decline
+  - home-office-2026-red-day-arrivals-down-38pc
+  - home-office-2026-preventions-french-estimates
+  - migration-observatory-2026-1100-returned-to-france-4pc
+  - migration-observatory-2026-shift-to-belgium-departures
+  - home-office-2026-65-people-per-boat
 series:
   title: 'Small-boat crossings of the Channel'
   subtitle: 'People and boats detected arriving, 2018–2026'
@@ -31,7 +31,7 @@ series:
       label: 2026 is a part year and provisional
       note: >-
         Arrivals to 22 October 2026 only. Home Office: "1. These statistics are taken from provisional operational data and are subject to change. They may differ from figures published in the final official statistics on Illegal entry routes to the UK, which will have undergone a more thorough quality assurance process."
-  source: home-office-these-statistics-taken-provisional
+  source: home-office-2026-weekly-data-provisional
   readings:
     - id: arrivals
       label: People arriving

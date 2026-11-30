@@ -1,11 +1,11 @@
 ---
 formerly: asylum-law-and-the-echr/wolfson-review
 sources:
-  - lord-wolfson-noted-more-detail-conclusion
-  - lord-wolfson-if-sought-remove-these
-  - lord-wolfson-if-uk-remain-signatory
-  - lord-wolfson-clear-then-stringent-regime
-  - lord-wolfson-while-these-will-no
+  - lord-wolfson-2025-echr-constrains-immigration-policy
+  - lord-wolfson-2025-uk-can-leave-echr-legally
+  - lord-wolfson-2025-legislation-within-echr-limited
+  - lord-wolfson-2025-stringent-regime-outside-echr
+  - lord-wolfson-2025-no-legal-barrier-to-leaving
 figure:
   kind: dataTable
   title: 'The Wolfson review''s ECHR advice'

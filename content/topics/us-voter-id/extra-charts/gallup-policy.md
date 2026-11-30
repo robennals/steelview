@@ -2,9 +2,9 @@
 formerly: opinion-and-confidence-in-elections/gallup-policy
 sources:
   # 5
-  - gallup-u-s-adults-favor
-  - gallup-washington-d-c-midterm
-  - gallup-while-majorities-republicans-democrats
+  - gallup-2024-84-percent-favor-photo-id
+  - gallup-2022-79-percent-favor-photo-id
+  - gallup-2016-95-and-63-percent-back-id
 series:
   title: 'Gallup: support for three voting policies'
   subtitle: 'Photo ID, early voting and automatic registration, by party, 2016–2024'
@@ -15,7 +15,7 @@ series:
     from: '2016-08'
     to: '2024-10'
     note: 'Gallup asked these items in August 2016, July 2022 and October 2024 (telephone polls of about 1,000 adults; margin of error ±4 points).'
-  source: gallup-trend-three-election-law
+  source: gallup-2022-policy-support-by-party
   readings:
     - id: gallup-photo-id
       label: 'Favor photo ID at the polling place'

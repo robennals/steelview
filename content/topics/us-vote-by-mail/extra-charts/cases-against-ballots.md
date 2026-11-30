@@ -2,10 +2,10 @@
 formerly: absentee-fraud-and-manipulation-of-the-count/cases-against-ballots
 sources:
   # 10
-  - heritage-foundation-special-pennsylvania-state-senate
-  - heritage-foundation-election-fraud-map-displays
-  - news21-news21-analysis-alleged-election
-  - u-s-mail-ballots-were-returned
+  - heritage-2026-overturned-elections-cases
+  - heritage-2025-fraud-map-proven-cases
+  - news21-2012-fraud-rare-more-in-absentee
+  - eac-2025-mail-rejection-rate-2024
 figure:
   kind: dataTable
   title: Absentee fraud cases against ballots cast

@@ -1,7 +1,7 @@
 ---
 formerly: asylum-claims-and-decisions/syrian-grant-rate-years
 sources:
-  - home-office-grant-rate-syrian-nationals
+  - home-office-2026-syrian-grant-rate-98-to-10pc
 figure:
   kind: barChart
   title: 'Syrian grant rate in the UK'

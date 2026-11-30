@@ -2,8 +2,8 @@
 formerly: voter-id-rules-in-the-us-and-abroad/dpoc-status-2026
 sources:
   # 17
-  - national-conference-states-laws-requiring-documentary
-  - national-conference-year-four-states-required-2
+  - ncsl-2026-dpoc-states-list
+  - ncsl-2026-13-states-require-dpoc
 figure:
   kind: map
   title: 'Proof-of-citizenship laws by state'

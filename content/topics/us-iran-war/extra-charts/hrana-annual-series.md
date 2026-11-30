@@ -2,8 +2,8 @@
 formerly: iran-government-and-its-people/hrana-annual-series
 sources:
   # 28
-  - international-atomic-february-united-states-america
-  - iran-human-execution-trends-last-years
+  - iaea-2026-verification-stopped-february
+  - ihrngo-2026-executions-by-year-2008-2025
 series:
   title: 'Executions per year in Iran, by HRANA'
   subtitle: 'By the group HRANA, October-to-October years, 2016–17 to 2025–26'
@@ -21,7 +21,7 @@ series:
     - period: '2026-02'
       label: 'US and Israeli strikes begin (28 Feb)'
       source: 1
-  source: hrana-human-ten-year-trend-executions
+  source: hrana-2026-executions-ten-year-trend
   readings:
     - id: hrana-annual
       label: 'Executions documented by HRANA'

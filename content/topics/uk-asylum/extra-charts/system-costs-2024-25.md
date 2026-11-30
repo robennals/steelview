@@ -1,8 +1,8 @@
 ---
 formerly: asylum-backlog-accommodation-and-cost/system-costs-2024-25
 sources:
-  - national-audit-based-actual-costs-we
-  - national-audit-accommodation-support-million-unaccompanied
+  - nao-2025-asylum-costs-4-9-billion
+  - nao-2025-asylum-cost-by-area
 comparison:
   title: 'The cost of the asylum system'
   subtitle: 'Main areas, Home Office and Ministry of Justice, 2024-25'

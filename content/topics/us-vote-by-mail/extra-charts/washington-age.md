@@ -2,7 +2,7 @@
 formerly: mail-ballot-rejection-and-signature-checks/washington-age
 sources:
   # 19
-  - office-washington-exhibit-ballots-younger-voters
+  - washington-auditor-2022-rejections-by-age-and-race
 comparison:
   title: 'Washington: rejections by age'
   subtitle: 'Share of ballots cast that were rejected, by age group, 2020'

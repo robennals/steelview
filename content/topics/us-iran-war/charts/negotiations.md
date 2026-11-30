@@ -2,15 +2,15 @@
 formerly: decisions-law-and-diplomacy/negotiations
 sources:
   # 15
-  - white-house-i-write-today-apprise-2
-  - international-atomic-director-general-attendance-indirect
-  - congressional-research-june-memorandum-understanding-mou
-  - arms-control-years-operating-centrifuges-reduced-2
-  - wikipedia-third-round-high-level
-  - associated-press-but-trump-social-media-2
-  - institute-study-senior-officials-mecca-pacts
-  - institute-study-threat-comes-director-national
-  - associated-press-u-s-officials-have
+  - white-house-2026-war-powers-letter-june-26-28
+  - iaea-2026-grossi-attended-geneva-talks
+  - crs-2026-mou-iran-shall-not-develop-weapons
+  - aca-2025-jcpoa-centrifuge-enrichment-stockpile-caps
+  - wikipedia-2026-talks-suspended-after-strikes
+  - ap-2026-trump-no-strikes-productive-talks
+  - isw-2026-mecca-pact-seeks-new-ceasefire
+  - isw-2026-dni-iran-targeting-us-personnel
+  - ap-2026-allies-told-prepare-renewed-strikes
 figure:
   kind: "timeline"
   title: US–Iran negotiations and agreements

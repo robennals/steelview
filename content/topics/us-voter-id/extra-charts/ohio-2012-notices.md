@@ -1,9 +1,9 @@
 ---
 formerly: voter-roll-maintenance/ohio-2012-notices
 sources:
-  - supreme-court-held-process-ohio-uses-2
-  - supreme-court-record-shows-ohio-identified
-  - supreme-court-amici-point-investigation-revealed
+  - scotus-2018-husted-ohio-process-upheld
+  - scotus-2018-husted-ohio-flagged-1-5-million
+  - scotus-2018-husted-black-areas-purged-more
 figure:
   kind: barChart
   title: 'Ohio: replies to confirmation notices'

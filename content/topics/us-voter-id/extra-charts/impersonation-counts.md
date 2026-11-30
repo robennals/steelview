@@ -1,8 +1,8 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/impersonation-counts
 sources:
-  - news21-news21-analysis-alleged-election
-  - washington-post-requirements-show-id-polls
+  - news21-2012-10-impersonation-cases-found
+  - levitt-2014-31-impersonation-incidents
 figure:
   kind: dataTable
   title: Counts of in-person impersonation

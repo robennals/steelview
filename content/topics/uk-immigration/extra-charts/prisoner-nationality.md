@@ -1,7 +1,7 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/prisoner-nationality
 sources:
-  - home-office-june-majority-persons-custody
+  - home-office-2026-terror-prisoners-82-percent-british
 figure:
   kind: barChart
   title: 'Nationality of people held for terrorism'

@@ -1,8 +1,8 @@
 ---
 formerly: integration-outcomes/employment
 sources:
-  - department-work-biggest-increases-employment-rates
-  - department-work-people-combined-pakistani-bangladeshi
+  - dwp-2023-pakistani-bangladeshi-employment-rose-most
+  - dwp-2023-pakistani-bangladeshi-employment-61-percent
 series:
   title: 'Employment rate by ethnic group'
   subtitle: 'Ages 16 to 64, Great Britain, 2004–2022'
@@ -19,7 +19,7 @@ series:
       label: New ethnicity question
       note: >-
         DWP: "The Annual Population Survey updated its ethnicity questions in 2011. Estimates from before and after 2011 may not be consistent, and data for individual ethnic groups in 2011 is not available."
-  source: department-work-percentage-year-olds-who
+  source: dwp-2023-employment-by-ethnicity-table
   readings:
     - id: employment-by-ethnicity
       label: Employment rate

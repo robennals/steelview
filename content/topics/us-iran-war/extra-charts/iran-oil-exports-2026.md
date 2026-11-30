@@ -2,8 +2,8 @@
 formerly: oil-shipping-and-prices/iran-oil-exports-2026
 sources:
   # 14
-  - reuters-via-us-began-enforcing-blockade
-  - institute-study-iran-has-continuously-made
+  - reuters-2026-blockade-cuts-iran-oil-exports
+  - isw-2026-blockade-resumes-helped-secure-mou
 comparison:
   title: "Iran's oil exports"
   subtitle: 'Million barrels a day, March–May 2026, Vortexa via Reuters'

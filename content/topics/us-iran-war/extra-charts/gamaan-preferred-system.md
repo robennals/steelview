@@ -2,7 +2,7 @@
 formerly: iran-government-and-its-people/gamaan-preferred-system
 sources:
   # 12
-  - gamaan-group-which-form-political-system
+  - gamaan-2026-preferred-political-system
 comparison:
   title: 'Preferred political system in Iran'
   subtitle: 'GAMAAN online survey of people inside Iran, June 2026'

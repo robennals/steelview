@@ -1,10 +1,10 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/nationality
 sources:
-  - migration-observatory-nationals-six-countries-accounted
-  - home-office-despite-overall-decrease-number
-  - home-office-eritreans-were-most-common
-  - migration-observatory-number-syrians-arriving-small
+  - migration-observatory-2026-six-nationalities-65pc
+  - home-office-2026-sudanese-boat-arrivals-up
+  - home-office-2026-eritreans-top-boat-nationality
+  - migration-observatory-2026-syrian-arrivals-down-67pc
 series:
   title: 'Small-boat arrivals by nationality'
   subtitle: 'Top ten nationalities and the rest, UK, 2018–2025'
@@ -25,7 +25,7 @@ series:
       label: Enhanced record matching from 2025
       note: >-
         Home Office: "Data for January 2025 onwards for small boat arrivals, October 2025 onwards for recorded detections in the UK and at UK ports, and 2023 onwards for IER_D02 to IER_D05 have been produced using enhanced data processing and matching methods at the individual record level."
-  source: home-office-data-nationality-age-arrival
+  source: home-office-2026-arrival-data-latest-info
   readings:
     - id: nationality-people
       label: People

@@ -1,15 +1,15 @@
 ---
 formerly: asylum-law-and-the-echr/immigration-and-asylum-bill
 sources:
-  - house-commons-bill-would-create-new
-  - house-commons-part-clauses-contains-measures
-  - house-commons-iiaas-chair-professional-standards
-  - house-commons-aims-tighten-rules-so
-  - home-office-would-not-appropriate-set-2
-  - home-office-has-been-estimated-per
-  - home-office-annually-total-increase-volume
-  - public-law-immigration-asylum-bill-continues
-  - house-commons-there-tension-between-issuing
+  - house-of-commons-library-2026-bill-creates-iiaa
+  - house-of-commons-library-2026-bill-part-2-article-8
+  - house-of-commons-library-2026-iiaa-chair-home-secretary
+  - house-of-commons-library-2026-bill-11700-more-article-8-refusals
+  - home-office-2026-no-fixed-article-8-target-full
+  - home-office-2026-55pc-denied-article-8-may-stay
+  - home-office-2026-3600-more-removed-or-claim
+  - public-law-project-2026-bill-weakens-rights
+  - house-of-commons-library-2026-article-8-meaning-strasbourg
 figure:
   kind: dataTable
   title: 'The Immigration and Asylum Bill'

@@ -1,14 +1,14 @@
 ---
 formerly: settlement-and-migrant-status/cohort-2020
 sources:
-  - home-office-individuals-who-began-their
-  - home-office-end-those-who-had
-  - home-office-journeys-began-family-routes
-  - home-office-less-than-those-whose
-  - home-office-among-those-who-began
-  - home-office-among-individuals-granted-asylum
-  - home-office-journeys-resulted-grant-settlement
-  - home-office-initial-leave-type-expired
+  - home-office-2026-55-percent-of-2020-cohort-still-here
+  - home-office-2026-30-percent-of-2020-workers-have-ilr
+  - home-office-2026-46-percent-of-family-cohort-have-ilr
+  - home-office-2026-under-1-percent-of-students-settle
+  - home-office-2026-20-percent-of-2015-cohort-have-ilr
+  - home-office-2026-33-percent-of-2019-refugees-have-ilr
+  - home-office-2026-153204-settled-in-2025
+  - home-office-2026-2020-cohort-outcomes-table
 comparison:
   title: 'Status of 2020 arrivals five years on'
   subtitle: 'At the end of 2025, by route of entry'

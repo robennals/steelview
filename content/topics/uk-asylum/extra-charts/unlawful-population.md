@@ -1,8 +1,8 @@
 ---
 formerly: removals-and-what-stops-them/unlawful-population
 sources:
-  - migration-observatory-two-most-recent-estimates
-  - migration-observatory-home-office-has-stated
+  - migration-observatory-2026-unauthorised-high-hundreds-thousands
+  - migration-observatory-2026-unauthorised-number-unknown
 figure:
   kind: estimateRange
   title: 'People without lawful status'

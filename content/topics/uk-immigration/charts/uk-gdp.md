@@ -1,9 +1,9 @@
 ---
 formerly: immigration-economy-and-public-finances/series
 sources:
-  - office-national-title-gross-domestic-product-2
-  - office-national-title-gross-domestic-product-3
-  - office-budget-while-level-net-migration
+  - ons-2026-gdp-per-head-series
+  - ons-2026-real-gdp-series
+  - obr-2026-gdp-per-person-effect-uncertain
 series:
   title: UK GDP
   subtitle: Per head and for the whole economy, at 2023 prices
@@ -14,7 +14,7 @@ series:
     to: "2025"
     note: "Values are from the ONS release of 13 August 2026, the latest the ONS series pages returned on 29 October 2026; quarterly values run to 2026 Q2."
   breaks: []
-  source: office-national-title-gross-domestic-product-4
+  source: ons-2026-gdp-per-head-series-title
   readings:
     - id: gdp-growth
       label: Growth since 1955
@@ -175,7 +175,7 @@ series:
             from: "1955"
             to: "2025"
             note: "The ONS annual series ABMI starts in 1948; shown here from 1955, so both lines grow from the same year."
-          source: office-national-title-gross-domestic-product
+          source: ons-2026-real-gdp-series-title
           points:
             - period: "1955"
               value: 0.0
@@ -477,7 +477,7 @@ series:
       unit: count
       valueLabel: £ billion, 2023 prices
       note: "ONS series ABMI, chained volume measure, published in £ million and shown here divided by 1,000. The annual series starts in 1948."
-      source: office-national-title-gross-domestic-product
+      source: ons-2026-real-gdp-series-title
       lines:
         - name: UK GDP
           points:

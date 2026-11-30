@@ -1,10 +1,10 @@
 ---
 formerly: immigration-against-the-long-run/components
 sources:
-  - office-national-population-uk-continued-grow
-  - office-national-figure-net-migration-has
-  - migration-observatory-population-estimates-show-net
-  - migration-observatory-retrospective-analysis-does-not
+  - ons-2026-population-69-5-million-slowest-growth
+  - ons-2026-net-migration-main-driver-of-growth
+  - migration-observatory-2026-net-migration-68-percent-of-growth
+  - migration-observatory-2026-34-percent-births-to-non-uk-mothers
 series:
   title: 'Sources of UK population change'
   subtitle: 'Natural change and net migration, years to June, 1982–2025'
@@ -21,7 +21,7 @@ series:
       label: Administrative migration data, still being revised
       note: >-
         ONS: "Population estimates for mid-2022 onwards for the UK are subject to regular revision as the methods and data used to estimate international and internal migration continue to be developed." Mid-2022 to mid-2024 were revised in October 2026.
-  source: office-national-components-population-change-uk
+  source: ons-2026-population-change-components
   readings:
     - id: population-change
       label: Components of population change

@@ -1,17 +1,17 @@
 ---
 formerly: immigration-economy-and-public-finances/lifetime-by-route
 sources:
-  - migration-advisory-overall-sw-visa-route
-  - migration-advisory-entire-cohort-arrivals-we
-  - migration-advisory-sw-excl-h-c
-  - migration-advisory-h-c-main-applicants
-  - migration-advisory-care-workers-lifetime-contribution
-  - migration-advisory-there-average-lifetime-contributions
-  - migration-advisory-recall-uk-resident-population
-  - migration-advisory-understand-role-real-discounting
-  - migration-advisory-our-baseline-we-discount
-  - migration-advisory-under-current-immigration-rules
-  - migration-observatory-time-writing-mac-has
+  - migration-advisory-committee-2025-skilled-route-fiscally-positive
+  - migration-advisory-committee-2025-cohort-adds-47-billion
+  - migration-advisory-committee-2025-skilled-workers-plus-689000
+  - migration-advisory-committee-2025-health-care-workers-plus-54000
+  - migration-advisory-committee-2025-care-workers-minus-36000
+  - migration-advisory-committee-2025-care-dependants-minus-67000
+  - migration-advisory-committee-2025-uk-resident-average-minus-39000
+  - migration-advisory-committee-2025-undiscounted-25-year-old-negative
+  - migration-advisory-committee-2025-3-percent-discount-rate
+  - migration-advisory-committee-2025-partner-route-fiscal-deficit
+  - migration-observatory-2026-mac-has-not-assessed-refugees
 comparison:
   title: 'Lifetime fiscal contribution by visa route'
   subtitle: 'Modelled net contribution per person, against UK residents'

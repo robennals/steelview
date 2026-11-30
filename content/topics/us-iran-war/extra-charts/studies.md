@@ -2,13 +2,13 @@
 formerly: outside-attempts-to-change-hostile-regimes/studies
 sources:
   # 10
-  - belfer-center-thirty-one-countries-least
-  - peterson-institute-observations-world-war-i
-  - white-rose-new-version-threat-imposition
-  - austrian-institute-covering-period-contains-sanction
-  - drexel-university-among-other-things-they
-  - ideas-repec-multivariate-probit-analysis-used
-  - reason-ronald-our-cases-air-power
+  - belfer-2017-few-states-acquired-nuclear-weapons
+  - piie-2008-sanctions-succeed-one-third
+  - white-rose-2014-1412-sanctions-cases
+  - wifo-2024-1547-sanction-cases
+  - drexel-2021-sanctions-succeed-30-50-percent
+  - repec-2001-when-air-power-coercion-works
+  - reason-2013-air-power-coercion-36-percent
 figure:
   kind: "dataTable"
   title: "Nuclear, sanctions and air-power studies"

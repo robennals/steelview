@@ -1,12 +1,12 @@
 ---
 formerly: deterrence-and-protection-policies/denmark-comparators
 sources:
-  - uk-parliament-reset-britains-asylum-offer
-  - uk-parliament-since-denmark-has-made
-  - eurostat-freq-citizen-applicant-sex
-  - migration-observatory-uk-received-around-asylum
-  - iza-institute-blomqvist-thoursie-tyrefors-utilize
-  - refugee-council-since-australias-offshore-detention
+  - home-secretary-2026-reset-inspired-by-denmark
+  - home-secretary-2026-denmark-made-status-temporary
+  - eurostat-2026-first-time-applicants-by-country
+  - migration-observatory-2026-uk-5th-most-applicants-briefing
+  - iza-2022-temporary-residency-cuts-participation
+  - refugee-council-of-australia-2026-13-35-billion-spent
 series:
   title: 'First-time asylum applicants'
   subtitle: 'Denmark, Sweden and Germany, non-EU applicants, 2008–2025'
@@ -18,13 +18,13 @@ series:
     to: '2025'
     note: >-
       Eurostat migr_asyappctza, first-time applicants who are not EU citizens, all ages and sexes, as updated on 3 September 2026. Per-head rates divide by Eurostat's population on 1 January of the same year (demo_gind); the division is this report's own. Eurostat publishes an EU27 first-time total only from 2014, so the EU average is given in the Observations rather than drawn as a line (14.9 per 10,000 in 2025, 27.5 in 2015). The UK left Eurostat's series after 2019. Sweden and Germany are shown as neighbours with complete data for the whole period; every EU+ country is ranked per head for 2025 in the report on asylum claims and decisions.
-  source: eurostat-freq-citizen-applicant-sex
+  source: eurostat-2026-first-time-applicants-by-country
   readings:
     - id: per-head
       label: Per 10,000 residents
       unit: count
       valueLabel: First-time applicants per 10,000 residents
-      source: eurostat-freq-indic-de-geo
+      source: eurostat-2026-population-by-country
       lines:
         - name: Denmark
           points:

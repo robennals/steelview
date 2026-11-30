@@ -2,7 +2,7 @@
 formerly: iran-actions-abroad/hostage-taking
 sources:
   # 15
-  - iran-international-us-secretary-state-marco
+  - iran-international-2026-wrongful-detention-sponsor
 figure:
   kind: "pullQuote"
   description: "The US Secretary of State designated Iran \"a state sponsor of wrongful detention\" on 27 February 2026, the day before the war."

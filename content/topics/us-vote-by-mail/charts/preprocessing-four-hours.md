@@ -2,7 +2,7 @@
 formerly: ballot-deadlines-and-counting-speed/preprocessing-four-hours
 sources:
   # 12
-  - election-updates-statistical-analysis-performed-medsl
+  - election-updates-2024-preprocessing-speeds-early-count
 comparison:
   title: 'Early processing and count speed'
   subtitle: 'Votes reported four hours after polls closed, average state, 2020'

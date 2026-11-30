@@ -1,12 +1,12 @@
 ---
 formerly: deterrence-and-protection-policies/rwanda-results
 sources:
-  - home-office-during-more-than-years
-  - home-office-table-below-shows-total
-  - home-office-april-one-off-advance
-  - home-office-payments-economic-transformation-integration
-  - home-office-over-million-scheduled-future
-  - national-audit-uk-will-also-pay
+  - home-office-2024-only-four-volunteers-sent-rwanda
+  - home-office-2024-rwanda-and-ima-715-million
+  - home-office-2024-rwanda-total-290-million
+  - home-office-2024-rwanda-etif-payments
+  - home-office-2024-rwanda-220-million-not-paid
+  - nao-2024-rwanda-150874-per-person
 figure:
   kind: dataTable
   title: 'Rwanda partnership: cost and who went'

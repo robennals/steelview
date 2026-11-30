@@ -1,10 +1,10 @@
 ---
 formerly: iran-government-and-its-people/arrests
 sources:
-  - hrana-human-report-adopts-disciplined-human
-  - al-monitor-us-based-human-rights
-  - un-human-january-foundation-martyrs-veterans
-  - amnesty-international-since-june-iranian-authorities
+  - hrana-2026-protest-crackdown-deaths
+  - al-monitor-2026-hrana-protest-toll-6126
+  - un-hrc-2026-official-protest-toll-3117
+  - amnesty-2025-20000-arrested-after-june-war
 figure:
   kind: "dataTable"
   title: Arrests in Iran

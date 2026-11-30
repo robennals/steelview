@@ -1,12 +1,12 @@
 ---
 formerly: opinion-and-confidence-in-elections/series
 sources:
-  - pew-research-among-most-supported-proposals
-  - pew-research-while-there-substantial-support
-  - pew-research-much-larger-share-republicans
-  - gallup-u-s-adults-favor
-  - gallup-washington-d-c-midterm
-  - mit-election-partisan-gap-confidence-narrowed
+  - pew-2025-83-percent-back-photo-id
+  - pew-2024-95-and-69-percent-back-id
+  - pew-2021-republicans-back-roll-removals
+  - gallup-2024-84-percent-favor-photo-id
+  - gallup-2022-79-percent-favor-photo-id
+  - mit-election-lab-2025-confidence-gap-narrowed
 series:
   title: 'Support for photo ID and automatic registration'
   subtitle: 'By party, Pew surveys, 2018–2025'
@@ -23,7 +23,7 @@ series:
       label: 'Some interviews by telephone'
       note: >-
         Pew: "This survey was conducted primarily online, with some interviews conducted by live telephone." Earlier waves from October 2016 to June 2024 "were conducted fully online".
-  source: pew-research-long-standing-support-both
+  source: pew-2025-support-trends-by-party
   readings:
     - id: pew-photo-id
       label: 'Favor requiring photo ID to vote'

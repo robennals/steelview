@@ -2,7 +2,7 @@
 formerly: opinion-and-confidence-in-elections/leadership-gap-by-administration
 sources:
   # 15
-  - gallup-forty-nine-percent-confident
+  - gallup-2026-49-percent-trust-honesty
 comparison:
   title: 'Confidence by approval of leadership'
   subtitle: 'US confidence in election honesty, by administration, 2006–2026'

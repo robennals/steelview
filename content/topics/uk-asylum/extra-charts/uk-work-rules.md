@@ -1,8 +1,8 @@
 ---
 formerly: deterrence-and-protection-policies/uk-work-rules
 sources:
-  - home-office-those-who-claim-asylum
-  - home-office-only-applies-ukvi-decisions
+  - home-office-2026-asylum-seekers-not-allowed-work
+  - home-office-2026-no-work-permission-pending-appeal
 figure:
   kind: dataTable
   title: When asylum seekers may work in the UK

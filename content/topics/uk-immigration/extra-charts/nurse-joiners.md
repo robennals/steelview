@@ -1,12 +1,12 @@
 ---
 formerly: work-and-study-routes/nurse-joiners
 sources:
-  - nursing-midwifery-mainly-due-fewer-internationally
-  - nursing-midwifery-over-past-year-professionals
-  - nursing-midwifery-means-two-biggest-sources
-  - nuffield-trust-number-people-actually-accepting
-  - migration-advisory-research-we-commissioned-showed
-  - hm-government-economic-migration-shot-up
+  - nmc-2026-international-share-of-joiners-26-percent
+  - nmc-2026-international-joiners-down-47-percent
+  - nmc-2026-nigeria-ghana-red-list
+  - nuffield-trust-2026-nurse-trainees-down-18-percent-since-2021
+  - migration-advisory-committee-2018-no-harm-to-uk-training
+  - hm-government-2025-migration-up-training-down
 series:
   title: 'New joiners to the nursing register'
   subtitle: 'Nurses, midwives and nursing associates, years to March 2021–2026'
@@ -19,7 +19,7 @@ series:
     note: >-
       The data tables publish six-month counts from the half-year to September 2020; each point sums the two halves of a year from April to March, so 2026 is April 2025 to March 2026. The sums reproduce the report’s own figures for the last two years.
   breaks: []
-  source: nursing-midwifery-total-number-people-trained
+  source: nmc-2026-uk-trained-joiners-by-ethnicity-table
   readings:
     - id: joiners
       label: New joiners by place of education
@@ -54,7 +54,7 @@ series:
               value: 20669
             - period: '2026'
               value: 10961
-      source: nursing-midwifery-total-number-people-trained-2
+      source: nmc-2026-international-joiners-by-ethnicity-table
 observationMarks:
   uk-trained-joiners-rose: {lines: ["Educated in the UK", "Educated abroad"], from: "2023", to: "2025"}
   then-both-fell: {lines: ["Educated in the UK", "Educated abroad"], from: "2025", to: "2026"}

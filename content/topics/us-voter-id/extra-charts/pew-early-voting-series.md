@@ -1,10 +1,10 @@
 ---
 formerly: opinion-and-confidence-in-elections/pew-early-voting-series
 sources:
-  - pew-research-among-most-supported-proposals
-  - pew-research-note-survey-conducted-primarily
-  - gallup-u-s-adults-favor
-  - gallup-washington-d-c-midterm
+  - pew-2025-83-percent-back-photo-id
+  - pew-2025-survey-mode-note
+  - gallup-2024-84-percent-favor-photo-id
+  - gallup-2022-79-percent-favor-photo-id
 series:
   title: 'Support for two weeks of early voting'
   subtitle: 'In-person early voting, by party (Pew), 2021–2025'
@@ -20,7 +20,7 @@ series:
       label: 'Some interviews by telephone'
       note: >-
         Pew: "This survey was conducted primarily online, with some interviews conducted by live telephone." Earlier waves from October 2016 to June 2024 "were conducted fully online".
-  source: pew-research-partisan-gap-over-person
+  source: pew-2025-early-voting-support-by-party
   readings:
     - id: pew-early-voting
       label: 'Favor two weeks of early in-person voting'

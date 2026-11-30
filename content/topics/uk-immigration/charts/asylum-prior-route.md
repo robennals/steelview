@@ -1,12 +1,12 @@
 ---
 formerly: work-and-study-routes/asylum-prior-route
 sources:
-  - home-office-ye-june-people-claimed
-  - home-office-asylum-seekers-held-visa
-  - home-office-asylum-seekers-arrived-small
-  - home-office-increase-claims-people-who
-  - home-office-number-people-who-held
-  - oecd-foreign-trained-doctors-represented
+  - home-office-2026-asylum-claims-down-21-percent-to-85891
+  - home-office-2026-41-percent-of-asylum-seekers-held-visa
+  - home-office-2026-40-percent-of-asylum-seekers-by-small-boat
+  - home-office-2026-visa-holder-claims-track-visa-grants
+  - home-office-2026-study-claims-fell-graduate-doubled
+  - oecd-2025-foreign-trained-doctors-20-percent
 series:
   title: 'Asylum claims by route held before'
   subtitle: 'People claiming asylum in the UK each year, 2018–2025'
@@ -23,7 +23,7 @@ series:
       label: Exact counts and work sub-routes begin
       note: >-
         Home Office: "Figures for 2018 and 2019 have been rounded to the nearest 100, or nearest 10 for values under 100." Health and Care Worker and Graduate show zero before 2020 and 2021 because those routes did not yet exist.
-  source: home-office-asy-d01a-people-claiming
+  source: home-office-2026-asylum-claims-by-prior-route-dataset
   readings:
     - id: claim-route
       label: All claims by entry route

@@ -1,14 +1,14 @@
 ---
 formerly: ballot-deadlines-and-counting-speed/late-ballots
 sources:
-  - national-conference-thirty-five-states-require
-  - u-s-mail-ballots-were-returned-2
-  - philadelphia-inquirer-rate-which-mail-votes
-  - nevada-independent-less-than-percent-ballots
-  - philadelphia-inquirer-about-pennsylvania-votes-still
-  - pbs-newshour-ordered-county-elections-officials
-  - scotusblog-petition-denied-justice-thomas
-  - u-s-table-most-common-reason
+  - ncsl-2026-mail-ballot-receipt-deadlines
+  - eac-2025-mail-ballots-swing-states-2024
+  - inquirer-2026-late-mail-rejections-rising
+  - nevada-independent-2025-late-ballots-under-one-percent
+  - inquirer-2020-pennsylvania-late-ballots-in-limbo
+  - pbs-2020-alito-orders-late-ballots-separated
+  - scotusblog-2021-pennsylvania-late-ballot-case-denied
+  - eac-2025-mail-rejection-reasons-2024
 figure:
   kind: dataTable
   title: Late mail ballots

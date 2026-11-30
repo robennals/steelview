@@ -1,7 +1,7 @@
 ---
 formerly: voter-roll-maintenance/notice-outcomes
 sources:
-  - u-s-nationally-confirmation-notices-were
+  - eac-2026-38-million-confirmation-notices
 comparison:
   title: What happened to confirmation notices
   subtitle: 'US, 2022–24, as a share of notices sent'

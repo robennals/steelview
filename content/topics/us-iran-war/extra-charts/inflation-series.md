@@ -2,8 +2,8 @@
 formerly: iran-government-and-its-people/inflation-series
 sources:
   # 31
-  - arms-control-january-implementation-day
-  - arms-control-may-president-trump-announces
+  - aca-2025-jcpoa-implementation-day
+  - aca-2023-trump-withdraws-from-jcpoa
 series:
   title: 'Consumer price inflation in Iran'
   subtitle: 'Change in consumer prices on the previous year, 1960–2025'
@@ -21,7 +21,7 @@ series:
     - period: '2018-05'
       label: 'US withdraws from the deal'
       source: 2
-  source: world-bank-inflation-consumer-prices-annual
+  source: world-bank-2026-iran-inflation-42
   readings:
     - id: inflation
       label: 'Consumer price inflation'

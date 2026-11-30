@@ -2,8 +2,8 @@
 formerly: mail-ballot-rejection-and-signature-checks/state-rules
 sources:
   # 28
-  - national-conference-thirty-two-states-puerto
-  - national-conference-thirty-five-states-washington
+  - ncsl-2026-how-states-verify-mail-ballots
+  - ncsl-2026-35-states-require-cure-notice
 figure:
   kind: map
   title: How states check mail ballots

@@ -1,30 +1,30 @@
 ---
 formerly: safe-and-legal-routes/series
 sources:
-  - home-office-ye-june-there-were
-  - home-office-total-were-out-country
-  - home-office-figure-shows-grants-ukraine
-  - home-office-bn-o-out-country
-  - home-office-ukraine-sponsorship-scheme-introduced
-  - home-office-ukraine-family-scheme-closed
-  - home-office-route-opened-january-open
-  - home-office-not-everyone-granted-visa
-  - home-office-there-were-people-resettled
-  - home-office-since-first-arrivals-afghan
-  - home-office-july-government-confirmed-there
-  - home-office-total-people-were-resettled
-  - home-office-september-refugee-family-reunion
-  - home-office-between-late-early-september
-  - home-office-total-grants-year-ending
-  - home-office-refugee-family-reunion-visas
-  - home-office-applications-submitted-before-september
-  - home-office-appendix-also-known-refugee
-  - home-office-given-immediate-pressures-result
-  - home-office-correct-there-currently-no
-  - home-office-resettlement-activity-paused-during
-  - home-office-year-q1-q2-only-2
-  - home-office-year-q1-q2-only
-  - home-office-year-q1-q2-only-3
+  - home-office-2026-124930-safe-route-grants
+  - home-office-2026-38267-out-of-country-grants
+  - home-office-2026-ukraine-grants-peaked-2022
+  - home-office-2026-bno-visas-peaked-2022
+  - home-office-2026-ukraine-sponsorship-scheme
+  - home-office-2026-ukraine-family-scheme-closed
+  - home-office-2026-bno-route-opened-2021
+  - home-office-2026-not-all-visas-used
+  - home-office-2026-3840-resettled-48pc-fewer
+  - home-office-2026-afghan-resettlement-39058
+  - home-office-2026-afghan-schemes-closed
+  - home-office-2026-22157-resettled-vprs-2014-21
+  - home-office-2026-family-reunion-paused-sept-2025
+  - home-office-2026-family-reunion-grants-rose
+  - home-office-2026-family-reunion-grants-down-38pc
+  - home-office-2026-family-reunion-visas-explained
+  - home-office-2026-family-reunion-backlog-still-in-data
+  - home-office-2025-family-reunion-closed-pending-review
+  - home-office-2025-family-reunion-pause-reason
+  - home-office-2025-no-ukrs-quota-for-2025-26
+  - home-office-2026-resettlement-paused-2020
+  - home-office-2026-family-reunion-grants-by-year
+  - home-office-2026-out-of-country-grants-by-year
+  - home-office-2026-ukrs-resettled-by-year
 series:
   title: 'People offered a safe and legal route'
   subtitle: 'Granted from outside the UK, by route, 2010–2025'
@@ -41,7 +41,7 @@ series:
       label: Family reunion count widens to Article 8 cases
       note: >-
         Home Office: "The data on Refugee Family Reunion visa grants includes cases granted for exceptional circumstances which would render a refusal a breach of Article 8 (family and private life) of the European Convention on Human Rights. Prior to 12 April 2023, such cases may have been considered under Leave Outside the Rules and therefore not included in the data published here."
-  source: home-office-hum-people-offered-safe
+  source: home-office-2026-safe-routes-table
   readings:
     - id: all-routes
       label: All routes
@@ -49,7 +49,7 @@ series:
       valueLabel: People offered a route from outside the UK that year
       note: >-
         Excludes in-country extensions to people already in the UK on these routes, which Hum_01 adds to its headline total.
-      source: home-office-z-table-indicate-scheme
+      source: home-office-2026-safe-routes-table-notes
       lines:
         - name: Ukraine schemes
           coverage:
@@ -223,7 +223,7 @@ series:
       label: Family reunion and resettlement only
       unit: count
       valueLabel: People offered a route from outside the UK that year
-      source: home-office-res-number-people-resettled
+      source: home-office-2026-resettlement-table
       lines:
         - name: Refugee family reunion
           points:

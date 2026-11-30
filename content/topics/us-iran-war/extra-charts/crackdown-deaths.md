@@ -1,12 +1,12 @@
 ---
 formerly: iran-government-and-its-people/crackdown-deaths
 sources:
-  - hrana-human-report-adopts-disciplined-human
-  - al-jazeera-iranian-state-television-has
-  - al-monitor-us-based-human-rights
-  - niac-insights-while-hrana-notes-its
-  - amnesty-international-amnesty-international-has-released
-  - freedom-house-freedom-world-iran-not
+  - hrana-2026-protest-crackdown-deaths
+  - al-jazeera-2026-state-tv-protest-toll-3117
+  - al-monitor-2026-hrana-protest-toll-6126
+  - niac-2026-hrana-7007-deaths-4555-named
+  - amnesty-2020-304-protest-deaths-in-2019
+  - freedom-house-2026-iran-not-free-10-of-100
 figure:
   kind: "dataTable"
   title: Deaths in Iran's crackdowns

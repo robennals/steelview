@@ -2,8 +2,8 @@
 formerly: mail-voting-use-and-effects/state-mail-share
 sources:
   # 5
-  - u-s-overview-table-mail-voting
-  - national-conference-eight-states-washington-d
+  - eac-2025-mail-share-by-state-2024
+  - ncsl-2026-all-mail-states-year-adopted
 comparison:
   title: 'Mail ballots as a share of turnout'
   subtitle: 'By state and territory, 2024 general election'

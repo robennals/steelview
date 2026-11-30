@@ -1,8 +1,8 @@
 ---
 formerly: immigration-against-the-long-run/oecd-permanent-count
 sources:
-  - oecd-sharpest-declines-were-observed
-  - oecd-figure-permanent-migration-oecd
+  - oecd-2025-uk-permanent-migration-down-41-percent
+  - oecd-2025-permanent-migration-per-head-2024
 comparison:
   title: 'Permanent-type migration in people'
   subtitle: 'OECD countries, 2024'

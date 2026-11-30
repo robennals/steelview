@@ -2,9 +2,9 @@
 formerly: opinion-and-confidence-in-elections/spae-nationwide
 sources:
   # 10
-  - mit-election-partisan-gap-confidence-narrowed
-  - caltech-mit-using-approximately-national-surveys
-  - election-updates-past-two-decades-americans
+  - mit-election-lab-2025-confidence-gap-narrowed
+  - caltech-mit-2014-winners-more-confident
+  - stewart-2018-winners-effect-faded
 series:
   title: 'Confidence votes were counted as intended'
   subtitle: 'Voters after each election, by party (MIT SPAE), 2012–2024'
@@ -16,7 +16,7 @@ series:
     to: '2024'
     note: >-
       Survey of the Performance of American Elections, as charted in Figure 25 of How We Voted in 2024. The source's chart has no 2018 point, and its 2014 Democratic point is unlabelled, so 2014 is omitted. Values are the labels printed on the source chart.
-  source: mit-election-confidence-among-democrats-rose
+  source: mit-election-lab-2025-confidence-by-party-2020
   readings:
     - id: spae-nationwide-party
       label: 'Very or somewhat confident (voters, post-election)'

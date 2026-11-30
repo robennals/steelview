@@ -2,16 +2,16 @@
 formerly: federal-and-state-power-over-mail-voting/live-measures
 sources:
   # 12
-  - just-news-house-representatives-wednesday-night
-  - american-democracy-july-22nd-house-passed
-  - united-states-vote-number-vote-date
-  - congressional-research-president-donald-trump-issued
-  - federal-register-united-states-postal-service
-  - supreme-court-order-internal-directive-president
-  - supreme-court-application-stay-presented-justice
-  - supreme-court-justice-alito-whom-justice
-  - brennan-center-august-district-court-granted
-  - civil-rights-july-district-judge-casper
+  - just-the-news-2026-house-passes-save-america-act
+  - american-democracy-minute-2026-save-act-would-end-all-mail
+  - senate-2026-voter-id-cloture-failed
+  - crs-2026-executive-orders-and-mail-bills
+  - federal-register-2026-postal-ballot-rule-order
+  - supreme-court-2026-order-is-internal-directive
+  - supreme-court-2026-postal-rule-stay-denied
+  - supreme-court-2026-alito-dissent-postal-rule
+  - brennan-center-2026-postal-ballot-rule-blocked
+  - clearinghouse-2026-deadline-order-permanently-enjoined
 figure:
   kind: dataTable
   title: 'Live federal measures on mail voting'

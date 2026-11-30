@@ -1,10 +1,10 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/albania
 sources:
-  - migration-observatory-difficult-attribute-fall-albanian
-  - migration-observatory-december-uk-albanian-governments
-  - migration-observatory-indeed-most-returns-small
-  - migration-observatory-almost-half-uks-initial
+  - migration-observatory-2025-albania-fall-not-just-deal
+  - migration-observatory-2025-uk-albania-returns-deal
+  - migration-observatory-2025-76pc-boat-returns-albania
+  - migration-observatory-2025-albanian-grants-fell-to-3pc
 series:
   title: 'Albanian small-boat arrivals'
   subtitle: 'Albanians and everyone else, UK, by quarter, 2018–2026'
@@ -30,7 +30,7 @@ series:
       label: Enhanced record matching from 2025
       note: >-
         Home Office: "Data for January 2025 onwards for small boat arrivals, October 2025 onwards for recorded detections in the UK and at UK ports, and 2023 onwards for IER_D02 to IER_D05 have been produced using enhanced data processing and matching methods at the individual record level."
-  source: home-office-ier-d01-number-detected
+  source: home-office-2026-illegal-arrivals-dataset
   readings:
     - id: albania-people
       label: People

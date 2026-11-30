@@ -1,11 +1,11 @@
 ---
 formerly: iran-nuclear-programme/sixty-percent-stock
 sources:
-  - international-atomic-these-attacks-took-place
-  - international-atomic-reporting-period-agency-has
-  - international-atomic-agency-has-estimated-october
-  - international-atomic-based-information-provided-iran
-  - congressional-research-status-irans-nuclear-program
+  - iaea-2026-cannot-verify-enriched-stock
+  - iaea-2021-cannot-verify-stockpile
+  - iaea-2024-stockpile-6604-kg
+  - iaea-2026-last-estimate-of-60-percent-stock
+  - crs-2026-status-of-nuclear-programme-unclear
 series:
   title: "Iran's uranium enriched to 60%"
   subtitle: 'IAEA estimates, May 2021 – 13 June 2025. Weapons typically use uranium enriched to about 90%.'
@@ -28,7 +28,7 @@ series:
       label: IAEA Board finds non-compliance
       note: The Board adopts resolution GOV/2025/38 on Iran's non-compliance with its safeguards agreement.
       source: 1
-  source: international-atomic-agency-has-estimated-may
+  source: iaea-2025-stockpile-9247-kg
   readings:
     - id: sixty-percent
       label: Uranium enriched to 60%, kg of uranium

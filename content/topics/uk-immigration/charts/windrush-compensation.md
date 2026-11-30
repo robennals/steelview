@@ -1,13 +1,13 @@
 ---
 formerly: settlement-and-migrant-status/windrush-compensation
 sources:
-  - home-office-line-uks-obligations-under
-  - home-office-identified-people-country-before
-  - home-office-wcs-windrush-overview-quarter
-  - home-office-wcs-value-windrush-compensation
-  - home-office-context-black-peoples-experience
-  - home-office-immigration-act-entitled-people
-  - gov-uk-you-can-apply-if
+  - home-office-2025-euss-and-windrush-out-of-scope
+  - wendy-williams-2020-164-detained-or-removed
+  - home-office-2026-windrush-claims-overview
+  - home-office-2026-windrush-compensation-paid-by-quarter
+  - wendy-williams-2020-context-of-black-experience-since-1948
+  - wendy-williams-2020-1971-act-gave-no-documents
+  - gov-uk-2026-windrush-compensation-eligibility
 series:
   title: 'Windrush compensation paid'
   subtitle: 'Cumulative total since the scheme opened, 2019–2026'
@@ -19,7 +19,7 @@ series:
     to: '2026-08'
     note: >-
       The table reports quarters from Q2 2019 to Q2 2020 and months from July 2020 to August 2026; each quarter is plotted at its last month. The data come from a live operational system, and earlier months are revised between releases.
-  source: home-office-wcs-value-windrush-compensation-2
+  source: home-office-2026-windrush-payments-table-notes
   readings:
     - id: windrush-paid
       label: Cumulative compensation paid

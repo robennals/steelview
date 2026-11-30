@@ -18,7 +18,7 @@ Kansas blocked 31,089 applicants who did not show citizenship documents in time.
 
 ### Texas's ID-number rule for mail ballots cost thousands of voters their vote
 
-In the first primary under its new rule, Texas rejected 12.38% of mail ballots, mostly for a missing or mismatched ID number, and about 90% of the voters rejected did not vote another way. While the rate fell sharply after that first primary, Texas has stayed well above its 2020 rate and the national rate. These were voters already on the list. How an ID rule is written decides who loses a vote.
+In the first primary under its new rule, Texas rejected 12.38% of mail ballots, mostly for a missing or mismatched ID number, and about 90% of the voters rejected did not vote another way. While the rate fell sharply after that first primary, Texas stayed well above its 2020 rate and the national rate in 2022. These were voters already on the list. How an ID rule is written decides who loses a vote.
 
 ### Records checks flag many citizens, so a flag must start a check, not end a registration
 

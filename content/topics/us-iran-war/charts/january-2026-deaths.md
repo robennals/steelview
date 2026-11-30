@@ -1,8 +1,8 @@
 ---
 formerly: iran-government-and-its-people/january-2026-deaths
 sources:
-  - hrana-human-report-adopts-disciplined-human
-  - un-human-january-foundation-martyrs-veterans
+  - hrana-2026-protest-crackdown-deaths
+  - un-hrc-2026-official-protest-toll-3117
 comparison:
   title: "Deaths in Iran's 2025–26 protests"
   subtitle: "By HRANA's category, 28 Dec 2025 – 15 Feb 2026, as of 23 February"

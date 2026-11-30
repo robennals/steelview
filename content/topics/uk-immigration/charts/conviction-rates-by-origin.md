@@ -1,18 +1,18 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/conviction-rates-by-origin
 sources:
-  - malcolm-newsam-we-have-throughout-much
-  - migration-observatory-most-offences-never-lead
-  - migration-observatory-among-largest-individual-nationalities
-  - migration-observatory-note-naturalised-citizens-i
-  - telegraph-via-afghans-seven-times-more
-  - telegraph-via-produced-sex-crime-rate
-  - economist-how-disproportionate-england-wales
-  - migration-observatory-difficult-compare-conviction-rates
-  - migration-observatory-non-citizens-overrepresented-among
-  - information-commissioners-complainant-requested-various-info
-  - london-loves-ministry-justice-has-launched
-  - office-national-geography-name-c2021-eth
+  - newsam-ridgway-2024-asian-as-recorded-description
+  - migration-observatory-2026-non-citizens-13-percent-of-convictions
+  - migration-observatory-2026-conviction-rates-vary-by-nationality
+  - migration-observatory-2026-naturalised-counted-as-british
+  - telegraph-2026-afghans-seven-times-sex-crime-rate
+  - telegraph-2026-economist-says-rate-uncertain
+  - economist-2026-sex-offence-convictions-by-nationality
+  - migration-observatory-2026-conviction-rate-comparison-method
+  - migration-observatory-2026-non-citizens-overrepresented-drugs-fraud
+  - ico-2026-moj-refused-convictions-by-nationality
+  - london-loves-business-2026-moj-fights-foreign-crime-data-release
+  - ons-2022-telford-ethnic-groups
 figure:
   kind: estimateRange
   title: 'Conviction rates by nationality'

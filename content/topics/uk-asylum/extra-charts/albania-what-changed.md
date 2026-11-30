@@ -1,11 +1,11 @@
 ---
 formerly: channel-crossings-and-irregular-arrivals/albania-what-changed
 sources:
-  - migration-observatory-difficult-attribute-fall-albanian
-  - migration-observatory-december-uk-albanian-governments
-  - migration-observatory-albanians-detected-arrived-six
-  - migration-observatory-indeed-most-returns-small
-  - migration-observatory-almost-half-uks-initial
+  - migration-observatory-2025-albania-fall-not-just-deal
+  - migration-observatory-2025-uk-albania-returns-deal
+  - migration-observatory-2025-albanian-arrivals-may-to-october
+  - migration-observatory-2025-76pc-boat-returns-albania
+  - migration-observatory-2025-albanian-grants-fell-to-3pc
 figure:
   kind: dataTable
   title: 'Albanian arrivals and the returns deal'

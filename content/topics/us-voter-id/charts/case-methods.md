@@ -1,29 +1,29 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/case-methods
 sources:
-  - us-department-d-election-crimes-illinois
-  - us-court-october-appellant-other-election
-  - us-court-including-defendant-cusack-falsely
-  - us-court-dead-awaken-just-time
-  - us-court-ballots-cast-precinct-were
-  - us-court-about-evening-half-hour
-  - us-court-she-saw-drummond-put
-  - supreme-court-petitioners-case-albert-siebold
-  - supreme-court-infamous-examples-abound-new
-  - supreme-court-while-brief-indicates-record
-  - supreme-court-first-charges-conspiracy-two
-  - supreme-court-first-count-indictment-alleged
-  - supreme-court-indictment-charged-general-election
-  - supreme-court-now-appears-however-out
-  - us-court-johnson-also-filed-under
-  - jstor-daily-when-kennedy-won-state
-  - us-department-e-election-fraud-cases
-  - us-court-appeal-followed-reasons-stated
-  - supreme-court-votes-personally-cast-election
-  - north-carolina-yet-substantial-record-before
-  - new-jersey-judge-ernest-caposela-today
-  - washington-post-requirements-show-id-polls
-  - commission-federal-there-no-evidence-extensive
+  - doj-1985-chicago-58-convicted
+  - seventh-circuit-1985-olinger-judges-cast-ballots
+  - seventh-circuit-1985-howard-false-registrations
+  - seventh-circuit-1987-chicago-ghost-voters
+  - eighth-circuit-1939-devoe-returns-falsified
+  - eighth-circuit-1937-luteran-150-names-added
+  - eighth-circuit-1937-walker-ballot-stuffing
+  - scotus-1879-siebold-baltimore-ballot-stuffing
+  - scotus-2008-crawford-tammany-repeat-voting
+  - scotus-2008-crawford-scattered-in-person-fraud
+  - scotus-1915-mosley-officials-discarded-votes
+  - scotus-1941-classic-louisiana-primary-fraud
+  - scotus-1944-saylor-ballot-stuffing-kentucky
+  - scotus-1974-anderson-west-virginia-vote-fraud
+  - fifth-circuit-1948-johnson-claims-more-illegal-votes
+  - jstor-daily-2016-illinois-1960-recount-findings
+  - doj-1984-election-fraud-cases
+  - eighth-circuit-1988-townsley-absentee-fraud
+  - indiana-supreme-court-2004-east-chicago-absentee-fraud
+  - nc-board-2019-ninth-district-corrupted-by-fraud
+  - nj-globe-2020-paterson-new-election-ordered
+  - levitt-2014-31-impersonation-incidents
+  - carter-baker-2005-no-evidence-extensive-fraud
 comparison:
   title: Twenty fraud cases by method
   subtitle: '1878–2020, and whether a polling-place ID check would reach each'

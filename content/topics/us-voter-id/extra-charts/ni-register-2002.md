@@ -2,8 +2,8 @@
 formerly: voter-id-rules-in-the-us-and-abroad/ni-register-2002
 sources:
   # 30
-  - electoral-commission-we-concluded-reduction-could
-  - electoral-commission-means-one-voters-who
+  - electoral-commission-2003-ni-register-drop-reasons
+  - electoral-commission-2024-one-in-1200-turned-away
 comparison:
   title: "Northern Ireland's electoral register"
   subtitle: 'Before and after the first canvass under the 2002 Act'

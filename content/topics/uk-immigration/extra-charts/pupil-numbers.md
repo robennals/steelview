@@ -1,16 +1,16 @@
 ---
 formerly: immigration-housing-and-public-services/pupil-numbers
 sources:
-  - migration-advisory-education-migrant-children-children
-  - department-education-there-has-been-decrease
-  - department-education-there-fewer-pupils-primary
-  - department-education-pupil-recorded-have-english
-  - nuffield-trust-despite-remaining-below-previous
-  - nuffield-trust-gps-themselves-make-up
-  - nuffield-trust-when-taking-account-relative
-  - nhs-england-publication-includes-excel-bulletin
-  - office-budget-steep-rises-health-spending
-  - department-education-after-adjusting-inflation-funding
+  - migration-advisory-committee-2018-no-loss-of-school-choice
+  - dfe-2026-pupils-down-112200
+  - dfe-2026-fewer-pupils-after-2012-birth-peak
+  - dfe-2026-eal-not-a-proficiency-measure
+  - nuffield-trust-2026-gp-numbers-rising
+  - nuffield-trust-2026-gp-registrars-up-3309
+  - nuffield-trust-2026-patients-per-gp-by-area
+  - nhs-england-2026-gp-workforce-bulletin-scope
+  - obr-2024-health-spending-3500-per-person
+  - dfe-2026-real-school-funding-per-pupil
 series:
   title: 'Pupils in state-funded schools'
   subtitle: 'England, January census, 2016 to 2026'
@@ -22,7 +22,7 @@ series:
     to: '2026'
     note: >-
       The data set published with the 2025/26 release covers 2015/16 to 2025/26 (census years 2016 to 2026). "Nursery, special and alternative provision" is the published state-funded total minus primary and secondary, and covers state-funded nursery, special and alternative provision schools and non-maintained special schools. The 112,200 fall quoted by DfE includes independent schools.
-  source: department-education-pupil-characteristics-number-pupils
+  source: dfe-2026-pupils-by-free-meals-table
   readings:
     - id: pupils
       label: Pupils by phase

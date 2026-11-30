@@ -1,10 +1,10 @@
 ---
 formerly: asylum-claims-and-decisions/grant-rate-by-nationality
 sources:
-  - home-office-among-top-nationalities-receiving
-  - home-office-grant-rate-syrian-nationals
-  - migration-observatory-decline-overall-grant-rates
-  - home-office-asy-d02-asylum-initial
+  - home-office-2026-sudan-eritrea-highest-grant-rates
+  - home-office-2026-syrian-grant-rate-98-to-10pc
+  - migration-observatory-2026-naba-may-cut-grant-rates
+  - home-office-2026-initial-decisions-dataset
 figure:
   kind: barChart
   title: 'UK grant rate by nationality'

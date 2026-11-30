@@ -1,9 +1,9 @@
 ---
 formerly: work-and-study-routes/sponsor-revocations
 sources:
-  - migration-advisory-underfunding-consequential-low-pay
-  - home-office-between-july-june-licences
-  - home-office-licences-have-been-revoked
+  - migration-advisory-committee-2023-low-pay-drives-care-exploitation
+  - home-office-2025-1948-sponsor-licences-revoked
+  - home-office-2025-reasons-licences-revoked
 series:
   title: UK sponsor licences revoked
   subtitle: Number by route, and the Skilled Worker revocation rate, 2012–2025
@@ -20,7 +20,7 @@ series:
       label: Administrative revocations counted
       note: >-
         Home Office: "Following a review of the definitions used in producing this data, there has been a change in the way this data is reported from Q2 2016. Figures now include administrative revocations and the suspension of a licence when an immediate revocation is completed. This means that these figures are not directly comparable to those published previously."
-  source: uk-visas-sc-action-taken-against
+  source: ukvi-2026-action-against-sponsors-table
   readings:
     - id: revocations
       label: Licences revoked
@@ -159,7 +159,7 @@ series:
       label: Registered sponsors
       unit: count
       valueLabel: Sponsors registered at the end of the year
-      source: uk-visas-sp-number-sponsoring-organisations
+      source: ukvi-2026-registered-sponsors-table
       lines:
         - name: Skilled Worker
           coverage:

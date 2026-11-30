@@ -1,14 +1,14 @@
 ---
 formerly: voter-roll-maintenance/series
 sources:
-  - u-s-between-close-registration-general-3
-  - u-s-because-registration-removal-can
-  - u-s-between-close-registration-general
-  - u-s-caused-removal-nearly-million
-  - u-s-states-responded-portion-survey
-  - u-s-states-responded-survey-reported
-  - supreme-court-held-process-ohio-uses-2
-  - u-s-most-common-reasons-removal
+  - eac-2025-21-million-removed-2022-2024
+  - eac-2025-removals-take-two-cycles
+  - eac-2021-18-million-removed-2018-2020
+  - eac-2009-12-7-million-removed-2006-2008
+  - eac-2007-13-million-removed-2004-2006
+  - eac-2005-12-5-million-removed-2002-2004
+  - scotus-2018-husted-ohio-process-upheld
+  - eac-2025-most-common-removal-reasons
 series:
   title: 'Voter records removed'
   subtitle: 'Per two-year cycle, US, 2004–2024'
@@ -34,7 +34,7 @@ series:
       label: 'Husted v. A. Philip Randolph Institute'
       note: 'The Supreme Court upholds Ohio''s use of non-voting as the trigger for a confirmation notice, followed by removal after two federal elections without a reply or a vote.'
       source: 7
-  source: u-s-states-also-reported-data
+  source: eac-2025-21-million-records-removed
   readings:
     - id: removals-count
       label: Records removed

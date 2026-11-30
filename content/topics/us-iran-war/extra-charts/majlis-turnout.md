@@ -2,7 +2,7 @@
 formerly: iran-government-and-its-people/majlis-turnout
 sources:
   # 24
-  - al-jazeera-country-saw-voter-turnout
+  - al-jazeera-2024-majlis-turnout-lowest-since-1979
 figure:
   kind: barChart
   title: "Turnout in Iran's parliamentary elections"

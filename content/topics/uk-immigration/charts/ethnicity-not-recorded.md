@@ -1,16 +1,16 @@
 ---
 formerly: crime-terrorism-and-group-exploitation/ethnicity-not-recorded
 sources:
-  - home-office-these-data-show-child
-  - home-office-suggests-greater-manchester-least
-  - home-office-data-reflects-operational-decision
-  - home-office-audit-took-same-published
-  - home-office-vkpp-report-notes-ethnicity
-  - home-office-instead-examining-whether-there
-  - home-office-july-telford-independent-inquiry
-  - independent-inquiry-none-areas-examined-kept
-  - independent-inquiry-unclear-whether-misplaced-sense
-  - independent-inquiry-durham-data-provided-showed
+  - casey-2025-greater-manchester-suspects-twice-as-asian
+  - casey-2025-greater-manchester-asian-overrepresentation
+  - casey-2025-1173-suspects-ethnicity-recorded
+  - casey-2025-ethnicity-unknown-changes-breakdown
+  - casey-2025-vkpp-ethnicity-recorded-for-31-percent
+  - casey-2025-organisations-avoided-ethnicity-topic
+  - casey-2025-telford-up-to-1000-children
+  - iicsa-2022-no-area-kept-ethnicity-data
+  - iicsa-2022-political-correctness-may-inhibit-data
+  - iicsa-2022-suspect-ethnicity-often-unrecorded
 figure:
   kind: barChart
   title: 'Abuse suspects with no ethnicity recorded'

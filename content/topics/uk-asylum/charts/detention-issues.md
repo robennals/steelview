@@ -1,16 +1,16 @@
 ---
 formerly: removals-and-what-stops-them/detention-issues
 sources:
-  - home-office-most-people-detained-following
-  - home-office-asylum-applications-were-most
-  - home-office-same-time-there-has
-  - home-office-between-there-has-also
-  - home-office-table-2a-number-proportion
-  - home-office-reasons-release-can-complicated
-  - home-office-fnos-who-left-detention
-  - home-office-article-rights-also-used
-  - home-office-more-than-people-detained
-  - house-commons-article-prohibits-torture-inhuman
+  - home-office-2021-73pc-detainees-raised-issue
+  - home-office-2021-asylum-claims-top-detention-issue
+  - home-office-2021-fewer-detainees-rights-claims
+  - home-office-2021-more-detainees-referred-modern-slavery
+  - home-office-2021-detention-issues-raised-table
+  - home-office-2021-release-reasons-complicated
+  - home-office-2021-fno-detention-issues-appeals
+  - home-office-2025-86pc-rights-claims-released-full
+  - home-office-2025-2-in-5-detainees-slavery-referrals
+  - house-of-commons-library-2025-article-3-absolute
 comparison:
   title: 'Issues raised in immigration detention'
   subtitle: 'Share of 2019 UK detentions after immigration offences'

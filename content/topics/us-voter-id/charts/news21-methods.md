@@ -1,7 +1,7 @@
 ---
 formerly: election-fraud-and-voter-exclusion-history/news21-methods
 sources:
-  - news21-news21-analysis-alleged-election
+  - news21-2012-10-impersonation-cases-found
 comparison:
   title: News21's alleged fraud cases by type
   subtitle: '2000–2012, from public records requests to all 50 states'

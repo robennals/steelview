@@ -2,9 +2,9 @@
 formerly: opinion-and-confidence-in-elections/election-officials-2026
 sources:
   # 24
-  - brennan-center-brennan-center-research-department
-  - brennan-center-brennan-center-research-department-2
-  - brennan-center-brennan-center-research-department-3
+  - brennan-center-2026-officials-32-percent-threatened
+  - brennan-center-2025-officials-38-percent-threatened
+  - brennan-center-2024-officials-36-percent-threatened
 figure:
   kind: barChart
   title: What local election officials report

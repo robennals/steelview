@@ -1,11 +1,11 @@
 ---
 formerly: asylum-claims-and-decisions/recognition-by-nationality
 sources:
-  - eurostat-among-citizenships-highest-number
-  - migration-observatory-since-uk-has-had
-  - eurostat-first-instance-decisions-applications
-  - home-office-asy-d02-asylum-initial
-  - home-office-table-small-boat-arrivals-2
+  - eurostat-2026-recognition-rates-by-citizenship
+  - migration-observatory-2026-uk-grants-above-eu-by-nationality
+  - eurostat-2026-first-instance-decisions-dataset
+  - home-office-2026-initial-decisions-dataset
+  - home-office-2026-boat-claims-and-withdrawals-table
 figure:
   kind: barChart
   title: 'UK and EU27 grant rates by nationality'
