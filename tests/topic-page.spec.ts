@@ -268,7 +268,8 @@ test('on a phone, a viewpoint fits the card showing, with no empty space', async
 test('on a phone, a short bar chart takes the height it needs, neither clipped nor padded', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(TOPIC);
-  const viewpoint = await openViewpoint(page, 'blame-underinvestment');
+  // Its first card is the short bar chart of lifetime contribution by visa route.
+  const viewpoint = await openViewpoint(page, 'contribute-and-earn');
   await expect(viewpoint.locator('.sv-comparison__rows').first()).toBeAttached();
   const slides = viewpoint.locator('.sv-walk__chart:has(.sv-comparison__rows)');
   expect(await slides.count()).toBeGreaterThan(0);
