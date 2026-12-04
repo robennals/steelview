@@ -4,6 +4,8 @@ sources:
   - channel-4-2016-icm-poll-of-1081-muslims-method
   - henry-jackson-society-2024-muslim-poll-method
   - kashyap-lewis-2012-survey-sample-method
+  - kashyap-lewis-2012-muslim-youth-liberalising-attitudes
+  - kashyap-lewis-2012-muslim-youth-conservative-on-homosexuality
 figure:
   kind: dataTable
   title: 'Polls of British Muslim attitudes'
@@ -20,6 +22,7 @@ figure:
     - {"poll": "Faith Matters survey, 2009", "method": {"value": "480 face-to-face interviews, with \"an overall high rate of non-response at 79 percent\"", "sources": [3]}, "limit": "Only areas at least 10% Muslim; old and small, with high non-response"}
 observationMarks:
   attitude-survey-methods: {rows: ["ICM for Channel 4, 2015", "J.L. Partners for the Henry Jackson Society, 2024", "Faith Matters survey, 2009"]}
+  attitudes-generations: {rows: ["Faith Matters survey, 2009"]}
 ---
 ## Observations {#attitude-polls--observations-attitude-polls}
 
@@ -30,3 +33,7 @@ observationMarks:
 - **Faith Matters survey, 2009 (Kashyap and Lewis):** 480 interviews in areas at least 10% Muslim, with 79 percent non-response; old and small. [3](#source-attitude-polls-3)
 
 No British Social Attitudes or European Social Survey series of these attitudes by religion and generation was found.
+
+### The evidence on generations is thin and mixed {#attitude-polls--attitudes-generations}
+
+The one academic study comparing generations, from 2009, found young Muslims more liberal than their elders on gay marriage, with 74 percent supporting same-sex marriage or civil unions, but the most conservative of any group on the morality of homosexuality. No repeated survey tracks these attitudes across generations. [4](#source-attitude-polls-4) [5](#source-attitude-polls-5)

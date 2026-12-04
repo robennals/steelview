@@ -1378,9 +1378,9 @@ derivedFigures:
 ---
 ## Observations {#conviction-rates-by-origin--observations-conviction-rates-by-origin}
 
-### Adjusted for age and sex, Afghans were convicted of sex offences at seven times the British rate {#conviction-rates-by-origin--afghan-sex-offence-rate}
+### Adjusted for age and sex, Afghans were cautioned or convicted of sex offences at seven times the British rate {#conviction-rates-by-origin--afghan-sex-offence-rate}
 
-In 2020–22, after adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the rate of British citizens, people from the Middle East and north Africa at about three times and sub-Saharan Africans at about twice; EU and East Asian nationals were below the British rate. [5](#source-conviction-rates-by-origin-5) [6](#source-conviction-rates-by-origin-6) The Economist called its figure "still uncertain", saying it "may be skewed by a few serial offenders" and by reporting and detection rates. [6](#source-conviction-rates-by-origin-6)
+In 2020–22, after adjusting for age and sex, Afghan nationals were cautioned or convicted of sex offences at seven times the rate of British citizens, people from the Middle East and north Africa at about three times and sub-Saharan Africans at about twice; EU and East Asian nationals were below the British rate. [5](#source-conviction-rates-by-origin-5) [6](#source-conviction-rates-by-origin-6) The Economist called its figure "still uncertain", saying it "may be skewed by a few serial offenders" and by reporting and detection rates. [6](#source-conviction-rates-by-origin-6)
 
 ### Rates vary widely by nationality {#conviction-rates-by-origin--rates-vary-by-nationality}
 
