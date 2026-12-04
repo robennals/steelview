@@ -1,0 +1,231 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+summary:
+  verification:
+    status: verified
+    textHash: e71dd34048e6
+    checkedAt: 2026-12-04
+    notes:
+      - '"Choices Britain made" is the viewpoint''s reading of the cards: too few doctors trained, care pay among the lowest in rich countries, and too little building. The fourth card grants that migration added most of the new demand for homes; the Migration Advisory Committee estimates the price effect in countries like the UK as modest.'
+cards:
+  - heading: Health and care drove the surge in work visas
+    visual:
+      cite: "#chart-uk-work-visas-issued/health-and-care-drove-the-rise"
+      kind: series
+      title: UK work visas issued
+    citations:
+      - phrase: work visas, counting family members, roughly tripled, to 613,627
+        href: "#chart-uk-work-visas-issued/health-and-care-drove-the-rise"
+      - phrase: which the government opened to care workers in 2022 to boost the care workforce
+        quotes:
+          - id: home-office-2026-work-visas-peaked-at-613627
+            highlight: Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce
+      - phrase: Students, Ukrainians and Hong Kongers also came in large numbers
+        href: "#chart-routes/peak-by-route"
+    verification:
+      status: verified
+      textHash: 373ae415276a
+      checkedAt: 2026-12-04
+      notes:
+        - '"About four-fifths" is calculated from the chart''s lines: work visas rose by 421,068 from 2019 to 2023, and Health and Care Worker visas by 348,157. Both counts include dependants, who outnumbered main applicants on the Health and Care route at the peak.'
+        - Health and care visas were about 38% of all work visas issued from 2021 to 2025, and work was one of several large routes in net migration, alongside study, the Ukraine and Hong Kong schemes and asylum. The card claims only the surge in work visas.
+  - heading: Britain trained too few doctors for an ageing population, and recruited the rest abroad
+    visual:
+      cite: "#chart-foreign-trained-doctors/uk-doctor-reliance"
+      kind: comparison
+      title: Foreign-trained doctors across the OECD
+    citations:
+      - phrase: Britain has two and a half times as many people aged 90 or over as in 1991
+        quotes:
+          - id: ons-2026-uk-population-1971-2025-by-age
+            highlight:
+              - Age | Sex | Mid-2025 | Mid-2021 | Mid-2011 | Mid-2001 | Mid-1991 | Mid-1971
+              - 90 and over | Persons | 645343 | 597847 | 485891 | 376806 | 247785 | 126701
+      - phrase: fewer doctors per person than Germany, France, Italy, Spain, Sweden, Denmark or Norway
+        quotes:
+          - id: oecd-2026-doctors-nurses-per-1000
+            highlight:
+              - "| GBR | 1.98 | 2.65 | 2.95 | 3.36 | 3.49 |"
+              - "| DEU | 3.25 | 3.71 | 4.39 | 4.66 | 4.75 |"
+              - "| FRA | 3.02 | 3.04 | 3.16 | 3.89 | 3.94 |"
+              - "| SWE | 3.03 | 3.81 | 4.29 | 4.63 | 4.66 |"
+              - "| DNK | 2.91 | 3.73 | 4.25 | 4.56 | 4.66 |"
+              - "| ITA | 3.44 | 3.78 | 4.05 | 5.65 | 5.75 |"
+              - "| ESP | 3.14 | 3.76 | 4.41 | 4.39 | 4.64 |"
+              - "| NOR | 3.38 | 4.11 | 4.58 | 4.97 | 5.07 |"
+      - phrase: In 2000 it trained two-thirds as many new doctors per person as Germany; it trains about as many now
+        quotes:
+          - id: oecd-2026-medical-nursing-graduates
+            highlight:
+              - "| GBR | 7.53 | 13.53 | 13.1 | 13.51 |  |"
+              - "| DEU | 11.15 | 12.1 | 12.32 | 12.48 | 12.23 |"
+      - phrase: nearly two in five of its doctors trained abroad, about twice the rich-country average
+        href: "#chart-foreign-trained-doctors/uk-doctor-reliance"
+      - phrase: the NHS's own plan says it relies on overseas recruitment more than other health systems
+        quotes:
+          - id: nhs-england-2023-ltwp-international-reliance
+            highlight: The NHS is particularly reliant on international recruitment to fill workforce gaps and deliver patient care in comparison to other healthcare systems globally.
+    verification:
+      status: verified
+      textHash: a22acc86be00
+      checkedAt: 2026-12-04
+      notes:
+        - Doctors per 1,000 people are OECD figures for 2024. Canada has fewer than Britain; the card names only the European comparators.
+        - Medical graduates per 100,000 people were 7.5 in Britain and 11.2 in Germany in 2000, and 13.5 and 12.5 in 2022. "Too late to close the gap" and "So" are the card's inference from fewer doctors per person and a training rate that only recently caught up.
+        - The chart's share trained abroad is 38.3% for England and Wales in 2023, against an OECD average of 20%; the OECD's 2024 UK figure is 40%.
+  - heading: Britain pays care workers less than almost any rich country, and recruited abroad rather than raise pay
+    visual:
+      cite: "#chart-care-worker-pay/uk-care-pay-among-lowest"
+      kind: comparison
+      title: Care worker pay across rich countries
+    citations:
+      - phrase: Most rich countries rely on care workers born abroad, and before the care visa Britain's share was about average
+        quotes:
+          - id: oecd-2023-foreign-born-ltc-share-2021
+            highlight:
+              - In the OECD on average, 26% of LTC workers are foreign-born compared to 20% across all employment sectors.
+              - "| United Kingdom | 24.4 | 18.0 |"
+      - phrase: its residential care workers earned 56% of the average wage, against 71% across rich countries, and of 28 countries compared only the United States paid less
+        href: "#chart-care-worker-pay/uk-care-pay-among-lowest"
+      - phrase: At that pay fewer British people took up care work
+        quotes:
+          - id: skills-for-care-2026-fewer-british-starters
+            highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles.
+          - id: kings-fund-2026-overseas-recruitment-filled-vacancies
+            highlight: pay remains a significant factor in domestic recruitment.
+      - phrase: from 2022 to 2024 about 185,000 people came from abroad to start care jobs
+        quotes:
+          - id: kings-fund-2026-overseas-recruitment-filled-vacancies
+            highlight: Between March 2022 and March 2024, around 185,000 people started direct care roles after arriving in the UK from abroad
+    verification:
+      status: verified
+      textHash: 9aae5cb437eb
+      checkedAt: 2026-12-04
+      notes:
+        - The pay comparison is the OECD's, for 2018, and its "personal care workers" include childcare workers. The Migration Advisory Committee's own comparison, on a different measure, also puts the UK below the EU (71% of average earnings against 79%).
+        - The UK's foreign-born share of long-term care workers is for 2019, before the care visa; England's share of care posts held by non-British workers reached 33% in 2025/26.
+        - The card does not say care is underfunded. Public spending on long-term care is 1.76% of GDP in the UK, above the OECD average (extra quote oecd-2026-public-long-term-care-spending); the claim rests on pay.
+  - heading: The extra people needed homes, and Britain did not build enough to make room
+    visual:
+      cite: "#chart-homes-against-households/building-below-household-growth"
+      kind: barChart
+      title: Homes added against households projected
+    citations:
+      - phrase: Since 2005, about two-thirds of Britain's population growth came from net migration
+        quotes:
+          - id: migration-observatory-2026-migration-share-of-population-growth
+            highlight: More than half (68%) of the increase in the UK population between 2005 and 2024 was due to the direct contribution of net migration.
+      - phrase: households grew in step
+        quotes:
+          - id: ons-2026-families-households-size-1996-2025
+            highlight: Average household size (number of people) | 2.36 | 2.37 | 2.36 | 2.38 | 2.42
+      - phrase: England is adding fewer homes a year than the households it expects
+        href: "#chart-homes-against-households/building-below-household-growth"
+      - phrase: has 439 homes per 1,000 people, against 517 across the EU
+        quotes:
+          - id: mhclg-2026-dwelling-stock-1971-2025
+            highlight: 31 March | 2025 | 16566508 | 5030301 | 2628731 | 1572661 | 28150 | 25826351
+          - id: ons-2026-uk-population-1971-2025-by-age
+            highlight: Mid-2025 | 58834812 | 28840455 | 29994357
+          - id: oecd-2024-dwellings-per-1000-inhabitants
+            highlight: below the EU average of 517 dwellings per thousand inhabitants in 2022
+    verification:
+      status: verified
+      textHash: f000030d7ce4
+      checkedAt: 2026-12-04
+      notes:
+        - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.
+        - 439 homes per 1,000 people is England's 2025 dwelling stock over its mid-2025 population, calculated here; it was 441 in 2021, so building has kept homes per person about flat. The EU average is for 2022.
+        - '"More people need not mean more expensive homes if a country builds for them" is the card''s premise. Even with no net migration, England projects 1.13 million more households by 2032 as its people age (chart household-growth-by-variant).'
+  - heading: The care workers came because Britain asked, yet they are treated as the problem
+    visual:
+      cite: "#chart-sponsor-revocations/revocations-at-a-record"
+      kind: series
+      title: UK sponsor licences revoked
+    citations:
+      - phrase: Every overseas care worker needed an employer licensed to sponsor them
+        quotes:
+          - id: kings-fund-2026-overseas-recruitment-filled-vacancies
+            highlight: changes to government immigration policy in February 2022 enabled overseas care workers to take up care worker roles in the UK providing they had a licensed sponsor and the role had a salary of at least £20,480.
+      - phrase: the Home Office cancelled a record number of employers' licences, for reasons including underpaying workers
+        quotes:
+          - id: home-office-2025-1948-sponsor-licences-revoked
+            highlight: Between July 2024 and June 2025, 1,948 licences allowing companies to bring in migrant workers were revoked – more than double the number in the previous 12 months (937).
+          - id: home-office-2025-reasons-licences-revoked
+            highlight: underpayment of workers
+      - phrase: Britain closed the care visa to new overseas applicants in July 2025
+        quotes:
+          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
+            highlight: the closure of the Health and Care Worker visa route to new overseas applicants from July 2025
+      - phrase: proposes that care workers already here wait fifteen years to settle, rather than five
+        quotes:
+          - id: home-office-2025-changes-apply-to-everyone-without-ilr
+            highlight: we propose to apply these changes to everyone in the country today who has not already received indefinite leave to remain.
+          - id: migration-observatory-2026-standard-wait-five-to-ten-years
+            highlight:
+              - the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years
+              - Migrants on the Skilled Worker route in low or middle-skilled occupations (below RQF level 6) would have to wait fifteen years before applying for settlement.
+    verification:
+      status: verified
+      textHash: a4fe19dc19a6
+      checkedAt: 2026-12-04
+      notes:
+        - '"Treated as the problem" is the viewpoint''s reading. The government gave the growth in visa numbers and concerns about exploitation as its reasons for closing the route.'
+        - Revocations are a record in number; as a share of the much larger number of licensed employers, the chart shows them back at their mid-2010s level.
+        - The quote on fifteen years names Skilled Workers below RQF level 6, not care by name; care workers are an RQF 3 occupation. These are proposals, not yet rules.
+  - heading: The children of earlier migrants are doing well
+    visual:
+      cite: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
+      kind: comparison
+      title: GCSE results by ethnic group
+    citations:
+      - phrase: Most minority groups outscore White British pupils at GCSE
+        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
+      - phrase: minority pupils go to university at higher rates
+        quotes:
+          - id: dfe-2025-minorities-more-likely-to-go-to-university
+            highlight: Recent research shows that young people from almost all ethnic minority backgrounds were more likely to go to university by age 19 than White British pupils.
+      - phrase: Segregation between neighbourhoods fell for every ethnic group from 1991 to 2021
+        quotes:
+          - id: catney-2023-segregation-declined-for-all-groups
+            highlight:
+              - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
+              - between 1991 and 2021
+      - phrase: About four in five adults say people from different backgrounds get on well where they live
+        quotes:
+          - id: dcms-2026-81-percent-say-backgrounds-get-along
+            highlight: 81% of adults agreed that their local area is a place where people from different backgrounds get along well together
+      - phrase: recent arrivals are the most likely to struggle with English
+        quotes:
+          - id: ons-2023-most-migrants-speak-english-well
+            highlight: Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well.
+      - phrase: people who came long ago are far more likely to speak it as their main language
+        quotes:
+          - id: ons-2023-english-main-language-by-arrival
+            highlight: the residents who arrived earliest were more likely to have English as a main language, with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
+    verification:
+      status: verified
+      textHash: 9e15c6745f94
+      checkedAt: 2026-12-04
+      notes:
+        - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
+  - heading: So train doctors, pay carers, and build homes
+    citations:
+      - phrase: train more of its own doctors, as the NHS's own plan proposes
+        quotes:
+          - id: nhs-england-2023-ltwp-international-reliance
+            highlight: Double the number of medical school training places, taking the total number of places up to 15,000 a year by 2031/32
+      - phrase: fund care so it can pay enough to hire at home, as the government's migration advisers recommend
+        quotes:
+          - id: mac-2022-pay-premium-recommendation
+            highlight:
+              - Higher pay across the rest of the UK is a prerequisite to attract and retain workers in social care.
+              - We therefore recommend that the Government introduces a fully funded minimum rate of pay for care workers in England that is above the NLW, where care is being provided through public funds.
+    verification:
+      status: verified
+      textHash: aed80326447e
+      checkedAt: 2026-12-04
+      notes:
+        - The NHS plan covers England. The closing sentence is the viewpoint's value judgement.

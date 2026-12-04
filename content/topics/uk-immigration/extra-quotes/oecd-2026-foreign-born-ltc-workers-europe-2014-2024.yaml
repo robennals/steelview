@@ -1,0 +1,42 @@
+quote: |-
+  The portrait emerging from the EU LFS is that foreign-born working in LTC – excluding domestic workers who may do LTC tasks – make a substantial share of the LTC workforce in several of the countries covered. Across 26 European OECD countries, the share of foreign-born workers increased by 7 p.p. over ten years – from 14% in 2014 to 21% in 2024. However, this varies between countries. In Luxembourg, Sweden, Ireland and Switzerland this trend was particularly strong with four out of every ten long-term care workers being foreign-born but in Türkiye, Lithuania and Poland foreign-born workers represented less than 2% of the workforce (OECD, 2025[1]). Note, that this figure is likely underreported for Luxembourg as the LFS may not capture non-resident cross-border workers, a significant component of the workforce. ... Figure 4.2. Share of foreign-born and overall workers in LTC occupations as identified by the EU LFS (per cent; StatLink data, rounded to one decimal)
+  | Country | LTC workers, 2014 | LTC workers, 2024 | All workers, 2024 |
+  | Luxembourg | 36.0 | 43.5 | 62.5 |
+  | Sweden | 25.2 | 42.8 | 24.5 |
+  | Ireland | 19.6 | 41.3 | 30.8 |
+  | Switzerland | 34.9 | 41.0 | 36.3 |
+  | Austria | 26.3 | 33.8 | 25.8 |
+  | Spain | 20.4 | 33.3 | 22.6 |
+  | Italy | 23.0 | 32.8 | 15.4 |
+  | Germany | 19.7 | 30.2 | 21.9 |
+  | Iceland | 12.5 | 29.5 | 19.1 |
+  | Norway | 17.0 | 27.1 | 22.5 |
+  | Portugal | 10.9 | 23.0 | 14.6 |
+  | Belgium | 12.2 | 21.5 | 20.8 |
+  | EU LFS 26 | 14.1 | 20.6 | 16.5 |
+  | Greece | 13.9 | 18.9 | 7.5 |
+  | Estonia | 17.2 | 17.9 | 13.4 |
+  | Croatia | 13.3 | 17.4 | 10.9 |
+  | France | 12.3 | 17.4 | 13.2 |
+  | Finland | 6.5 | 17.1 | 11.3 |
+  | Netherlands | 12.1 | 16.4 | 15.8 |
+  | Slovenia | 6.5 | 15.4 | 13.3 |
+  | Denmark | 11.8 | 15.1 | 12.1 |
+  | Latvia | 14.4 | 11.2 | 8.4 |
+  | Czechia | 1.6 | 3.2 | 6.5 |
+  | Türkiye | 1.4 | 1.2 | 2.7 |
+  | Poland | 0.0 | 1.1 | 2.4 |
+  | Hungary | 3.7 | 0.9 | 3.4 |
+  | Lithuania | 7.0 | 0.6 | 2.2 |
+  | Bulgaria | 0.6 | 0.4 | 0.4 |
+  | Slovak Republic | 0.5 | 0.4 | 1.1 |
+  | Romania | 0.0 | 0.0 | 0.4 |
+  Note: EU 26 is an unweighted average. "All workers" refers to share of migrants in total employed population.
+  Source: OECD (2025[1]), Health at a Glance 2025: OECD Indicators, https://doi.org/10.1787/8f9e3f98-en (originally from EU Labour Force Survey).
+stance: complicates
+title: 'International Migration Outlook 2026, Chapter 4: International recruitment and retention of migrant long-term care workers'
+url: https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/international-recruitment-and-retention-of-migrant-long-term-care-workers_6f501ce9.html
+fileUrl: https://stat.link/b93ut6
+localFile: datasets/oecd.org/fig4-2-b93ut6.xlsx
+publisher: OECD
+date: 2026-11

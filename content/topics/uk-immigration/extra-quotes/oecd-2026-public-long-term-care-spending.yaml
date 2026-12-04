@@ -1,0 +1,45 @@
+quote: |-
+  Total long-term care expenditure (health and social, LTC_TOT), government/compulsory schemes (HF1), percentage of GDP
+  | REF_AREA | 2013 | 2019 | 2023 |
+  | GBR | 1.608 | 1.59 | 1.76 |
+  | NLD | 3.843 | 3.74 | 3.907 |
+  | SWE | 3.325 | 3.311 | 3.456 |
+  | DNK | 2.953 | 2.991 | 2.944 |
+  | FIN | 2.393 | 2.108 | 2.861 |
+  | BEL | 2.11 | 2.311 | 2.071 |
+  | JPN | 1.912 | 1.925 | 1.969 |
+  | FRA | 1.832 | 1.803 | 1.835 |
+  | DEU | 1.167 | 1.55 | 1.769 |
+  | CAN | 1.575 | 1.702 | 1.899 |
+  | AUS | 0.188 | 1.264 | 1.572 |
+  | AUT | 1.172 | 1.147 | 1.172 |
+  | IRL | 1.77 | 1.208 | 1.208 |
+  | USA | 0.889 | 0.991 | 0.96 |
+  | ESP | 0.731 | 0.77 | 0.779 |
+  | ITA | 0.701 | 0.661 | 0.624 |
+  ...
+  Same series, US dollars per person, PPP converted, current prices
+  | REF_AREA | 2013 | 2019 | 2023 |
+  | GBR | 597.418 | 734.05 | 1087.002 |
+  | NLD | 1801.675 | 2223.985 | 3173.065 |
+  | SWE | 1436.274 | 1749.819 | 2353.107 |
+  | DNK | 1297.569 | 1661.26 | 2166.946 |
+  | FIN | 956.178 | 1064.951 | 1788.009 |
+  | BEL | 889.051 | 1237.133 | 1475.529 |
+  | JPN | 780.555 | 837.899 | 1092.087 |
+  | FRA | 731.008 | 891.803 | 1160.73 |
+  | DEU | 535.642 | 920.836 | 1356.963 |
+  | CAN | 669.634 | 832.852 | 1202.032 |
+  | AUS | 88.043 | 650.664 | 1148.774 |
+  | AUT | 538.501 | 649.414 | 867.903 |
+  | IRL | 752.813 | 954.867 | 1397.128 |
+  | USA | 473.705 | 646.592 | 792.618 |
+  | ESP | 224.188 | 319.426 | 443.217 |
+  | ITA | 243.957 | 291.303 | 381.677 |
+stance: contests
+title: 'OECD Health Statistics: Health expenditure and financing (System of Health Accounts)'
+url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_SHA%40DF_SHA&df[ag]=OECD.ELS.HD
+fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,/.A.EXP_HEALTH.PT_B1GQ+USD_PPP_PS._T+HF1._Z.LTC_TOT+HC3+HCR1._T._T._Z._Z._Z+V?startPeriod=2010&dimensionAtObservation=AllDimensions
+localFile: datasets/sdmx.oecd.org/oecd-sha-long-term-care-exp-2010-2025.csv
+publisher: OECD
+date: 2026-12

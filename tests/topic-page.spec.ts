@@ -3,7 +3,7 @@ import { test, expect } from './hydrated-test';
 import { expectChartAlone, headCorner, openChart, openViewpoint } from './topic-rows';
 
 // These assertions depend on authored content: the topic title "UK
-// immigration", its viewpoint `open-and-build`,
+// immigration", its viewpoint `blame-underinvestment`,
 // and which charts the uk-asylum viewpoints' cards are made with. Editing any
 // of that content's wording or cards will turn this suite red.
 
@@ -80,8 +80,8 @@ test('a crux is plain text: it links to nothing', async ({ page }) => {
 });
 
 test('a link to a viewpoint loaded cold brings up the viewpoint, opened', async ({ page }) => {
-  await page.goto(`${TOPIC}#viewpoint-open-and-build`);
-  const viewpoint = page.locator('#viewpoint-open-and-build');
+  await page.goto(`${TOPIC}#viewpoint-blame-underinvestment`);
+  const viewpoint = page.locator('#viewpoint-blame-underinvestment');
   await expect(viewpoint).toHaveAttribute('data-open', 'true');
   await expect(viewpoint).toBeInViewport();
 });
@@ -268,7 +268,7 @@ test('on a phone, a viewpoint fits the card showing, with no empty space', async
 test('on a phone, a short bar chart takes the height it needs, neither clipped nor padded', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(TOPIC);
-  const viewpoint = await openViewpoint(page, 'open-and-build');
+  const viewpoint = await openViewpoint(page, 'blame-underinvestment');
   await expect(viewpoint.locator('.sv-comparison__rows').first()).toBeAttached();
   const slides = viewpoint.locator('.sv-walk__chart:has(.sv-comparison__rows)');
   expect(await slides.count()).toBeGreaterThan(0);
@@ -295,10 +295,10 @@ test('a chart\'s sheet is the data: its chart opens nothing more, and has its co
 });
 
 // `sponsor-revocations` has two readings, and is the
-// `open-and-build` viewpoint's fifth card.
+// `blame-underinvestment` viewpoint's fifth card.
 test('a card\'s chart with several readings opens in full with its "Show as" switch', async ({ page }) => {
   await page.goto(TOPIC);
-  const viewpoint = await openViewpoint(page, 'open-and-build');
+  const viewpoint = await openViewpoint(page, 'blame-underinvestment');
   await viewpoint.locator('.sv-deck__outline-item').nth(4).click();
   const card = viewpoint.locator('.sv-deck__card').nth(4);
   await expect(card).toBeInViewport();
@@ -386,7 +386,7 @@ test('a thumbnail still moves the row after it was closed on another card', asyn
 
 test('a keyboard reader keeps their place when a thumbnail opens the row', async ({ page }) => {
   await page.goto(TOPIC);
-  const row = page.locator('#viewpoint-open-and-build');
+  const row = page.locator('#viewpoint-blame-underinvestment');
   const thumb = row.locator('.sv-walk__thumb').nth(1);
   await thumb.focus();
   await page.keyboard.press('Enter');

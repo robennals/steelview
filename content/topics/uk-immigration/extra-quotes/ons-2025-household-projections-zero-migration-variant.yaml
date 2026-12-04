@@ -1,0 +1,11 @@
+quote: |-
+  Table 430a: Household projection variants and difference between principal projection and each variant, local authorities and higher administrative areas, mid-2032
+  Area code | Area name | Households 2032: Migration category variant | Households 2032: High international migration | Households 2032: Low international migration | Households 2032: Projected HRR throughout | Households 2032: Zero net migration | Diff: Zero net migration and migration category variant
+  E92000001 | ENGLAND | 25958408 | 26645597 | 25744716 | 25559547 | 24670656 | -1287752
+stance: complicates
+title: "Household projections for England: 2022-based variant comparison, Table 430a"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland
+fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland/2022basedvariantcomparison/2022basedhhpsvariantcomparison.xlsx
+localFile: datasets/ons.gov.uk/2022basedhhpsvariantcomparison.xlsx
+publisher: Office for National Statistics
+date: 2025-10-28
