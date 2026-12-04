@@ -9,5 +9,5 @@ positions:
   - viewpoint: open-and-build
     holds: "Migration adds demand, but the shortfall comes from building too little, and that can be fixed."
   - viewpoint: blame-underinvestment
-    holds: "Decades of low investment did the damage, and migrants are being blamed for it."
+    holds: "Migration added most of the new demand for homes, but the shortage comes from Britain choosing not to build for the people it recruited."
 ---

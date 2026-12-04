@@ -1,0 +1,15 @@
+quote: |-
+  Dwelling stock estimates by local authority district: 2001 - 2025, rounded
+  Area | 2001 | 2011 | 2021 [note 3] | 2025 [p]
+  England | 21207000 | 22976000 | 24928000 | 25826000
+  North East | 1115000 | 1178000 | 1248000 | 1282000
+  East of England | 2308000 | 2532000 | 2762000 | 2875000
+  London | 3090000 | 3358000 | 3716000 | 3855000
+  South East | 3392000 | 3694000 | 4026000 | 4183000
+stance: complicates
+title: "Live Table 125: Dwelling stock estimates by local authority district, 2001 to 2025"
+url: https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants
+fileUrl: https://assets.publishing.service.gov.uk/media/6a0dcbf65c3c79da61662e39/LiveTable125.ods
+localFile: datasets/assets.publishing.service.gov.uk/LiveTable125.ods
+publisher: Ministry of Housing, Communities and Local Government
+date: 2026-05-21

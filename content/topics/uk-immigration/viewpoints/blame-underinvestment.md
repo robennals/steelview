@@ -1,31 +1,31 @@
 ---
-name: Invest, don't blame
+name: Fix the real causes
 draft: ai
 ---
-Underinvestment, not immigration, broke Britain's homes and services; end the hostile environment.
+Migrants are blamed for two choices Britain made: to recruit health and care staff abroad rather than train and pay its own, and not to build homes for the people who came.
 
-### Britain has invested less than other rich countries for decades
+### Health and care drove the surge in work visas
 
-The British government invested a smaller share of the economy than the typical rich country in every year from 1995 to 2024. Much public investment is fixed for years at a time, so it does not grow straight away when the population does. That matters, because migration is just over half of the extra households England expects. While real health spending per person has almost doubled since 2000, Britain still invests less than the average rich country in hospital buildings and equipment.
+From 2019 to 2023, work visas, counting family members, roughly tripled, to 613,627. About four-fifths of the rise came through the Health and Care Worker visa, which the government opened to care workers in 2022 to boost the care workforce. Students, Ukrainians and Hong Kongers also came in large numbers, but the jump in people coming to work was mostly health and care.
 
-### Cheap borrowing, not immigration, likely drove most of the rise in house prices
+### Britain trained too few doctors for an ageing population, and recruited the rest abroad
 
-In countries like Britain, a one-point rise in the immigrant share raises house prices by under 1%, and rents by a little more. So more people do push housing costs up, a little. But falling interest rates likely more than account for the rise in house prices against incomes since 1985, and immigration explains only about 4–6% of the long rise. Building fell short too: for over a decade, England has built fewer homes for social rent each year than in any year of the two decades before.
+Britain has two and a half times as many people aged 90 or over as in 1991, yet fewer doctors per person than Germany, France, Italy, Spain, Sweden, Denmark or Norway. In 2000 it trained two-thirds as many new doctors per person as Germany; it trains about as many now, too late to close the gap. So nearly two in five of its doctors trained abroad, about twice the rich-country average, and the NHS's own plan says it relies on overseas recruitment more than other health systems.
 
-### Care is short of staff because it is underfunded, and migrants fill the gap
+### Britain pays care workers less than almost any rich country, and recruited abroad rather than raise pay
 
-About 150,000 care jobs are done by people on health and care visas. The government's migration advisers found that the root cause of care's staff shortages is underfunding, which immigration could not solve alone. Care pay sits only about 5% above the legal minimum. While care vacancies have not risen as overseas recruitment ran down, fewer British people are starting care jobs. Cutting the migrants who do the work would leave the shortage and lose the staff.
+Most rich countries rely on care workers born abroad, and before the care visa Britain's share was about average. What sets Britain apart is pay: its residential care workers earned 56% of the average wage, against 71% across rich countries, and of 28 countries compared only the United States paid less. At that pay fewer British people took up care work, so from 2022 to 2024 about 185,000 people came from abroad to start care jobs.
 
-### Checks meant for illegal migrants harmed people with every right to be here
+### The extra people needed homes, and Britain did not build enough to make room
 
-The hostile environment is the set of checks on work, homes and services meant to combat illegal migration. In the Windrush scandal, the state removed and detained people who were here lawfully, and through those checks denied others work, homes and services. It has since paid well over a hundred million pounds in compensation. Suspicion aimed at people here illegally did not stay with them.
+Since 2005, about two-thirds of Britain's population growth came from net migration, and households grew in step, so migrants added most of the new demand for homes. More people need not mean more expensive homes if a country builds for them. But England is adding fewer homes a year than the households it expects, and has 439 homes per 1,000 people, against 517 across the EU.
 
-### Visas tied to one employer leave lawful workers open to exploitation
+### The care workers came because Britain asked, yet they are treated as the problem
 
-The Home Office cancelled a record number of employers' licences to hire migrants in the year to June 2025. It gave reasons including underpaying workers and failing to give them the work they were promised. The government's migration advisers found that visas tied to one employer left care workers open to exploitation.
+Every overseas care worker needed an employer licensed to sponsor them. Where employers abused the route, the workers were the victims: the Home Office cancelled a record number of employers' licences, for reasons including underpaying workers. Yet Britain closed the care visa to new overseas applicants in July 2025, and proposes that care workers already here wait fifteen years to settle, rather than five.
 
-### So invest in homes and services, and end the hostile environment
+### So train doctors, pay carers, and build homes
 
-Britain should plan investment for the population it actually has, and build social homes, hospitals and care. Councils are already building more affordable homes than in any year since records began in 1991-92, though that is only about one in six of all affordable homes. Britain should fund care so it can pay a living wage, untie visas from single employers, and stop barring families with children from public support. It should cut fees to cost: the fee for settlement is ten times what it costs the Home Office to process.
+Britain should train more of its own doctors, as the NHS's own plan proposes, and fund care so it can pay enough to hire at home, as the government's migration advisers recommend. It should build homes faster than its population grows.
 
-A decent society gives priority to the worst off, and rules must mean what they say for people who came lawfully.
+Blaming migrants for those choices is unfair to them, and it leaves the shortages in place.

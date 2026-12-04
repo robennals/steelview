@@ -1,0 +1,38 @@
+quote: |-
+  Medical graduates (PHYS), per 100 000 inhabitants
+  | REF_AREA | 2000 | 2010 | 2019 | 2022 | 2023 |
+  | GBR | 7.53 | 13.53 | 13.1 | 13.51 |  |
+  | DEU | 11.15 | 12.1 | 12.32 | 12.48 | 12.23 |
+  | FRA | 6.48 | 5.77 | 9.74 | 11.93 | 12.93 |
+  | NLD | 8.9 | 13.7 | 15.11 | 14.07 | 13.97 |
+  | SWE | 9.06 | 10.33 | 13.47 | 13.89 | 13.5 |
+  | DNK | 8.3 | 16.44 | 21.22 | 20.94 | 21.02 |
+  | ITA | 11.51 | 11.25 | 17.6 | 16.65 | 16.61 |
+  | ESP | 10.41 | 9.23 | 13.95 | 13.24 | 13.62 |
+  | IRL | 14.35 | 17.21 | 24.62 | 25.42 | 25.04 |
+  | CAN | 5.14 | 7.2 | 7.59 | 7.25 | 7.13 |
+  | AUS | 7.36 | 12.08 | 15.88 | 15.63 | 15.26 |
+  | USA | 6.38 | 6.62 | 8.07 | 8.61 | 8.56 |
+  | JPN | 5.9 | 5.95 | 7.11 | 7.28 | 7.47 |
+  ...
+  Nursing graduates (MINU), per 100 000 inhabitants
+  | REF_AREA | 2000 | 2010 | 2019 | 2022 | 2023 |
+  | GBR |  | 27.55 | 44.88 | 42.99 |  |
+  | DEU | 38.68 | 37.45 | 43.92 | 44.68 | 43.69 |
+  | FRA | 22.74 | 34.42 | 37.63 | 35.71 | 35.32 |
+  | NLD | 28.5 | 39.23 | 58.58 | 62.09 | 63.48 |
+  | SWE | 32.66 | 43.52 | 43.22 | 42.2 | 41.27 |
+  | DNK | 37.59 | 40.18 | 44.11 | 45.98 | 49.13 |
+  | ITA |  | 16.34 | 18.42 | 16.33 | 17.32 |
+  | ESP | 21.34 | 21.68 | 21.75 | 23.37 | 23.98 |
+  | AUS |  | 67.57 | 109.02 | 120.92 | 112.2 |
+  | USA | 36.5 | 65.17 | 65.18 | 67.4 | 72.35 |
+  | JPN | 56.48 | 46.08 | 52.09 | 52.07 | 51.95 |
+  | NOR | 69.87 | 66.68 | 79.83 | 78.47 | 83.76 |
+stance: complicates
+title: 'OECD Health Statistics: Graduates'
+url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[ag]=OECD.ELS.HD&df[id]=DSD_HEALTH_REAC_EMP%40DF_GRAD
+fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_REAC_EMP@DF_GRAD,/all?startPeriod=2000&dimensionAtObservation=AllDimensions
+localFile: datasets/sdmx.oecd.org/oecd-health-DF_GRAD-2000-2025.csv
+publisher: OECD
+date: 2026-12

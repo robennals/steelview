@@ -1,0 +1,22 @@
+quote: |-
+  There are roughly 468 dwellings per thousand inhabitants, on average, among OECD countries, below the EU average of 517 dwellings per thousand inhabitants in 2022. There are nevertheless considerable differences across countries. Among OECD countries, the number of dwellings in relation to the population is highest in Italy, Greece, France, Portugal, Finland, Latvia, Spain and Austria, with over 550 dwellings per thousand inhabitants.
+  ...
+  Table HM1.1.A1. Total housing stock in OECD and EU countries, selected years
+  | Dwellings per 1000 inhabitants: Around 2011 | Around 2018 | 2022 or latest available year | Year of reference: Around 2011 | Around 2018 | 2022 or latest available year
+  Australia | 402.98524298810059 | 411.12455527160779 | 419.99412216089689 | 2011 | 2018 | 2022
+  Canada | 424.28416187992963 | 426.82531047865621 | 425.99337768267446 | 2011 | 2016 | 2021
+  France | 517.33581213679463 | 541.22847780674977 | 591.0326072834946 | 2011 | 2018 | 2019
+  Germany | 505.0803686892184 | 509.43852074598215 | 517.86242899244428 | 2011 | 2018 | 2021
+  Ireland | 436.04236868749575 | 422.74585792842726 | 416.5675698091203 | 2011 | 2016 | 2022
+  Italy | 556.90750624837119 | 586.01371847348412 | 598.30511716325452 | 2011 | 2018 | 2021
+  Netherlands | 440.8689532767097 | 449.23130277579213 | 454.36087324919208 | 2012 | 2018 | 2021
+  Spain | 539.19484920939465 | 562.50634363421693 | 563.09595410558779 | 2010 | 2017 | 2022
+  UK (England) | 430.04850566401547 | 432.55963142136443 | 440.91219108397422 | 2010 | 2018 | 2021
+  United States | 425.01611309747193 | 422.61042287469274 | 428.13099624862764 | 2011 | 2017 | 2021
+stance: supports
+title: "OECD Affordable Housing Database, indicator HM1.1: Housing stock and construction"
+url: https://oe.cd/ahd
+fileUrl: https://webfs.oecd.org/els-com/Affordable_Housing_Database/HM1-1-Housing-stock-and-construction.xlsx
+localFile: datasets/webfs.oecd.org/HM1-1-Housing-stock-and-construction.xlsx
+publisher: OECD
+date: 2024-04-15

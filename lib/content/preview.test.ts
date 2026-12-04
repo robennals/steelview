@@ -15,7 +15,7 @@ test('resolvePreviews returns the UK slides in authored order, each linked to it
   assert.deepEqual(slides.map(s => `${s.fact.id}/${s.chart}`), [
     'uk-migration/uk-migration',
     'lifetime-by-route/lifetime-by-route',
-    'investment/investment',
+    'care-worker-pay/care-worker-pay',
     'settlement-forecast/settlement-forecast',
     'foreign-born-share-of-the-population/foreign-born-share-of-the-population',
     'settled-and-on-a-path/settled-and-on-a-path',

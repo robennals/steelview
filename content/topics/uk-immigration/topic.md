@@ -10,7 +10,7 @@ previewCharts:
   - chart: uk-migration
     reading: share-of-population
   - chart: lifetime-by-route
-  - chart: investment
+  - chart: care-worker-pay
   - chart: settlement-forecast
   - chart: foreign-born-share-of-the-population
   - chart: settled-and-on-a-path
