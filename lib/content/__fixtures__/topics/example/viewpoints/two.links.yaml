@@ -1,0 +1,19 @@
+# The agent's half of this viewpoint; see one.links.yaml.
+summary:
+  verification:
+    status: verified
+    textHash: 7bd9e0986bdf
+cards:
+  - heading: The argument
+    visual:
+      cite: "#chart-alpha/second-group-share"
+      kind: comparison
+      title: Alpha by group
+    citations:
+      - phrase: The second group still holds two in five
+        quotes:
+          - id: alpha-study
+            highlight: "in the second, at 40%"
+    verification:
+      status: verified
+      textHash: 42ecbb72b633

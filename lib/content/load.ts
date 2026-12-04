@@ -4,16 +4,18 @@ import matter from 'gray-matter';
 import { parse as parseYaml } from 'yaml';
 import type { z } from 'zod';
 import {
-  factFrontmatterSchema,
+  chartFileSchema,
+  factSchema,
+  quoteFileSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
   topicFrontmatterSchema,
 } from './schema';
-import { rankFacts, sortViewpoints } from './rank-facts';
 import { evidenceErrors, validateTopic } from './validate';
 import { cardParagraphErrors, cardVisualErrors, repeatedCardVisualErrors } from './walkthrough';
 import { joinViewpoint, viewpointLinksSchema, type ViewpointLinks } from './viewpoint-links';
-import type { Topic, Item, Viewpoint } from './types';
+import type { Topic, Item, Fact, Source, TopicQuote, Viewpoint } from './types';
+import { quotesChart } from './quotes';
 
 const CONTENT_ROOT = path.join(process.cwd(), 'content', 'topics');
 
@@ -47,7 +49,9 @@ function formatIssues(error: z.ZodError): string {
 // open: frontmatter schemas use `.default([])`, so input and output differ.
 async function readItems<T extends Record<string, unknown>>(
   dir: string,
-  schema: z.ZodType<T, unknown>
+  schema: z.ZodType<T, unknown>,
+  /** Reshapes the frontmatter before `schema` checks it; given the file's id. */
+  prepare: (data: Record<string, unknown>, id: string, file: string) => unknown = data => data
 ): Promise<Array<Item<T>>> {
   let names: string[];
   try {
@@ -62,17 +66,103 @@ async function readItems<T extends Record<string, unknown>>(
     files.map(async (file) => {
       const full = path.join(dir, file);
       const { data, content } = matter(await readFile(full, 'utf8'));
-      const parsed = schema.safeParse(data);
+      const id = path.basename(file, '.md');
+      const parsed = schema.safeParse(prepare(data, id, full));
       if (!parsed.success) {
         throw new ContentError(`${full}: ${formatIssues(parsed.error)}`);
       }
       return {
         ...parsed.data,
-        id: path.basename(file, '.md'),
+        id,
         body: content.trim(),
       };
     })
   );
+}
+
+/** The quotes in `dir`, `quotes/` or `extra-quotes/`: one `<id>.yaml` each. */
+async function readQuotes(dir: string): Promise<TopicQuote[]> {
+  let names: string[];
+  try {
+    names = await readdir(dir);
+  } catch (err) {
+    if (err instanceof Error && 'code' in err && err.code === 'ENOENT') return [];
+    throw err;
+  }
+  return Promise.all(names.filter(n => n.endsWith('.yaml')).sort().map(async name => {
+    const file = path.join(dir, name);
+    const parsed = quoteFileSchema.safeParse(parseYaml(await readFile(file, 'utf8')));
+    if (!parsed.success) throw new ContentError(`${file}: ${formatIssues(parsed.error)}`);
+    return { ...parsed.data, id: path.basename(name, '.yaml') };
+  }));
+}
+
+/** A quote as a chart cites it: the source it is, under its id. */
+function asSource({ id, stance, quote, quoteUnit, title, url, fileUrl, localFile, publisher, date }: TopicQuote): Source {
+  return { id, stance, quote, quoteUnit, title, url, fileUrl, localFile, publisher, date };
+}
+
+/**
+ * A chart's quote references, `sources: [<id>, …]` and a series', reading's or
+ * line's `source: <id>`, as the sources they name. A number stays: it is a
+ * footnote into those sources.
+ */
+function resolveQuotes(node: unknown, quotes: ReadonlyMap<string, TopicQuote>, file: string): unknown {
+  const lookup = (id: string) => {
+    const quote = quotes.get(id);
+    if (!quote) throw new ContentError(`${file}: cites quote "${id}", which is in neither quotes/ nor extra-quotes/`);
+    return asSource(quote);
+  };
+  if (Array.isArray(node)) return node.map(item => resolveQuotes(item, quotes, file));
+  if (!node || typeof node !== 'object') return node;
+  return Object.fromEntries(Object.entries(node).map(([key, value]) => [
+    key,
+    key === 'source' && typeof value === 'string' ? lookup(value) : resolveQuotes(value, quotes, file),
+  ]));
+}
+
+/**
+ * A chart file's frontmatter in the shape the renderer reads (`factSchema`):
+ * its one chart filed, under the file's id, as the only additional series,
+ * comparison or figure, and its quote ids resolved to the quotes they name.
+ * Problems are reported where the author wrote them, `figure.items.0…`, not
+ * where the chart was filed.
+ */
+export function chartAsFact(data: Record<string, unknown>, id: string, file: string, quotes: ReadonlyMap<string, TopicQuote>): Record<string, unknown> {
+  const shape = chartFileSchema.safeParse(data);
+  if (!shape.success) throw new ContentError(`${file}: ${formatIssues(shape.error)}`);
+  const { series, comparison, figure, sources, ...rest } = shape.data;
+  const ids = sources ?? [];
+  if (!Array.isArray(ids) || ids.some(n => typeof n !== 'string')) throw new ContentError(`${file}: sources: list the ids of the quotes the chart cites`);
+  const filed = {
+    ...rest,
+    sources: ids.map(quoteId => resolveQuotes({ source: quoteId }, quotes, file)).map(wrapped => (wrapped as { source: Source }).source),
+    ...(series && { additionalSeries: [{ ...(resolveQuotes(series, quotes, file) as object), id }] }),
+    ...(comparison && { comparisons: [{ ...comparison, id }] }),
+    ...(figure && { figures: [{ ...figure, id }] }),
+  };
+  const parsed = factSchema.safeParse(filed);
+  if (parsed.success) return filed;
+  const where = (issuePath: PropertyKey[]) => {
+    const [list, index, ...more] = issuePath.map(String);
+    const named = { additionalSeries: 'series', comparisons: 'comparison', figures: 'figure' }[list];
+    return named && index === '0' ? [named, ...more].join('.') : issuePath.join('.');
+  };
+  throw new ContentError(`${file}: ${parsed.error.issues.map(i => `${where(i.path) || '(root)'}: ${i.message}`).join('; ')}`);
+}
+
+/** Read the chart files in `dir`, `charts/` or `extra-charts/`, citing `quotes`. */
+function readCharts(dir: string, quotes: ReadonlyMap<string, TopicQuote>): Promise<Fact[]> {
+  return readItems(dir, factSchema, (data, id, file) => chartAsFact(data, id, file, quotes));
+}
+
+/**
+ * Sort viewpoints by name, id as tie-break. This is only the order a page
+ * is built in: the topic page shuffles its viewpoints once loaded, so that
+ * none is always read first, and no viewpoint carries a rank of its own.
+ */
+function sortViewpoints(viewpoints: Viewpoint[]): void {
+  viewpoints.sort((a, b) => a.name.localeCompare(b.name, 'en') || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }
 
 /**
@@ -87,18 +177,10 @@ async function readViewpoints(dir: string): Promise<Viewpoint[]> {
   return Promise.all(
     items.map(async (item) => {
       const file = path.join(dir, `${item.id}.links.yaml`);
-      let links: ViewpointLinks;
-      try {
-        const parsed = viewpointLinksSchema.safeParse(parseYaml(await readFile(file, 'utf8')));
-        if (!parsed.success) throw new ContentError(`${file}: ${formatIssues(parsed.error)}`);
-        links = parsed.data;
-      } catch (err) {
-        if (!(err instanceof Error && 'code' in err && err.code === 'ENOENT')) throw err;
-        links = viewpointLinksSchema.parse({});
-      }
-      const joined = joinViewpoint(item.body, item.summary, links);
+      const links = await readLinks(file);
+      const joined = joinViewpoint(item.body, links);
       // The text is the editor's; a link in it is a citation in the wrong file.
-      const inText = [...`${item.summary}\n${item.body}`.matchAll(/\[[^\]]+\]\(#[^)\s]+\)/g)].map(
+      const inText = [...item.body.matchAll(/\[[^\]]+\]\(#[^)\s]+\)/g)].map(
         ([link]) => `the text links ${link}; citations go in ${item.id}.links.yaml`
       );
       return {
@@ -107,11 +189,32 @@ async function readViewpoints(dir: string): Promise<Viewpoint[]> {
         summary: joined.summary,
         researchNeeded: links.researchNeeded,
         visuals: joined.visuals,
+        highlights: joined.highlights,
         linkErrors: [...inText, ...joined.linkErrors],
         unverified: joined.unverified,
       };
     })
   );
+}
+
+/** A viewpoint's links file, or an empty one if there is none; a file that does not parse is a ContentError naming it. */
+async function readLinks(file: string): Promise<ViewpointLinks> {
+  let raw: string;
+  try {
+    raw = await readFile(file, 'utf8');
+  } catch (err) {
+    if (err instanceof Error && 'code' in err && err.code === 'ENOENT') return viewpointLinksSchema.parse({});
+    throw err;
+  }
+  let data: unknown;
+  try {
+    data = parseYaml(raw);
+  } catch (err) {
+    throw new ContentError(`${file}: ${err instanceof Error ? err.message : String(err)}`);
+  }
+  const parsed = viewpointLinksSchema.safeParse(data);
+  if (!parsed.success) throw new ContentError(`${file}: ${formatIssues(parsed.error)}`);
+  return parsed.data;
 }
 
 export type LoadTopicOptions = {
@@ -140,24 +243,29 @@ export async function loadTopic(
     throw new ContentError(`${topicFile}: ${formatIssues(parsed.error)}`);
   }
 
-  const facts = await readItems(path.join(dir, 'facts'), factFrontmatterSchema);
   const viewpoints = await readViewpoints(path.join(dir, 'viewpoints'));
   sortViewpoints(viewpoints);
+  const quotes = await readQuotes(path.join(dir, 'quotes'));
+  const extraQuotes = await readQuotes(path.join(dir, 'extra-quotes'));
+  const allQuotes = new Map([...quotes, ...extraQuotes].map(quote => [quote.id, quote]));
+  const charts = await readCharts(path.join(dir, 'charts'), allQuotes);
 
   const topic: Topic = {
     ...parsed.data,
     slug,
     intro: content.trim(),
-    // Fact order is derived from what the viewpoints rank, so it can only be
-    // computed once both are loaded. See rank-facts.ts.
-    facts: rankFacts(facts, parsed.data.dataOrder),
+    // The topic's one chart of quotes, which every quote citation and card of quotes opens.
+    facts: [...charts, ...(quotes.length > 0 ? [quotesChart(quotes)] : [])],
+    extraCharts: await readCharts(path.join(dir, 'extra-charts'), allQuotes),
+    quotes,
+    extraQuotes,
     viewpoints,
     cruxes: await readItems(path.join(dir, 'cruxes'), cruxFrontmatterSchema),
   };
 
   // A "not measured since" band ends, unless the author says otherwise, on
   // the date the report was last checked — it claims no more than that.
-  for (const fact of topic.facts) {
+  for (const fact of [...topic.facts, ...(topic.extraCharts ?? [])]) {
     for (const series of [fact.series, ...(fact.additionalSeries ?? [])]) {
       if (series?.notMeasuredSince && series.notMeasuredSince.until === undefined) {
         series.notMeasuredSince.until = topic.lastUpdated;
@@ -192,7 +300,7 @@ export async function listTopicSlugs(root: string = CONTENT_ROOT): Promise<strin
     return [];
   }
   return entries
-    .filter((e) => e.isDirectory())
+    .filter((e) => e.isDirectory() && !e.name.startsWith('.'))
     .map((e) => e.name)
     .sort();
 }

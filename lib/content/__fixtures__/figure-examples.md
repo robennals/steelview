@@ -5,9 +5,6 @@
 # Not a real report: the sources are fixtures whose quotes hold the words the
 # figures quote, so the validation rules (F1–F12) pass. Kept outside
 # __fixtures__/topics so the load tests keep their counts.
-title: Every figure kind, in reading order
-claim: A fixture fact that places a series, a comparison, a body section and one figure of every kind.
-status: complicated
 sources:
   - stance: supports
     quote: "The Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran."

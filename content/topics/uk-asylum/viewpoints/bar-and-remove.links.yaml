@@ -3,183 +3,282 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 summary:
-  citations:
-    - phrase: Most people who claim asylum in Britain stay, even when their claim is refused
-      href: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
   verification:
     status: verified
-    textHash: 4c40b8dc0762
-    checkedAt: 2026-11-22
-    notes:
-      - '"Stay" rests on not being recorded as leaving, which the report calls an upper bound on staying.'
-lead:
-  citations:
-    - phrase: can expect to stay, whatever the answer to their claim
-      href: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
-  verification:
-    status: verified
-    textHash: 27e9294eae14
-    checkedAt: 2026-11-22
+    textHash: a4e8bba7aee6
+    checkedAt: 2026-11-26
 cards:
   - heading: By 2025, Britain was seeing more asylum claims than ever before
     visual:
-      cite: "#fact-asylum-claims-and-decisions/claims-over-time"
+      cite: "#chart-people-claiming-asylum-in-the-uk/claims-over-time"
       kind: series
       title: People claiming asylum in the UK
     citations:
       - phrase: Asylum claims passed their 2002 peak
-        href: "#fact-asylum-claims-and-decisions/claims-over-time"
-      - phrase: reached record levels in 2024 and 2025
-        href: "#fact-asylum-claims-and-decisions/record-year-to-september-2025"
-      - phrase: small boats carried a few hundred people across the Channel. They went on to carry tens of thousands a year
-        href: "#fact-channel-crossings-and-irregular-arrivals/crossings-since-2018"
+        quotes:
+          - id: home-office-2026-claims-peaked-2002-then-fell
+            highlight:
+              - an initial peak in the number of people claiming asylum in the UK of around 103,000 in the YE December 2002
+              - surpassing the 2002 peak
+      - phrase: reached record levels in 2024 and in the year to September 2025
+        quotes:
+          - id: migration-observatory-2026-record-105000-claims-2024
+            highlight: In 2024, around 105,000 people claimed asylum in the UK, the highest number since records began in 1979.
+          - id: home-office-2026-claims-peaked-2002-then-fell
+            highlight: surpassing the 2002 peak and reaching a high of 109,662 in the YE September 2025
+      - phrase: From 2018 to 2020, small boats carried 10,608 people across the Channel in all. They went on to carry tens of thousands a year
+        quotes:
+          - id: home-office-2026-29000-46000-boat-arrivals-a-year
+            highlight:
+              - Small boat arrivals were relatively low from 2018 to 2020, with 10,608 arrivals in total across these 3 years.
+              - since the YE December 2021 there have been between 29,000 and 46,000 small boat arrivals each year
       - phrase: costs about £4 billion a year
-        href: "#fact-asylum-backlog-accommodation-and-cost/support-costs-about-4bn-a-year"
+        quotes:
+          - id: nao-2025-asylum-support-4-billion
+            highlight: The largest contributing element of the costs is direct spending on asylum support, on which the Home Office spent around £4.0 billion in 2024-25 (£4.7 billion in 2023-24).
       - phrase: Crossings fell sharply in 2026
-        href: "#fact-channel-crossings-and-irregular-arrivals/arrivals-fell-sharply-in-2026"
+        quotes:
+          - id: migration-observatory-2026-arrivals-down-47pc-to-sept
+            highlight: There were 16,300 arrivals between the start of the year and 9 September, 47% less than in the same period of 2025
+          - id: frontex-2026-channel-exit-attempts-down-43pc
+            highlight: Attempts detected on exit towards the UK across the Channel, which include both those who reached the UK and those prevented from leaving, fell by 43% to some 30 900
       - phrase: crossings into Europe fell too
-        href: "#fact-channel-crossings-and-irregular-arrivals/crossings-into-the-eu-have-also-fallen"
+        quotes:
+          - id: frontex-2026-eu-irregular-crossings-down-a-third
+            highlight: The number of irregular border crossings into the European Union continued to fall in the first nine months of 2026, with detections down by almost one-third compared with the same period last year.
+          - id: migration-observatory-2026-external-factors-in-decline
+            highlight: there has been a sharp decline in detected unauthorised border crossings into the EU – arrivals fell 26% in 2025, before declining another 37% in the first half of 2026
       - phrase: no one has shown what caused the fall
-        href: "#fact-channel-crossings-and-irregular-arrivals/fall-cause-not-isolated"
+        quotes:
+          - id: migration-observatory-2026-boat-decline-causes-unclear
+            highlight:
+              - Both UK policy and non-policy factors are likely to have contributed to recent changes in boat arrivals, but it is difficult to isolate the effect of each factor.
+              - it is hard to know how much restrictive measures contributed to reducing them in 2026
     verification:
       status: verified
-      textHash: 621747bfdc5f
-      checkedAt: 2026-11-22
+      textHash: c2e78e486065
+      checkedAt: 2026-11-29
       notes:
-        - 2025 is a record for the year to September 2025 (109,662). The 2025 calendar total, 101,911, is just under 2002's 103,081.
+        - 2024 (about 105,000) is the highest calendar year since records began in 1979. The year to September 2025 (109,662) is the highest rolling-year figure; the 2025 calendar total (about 101,000) is just under 2002's peak, so the text says "the year to September 2025" rather than "2025".
   - heading: Some of the groups who come commit far more crime
     visual:
-      cite: "#fact-offending-by-nationality/afghan-sex-offence-rate"
+      cite: "#chart-conviction-rates-asylum-nationalities/afghan-sex-offence-rate,asylum-nationalities-all-offences"
       kind: estimateRange
       title: Conviction rates for nationalities that claim asylum
     citations:
       - phrase: After adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the British rate
-        href: "#fact-offending-by-nationality/afghan-sex-offence-rate"
+        quotes:
+          - id: telegraph-2026-afghans-seven-times-sex-crime-rate
+            highlight: After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed.
+          - id: telegraph-2026-sex-crime-figure-uncertain
+            highlight: This produced the sex-crime rate seven times that of British nationals.
       - phrase: Iraqi, Afghan and Iranian citizens were convicted at four to six and a half times the British rate
-        href: "#fact-offending-by-nationality/asylum-nationalities-all-offences"
-      - phrase: can bring that with them
-        href: "#fact-offending-by-nationality/war-exposure-raises-violent-crime"
+        href: "#chart-conviction-rates-asylum-nationalities/asylum-nationalities-all-offences"
+      - phrase: People who grow up amid war or mass killing can bring that with them
+        quotes:
+          - id: american-economic-review-2019-conflict-exposure-raises-violent-crime
+            highlight: cohorts exposed to civil conflict/mass killing during childhood are 35 percent more prone to violent crime than the average cohort
       - phrase: no statistics record whether those offenders had claimed asylum
-        href: "#fact-offending-by-nationality/status-not-recorded"
+        quotes:
+          - id: migration-observatory-2026-no-data-offender-status
+            highlight:
+              - There is no published data on convicted offenders’ immigration status, such as whether they are an asylum seeker, refugee, family migrant, work migrant or international student.
+              - However, the data do not show whether the people of these nationalities who were convicted of crimes had previously claimed asylum, had a different immigration status, or no status at all.
       - phrase: the Ministry of Justice is appealing an order to publish more detailed figures
-        href: "#fact-offending-by-nationality/release-under-appeal"
+        quotes:
+          - id: london-loves-business-2026-moj-fights-crime-data-release
+            highlight:
+              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
+              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
+          - id: ico-2026-convictions-by-nationality-request
+            highlight: The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
     verification:
       status: verified
-      textHash: 77add65099f3
-      checkedAt: 2026-11-22
+      textHash: 12d1a251a9b6
+      checkedAt: 2026-11-29
       notes:
         - The all-offences multiples are not adjusted for age and sex, unlike the sex-offence figure, and count cautions as well as convictions. The Economist calls the sex-offence figure "still uncertain".
-        - The Swiss study behind "can bring that with them" covers childhood exposure to war or mass killing. It finds the effect falls mostly on co-nationals, and that work access removes two-thirds of it. No report covers "where the law is weak".
+        - The Swiss study behind "can bring that with them" covers childhood exposure to civil conflict or mass killing, so the text now says "amid war or mass killing" rather than "where violence is common and the law is weak". It finds the effect falls mostly on co-nationals, and that work access removes two-thirds of it.
   - heading: Everyone on a small boat has already reached a safe country
     visual:
-      cite: "#fact-channel-crossings-and-irregular-arrivals/boats-leave-from-france-and-belgium"
+      cite: "#chart-where-the-boats-leave-from/boats-leave-from-france-and-belgium"
       kind: map
       title: Where the small boats leave from
     citations:
       - phrase: The boats set off from France and Belgium
-        href: "#fact-channel-crossings-and-irregular-arrivals/boats-leave-from-france-and-belgium"
+        quotes:
+          - id: migration-observatory-2026-external-factors-in-decline
+            highlight: most small boat migrants travel through the EU before reaching beaches in Northern France
+          - id: migration-observatory-2026-shift-to-belgium-departures
+            highlight: In the first half of 2026, there was a shift towards more small boats leaving from Belgium
       - phrase: British law already expects a refugee who stopped in another country to seek protection there
-        href: "#fact-asylum-law-and-the-echr/uk-law-ties-article-31-to-the-first-safe-country"
+        quotes:
+          - id: legislation-gov-uk-2022-naba-s37-coming-directly
+            highlight: (1) A refugee is not to be taken to have come to the United Kingdom directly from a country where their life or freedom was threatened if, in coming from that country, they stopped in another country outside the United Kingdom, unless they can show that they could not reasonably be expected to have sought protection under the Refugee Convention in that country.
+          - id: legislation-gov-uk-2022-naba-s37-in-force-june-2022
+            highlight: S. 37 in force at 28.6.2022
       - phrase: do not send a refugee back to danger
-        href: "#fact-asylum-law-and-the-echr/article-33-forbids-return"
+        quotes:
+          - id: lord-wolfson-2025-refugee-convention-non-refoulement
+            highlight: no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
       - phrase: do not punish one for entering illegally
-        href: "#fact-asylum-law-and-the-echr/article-31-is-about-penalties"
+        quotes:
+          - id: kirsten-mcconnachie-2025-article-31-no-penalties
+            highlight: “Contracting States shall not impose penalties, on account of their illegal entry or presence, on refugees”
       - phrase: few refugees could reach Britain without passing through another country
-        href: "#fact-asylum-law-and-the-echr/few-reach-the-uk-without-passing-through-another-state"
+        quotes:
+          - id: kirsten-mcconnachie-2025-few-reach-uk-directly
+            highlight: Few refugees are able to enter the islands of the United Kingdom without first passing through the territory of another state
     verification:
       status: verified
       textHash: cbe02eed78b4
-      checkedAt: 2026-11-22
+      checkedAt: 2026-11-29
       notes:
         - The 2022 rule governs the defence against penalties for illegal entry, and asks whether the refugee could reasonably have claimed elsewhere.
   - heading: Claiming asylum means staying, even for people who are refused
     visual:
-      cite: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
+      cite: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       kind: series
       title: Asylum claims and later returns
     citations:
       - phrase: over a quarter of each year's asylum claims ended with the person recorded as returned
-        href: "#fact-removals-and-what-stops-them/fewer-refused-recorded-leaving"
+        href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
+      - phrase: Since 2015 it has been under one in seven, and under a third even of the claims that were refused or withdrawn
+        href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       - phrase: An asylum appeal takes over a year on average
-        href: "#fact-asylum-backlog-accommodation-and-cost/asylum-appeal-takes-72-weeks"
+        quotes:
+          - id: ministry-of-justice-2026-appeals-take-65-weeks
+            highlight: The mean time for Asylum/Protection was 72 weeks
       - phrase: most challenges failed in 2017
-        href: "#fact-removals-and-what-stops-them/most-issues-refused"
+        quotes:
+          - id: home-office-2021-12pc-positive-decision-after-issue
+            highlight: Looking back at issues raised during detentions ending in 2017 for immigration offenders from the community, 12% resulted in a positive decision for the individual or some form of concession being made, 83% did not result in a positive decision, and 5% are ongoing.
     verification:
       status: verified
       textHash: fcc30d693ca9
-      checkedAt: 2026-11-22
+      checkedAt: 2026-11-29
       notes:
         - '"Usually" holds for refused and withdrawn claims together (under a third returned since 2015). Against refusals alone, the share was 34–55% for 2015–22 claims.'
         - The 2017 figure covers issues raised in detention. Not every challenge suspends a removal.
   - heading: Human-rights law stops removals, and it cannot be fixed from inside
     visual:
-      cite: "#fact-removals-and-what-stops-them/home-office-says-rights-claims-stop-removals"
+      cite: "#quote-home-office-2025-86pc-raising-rights-claims-released,home-office-2025-fnos-stay-on-article-3"
       kind: quotes
       title: What do the Home Office and others say human-rights law does to removals?
     citations:
       - phrase: 86% of people who made a human-rights claim while held for removal in 2022 were released
-        href: "#fact-removals-and-what-stops-them/home-office-says-rights-claims-stop-removals"
+        quotes:
+          - id: home-office-2025-86pc-raising-rights-claims-released
+            highlight: In January to September 2022, 86% of people who raised rights-based applications, while in detention awaiting removal, were released.
       - phrase: foreign offenders who won on human-rights grounds alone equal to about 3% of those deported
-        href: "#fact-removals-and-what-stops-them/human-rights-wins-about-3-percent"
+        quotes:
+          - id: house-of-commons-library-2025-31400-fnos-removed
+            highlight: The 1,000 foreign criminals able to block deportation on ECHR grounds alone represent 3% of that figure.
       - phrase: they leave out claims of danger made inside asylum cases
-        href: "#fact-removals-and-what-stops-them/counts-miss-article-3-in-asylum-claims"
+        quotes:
+          - id: house-of-commons-library-2025-article-3-claims-via-asylum
+            highlight: In the UK, people who argue that their removal would expose them to such treatment usually claim asylum. Asylum claims (and appeals) are based on the UN Refugee Convention rather than Article 3.
       - phrase: no published figure counts the removals the ECHR stops
-        href: "#fact-removals-and-what-stops-them/echr-share-not-measured"
+        quotes:
+          - id: migration-observatory-2026-home-office-lacks-removal-data
+            highlight:
+              - In response to Freedom of Information requests, the Home Office said it did not hold data on the following
+              - the number of people issued notices of liability to remove who were subsequently granted legal status (e.g., following a human rights claim)
       - phrase: judged that such limits would likely fail in court
-        href: "#fact-asylum-law-and-the-echr/wolfson-limits-inside-the-echr-likely-fail"
+        quotes:
+          - id: lord-wolfson-2025-legislation-within-echr-limited
+            highlight: any legislation that sought to provide meaningful mitigations or solutions to these problems would face significant and potentially debilitating litigation (including in the UK) and would likely be held incompatible with the ECHR
       - phrase: Britain can lawfully leave and still keep the Refugee Convention
-        href: "#fact-asylum-law-and-the-echr/wolfson-withdrawal-possible-refugee-convention-unnecessary"
+        quotes:
+          - id: lord-wolfson-2025-uk-can-leave-echr-legally
+            highlight: the simple answer is to leave the ECHR, which the UK could do legally pursuant to Article 58.
+          - id: lord-wolfson-2025-stringent-regime-outside-echr
+            highlight: It is clear, then, that a stringent regime could be pursued outside of the ECHR, while remaining within the Refugee Convention.
     verification:
       status: verified
       textHash: 478e39a7cee3
-      checkedAt: 2026-11-22
+      checkedAt: 2026-11-29
       notes:
         - The 86% is of people who raised "rights-based applications" in January to September 2022. The Home Office says it cannot tell that they were released because of the claim.
   - heading: Where the crossing stopped working, people stopped crossing
     visual:
-      cite: "#fact-deterrence-and-protection-policies/australia-arrivals-fell-after-turnbacks"
+      cite: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       kind: series
       title: "Australia: asylum-seeker boat arrivals"
     citations:
       - phrase: From late 2013, Australia turned asylum boats back at sea, and arrivals fell to almost none
-        href: "#fact-deterrence-and-protection-policies/australia-arrivals-fell-after-turnbacks"
+        href: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       - phrase: Months earlier it had banned boat arrivals from settling, and the boats had kept coming
-        href: "#fact-deterrence-and-protection-policies/settlement-ban-first-16-days"
+        quotes:
+          - id: kaldor-centre-2021-boats-kept-arriving-after-rudd
+            highlight: During the second phase (19 July–17 September 2013), boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia. More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
       - phrase: ties the fall to turning boats back
-        href: "#fact-deterrence-and-protection-policies/kaldor-credits-turnbacks"
+        quotes:
+          - id: kaldor-centre-2021-arrivals-fell-after-interceptions
+            highlight: the number of boat arrivals dropped dramatically after Australia began maritime interceptions
+          - id: kaldor-centre-2021-drop-due-to-turnbacks
+            highlight: it is better attributed to changes in Australia’s engagement with vessels at sea (turnbacks and takebacks) under OSB.
       - phrase: Britain withdrew its own turnback policy as rarely safe in the Channel
-        href: "#fact-deterrence-and-protection-policies/uk-turnbacks-withdrawn"
-      - phrase: signed a returns deal with Albania
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-arrivals-collapsed-before-the-deal"
+        quotes:
+          - id: home-office-2022-boat-turnaround-policy-withdrawn
+            highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
+      - phrase: In December 2022 Britain signed a returns deal with Albania
+        quotes:
+          - id: migration-observatory-2025-uk-albania-returns-deal
+            highlight: On 13 December 2022, the UK and Albanian governments signed a Joint Communique to fast-track the removal of Albanian nationals arriving without authorisation.
       - phrase: began refusing nearly all Albanian claims
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-nearly-all-refused"
+        quotes:
+          - id: migration-observatory-2025-albanian-grants-fell-to-3pc
+            highlight: In 2021 and 2022, almost half of the UK’s initial decisions on Albanian asylum applications were positive. However, this fell to just 3% in 2024
       - phrase: sending people home
-        href: "#fact-channel-crossings-and-irregular-arrivals/returns-to-albania-rose"
+        quotes:
+          - id: migration-observatory-2025-76pc-boat-returns-albania
+            highlight:
+              - most returns of small boat arrivals have been to Albania – 76% of the total
+              - overall returns to the country increased sharply following the signing of a returns agreement the same year
       - phrase: Albanian claims stayed low, and by 2026 were the lowest since 2012
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-claims-fell-by-every-route"
+        href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
       - phrase: the first fall in crossings came before the deal
-        href: "#fact-channel-crossings-and-irregular-arrivals/albanian-arrivals-collapsed-before-the-deal"
+        quotes:
+          - id: migration-observatory-2025-albania-fall-not-just-deal
+            highlight: available data suggest that such arrivals had already fallen sharply prior to the December 2022 announcement of the agreement
       - phrase: the deal is plausibly a major reason the numbers stayed low
-        href: "#fact-channel-crossings-and-irregular-arrivals/deal-could-be-a-major-driver"
+        quotes:
+          - id: migration-observatory-2025-albania-fall-not-just-deal
+            highlight: Although the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
     verification:
       status: verified
       textHash: 43d416e16700
-      checkedAt: 2026-11-22
+      checkedAt: 2026-11-29
       notes:
         - "The evidence that boats \"kept coming\" after the settlement ban covers its first 16 days. Which measure ended Australia's arrivals is disputed: the Kaldor Centre credits turnbacks, the government a chain of measures."
   - heading: So Britain should bar these claims, remove those who come, and leave the ECHR
     citations:
       - phrase: Rwanda took no asylum seekers
-        href: "#fact-deterrence-and-protection-policies/no-asylum-seekers-sent"
+        quotes:
+          - id: home-office-2024-only-four-volunteers-sent-rwanda
+            highlight: During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda.
       - phrase: 150,000 removals a year is about 15 times today's enforced returns
-        href: "#fact-removals-and-what-stops-them/150000-about-15-times-enforced-returns"
+        quotes:
+          - id: city-am-2025-tories-pledge-removals-force-150000
+            highlight: The Tories will pledge to create a new "Removals Force" tasked with deporting 150,000 people a year
+          - id: home-office-2026-enforced-returns-up-7pc
+            highlight: There were 9,669 enforced returns recorded in YE June 2026
       - phrase: most returns are already voluntary
-        href: "#fact-removals-and-what-stops-them/most-returns-are-voluntary"
+        quotes:
+          - id: home-office-2026-76pc-of-returns-voluntary
+            highlight: Of the 40,605 returns from the UK in the latest year, three-quarters (76%) returned voluntarily and one-quarter (24%) were enforced by the Home Office.
       - phrase: those cost far less
-        href: "#fact-removals-and-what-stops-them/voluntary-returns-far-cheaper"
+        quotes:
+          - id: migration-observatory-2026-enforced-return-48800
+            highlight: Enforced returns cost an average of £48,800 in the 2024/25 financial year, compared to £4,300 for a voluntary return.
       - phrase: the Supreme Court relied on those too when it stopped the Rwanda plan
-        href: "#fact-asylum-law-and-the-echr/refugee-convention-ban-on-return-remains"
+        quotes:
+          - id: uk-supreme-court-2023-refoulement-barred-by-statute
+            highlight: Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR.
     verification:
       status: verified
       textHash: 2710c6578667
-      checkedAt: 2026-11-22
+      checkedAt: 2026-11-29
+      notes:
+        - 150,000 is 15.5 times the 9,669 enforced returns in the year to June 2026.

@@ -1,0 +1,39 @@
+quote: |-
+  Zero net migration
+  - Fertility assumption: principal
+  - Life expectancy assumption: principal
+  - Migration assumption: zero (zero cross-border migration and zero international net migration)
+
+  …
+
+  Table 1: Long-term assumptions for the 2024-based national population projections, UK
+
+   | Low | Principal | High
+  Fertility (total fertility rate by 2049) | 1.22 | 1.42 | 1.62
+  Mortality (improvement rate by 2049) | 0.5% | 1.1% | 1.9%
+  Migration (year ending mid-2027 onwards) | 105,000 | 230,000 | 455,000
+
+  …
+
+  Table 2: Projected population change, UK, mid-2024 to mid-2049
+
+   | Mid-2049 population (millions) | Population change (millions) | Percentage change
+  Principal | 72.4 | 3.1 | 4.5
+  High fertility | 74.2 | 4.9 | 7.1
+  Low fertility | 70.6 | 1.4 | 1.9
+  High life expectancy | 72.9 | 3.6 | 5.2
+  Low life expectancy | 72.0 | 2.8 | 4.0
+  High migration | 78.9 | 9.6 | 13.9
+  Low migration | 68.8 | -0.5 | -0.7
+  High population | 81.3 | 12.0 | 17.4
+  Low population | 66.8 | -2.5 | -3.6
+  Zero net migration | 65.5 | -3.8 | -5.5
+  Young age structure | 80.5 | 11.2 | 16.2
+  Old age structure | 67.6 | -1.7 | -2.5
+  Replacement fertility | 79.9 | 10.6 | 15.4
+  No long-term mortality improvement variant | 71.7 | 2.5 | 3.6
+stance: supports
+title: "National population projections: variant projections, 2024-based"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/methodologies/nationalpopulationprojectionsvariantprojections2024based
+publisher: Office for National Statistics
+date: 2026-04-28

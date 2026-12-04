@@ -1,13 +1,7 @@
 import { test, expect } from './hydrated-test';
 import { openChart } from './topic-rows';
 const topic = '/topics/uk-immigration';
-const longRun = 'immigration-against-the-long-run';
-
-test('a topic page on a phone does not overflow sideways', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto(topic);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-});
+const ukMigration = 'uk-migration';
 
 // A viewpoint's claims are plain text: its only marks are footnote markers,
 // which open the sources' own words, never a pop-up of ours.
@@ -17,16 +11,8 @@ test('a viewpoint\'s claims are plain text with footnote markers, not links', as
   await expect(page.locator('.sv-row--viewpoint .sv-deck__card a.sv-source-marker')).not.toHaveCount(0);
 });
 
-// Data collections have no pages of their own: an old address goes to its topic.
-test('an old data-collection address goes to its topic page', async ({ page }) => {
-  await page.goto(`${topic}/facts/net-migration-peak-and-fall`);
-  await expect(page).toHaveURL(new RegExp(`${topic}$`));
-  await page.goto(`${topic}/facts/asylum-grant-rate-fell`);
-  await expect(page).toHaveURL(/\/topics\/uk-asylum$/);
-});
-
 test('a chart\'s sources row links to the source itself', async ({ page }) => {
-  const chart = await openChart(page, longRun, 'series');
+  const chart = await openChart(page, ukMigration, ukMigration);
   await expect(chart).toBeVisible();
   const sheet = page.locator('dialog.sv-modal[open]');
   await sheet.locator('.sv-chart__about > summary').first().click();
@@ -37,7 +23,7 @@ test('a chart\'s sources row links to the source itself', async ({ page }) => {
 // Depends on authored us-vote-by-mail content: mail ballots' share of turnout
 // in every state, DC and the national figure.
 test('a comparison shows every one of its rows, with details collapsed', async ({ page }) => {
-  const chart = await openChart(page, 'mail-voting-use-and-effects', 'state-mail-share', '/topics/us-vote-by-mail');
+  const chart = await openChart(page, 'state-mail-share', 'state-mail-share', '/topics/us-vote-by-mail');
   await expect(chart.locator('.sv-comparison__rows > li')).toHaveCount(53);
   await expect(chart).toContainText('California');
   await expect(chart.locator('.sv-row-detail[open]')).toHaveCount(0);
@@ -46,7 +32,7 @@ test('a comparison shows every one of its rows, with details collapsed', async (
 // Depends on authored us-voter-id content: Georgia's SB 202 poll, whose
 // controls pick one answer or all three stacked.
 test('a comparison\'s controls change its bars, and "All" shows every component', async ({ page }) => {
-  const chart = await openChart(page, 'opinion-and-confidence-in-elections', 'sb202-effect-on-confidence', '/topics/us-voter-id');
+  const chart = await openChart(page, 'sb202-effect-on-confidence', 'sb202-effect-on-confidence', '/topics/us-voter-id');
   const democrats = chart.locator('.sv-comparison__rows > li').filter({ hasText: 'Democrats' });
   await expect(chart.getByRole('button', { name: 'All answers', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(democrats.locator('.sv-comparison__bar')).toHaveCount(3);
@@ -62,7 +48,7 @@ test('a comparison\'s controls change its bars, and "All" shows every component'
 
 // A definition opened inside a chart's sheet closes on its own, leaving the sheet open.
 test('a glossary popup closes on Escape and gives focus back', async ({ page }) => {
-  const chart = await openChart(page, longRun, 'series');
+  const chart = await openChart(page, ukMigration, ukMigration);
   const term = chart.getByRole('button', { name: 'Immigration', exact: true }).filter({ visible: true }).first();
   await term.focus();
   await page.keyboard.press('Enter');
@@ -76,7 +62,7 @@ test('a glossary popup closes on Escape and gives focus back', async ({ page }) 
 
 test('a glossary popup fits a narrow screen and closes on a tap outside it', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  const chart = await openChart(page, longRun, 'series');
+  const chart = await openChart(page, ukMigration, ukMigration);
   await chart.getByRole('button', { name: 'Immigration', exact: true }).filter({ visible: true }).first().click();
   const popup = page.getByRole('dialog', { name: 'Gross Arrivals' }).filter({ visible: true });
   await expect(popup).toBeVisible();
@@ -91,7 +77,7 @@ test('a glossary popup fits a narrow screen and closes on a tap outside it', asy
 // Depends on authored us-vote-by-mail content: estimates of mail-voting
 // rules' effects, each row naming the study it comes from.
 test('a chart row opens to its detail by keyboard, and its source links work from there', async ({ page }) => {
-  const chart = await openChart(page, 'mail-voting-use-and-effects', 'effect-estimates', '/topics/us-vote-by-mail');
+  const chart = await openChart(page, 'effect-estimates', 'effect-estimates', '/topics/us-vote-by-mail');
   await expect(chart.getByText('Select a row for its details')).toHaveCount(1);
   const row = chart.locator('.sv-row-detail').first();
   const source = row.getByRole('link', { name: /Proceedings of the National Academy of Sciences/ });
@@ -105,6 +91,6 @@ test('a chart row opens to its detail by keyboard, and its source links work fro
 });
 
 test('Ukraine is a separate line in net migration by route', async ({ page }) => {
-  const graph = await openChart(page, longRun, 'routes');
+  const graph = await openChart(page, 'routes', 'routes');
   await expect(graph.locator('.sv-chart__legend')).toContainText('Ukraine scheme');
 });

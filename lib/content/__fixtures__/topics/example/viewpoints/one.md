@@ -1,7 +1,8 @@
 ---
 name: One
-shortName: One
-summary: The first viewpoint, in a line.
-order: 1
 ---
-The full argument for viewpoint one.
+The first viewpoint, in a line.
+
+### The argument
+
+Alpha is higher in the first group, which is why it matters now.

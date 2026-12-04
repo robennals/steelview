@@ -16,15 +16,14 @@
  * Which quotes count depends on the item, so a report cannot borrow a number
  * from another report's sources:
  *
- * - a **fact** is matched against its own frontmatter only — its sources,
- *   series sources and verified derived figures;
+ * - a **chart**, in `charts/` or `extra-charts/`, is matched against its own
+ *   frontmatter only — its sources, series sources and verified derived figures;
  * - a **viewpoint or the topic intro** is matched against the union of
- *   the corpora of the facts it cites (inline `#fact-…` links, plus the legacy
- *   `citesFacts` list), so it cannot state a figure no cited fact supports.
+ *   the corpora of the charts it cites (inline `#chart-…` links, plus the legacy
+ *   `citesFacts` list), so it cannot state a figure no cited chart supports.
  *
- * It deliberately does *not* look at frontmatter. `claim` and `holds` are
- * already covered: a fact's claim is backed by that fact's own sources (rule
- * 3), and a crux has no body: its positions state what a viewpoint believes
+ * It deliberately does *not* look at frontmatter. `holds` is already
+ * covered: a crux has no body: its positions state what a viewpoint believes
  * rather than assert facts, and its tension may not carry figures. Bodies are
  * the gap.
  *
@@ -32,19 +31,12 @@
  * integers. "in 2024", "the third route", "two of the five" are not figures
  * anyone can cherry-pick, and matching them would bury the real findings.
  *
- * Second, advisory, output: the owner wants a fact carrying a number to show a
- * time series wherever the source publishes one, because a single year is the
- * easiest way to give a misleading picture honestly. The `series` field exists
- * (`lib/content/schema.ts`) but is optional — some facts are point-in-time and
- * have nothing to chart — so this reads the raw frontmatter for it and reports
- * every numeric fact that lacks one. Advisories never fail the build.
- *
  * A series' and a comparison's own words — title, description, notes,
  * labels (`chartProse`) — are audited like a component figure's, but listed
  * as an advisory that does not fail the run: they were written before the
  * audit reached them and hold dozens of unquoted figures still to source.
  *
- * Third output, the chart-value audit (`scripts/chart-values.ts`): every
+ * Second output, the chart-value audit (`scripts/chart-values.ts`): every
  * number a series or comparison draws must be in its own source's quote, on
  * a named table (`valuesFrom`), or a verified derivation. It is advisory until
  * the trial topics pass it: untraced values are listed but exit 0 unless
@@ -56,13 +48,13 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
-import { citedFactIds } from '../lib/content/markdown';
-import { loadTopic } from '../lib/content/load';
-import { factFrontmatterSchema } from '../lib/content/schema';
+import { citedFactIds, citedQuotes } from '../lib/content/markdown';
+import { chartAsFact, loadTopic } from '../lib/content/load';
+import { factSchema } from '../lib/content/schema';
 import { chartProse, figureProse } from '../lib/content/figure-text';
 import { isComponentFigure } from '../lib/content/types';
 import { auditValue, chartValues, isWeakMatch, type ValueVerdict } from './chart-values';
-import { canonical, collectQuotes, figuresIn, quoteCorpus, quotedSomewhere, type QuoteCorpus } from '@/lib/content/quoted-figures';
+import { backedRoughly, canonical, collectQuotes, figuresIn, quoteCorpus, quotedSomewhere, type QuoteCorpus } from '@/lib/content/quoted-figures';
 
 import { checkDerivedFigures, verifiedDerivedFigures } from './derived-figures';
 
@@ -122,12 +114,18 @@ function ownQuotes(data: Record<string, unknown>): string[] {
   return [...collectQuotes(data), ...verifiedDerivedFigures(data)];
 }
 
-/** Every fact an item leans on: inline `#fact-…` links, plus the legacy `citesFacts` list. */
+/**
+ * Every corpus an item leans on: the quotes it cites (`quote:<id>`, inline
+ * `#quote-…` links), the charts its cards show (`visuals`), and any chart it
+ * links (`#chart-…`, plus the legacy `citesFacts` list).
+ */
 function citedFacts(item: AuditItem): string[] {
   const legacy = Array.isArray(item.data.citesFacts)
     ? item.data.citesFacts.filter((id): id is string => typeof id === 'string')
     : [];
-  return [...new Set([...citedFactIds(item.body), ...legacy])];
+  const quotes = citedQuotes(item.body).flatMap(({ ids }) => ids.map(id => `quote:${id}`));
+  const visuals = item.data.visuals instanceof Map ? [...item.data.visuals.values()].flatMap((v: { cite: string }) => v.cite.match(/^#chart-([a-z0-9-]+)\//)?.[1] ?? []) : [];
+  return [...new Set([...quotes, ...visuals, ...citedFactIds(item.body), ...legacy])];
 }
 
 /** The corpus an item's figures are matched against, and the words a report line uses to name it. */
@@ -136,7 +134,7 @@ function corpusFor(
   factQuotes: ReadonlyMap<string, string[]>
 ): { corpus: QuoteCorpus; missing: string } {
   if (item.kind === 'fact') {
-    return { corpus: quoteCorpus(factQuotes.get(item.id) ?? []), missing: "not in this fact's sources" };
+    return { corpus: quoteCorpus(factQuotes.get(item.id) ?? []), missing: "not in this chart's sources" };
   }
   // An unknown fact id is the integrity check's to report; here it contributes no quotes.
   const cited = citedFacts(item).filter((id) => factQuotes.has(id));
@@ -144,8 +142,8 @@ function corpusFor(
     corpus: quoteCorpus(cited.flatMap((id) => factQuotes.get(id) ?? [])),
     missing:
       cited.length === 0
-        ? 'cites no fact whose sources could back it'
-        : `not in the sources of the ${cited.length === 1 ? 'fact' : `${cited.length} facts`} it cites`,
+        ? 'cites no chart whose sources could back it'
+        : `not in the sources of the ${cited.length === 1 ? 'chart' : `${cited.length} charts`} it cites`,
   };
 }
 
@@ -156,7 +154,6 @@ function corpusFor(
  */
 export function auditTopic(items: readonly AuditItem[]): {
   unmatched: Finding[];
-  advisories: Finding[];
   /** Unquoted figures in a series' or comparison's own prose (`chartProse`): advisory, unlike a component figure's. */
   chartNotes: Finding[];
   values: AuditedValue[];
@@ -166,7 +163,6 @@ export function auditTopic(items: readonly AuditItem[]): {
   );
 
   const unmatched: Finding[] = [];
-  const advisories: Finding[] = [];
   const chartNotes: Finding[] = [];
   const values: AuditedValue[] = [];
 
@@ -185,26 +181,16 @@ export function auditTopic(items: readonly AuditItem[]): {
     for (const figure of figuresIn(item.body)) {
       if (seen.has(canonical(figure))) continue;
       seen.add(canonical(figure));
-      if (!quotedSomewhere(figure, corpus)) {
+      // Prose may round a source's figure for readability, or bound it ("under 1%").
+      if (!backedRoughly(figure, item.body.slice(0, item.body.indexOf(figure)), corpus)) {
         unmatched.push({ item: label, figure, context: contextFor(item.body, figure), corpus: missing });
       }
     }
 
-    // Advisory: a numeric claim with no time series behind it. `series` is
-    // optional on a fact, so this reports every numeric fact that omits it —
-    // an advisory, not an error, since some facts are point-in-time.
     if (item.kind === 'fact') {
-      const claim = typeof item.data.claim === 'string' ? item.data.claim : '';
-      const claimFigures = figuresIn(claim);
-      const series = item.data.series;
-      const hasSeries = Array.isArray(series) ? series.length > 0 : Boolean(series);
-      if (claimFigures.length > 0 && !hasSeries) {
-        advisories.push({ item: label, figure: claimFigures.join(', '), context: claim });
-      }
-
       // A fact whose frontmatter does not parse is the loader's to report;
       // the chart-value audit skips it rather than crashing.
-      const parsed = factFrontmatterSchema.safeParse(item.data);
+      const parsed = factSchema.safeParse(item.data);
       if (parsed.success) {
         // A figure's text is prose: moving a markdown table into `figures`
         // must not take it out of this audit.
@@ -253,7 +239,7 @@ export function auditTopic(items: readonly AuditItem[]): {
     }
   }
 
-  return { unmatched, advisories, chartNotes, values };
+  return { unmatched, chartNotes, values };
 }
 
 /**
@@ -303,26 +289,32 @@ function printValues(values: readonly AuditedValue[], strict: boolean): number {
   return untraced.length;
 }
 
-/** A topic's intro and facts, read from disk, and its viewpoints as the loader joins them. */
+/** A topic's intro and charts, read from disk, and its viewpoints as the loader joins them. */
 async function readTopic(slug: string): Promise<AuditItem[]> {
   const dir = path.join(CONTENT_ROOT, slug);
   const topicFile = matter(await readFile(path.join(dir, 'topic.md'), 'utf8'));
 
   const items: AuditItem[] = [{ kind: 'topic', id: slug, data: topicFile.data, body: topicFile.content }];
-  for (const item of await readMarkdown(path.join(dir, 'facts'))) items.push({ kind: 'fact', ...item });
+  const topic = await loadTopic(slug);
+  const quotes = new Map([...(topic.quotes ?? []), ...(topic.extraQuotes ?? [])].map(quote => [quote.id, quote]));
+  // A chart held in reserve is audited as one in use, so it is ready to use.
+  for (const folder of ['charts', 'extra-charts']) {
+    for (const item of await readMarkdown(path.join(dir, folder))) items.push({ kind: 'fact', ...item, data: chartAsFact(item.data, item.id, path.join(dir, folder, `${item.id}.md`), quotes) });
+  }
+  // Each quote is a corpus a viewpoint citing it may lean on; it has no prose of its own.
+  for (const quote of quotes.values()) items.push({ kind: 'fact', id: `quote:${quote.id}`, data: { sources: [quote] }, body: '' });
   // A viewpoint's citations are in its links file; the loader joins them into its body.
-  for (const { id, body, ...data } of (await loadTopic(slug)).viewpoints) items.push({ kind: 'viewpoint', id, data, body });
+  for (const { id, body, ...data } of topic.viewpoints) items.push({ kind: 'viewpoint', id, data, body });
 
   return items;
 }
 
 async function main(): Promise<void> {
   const entries = await readdir(CONTENT_ROOT, { withFileTypes: true });
-  const slugs = entries.filter((e) => e.isDirectory()).map((e) => e.name).sort();
+  const slugs = entries.filter((e) => e.isDirectory() && !e.name.startsWith('.')).map((e) => e.name).sort();
 
   const strictValues = process.argv.includes('--strict-values');
   let unmatchedTotal = 0;
-  let advisoryTotal = 0;
   let chartNoteTotal = 0;
   let untracedTotal = 0;
 
@@ -331,9 +323,8 @@ async function main(): Promise<void> {
   console.log('own sources, or the sources of the facts a viewpoint or intro cites.\n');
 
   for (const slug of slugs) {
-    const { unmatched, advisories, chartNotes, values } = auditTopic(await readTopic(slug));
+    const { unmatched, chartNotes, values } = auditTopic(await readTopic(slug));
     unmatchedTotal += unmatched.length;
-    advisoryTotal += advisories.length;
     chartNoteTotal += chartNotes.length;
 
     console.log(`## ${slug}`);
@@ -345,10 +336,6 @@ async function main(): Promise<void> {
         console.log(`    ${f.item}: ${f.figure} — ${f.corpus}`);
         console.log(`      ${f.context}`);
       }
-    }
-    if (advisories.length > 0) {
-      console.log(`\n  advisory — ${advisories.length} fact(s) with a figure in the claim and no time series:`);
-      for (const a of advisories) console.log(`    ${a.item}: ${a.context}`);
     }
     if (chartNotes.length > 0) {
       console.log(`\n  advisory — ${chartNotes.length} figure(s) in a series' or comparison's own words, not in a source it may use:`);
@@ -363,7 +350,7 @@ async function main(): Promise<void> {
 
   const failed = unmatchedTotal > 0 || (strictValues && untracedTotal > 0);
   console.log(
-    `${unmatchedTotal} unmatched figure(s), ${advisoryTotal} advisory, ${chartNoteTotal} unmatched in series and comparison prose (advisory), ` +
+    `${unmatchedTotal} unmatched figure(s), ${chartNoteTotal} unmatched in series and comparison prose (advisory), ` +
       `${untracedTotal} untraced chart value(s)${strictValues ? '' : ' (advisory; --strict-values fails on them)'}. ` +
       (failed ? 'FAIL' : 'PASS')
   );

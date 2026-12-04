@@ -75,13 +75,13 @@ export type PreviewSlide = {
 };
 
 /**
- * A topic's `previewCharts`, resolved to the facts they name, in authored
+ * A topic's `previewCharts`, resolved to the charts they name, in authored
  * order. Entries that do not resolve, or name a figure a slide cannot draw,
  * are dropped here; `validateTopic` is what reports them.
  */
 export function resolvePreviews(topic: Topic): PreviewSlide[] {
-  return (topic.previewCharts ?? []).flatMap(({ fact: factId, chart, reading }) => {
-    const fact = topic.facts.find(f => f.id === factId);
+  return (topic.previewCharts ?? []).flatMap(({ chart, reading }) => {
+    const fact = topic.facts.find(f => f.id === chart);
     const target = fact && previewTarget(fact, chart);
     const title = target && isPreviewable(target) && targetTitle(target);
     if (!fact || !target || !title) return [];

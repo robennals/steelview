@@ -1,0 +1,16 @@
+quote: |-
+  Weekly U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon) …
+
+  Year-Month | Week 1 End Date | Week 1 Value | Week 2 End Date | Week 2 Value | Week 3 End Date | Week 3 Value | Week 4 End Date | Week 4 Value | Week 5 End Date | Week 5 Value
+  2022-Jun | 06/06 | 4.876 | 06/13 | 5.006 | 06/20 | 4.962 | 06/27 | 4.872 |  |
+  2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
+  2026-May | 05/04 | 4.452 | 05/11 | 4.500 | 05/18 | 4.490 | 05/25 | 4.475 |  |
+  2026-Oct | 10/05 | 4.354 | 10/12 | 4.331 | 10/19 | 4.284 | 10/26 | 4.269 |  |
+
+  Release Date: 10/27/2026
+stance: supports
+quoteUnit: $
+title: Weekly U.S. Regular All Formulations Retail Gasoline Prices
+url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W
+publisher: US Energy Information Administration
+date: 2026-10-27

@@ -1,7 +1,8 @@
 ---
 name: Two
-shortName: Two
-summary: The second viewpoint, in a line.
-order: 2
 ---
-The full argument for viewpoint two.
+The second viewpoint, in a line.
+
+### The argument
+
+The second group still holds two in five, and that share will grow.

@@ -62,6 +62,8 @@ const RAW_FILE_URL =
   /\.(xlsx?|ods|csv|tsv|zip|docx?|xml|json)([?#]|$)|\/api\/|\/\/api\.|^https?:\/\/(sdmx\.oecd\.org|stat\.link)\/|\/generator\?|\/file\?uri=/i;
 
 export const sourceSchema = z.object({
+  /** The quote file it was read from, `quotes/<id>.yaml`, once the loader has resolved a chart's reference to it. */
+  id: z.string().optional(),
   stance: z.enum(SOURCE_STANCES),
   quote: z.string().min(1),
   /** The unit of a quoted table's bare numbers, which `check:figures` reads them in. */
@@ -77,6 +79,31 @@ export const sourceSchema = z.object({
   publisher: z.string().min(1),
   date: partialDate,
 });
+
+/**
+ * One quote, `quotes/<id>.yaml` or `extra-quotes/<id>.yaml`: a source's own
+ * words and where to find them. A viewpoint's citation names the quotes that
+ * back what it says, a chart names the quotes it draws on, and every quote in
+ * `quotes/` is in the topic's one list of quotes. A quote said by someone the
+ * reader should see named — a minister, a court — gives its `speaker`; any
+ * other is credited to its publisher.
+ */
+export const quoteFileSchema = sourceSchema.omit({ id: true }).extend({
+  /** Who said it, when not the publisher. */
+  speaker: z.string().min(1).optional(),
+  role: z.string().min(1).optional(),
+  /** Where it was said: a debate, a statement, a ruling. */
+  context: z.string().min(1).optional(),
+  /** The question it answers, which the list of quotes can be narrowed to. */
+  question: z.string().min(1).optional(),
+  /** The side or kind of view it speaks for, shown on it and filterable. */
+  position: z.string().min(1).optional(),
+  /** The language of `quote` when it is not English, as a BCP 47 tag. */
+  lang: z.string().regex(/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/, 'a BCP 47 language tag such as "de" or "pt-BR"').optional(),
+  /** The words in English when `quote` is not: shown beside it, marked as a translation. */
+  translation: z.string().min(1).optional(),
+}).strict();
+
 
 /** A one-based index into the fact's numbered citations (see lib/content/sources.ts). */
 const citation = z.number().int().positive();
@@ -407,8 +434,8 @@ export const figureNumberSchema = z.union([z.number().finite(), qualifiedPointSc
 
 /**
  * The body anchors this figure stands in for, when prose with its own
- * `{#<fact>--<anchor>}` became this figure: each becomes an alias at the
- * figure, so links written as `#fact-<fact>/<anchor>` still land on it.
+ * `{#<chart>--<anchor>}` became this figure: each becomes an alias at the
+ * figure, so links written as `#chart-<chart>/<anchor>` still land on it.
  */
 const replaces = z.array(slugId).min(1).optional();
 
@@ -1141,76 +1168,67 @@ export const observationMarkSchema = z.strictObject({
   whole: z.literal(true).optional(),
 }).refine(mark => Object.keys(mark).length > 0, 'must pick out part of the chart');
 
-export const factFrontmatterSchema = z.object({
-  title: z.string().min(1).optional(),
-  claim: z.string().min(1),
-  claimSources: z.array(z.number().int().positive()).optional(),
-  assessedClaim: z.string().optional(),
-  status: z.enum(FACT_STATUSES),
-  /*
-   * There is deliberately no `order` field. A hand-assigned rank on a fact is
-   * one editor's opinion of what matters, and on a page whose whole claim is
-   * even-handedness that opinion is exactly what must not decide which three
-   * facts a reader sees first. The reading order is derived instead, by
-   * round-robin across the viewpoints' own rankings — see rank-facts.ts.
-   */
+/**
+ * A chart's content as the renderer and validator read it: one chart file,
+ * with its chart in `additionalSeries`, `comparisons` or `figures` under the
+ * file's id (`chartFileSchema` and `lib/content/load.ts` put it there). The
+ * lists can hold more, as test fixtures do; a chart file holds one chart.
+ */
+export const factSchema = z.object({
   /**
-   * Legacy grouping: present this smaller fact within a broader fact rather
-   * than as a separate top-level row. The UI calls these Related Data;
-   * the relationship can qualify or contextualise the broader claim.
-   * Grouping stays one level deep. Use relatedFacts for other cross-links.
+   * The report and chart this chart was before reports were split into one
+   * file per chart, `<report>/<chart>`, so links to its old addresses on the
+   * topic page still open it.
    */
-  supports: z.string().min(1).optional(),
+  formerly: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/).optional(),
+  /** What the chart and its observations cite, numbered from 1; a series' own sources follow them. */
   sources: z.array(sourceSchema).default([]),
-  /**
-   * A time series for a fact whose claim is about a number.
-   *
-   * Optional, because some facts are point-in-time and have no series to
-   * show. Where one exists it is not optional *in effect*: a single year is
-   * the easiest way to mislead honestly, and `check-figures.ts` already
-   * reports a fact with a figure in its claim and no series here.
-   */
+  /** Only in test fixtures: a chart file's series is its `additionalSeries` entry. */
   series: seriesSchema.optional(),
-  /** Additional datasets with their own coverage and methods; reading IDs must be unique. */
   additionalSeries: z.array(seriesSchema.extend({ id: z.string().regex(/^[a-z0-9-]+$/) })).optional(),
   comparisons: z.array(comparisonChartSchema).optional(),
-  featuredCharts: z.array(z.string()).optional(),
-  /** Contextual connections, including qualifications and contrasting evidence. */
-  relatedFacts: z.array(z.string()).optional(),
   /**
-   * Old body anchors whose section now lives on a chart: anchor (without the
-   * `<fact>--`) to the chart it moved to, by the id its Observations are filed
-   * under. A link to the anchor opens that chart.
+   * Old body anchors whose section now lives on this chart: anchor (without
+   * the `<chart>--`) to the id its Observations are filed under. A link to the
+   * anchor opens the chart.
    */
   movedAnchors: z.record(slugId, slugId).optional(),
-  /**
-   * Specific measurements that would materially improve this report but are
-   * not currently published in a compatible form. Kept separate from the
-   * findings so an absence of data is never presented as a finding.
-   */
-  dataStillNeeded: z.array(z.object({
-    measure: z.string().min(1),
-    why: z.string().min(1),
-  })).optional(),
   /** What each observation picks out on its chart, by observation id; see AUTHORING.md "Marks". */
   observationMarks: z.record(z.string(), observationMarkSchema).optional(),
-  /** The reading order of the fact's charts and figures; see AUTHORING.md "Figures". */
   figures: z.array(figureSchema).optional(),
 });
 
+/**
+ * A chart file's frontmatter, `charts/<id>.md` or `extra-charts/<id>.md`:
+ * the sources it cites, then exactly one of `series`, `comparison` or
+ * `figure`, which takes the file's name as its id. Its observations are the
+ * body. The chart itself is checked as `factSchema` checks it, once the
+ * loader has filed it there. Strict, so a report-level field (`claim`,
+ * `status`, `relatedFacts`…) left in a chart file is reported, not ignored.
+ */
+const chartBody = z.record(z.string(), z.unknown()).refine(chart => !('id' in chart), 'takes its id from the file name, so it has no `id`');
+export const chartFileSchema = z.object({
+  formerly: z.unknown().optional(),
+  sources: z.unknown().optional(),
+  series: chartBody.optional(),
+  comparison: chartBody.optional(),
+  figure: chartBody.optional(),
+  movedAnchors: z.unknown().optional(),
+  observationMarks: z.unknown().optional(),
+  /** Read by `check:figures` alone (scripts/derived-figures.ts). */
+  derivedFigures: z.unknown().optional(),
+}).strict().refine(
+  file => [file.series, file.comparison, file.figure].filter(Boolean).length === 1,
+  'a chart file holds exactly one of `series`, `comparison` or `figure`'
+);
+
 export const viewpointFrontmatterSchema = z.object({
-  name: z.string().min(1),
-  /** A few words naming the viewpoint where its full `name` will not fit, as above a crux column. */
-  shortName: z.string().min(1),
-  summary: z.string().min(1),
   /**
-   * Where this viewpoint sits in the Viewpoints section. Required and
-   * explicit, because the alternative — sorting by id — let a retitle
-   * silently reorder the sides and decide which viewpoint the section opens
-   * on. The editorial rule for choosing it (alternate across the spectrum,
-   * never group one side together) is in the design spec.
-  */
-  order: z.number().int(),
+   * What the viewpoint is called wherever it is named: its row's title, a
+   * crux column, the home page. A few words its holders would accept. Its
+   * summary is the text before the body's first `###` heading.
+   */
+  name: z.string().min(1),
   /**
    * `ai` while the text is an agent's draft, which the topic page labels as
    * one. An editor takes a viewpoint over by rewriting its text and deleting
@@ -1223,7 +1241,9 @@ export const viewpointFrontmatterSchema = z.object({
   citesFacts: z.array(z.string()).optional(),
   acknowledges: z.array(z.string()).optional(),
   setsAside: z.array(z.string()).optional(),
-});
+  // Strict, so a field this format has dropped (`shortName`, `summary`,
+  // `order`) is reported rather than silently ignored.
+}).strict();
 
 export const cruxPositionSchema = z.object({
   viewpoint: z.string().min(1),
@@ -1242,10 +1262,9 @@ export const cruxFrontmatterSchema = z.object({
 
 /** One chart in a topic's home-page preview: a fact and the id of one of its charts. */
 export const previewChartSchema = z.object({
-  fact: z.string().min(1),
   /**
-   * `series`, an `additionalSeries` id, a `comparisons` id, or the id of a
-   * graph-like figure (`PREVIEW_FIGURE_KINDS`, lib/content/preview.ts) on that fact.
+   * A chart in `charts/`: a series, a comparison or a graph-like figure
+   * (`PREVIEW_FIGURE_KINDS`, lib/content/preview.ts).
    */
   chart: z.string().min(1),
   /**
@@ -1276,14 +1295,9 @@ export const topicFrontmatterSchema = z.object({
    * strong charts it relies on (AUTHORING.md, "Home-page preview charts").
    */
   previewCharts: z.array(previewChartSchema).min(1, 'a topic needs at least one preview chart'),
-  /** Explicit reader-facing order for headline Data collections. */
-  dataOrder: z.array(z.string().min(1)).default([]).refine(
-    (ids) => new Set(ids).size === ids.length,
-    'dataOrder references must be unique'
-  ),
   title: z.string().min(1),
   subtitle: z.string().min(1),
   /** When the topic first went up. The home page lists the newest first. */
   firstPublished: fullDate,
   lastUpdated: fullDate,
-});
+}).strict();

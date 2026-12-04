@@ -1,0 +1,8 @@
+quote: GDP per capita (constant 2015 US$)
+stance: supports
+title: "World Development Indicators: GDP per capita (constant 2015 US$), NY.GDP.PCAP.KD, G7 countries"
+url: https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=GB-US-DE-FR-IT-JP-CA
+fileUrl: https://api.worldbank.org/v2/country/GBR;USA;DEU;FRA;ITA;JPN;CAN/indicator/NY.GDP.PCAP.KD?format=json&per_page=1000
+localFile: datasets/api.worldbank.org/ny-gdp-pcap-kd-g7.json
+publisher: World Bank
+date: 2026-10-08

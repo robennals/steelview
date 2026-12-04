@@ -1,0 +1,19 @@
+quote: |-
+  Widespread confidence that in-person ballots will be counted accurately, but public confidence in count of mail ballots is lower, down among Democratic voters
+
+  % of registered voters who are very/somewhat confident that votes cast __ across the U.S. will be counted as voters intend in the elections this November
+  date | Date | Vote type | Total | Democratic candidate supporters | Republican candidate supporters
+  2020-10 | Oct ’20 | In person | 91 | 90 | 92
+  2022-10 | Oct ’22 | In person | 84 | 95 | 79
+  2024-10 | Oct ’24 | In person | 85 | 93 | 77
+  2026-10 | Oct ’26 | In person | 79 | 81 | 84
+  2020-10 | Oct ’20 | By absentee or mail-in ballot | 59 | 77 | 36
+  2022-10 | Oct ’22 | By absentee or mail-in ballot | 62 | 88 | 37
+  2024-10 | Oct ’24 | By absentee or mail-in ballot | 61 | 85 | 38
+  2026-10 | Oct ’26 | By absentee or mail-in ballot | 53 | 64 | 42
+  Note: Based on registered voters.
+stance: supports
+title: Broad Public Confidence in Elections in the U.S. – but Partisans Differ Over Concerns About Access, Security (chart data)
+url: https://www.pewresearch.org/politics/2026/10/20/broad-public-confidence-in-elections-in-the-u-s-but-partisans-differ-over-concerns-about-access-security/
+publisher: Pew Research Center
+date: 2026-10-20

@@ -1,0 +1,84 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: channel-crossings-and-irregular-arrivals
+  needed:
+    - measure: "Small-boat departures by place: each stretch of the northern French coast, and Belgium"
+      why: No official source found counts departures by place, so the map shows where the boats leave from without sizing its arrows. The French coastguard's annual reports count rescues by département, which are not departures and leave out Belgium.
+    - measure: An official series of irregular entry attempts and detections before 2018, by method (lorries, trains, ferries, juxtaposed controls)
+      why: The claim that small boats replaced lorry and port routes rests on a Home Office series that starts in 2018 and on attempt counts released under freedom of information for 2010–2016, which count attempts rather than people and are not comparable with arrivals.
+    - measure: Counts of boats intercepted at sea by French authorities since the change in French maritime law
+      why: The Migration Observatory says it is unclear how often interceptions at sea happen; without a count the contribution of at-sea action to the 2026 fall cannot be checked.
+    - measure: An evaluation that separates UK and French enforcement, UK asylum-policy changes, the EU-wide fall and origin-country changes as causes of the 2026 fall
+      why: Every source found describes these factors but none estimates their separate effects, so the 2026 fall cannot be credited to any one of them.
+    - measure: Frontex's monthly Channel exit-attempt series as a published dataset
+      why: Frontex's downloadable monthly file covers routes into the EU but not Channel exit attempts (arrivals plus people stopped), which appear in its press releases; a dataset would allow the UK route to be charted on the same basis as the EU routes.
+- area: asylum-claims-and-decisions
+  needed:
+    - measure: Asylum appeal outcomes linked to the year of claim, from April 2023
+      why: Home Office appeals data stop at March 2023, so the final grant rate for claims made since 2022 cannot yet be calculated; the tribunal figures count appeals decided, not what happened to a given year's claims.
+    - measure: UK asylum applicants on Eurostat's definitions (first-time and subsequent) after 2019
+      why: Eurostat stopped publishing UK figures after Brexit, so UK comparisons rest on Home Office counts that are close to, but not defined identically with, Eurostat's first-time applicants.
+- area: asylum-backlog-accommodation-and-cost
+  needed:
+    - measure: Cases in the asylum system awaiting an appeal outcome or removal (Home Office table ASY_03) after June 2024
+      why: It is the only Home Office count of the whole queue, people as well as appeals; without it the move from first decisions to appeals and removals can only be shown with two sources counting different units.
+    - measure: Home Office asylum support spending on one consistent basis for every year, including 2020-21 and 2021-22
+      why: The NAO figures skip two years and the Home Office accounts use a budget line whose boundary changed, so the cost cannot be shown as a continuous trend.
+    - measure: Current cost per person per night in hotels, dispersal housing and large sites
+      why: The hotel-versus-dispersal cost gap is the basis of the claim that closing hotels saves money; the latest published figures are from 2024 and none are given for the new military sites.
+    - measure: Estimated cost of the proposed Bicester, Barnham and Linton-on-Ouse sites
+      why: The NAO found earlier large sites cost more than hotels; whether the new sites save money cannot be judged without a cost estimate.
+    - measure: Local authorities' costs of supporting asylum seekers
+      why: The NAO says these are not captured in its £4.9 billion estimate and councils could not calculate a cost per asylum seeker.
+    - measure: Reception and accommodation cost per asylum seeker in comparable European countries, on a common definition
+      why: Without it there is no way to tell whether UK asylum support is expensive per person or only large in total.
+- area: removals-and-what-stops-them
+  needed:
+    - measure: The share of failed or abandoned removals stopped by an ECHR-based claim or ruling (Article 3, Article 8 or other), as distinct from asylum claims under the Refugee Convention, judicial reviews on domestic-law grounds, modern slavery referrals, missing travel documents and non-cooperating countries.
+      why: This is the number the argument about leaving the ECHR turns on, and no source publishes it. The Home Office says it does not hold data on people granted status after being told they are liable to removal, and every figure on this page is a proxy that either undercounts ECHR issues (Article 3 risk hides inside asylum claims) or measures something else.
+    - measure: Issues raised by people facing removal from detention, by type and outcome, for 2020 onwards.
+      why: The only breakdown stops in 2019, with one 2022 figure. The Home Office said in November 2025 that the updated analysis would be published "as soon as possible"; it had not appeared by October 2026.
+    - measure: Foreign offenders' deportation appeals allowed on human-rights grounds, with Article 3 and Article 8 counted separately, after June 2021.
+      why: The only series ends in mid-2021 and splits Article 8 from other grounds only by a sample, so it cannot show whether the courts' approach has changed since.
+    - measure: The number of people liable to removal (refused, overstayed or deportable), so that returns can be expressed as a rate.
+      why: Without a denominator, rising or falling returns cannot be separated from changes in how many people could be removed.
+    - measure: A current estimate of the population living in the UK without lawful status.
+      why: The latest estimates are for 2017, and the Home Office does not make one.
+    - measure: Removals by country of nationality against refusals, for the main small-boat nationalities, with the reason return is not possible (no travel documents, no cooperation, risk on return).
+      why: Would show how much of the gap between refusals and returns is about origin countries rather than UK law.
+- area: deterrence-and-protection-policies
+  needed:
+    - measure: Monthly Australian boat arrivals, July 2012 to December 2014
+      why: The annual series cannot separate the July 2013 no-settlement rule, the September 2013 start of Operation Sovereign Borders and the December 2013 start of turnbacks. Only scattered ministerial counts were found for individual months.
+    - measure: Danish revocations of refugee status, by year and outcome on appeal
+      why: Whether temporary status leads to returns in practice is the other half of the Danish model. Only secondary accounts of Syrian revocation cases were found; primary figures from the Danish Immigration Service and the Refugee Appeals Board were not obtained.
+    - measure: Employment of UK refugees by type and length of status
+      why: No UK evaluation of 30-month protection (from 2 March 2026), or of earlier changes to refugee leave, was found. The studies cited here are from Denmark, Germany and Sweden.
+    - measure: A UK estimate of whether work rights for people waiting on a claim change the number of claims
+      why: Ministers have told Parliament that earlier work rights would be a pull factor, but no published Home Office estimate of the size of the effect was found. The only cross-country estimate here is an EU working paper.
+    - measure: Australian boat arrivals and turnbacks after 2016
+      why: The government stopped publishing a regular series; later figures come from Senate Estimates answers compiled by advocacy groups.
+- area: safe-and-legal-routes
+  needed:
+    - measure: Small-boat arrivals who were the partner or child of a refugee already in the UK, by quarter, before and after the 4 September 2025 pause.
+      why: This would show whether family members who lost the family reunion route crossed by boat instead, or were deterred from coming at all. The published data record nationality, sex and age, not family ties.
+    - measure: People seeking each safe route (UNHCR resettlement referrals, family reunion applications made and refused, Ukraine and BN(O) eligibility) by nationality, alongside grants.
+      why: Grants show who was let in, not how many people of each nationality wanted a route and had none. Without demand, the chart cannot separate "had no route" from "did not need one".
+- area: asylum-law-and-the-echr
+  needed:
+    - measure: A published UK government legal assessment of whether leaving the ECHR is compatible with the Good Friday Agreement
+      why: The two analyses found are from a think tank on each side. Neither the UK government's nor the Irish government's own legal reasoning was found in a published document, so the Good Friday Agreement question can only be shown as disputed.
+    - measure: Article 8 grant, refusal, appeal and removal outcomes after the Immigration and Asylum Bill takes effect
+      why: The impact assessment's 11,700 extra refusals are modelling under stated assumptions, not a measured effect. Whether statutory limits on Article 8 change outcomes, and whether the effect lasts, can only be measured once the Bill is in force.
+    - measure: Any change in how the European Court of Human Rights decides Article 3 and Article 8 removal cases after the Chişinău Declaration
+      why: The declaration is non-binding. Whether it changes outcomes depends on later judgments, none of which had been analysed for this report.
+- area: public-opinion-on-asylum-and-the-echr
+  needed:
+    - measure: A 2026 reading of YouGov's remain-or-withdraw ECHR question
+      why: The latest YouGov reading found is from October 2025, so the chart cannot show whether opinion moved during 2026. A Savanta poll for Amnesty International, reported in November 2025, is from a different pollster.
+    - measure: A repeated poll on barring asylum claims from people who enter the UK illegally
+      why: Only one-off questions on removing small-boat arrivals were found, each with different options, so no trend can be shown on the policy itself.
+- area: offending-by-nationality
+  needed:
+    - measure: Cautions and convictions by immigration status (asylum seeker, refugee, other visa, no status), England and Wales
+      why: Crime statistics record nationality only, so the offending of people who claimed asylum can be inferred only from nationalities with many asylum claims.

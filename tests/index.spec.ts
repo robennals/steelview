@@ -1,5 +1,6 @@
 import { test, expect } from './hydrated-test';
 import { expectChartAlone } from './topic-rows';
+import { listTopicSlugs, loadTopic } from '../lib/content/load';
 
 const rows = (page: import('@playwright/test').Page) => page.locator('.sv-row');
 const toggle = (page: import('@playwright/test').Page, n: number) => rows(page).nth(n).locator('.sv-row__toggle');
@@ -48,24 +49,27 @@ test('a short bar chart preview spreads its rows a little, and a wrapped label k
   expect(content).toBeLessThanOrEqual(height);
 });
 
-test('the UK topics come after every other topic', async ({ page }) => {
+test('the topics are listed newest first', async ({ page }) => {
+  const topics = await Promise.all((await listTopicSlugs()).map(slug => loadTopic(slug)));
+  const published = new Map(topics.map(topic => [`/topics/${topic.slug}`, topic.firstPublished]));
   await page.goto('/');
-  const firstTags = await rows(page).locator('.sv-tag:first-child').allTextContents();
-  const firstUk = firstTags.indexOf('UK');
-  expect(firstUk).toBeGreaterThan(0);
-  expect(firstTags.slice(firstUk).every(tag => tag === 'UK')).toBe(true);
+  const dates = (await rows(page).locator('.sv-row__link').evaluateAll(links => links.map(link => link.getAttribute('href'))))
+    .map(href => published.get(href ?? ''));
+  expect(dates).toHaveLength(topics.length);
+  expect(dates).toEqual([...dates].sort().reverse());
 });
 
+// The first topic is us-iran-war, whose carousel has five charts.
 test('the first topic starts open and its carousel steps through the charts', async ({ page }) => {
   await page.goto('/');
   await expect(rows(page).first()).toHaveAttribute('data-open', 'true');
   await expect(rows(page).nth(1)).not.toHaveAttribute('data-open', 'true');
   const carousel = rows(page).first().locator('.sv-carousel');
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 4');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 5');
   await carousel.getByRole('button', { name: 'Next chart' }).click();
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('2 / 4');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('2 / 5');
   await carousel.locator('.sv-carousel__strip').press('ArrowLeft');
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 4');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 5');
 });
 
 test('on a phone an open row leaves out its viewpoints, and its carousel is only as tall as the chart showing', async ({ page }) => {
@@ -81,7 +85,7 @@ test('on a phone an open row leaves out its viewpoints, and its carousel is only
   const heights = new Set<number>();
   for (let n = 1; n <= 4; n++) {
     if (n > 1) await carousel.getByRole('button', { name: 'Next chart' }).click();
-    await expect(carousel.locator('.sv-carousel__count')).toContainText(`${n} / 4`);
+    await expect(carousel.locator('.sv-carousel__count')).toContainText(`${n} / 5`);
     const slide = carousel.locator('.sv-carousel__slide').nth(n - 1);
     const height = await slide.evaluate(el => el.getBoundingClientRect().height);
     await expect.poll(() => strip.evaluate(el => el.getBoundingClientRect().height)).toBeCloseTo(height, 0);
@@ -93,12 +97,12 @@ test('on a phone an open row leaves out its viewpoints, and its carousel is only
 
 test('a preview chart opens its data in a sheet over the home page, which Back closes', async ({ page }) => {
   await page.goto('/');
-  const slide = page.locator('[data-preview]#human-and-financial-costs-of-the-war--chart-cost-estimates');
+  const slide = page.locator('[data-preview]#us-deaths-earlier-wars--chart-us-deaths-earlier-wars');
   const row = rows(page).filter({ has: slide });
   if (await row.getAttribute('data-open') !== 'true') await row.locator('.sv-row__toggle').click({ position: { x: 400, y: 12 } });
   await slide.locator('.sv-graph-heading a').click();
   const sheet = page.locator('dialog[open]');
-  await expect(sheet.locator('[id="human-and-financial-costs-of-the-war--chart-cost-estimates"]')).toBeInViewport();
+  await expect(sheet.locator('[id="us-deaths-earlier-wars--chart-us-deaths-earlier-wars"]')).toBeInViewport();
   await expectChartAlone(sheet);
   await expect(page).toHaveURL(/\/$/);
   await page.goBack();
@@ -133,7 +137,7 @@ test('every preview chart links to a chart its topic page opens alone', async ({
 test('a sheet fills a phone\'s screen', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
-  const slide = page.locator('[data-preview]#human-and-financial-costs-of-the-war--chart-cost-estimates');
+  const slide = page.locator('[data-preview]#us-deaths-earlier-wars--chart-us-deaths-earlier-wars');
   const row = rows(page).filter({ has: slide });
   if (await row.getAttribute('data-open') !== 'true') await row.locator('.sv-row__toggle').click({ position: { x: 200, y: 12 } });
   await slide.locator('.sv-graph-heading a').click();
@@ -200,7 +204,31 @@ test.describe('without JavaScript', () => {
   });
 });
 
-// The topic page shuffles its viewpoints, so only the names must match, not their order.
+// Both pages shuffle their viewpoints, so only the names must match, not their order.
+// No viewpoint is always listed first: a row deals its viewpoints again each time it opens.
+test('an open row lists its viewpoints in a new order each time it opens', async ({ page }) => {
+  await page.goto('/');
+  const row = rows(page).first();
+  const names = () => row.locator('.sv-row__viewpoints li').allTextContents();
+  await expect(row).toHaveAttribute('data-open', 'true');
+  // Each viewpoint keeps its marker's colour wherever it moves.
+  const colours = () => row.locator('.sv-row__viewpoints li').evaluateAll(items =>
+    Object.fromEntries(items.map(li => [li.textContent, li.querySelector('i')!.getAttribute('style')])));
+  const first = await colours();
+  const all = [...(await names())].sort();
+  expect(all.length).toBeGreaterThan(1);
+  for (let i = 0; i < 4; i++) {
+    const before = await names();
+    await toggle(page, 0).click({ position: { x: 400, y: 12 } });
+    await expect(row).not.toHaveAttribute('data-open', 'true');
+    await toggle(page, 0).click({ position: { x: 400, y: 12 } });
+    await expect(row).toHaveAttribute('data-open', 'true');
+    await expect.poll(names).not.toEqual(before);
+    expect([...(await names())].sort()).toEqual(all);
+    expect(await colours()).toEqual(first);
+  }
+});
+
 test('each topic lists its viewpoints as its own page names them', async ({ page }) => {
   await page.goto('/');
   const listed = await page.locator('.sv-row').evaluateAll(rows => rows.map(row => ({

@@ -14,7 +14,7 @@ Run this from any checkout or worktree to get the folder's path:
 echo "$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")/datasets"
 ```
 
-Two fields in a fact's frontmatter connect a source to its file. Readers never
+Two fields of a quote file (`quotes/<id>.yaml`) connect it to its data file. Readers never
 see either of them.
 
 - **`localFile`** is the path of our copy, relative to the main checkout, such

@@ -3,129 +3,153 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 summary:
-  citations:
-    - phrase: Most fraud on record was done by officials or through the mail, where a polling-place ID check never reaches
-      href: "#fact-election-fraud-and-voter-exclusion-history/id-would-not-reach"
-    - phrase: some of it used the names of the dead and departed left on the lists
-      href: "#fact-election-fraud-and-voter-exclusion-history/stale-rolls-enabled-fraud"
-    - phrase: Non-citizens on the lists are found in government records
-      href: "#fact-non-citizens-on-voter-rolls/checks-rest-on-records"
   verification:
     status: verified
-    textHash: ec7391078d67
-    checkedAt: 2026-11-23
-lead:
-  citations:
-    - phrase: Fraud has used the names of the dead and departed left on the list
-      href: "#fact-election-fraud-and-voter-exclusion-history/stale-rolls-enabled-fraud"
-    - phrase: non-citizens show up in government files
-      href: "#fact-non-citizens-on-voter-rolls/checks-rest-on-records"
-  verification:
-    status: verified
-    textHash: afbba68d0eab
-    checkedAt: 2026-11-23
+    textHash: 3d8b025e5572
+    checkedAt: 2026-11-26
 cards:
-  - heading: Voter lists hold many out-of-date names, and fraud has used them
+  - heading: Voter lists hold many out-of-date names, and they stay for years
     visual:
-      cite: "#fact-voter-roll-maintenance/pew-only-direct-measure"
+      cite: "#chart-pew-2011-baseline/pew-only-direct-measure"
       kind: comparison
       title: Registrations that shouldn't be on the rolls
     citations:
-      - phrase: The only national estimate, from data to March 2011, found more than 1.8 million dead people still registered, and about 2.75 million people registered in more than one state
-        href: "#fact-voter-roll-maintenance/pew-only-direct-measure"
+      - phrase: A national estimate, from data to March 2011, found about one record in eight wrong or out of date
+        quotes:
+          - id: pew-center-2012-24-million-records-inaccurate
+            highlight:
+              - "Approximately 24 million—one of every eight—voter registrations in the United States are no longer valid or are significantly inaccurate."
+              - "These were identified based on data indicating a voter died, moved, or had been inactive from 2004 to March 2011."
+          - id: scotus-2018-husted-ohio-process-upheld
+            highlight: "It has been estimated that 24 million voter registrations in the United States—about one in eight—are either invalid or significantly inaccurate."
       - phrase: removing someone for a move can take through two federal general elections
-        href: "#fact-voter-roll-maintenance/removal-waits-two-elections"
-      - phrase: most wrong records belong to eligible voters with old details
-        href: "#fact-voter-roll-maintenance/pew-not-fraud"
+        quotes:
+          - id: eac-2025-removals-take-two-cycles
+            highlight: "Because registration removal can take up to two federal general election cycles to complete for some registration records"
       - phrase: Chicago's 1982 fraud cast ballots in the names of people who had died or moved
-        href: "#fact-election-fraud-and-voter-exclusion-history/stale-rolls-enabled-fraud"
+        quotes:
+          - id: seventh-circuit-1985-olinger-judges-cast-ballots
+            highlight:
+              - "On the day of the general election, Hicks distributed ballot applications, along with the names of registered voters who had moved away or died, to the election judges, including the appellant. The election judges completed the ballot applications with the names of the phantom voters. Then, using the fraudulent ballot applications, the election judges cast votes according to Hicks’ instructions."
+          - id: seventh-circuit-1985-howard-false-registrations
+            highlight: "a canvass of the precinct during September and October 1982. Although the canvass disclosed that a number of persons who were registered to vote in the precinct had died, moved away, or for some other reason had become ineligible to vote, these persons were not struck from the list of eligible voters. Finally, on election day the defendants, either personally or by acting through others, caused numerous false ballots to be cast for the straight Democratic ticket."
     verification:
       status: verified
-      textHash: 5fb3f937e9d4
-      checkedAt: 2026-11-23
-      notes:
-        - The estimate predates ERIC and the growth in removals since, so it is not today's size of the problem. Registering in two states, often after a move, is not itself illegal.
-  - heading: Most fraud on record went around the check at the polls
+      textHash: c2a46b8a4a7a
+      checkedAt: 2026-11-20
+  - heading: Most fraud on record went through officials or the mail, where a poll ID check never reaches
     visual:
-      cite: "#fact-election-fraud-and-voter-exclusion-history/id-would-not-reach"
+      cite: "#chart-case-methods/id-would-not-reach"
       kind: comparison
       title: Twenty fraud cases by method
     citations:
-      - phrase: In 14 of 20 recorded cases, a polling-place ID check would not have reached it
-        href: "#fact-election-fraud-and-voter-exclusion-history/id-would-not-reach"
-      - phrase: the officials checking were often part of it
-        href: "#fact-election-fraud-and-voter-exclusion-history/checkers-complicit"
-      - phrase: a precinct captain padded the roll with about 150 "ghosts and sleepers" and stuffed the box in their names
-        href: "#fact-election-fraud-and-voter-exclusion-history/kansas-city-no-repeaters"
+      - phrase: In 14 of 20 recorded cases, a polling-place ID check would not have reached the fraud
+        href: "#chart-case-methods/id-would-not-reach"
     verification:
       status: verified
-      textHash: e7ba19884424
-      checkedAt: 2026-11-23
-      notes:
-        - The 20 are the cases the report lists, not a sample. Whether a photo rule would still have deterred the ghost voting is not measured.
-  - heading: Non-citizens are found in government records, not at the door
-    visual:
-      cite: "#fact-non-citizens-on-voter-rolls/found-on-rolls"
-      kind: comparison
-      title: Non-citizens found on voter rolls
+      textHash: 3435d2a1402a
+      checkedAt: 2026-11-20
+  - heading: Non-citizens show up in government records, not at the polls
     citations:
-      - phrase: Georgia, Iowa, Louisiana, Ohio and Kansas each found non-citizens on their lists
-        href: "#fact-non-citizens-on-voter-rolls/found-on-rolls"
-      - phrase: transportation files, immigration records and sworn excusals from jury duty
-        href: "#fact-non-citizens-on-voter-rolls/checks-rest-on-records"
-      - phrase: held back those its records could not verify
-        href: "#fact-non-citizens-on-voter-rolls/georgia-2022-held-at-registration"
+      - phrase: Reviews that give a cause trace non-citizens on the lists to clerks' errors, wrong licence records and confusion about the rules
+        quotes:
+          - id: texas-tribune-2026-nelson-warns-save-errors
+            highlight:
+              - "We are aware of instances in which state driver’s license records inaccurately reflect a person’s current citizenship status."
+              - "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight: "The county determined that another 14 people were registered in error because they had indicated on registration forms they were not citizens."
+          - id: nc-board-2017-ineligible-votes-changed-no-race
+            highlight: "A number of non-citizens said they were not aware that they were prohibited from voting."
+          - id: kansas-district-court-2018-31089-denied-registration
+            highlight: "while there is evidence of a small number of noncitizen registrations in Kansas, it is largely explained by administrative error, confusion, or mistake."
+      - phrase: transportation records and sworn jury excusals
+        quotes:
+          - id: ap-2025-iowa-35-noncitizens-voted
+            highlight: "after comparing the state’s voter rolls to a list of people who self-reported as noncitizens to the Iowa Department of Transportation."
+          - id: ap-2024-georgia-audit-finds-20-noncitizens
+            highlight: "the 20 people who were conclusively identified as noncitizens lived in seven counties, mostly in metro Atlanta, and had filled out a sworn statement saying they were not citizens to get out of jury duty."
+      - phrase: The government says the federal SAVE database has now checked more than 65 million voters in 26 states
+        quotes:
+          - id: npr-2026-sauer-says-order-hinders-checks
+            highlight: "In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states"
+      - phrase: Georgia held back applicants it could not verify
+        quotes:
+          - id: georgia-sos-2022-1634-noncitizens-tried-registering
+            highlight:
+              - "Due to Georgia’s existing citizenship check procedures, the noncitizens identified in the citizenship check were placed into “pending citizenship” status and were not able to vote."
+              - "All 2,258 individuals were placed in pending status and not added to the voter rolls."
     verification:
       status: verified
-      textHash: 715eea46fdfd
-      checkedAt: 2026-11-23
-      notes:
-        - '"A photo ID shows who a voter is, not whether they are a citizen" is a general statement: some licences issued to non-citizens are marked as limited-term.'
+      textHash: 2dd723b6147c
+      checkedAt: 2026-11-20
   - heading: Matching must be careful, because it also flags eligible voters
-    visual:
-      cite: "#fact-non-citizens-on-voter-rolls/flag-lists-shrink"
-      kind: comparison
-      title: Flagged voters later shown to be citizens
     citations:
-      - phrase: In every program with a published follow-up, a large share of those flagged turned out to be citizens
-        href: "#fact-non-citizens-on-voter-rolls/flag-lists-shrink"
+      - phrase: Matching programs from Florida in 2000 to Alabama in 2024 and Texas in 2025–26 have flagged eligible voters
+        quotes:
+          - id: harvard-kennedy-2002-florida-felon-list-errors
+            highlight: "the 2000 felons’ exclusion list had a considerable number of errors in it, probably more than 25% of the names on the list were on there in error"
+          - id: denver-gazette-2024-alabama-purge-blew-deadline
+            highlight:
+              - "eighty-four days before the 2024 General Election"
+              - "Court papers revealed that Allen’s program was flawed in that it had resulted in about 2,000 citizens being deactivated who were then forced to take steps to reregister to vote."
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight: "so far out of the 84 flagged registered voters he sent notices to, 14 have proven their citizenship."
+          - id: texas-sos-2026-refers-117-cases
+            highlight: "The additional review showed that 578 voters demonstrated citizenship."
       - phrase: Eleven voters flagged in Travis County, Texas, had already given the state licence agency proof of citizenship
-        href: "#fact-non-citizens-on-voter-rolls/state-records-would-have-cleared"
-      - phrase: Challengers say the government has not released an error rate for the federal SAVE database
-        href: "#fact-federal-and-state-power-over-voting-rules/save-database-revived"
-      - phrase: in Ohio, more of those who answered a notice said they had not moved than said they had
-        href: "#fact-voter-roll-maintenance/ohio-notice-replies"
+        quotes:
+          - id: votebeat-2025-travis-flagged-voters-were-citizens
+            highlight: "Texas officials have now determined that 11 registered voters in Travis County flagged as potential noncitizens actually provided proof of citizenship while obtaining a driver’s license or state ID at the Texas Department of Public Safety"
+      - phrase: Challengers say the government has not released an error rate for SAVE
+        quotes:
+          - id: npr-2026-sauer-says-order-hinders-checks
+            highlight: They wrote that even though 65 million voters had been verified by the revamped SAVE, the government had not yet released the system’s error rate
+      - phrase: In 2024, the biggest reason for removal was an unanswered notice and two missed federal elections
+        quotes:
+          - id: eac-2026-removal-reasons-2024
+            highlight:
+              - "No Response to Notices and Missed Two Federal General Elections 33.5%"
+              - "Moved Out of Jurisdiction 30.8%"
+      - phrase: In Ohio, more of those who replied said they had not moved than said they had
+        quotes:
+          - id: scotus-2018-husted-ohio-flagged-1-5-million
+            highlight: "Ohio only received back about 60,000 return cards (or 4%) which said, in effect, “You are right, Ohio. I have, in fact, moved.” Ibid. In addition, Ohio received back about 235,000 return cards which said, in effect, “You are wrong, Ohio, I have not moved.”"
     verification:
       status: verified
-      textHash: 6fbf26b3ac31
-      checkedAt: 2026-11-23
-  - heading: Finding voters who moved needs states to share records, and eight states are out
+      textHash: bcdf1cd153c5
+      checkedAt: 2026-11-20
+  - heading: Finding voters who moved needs states to share data, and nine have stopped
     visual:
-      cite: "#fact-voter-roll-maintenance/eric-reports-fell"
+      cite: "#chart-eric-reports/eric-departures"
       kind: series
       title: Out-of-date records flagged by ERIC
     citations:
-      - phrase: Moving is one of the main reasons names come off the lists
-        href: "#fact-voter-roll-maintenance/mostly-moves-deaths-nonresponse"
-      - phrase: ERIC is a group of states that share voter records to find such moves
-        href: "#fact-voter-roll-maintenance/eric-cross-state-movers"
-      - phrase: By October 2023, nine Republican-led states had left it, and eight are still out
-        href: "#fact-voter-roll-maintenance/eric-departures"
-      - phrase: ERIC's leads on voters who moved between states fell from about 3.5 million in 2021 to about 0.7 million a year or fewer since 2024
-        href: "#fact-voter-roll-maintenance/eric-reports-fell"
-      - phrase: Iowa objected to its rules
-        href: "#fact-voter-roll-maintenance/eric-departures"
+      - phrase: By October 2023, nine Republican-led states had left it
+        quotes:
+          - id: npr-2023-nine-states-left-eric
+            highlight: Nine states — all Republican-led — have now withdrawn from ERIC.
+          - id: wikipedia-2026-iowa-left-eric
+            highlight: With the departure of Texas, a total of nine states had left the organization in the 18 months leading up to July 2023.
+      - phrase: ERIC's leads on voters who moved peaked at about 3.5 million in 2021, and have been about 0.7 million a year or fewer since 2024
+        href: "#chart-eric-reports/eric-reports-fell"
     verification:
       status: verified
-      textHash: 4b80bd5c6e41
-      checkedAt: 2026-11-23
+      textHash: 7e03e7e9b62f
+      checkedAt: 2026-11-20
   - heading: So states should clean their lists early, carefully, and together
     citations:
-      - phrase: federal law bars them in the 90 days before a federal election
-        href: "#fact-voter-roll-maintenance/ninety-day-limit"
+      - phrase: Federal law bars them in the 90 days before a federal election
+        quotes:
+          - id: lii-2026-nvra-list-maintenance-rules
+            highlight: A State shall complete, not later than 90 days prior to the date of a primary or general election for Federal office, any program the purpose of which is to systematically remove the names of ineligible voters from the official lists of eligible voters.
       - phrase: courts have stopped late ones
-        href: "#fact-voter-roll-maintenance/nvra-90-day-rule"
+        quotes:
+          - id: eleventh-circuit-2014-florida-purge-broke-90-day-rule
+            highlight: "Because we conclude that Florida’s program was an attempt to systematically remove names from the voter rolls in violation of the 90 Day Provision, we reverse and remand."
+          - id: denver-gazette-2024-alabama-purge-blew-deadline
+            highlight: "Allen “blew the deadline when he announced a purge program to begin eighty-four days before the 2024 General Election,” Manasco wrote."
     verification:
       status: verified
-      textHash: 5b44eaa20721
-      checkedAt: 2026-11-23
+      textHash: d0077bc4af53
+      checkedAt: 2026-11-20

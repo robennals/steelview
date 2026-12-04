@@ -6,7 +6,7 @@ export type CardQuotesProps = {
   title: string;
   /** The whole collection. */
   quotes: Quote[];
-  /** Speakers whose quotes the card's point rests on: the ones it shows. */
+  /** The ids of the quotes the card's point rests on: the ones it shows. */
   picked?: string[];
   /** How many quotes "See all" opens: the topic's whole list. The collection's own count when omitted. */
   total?: number;
@@ -23,11 +23,11 @@ export type CardQuotesProps = {
  *
  * The quotes shown keep the collection's date order, undated last, as
  * QuoteBrowser does, and are set in the same type whoever is speaking. A card
- * whose point names no speaker shows the first.
+ * that names no quote shows the first.
  */
 export function CardQuotes({ title, quotes, picked = [], total = quotes.length }: CardQuotesProps) {
   const ordered = [...quotes].sort((a, b) => (a.date && b.date ? compareDates(a.date, b.date) : a.date ? -1 : b.date ? 1 : 0));
-  const named = ordered.filter(quote => picked.includes(quote.speaker));
+  const named = ordered.filter(quote => quote.id !== undefined && picked.includes(quote.id));
   const shown = named.length > 0 ? named : ordered.slice(0, 1);
   return (
     <figure className="sv-chart sv-card-quotes" data-preview>

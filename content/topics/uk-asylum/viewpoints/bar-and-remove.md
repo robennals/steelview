@@ -1,19 +1,16 @@
 ---
-name: "No one who enters illegally should be allowed to stay: bar their asylum claims, remove them, and leave the ECHR to make it possible"
-shortName: Bar and remove
-summary: Most people who claim asylum in Britain stay, even when their claim is refused, and a journey that ends in staying is worth paying a smuggler for. Britain should refuse asylum to anyone who enters illegally, remove them, and leave the ECHR so that the courts cannot undo it.
-order: 1
+name: Bar and remove
 draft: ai
 ---
-Asylum is for people fleeing danger. It should not be a way to choose which country to live in. Yet a person who reaches Britain by boat and claims asylum can expect to stay, whatever the answer to their claim. Britain should end that. It should refuse the claims of people who enter illegally, remove them, and leave European human-rights law if it stands in the way.
+No one who enters illegally should be allowed to stay: bar their asylum claims, remove them, and leave the ECHR to make it possible.
 
 ### By 2025, Britain was seeing more asylum claims than ever before
 
-Asylum claims passed their 2002 peak and reached record levels in 2024 and 2025. In 2018, small boats carried a few hundred people across the Channel. They went on to carry tens of thousands a year. Housing and supporting the people who wait costs about £4 billion a year. Crossings fell sharply in 2026. But crossings into Europe fell too, and no one has shown what caused the fall. Britain cannot rely on a fall it cannot explain.
+Asylum claims passed their 2002 peak and reached record levels in 2024 and in the year to September 2025. From 2018 to 2020, small boats carried 10,608 people across the Channel in all. They went on to carry tens of thousands a year. Housing and supporting the people who wait costs about £4 billion a year. Crossings fell sharply in 2026. But crossings into Europe fell too, and no one has shown what caused the fall. Britain cannot rely on a fall it cannot explain.
 
 ### Some of the groups who come commit far more crime
 
-Record numbers would matter less if the people arriving settled in and lived by Britain's laws. The figures that exist say some groups do not. Afghans, Iraqis and Iranians are among the nationalities that claim asylum. After adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the British rate. Across all offences, Iraqi, Afghan and Iranian citizens were convicted at four to six and a half times the British rate. People who grow up where violence is common and the law is weak can bring that with them. While no statistics record whether those offenders had claimed asylum, that gap is the state's to fill, and the Ministry of Justice is appealing an order to publish more detailed figures. Britain cannot weigh the risk of whom it admits without counting it.
+Record numbers would matter less if the people arriving settled in and lived by Britain's laws. The figures that exist say some groups do not. Afghans, Iraqis and Iranians are among the nationalities that claim asylum. After adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the British rate. Across all offences, Iraqi, Afghan and Iranian citizens were convicted at four to six and a half times the British rate. People who grow up amid war or mass killing can bring that with them. While no statistics record whether those offenders had claimed asylum, that gap is the state's to fill, and the Ministry of Justice is appealing an order to publish more detailed figures. Britain cannot weigh the risk of whom it admits without counting it.
 
 ### Everyone on a small boat has already reached a safe country
 

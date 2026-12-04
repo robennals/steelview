@@ -71,64 +71,85 @@ comment by setting its `hidden_at`, directly in the database.
 
 ## Content
 
-Facts, viewpoints and cruxes belong to a topic:
+Charts, quotes, viewpoints and cruxes belong to a topic:
 
 ```
 content/
   topics/
     uk-immigration/
       topic.md
-      facts/
+      charts/
+      extra-charts/
+      quotes/
+      extra-quotes/
       viewpoints/
       cruxes/
+      data-still-needed.yaml
 ```
+
+- **`charts/`** holds one file per chart a viewpoint's card or a home-page
+  preview shows. Each file names the quotes it draws on, holds exactly one
+  `series`, `comparison` or `figure`, and has a body of observations about
+  that chart.
+- **`quotes/`** holds one `<id>.yaml` per quote: a source's own words, with its
+  title, link, publisher and date. A viewpoint's citation names the quotes that
+  back a claim; its footnote shows them and leads to the topic's one chart of
+  quotes, which lists them all.
+- **`extra-charts/` and `extra-quotes/`** hold charts and quotes in the same
+  format that nothing uses yet, checked like the rest, for an agent to consult
+  when choosing what a viewpoint should show or cite. The build fails on a
+  chart or quote in the wrong folder.
+- **`data-still-needed.yaml`** lists measurements that would improve the
+  evidence but are not yet published in a usable form.
 
 Principles are not content items of their own. A viewpoint states the values
 it rests on in its own prose, and where viewpoints weigh those values
 differently, a crux (`kind: tradeoff` or `priority`) names the tension.
 
-The filename is the item's id, and the id is permanent — it forms the URL
-anchor for that item, prefixed with its kind (`/topics/uk-immigration#fact-net-migration-2024`),
-so renaming a file breaks every link and cross-reference to it. Each file is YAML
-frontmatter (the structured fields — claim, status, sources, cross-references
-to other items) plus a markdown body (the prose).
+The filename is the item's id, and the id is permanent — a citation names a
+quote by it (`#quote-<id>`), a card names a chart and observation
+(`#chart-net-migration/peak`), and a chart's id forms its address on the topic
+page (`/topics/uk-immigration#net-migration--peak`), so renaming a file breaks
+every link to it. A chart split out of an older multi-chart report records it
+as `formerly: <report>/<chart>`, which keeps the old addresses working. A chart
+file is YAML frontmatter (the structured fields) plus a markdown body (the
+prose); a quote file is YAML. The code still calls a chart file a `Fact`.
 
-Neither facts nor file order decide reading order. **Fact order is derived**:
-each viewpoint ranks the facts it cites and then those it acknowledges, and
-the page interleaves those rankings round-robin, so no viewpoint's second
-fact appears before every viewpoint has had its first
-(`lib/content/rank-facts.ts`). **Viewpoint order is an explicit `order` field**
-on each viewpoint, chosen so the sides alternate rather than cluster. The home
-page lists viewpoints in that order. A topic's page is built in it, then
-shuffles them once loaded, so that none is always read first.
+File order decides nothing a reader sees. **Viewpoints have no order.** A
+topic's page shuffles them once loaded, so that none is always read first; the
+home page, and a topic's page before it loads, list them by name.
 
 ## Content validation and publication checks
 
 `lib/content/load.ts` always rejects malformed frontmatter and files that
 cannot be rendered. Cross-item integrity runs only when explicitly requested
 with `pnpm check:integrity`, so a dev server and ordinary CI remain useful
-while a report is part-way through an edit. Run that command before publishing. Beyond
+while content is part-way through an edit. Run that command before publishing. Beyond
 the zod schema shape, it enforces and unit-tests these rules:
 
-1. Every id referenced in `citesFacts`, `acknowledges`, `setsAside`,
-   `divides`, and `positions[].viewpoint` must
-   resolve to a real item.
-2. `citesFacts` may only contain `well-supported` or `contested` facts;
-   `acknowledges` may only contain `well-supported` facts; a fact can appear
-   at most once across those three lists on any one viewpoint.
-3. Every fact needs at least one source, whatever its status — nothing is
-   presented as a fact without a quoted source.
-4. Every fact needs a non-empty body giving its context.
-5. A `contested` fact needs at least one `supports` source and at least one
-   `contests` source.
-6. Every viewpoint's `acknowledges` list is non-empty.
-7. Every crux `divides` at least two viewpoints and gives a position for
-   each one. A crux has a tension and no body, and stays within the limits in
-   `content/AUTHORING.md`.
-8. No orphan headline facts — each must appear in some viewpoint's
-   `citesFacts`, `acknowledges`, or `setsAside`.
-9. A topic needs at least 1 fact and at least 2 viewpoints.
-10. No body links to `#principle-…`: principles are not linked items.
+- Every crux's `divides` and `positions[].viewpoint` resolve to real
+  viewpoints, and it gives a position for each viewpoint it divides. A crux
+  has a tension and no body, and stays within the limits in
+  `content/AUTHORING.md`.
+- Every chart needs at least one source — nothing is presented as a fact
+  without a quoted source — and every source footnote in its body resolves.
+- Every citation names quotes in `quotes/`, with the words of each that back
+  it, which must hold every figure the claim states; or a chart a card shows,
+  at one of its observations. Every card's visual names a chart in `charts/`
+  at an observation of it, or quotes in `quotes/`.
+- Every chart in `charts/` is shown by a preview or a card, and none in
+  `extra-charts/` is; every quote in `quotes/` is cited, shown on a card or
+  drawn on by a chart in `charts/`, and none in `extra-quotes/` is. Extra
+  charts are held to the same per-chart checks.
+- Every preview chart is on a viewpoint's card, and every viewpoint shows a
+  preview chart on a card or cites a quote one draws on.
+- A topic needs at least 1 chart and at least 2 viewpoints.
+- No body links to `#principle-…`: principles are not linked items.
+- A viewpoint's text and its `.links.yaml` agree, and every passage has been
+  checked against its evidence as it now reads.
+
+The full list, with charts and figures, is the table in
+`content/AUTHORING.md`, "What the build enforces".
 
 `pnpm check:figures` extends the sourcing rule to prose: a money, percentage
 or thousands figure asserted in any markdown body must appear in a quoted
@@ -141,7 +162,7 @@ human editor and an agent go through to produce a topic, from choosing it to
 publishing, with the review points between them.
 
 **Read [`content/AUTHORING.md`](content/AUTHORING.md) first.** It is the
-authoring guide: the fact-status rubric, how to phrase a claim and its body,
+authoring guide: how to build a chart and its observations,
 the sourcing and time-series rules, what makes a viewpoint a steelman and
 how it is laid out and worded, the prose patterns to avoid, which rules the build enforces and which are
 editorial judgement, and a checklist to run before opening a PR.
@@ -158,29 +179,30 @@ publishing to check the new content validates.
 
 Code is MIT — see [`LICENSE`](LICENSE). Editorial content under `content/`
 is CC BY 4.0 — see [`content/LICENSE`](content/LICENSE), which also states
-the boundary: the quoted source material inside each fact is not Steelview's
+the boundary: the quoted source material inside each chart file is not Steelview's
 to license and carries its own terms.
 
 ### Viewpoint format
 
-A viewpoint is a short lead, then four to six `###` sections, read on the topic
-page as a walkthrough with one chart per section. Each heading is one claim, and
-read alone the headings make the whole case for the title; two or three short
+A viewpoint's file is its `name` in frontmatter, a one-sentence summary, then
+four to six `###` sections, read on the topic page as a walkthrough with one
+chart per section. Each heading is one claim, and read alone the headings make
+the whole case for the summary; two or three short
 sentences under each say what to notice in the chart, whose choice follows from
 the section's first citation. It is written for a middle-school
 reader: short sentences, everyday words, citation text that states the point
-and leaves figures and sources to the report it opens, and concessions that
+and leaves figures and sources to the chart it opens, and concessions that
 open with "While" and say why they do not change the conclusion.
 [`content/AUTHORING.md`](content/AUTHORING.md#write-an-argument-someone-can-follow)
 is the full specification; `us-iran-war` is the model for how headings build an
 argument.
 
-### Evidence in viewpoints and facts
+### Evidence in viewpoints and charts
 
-The [fact-writing guide](content/AUTHORING.md#titles-and-opening-findings) is the
+The [authoring guide](content/AUTHORING.md#charts) is the
 authoritative specification for titles, detailed findings, linked pills, graph
 narratives, context, subtleties, source footnotes and collapsed methodology.
-Use its checklist when adding or revising facts and viewpoints.
+Use its checklist when adding or revising charts and viewpoints.
 
 If bundled Chromium cannot run locally, browser tests can use installed Chrome:
 `PLAYWRIGHT_CHANNEL=chrome pnpm test:e2e`.

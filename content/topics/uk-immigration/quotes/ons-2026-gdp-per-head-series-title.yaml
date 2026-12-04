@@ -1,0 +1,8 @@
+quote: '"Title","Gross domestic product (Average) per head, CVM market prices (reference year = 2023) £: SA"'
+stance: supports
+title: Gross domestic product (Average) per head, CVM market prices (reference year = 2023), series IHXW, dataset PN2
+url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
+fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
+localFile: datasets/ons.gov.uk/timeseries-ihxw-pn2.csv
+publisher: Office for National Statistics
+date: 2026-08-13

@@ -1,0 +1,14 @@
+quote: |-
+  Inflation, consumer prices (annual %) - Iran, Islamic Rep. …
+
+  Selected Countries and Economies
+
+  Country | Most Recent Year | Most Recent Value
+  Iran, Islamic Rep. | 2025 | 42.2
+stance: supports
+title: "World Development Indicators: Inflation, consumer prices (annual %), Iran"
+url: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IR
+fileUrl: https://api.worldbank.org/v2/country/IRN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100
+localFile: datasets/api.worldbank.org/fp-cpi-totl-zg-iran.json
+publisher: World Bank
+date: 2026-10-08

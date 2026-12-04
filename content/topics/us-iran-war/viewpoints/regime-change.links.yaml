@@ -3,141 +3,143 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 summary:
-  citations:
-    - phrase: Iran's government killed thousands of protesters in the winter of 2025–26
-      href: "#fact-iran-government-and-its-people/january-2026-crackdown-toll"
-    - phrase: in 2025 it put more people to death than in any year since 1989
-      href: "#fact-iran-government-and-its-people/executions-most-since-1989"
-    - phrase: plot against their opponents abroad
-      href: "#fact-iran-actions-abroad/plots-mostly-target-opponents"
-    - phrase: control the nuclear programme
-      href: "#fact-iran-nuclear-programme/ata-2025-not-building"
-    - phrase: Few Iranians in one large survey want them
-      href: "#fact-iran-government-and-its-people/few-prefer-islamic-republic"
   verification:
     status: verified
-    textHash: ec1d40a04cd6
-    checkedAt: 2026-11-23
-    notes:
-      - The survey is GAMAAN's online sample, weighted to literate adults inside Iran.
-lead:
-  citations:
-    - phrase: kills its own people
-      href: "#fact-iran-government-and-its-people/january-2026-crackdown-toll"
-    - phrase: hunts its critics abroad
-      href: "#fact-iran-actions-abroad/plots-mostly-target-opponents"
-  verification:
-    status: verified
-    textHash: b7b12ade0b06
-    checkedAt: 2026-11-23
+    textHash: b51e3ae403ff
+    checkedAt: 2026-11-26
 cards:
-  - heading: The government answers protest with mass killing
+  - heading: The government kills people who protest
     visual:
-      cite: "#fact-iran-government-and-its-people/january-2026-crackdown-toll"
+      cite: "#chart-january-2026-deaths/january-2026-crackdown-toll"
       kind: comparison
       title: Deaths in Iran's 2025–26 protests
     citations:
-      - phrase: at least 7,007 people were confirmed killed, most of them protesters
-        href: "#fact-iran-government-and-its-people/january-2026-crackdown-toll"
-      - phrase: more than 50,000 were arrested
-        href: "#fact-iran-government-and-its-people/arrests-january-2026"
+      - phrase: In the crackdown of winter 2025–26, thousands of people were killed, most of them protesters
+        quotes:
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight:
+              - "Protesters killed: 6,488"
+              - "Total fatalities: 7,007"
+          - id: un-hrc-2026-official-protest-toll-3117
+            highlight: one credible human rights organization had estimated that over 7,000 people, including up to 6,500 protesters, over 230 children and at least 200 members of the security forces had been killed
+      - phrase: the authorities arrested more than 50,000
+        quotes:
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight: "Total arrests: 53,777"
+          - id: un-hrc-2026-official-protest-toll-3117
+            highlight: A credible human rights organization estimated that by mid-February, over 50,000 people had been arrested
       - phrase: A UN team found crimes against humanity
-        href: "#fact-iran-government-and-its-people/un-crimes-against-humanity"
-      - phrase: each of the last three waves of protest, in 2019, 2022 and 2026, was put down with lethal force
-        href: "#fact-iran-government-and-its-people/crackdowns-2019-2022-2026"
+        quotes:
+          - id: un-hrc-2026-official-protest-toll-3117
+            highlight: It also finds that many gross human rights violations committed by the Islamic Republic of Iran amount to the crimes against humanity of murder, imprisonment, torture, sexual violence, gender persecution, enforced disappearance and other inhumane acts
+      - phrase: each of the last three waves of protest was crushed with deadly force
+        quotes:
+          - id: amnesty-2020-304-protest-deaths-in-2019
+            highlight: Amnesty International has released details of the deaths of 304 men, women and children killed by Iran's security forces during last November's ruthless crackdown
+          - id: freedom-house-2026-iran-not-free-10-of-100
+            highlight:
+              - To suppress the demonstrations, security forces used lethal force
+              - In early 2024, a United Nations fact-finding mission reported that at least 551 protesters had been killed.
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight: "Protesters killed: 6,488"
     verification:
       status: verified
-      textHash: e0d3c6004865
-      checkedAt: 2026-11-23
-      notes:
-        - HRANA's 7,007 is a floor, with 11,744 cases under review; the government counted 3,117.
+      textHash: 9301d9172034
+      checkedAt: 2026-11-20
   - heading: The killing goes on between protests, whoever wins elections
     visual:
-      cite: "#fact-iran-government-and-its-people/execution-rate-by-president"
-      kind: comparison
-      title: Executions per month, by Iran's president
+      cite: "#chart-ihrngo-executions-series/executions-most-since-1989"
+      kind: series
+      title: Executions per year in Iran
     citations:
-      - phrase: The average execution rate was higher under each recent president than the one before, and more than doubled under the moderate elected in 2024
-        href: "#fact-iran-government-and-its-people/execution-rate-by-president"
-      - phrase: In 2025 Iran put more people to death than in any year since 1989
-        href: "#fact-iran-government-and-its-people/executions-most-since-1989"
-      - phrase: carried out most of the executions recorded anywhere in the world
-        href: "#fact-iran-government-and-its-people/iran-top-recorded-executioner"
-      - phrase: up to 2021, about one in a hundred or fewer of those who registered to run for president were allowed on the ballot
-        href: "#fact-iran-government-and-its-people/vetting-approves-few"
-      - phrase: the new Supreme Leader is the old one's son
-        href: "#fact-iran-government-and-its-people/hereditary-succession"
+      - phrase: In 2025, Iran put more people to death than in any year since 1989
+        quotes:
+          - id: ihrngo-2026-executions-by-year-2008-2025
+            highlight: At least 1,639 people were executed, marking the highest number of recorded executions since 1989
+      - phrase: the monthly rate of executions has been higher under each recent president than the last, and highest under the moderate one
+        quotes:
+          - id: ihrngo-2026-executions-by-year-2008-2025
+            highlight: The average number of monthly executions under Pezeshkian reached 135 (more than four executions per day), compared to 51 per month during Raisi’s tenure, 44 under Rouhani, and 35 under Ahmadinejad.
+          - id: al-jazeera-2024-presidential-turnout-record-low-40
+            highlight: the moderate Pezeshkian received more than 10.41 million votes
+      - phrase: Iran carried out most of the world's known executions in 2025
+        quotes:
+          - id: amnesty-2026-executions-highest-since-1981
+            highlight: The rise in executions was primarily linked to a spike in executions in Iran, where the country total reached at least 2,159, more than doubling the 2024 figure of at least 972; and accounting for 80% of all recorded executions.
+      - phrase: most recent Iranian plots in Europe targeted opponents of the government
+        quotes:
+          - id: icct-2024-102-iranian-plots-in-europe
+            highlight: The pace of Iranian operational activity in Europe has spiked, with over half of these plots (54 cases) occurring between 2021 and 2024. These operations have focused on targeting Iranian dissidents (34 cases)
     verification:
       status: verified
-      textHash: 8d5c2c715f3e
-      checkedAt: 2026-11-23
-      notes:
-        - Amnesty's world count leaves out China, which it believes executed thousands. In 2024 six of more than 80 registrants were approved.
-  - heading: The same rulers threaten people far beyond Iran
-    visual:
-      cite: "#fact-iran-actions-abroad/mi5-uk-plots-and-arrests"
-      kind: keyFigures
-      title: MI5 on Iran-backed plots in the UK
-    citations:
-      - phrase: Britain's security service says it tracked more than twenty potentially lethal Iran-backed plots in a single year
-        href: "#fact-iran-actions-abroad/mi5-uk-plots-and-arrests"
-      - phrase: Most recent Iranian plots in Europe targeted the government's own critics
-        href: "#fact-iran-actions-abroad/plots-mostly-target-opponents"
-      - phrase: whether Iran builds a bomb is the Supreme Leader's decision
-        href: "#fact-iran-nuclear-programme/ata-2025-not-building"
-    verification:
-      status: verified
-      textHash: 8c8949789f82
-      checkedAt: 2026-11-23
-      notes:
-        - MI5's count is unaudited. The plots-in-Europe counts are one author's, at a think tank that generally favours a hard line. The Supreme Leader point rests on US intelligence saying Khamenei had not reauthorized the programme.
+      textHash: 65111411cfac
+      checkedAt: 2026-11-29
   - heading: Iranians are turning away from their government
     visual:
-      cite: "#fact-iran-government-and-its-people/few-prefer-islamic-republic"
-      kind: comparison
-      title: Preferred political system in Iran
+      cite: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
+      kind: series
+      title: Turnout in Iran's presidential elections
     citations:
-      - phrase: only about one in eight chose the Islamic Republic as the system they prefer
-        href: "#fact-iran-government-and-its-people/few-prefer-islamic-republic"
-      - phrase: about three in five said they were glad to see it weakened during the war
-        href: "#fact-iran-government-and-its-people/satisfaction-at-weakening"
       - phrase: Turnout in the last two presidential elections was the lowest since the revolution
-        href: "#fact-iran-government-and-its-people/turnout-record-lows"
-      - phrase: about as many Iranians called the strikes an attack on Iran as called them help
-        href: "#fact-iran-government-and-its-people/strikes-seen-as-aggression"
+        href: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
+      - phrase: In one online survey, few Iranians said they want the current system of government
+        quotes:
+          - id: gamaan-2026-preferred-political-system
+            highlight:
+              - Islamic Republic (I.R.) %13.4
+              - about 13% chose the “Islamic Republic,” indicating a decline of about 7 percentage points compared with last year
+              - about 97% received the survey link through Psiphon
+      - phrase: most said they were glad to see it weakened during the war
+        quotes:
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight: about 60% felt satisfaction at the weakening of the Islamic Republic during the war
+      - phrase: the new Supreme Leader is the son of the old one
+        quotes:
+          - id: iran-international-2026-mojtaba-named-leader
+            highlight:
+              - Iran's Assembly of Experts announced in a statement on Sunday that Mojtaba Khamenei has been chosen as the country's new supreme leader
+              - the Assembly of Experts, by the decisive vote of its members, selected and introduced Ayatollah Seyed Mojtaba Hosseini Khamenei as the third leader of the sacred system of the Islamic Republic of Iran
+          - id: ifes-2026-iran-government-and-elections
+            highlight: "Chief of State: Leader of the Islamic Revolution Ayatollah Mojtaba KHAMENEI (since 8 March 2026)"
     verification:
       status: verified
-      textHash: fdf528bfe974
-      checkedAt: 2026-11-23
-      notes:
-        - GAMAAN is an online survey; about a quarter chose no clear alternative. "Glad" is its "felt satisfaction".
-  - heading: Iranians must win this themselves, and America cannot do it for them
-    visual:
-      cite: "#fact-outside-attempts-to-change-hostile-regimes/nonviolent-campaigns-won-twice-as-often"
-      kind: comparison
-      title: How often uprisings won
+      textHash: c4e240f3155c
+      checkedAt: 2026-11-20
+  - heading: Iranians must win this themselves, and outsiders can only stand with them
     citations:
-      - phrase: Peaceful uprisings have won about twice as often as armed ones
-        href: "#fact-outside-attempts-to-change-hostile-regimes/nonviolent-campaigns-won-twice-as-often"
-      - phrase: far more often where the security forces turned against the rulers
-        href: "#fact-outside-attempts-to-change-hostile-regimes/security-force-defections-decide"
+      - phrase: Peaceful uprisings have won far more often when the security forces turned against the government
+        quotes:
+          - id: belfer-2008-nonviolent-campaigns-succeed-more
+            highlight: the security force defections make nonviolent campaigns forty-six times more likely to succeed than nonviolent campaigns where defections do not occur
       - phrase: Outside backing has made no difference to whether peaceful uprisings win
-        href: "#fact-outside-attempts-to-change-hostile-regimes/outside-backing-did-not-help-nonviolent-campaigns"
-      - phrase: governments imposed from outside more than double the risk of civil war
-        href: "#fact-outside-attempts-to-change-hostile-regimes/imposed-regime-change-and-civil-war"
+        quotes:
+          - id: belfer-2008-nonviolent-campaigns-succeed-more
+            highlight: Overt external state support for a campaign has no effect on the success of nonviolent campaigns.
+      - phrase: overthrowing a government from outside more than doubles the risk of civil war
+        quotes:
+          - id: h-diplo-2025-regime-change-often-civil-war
+            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
+      - phrase: Democracy has followed only where conditions helped it
+        quotes:
+          - id: belfer-2013-regime-change-rarely-democratizes
+            highlight: interveners will meet with little success unless conditions in the target state—in the form of high levels of economic development and societal homogeneity, and previous experience with representative governance—are favorable to democracy
+      - phrase: In one survey, about as many Iranians called the strikes an attack on Iran as called them humanitarian help
+        quotes:
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight:
+              - 42% considered the U.S. and Israeli military action to be 'military aggression against Iran,'
+              - About 40% viewed the U.S. and Israeli military operation as a form of 'humanitarian intervention' (R2P)
+      - phrase: more than 20,000 people were arrested after the June 2025 war
+        quotes:
+          - id: amnesty-2025-20000-arrested-after-june-war
+            highlight: Since 13 June, Iranian authorities have arrested over 20,000 people, including dissidents, human rights defenders, journalists, social media users, families of victims unlawfully killed in nationwide protests and foreign nationals.
     verification:
       status: verified
-      textHash: bea9aac47d0b
-      checkedAt: 2026-11-23
-      notes:
-        - Data run 1900–2006 and may miss campaigns crushed early. No study here tests the narrower help this viewpoint proposes (internet access, protecting exiles).
-  - heading: So America should make no deal that props up Iran's rulers, and stand with Iranians until they are free
-    citations:
-      - phrase: Iran's economy grew in the first year of the last deal
-        href: "#fact-iran-government-and-its-people/growth-in-deal-years"
+      textHash: 02c018a9e7e5
+      checkedAt: 2026-11-20
+  - heading: So America should stand with Iranians while they end this government themselves
+    citations: []
     verification:
       status: verified
-      textHash: 8646015185d1
-      checkedAt: 2026-11-23
-      notes:
-        - That lifting sanctions gives the government more money is the plain reading; the growth series do not separate sanctions from oil prices. The text concedes that no study shows the proposed help wins an uprising.
+      textHash: fe3e241426c5
+      checkedAt: 2026-11-20

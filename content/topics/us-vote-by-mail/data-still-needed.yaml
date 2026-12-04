@@ -1,0 +1,72 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: mail-voting-use-and-effects
+  needed:
+    - measure: National shares of votes by method from the Census survey for 2004–2016, as published numbers
+      why: The Congressional Research Service charts the survey back to 2004, but only as an image; Census's own method-of-voting table starts in 2018. The longer run would show how far mail had grown before the pandemic.
+    - measure: Effects of universal or no-excuse mail voting on turnout and party share in 2022 and 2024
+      why: Both studies here end in 2018 or 2020, before mail voting split sharply by party. A partisan effect could look different now that Democrats use mail far more than Republicans.
+    - measure: Mail voting by rural and urban residence
+      why: Census's method table gives age, race, education and region but not metropolitan status, so the claim that rural voters rely on mail cannot be checked from it.
+- area: mail-ballot-rejection-and-signature-checks
+  needed:
+    - measure: A systematic search for any case in which election officials used signature review to change, or try to change, an election result, including Maricopa County's 2021 review and Colorado's referrals of uncured mismatches to prosecutors
+      why: No such case was found, but the search was not exhaustive. Whether signature discretion has ever been used to tilt a result is the step between "decisions vary" and "decisions can be abused", and only a documented record can show it either way.
+    - measure: Rejection rates for signature mismatch alone, by race and ethnicity, in more than one state
+      why: Washington's racial gaps count unsigned ballots as well as mismatches, and its auditor found no bias in individual decisions. Mismatch-only rates by group would show whether the judgement call itself, rather than missing signatures or late cure, drives the gaps.
+    - measure: The full text of Baringer, Herron and Smith (Election Law Journal, 2020) on Florida's 2018 rejections, with its signature-only rates by age, race and county
+      why: Only the authors' abstract could be read (the journal site blocks automated access and the draft is gone), so Florida cannot yet serve as a second state beside Washington on signature rejections by group.
+    - measure: How often signature checks accept a signature that is not the voter's (a false-acceptance rate), tested against known non-matching signatures
+      why: Audits sample accepted ballots for errors but cannot say how many forgeries pass; Cobb County's audit found a spouse-signed envelope that had passed. Without this, a low rejection or fraud count says little about what checks miss.
+    - measure: National cure outcomes by rejection reason and by voter group
+      why: The survey reports how many ballots entered curing and were cured, but not which problems or which voters failed to cure, so it cannot show whether curing closes the group gaps.
+    - measure: National rejection rates and reasons from the 2004–2010 surveys
+      why: Those reports could not be retrieved, so the chart starts in 2012 and cannot show whether rejection rates were higher or lower before mail voting grew.
+- area: absentee-fraud-and-manipulation-of-the-count
+  needed:
+    - measure: Any estimate of how much mail-ballot fraud and household pressure goes undetected, for example from audits that contact a random sample of mail voters to confirm they cast and signed their own ballots.
+      why: Every count here is of detected cases, so it is a floor. Whether the undetected share is tiny or large decides whether the low case counts show that mail fraud is rare, which is the main factual disagreement about mail voting's safety.
+    - measure: A consistent national series of absentee and mail-ballot fraud prosecutions and court voidings by year, with mail ballots cast as the denominator.
+      why: Heritage and News21 are compilations without a denominator, so no rate of detected mail fraud per ballot, by state or over time, can be shown.
+    - measure: Primary records for Wayne County, Michigan's 2020 certification deadlock and the Georgia State Election Board's 2024 certification rules and their court rulings, and the method used in Texas's 1948 Box 13 case.
+      why: Only secondary accounts were reached, so these cases of officials contesting or altering the count are left out or marked unconfirmed.
+    - measure: A search of court and state records for any case where signature review was used by officials to reject ballots in order to change a result.
+      why: None was found, but the search was not complete; a case would bear on whether discretion over which ballots count has been abused.
+- area: secret-ballot-and-postal-voting-abroad
+  needed:
+    - measure: A survey with a probability sample that asks mail voters whether anyone pressured them, told them how to vote or filled in their ballot against their wishes, with the same questions put to in-person voters.
+      why: The surveys here measure others being present or helping, which is mostly lawful and benign. None measures coercion of mail voters, which is what the secret-ballot argument against mail voting turns on.
+    - measure: Studies of what the secret ballot did to turnout, vote buying and intimidation in the US and Britain (for example Heckelman 1995 on US turnout and Kam 2017 on British bribery), and the numbers behind the Chile study.
+      why: The only effect evidence read here is the Chile abstract, which gives no figures. US and British evidence would show whether secrecy changed outcomes in places comparable to the US.
+    - measure: An official Swiss national series of the share of votes cast by post, and the postal share of valid votes at the UK's 2024 general election.
+      why: Switzerland's figure is a journalistic estimate from cantonal reports, and the UK series stops in 2019; both would extend the international comparison to the latest elections.
+    - measure: The original Oregon surveys (Southwell and Burchett 1997; Southwell 2004), with their question wording and samples.
+      why: Their figures are known only second-hand, and the cited survey covered a 1996 special election, not universal mail voting after 1998.
+- area: ballot-deadlines-and-counting-speed
+  needed:
+    - measure: National count of mail ballots that arrived after Election Day and were counted under a grace period, by state, for 2020, 2022 and 2024
+      why: EAVS records ballots rejected as late but not ballots counted late. Without it, the number of votes an Election Day deadline would turn into rejections cannot be set against each state's margins; only Nevada's two largest counties have a published figure here.
+    - measure: Late rejections in the 3 November 2026 general election, especially in North Dakota, Ohio and Utah, which ended their grace periods in 2025
+      why: The rising late rejections here are from primaries. The first general election under the new deadlines will show whether voters adapt or rejections rise.
+    - measure: A study of real elections linking how long a count takes, or whether the lead changes during it, to voters' confidence in the result
+      why: Survey experiments find that telling people about a slow count, or a late lead change, lowers trust (see the charts formerly in the confidence and disputed results report). None measures voters after a real count, so how much counting speed moves trust in practice is still open.
+    - measure: Late arrival's share of rejections in EAVS 2004–2014
+      why: The chart starts in 2016. The longer run would show whether 2020's low share was unusual or part of a trend.
+- area: confidence-and-disputed-results
+  needed:
+    - measure: Confidence in the count measured in the same survey just before and just after each disputed result (Florida 2000, Ohio 2004, Georgia 2018, 2020, Arizona 2022, Bridgeport 2023), nationally and in the state concerned
+      why: The series here are annual or pre-election, so they cannot show whether a dispute itself moved confidence or only tracked a partisan gap that already existed. That decides whether disputes over mail ballots cost trust beyond the usual winner–loser swing.
+    - measure: A study testing whether restricting mail voting, or ending ballot grace periods, raises the losing side's confidence in results
+      why: Whether tighter mail rules would raise losers' confidence or lower opponents' is the prediction that divides the viewpoints. The nearest evidence is self-reported (Georgia's SB 202) or about rules in general (Clinton), not a measured effect of mail restrictions.
+    - measure: Confidence by party and voting method after the 3 November 2026 midterm
+      why: Every 2026 reading here is pre-election. A post-election reading would show whether the 2026 pattern, with Democrats less confident in mail counting, survives the result.
+    - measure: A study of real elections linking the length of a count, or a lead changing during it, to confidence in the result
+      why: Two experiments find that delays and late lead changes lower trust, but they tell respondents about a count rather than observe voters after one. None of the series here separates counting time from who won.
+- area: federal-and-state-power-over-mail-voting
+  needed:
+    - measure: The text of the SAVE America Act as passed by the House on 22 July 2026, and any mail-ballot provisions in it
+      why: An advocacy outlet says the July bill "would end universal mail voting"; the Congressional Research Service, writing two weeks earlier, described a mail-ballot limit only as a proposed amendment. Whether the House-passed bill restricts mail voting decides how near a national limit has come.
+    - measure: An appellate or Supreme Court ruling on the merits of presidential power over mail-ballot rules
+      why: The Supreme Court's 2026 rulings on the March 2026 order were on standing, timing and stays. The First Circuit appeals will decide whether the President can direct the Postal Service to set ballot-mail rules for later elections.
+    - measure: A comparison across states of measured outcomes (turnout, rejected ballots, detected fraud, counting time, confidence) before and after each change in mail-voting rules
+      why: The record shows that states choose different rules and change them, but no source read links a state's choice to its results, so the claim that state choice shows which rules work rests on the value of local choice rather than on evidence.

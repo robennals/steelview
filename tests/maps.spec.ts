@@ -9,7 +9,7 @@ import { openChart } from './topic-rows';
 // Liechtenstein's category is — only that a microstate is readable, and
 // reads the same, in both views.
 
-const openMap = (page: Page) => openChart(page, 'secret-ballot-and-postal-voting-abroad', 'idea-postal-voting', '/topics/us-vote-by-mail');
+const openMap = (page: Page) => openChart(page, 'idea-postal-voting', 'idea-postal-voting', '/topics/us-vote-by-mail');
 
 /** The distinct areas a map's current view draws, as tiles, shapes or dots. */
 async function drawnAreas(map: Locator): Promise<number> {

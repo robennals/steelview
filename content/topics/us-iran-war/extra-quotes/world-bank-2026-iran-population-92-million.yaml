@@ -1,0 +1,14 @@
+quote: |-
+  Population, total - Iran, Islamic Rep. …
+
+  Selected Countries and Economies
+
+  Country | Most Recent Year | Most Recent Value
+  Iran, Islamic Rep. | 2025 | 92,417,681
+stance: supports
+title: "World Development Indicators: Population, total (SP.POP.TOTL), Iran"
+url: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IR
+fileUrl: https://api.worldbank.org/v2/country/IRN/indicator/SP.POP.TOTL?format=json
+localFile: datasets/api.worldbank.org/sp-pop-totl-iran.json
+publisher: World Bank
+date: 2026-10-08

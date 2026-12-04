@@ -1,0 +1,11 @@
+quote: |-
+  GEOGRAPHY_NAME | C2021_ETH_20_NAME | MEASURES_NAME | OBS_VALUE
+  England and Wales | Asian, Asian British or Asian Welsh | Percent | 9.3
+  England and Wales | Asian, Asian British or Asian Welsh: Pakistani | Percent | 2.7
+stance: supports
+title: Census 2021, TS021 Ethnic group (England and Wales), via Nomis
+url: https://www.nomisweb.co.uk/datasets/c2021ts021
+fileUrl: https://www.nomisweb.co.uk/api/v01/dataset/NM_2041_1.data.csv?date=latest&geography=E06000020,E08000005,E08000004,E08000018,K04000001&measures=20100,20301&select=geography_name,c2021_eth_20_name,measures_name,obs_value
+localFile: datasets/nomisweb.co.uk/census-2021-ts021-selected-areas.csv
+publisher: Office for National Statistics
+date: 2022-11

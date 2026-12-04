@@ -3,19 +3,53 @@ import { z } from 'zod';
 
 /**
  * A viewpoint is two files. `<id>.md` is its text: plain prose an editor can
- * own, with no links in it. `<id>.links.yaml` is the agent's: which phrase of
+ * own, with no links in it — its summary, then one `###` section per card. `<id>.links.yaml` is the agent's: which phrase of
  * the text cites which data, which chart each card shows, and whether the
  * agent has checked each passage against the evidence. The loader joins them
  * into the linked markdown the rest of the site reads.
  */
 
-/** One citation: the `occurrence`th appearance of `phrase` in its passage links to `href`. */
+/**
+ * A quote a citation rests on, and the words of it that say what the claim
+ * says: shown picked out in the claim's footnote, and checked to be in the
+ * quote, and to hold every figure the claim states. Several passages when the
+ * claim rests on more than one part of the quote.
+ */
+export const citedQuoteSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  highlight: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]).optional(),
+}).strict();
+
+/**
+ * One citation: the `occurrence`th appearance of `phrase` in its passage,
+ * backed by the `quotes` it names, or `href`: `#chart-<id>/<observation>`, a
+ * chart a card shows, opened at the observation that shows the claim, or
+ * `#needed`, a claim queued for research.
+ */
 export const citationSchema = z.object({
   phrase: z.string().min(1),
-  href: z.string().regex(/^#\S+$/),
+  quotes: z.array(citedQuoteSchema).min(1).optional(),
+  href: z.string().regex(/^#(needed|chart-[a-z0-9-]+\/[a-z0-9-]+)$/).optional(),
   /** Which appearance of the phrase, counting every one in the passage; the first when absent. */
   occurrence: z.number().int().min(2).optional(),
-});
+}).strict().refine(citation => (citation.quotes === undefined) !== (citation.href === undefined), 'give `quotes` or `href`, not both');
+
+/** The link a citation becomes in the joined text: its quotes as `#quote-<id>,…`, or its `href`. */
+export function citationHref(citation: Pick<Citation, 'quotes' | 'href'>): string {
+  return citation.quotes ? `#quote-${citation.quotes.map(q => q.id).join(',')}` : citation.href!;
+}
+
+/**
+ * The key a claim's quotes are read under, behind its footnote marker: the
+ * quotes it cites and, since each is picked out where it says what this
+ * claim says, the claim's words.
+ */
+export function citationKey(quotes: readonly string[], phrase: string): string {
+  return `${quotes.join(',')}~${createHash('sha256').update(phrase).digest('hex').slice(0, 8)}`;
+}
+
+/** The passages a citation picks out of each quote it names, by quote id. */
+export type Highlights = Map<string, string[]>;
 
 export const VERIFICATION_STATUSES = ['unverified', 'verified', 'problems'] as const;
 
@@ -38,19 +72,25 @@ const passageFields = {
 };
 
 /**
- * The graph or quotes a card is made with, named by a citation target. `kind`
- * and `title` say what that is to a reader of this file, and are checked
- * against the chart the target resolves to.
+ * The graph or quotes a card is made with: `#chart-<id>/<observation>`, a
+ * chart opened at that observation, picking out what it marks (and what any
+ * further `,<observation>` marks), or `#quote-<id>,…`, the topic's chart of
+ * quotes showing those quotes. `kind` and `title` say what that is to a reader
+ * of this file, and are checked against the chart the target resolves to.
  */
 export const cardVisualSchema = z.object({
-  cite: z.string().regex(/^#fact-[a-z0-9-]+\/[a-z0-9-]+$/),
+  cite: z.string().regex(/^(#chart-[a-z0-9-]+\/[a-z0-9-]+(,[a-z0-9-]+)*|#quote-[a-z0-9-]+(,[a-z0-9-]+)*)$/),
   kind: z.string().min(1),
   title: z.string().min(1),
 });
 
 export const viewpointLinksSchema = z.object({
-  summary: z.object(passageFields).default({ citations: [], verification: { status: 'unverified' } }),
-  lead: z.object(passageFields).default({ citations: [], verification: { status: 'unverified' } }),
+  /**
+   * The summary is shown as plain text under the viewpoint's name, in a row
+   * head a reader clicks to open, so it carries no citations: the cards cite
+   * what it claims. Its check records that they do.
+   */
+  summary: z.object({ verification: passageFields.verification }).strict().default({ verification: { status: 'unverified' } }),
   cards: z.array(z.object({ heading: z.string().min(1), visual: cardVisualSchema.optional(), ...passageFields })).default([]),
   /**
    * Every claim the text needs data for and no report has yet, cited as
@@ -58,7 +98,8 @@ export const viewpointLinksSchema = z.object({
    * queue, kept in step with the `#needed` citations by `pnpm check:integrity`.
    */
   researchNeeded: z.array(z.string().min(1)).optional(),
-});
+  // Strict, so a key this format has dropped (`lead`) is reported rather than ignored.
+}).strict();
 
 export type Citation = z.infer<typeof citationSchema>;
 export type Verification = z.infer<typeof verificationSchema>;
@@ -70,8 +111,8 @@ export function passageHash(text: string): string {
   return createHash('sha256').update(text.trim()).digest('hex').slice(0, 12);
 }
 
-/** A viewpoint body's passages: the lead, then each `###` card's heading and the text under it. */
-export type Passages = { lead: string; cards: Array<{ heading: string; text: string }> };
+/** A viewpoint body's passages: the summary before its first `###` heading, then each card's heading and the text under it. */
+export type Passages = { summary: string; cards: Array<{ heading: string; text: string }> };
 
 /**
  * Split a body at its `###` headings. Each card's `text` is everything after
@@ -79,9 +120,10 @@ export type Passages = { lead: string; cards: Array<{ heading: string; text: str
  * exactly.
  */
 export function splitPassages(body: string): Passages {
-  const [lead, ...chunks] = body.split(/^(?=### )/m);
+  // `split` drops the empty text before a heading on the first line, so a body that opens with one is given an empty summary.
+  const [summary, ...chunks] = body.startsWith('### ') ? ['', ...body.split(/^(?=### )/m)] : body.split(/^(?=### )/m);
   return {
-    lead,
+    summary,
     cards: chunks.map((chunk) => {
       const newline = chunk.indexOf('\n');
       const line = newline === -1 ? chunk : chunk.slice(0, newline);
@@ -90,8 +132,8 @@ export function splitPassages(body: string): Passages {
   };
 }
 
-export function joinPassages({ lead, cards }: Passages): string {
-  return lead + cards.map(({ heading, text }) => `### ${heading}${text}`).join('');
+export function joinPassages({ summary, cards }: Passages): string {
+  return summary + cards.map(({ heading, text }) => `### ${heading}${text}`).join('');
 }
 
 /** The text a card's verification is recorded against: its heading and its text. */
@@ -113,9 +155,11 @@ export function unlinkify(linked: string): { text: string; citations: Citation[]
     last = match.index + match[0].length;
   }
   text += linked.slice(last);
-  const citations = found.map(({ phrase, href, at }) => {
+  const citations = found.map(({ phrase, href, at }): Citation => {
     const occurrence = occurrencesOf(text, phrase).indexOf(at) + 1;
-    return occurrence > 1 ? { phrase, href, occurrence } : { phrase, href };
+    const quotes = href.match(/^#quote-([a-z0-9,-]+)$/)?.[1].split(',').map(id => ({ id }));
+    const target = quotes ? { quotes } : { href };
+    return occurrence > 1 ? { phrase, ...target, occurrence } : { phrase, ...target };
   });
   return { text, citations };
 }
@@ -136,7 +180,9 @@ function occurrencesOf(text: string, phrase: string): number[] {
 export function linkify(text: string, citations: Citation[]): { linked: string; errors: string[] } {
   const errors: string[] = [];
   const spans: Array<{ start: number; end: number; href: string }> = [];
-  for (const { phrase, href, occurrence = 1 } of citations) {
+  for (const citation of citations) {
+    const { phrase, occurrence = 1 } = citation;
+    const href = citationHref(citation);
     const start = occurrencesOf(text, phrase)[occurrence - 1];
     if (start === undefined) {
       errors.push(`cites "${phrase}"${occurrence > 1 ? ` (appearance ${occurrence})` : ''}, which the text does not contain`);
@@ -165,7 +211,9 @@ export function verificationProblem(verification: Verification, text: string): s
 }
 
 export type JoinedViewpoint = {
+  /** The cards, linked; the summary is not part of it. */
   body: string;
+  /** The text before the first card, as plain text. */
   summary: string;
   /** Each card's visual, by heading, where the links file names one. */
   visuals: Map<string, CardVisualRef>;
@@ -173,14 +221,25 @@ export type JoinedViewpoint = {
   linkErrors: string[];
   /** Passages not yet verified as they stand, each with why. */
   unverified: string[];
+  /** What each quote citation picks out of the quotes it names, by `citationKey`. */
+  highlights: Map<string, Highlights>;
 };
 
-/** Join a viewpoint's plain text and summary with its links file. */
-export function joinViewpoint(text: string, summary: string, links: ViewpointLinks): JoinedViewpoint {
+/** Each value that appears more than once, once. */
+function repeated(values: string[]): string[] {
+  return [...new Set(values.filter((value, i) => values.indexOf(value) !== i))];
+}
+
+/** Join a viewpoint's plain text with its links file. */
+export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpoint {
   const linkErrors: string[] = [];
   const unverified: string[] = [];
   /** Link one passage's text, noting what does not line up and whether its check still holds for `checkedText`. */
+  const highlights = new Map<string, Highlights>();
   const linkPassage = (where: string, passage: { citations: Citation[]; verification: Verification }, plain: string, checkedText = plain) => {
+    for (const { phrase, quotes } of passage.citations) {
+      if (quotes) highlights.set(citationKey(quotes.map(q => q.id), phrase), new Map(quotes.map(q => [q.id, q.highlight === undefined ? [] : [q.highlight].flat()])));
+    }
     const { linked, errors } = linkify(plain, passage.citations);
     linkErrors.push(...errors.map((e) => `${where} ${e}`));
     const problem = verificationProblem(passage.verification, checkedText);
@@ -189,8 +248,13 @@ export function joinViewpoint(text: string, summary: string, links: ViewpointLin
   };
 
   const passages = splitPassages(text);
-  const linkedSummary = linkPassage('the summary', links.summary, summary);
-  const lead = linkPassage('the lead', links.lead, passages.lead);
+  const summary = passages.summary.trim();
+  if (!summary) linkErrors.push('has no summary: write it before the first ### heading');
+  const summaryProblem = verificationProblem(links.summary.verification, summary);
+  if (summaryProblem) unverified.push(`the summary ${summaryProblem}`);
+  // Cards and their entries are matched by heading, so a heading used twice on either side would lose one silently.
+  for (const heading of repeated(passages.cards.map((card) => card.heading))) linkErrors.push(`has two cards headed "${heading}": give each card its own heading`);
+  for (const heading of repeated(links.cards.map((card) => card.heading))) linkErrors.push(`the links file has two entries for "${heading}"`);
   const entries = new Map(links.cards.map((card) => [card.heading, card]));
   const visuals = new Map<string, CardVisualRef>();
   const cards = passages.cards.map((card) => {
@@ -206,5 +270,5 @@ export function joinViewpoint(text: string, summary: string, links: ViewpointLin
   });
   for (const heading of entries.keys()) linkErrors.push(`the links file has an entry for "${heading}", which is no card's heading`);
 
-  return { body: joinPassages({ lead, cards }), summary: linkedSummary, visuals, linkErrors, unverified };
+  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified, highlights };
 }

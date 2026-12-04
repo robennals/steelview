@@ -1,0 +1,47 @@
+---
+formerly: work-and-study-routes/graduate-earnings
+sources:
+  - migration-advisory-committee-2024-graduate-route-median-21000
+  - migration-advisory-committee-2024-domestic-graduates-earn-26000
+  - migration-advisory-committee-2024-38-percent-graduates-earn-2500
+comparison:
+  title: 'Graduate route earnings'
+  subtitle: 'First year on the visa, against UK graduates'
+  description: >-
+    The Graduate route is a work visa held by international graduates; this compares their early earnings with those of UK graduates. It shows median annual earnings of people in work: Graduate route holders over their first year on the visa and in its last three months, against UK-domiciled first-degree graduates about 15 months after graduating.
+  unit: pounds
+  valueLabel: Median annual earnings
+  sources:
+    - 1
+    - 2
+  items:
+    - label: Graduate route, first year
+      value: 21000
+      highlight: true
+    - label: "Graduate route, end of first year"
+      detail: "Last three months of first year"
+      value: 24240
+    - label: UK graduates, 15 months after graduating
+      value: 26000
+  note: >-
+    Migration Advisory Committee, from HMRC PAYE records for Graduate visa holders who started before April 2022, and the Graduate Outcomes survey for UK graduates of 2020/21. Annual figures are the MAC’s conversions of monthly medians. No later year has been published.
+observationMarks:
+  graduate-first-year-earnings: {rows: ["Graduate route, first year", "UK graduates, 15 months after graduating"]}
+  graduate-earnings-expected-gap: {rows: ["Graduate route, first year", "UK graduates, 15 months after graduating"]}
+  graduate-earnings-above-2500: {rows: ["Graduate route, end of first year"]}
+---
+## Observations {#graduate-earnings--observations-graduate-earnings}
+
+### Graduate route holders earned less than UK graduates in their first year {#graduate-earnings--graduate-first-year-earnings}
+
+The median Graduate visa holder in work earned £1,750 a month in the first year (£21,000 a year), rising to £2,020 a month (£24,240) in the last three months; UK graduates earned a median £26,000 about 15 months after graduating. [1](#source-graduate-earnings-1) [2](#source-graduate-earnings-2) These are first-year figures only; nothing published follows the same people further.
+
+## Subtleties {#graduate-earnings--subtleties-graduate-earnings}
+
+### Why some gap was expected {#graduate-earnings--graduate-earnings-expected-gap}
+
+The Migration Advisory Committee expected some gap because international graduates have less experience of the UK labour market. [2](#source-graduate-earnings-2)
+
+### How many reached £2,500 a month {#graduate-earnings--graduate-earnings-above-2500}
+
+Of Graduate visa holders, 19% earned at least £2,500 in their first full month, and 38% by the twelfth month. [3](#source-graduate-earnings-3)

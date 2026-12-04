@@ -3,206 +3,323 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 summary:
-  citations:
-    - phrase: Most people who cross the Channel and get a decision are granted protection
-      href: "#fact-asylum-claims-and-decisions/small-boat-claims-mostly-granted"
-    - phrase: war drove them out
-      href: "#fact-asylum-claims-and-decisions/rise-linked-to-conflict"
-    - phrase: Britain offers refugees almost no safe way in
-      href: "#fact-safe-and-legal-routes/claim-must-be-made-in-uk"
-    - phrase: Britain welcomed hundreds of thousands of Ukrainians and Hong Kongers
-      href: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
-    - phrase: cost £715 million
-      href: "#fact-deterrence-and-protection-policies/rwanda-cost-and-relocations"
-    - phrase: sent no asylum seekers
-      href: "#fact-deterrence-and-protection-policies/no-asylum-seekers-sent"
   verification:
     status: verified
-    textHash: d508cf275335
-    checkedAt: 2026-11-22
-    notes:
-      - Eritreans, the largest group crossing, are mostly fleeing a dictatorship rather than a war. "Persecution" would cover them.
-      - The £715 million includes the Illegal Migration Act as well as the Rwanda partnership.
-lead:
-  citations:
-    - phrase: Britain offers them no safe way to come
-      href: "#fact-safe-and-legal-routes/claim-must-be-made-in-uk"
-  verification:
-    status: verified
-    textHash: 3443e70c677b
-    checkedAt: 2026-11-22
-    notes:
-      - A claim must be made inside Britain; the routes that do exist are resettlement, family reunion (paused) and country schemes.
+    textHash: 3e4b2ae22dc8
+    checkedAt: 2026-11-26
 cards:
   - heading: Most people in the boats are fleeing real danger, by Britain's own judgment
     visual:
-      cite: "#fact-asylum-claims-and-decisions/small-boat-claims-mostly-granted"
+      cite: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
       kind: barChart
       title: Initial decisions on small-boat arrivals
     citations:
       - phrase: Of the people who arrived by small boat since 2018 and got a decision, most were granted protection
-        href: "#fact-asylum-claims-and-decisions/small-boat-claims-mostly-granted"
+        href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
       - phrase: Eritreans and Sudanese are now the largest groups crossing
-        href: "#fact-safe-and-legal-routes/eritreans-and-sudanese-largest-boat-groups"
-      - phrase: most of them were granted protection in 2025
-        href: "#fact-asylum-claims-and-decisions/sudanese-and-eritreans-mostly-granted"
-      - phrase: people who arrived in 2023 and 2024 were refused slightly more often than granted
-        href: "#fact-asylum-claims-and-decisions/2023-2024-arrivals-granted-under-half"
+        quotes:
+          - id: home-office-2026-eritreans-top-boat-nationality
+            highlight: Eritreans were the most common nationality arriving by small boat in the YE June 2026, with 5,875 arrivals
+          - id: home-office-2026-top-5-nationalities-two-thirds
+            highlight: The top 5 most common nationalities (Eritrean, Sudanese, Afghan, Somali, and Iranian) arriving on small boats in the YE June 2026
+          - id: home-office-2026-sudanese-boat-arrivals-up
+            highlight: the number of Sudanese nationals arriving by small boat in the YE June 2026 (4,191 arrivals) was 11% higher than in the previous year
+      - phrase: most of their claims were granted in the year to June 2026
+        quotes:
+          - id: home-office-2026-sudan-eritrea-highest-grant-rates
+            highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
+      - phrase: only 34% of Afghans who arrived by boat in 2025 were granted
+        quotes:
+          - id: home-office-2026-86pc-eritrean-boat-arrivals-granted
+            highlight: Some nationalities have relatively high asylum grant rates (for example, 86% of Eritreans who arrived in 2025 via small boat were granted at initial decision), whereas others have much lower grant rates (for example, 34% for Afghans).
       - phrase: after Syria's government fell, Syrians' grant rate dropped from 98% to 10% in a year
-        href: "#fact-asylum-claims-and-decisions/syrian-grant-rate-fell"
+        quotes:
+          - id: home-office-2026-syrian-grant-rate-98-to-10pc
+            highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
+          - id: migration-observatory-2026-syrian-arrivals-down-67pc
+            highlight: the fall of the Assad regime in December 2024
     verification:
       status: verified
-      textHash: 99b65c8ffb32
-      checkedAt: 2026-11-22
+      textHash: 1b190f6452e4
+      checkedAt: 2026-11-29
       notes:
         - 60% of decided claims were granted; with withdrawals counted, 44.5% of everyone who claimed. The heading's "most people in the boats" rests on the decided claims.
+        - The Sudanese and Eritrean grant rates are for all claims of those nationalities decided in the year, not only boat arrivals.
   - heading: Britain is asked to do its share, and it has managed far more
     visual:
-      cite: "#fact-asylum-claims-and-decisions/uk-per-head-now-at-eu-average"
+      cite: "#chart-per-head-series/uk-per-head-now-at-eu-average"
       kind: series
       title: Asylum claims per 1,000 residents
     citations:
       - phrase: about 15 asylum claims a year for every 10,000 people who live here. That is the same rate as the European Union as a whole, and in every year from 2014 to 2024 Britain's rate was lower
-        href: "#fact-asylum-claims-and-decisions/uk-per-head-now-at-eu-average"
-      - phrase: Britain ranked thirteenth of 32 European countries for claims per head
-        href: "#fact-asylum-claims-and-decisions/rank-depends-on-measure"
-      - phrase: they stay in the poorer countries next to the ones they fled
-        href: "#fact-safe-and-legal-routes/most-refugees-live-next-door"
+        href: "#chart-per-head-series/uk-per-head-now-at-eu-average"
+      - phrase: In 2025 Britain ranked twelfth among European countries for claims per head
+        quotes:
+          - id: migration-observatory-2026-uk-5th-most-applicants
+            highlight:
+              - "In 2025, the UK received around 101,000 asylum applicants, the 5th-highest among the EU+ (the EU-27 plus Switzerland and the three EEA countries: Iceland, Liechtenstein, and Norway)."
+              - "When adjusted for population size, it received the 12th-highest number of applications: 15 per 10,000 residents."
+      - phrase: most of the world's refugees stay in countries next to the ones they fled
+        quotes:
+          - id: united-nations-2026-most-refugees-in-neighbouring-countries
+            highlight: Nearly two-thirds live in countries neighbouring their own.
       - phrase: Few refugees can reach an island without crossing another country first
-        href: "#fact-asylum-law-and-the-echr/few-reach-the-uk-without-passing-through-another-state"
+        quotes:
+          - id: kirsten-mcconnachie-2025-few-reach-uk-directly
+            highlight: Few refugees are able to enter the islands of the United Kingdom without first passing through the territory of another state, and the effect of s.37 of NABA 2022 is to exclude almost all refugees who enter or leave the UK from protection under article 31.
       - phrase: Small boats have brought between 29,000 and 46,000 people a year since 2021
-        href: "#fact-safe-and-legal-routes/routes-against-boats-over-time"
+        quotes:
+          - id: home-office-2026-29000-46000-boat-arrivals-a-year
+            highlight: However, since the YE December 2021 there have been between 29,000 and 46,000 small boat arrivals each year, with the highest number of arrivals in the YE December 2022 (45,774).
       - phrase: Britain gave a safe route to six times as many people as came by boat
-        href: "#fact-safe-and-legal-routes/routes-against-boats-over-time"
+        quotes:
+          - id: home-office-2026-out-of-country-grants-by-year
+            highlight:
+              - "Year | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (Q1 - Q2 only) | Year ending June 2025 | Year ending June 2026"
+              - "Of which out of country grants | 5,603 | 4,765 | 4,721 | 5,088 | 5,236 | 6,714 | 11,251 | 11,411 | 11,518 | 13,068 | 5,620 | 99,256 | 273,413 | 82,102 | 64,156 | 48,814 | 15,714 | 54,139 | 38,267"
+          - id: home-office-2026-29000-46000-boat-arrivals-a-year
+            highlight: with the highest number of arrivals in the YE December 2022 (45,774)
       - phrase: most of them from Ukraine and Hong Kong
-        href: "#fact-safe-and-legal-routes/two-country-schemes-dominate"
+        quotes:
+          - id: home-office-2026-ukraine-grants-peaked-2022
+            highlight: Figure 2 shows grants on the Ukraine visa schemes peaked in the YE December 2022 with 209,706 grants.
+          - id: home-office-2026-bno-visas-peaked-2022
+            highlight: BN(O) out-of-country visas peaked in the YE March 2022, with 86,439 granted, soon after the scheme opened.
+          - id: home-office-2026-bno-route-opened-2021
+            highlight: open to individuals who hold a BN(O) passport and are, or have recently been, resident in Hong Kong
       - phrase: Asylum seekers are a small part of all the people who move to Britain
-        href: "#fact-asylum-claims-and-decisions/asylum-small-share-of-immigration"
+        quotes:
+          - id: migration-observatory-2025-asylum-net-migration-not-down
+            highlight: Long-term immigration of asylum seekers was 96,000 in the year ending June 2025, making up 11% of all immigration
       - phrase: about half of them within two years
-        href: "#fact-deterrence-and-protection-policies/about-half-of-refugees-work"
+        quotes:
+          - id: home-office-2025-refugee-employment-45-to-48pc
+            highlight:
+              - The rate of employment reached around 45% after 2 years
+              - From 2 years after being granted refugee status onwards, the employment rate of asylum refugees remained stable between 48% and 51%.
     verification:
       status: verified
-      textHash: 485d65980093
-      checkedAt: 2026-11-22
+      textHash: a283ac92ab08
+      checkedAt: 2026-11-29
       notes:
         - People seeking asylum were 11% of immigration in the year to June 2025, but 44% of net migration.
-        - The UN figure says nearly two-thirds of refugees live next door; it does not say "never reach Europe", and some neighbouring countries are European.
-        - '"Safe route" counts visas and resettlement granted, not arrivals.'
+        - The UN figure says nearly two-thirds of refugees live in a country next to their own; it does not say they never reach Europe, and some neighbouring countries are European.
+        - The twelfth place is the Migration Observatory's ranking among the EU+ for 2025; the Home Office ranks the UK sixteenth per head for the year to March 2026.
+        - '"Safe route" counts visas and resettlement granted, not arrivals. Ukraine grants in 2022 (209,706) were most of the 273,413 out-of-country grants; the Ukraine figure may include some in-country grants.'
   - heading: People come by boat because war drove them out and there is no safe way in
     visual:
-      cite: "#fact-safe-and-legal-routes/after-the-pause"
+      cite: "#chart-routes-by-nationality-latest/after-the-pause"
       kind: compositionBar
       title: How each nationality came, latest year
     citations:
       - phrase: link the rise in asylum claims since 2022 to conflict in the Middle East and instability in the Horn of Africa and South Asia
-        href: "#fact-asylum-claims-and-decisions/rise-linked-to-conflict"
+        quotes:
+          - id: migration-observatory-2026-claims-driven-by-events
+            highlight: From 2022 onwards, the rise in asylum claims has similarly been shaped by global events, including ongoing conflicts in the Middle East and rising instability in the Horn of Africa and South Asia.
       - phrase: Eritreans, Sudanese and Somalis are now among the largest groups crossing, and Syrian arrivals fell by two-thirds after Assad's government fell
-        href: "#fact-channel-crossings-and-irregular-arrivals/the-mix-has-shifted"
+        quotes:
+          - id: home-office-2026-top-5-nationalities-two-thirds
+            highlight: The top 5 most common nationalities (Eritrean, Sudanese, Afghan, Somali, and Iranian) arriving on small boats in the YE June 2026 accounted for two-thirds of all small boat arrivals in that period.
+          - id: migration-observatory-2026-syrian-arrivals-down-67pc
+            highlight: The number of Syrians arriving by small boat fell by 67% between 2024 and 2025, a trend the Home Office has attributed to the fall of the Assad regime in December 2024.
       - phrase: older ways of arriving, such as hiding in lorries, which were detected less and less as the boats grew
-        href: "#fact-channel-crossings-and-irregular-arrivals/boats-did-not-simply-replace-lorries"
+        quotes:
+          - id: home-office-2026-38086-illegal-arrivals-down-22pc
+            highlight: Small boats have been the predominant recorded entry method for people arriving via illegal routes since 2020, when detected arrivals increased rapidly and detections on other illegal entry methods declined.
+          - id: home-office-2026-1962-detected-within-72-hours
+            highlight:
+              - 77% fewer than the recent peak of 8,535 in the YE September 2019
+              - Many of those detected will have arrived clandestinely, for example in a vehicle or on a ferry.
+          - id: migration-observatory-2026-lorry-enforcement-fed-boats
+            highlight: Increased enforcement of other unauthorised modes of entry, such as lorries and trains, is likely to have contributed to the initial rise of the small boat route into the UK.
       - phrase: What a refugee cannot do is come safely
-        href: "#fact-safe-and-legal-routes/claim-must-be-made-in-uk"
+        quotes:
+          - id: migration-observatory-2026-must-be-in-uk-to-claim
+            highlight: To claim asylum in the UK, a person must be in the UK. It is usually not possible to apply from outside the country, such as at a UK embassy abroad.
       - phrase: has resettled 4,589 people since 2021. It took no new referrals in 2025/26
-        href: "#fact-safe-and-legal-routes/ukrs-total-and-quota"
+        quotes:
+          - id: home-office-2026-22157-resettled-vprs-2014-21
+            highlight: The UK Resettlement Scheme has resettled 4,589 refugees since its launch in 2021.
+          - id: home-office-2025-no-ukrs-quota-for-2025-26
+            highlight: It is correct that there is currently no 2025/2026 quota for new referrals to the UKRS.
       - phrase: reopening at a few hundred places at first
-        href: "#fact-safe-and-legal-routes/planned-scale"
+        quotes:
+          - id: home-office-2026-ukrs-reopens-for-referrals
+            highlight: The Home Secretary has announced the reopening of the UK Resettlement Scheme (UKRS) for new referrals
+          - id: home-office-2026-resettlement-hundreds-at-first
+            highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first
       - phrase: 33,374 people who came by boat in the year to June 2026
-        href: "#fact-channel-crossings-and-irregular-arrivals/latest-year-total"
+        quotes:
+          - id: home-office-2026-boat-arrivals-down-23pc
+            highlight: Small boat arrivals in the YE June 2026 (33,374) were 23% lower than in the YE June 2025 (43,309)
     verification:
       status: verified
-      textHash: dc2b1d9d7981
-      checkedAt: 2026-11-22
+      textHash: 210aeb79bc1d
+      checkedAt: 2026-11-29
       notes:
-        - '"The one route meant for refugees is resettlement": the Afghan schemes and family reunion were also routes for refugees, and Afghans crossed despite the largest of them.'
+        - '"The one route meant for refugees is resettlement": the Afghan schemes and family reunion were also routes for refugees, and Afghans crossed despite the largest of them. The UK Resettlement Scheme is the general one; the Afghan Resettlement Programme resettled 39,058.'
         - "Boats only partly replaced lorries: total detections more than tripled."
+        - '"A few hundred places" is the government''s expectation of arrivals across UK Resettlement and three new sponsorship routes.'
   - heading: A safe route lets Britain choose who comes and how many
     visual:
-      cite: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
+      cite: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat,afghans-large-route-still-crossed"
       kind: compositionBar
       title: How each nationality came to the UK
     citations:
-      - phrase: Hundreds of thousands of Ukrainians and Hong Kongers came to Britain on visas
-        href: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
+      - phrase: Hundreds of thousands of Ukrainians and Hong Kongers were given visas to come to Britain
+        href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
       - phrase: The resettlement scheme, now reopened, has a yearly cap
-        href: "#fact-safe-and-legal-routes/resettlement-is-reopening"
+        quotes:
+          - id: home-office-2026-ukrs-reopens-for-referrals
+            highlight: The Home Secretary has announced the reopening of the UK Resettlement Scheme (UKRS) for new referrals
+          - id: home-office-2026-resettlement-hundreds-at-first
+            highlight: A cap will be set each year.
       - phrase: Afghans had the largest resettlement route and still crossed
-        href: "#fact-safe-and-legal-routes/afghans-large-route-still-crossed"
+        href: "#chart-routes-by-nationality/afghans-large-route-still-crossed"
     verification:
       status: verified
-      textHash: c01dcfd6e8b2
-      checkedAt: 2026-11-22
+      textHash: bfb283cc829e
+      checkedAt: 2026-11-29
       notes:
         - The heading's "and how many" holds for capped routes such as resettlement; Homes for Ukraine had no cap.
+        - Not everyone given a Ukraine visa used it; the text counts visas, not arrivals.
   - heading: Deterrence has cost a fortune and achieved little
     visual:
-      cite: "#fact-deterrence-and-protection-policies/rwanda-untested"
+      cite: "#chart-rwanda-spend/rwanda-untested"
       kind: comparison
       title: Spending on the Rwanda partnership
     citations:
       - phrase: Britain spent £715 million on the Rwanda scheme and a law to support it
-        href: "#fact-deterrence-and-protection-policies/rwanda-cost-and-relocations"
+        quotes:
+          - id: home-office-2024-rwanda-and-ima-715-million
+            highlight: The table below shows the total Home Office spend to date on the Migration and Economic Development Partnership (MEDP) and the IMA up until June 2024 - £715 million.
       - phrase: sent no asylum seekers there
-        href: "#fact-deterrence-and-protection-policies/no-asylum-seekers-sent"
+        quotes:
+          - id: home-office-2024-only-four-volunteers-sent-rwanda
+            highlight: During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda.
       - phrase: more than 1,500 people arrived in the next 16 days
-        href: "#fact-deterrence-and-protection-policies/settlement-ban-first-16-days"
+        quotes:
+          - id: kaldor-centre-2021-boats-kept-arriving-after-rudd
+            highlight:
+              - boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia.
+              - More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
       - phrase: have cost billions
-        href: "#fact-deterrence-and-protection-policies/offshore-cost-per-year"
+        quotes:
+          - id: kaldor-centre-2021-offshore-a1-billion-a-year
+            highlight: offshore processing costs on average at least A$1 billion per year, and reached upwards of A$1.49 billion in 2017–18.
+          - id: refugee-council-of-australia-2026-offshore-13-billion
+            highlight: Australia has spent more than $13 billion on offshore detention since 2012
       - phrase: 18 people sent to them had died by 2021
-        href: "#fact-deterrence-and-protection-policies/eighteen-had-died"
+        quotes:
+          - id: kaldor-centre-2021-people-transferred-offshore-table
+            highlight:
+              - Table 1 Location of people transferred offshore since 2012 (as at 31 January 2021)
+              - " | Transferred 13 August 2012 to 18 July 2013 | Transferred after 19 July 2013 | Total"
+              - Deceased | 5 | 13 | 18
+          - id: kaldor-centre-2021-eighteen-died-offshore
+            highlight: Since its reintroduction in 2012, eighteen people have died offshore (or in Australia, following medical evacuation).
       - phrase: Australia's arrivals did fall to almost none once it turned boats back at sea
-        href: "#fact-deterrence-and-protection-policies/australia-arrivals-fell-after-turnbacks"
+        href: "#chart-australia-asylum-seeker-boat-arrivals/australia-arrivals-fell-after-turnbacks"
       - phrase: that means handing people back to the country they left
-        href: "#fact-deterrence-and-protection-policies/turnbacks-need-departure-country"
+        quotes:
+          - id: australian-parliamentary-library-2017-turnbacks-defined
+            highlight: defines ‘turnbacks’ as ‘the safe removal of vessels from Australian waters, with passengers and crew returned to their countries of departure’
       - phrase: Britain dropped its own turnback policy because it is rarely safe in the Channel
-        href: "#fact-deterrence-and-protection-policies/uk-turnbacks-withdrawn"
+        quotes:
+          - id: home-office-2022-boat-turnaround-policy-withdrawn
+            highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
       - phrase: likely the main reason Australia's boats stopped
-        href: "#fact-deterrence-and-protection-policies/kaldor-credits-turnbacks"
+        quotes:
+          - id: kaldor-centre-2021-turnbacks-primary-deterrent
+            highlight: intercepting and turning back boats became the primary mechanism for deterring irregular maritime migration
+          - id: kaldor-centre-2021-arrivals-fell-after-interceptions
+            highlight: the number of boat arrivals dropped dramatically after Australia began maritime interceptions
     verification:
       status: verified
       textHash: 9afb426a5456
-      checkedAt: 2026-11-22
+      checkedAt: 2026-11-29
       notes:
         - Australia's costs are in Australian dollars.
+        - The 18 deaths include people who died in Australia after medical evacuation.
   - heading: Britain pays most for keeping people waiting and idle
     visual:
-      cite: "#fact-asylum-backlog-accommodation-and-cost/hotels-third-of-people-three-quarters-of-cost"
+      cite: "#chart-hotels-share-of-people-and-cost/hotels-third-of-people-three-quarters-of-cost"
       kind: barChart
       title: Hotels' share of people and cost
     citations:
       - phrase: Asylum support costs about £4 billion a year
-        href: "#fact-asylum-backlog-accommodation-and-cost/support-costs-about-4bn-a-year"
+        quotes:
+          - id: nao-2025-asylum-support-4-billion
+            highlight: The largest contributing element of the costs is direct spending on asylum support, on which the Home Office spent around £4.0 billion in 2024-25 (£4.7 billion in 2023-24).
       - phrase: hotels housed about a third of the people in asylum accommodation and took about three-quarters of its cost
-        href: "#fact-asylum-backlog-accommodation-and-cost/hotels-third-of-people-three-quarters-of-cost"
-      - phrase: between a quarter and a half of asylum appeals have succeeded
-        href: "#fact-asylum-claims-and-decisions/two-in-five-appeals-allowed"
+        quotes:
+          - id: nao-2025-hotels-35pc-people-76pc-cost
+            highlight: People accommodated in hotels account for around 35% of all people in asylum accommodation and for around 76% of the cost of the contracts (£1.3 billion out of an estimated £1.7 billion in the first seven months of 2024-25).
+      - phrase: In April to June 2026, 39% of asylum appeals decided by a judge succeeded
+        quotes:
+          - id: ministry-of-justice-2026-38pc-appeals-allowed
+            highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
       - phrase: an appeal takes over a year on average
-        href: "#fact-asylum-backlog-accommodation-and-cost/asylum-appeal-takes-72-weeks"
+        quotes:
+          - id: ministry-of-justice-2026-appeals-take-65-weeks
+            highlight: The mean time for Asylum/Protection was 72 weeks
       - phrase: most are kept from working
-        href: "#fact-deterrence-and-protection-policies/uk-work-ban"
+        quotes:
+          - id: home-office-2026-asylum-seekers-not-allowed-work
+            highlight:
+              - Those who claim asylum in the UK are not normally allowed to work whilst their claim is being considered.
+              - the Home Office may grant permission to work to asylum seekers whose claim has been outstanding for more than 12 months through no fault of their own.
+          - id: home-office-2026-no-work-permission-pending-appeal
+            highlight: Where a decision has been made within 12 months but an appeal against that decision is still pending an individual will not be granted permission to work.
       - phrase: work bans leave refugees less likely to have a job for years afterwards
-        href: "#fact-deterrence-and-protection-policies/work-bans-reduce-employment"
+        quotes:
+          - id: jeea-2021-work-ban-cuts-employment-15pc
+            highlight: We find that exposure to a ban at arrival reduces refugee employment probability in post-ban years by 15%, an impact driven primarily by lower labour market participation. These effects are not mechanical, increase non-linearly in ban length, and last up to 10 years post arrival.
+          - id: science-advances-2018-work-bans-lasting-harm
+            highlight: Temporary employment bans for asylum seekers have lasting negative consequences for their economic integration.
       - phrase: bans are not a strong deterrent
-        href: "#fact-deterrence-and-protection-policies/authors-say-bans-not-a-strong-deterrent"
+        quotes:
+          - id: iza-2023-networks-strongest-pull-factor
+            highlight: Our findings also suggest that employment bans are not a strong deterrence for asylum seekers given their modest association to asylum flows.
       - phrase: ministers plan a new appeals body whose decision-makers need not be lawyers
-        href: "#fact-asylum-law-and-the-echr/bill-replaces-the-tribunal"
+        quotes:
+          - id: house-of-commons-library-2026-bill-creates-iiaa
+            highlight:
+              - The bill would create a new organisation called the Independent Immigration Appeals Authority (IIAA) which would eventually replace the tribunal.
+              - Adjudicators wouldn’t have to be legally qualified or have legal experience.
     verification:
       status: verified
-      textHash: fcad61ca650d
-      checkedAt: 2026-11-22
+      textHash: f9487b3d4640
+      checkedAt: 2026-11-29
       notes:
         - Hotel use has fallen 71% from its peak since these 2024 shares.
         - First decisions are now fast; most of the wait is for appeals.
+        - The 39% and 72 weeks are for asylum and protection appeals in April to June 2026; 39% counts only appeals a judge decided, not those withdrawn or struck out.
   - heading: So Britain should open safe routes, decide claims fairly, and let people work
     citations:
       - phrase: The Refugee Convention's ban on sending refugees back to danger would still apply
-        href: "#fact-asylum-law-and-the-echr/refugee-convention-ban-on-return-remains"
+        quotes:
+          - id: lord-wolfson-2025-refugee-convention-non-refoulement
+            highlight: Under Article 33(1) of the Refugee Convention, no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
+          - id: house-of-commons-library-2025-article-3-claims-via-asylum
+            highlight: Asylum claims (and appeals) are based on the UN Refugee Convention rather than Article 3.
+          - id: uk-supreme-court-2023-refoulement-barred-by-statute
+            highlight: Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR.
       - phrase: leaving could cost Britain its police cooperation with the EU
-        href: "#fact-asylum-law-and-the-echr/eu-may-end-law-enforcement-cooperation-on-denunciation"
-      - phrase: took in hundreds of thousands of Ukrainians and Hong Kongers, on terms it chose, and almost none came by boat
-        href: "#fact-safe-and-legal-routes/nationalities-with-safe-routes-rarely-came-by-boat"
+        quotes:
+          - id: caj-2025-eu-could-terminate-tca-part-on-withdrawal
+            highlight: the UK’s withdrawal from the ECHR would have serious consequences for the EU-UK post-Brexit policing and criminal justice cooperation arrangements.
+          - id: lord-wolfson-2025-eu-could-end-tca-part-3
+            highlight: withdrawal from the ECHR would provide the EU with a ground to terminate Part 3 of the TCA.
+          - id: fcdo-2021-tca-part-three-ends-on-echr-denunciation
+            highlight: However, if this Part is terminated on account of the United Kingdom or a Member State having denounced the European Convention on Human Rights or Protocols 1, 6 or 13 thereto, this Part shall cease to be in force as of the date that such denunciation becomes effective
+      - phrase: gave visas to hundreds of thousands of Ukrainians and Hong Kongers, on terms it chose, and almost none came by boat
+        href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
       - phrase: far smaller number who now come by boat
-        href: "#fact-channel-crossings-and-irregular-arrivals/latest-year-total"
+        quotes:
+          - id: home-office-2026-boat-arrivals-down-23pc
+            highlight: Small boat arrivals in the YE June 2026 (33,374) were 23% lower than in the YE June 2025 (43,309)
     verification:
       status: verified
-      textHash: 911e892c8658
-      checkedAt: 2026-11-22
+      textHash: 70bc126ca5a5
+      checkedAt: 2026-11-29

@@ -7,23 +7,11 @@ tags: [UK, Immigration]
 # The first chart shows how big the issue is; together they represent every
 # viewpoint with a strong chart it relies on. See AUTHORING.md, "Home-page preview charts".
 previewCharts:
-  - fact: immigration-against-the-long-run
-    chart: series
+  - chart: uk-migration
     reading: share-of-population
-  - fact: immigration-economy-and-public-finances
-    chart: lifetime-by-route
-  - fact: immigration-housing-and-public-services
-    chart: investment
-  - fact: settlement-and-migrant-status
-    chart: settlement-forecast
-  - fact: integration-outcomes
-    chart: series
-dataOrder:
-  - immigration-against-the-long-run
-  - work-and-study-routes
-  - immigration-economy-and-public-finances
-  - immigration-housing-and-public-services
-  - settlement-and-migrant-status
-  - integration-outcomes
-  - crime-terrorism-and-group-exploitation
+  - chart: lifetime-by-route
+  - chart: investment
+  - chart: settlement-forecast
+  - chart: foreign-born-share-of-the-population
+  - chart: settled-and-on-a-path
 ---

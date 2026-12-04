@@ -78,9 +78,12 @@ export function ExplorePanels({ panels, children }: { panels: string[]; children
   useEffect(() => {
     const openAddressed = () => {
       const observation = decodeHash(location.hash.slice(1));
-      const fact = panels.find(id => observation.startsWith(`${id}--`));
       const selector = `[data-chart-anchor="${CSS.escape(observation)}"], [data-observation="${CSS.escape(observation)}"]`;
-      if (!fact || !document.querySelector(selector)) return;
+      const found = document.querySelector(selector);
+      // An address is the chart's own (`<chart>--…`) or one it had before it had a file of its
+      // own (`formerly`), which only the panel holding the address can say is its.
+      const fact = found?.closest('[data-panel]')?.getAttribute('data-panel') ?? panels.find(id => observation.startsWith(`${id}--`));
+      if (!fact || !found || !panels.includes(fact)) return;
       if (history.state?.[SHEET_ENTRY] !== observation) history.replaceState(history.state, '', location.pathname + location.search);
       open({ fact, observation });
     };

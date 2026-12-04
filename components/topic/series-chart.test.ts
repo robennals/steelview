@@ -107,23 +107,24 @@ test('a focus window renders the strip, both plots with the full range hidden, a
 });
 
 test('the Brent fixture passes the series rules', () => {
-  const fact = { id: 'brent', claim: 'Claim.', status: 'well-supported' as const, sources: [source], body: 'Body.', series: BRENT_FOCUS_WINDOW };
-  const viewpoint = (id: string) => ({ id, name: id, shortName: id, summary: 's', order: 1, body: 'b' });
+  const fact = { id: 'brent', sources: [source], body: 'Body.', series: BRENT_FOCUS_WINDOW };
+  const viewpoint = (id: string) => ({ id, name: id, summary: 's', body: 'b' });
   const errors = validateTopic({ slug: 't', title: 'T', subtitle: 'S', lastUpdated: '2026-10-29', firstPublished: '2026-08-18', intro: '', facts: [fact], viewpoints: [viewpoint('a'), viewpoint('b')], cruxes: [] });
   assert.deepEqual(errors, []);
 });
 
 test('a preview draws one reading, without the Graph/Table switch, and links out to the fact page', async () => {
   const topic = await loadTopic('uk-immigration');
-  const fact = topic.facts.find(f => f.id === 'immigration-against-the-long-run')!;
-  const [people, share] = fact.series!.readings;
-  const html = renderToStaticMarkup(createElement(SeriesChart, { factId: fact.id, series: fact.series!, preview: { href: '/topics/uk-immigration/facts/immigration-against-the-long-run', reading: share.id } }));
+  const fact = topic.facts.find(f => f.id === 'uk-migration')!;
+  const series = fact.additionalSeries![0];
+  const [people, share] = series.readings;
+  const html = renderToStaticMarkup(createElement(SeriesChart, { factId: fact.id, series, preview: { href: '/topics/uk-immigration/facts/immigration-against-the-long-run', reading: share.id } }));
   // Title and graph only: the reading's own label and the credit stay on the full chart.
   assert.doesNotMatch(html, new RegExp(`>${share.label}<`));
   assert.doesNotMatch(html, new RegExp(`>${people.label}<`));
   assert.doesNotMatch(html, /sv-chart__credit/);
   assert.match(html, /data-variant="preview"/);
-  assert.match(html, new RegExp(`<figcaption class="sv-chart__caption"><h3 class="sv-graph-heading"><a href="/topics/uk-immigration/facts/immigration-against-the-long-run">${fact.series!.title}</a></h3>`));
+  assert.match(html, new RegExp(`<figcaption class="sv-chart__caption"><h3 class="sv-graph-heading"><a href="/topics/uk-immigration/facts/immigration-against-the-long-run">${series.title}</a></h3>`));
   assert.doesNotMatch(html, /aria-pressed/);
   assert.doesNotMatch(html, /href="#/);
 });
@@ -145,8 +146,8 @@ test('a chart draws no unit line; a data panel says what is measured in its More
 
 test('a preview\'s screen-reader description mentions no event strip or method-change section it does not draw', async () => {
   const topic = await loadTopic('us-iran-war');
-  const fact = topic.facts.find(f => f.series?.events.length)!;
-  const html = renderToStaticMarkup(createElement(SeriesChart, { factId: fact.id, series: fact.series!, preview: { href: '/x' } }));
+  const fact = topic.facts.find(f => f.additionalSeries?.[0].events.length)!;
+  const html = renderToStaticMarkup(createElement(SeriesChart, { factId: fact.id, series: fact.additionalSeries![0], preview: { href: '/x' } }));
   assert.doesNotMatch(html, /numbered on a strip/);
   assert.doesNotMatch(html, /Method Changes below/);
 });
@@ -194,7 +195,7 @@ test('every marker sits on its own dotted line, drawn in each shape of the plot'
 
 test('a measurement change credits the series source, and has no Method Changes entry', async () => {
   const { PanelChart } = await import('./fact-figures');
-  const fact = { id: 'oil', claim: 'Claim.', status: 'well-supported' as const, sources: [source], body: 'Body.', series: twoPanelSeries() };
+  const fact = { id: 'oil', sources: [source], body: 'Body.', series: twoPanelSeries() };
   const slide = { fact, chart: 'series', reading: fact.series.readings[0].id, label: fact.series.title, href: '' };
   const html = renderToStaticMarkup(createElement(PanelChart, { slide, page: { slug: 'topic' } }));
   assert.doesNotMatch(html, /<summary>Method Changes<\/summary>/);

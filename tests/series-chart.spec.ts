@@ -2,16 +2,16 @@ import type { Page } from '@playwright/test';
 import { test, expect } from './hydrated-test';
 import { openChart } from './topic-rows';
 
-// Depends on authored uk-immigration content: the headline fact
-// `immigration-against-the-long-run` carries the ONS 1964–2025 series, with
-// two readings (people, share of population) and three annotated breaks.
+// Depends on authored uk-immigration content: the chart `uk-migration` is the
+// ONS 1964–2025 series, with two readings (people, share of population) and
+// three annotated breaks.
 
-const HEADLINE = 'immigration-against-the-long-run';
+const UK_MIGRATION = 'uk-migration';
 
 test('the chart marks the breaks rather than smoothing them', async ({ page }) => {
-  const chart = await openChart(page, HEADLINE, 'people');
+  const chart = await openChart(page, UK_MIGRATION, 'people');
   // The range is the whole series', said once in the chart's More panel under its title.
-  await expect(page.locator(`[id="${HEADLINE}--chart-series"] .sv-chart__range`)).toContainText('Full published range: 1964–2025');
+  await expect(page.locator(`[id="${UK_MIGRATION}--chart-${UK_MIGRATION}"] .sv-chart__range`)).toContainText('Full published range: 1964–2025');
 
   // Three definitional breaks, each marked on the plot as a measurement change.
   const visiblePlot = chart.locator('.sv-chart__svg:visible').first();
@@ -23,7 +23,7 @@ test('the chart marks the breaks rather than smoothing them', async ({ page }) =
 // Depends on authored us-iran-war content: the series of Iran's enriched-uranium
 // stock carries seven dated events, the first the US leaving the 2015 deal,
 // two pairs of them close enough to share a marker.
-const NUCLEAR = ['iran-nuclear-programme', 'series', '/topics/us-iran-war'] as const;
+const NUCLEAR = ['irans-enriched-uranium-stock', 'irans-enriched-uranium-stock', '/topics/us-iran-war'] as const;
 const markersOn = (page: Page) => page.locator('dialog.sv-modal .sv-markers:visible button.sv-markers__marker');
 const openCard = (page: Page) => page.locator('.sv-marker-card:popover-open');
 
@@ -122,14 +122,14 @@ test('markers that would collide are one marker, offering a choice, in a single 
 });
 
 test('a focus-window chart keeps its plot, with its markers under it', async ({ page }) => {
-  const chart = await openChart(page, 'oil-shipping-and-prices', 'gasoline-monthly-series', '/topics/us-iran-war');
+  const chart = await openChart(page, 'gasoline-monthly-series', 'gasoline-monthly-series', '/topics/us-iran-war');
   const frame = chart.locator('[data-focus-view="window"] .sv-chart__frame:visible').first();
   await expect(frame).toBeVisible();
   expect((await frame.boundingBox())!.width).toBeGreaterThan(400);
 });
 
 test('a measurement change opens the same way, named as what it is', async ({ page }) => {
-  const chart = await openChart(page, HEADLINE, 'series');
+  const chart = await openChart(page, UK_MIGRATION, UK_MIGRATION);
   const marker = chart.locator('.sv-markers:visible button.sv-markers__marker[data-kind="method"]').first();
   await marker.click();
   await expect(openCard(page)).toHaveAttribute('data-kind', 'method');
