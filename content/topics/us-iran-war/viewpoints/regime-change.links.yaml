@@ -5,16 +5,16 @@
 summary:
   verification:
     status: verified
-    textHash: b51e3ae403ff
-    checkedAt: 2026-11-26
+    textHash: e65e85897bdc
+    checkedAt: 2026-12-04
 cards:
-  - heading: The government kills people who protest
+  - heading: The government answers protest with mass killing
     visual:
       cite: "#chart-january-2026-deaths/january-2026-crackdown-toll"
       kind: comparison
       title: Deaths in Iran's 2025–26 protests
     citations:
-      - phrase: In the crackdown of winter 2025–26, thousands of people were killed, most of them protesters
+      - phrase: at least 7,007 people were confirmed killed, most of them protesters
         quotes:
           - id: hrana-2026-protest-crackdown-deaths
             highlight:
@@ -22,7 +22,7 @@ cards:
               - "Total fatalities: 7,007"
           - id: un-hrc-2026-official-protest-toll-3117
             highlight: one credible human rights organization had estimated that over 7,000 people, including up to 6,500 protesters, over 230 children and at least 200 members of the security forces had been killed
-      - phrase: the authorities arrested more than 50,000
+      - phrase: more than 50,000 were arrested
         quotes:
           - id: hrana-2026-protest-crackdown-deaths
             highlight: "Total arrests: 53,777"
@@ -32,7 +32,7 @@ cards:
         quotes:
           - id: un-hrc-2026-official-protest-toll-3117
             highlight: It also finds that many gross human rights violations committed by the Islamic Republic of Iran amount to the crimes against humanity of murder, imprisonment, torture, sexual violence, gender persecution, enforced disappearance and other inhumane acts
-      - phrase: each of the last three waves of protest was crushed with deadly force
+      - phrase: each of the last three waves of protest, in 2019, 2022 and 2026, was put down with lethal force
         quotes:
           - id: amnesty-2020-304-protest-deaths-in-2019
             highlight: Amnesty International has released details of the deaths of 304 men, women and children killed by Iran's security forces during last November's ruthless crackdown
@@ -44,56 +44,39 @@ cards:
             highlight: "Protesters killed: 6,488"
     verification:
       status: verified
-      textHash: 9301d9172034
-      checkedAt: 2026-11-20
+      textHash: e0d3c6004865
+      checkedAt: 2026-12-04
+      notes:
+        - HRANA's 7,007 is a floor, with 11,744 cases under review; the government counted 3,117.
   - heading: The killing goes on between protests, whoever wins elections
     visual:
-      cite: "#chart-ihrngo-executions-series/executions-most-since-1989"
-      kind: series
-      title: Executions per year in Iran
+      cite: "#chart-executions-per-president/execution-rate-by-president"
+      kind: comparison
+      title: Executions per month, by Iran's president
     citations:
-      - phrase: In 2025, Iran put more people to death than in any year since 1989
+      - phrase: The average execution rate was higher under each recent president than the one before, and more than doubled under the moderate elected in 2024
+        href: "#chart-executions-per-president/execution-rate-by-president"
+      - phrase: In 2025 Iran put more people to death than in any year since 1989
         quotes:
           - id: ihrngo-2026-executions-by-year-2008-2025
             highlight: At least 1,639 people were executed, marking the highest number of recorded executions since 1989
-      - phrase: the monthly rate of executions has been higher under each recent president than the last, and highest under the moderate one
-        quotes:
-          - id: ihrngo-2026-executions-by-year-2008-2025
-            highlight: The average number of monthly executions under Pezeshkian reached 135 (more than four executions per day), compared to 51 per month during Raisi’s tenure, 44 under Rouhani, and 35 under Ahmadinejad.
-          - id: al-jazeera-2024-presidential-turnout-record-low-40
-            highlight: the moderate Pezeshkian received more than 10.41 million votes
-      - phrase: Iran carried out most of the world's known executions in 2025
+      - phrase: carried out most of the executions recorded anywhere in the world
         quotes:
           - id: amnesty-2026-executions-highest-since-1981
             highlight: The rise in executions was primarily linked to a spike in executions in Iran, where the country total reached at least 2,159, more than doubling the 2024 figure of at least 972; and accounting for 80% of all recorded executions.
-      - phrase: most recent Iranian plots in Europe targeted opponents of the government
+      - phrase: up to 2021, about one in a hundred or fewer of those who registered to run for president were allowed on the ballot
         quotes:
-          - id: icct-2024-102-iranian-plots-in-europe
-            highlight: The pace of Iranian operational activity in Europe has spiked, with over half of these plots (54 cases) occurring between 2021 and 2024. These operations have focused on targeting Iranian dissidents (34 cases)
-    verification:
-      status: verified
-      textHash: 65111411cfac
-      checkedAt: 2026-11-29
-  - heading: Iranians are turning away from their government
-    visual:
-      cite: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
-      kind: series
-      title: Turnout in Iran's presidential elections
-    citations:
-      - phrase: Turnout in the last two presidential elections was the lowest since the revolution
-        href: "#chart-turnout-in-irans-presidential-elections/turnout-record-lows"
-      - phrase: In one online survey, few Iranians said they want the current system of government
-        quotes:
-          - id: gamaan-2026-preferred-political-system
+          - id: al-jazeera-2021-seven-of-592-candidates-approved
+            highlight: Seven presidential candidates approved by Iran’s Guardian Council to run out of 592 who registered
+          - id: iran-data-portal-2017-candidates-registered-approved
             highlight:
-              - Islamic Republic (I.R.) %13.4
-              - about 13% chose the “Islamic Republic,” indicating a decline of about 7 percentage points compared with last year
-              - about 97% received the survey link through Psiphon
-      - phrase: most said they were glad to see it weakened during the war
-        quotes:
-          - id: gamaan-2026-iranians-split-on-the-war
-            highlight: about 60% felt satisfaction at the weakening of the Islamic Republic during the war
-      - phrase: the new Supreme Leader is the son of the old one
+              - Presidential Elections in Iran Number of Candidates Registered and Allowed to Run
+              - 8th 2001 814
+              - 9th 2005 1014
+              - 10th 2009 475
+              - 11th 2013 686
+              - 12th 2017 1636
+      - phrase: the new Supreme Leader is the old one's son
         quotes:
           - id: iran-international-2026-mojtaba-named-leader
             highlight:
@@ -103,43 +86,104 @@ cards:
             highlight: "Chief of State: Leader of the Islamic Revolution Ayatollah Mojtaba KHAMENEI (since 8 March 2026)"
     verification:
       status: verified
-      textHash: c4e240f3155c
-      checkedAt: 2026-11-20
-  - heading: Iranians must win this themselves, and outsiders can only stand with them
+      textHash: 8d5c2c715f3e
+      checkedAt: 2026-12-04
+      notes:
+        - Amnesty's world count leaves out China, which it believes executed thousands. In 2024 six of more than 80 registrants were approved.
+        - For 2001 to 2017 the quote holds only how many registered; how many were allowed to run is counted from the Iran Data Portal infographic's icons, one per candidate, which no text quote can hold (see the candidate-vetting chart's note). Only 2021's seven of 592 is in a quote's words.
+  - heading: The same rulers threaten people far beyond Iran
+    visual:
+      cite: "#chart-mi5/mi5-uk-plots-and-arrests"
+      kind: keyFigures
+      title: MI5 on Iran-backed plots in the UK
     citations:
-      - phrase: Peaceful uprisings have won far more often when the security forces turned against the government
+      - phrase: Britain's security service says it tracked more than twenty potentially lethal Iran-backed plots in a single year
         quotes:
-          - id: belfer-2008-nonviolent-campaigns-succeed-more
-            highlight: the security force defections make nonviolent campaigns forty-six times more likely to succeed than nonviolent campaigns where defections do not occur
-      - phrase: Outside backing has made no difference to whether peaceful uprisings win
+          - id: mi5-2025-twenty-iran-plots-in-uk
+            highlight: MI5 has tracked more than twenty potentially lethal Iran-backed plots in just the one year since I last stood at this podium.
+      - phrase: Most recent Iranian plots in Europe targeted the government's own critics
         quotes:
-          - id: belfer-2008-nonviolent-campaigns-succeed-more
-            highlight: Overt external state support for a campaign has no effect on the success of nonviolent campaigns.
-      - phrase: overthrowing a government from outside more than doubles the risk of civil war
+          - id: icct-2024-102-iranian-plots-in-europe
+            highlight: The pace of Iranian operational activity in Europe has spiked, with over half of these plots (54 cases) occurring between 2021 and 2024. These operations have focused on targeting Iranian dissidents (34 cases)
+      - phrase: whether Iran builds a bomb is the Supreme Leader's decision
         quotes:
-          - id: h-diplo-2025-regime-change-often-civil-war
-            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
-      - phrase: Democracy has followed only where conditions helped it
+          - id: odni-2025-iran-not-building-a-weapon
+            highlight: Khamenei has not reauthorized the nuclear weapons program he suspended in 2003, though pressure has probably built on him to do so.
+    verification:
+      status: verified
+      textHash: 8c8949789f82
+      checkedAt: 2026-12-04
+      notes:
+        - MI5's count is unaudited. The plots-in-Europe counts are one author's, at a think tank that generally favours a hard line. The Supreme Leader point rests on US intelligence saying Khamenei had not reauthorized the programme.
+  - heading: Iranians are turning away from their government
+    visual:
+      cite: "#chart-gamaan-preferred-system/few-prefer-islamic-republic"
+      kind: comparison
+      title: Preferred political system in Iran
+    citations:
+      - phrase: only about one in eight chose the Islamic Republic as the system they prefer
+        href: "#chart-gamaan-preferred-system/few-prefer-islamic-republic"
+      - phrase: about three in five said they were glad to see it weakened during the war
         quotes:
-          - id: belfer-2013-regime-change-rarely-democratizes
-            highlight: interveners will meet with little success unless conditions in the target state—in the form of high levels of economic development and societal homogeneity, and previous experience with representative governance—are favorable to democracy
-      - phrase: In one survey, about as many Iranians called the strikes an attack on Iran as called them humanitarian help
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight: about 60% felt satisfaction at the weakening of the Islamic Republic during the war
+      - phrase: Turnout in the last two presidential elections was the lowest since the revolution
+        quotes:
+          - id: al-jazeera-2024-presidential-turnout-record-low-40
+            highlight:
+              - Only 40 percent of more than 61 million eligible Iranians voted, the Ministry of Interior said on Saturday, a new low in presidential elections since the country’s 1979 revolution.
+              - The lowest presidential turnout in the more than four-decade history of the Islamic republic was the one that got Raisi into office, with 48.8 percent.
+      - phrase: about as many Iranians called the strikes an attack on Iran as called them help
         quotes:
           - id: gamaan-2026-iranians-split-on-the-war
             highlight:
               - 42% considered the U.S. and Israeli military action to be 'military aggression against Iran,'
               - About 40% viewed the U.S. and Israeli military operation as a form of 'humanitarian intervention' (R2P)
-      - phrase: more than 20,000 people were arrested after the June 2025 war
+    verification:
+      status: verified
+      textHash: fdf528bfe974
+      checkedAt: 2026-12-04
+      notes:
+        - GAMAAN is an online survey; about a quarter chose no clear alternative. "Glad" is its "felt satisfaction".
+  - heading: Iranians must win this themselves, and America cannot do it for them
+    visual:
+      cite: "#chart-uprising-outcomes/nonviolent-campaigns-won-twice-as-often"
+      kind: comparison
+      title: How often uprisings won
+    citations:
+      - phrase: Peaceful uprisings have won about twice as often as armed ones
+        href: "#chart-uprising-outcomes/nonviolent-campaigns-won-twice-as-often"
+      - phrase: far more often where the security forces turned against the rulers
         quotes:
-          - id: amnesty-2025-20000-arrested-after-june-war
-            highlight: Since 13 June, Iranian authorities have arrested over 20,000 people, including dissidents, human rights defenders, journalists, social media users, families of victims unlawfully killed in nationwide protests and foreign nationals.
+          - id: belfer-2008-nonviolent-campaigns-succeed-more
+            highlight: the security force defections make nonviolent campaigns forty-six times more likely to succeed than nonviolent campaigns where defections do not occur.
+      - phrase: Outside backing has made no difference to whether peaceful uprisings win
+        quotes:
+          - id: belfer-2008-nonviolent-campaigns-succeed-more
+            highlight: Overt external state support for a campaign has no effect on the success of nonviolent campaigns.
+      - phrase: governments imposed from outside more than double the risk of civil war
+        quotes:
+          - id: h-diplo-2025-regime-change-often-civil-war
+            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
     verification:
       status: verified
-      textHash: 02c018a9e7e5
-      checkedAt: 2026-11-20
-  - heading: So America should stand with Iranians while they end this government themselves
-    citations: []
+      textHash: bea9aac47d0b
+      checkedAt: 2026-12-04
+      notes:
+        - Data run 1900–2006 and may miss campaigns crushed early. No study here tests the narrower help this viewpoint proposes (internet access, protecting exiles).
+  - heading: So America should make no deal that props up Iran's rulers, and stand with Iranians until they are free
+    citations:
+      - phrase: Iran's economy grew in the first year of the last deal
+        quotes:
+          - id: world-bank-2026-iran-grew-2016-shrank-2018-19
+            highlight:
+              - Country | Year | GDP growth (annual %)
+              - Iran, Islamic Rep. | 2016 | 8.8150866425182
+          - id: aca-2025-jcpoa-limits-at-a-glance
+            highlight: January 16, 2016, Implementation Day
     verification:
       status: verified
-      textHash: fe3e241426c5
-      checkedAt: 2026-11-20
+      textHash: 8646015185d1
+      checkedAt: 2026-12-04
+      notes:
+        - That lifting sanctions gives the government more money is the plain reading; the growth series do not separate sanctions from oil prices. The text concedes that no study shows the proposed help wins an uprising.

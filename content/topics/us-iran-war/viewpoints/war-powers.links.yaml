@@ -6,9 +6,9 @@ summary:
   verification:
     status: verified
     textHash: 985449481ca6
-    checkedAt: 2026-11-26
+    checkedAt: 2026-12-04
 cards:
-  - heading: Only Congress can declare war, and it has not approved this one
+  - heading: Only Congress can take the country to war, and it has not approved this one
     visual:
       cite: "#quote-constitution-1787-congress-declares-war,lawfare-2026-no-authorization-before-60-days"
       kind: quotes
@@ -18,7 +18,11 @@ cards:
         quotes:
           - id: constitution-1787-congress-declares-war
             highlight: The Congress shall have Power … To declare War
-      - phrase: Every vote Congress has held on the war, as far as the record shows, was on ending it
+      - phrase: The administration did not ask Congress for approval before the War Powers law's 60-day mark
+        quotes:
+          - id: lawfare-2026-no-authorization-before-60-days
+            highlight: refusal to seek congressional authorization before the 60-day mark
+      - phrase: every vote Congress has held on the war was on ending it
         quotes:
           - id: house-clerk-2026-war-powers-fails-march
             highlight: Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from unauthorized hostilities in the Islamic Republic of Iran
@@ -40,38 +44,53 @@ cards:
               - "69 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge: S.J. Res. 116 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 116 | Mar 24"
               - "58 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 118; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 118 | Mar 18"
               - "46 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 104; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 104 | Mar 04"
-      - phrase: the administration did not seek Congress's approval before the 60-day mark
-        quotes:
-          - id: lawfare-2026-no-authorization-before-60-days
-            highlight: refusal to seek congressional authorization before the 60-day mark
-      - phrase: The President says he acted as Commander in Chief, in defence of allies, and filed his reports "consistent with" the War Powers law
+      - phrase: The President says he acted as Commander in Chief, to defend America's allies
         quotes:
           - id: white-house-2026-war-powers-letter-march
             highlight:
               - I acted pursuant to my constitutional authority as Commander in Chief and Chief Executive to conduct United States foreign relations.
-              - I am providing this report as part of my efforts to keep the Congress fully informed, consistent with the War Powers Resolution (Public Law 93-148).
               - in collective self-defense of our regional allies, including Israel.
     verification:
       status: verified
-      textHash: b01fc095f0b6
-      checkedAt: 2026-11-20
-  - heading: When Congress has voted, it has voted to end the war
+      textHash: 720d5a0d9298
+      checkedAt: 2026-12-04
+      notes:
+        - The administration's not seeking approval rests on Lawfare's account. "Every vote" is the 20 floor votes found, March to September.
+  - heading: Both chambers have now voted to end the war
     visual:
       cite: "#chart-house-votes-to-end-the-war/house-passed-three-resolutions"
       kind: series
       title: House votes to end the war
     citations:
-      - phrase: After narrowly rejecting three resolutions, the House passed three to end the war
+      - phrase: After narrowly rejecting three resolutions to end it, the House passed the next three
         href: "#chart-house-votes-to-end-the-war/house-passed-three-resolutions"
-      - phrase: the Senate passed one of those resolutions
+      - phrase: Most Senate votes failed, but in June the Senate passed one of the House's resolutions, 50 to 48
         quotes:
           - id: senate-2026-war-powers-agreed-50-48
             highlight:
               - "Question: On the Concurrent Resolution (H. Con. Res. 86)"
               - "Vote Result: Concurrent Resolution Agreed to"
           - id: senate-2026-war-powers-votes-list
-            highlight: "184 (50-48) | Agreed to | On the Concurrent Resolution: H. Con. Res. 86; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 86 | Jun 23"
-      - phrase: most said the President should have asked Congress first
+            highlight:
+              - "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
+              - "216 (49-50) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 181; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 181 | Jul 30"
+              - "207 (47-49) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 180 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 180 | Jul 23"
+              - "192 (47-50) | Rejected | On the Motion to Proceed: Motion to Proceed to S. J. Res. 185; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 185 | Jun 24"
+              - "184 (50-48) | Agreed to | On the Concurrent Resolution: H. Con. Res. 86; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 86 | Jun 23"
+              - "174 (47-48) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 172; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 172 | Jun 16"
+              - "129 (50-47) | Agreed to | On the Motion to Discharge: Motion to Discharge S.J.Res. 185; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 185 | May 19"
+              - "118 (49-50) | Rejected | On the Motion to Discharge: Motion to Discharge S. J. Res. 163; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 163 | May 13"
+              - "113 (47-50) | Rejected | On the Motion to Discharge: Motion to Discharge: S J. Res. 184 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 184 | Apr 30"
+              - "88 (46-51) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 114; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 114 | Apr 22"
+              - "79 (47-52) | Rejected | On the Motion to Discharge: Motion to Discharge: S. J. Res. 123; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 123 | Apr 15"
+              - "69 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge: S.J. Res. 116 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 116 | Mar 24"
+              - "58 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 118; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 118 | Mar 18"
+              - "46 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 104; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 104 | Mar 04"
+      - phrase: The Senate's last vote, in September, failed by one
+        quotes:
+          - id: senate-2026-war-powers-votes-list
+            highlight: "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
+      - phrase: in March, most said the President should have asked Congress before acting
         quotes:
           - id: quinnipiac-2026-53-percent-oppose-war
             highlight:
@@ -79,15 +98,21 @@ cards:
               - Yes/Should have | 59% | 22% | 92% | 64% | 50% | 68%
     verification:
       status: verified
-      textHash: 59385a68182e
-      checkedAt: 2026-11-20
+      textHash: acb3ccda3f75
+      checkedAt: 2026-12-04
+      notes:
+        - These are concurrent resolutions, which the President does not sign and which may not bind him; the conclusion says so. Twelve of the Senate's 14 votes failed, most of them procedural.
   - heading: The war has run past the law's 60-day limit, whatever the White House calls it
     visual:
       cite: "#chart-war-powers-letters-said/terminated-letter-then-new-strikes"
       kind: timeline
       title: What the War Powers letters said
     citations:
-      - phrase: Two months in, the White House told Congress the fighting had ended. Then new strikes followed
+      - phrase: The War Powers law gives a President 60 days of fighting without Congress's approval, then requires the troops to be withdrawn
+        quotes:
+          - id: crs-2019-168-war-powers-reports-one-cited-4a1
+            highlight: Section 4(a)(1), which triggers the 60-day withdrawal requirement
+      - phrase: Two months in, the White House told Congress the fighting had ended
         quotes:
           - id: lawfare-2026-trump-says-60-day-limit-met
             highlight:
@@ -95,37 +120,31 @@ cards:
               - “[t]he hostilities that began on February 28, 2026”—the day when Operation Epic Fury against Iran began—”have terminated[,]”
           - id: goldsmith-2026-hostilities-terminated-claim-misleading
             highlight: the 'hostilities' ... that began on Feb. 28 had 'terminated' due to the April 7 ceasefire
-          - id: white-house-2026-war-powers-letter-june-9
-            highlight: I write today to apprise you of military action commenced on June 9, 2026, at my direction against the Government of the Islamic Republic of Iran.
-          - id: white-house-2026-war-powers-letter-september
-            highlight: I write today to apprise you of military action commenced on September 1, 2026, against the Islamic Republic of Iran.
-      - phrase: the first blockade was still turning ships back weeks after that letter
+      - phrase: its blockade was still turning ships back weeks after that letter
         quotes:
           - id: centcom-2026-marines-board-touska
             highlight:
               - U.S. Marines from the 31st Marine Expeditionary Unit boarded M/T Celestial Sea, an Iranian-flagged commercial oil tanker suspected of attempting to violate the U.S. blockade by transiting toward an Iranian port, May 20, in the Gulf of Oman. American forces released the vessel after searching and directing the ship’s crew to alter course.
               - U.S. forces continue to fully enforce the blockade and have now redirected 91 commercial ships to ensure compliance.
-      - phrase: The War Powers law sets a 60-day limit on using force without Congress's approval
-        quotes:
-          - id: crs-2019-168-war-powers-reports-one-cited-4a1
-            highlight: Section 4(a)(1), which triggers the 60-day withdrawal requirement
-          - id: lawfare-2026-trump-says-60-day-limit-met
-            highlight: Several other Republican senators have voiced frustration with the Trump administration’s refusal to seek congressional authorization before the 60-day mark
+      - phrase: It reported each new strike as a new action
+        href: "#chart-war-powers-letters-said/separate-actions"
     verification:
       status: verified
-      textHash: 24c9c35ee9c5
-      checkedAt: 2026-11-20
-  - heading: Presidents have long sidestepped this rule, which is why it must be enforced now
+      textHash: 72356ae6e74d
+      checkedAt: 2026-12-04
+      notes:
+        - The 1 May letter is known only through Lawfare's and Goldsmith's quotations. The law allows a further 30 days for withdrawal.
+  - heading: Presidents have long dodged this rule, which is why it must be enforced now
     visual:
       cite: "#chart-war-powers-reports-1975-2017/only-one-report-started-the-clock"
       kind: comparison
       title: War Powers reports to Congress
     citations:
-      - phrase: From 1975 to 2017, presidents almost never formally started the 60-day clock
+      - phrase: Of the 168 reports presidents sent Congress under the War Powers law from 1975 to 2017, only one started its 60-day clock
         quotes:
           - id: crs-2019-168-war-powers-reports-one-cited-4a1
             highlight: From 1975 through March 2017, Presidents have submitted 168 reports as the result of the War Powers Resolution, but only one, the 1975 Mayaguez seizure, cited Section 4(a)(1), which triggers the 60-day withdrawal requirement
-      - phrase: presidents have used force abroad hundreds of times without a declaration of war
+      - phrase: Presidents have sent forces into conflict hundreds of times, against eleven declarations of war
         quotes:
           - id: crs-2023-hundreds-of-uses-of-force-abroad
             highlight:
@@ -133,21 +152,33 @@ cards:
               - Eleven times in its history, the United States has formally declared war against foreign nations.
     verification:
       status: verified
-      textHash: 9df81f7548b0
-      checkedAt: 2026-11-20
+      textHash: 8b0a286deee1
+      checkedAt: 2026-12-04
+      notes:
+        - CRS's count runs to March 2017; the one report was the 1975 Mayaguez seizure. CRS does not code the hundreds of uses of force by authorisation.
   - heading: So Congress should vote either to approve this war or to end it
     citations:
-      - phrase: the votes so far may not bind the President
+      - phrase: The resolutions passed so far may not bind the President, because he is not asked to sign them
         quotes:
           - id: crs-2019-168-war-powers-reports-one-cited-4a1
-            highlight: Section 5(c) requires the President to remove the forces at any time if Congress so directs by concurrent resolution; the effectiveness of this subsection is uncertain because of the 1983 Supreme Court decision on the legislative veto.
+            highlight:
+              - Section 5(c) requires the President to remove the forces at any time if Congress so directs by concurrent resolution; the effectiveness of this subsection is uncertain because of the 1983 Supreme Court decision on the legislative veto.
+              - A concurrent resolution is adopted by both chambers, but it does not require presentment to the President for signature or veto.
           - id: lawfare-2026-trump-says-60-day-limit-met
             highlight: While Section 5(c) of the War Powers Resolution initially gave Congress the power to compel the president to remove U.S. armed forces from ongoing hostilities through a concurrent resolution, the Supreme Court’s subsequent decision in INS v. Chadha brought such arrangements into serious constitutional doubt.
-      - phrase: Research shows Congress shapes how far wars go and how long they last
+      - phrase: A binding vote would face a veto, which two-thirds of each chamber would have to override
+        quotes:
+          - id: lawfare-2026-trump-says-60-day-limit-met
+            highlight: And while joint resolutions avoid Chadha concerns, they only do so because they are subject to a presidential veto.
+          - id: constitution-1787-veto-override-two-thirds
+            highlight: If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House, by which it shall likewise be reconsidered, and if approved by two thirds of that House, it shall become a Law.
+      - phrase: research finds that Congress shapes how far wars go and how long they last
         quotes:
           - id: chicago-press-2010-congress-shapes-wars
             highlight: Kriner expertly demonstrates the full extent to which Congress materially shapes the initiation, scope, and duration of major military actions
     verification:
       status: verified
-      textHash: 9662435e7d0b
-      checkedAt: 2026-11-20
+      textHash: 113c59f27bc3
+      checkedAt: 2026-12-04
+      notes:
+        - Kriner's finding is from the publisher's description, with no effect sizes.

@@ -6,198 +6,180 @@ summary:
   verification:
     status: verified
     textHash: e6ea900344c4
-    checkedAt: 2026-11-26
+    checkedAt: 2026-12-04
 cards:
+  - heading: The 2015 deal held Iran's uranium in check until the US walked away
+    visual:
+      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
+      kind: series
+      title: Iran's enriched-uranium stock
+    citations:
+      - phrase: In every inspection report from 2017 until mid-2019, Iran's uranium stock stayed under the 2015 deal's limit
+        href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
+      - phrase: The US left the deal in 2018, and about a year later Iran broke the limit
+        href: "#chart-irans-enriched-uranium-stock/breaches-after-us-exit"
+      - phrase: it began making it in 2021
+        quotes:
+          - id: iaea-2021-cannot-verify-stockpile
+            highlight: has been enriching UF6 up to 60% U-235 since 17 April 2021
+    verification:
+      status: verified
+      textHash: c2b278bbcbe9
+      checkedAt: 2026-12-04
+      notes:
+        - Reports from February 2017 to May 2019. Iran said in May 2019 it would no longer be bound by the limits; the deal's caps were for 10 to 15 years.
+  - heading: Iran was close to the material for a bomb, but was not building one
+    visual:
+      cite: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025,ata-2025-not-building"
+      kind: timeline
+      title: Official statements on weapons work
+    citations:
+      - phrase: In 2025 UN inspectors found no credible sign of an active weapons programme
+        href: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025"
+      - phrase: US intelligence judged that Iran was not building a bomb and that its leader had not ordered one
+        quotes:
+          - id: odni-2025-iran-not-building-a-weapon
+            highlight: We continue to assess Iran is not building a nuclear weapon and that Khamenei has not reauthorized the nuclear weapons program he suspended in 2003
+      - phrase: UN inspectors place Iran's organised weapons work before the end of 2003
+        quotes:
+          - id: iaea-2011-weapons-work-information-credible
+            highlight: The information also indicates that prior to the end of 2003, these activities took place under a structured programme
+          - id: iaea-2015-weapons-work-before-2003
+            highlight: a range of activities relevant to the development of a nuclear explosive device were conducted in Iran prior to the end of 2003 as a coordinated effort
+      - phrase: Iran was the only country without nuclear weapons making 60% uranium
+        quotes:
+          - id: iaea-2025-undeclared-programme-until-2000s
+            highlight: the fact that Iran is the only non-nuclear-weapon State in the world that is producing and accumulating uranium enriched to 60% remains a matter of serious concern
+    verification:
+      status: verified
+      textHash: 3b8a8cd6d351
+      checkedAt: 2026-12-04
+      notes:
+        - The same 2025 IAEA report said it could not assure the programme was peaceful, and US intelligence said pressure to build had "probably built". "Had not ordered one" is "has not reauthorized" the programme halted in 2003.
+  - heading: Talks were under way when the bombs fell
+    visual:
+      cite: "#chart-negotiations/talks-under-way-when-strikes-came"
+      kind: timeline
+      title: US–Iran negotiations and agreements
+    citations:
+      - phrase: US and Iranian negotiators held talks in Geneva two days before the strikes
+        href: "#chart-negotiations/talks-under-way-when-strikes-came"
+      - phrase: Iran signed a promise never to make nuclear weapons
+        quotes:
+          - id: crs-2026-mou-iran-shall-not-develop-weapons
+            highlight: A June 2026 memorandum of understanding (MOU) between the United States and Iran states that 'Iran reaffirms that it shall not procure or develop nuclear weapons.'
+      - phrase: that agreement broke down within three weeks
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - These efforts led to my signing a Memorandum of Understanding (MOU) with the Government of the Islamic Republic of Iran on June 17, 2026.
+              - Despite this commitment, Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
+          - id: white-house-2026-war-powers-letter-july-7
+            highlight: I write to apprise you of military action commenced on July 7, 2026, against the Government of the Islamic Republic of Iran.
+          - id: isw-2026-ceasefire-effectively-ended
+            highlight: The US-Iran ceasefire has effectively ended
+      - phrase: Countries give up nuclear programmes most often when threats come with face-saving rewards
+        quotes:
+          - id: llnl-2020-incentives-drive-nuclear-reversal
+            highlight: nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
+    verification:
+      status: verified
+      textHash: 9d9b96b592a1
+      checkedAt: 2026-12-04
+      notes:
+        - The Geneva talks were indirect. Mehta's finding includes force "on the table" alongside threats of sanctions.
   - heading: The war has killed thousands of Iranians who had no say in it
     visual:
       cite: "#chart-iranian-deaths-by-counter/civilian-minimum-by-april"
       kind: compositionBar
       title: Deaths in Iran from the war, by counter
     citations:
-      - phrase: One group counted at least 1,701 civilians killed by early April, at least 254 of them children
-        quotes:
-          - id: hrana-2026-war-deaths-by-day-39
-            highlight: "Civilian fatalities: 1,701 people (including at least 254 children)"
+      - phrase: at least 1,701 civilians were killed by the April ceasefire, at least 254 of them children
+        href: "#chart-iranian-deaths-by-counter/civilian-minimum-by-april"
+      - phrase: Every count puts Iran's deaths in the thousands
+        href: "#chart-iranian-deaths-by-counter/deaths-in-the-thousands"
       - phrase: the independent counts cover mainly the war's first 40 days, before US strikes began again in June
         quotes:
           - id: airwars-2026-civilian-harm-incidents-tracked
             highlight:
               - Over 40 days Airwars tracked 267 civilian harm incidents and has published 71.
               - In June, U.S. strikes began again after negotiations faltered.
-      - phrase: Millions more have been forced from their homes
+      - phrase: About 3.2 million people have been driven from their homes inside Iran
         quotes:
           - id: who-2026-iran-displaced-injured-deaths
             highlight:
-              - "KEY AFFECTED COUNTRIES | Displaced | Injured | Deaths"
-              - "Iran | 3 200 000 | 33 806 | 3 375"
+              - KEY AFFECTED COUNTRIES | Displaced | Injured | Deaths
+              - Iran | 3 200 000 | 33 806 | 3 375
+      - phrase: very few of the people who register are allowed to run for president
+        quotes:
+          - id: al-jazeera-2021-seven-of-592-candidates-approved
+            highlight: Seven presidential candidates approved by Iran’s Guardian Council to run out of 592 who registered
+          - id: iran-international-2024-six-of-80-candidates-approved
+            highlight: The Guardian Council, which vets candidates, approved only six out of more than 80 who registered to run.
     verification:
       status: verified
-      textHash: 18ddc63f80aa
-      checkedAt: 2026-11-29
-  - heading: The 2015 deal kept Iran's uranium in check until the US walked away
-    visual:
-      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      kind: series
-      title: Iran's enriched-uranium stock
-    citations:
-      - phrase: Iran's uranium stock stayed under the 2015 deal's limit until about a year after the US left the deal, then rose far above it
-        quotes:
-          - id: iaea-2017-within-jcpoa-limits
-            highlight: Throughout the reporting period, Iran’s total enriched uranium stockpile has not exceeded 300 kg of UF6 enriched up to 3.67% U-235
-          - id: iaea-2018-within-jcpoa-limits
-            highlight: Throughout the reporting period, Iran’s total enriched uranium stockpile has not exceeded 300 kg of UF6 enriched up to 3.67% U-235
-          - id: iaea-2019-within-jcpoa-limits-may
-            highlight: Throughout the reporting period, Iran’s total enriched uranium stockpile has not exceeded 300 kg of UF6 enriched up to 3.67% U-235
-          - id: aca-2023-iran-meeting-nuclear-obligations
-            highlight:
-              - "May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA"
-              - "July 1, 2019: Iran announces that it breached the 300 kilogram limit … The IAEA confirms that Iran has exceeded the limit."
-          - id: iaea-2019-stockpile-exceeds-300-kg-cap
-            highlight: On 1 July 2019, the Agency verified that the quantity of Iran’s uranium enriched up to 3.67% U-235 was 205.0 kg, based on the JCPOA and decisions of the Joint Commission. Iran’s total enriched uranium stockpile, therefore, has exceeded 300 kg of UF6 enriched up to 3.67% U-235
-          - id: iaea-2025-stockpile-9247-kg
-            highlight: the Agency has estimated that, as of 17 May 2025, Iran’s total enriched uranium stockpile was 9247.6 kg.
-      - phrase: it began building up uranium enriched to 60% in 2021
-        quotes:
-          - id: iaea-2021-cannot-verify-stockpile
-            highlight:
-              - has been enriching UF6 up to 60% U-235 since 17 April 2021
-              - 2.4 kg of uranium enriched up to 60% U-235
-          - id: iaea-2024-stockpile-6604-kg
-            highlight: 182.3 kg of uranium enriched up to 60% U-235 (+17.6 kg)
-          - id: iaea-2026-last-estimate-of-60-percent-stock
-            highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235
-      - phrase: US–Iran talks were under way in Geneva two days before the strikes
-        quotes:
-          - id: iaea-2026-grossi-attended-geneva-talks
-            highlight:
-              - the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva
-              - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
-    verification:
-      status: verified
-      textHash: c5756edfac7f
-      checkedAt: 2026-11-20
-  - heading: Iran was not about to build a bomb
-    visual:
-      cite: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025,ata-2025-not-building"
-      kind: timeline
-      title: Official statements on weapons work
-    citations:
-      - phrase: In 2025, UN nuclear inspectors found no credible sign of an active weapons programme
-        quotes:
-          - id: iaea-2025-undeclared-programme-until-2000s
-            highlight: The Agency has no credible indications of an ongoing, undeclared structured nuclear programme of the type described above in Iran
-      - phrase: US intelligence judged that Iran was not building a bomb
-        quotes:
-          - id: odni-2025-iran-not-building-a-weapon
-            highlight: We continue to assess Iran is not building a nuclear weapon
-      - phrase: Iran was the only country without nuclear weapons making 60% uranium
-        quotes:
-          - id: iaea-2025-undeclared-programme-until-2000s
-            highlight: Iran is the only non-nuclear-weapon State in the world that is producing and accumulating uranium enriched to 60%
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: Iran is the only NPT non-nuclear-weapon State to have produced and accumulated uranium enriched up to 60% U-235
-    verification:
-      status: verified
-      textHash: b8078290e36a
-      checkedAt: 2026-11-20
-  - heading: The war has blinded the inspectors, and bombs cannot do their job
+      textHash: 14978099c98a
+      checkedAt: 2026-12-04
+      notes:
+        - Hengaw counts most of the dead as military. The 3.2 million is a WHO estimate, with no figure for returns. The vetting share is for 2001–2021; in 2024 six of more than 80 were approved.
+  - heading: Strikes since June 2025 have blinded the inspectors, and bombs cannot do their job
     visual:
       cite: "#chart-inspections/verification-stopped,stock-unaccounted-for,access-narrowed-in-steps"
       kind: timeline
       title: What IAEA inspectors could see in Iran
     citations:
-      - phrase: Since the war began, inspectors have visited only one site in Iran, a power plant
+      - phrase: Inspectors had checked almost all of Iran's 60% uranium before the first strikes in June 2025. No inspector has seen it since, and the UN agency cannot say where it is
         quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight:
-              - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran, including on the sites of some nuclear facilities. Consequently, the Agency stopped conducting verification activities in Iran.
-              - On 1–3 June 2026, the Agency conducted an inspection and DIV at the Bushehr Nuclear Power Plant (BNPP)
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: The IAEA conducted an inspection and a DIV between June 1-3, 2026, at Bushehr.
-      - phrase: no inspector has seen Iran's 60% uranium since June 2025
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight:
-              - The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
-              - the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight:
-              - the Agency’s estimate of Iran’s total enriched uranium stockpile, as of 13 June 2025, was 9874.9 kg
-              - 440.9 kg of HEU – uranium enriched up to 60% U-235
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: Iran is the only NPT non-nuclear-weapon State to have produced and accumulated uranium enriched up to 60% U-235…The Agency’s lack of access to verify the previously declared HEU and LEU, for nearly a year
-      - phrase: access had narrowed in steps since 2021
+              - 440.9 kg of HEU – uranium enriched up to 60% U-235.
+              - the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
+              - The Agency has verified 432.9 kg of this 440.9 kg of uranium in the form of UF6 enriched up to 60% U-235.
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
+      - phrase: Iran then suspended its cooperation by law
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
-            highlight:
-              - Since Iran stopped provisionally applying its Additional Protocol in February 2021, the Agency has not been able, inter alia, to conduct complementary access to any sites or other locations in Iran.
-              - On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
-              - Iran, in a letter of 20 November 2025, informed the Director General that the Cairo agreement was “no longer valid and shall henceforth be regarded as terminated”.
-      - phrase: Experts see no way for Iran to make bomb-grade uranium for now, but give no estimate of how long that will last
+            highlight: On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
+      - phrase: by February 2026 inspectors were back at seven of the 13 sites that had not been struck
+        quotes:
+          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
+            highlight: The IAEA stated in its February 2026 NPT report that “the Agency had conducted inspections/DIVs at 7 of the 13 unaffected facilities, but had yet to conduct inspections/DIVs at any of the 8 affected facilities
+      - phrase: Since this war began, they have visited one, a power plant
+        href: "#chart-inspections/verification-stopped"
+      - phrase: Experts see no route for Iran to make bomb-grade uranium for now, but will not say for how long
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight:
-              - for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants
+              - for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
               - no breakout estimate to WGU is included in the Institute’s analysis of the IAEA report, since to do so would require unsubstantiated speculation
-      - phrase: past strikes on nuclear sites slowed programmes only a little
+      - phrase: Past strikes on nuclear sites delayed programmes only modestly
         quotes:
           - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
-            highlight:
-              - There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
-              - The wartime cases were less successful
+            highlight: There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
     verification:
       status: verified
-      textHash: d1f753281b4e
-      checkedAt: 2026-11-20
-  - heading: Keeping Iran in check never needed Iran to become friendly
-    visual:
-      cite: "#chart-openings-and-reversals/earlier-openings-reversed,reformist-backed-president-2024,hijab-law-shelved"
-      kind: timeline
-      title: Openings and reversals in Iran
-    citations:
-      - phrase: Earlier openings in Iran were reversed
-        quotes:
-          - id: cpj-2000-reformist-papers-shut-down
-            highlight: Hard-line political forces continued their crackdown on Iran's reformist press by closing three more newspapers, bringing to 16 the total number of publications shut down in the last week.
-          - id: winep-2016-3600-majlis-candidates-rejected
-            highlight: In January 2004, it rejected 3,600 out of 8,157 candidates for Majlis, including 83 sitting members.
-      - phrase: executions rose fastest under the moderate president
-        quotes:
-          - id: ihrngo-2026-executions-by-year-2008-2025
-            highlight:
-              - However, the increase during the first five months of Pezeshkian’s presidency was particularly dramatic. The average number of monthly executions under Pezeshkian reached 135 (more than four executions per day), compared to 51 per month during Raisi’s tenure, 44 under Rouhani, and 35 under Ahmadinejad.
-              - At least 1,639 people were executed, marking the highest number of recorded executions since 1989 and a dramatic 68% increase compared to 2024, when 975 executions were recorded.
-      - phrase: in 2024 voters chose the one moderate candidate
-        quotes:
-          - id: al-jazeera-2024-pezeshkian-wins-run-off
-            highlight:
-              - Pezeshkian acknowledges ‘difficult path ahead’ after winning run-off election with 53.7 percent of the vote.
-              - Pezeshkian, the sole moderate in an original field of four candidates
-          - id: al-jazeera-2024-presidential-turnout-record-low-40
-            highlight: the moderate Pezeshkian received more than 10.41 million votes from a total of more than 24.5 million ballots counted, trailed by former nuclear negotiator Saeed Jalili with 9.47 million votes.
-      - phrase: a harsher headscarf law was put on hold, most likely with the Supreme Leader's consent
-        quotes:
-          - id: iran-international-2024-hijab-law-shelved
-            highlight: Iran's Supreme National Security (SNSC) may have shelved the controversial new hijab law, some lawmakers and the media outlets in Tehran say, most likely with the consent of Supreme Leader Ali Khamenei.
-          - id: rudaw-2025-security-council-halts-hijab-law
-            highlight: Ghalibaf told lawmakers during a tense parliamentary session that the SNSC 'has notified the parliament in writing that this [Chastity and Hijab] law should not be enacted for the time being,'
-          - id: freedom-house-2026-iran-not-free-10-of-100
-            highlight: Implementation was scheduled to begin in December 2024, but it was paused by the Pezeshkian administration and remained pending during 2025.
-    verification:
-      status: verified
-      textHash: 760a078d30ef
-      checkedAt: 2026-11-20
+      textHash: ccfc1c36fc9a
+      checkedAt: 2026-12-04
+      notes:
+        - Access had also narrowed from February 2021, when Iran ended complementary access, and Iran ended the Cairo inspection agreement in November 2025.
   - heading: So the US should stop bombing and go back to inspections
     citations:
-      - phrase: Oman's foreign minister said the UN never approved it
+      - phrase: Iran's economy grew in the deal's first year and shrank after the US left
         quotes:
-          - id: busaidi-2026-war-launched-without-un-authorisation
-            highlight: launched without United Nations authorisation
-      - phrase: Britain, France and Germany did not join the strikes
-        quotes:
-          - id: e3-2026-did-not-join-strikes
-            highlight: We did not participate in these strikes
+          - id: world-bank-2026-iran-grew-2016-shrank-2018-19
+            highlight:
+              - Country | Year | GDP growth (annual %)
+              - Iran, Islamic Rep. | 2016 | 8.8150866425182
+              - Iran, Islamic Rep. | 2018 | -3.74796015711334
+              - Iran, Islamic Rep. | 2019 | -2.36143538770575
+          - id: aca-2025-jcpoa-limits-at-a-glance
+            highlight: January 16, 2016, Implementation Day
+          - id: aca-2023-iran-meeting-nuclear-obligations
+            highlight: "May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA"
     verification:
       status: verified
-      textHash: 9814f4e3e657
-      checkedAt: 2026-11-20
+      textHash: cf13a42b20ac
+      checkedAt: 2026-12-04
+      notes:
+        - The growth series do not separate sanctions from oil prices, hence "plausibly". "A deal is how to get them back in" is the viewpoint's judgment.
