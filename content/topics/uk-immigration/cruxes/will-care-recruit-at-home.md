@@ -5,7 +5,7 @@ kind: prediction
 divides: [contribute-and-earn, economic-cost, blame-underinvestment]
 positions:
   - viewpoint: contribute-and-earn
-    holds: "Employers can recruit at home if pay rises, and ending the route gives them reason to."
+    holds: "Care has not run short as recruitment abroad slowed, so it can manage without new overseas recruits."
   - viewpoint: economic-cost
     holds: "Care will adjust as other sectors do when a cheap supply of labour is withdrawn."
   - viewpoint: blame-underinvestment
