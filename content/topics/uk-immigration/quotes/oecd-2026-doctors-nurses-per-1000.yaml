@@ -1,0 +1,32 @@
+quote: |-
+  Practising physicians, per 1 000 inhabitants
+  | REF_AREA | 2000 | 2010 | 2019 | 2023 | 2024 |
+  | GBR | 1.98 | 2.65 | 2.95 | 3.36 | 3.49 |
+  | DEU | 3.25 | 3.71 | 4.39 | 4.66 | 4.75 |
+  | FRA | 3.02 | 3.04 | 3.16 | 3.89 | 3.94 |
+  | SWE | 3.03 | 3.81 | 4.29 | 4.63 | 4.66 |
+  | DNK | 2.91 | 3.73 | 4.25 | 4.56 | 4.66 |
+  | AUT | 3.85 | 4.77 | 5.29 | 5.51 | 5.64 |
+  | ITA | 3.44 | 3.78 | 4.05 | 5.65 | 5.75 |
+  | ESP | 3.14 | 3.76 | 4.41 | 4.39 | 4.64 |
+  | CAN | 2.01 | 2.28 | 2.73 | 2.72 | 2.7 |
+  | NOR | 3.38 | 4.11 | 4.58 | 4.97 | 5.07 |
+  ...
+  Practising nurses, per 1 000 inhabitants
+  | REF_AREA | 2000 | 2010 | 2019 | 2023 | 2024 |
+  | GBR | 8.15 | 8.41 | 8.22 | 9.1 | 9.29 |
+  | DEU | 8.59 | 9.87 | 11.79 | 12.25 | 12.51 |
+  | SWE | 9.64 | 10.87 | 10.86 | 11 | 11.14 |
+  | DNK | 9.31 | 9.83 | 10.13 | 10.47 | 10.53 |
+  | AUT | 5.55 | 6.53 | 10.39 | 10.63 | 10.73 |
+  | ITA |  | 5.18 | 6.16 | 6.83 | 6.92 |
+  | ESP | 3.54 | 5.15 | 5.88 | 5.88 | 5.73 |
+  | CAN |  | 9.37 | 9.98 | 10.05 | 10.17 |
+  | NOR |  | 16.13 | 15.45 | 15.57 | 15.24 |
+stance: supports
+title: 'OECD Health Statistics: Physicians; Nurses'
+url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[ag]=OECD.ELS.HD&df[id]=DSD_HEALTH_EMP_REAC%40DF_PHYS
+fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_EMP_REAC@DF_PHYS,/all?startPeriod=2000&dimensionAtObservation=AllDimensions
+localFile: datasets/sdmx.oecd.org/oecd-health-DF_PHYS-2000-2025.csv
+publisher: OECD
+date: 2026-12

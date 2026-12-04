@@ -1,0 +1,11 @@
+quote: |-
+  Table 406: Household projections, local authorities and higher administrative areas within England, mid-2022 to mid-2047
+  Area code | Area name | 2022 | 2032 | 2047
+  E92000001 | ENGLAND | 23540824 | 24670656 | 25329297
+stance: complicates
+title: "Household projections for England: 2022-based zero net migration variant, Table 406"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland
+fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland/2022basedzeronetmigrationvariant/2022basedhhpszeronetmigrationvariant.xlsx
+localFile: datasets/ons.gov.uk/2022basedhhpszeronetmigrationvariant.xlsx
+publisher: Office for National Statistics
+date: 2025-10-28

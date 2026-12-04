@@ -1,0 +1,22 @@
+quote: |-
+  MYE4: Population estimates: Summary for the UK, mid-2011 to mid-2025
+  Code | Name | Geography | Mid-2025 | Mid-2011
+  E92000001 | ENGLAND | Country | 58834812 | 53107169
+  E12000001 | NORTH EAST | Region | 2762746 | 2596441
+  E12000006 | EAST | Region | 6613801 | 5862418
+  E12000007 | LONDON | Region | 9122909 | 8204407
+  E12000008 | SOUTH EAST | Region | 9691844 | 8652784
+  ...
+  MYE3: Components of population change for local authorities in the UK, mid-2025
+  Code | Name | Geography | Estimated Population mid-2024 | Births minus Deaths | Internal Migration Net | International Migration Net | Estimated Population mid-2025
+  E92000001 | ENGLAND | Country | 58607170 | 28792 | -10816 | 210034 | 58834812
+  E12000001 | NORTH EAST | Region | 2748748 | -5452 | 7439 | 12201 | 2762746
+  E12000007 | LONDON | Region | 9149646 | 54211 | -131961 | 51839 | 9122909
+  E12000008 | SOUTH EAST | Region | 9638645 | -559 | 32130 | 21688 | 9691844
+stance: complicates
+title: "Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025 (dataset)"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland
+fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2025/mye25tablesuk.xlsx
+localFile: datasets/ons.gov.uk/mye25tablesuk.xlsx
+publisher: Office for National Statistics
+date: 2026-10-01

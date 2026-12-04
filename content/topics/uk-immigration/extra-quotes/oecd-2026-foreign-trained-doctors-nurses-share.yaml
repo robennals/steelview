@@ -1,0 +1,34 @@
+quote: |-
+  Share of foreign-trained doctors (PHYS) and nurses (MINU) in the workforce, per cent
+  PHYS
+  | REF_AREA | 2015 | 2019 | 2024 |
+  | GBR | 32.42 | 34.22 | 40.04 |
+  | IRL | 39.029 | 41.35 | 41.31 |
+  | NZL | 42.12 | 42.59 | 43.23 |
+  | CHE | 31.53 | 36.3 | 41.27 |
+  | NOR | 38.652 | 41.729 | 44.455 |
+  | AUS | 32.349 | 32.543 | 31.18 |
+  | CAN | 24.101 | 24.424 | 24.895 |
+  | DEU | 10.24 | 13.12 | 15.71 |
+  | FRA | 10.582 | 11.81 | 11.495 |
+  | DNK | 9.15 | 9.46 | 10.68 |
+  | NLD | 2.178 | 3.583 | 3.874 |
+  | ITA | 0.83 | 0.88 | 1.15 |
+  MINU
+  | REF_AREA | 2015 | 2019 | 2024 |
+  | GBR | 13.85 | 15.38 | 23.87 |
+  | NZL | 25.41 | 26.6 | 37.74 |
+  | CHE | 25.827 | 25.871 | 26.19 |
+  | AUS | 18.118 | 18.141 | 18.53 |
+  | CAN | 7.73 | 8.48 | 11.451 |
+  | DEU | 7.23 | 8.96 | 11.35 |
+  | NOR | 8.916 | 6.076 | 6.723 |
+  | DNK | 1.8 | 1.87 | 3.07 |
+  | NLD | 0.539 | 1.39 | 1.555 |
+stance: supports
+title: 'OECD Health Statistics: Health workforce migration'
+url: https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[ag]=OECD.ELS.HD&df[id]=DSD_HEALTH_WFMI%40DF_HEALTH_WFMI
+fileUrl: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_WFMI@DF_HEALTH_WFMI,/all?startPeriod=2000&dimensionAtObservation=AllDimensions
+localFile: datasets/sdmx.oecd.org/oecd-health-DF_HEALTH_WFMI-2000-2025.csv
+publisher: OECD
+date: 2026-12

@@ -1,0 +1,22 @@
+quote: |-
+  Table 3: Population estimates for the UK, by sex and single year of age, mid-1971 to mid-2025 (units)
+  Age | Sex | Mid-2025 | Mid-2021 | Mid-2011 | Mid-2001 | Mid-1991 | Mid-1971
+  All Ages | Persons | 69483939 | 66977988 | 63285145 | 59113016 | 57438658 | 55928013
+  90 and over | Persons | 645343 | 597847 | 485891 | 376806 | 247785 | 126701
+  ...
+  Table 10: Population estimates for England, by sex, mid-1971 to mid-2025 (units)
+  Year | Persons | Males | Females
+  Mid-2025 | 58834812 | 28840455 | 29994357
+  Mid-2022 | 57189701 | 27997998 | 29191703
+  Mid-2021 | 56554891 | 27683687 | 28871204
+  Mid-2011 | 53107169 | 26133162 | 26974007
+  Mid-2001 | 49449746 | 24165587 | 25284159
+  Mid-1991 | 47875035 | 23290614 | 24584421
+  Mid-1971 | 46411700 | 22568500 | 23843200
+stance: complicates
+title: "Population estimates for the UK, England, Wales, Scotland and Northern Ireland: UK population estimates 1838 to 2025"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland
+fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/ukpopulationestimates1838to2025/ukpopulationestimates18382025.xlsx
+localFile: datasets/ons.gov.uk/ukpopulationestimates18382025.xlsx
+publisher: Office for National Statistics
+date: 2026-10-01

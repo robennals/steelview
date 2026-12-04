@@ -5,166 +5,191 @@
 summary:
   verification:
     status: verified
-    textHash: 870a00339272
+    textHash: 5cc23214898b
     checkedAt: 2026-12-04
+    notes:
+      - '"Choices Britain made" is the viewpoint''s reading of the cards: too few doctors trained, care pay among the lowest in rich countries, and too little building. The fourth card grants that migration added most of the new demand for homes; the Migration Advisory Committee estimates the price effect in countries like the UK as modest.'
 cards:
-  - heading: Britain has invested less than other rich countries for decades
+  - heading: Health and care drove the surge in work visas
     visual:
-      cite: "#chart-investment/public-investment-low"
+      cite: "#chart-uk-work-visas-issued/health-and-care-drove-the-rise"
       kind: series
-      title: Government investment as a share of GDP
+      title: UK work visas issued
     citations:
-      - phrase: The British government invested a smaller share of the economy than the typical rich country in every year from 1995 to 2024
-        href: "#chart-investment/public-investment-low"
-      - phrase: Much public investment is fixed for years at a time, so it does not grow straight away when the population does
+      - phrase: work visas, counting family members, roughly tripled, to 613,627
+        href: "#chart-uk-work-visas-issued/health-and-care-drove-the-rise"
+      - phrase: which the government opened to care workers in 2022 to boost the care workforce
         quotes:
-          - id: obr-2026-public-investment-fixed-in-cash
-            highlight: a significant proportion of public investment is fixed in nominal terms up to the end of a Spending Review period, so does not respond immediately to changes in the size of the population.
-      - phrase: migration is just over half of the extra households England expects
-        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
-      - phrase: real health spending per person has almost doubled since 2000
-        quotes:
-          - id: obr-2024-health-spending-3500-per-person
-            highlight: The steep rises in health spending described above mean the UK spent almost £3,500 per person (in 2015 real-terms prices) on health in 2022 – almost double real per-person spending at the turn of the century.
-      - phrase: Britain still invests less than the average rich country in hospital buildings and equipment
-        quotes:
-          - id: oecd-2025-health-capital-spending-by-country
-            highlight:
-              - Between 2021 and 2024, average annual capital expenditure on health across OECD countries remained at around 0.6% of GDP
-              - France, Italy and the United Kingdom all invested below the average at 0.4-0.5% of GDP
+          - id: home-office-2026-work-visas-peaked-at-613627
+            highlight: Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce
+      - phrase: Students, Ukrainians and Hong Kongers also came in large numbers
+        href: "#chart-routes/peak-by-route"
     verification:
       status: verified
-      textHash: 0393e07b2be1
+      textHash: 373ae415276a
       checkedAt: 2026-12-04
       notes:
-        - '"The typical rich country" is the OECD median. Health capital is below the OECD average as a share of GDP.'
-  - heading: Cheap borrowing, not immigration, likely drove most of the rise in house prices
+        - '"About four-fifths" is calculated from the chart''s lines: work visas rose by 421,068 from 2019 to 2023, and Health and Care Worker visas by 348,157. Both counts include dependants, who outnumbered main applicants on the Health and Care route at the peak.'
+        - Health and care visas were about 38% of all work visas issued from 2021 to 2025, and work was one of several large routes in net migration, alongside study, the Ukraine and Hong Kong schemes and asylum. The card claims only the surge in work visas.
+  - heading: Britain trained too few doctors for an ageing population, and recruited the rest abroad
     visual:
-      cite: "#chart-house-price-and-rent-effects/rent-effects"
-      kind: barChart
-      title: Immigration and house prices and rents
+      cite: "#chart-foreign-trained-doctors/uk-doctor-reliance"
+      kind: comparison
+      title: Foreign-trained doctors across the OECD
     citations:
-      - phrase: In countries like Britain, a one-point rise in the immigrant share raises house prices by under 1%, and rents by a little more
+      - phrase: Britain has two and a half times as many people aged 90 or over as in 1991
         quotes:
-          - id: migration-advisory-committee-2026-uk-estimates-negative
+          - id: ons-2026-uk-population-1971-2025-by-age
             highlight:
-              - "When we look at countries most similar to the UK in terms of housing market indicators, the estimated effects show a modest increase, with a median house-price effect of 0.65% (mean: 0.97%)."
-              - "In UK-like countries, the median estimate is 0.81% (mean: 0.89%)"
-      - phrase: falling interest rates likely more than account for the rise in house prices against incomes since 1985
+              - Age | Sex | Mid-2025 | Mid-2021 | Mid-2011 | Mid-2001 | Mid-1991 | Mid-1971
+              - 90 and over | Persons | 645343 | 597847 | 485891 | 376806 | 247785 | 126701
+      - phrase: fewer doctors per person than Germany, France, Italy, Spain, Sweden, Denmark or Norway
         quotes:
-          - id: bank-of-england-2019-falling-interest-rates-explain-house-prices
-            highlight: It shows that the rise in house prices relative to incomes between 1985 and 2018 can be more than accounted for by the substantial decline in the real risk-free interest rate observed over the period.
-      - phrase: immigration explains only about 4–6% of the long rise
-        quotes:
-          - id: migration-advisory-committee-2026-explains-4-6-percent-of-prices
-            highlight: Taken at face value, this implies that immigration can explain approximately 4-6% of the total increase in UK house prices over the last three decades.
-      - phrase: for over a decade, England has built fewer homes for social rent each year than in any year of the two decades before
-        quotes:
-          - id: mhclg-2026-affordable-homes-by-tenure-table
+          - id: oecd-2026-doctors-nurses-per-1000
             highlight:
-              - Tenure | Notes | 1991-92 | 1992-93 | 1993-94 | 1994-95 | 1995-96 | 1996-97 | 1997-98 | 1998-99 | 1999-00 | 2000-01 | 2001-02 | 2002-03 | 2003-04 | 2004-05 | 2005-06 | 2006-07 | 2007-08 | 2008-09 | 2009-10 | 2010-11 | 2011-12 | 2012-13 | 2013-14 | 2014-15 | 2015-16 | 2016-17 | 2017-18 | 2018-19 | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25
-              - Social Rent | [note 4] | 25,705 | 57,023 | 48,941 | 52,190 | 56,949 | 42,465 | 35,780 | 33,579 | 28,794 | 27,087 | 26,810 | 23,955 | 22,661 | 21,674 | 23,633 | 24,683 | 29,643 | 31,122 | 33,491 | 39,562 | 37,677 | 17,580 | 10,924 | 9,331 | 6,803 | 5,827 | 7,049 | 6,363 | 6,766 | 6,051 | 7,661 | 9,458 | 10,325 | 12,267
+              - "| GBR | 1.98 | 2.65 | 2.95 | 3.36 | 3.49 |"
+              - "| DEU | 3.25 | 3.71 | 4.39 | 4.66 | 4.75 |"
+              - "| FRA | 3.02 | 3.04 | 3.16 | 3.89 | 3.94 |"
+              - "| SWE | 3.03 | 3.81 | 4.29 | 4.63 | 4.66 |"
+              - "| DNK | 2.91 | 3.73 | 4.25 | 4.56 | 4.66 |"
+              - "| ITA | 3.44 | 3.78 | 4.05 | 5.65 | 5.75 |"
+              - "| ESP | 3.14 | 3.76 | 4.41 | 4.39 | 4.64 |"
+              - "| NOR | 3.38 | 4.11 | 4.58 | 4.97 | 5.07 |"
+      - phrase: In 2000 it trained two-thirds as many new doctors per person as Germany; it trains about as many now
+        quotes:
+          - id: oecd-2026-medical-nursing-graduates
+            highlight:
+              - "| GBR | 7.53 | 13.53 | 13.1 | 13.51 |  |"
+              - "| DEU | 11.15 | 12.1 | 12.32 | 12.48 | 12.23 |"
+      - phrase: nearly two in five of its doctors trained abroad, about twice the rich-country average
+        href: "#chart-foreign-trained-doctors/uk-doctor-reliance"
+      - phrase: the NHS's own plan says it relies on overseas recruitment more than other health systems
+        quotes:
+          - id: nhs-england-2023-ltwp-international-reliance
+            highlight: The NHS is particularly reliant on international recruitment to fill workforce gaps and deliver patient care in comparison to other healthcare systems globally.
     verification:
       status: verified
-      textHash: 0d356ccf542b
+      textHash: a22acc86be00
       checkedAt: 2026-12-04
       notes:
-        - The interest-rate finding is one Bank of England staff paper, covering 1985–2018, on prices relative to incomes; "likely" reflects that it is the authors' view, not the Bank's. The social-rent comparison is with 1991-92 to 2012-13; total affordable completions held up as affordable rent replaced social rent.
-  - heading: Care is short of staff because it is underfunded, and migrants fill the gap
+        - Doctors per 1,000 people are OECD figures for 2024. Canada has fewer than Britain; the card names only the European comparators.
+        - Medical graduates per 100,000 people were 7.5 in Britain and 11.2 in Germany in 2000, and 13.5 and 12.5 in 2022. "Too late to close the gap" and "So" are the card's inference from fewer doctors per person and a training rate that only recently caught up.
+        - The chart's share trained abroad is 38.3% for England and Wales in 2023, against an OECD average of 20%; the OECD's 2024 UK figure is 40%.
+  - heading: Britain pays care workers less than almost any rich country, and recruited abroad rather than raise pay
     visual:
-      cite: "#chart-social-care-workforce/care-pay-near-the-floor"
-      kind: series
-      title: Adult social care workforce
+      cite: "#chart-care-worker-pay/uk-care-pay-among-lowest"
+      kind: comparison
+      title: Care worker pay across rich countries
     citations:
-      - phrase: About 150,000 care jobs are done by people on health and care visas
+      - phrase: Most rich countries rely on care workers born abroad, and before the care visa Britain's share was about average
         quotes:
-          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
-            highlight: "An estimated 150,000 posts were filled by people employed on the Health and Care Worker visa as at March 2026, working in direct care roles at establishments regulated by the Care Quality Commission (CQC) in the independent sector."
-      - phrase: the root cause of care's staff shortages is underfunding, which immigration could not solve alone
-        quotes:
-          - id: migration-advisory-committee-2023-care-underfunding-root-cause
+          - id: oecd-2023-foreign-born-ltc-share-2021
             highlight:
-              - the underlying cause of these workforce difficulties is the underfunding of the social care sector
-              - We were clear that immigration could not solve these workforce issues alone.
-      - phrase: Care pay sits only about 5% above the legal minimum
-        href: "#chart-social-care-workforce/care-pay-near-the-floor"
-      - phrase: care vacancies have not risen as overseas recruitment ran down
-        href: "#chart-social-care-workforce/vacancies-held-as-recruitment-fell"
-      - phrase: fewer British people are starting care jobs
+              - In the OECD on average, 26% of LTC workers are foreign-born compared to 20% across all employment sectors.
+              - "| United Kingdom | 24.4 | 18.0 |"
+      - phrase: its residential care workers earned 56% of the average wage, against 71% across rich countries, and of 28 countries compared only the United States paid less
+        href: "#chart-care-worker-pay/uk-care-pay-among-lowest"
+      - phrase: At that pay fewer British people took up care work
         quotes:
           - id: skills-for-care-2026-fewer-british-starters
             highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles.
-    verification:
-      status: verified
-      textHash: ca354feb7884
-      checkedAt: 2026-12-04
-      notes:
-        - The vacancy rate has under a year of data since the route closed to new overseas applicants in July 2025, so the closure's effect on vacancies is not yet known.
-  - heading: Checks meant for illegal migrants harmed people with every right to be here
-    visual:
-      cite: "#chart-windrush-compensation/windrush-compensation-paid"
-      kind: series
-      title: Windrush compensation paid
-    citations:
-      - phrase: the state removed and detained people who were here lawfully, and through those checks denied others work, homes and services
+          - id: kings-fund-2026-overseas-recruitment-filled-vacancies
+            highlight: pay remains a significant factor in domestic recruitment.
+      - phrase: from 2022 to 2024 about 185,000 people came from abroad to start care jobs
         quotes:
-          - id: wendy-williams-2020-lawful-residents-denied-services
-            highlight: It removed and detained others. And through policies designed to combat illegal migration, it denied people access to work, housing and services, even though they were here lawfully and therefore lawfully entitled to access them.
-      - phrase: It has since paid well over a hundred million pounds in compensation
-        href: "#chart-windrush-compensation/windrush-compensation-paid"
+          - id: kings-fund-2026-overseas-recruitment-filled-vacancies
+            highlight: Between March 2022 and March 2024, around 185,000 people started direct care roles after arriving in the UK from abroad
     verification:
       status: verified
-      textHash: 871d93c8eb66
+      textHash: 9aae5cb437eb
       checkedAt: 2026-12-04
       notes:
-        - The review describes "policies designed to combat illegal migration"; it does not use the phrase "hostile environment" in the quoted passage.
-  - heading: Visas tied to one employer leave lawful workers open to exploitation
+        - The pay comparison is the OECD's, for 2018, and its "personal care workers" include childcare workers. The Migration Advisory Committee's own comparison, on a different measure, also puts the UK below the EU (71% of average earnings against 79%).
+        - The UK's foreign-born share of long-term care workers is for 2019, before the care visa; England's share of care posts held by non-British workers reached 33% in 2025/26.
+        - The card does not say care is underfunded. Public spending on long-term care is 1.76% of GDP in the UK, above the OECD average (extra quote oecd-2026-public-long-term-care-spending); the claim rests on pay.
+  - heading: The extra people needed homes, and Britain did not build enough to make room
+    visual:
+      cite: "#chart-homes-against-households/building-below-household-growth"
+      kind: barChart
+      title: Homes added against households projected
+    citations:
+      - phrase: Since 2005, about two-thirds of Britain's population growth came from net migration
+        quotes:
+          - id: migration-observatory-2026-migration-share-of-population-growth
+            highlight: More than half (68%) of the increase in the UK population between 2005 and 2024 was due to the direct contribution of net migration.
+      - phrase: households grew in step
+        quotes:
+          - id: ons-2026-families-households-size-1996-2025
+            highlight: Average household size (number of people) | 2.36 | 2.37 | 2.36 | 2.38 | 2.42
+      - phrase: England is adding fewer homes a year than the households it expects
+        href: "#chart-homes-against-households/building-below-household-growth"
+      - phrase: has 439 homes per 1,000 people, against 517 across the EU
+        quotes:
+          - id: mhclg-2026-dwelling-stock-1971-2025
+            highlight: 31 March | 2025 | 16566508 | 5030301 | 2628731 | 1572661 | 28150 | 25826351
+          - id: ons-2026-uk-population-1971-2025-by-age
+            highlight: Mid-2025 | 58834812 | 28840455 | 29994357
+          - id: oecd-2024-dwellings-per-1000-inhabitants
+            highlight: below the EU average of 517 dwellings per thousand inhabitants in 2022
+    verification:
+      status: verified
+      textHash: f000030d7ce4
+      checkedAt: 2026-12-04
+      notes:
+        - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.
+        - 439 homes per 1,000 people is England's 2025 dwelling stock over its mid-2025 population, calculated here; it was 441 in 2021, so building has kept homes per person about flat. The EU average is for 2022.
+        - '"More people need not mean more expensive homes if a country builds for them" is the card''s premise. Even with no net migration, England projects 1.13 million more households by 2032 as its people age (chart household-growth-by-variant).'
+  - heading: The care workers came because Britain asked, yet they are treated as the problem
     visual:
       cite: "#chart-sponsor-revocations/revocations-at-a-record"
       kind: series
       title: UK sponsor licences revoked
     citations:
-      - phrase: The Home Office cancelled a record number of employers' licences to hire migrants in the year to June 2025
+      - phrase: Every overseas care worker needed an employer licensed to sponsor them
+        quotes:
+          - id: kings-fund-2026-overseas-recruitment-filled-vacancies
+            highlight: changes to government immigration policy in February 2022 enabled overseas care workers to take up care worker roles in the UK providing they had a licensed sponsor and the role had a salary of at least £20,480.
+      - phrase: the Home Office cancelled a record number of employers' licences, for reasons including underpaying workers
         quotes:
           - id: home-office-2025-1948-sponsor-licences-revoked
-            highlight:
-              - Between July 2024 and June 2025, 1,948 licences allowing companies to bring in migrant workers were revoked – more than double the number in the previous 12 months (937).
-              - Based on current trends, sponsor revocations for this year are expected to exceed the record high once again.
-      - phrase: It gave reasons including underpaying workers and failing to give them the work they were promised
-        quotes:
+            highlight: Between July 2024 and June 2025, 1,948 licences allowing companies to bring in migrant workers were revoked – more than double the number in the previous 12 months (937).
           - id: home-office-2025-reasons-licences-revoked
-            highlight:
-              - underpayment of workers
-              - failing to provide promised work
-      - phrase: visas tied to one employer left care workers open to exploitation
+            highlight: underpayment of workers
+      - phrase: Britain closed the care visa to new overseas applicants in July 2025
         quotes:
-          - id: migration-advisory-committee-2023-low-pay-drives-care-exploitation
-            highlight: Migrants in the sector on the H&CW visa are even more susceptible to exploitation as their right to reside in the UK is directly linked to their employer, creating a power imbalance.
+          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
+            highlight: the closure of the Health and Care Worker visa route to new overseas applicants from July 2025
+      - phrase: proposes that care workers already here wait fifteen years to settle, rather than five
+        quotes:
+          - id: home-office-2025-changes-apply-to-everyone-without-ilr
+            highlight: we propose to apply these changes to everyone in the country today who has not already received indefinite leave to remain.
+          - id: migration-observatory-2026-standard-wait-five-to-ten-years
+            highlight:
+              - the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years
+              - Migrants on the Skilled Worker route in low or middle-skilled occupations (below RQF level 6) would have to wait fifteen years before applying for settlement.
     verification:
       status: verified
-      textHash: 0ff0e81da8ad
+      textHash: a4fe19dc19a6
       checkedAt: 2026-12-04
       notes:
-        - Revocations count employers, not exploited workers; no series counts those. As a share of licensed employers, revocations are back to their mid-2010s level, not a record.
-  - heading: So invest in homes and services, and end the hostile environment
+        - '"Treated as the problem" is the viewpoint''s reading. The government gave the growth in visa numbers and concerns about exploitation as its reasons for closing the route.'
+        - Revocations are a record in number; as a share of the much larger number of licensed employers, the chart shows them back at their mid-2010s level.
+        - The quote on fifteen years names Skilled Workers below RQF level 6, not care by name; care workers are an RQF 3 occupation. These are proposals, not yet rules.
+  - heading: So train doctors, pay carers, and build homes
     citations:
-      - phrase: Councils are already building more affordable homes than in any year since records began in 1991-92, though that is only about one in six of all affordable homes
+      - phrase: train more of its own doctors, as the NHS's own plan proposes
         quotes:
-          - id: mhclg-2025-councils-built-16-percent-of-affordable-homes
-            highlight: 10,480 or 16% of all new affordable housing completions were delivered by local authorities, the highest recorded value in the available period (since 1991-92)
-      - phrase: stop barring families with children from public support
+          - id: nhs-england-2023-ltwp-international-reliance
+            highlight: Double the number of medical school training places, taking the total number of places up to 15,000 a year by 2031/32
+      - phrase: fund care so it can pay enough to hire at home, as the government's migration advisers recommend
         quotes:
-          - id: home-affairs-committee-2026-ilr-opens-most-benefits
-            highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
-      - phrase: the fee for settlement is ten times what it costs the Home Office to process
-        quotes:
-          - id: home-office-2026-ilr-fee-3226
+          - id: mac-2022-pay-premium-recommendation
             highlight:
-              - In-Country/Overseas | Fee Category | Current Fee | Fee from 08 October 2026 | % Change | Estimated Unit Cost | Maxima
-              - In-Country | Indefinite leave to remain - main applicant and dependants | £3,226 | £3,226 | 0% | £310 | £3,635
+              - Higher pay across the rest of the UK is a prerequisite to attract and retain workers in social care.
+              - We therefore recommend that the Government introduces a fully funded minimum rate of pay for care workers in England that is above the NLW, where care is being provided through public funds.
     verification:
       status: verified
-      textHash: 0829a88c6013
+      textHash: aed80326447e
       checkedAt: 2026-12-04
       notes:
-        - The quote says people on temporary permission are usually barred from most benefits; it does not count families with children, and no official count of them exists.
+        - The NHS plan covers England. The closing sentence is the viewpoint's value judgement.

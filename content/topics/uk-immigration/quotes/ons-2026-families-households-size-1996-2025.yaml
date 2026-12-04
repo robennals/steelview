@@ -1,0 +1,19 @@
+quote: |-
+  Table 5: Households by size, United Kingdom, 1996 to 2025
+  Number of households (thousands) | 2025 | 2015 | 2005 | 2001 | 1996
+  One person | 8570 | 7743 | 7230 | 7027 | 6608
+  All households | 29003 | 27046 | 25217 | 24535 | 23738
+  Average household size (number of people) | 2.36 | 2.37 | 2.36 | 2.38 | 2.42
+  ...
+  Table 6: People living alone by age and sex, United Kingdom, 1996 to 2025
+  Number of people aged 16 or over living alone (thousands) | 2025 | 2015 | 2005 | 2001 | 1996
+  People | 8570 | 7743 | 7230 | 7027 | 6608
+  65 and over | 4254 | 3629 | 3258 | 3304 | 3152
+  75 and over | 2522 | 2079 | 1986 | 1986 | 1777
+stance: complicates
+title: "Families and households in the UK (dataset), Tables 5 and 6"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds
+fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/families/datasets/familiesandhouseholdsfamiliesandhouseholds/current/familiesandhouseholdsuk2025.xlsx
+localFile: datasets/ons.gov.uk/familiesandhouseholdsuk2025.xlsx
+publisher: Office for National Statistics
+date: 2026-04-17

@@ -1,0 +1,14 @@
+quote: |-
+  Table 401: Household estimates and projections, United Kingdom, mid-2001 to mid-2043
+  Year | England | Wales | Scotland | Great Britain | Northern Ireland | UK | Average household size in England (persons)
+  2001 | 20450962 | 1212569 | 2194564 | 23858095 | 626718 | 24484813 | 2.37
+  2011 | 21976219 | 1303826 | 2376424 | 25656469 | 703275 | 26359744 | 2.37
+  2018 | 23204246 | 1358755 | 2477275 | 27040276 | 732597 | 27772873 | 2.37
+  2021 | 23688898 | 1375653 | 2534461 | 27599012 | 744754 | 28343766 | 2.36
+stance: complicates
+title: "Household projections for England: 2018-based (principal projection), Table 401"
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland
+fileUrl: https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/householdprojectionsforengland/2018basedprincipalprojection/2018basedhhpsprincipalprojection.xlsx
+localFile: datasets/ons.gov.uk/2018basedhhpsprincipalprojection.xlsx
+publisher: Office for National Statistics
+date: 2020-06-29

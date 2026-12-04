@@ -1,0 +1,18 @@
+quote: |-
+  Dwelling stock: by tenure, England (historical series)
+  Date | Year | Owner occupied | Rented privately or with a job or business | Rented from private registered providers | Rented from local authorities | Other public sector dwellings | All dwellings
+  1 April | 1971 | 8334000 | 3201000 | [x] | 4530000 | [x] | 16065000
+  31 March | 1991 | 13230309 | 1767000 | 608000 | 3899000 | 166691 | 19671000
+  31 March | 2001 | 14735000 | 2133000 | 1424000 | 2812000 | 103000 | 21207000
+  31 March | 2011 | 14827545 | 4105117 | 2255000 | 1725999 | 62405 | 22976066
+  31 March | 2018 | 15352563 | 4773156 | 2452432 | 1592115 | 43210 | 24213477
+  31 March | 2021 | 15913851 | 4874777 | 2523939 | 1581827 | 33194 | 24927588
+  31 March | 2022 | 16107267 | 4903871 | 2541501 | 1575956 | 33456 | 25162050
+  31 March | 2025 | 16566508 | 5030301 | 2628731 | 1572661 | 28150 | 25826351
+stance: complicates
+title: "Live Table 104: Dwelling stock by tenure, England (historical series)"
+url: https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants
+fileUrl: https://assets.publishing.service.gov.uk/media/6a0dcbcc40a9c699fd826eec/LiveTable104.ods
+localFile: datasets/assets.publishing.service.gov.uk/LiveTable104.ods
+publisher: Ministry of Housing, Communities and Local Government
+date: 2026-05-21
