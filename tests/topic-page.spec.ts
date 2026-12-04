@@ -3,7 +3,7 @@ import { test, expect } from './hydrated-test';
 import { expectChartAlone, headCorner, openChart, openViewpoint } from './topic-rows';
 
 // These assertions depend on authored content: the topic title "UK
-// immigration", its viewpoints `open-and-build` and `blame-underinvestment`,
+// immigration", its viewpoint `open-and-build`,
 // and which charts the uk-asylum viewpoints' cards are made with. Editing any
 // of that content's wording or cards will turn this suite red.
 
@@ -295,10 +295,10 @@ test('a chart\'s sheet is the data: its chart opens nothing more, and has its co
 });
 
 // `sponsor-revocations` has two readings, and is the
-// `blame-underinvestment` viewpoint's fifth card.
+// `open-and-build` viewpoint's fifth card.
 test('a card\'s chart with several readings opens in full with its "Show as" switch', async ({ page }) => {
   await page.goto(TOPIC);
-  const viewpoint = await openViewpoint(page, 'blame-underinvestment');
+  const viewpoint = await openViewpoint(page, 'open-and-build');
   await viewpoint.locator('.sv-deck__outline-item').nth(4).click();
   const card = viewpoint.locator('.sv-deck__card').nth(4);
   await expect(card).toBeInViewport();

@@ -2,7 +2,7 @@
 name: Cut the numbers
 draft: ai
 ---
-Mass immigration has left Britain no richer per head and short of homes: cut it hard and keep it down.
+Mass immigration has left Britain no richer per head and short of homes: cut it hard, and replace permanent settlement with renewable visas.
 
 ### Britain has just had the biggest wave of immigration on record
 
@@ -18,12 +18,16 @@ Migration accounts for just over half of the extra households England expects. Y
 
 ### Low-paid routes bring people who cost more than they pay in
 
-Care workers, and the adult family members of health and care workers, cost the public purse more than they pay over their lives. So do people who come to join a partner who is British or settled here. Skilled workers outside health and care pay in far more. While the average resident is a lifetime cost too, adding people at a cost does not help those already here. And while lower migration raises borrowing within five years, that window ends before the costs that come as migrants grow old.
+Care workers, and the adult family members of health and care workers, cost the public purse more than they pay over their lives. So do people who come to join a partner who is British or settled here. For lower earners, a temporary stay is better for the public purse than a permanent one, and about half of adult skilled-worker dependants were not working. While the average resident is a lifetime cost too, adding people at a cost does not help those already here. And while lower migration raises borrowing within five years, that window ends before the costs that come as migrants grow old.
 
-### The fall in numbers rests on rules a future government can undo
+### A wave of permanent settlement is about to arrive
 
-Net migration has fallen by about four-fifths from its peak, as the rules for work and study visas tightened. A future minister can loosen those rules again. Promises have failed before: since the 2010 pledge of "tens of thousands", net migration has fallen below 100,000 only in 2020, during Covid. Since 2019, Conservative and Labour pledges have named no number.
+Settlement, or indefinite leave to remain, is the right to stay in Britain for life. The Home Office expects about 1.6 million people to settle in 2026 to 2030. The rise is driven by health and care, skilled-worker and Hong Kong visas issued since 2021. Once settled, a person can claim benefits on the same terms as British citizens. Voters should get to decide that before it happens.
 
-### So Parliament should set a binding cap and lengthen the wait to settle
+### Skilled workers were not promised settlement, and the rules have changed before
 
-Most people want immigration reduced, and a country should have a say over who joins it. So Parliament should set a binding yearly cap on net migration in law, and close the low-paid routes that cost more than they bring in. It should also lengthen the wait for settlement, the right to stay for good. About 1.6 million people are expected to settle by 2030, and once settled, they can claim benefits on the same terms as British citizens.
+The skilled-worker guidance says only that after five years, a worker "may be able to apply" to settle. The Home Secretary says the rules that apply are those in force when a person applies, not when they arrived. MPs found precedent for changing the rules for people already here, and in 2012 the family route's wait went from two years to five. While the High Court struck down a change made part-way through one scheme in 2008, that ruling turned on what that scheme had promised.
+
+### So cap the numbers in law, and replace settlement with renewable visas
+
+Most people want immigration reduced, and a government's first duty is to its own citizens. Since the 2010 pledge of "tens of thousands", net migration has fallen below 100,000 only in 2020, during Covid, so Parliament should set a binding yearly cap in law and close the low-paid routes that cost more than they bring in. British citizens already leave on net, by about 136,000 in 2025, so holding everyone else's net migration below that would mean more people leaving than arriving, until the country has absorbed the change. Today's law lets settlement be taken away only on individual grounds, so Parliament should pass a new law, openly, replacing indefinite leave with renewable five-year visas for people who already hold it as well as new arrivals, and keeping benefits for citizens. This cannot reach people with EU settled status, who far outnumber other holders and fall outside the reforms under the Brexit treaty. While most people oppose taking settlement from those who hold it, ending new grants already splits the country evenly.
