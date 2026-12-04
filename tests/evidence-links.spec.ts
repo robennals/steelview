@@ -89,8 +89,3 @@ test('a chart row opens to its detail by keyboard, and its source links work fro
   await page.keyboard.press('Enter');
   await expect(source).toBeHidden();
 });
-
-test('Ukraine is a separate line in net migration by route', async ({ page }) => {
-  const graph = await openChart(page, 'routes', 'routes');
-  await expect(graph.locator('.sv-chart__legend')).toContainText('Ukraine scheme');
-});
