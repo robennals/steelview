@@ -10,110 +10,181 @@ summary:
 cards:
   - heading: Iran was close to having enough uranium for a bomb
     visual:
-      cite: "#fact-iran-nuclear-programme/sixty-percent-growth"
+      cite: "#chart-sixty-percent-stock/sixty-percent-growth"
       kind: series
       title: Iran's uranium enriched to 60%
     citations:
       - phrase: Iran built up its uranium enriched to 60% for four years, and fastest just before the June 2025 strikes
-        href: "#fact-iran-nuclear-programme/sixty-percent-growth"
+        href: "#chart-sixty-percent-stock/sixty-percent-growth"
       - phrase: The hardest step in building a nuclear bomb is enriching uranium, which means making it purer
         href: "#needed"
-      - phrase: Bombs need about 90%, and little extra work gets there from 60%
-        href: "#fact-iran-nuclear-programme/sixty-is-not-ninety"
+      - phrase: Bombs need about 90%, and a 2024 US intelligence report said Iran's stock, if further enriched, would have been enough for more than a dozen
+        quotes:
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight:
+              - A November 2024 ODNI report explained that Iran’s fissile material stockpile would, if further enriched, have been sufficient for “more than a dozen nuclear weapons.”
+              - HEU used in nuclear weapons typically contains about 90% u-235.
       - phrase: Nuclear power plants need uranium enriched to only a few percent
         href: "#needed"
       - phrase: In May 2025, US intelligence judged Iran probably under a week from enough bomb-grade uranium for one bomb
-        href: "#fact-iran-nuclear-programme/close-to-weapons-grade-before-strikes"
+        quotes:
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight:
+              - enough weapons-grade HEU for one nuclear weapon
+              - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
       - phrase: Iran is the only country without nuclear weapons making 60% uranium
-        href: "#fact-iran-nuclear-programme/only-non-weapon-state-at-60"
+        quotes:
+          - id: iaea-2025-undeclared-programme-until-2000s
+            highlight: the fact that Iran is the only non-nuclear-weapon State in the world that is producing and accumulating uranium enriched to 60% remains a matter of serious concern
+          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
+            highlight: Iran is the only NPT non-nuclear-weapon State to have produced and accumulated uranium enriched up to 60% U-235
     verification:
       status: verified
-      textHash: 34a09222fd1c
-      checkedAt: 2026-11-20
+      textHash: 402101b54046
+      checkedAt: 2026-11-29
   - heading: Inspectors could not vouch that Iran's programme was peaceful
     visual:
-      cite: "#fact-iran-nuclear-programme/no-assurance-peaceful"
+      cite: "#chart-official-statements-on-weapons-work/no-assurance-peaceful,past-weapons-work,ata-2025-not-building"
       kind: timeline
       title: Official statements on weapons work
     citations:
       - phrase: In 2025, UN inspectors said they could not assure the world that Iran's programme was peaceful
-        href: "#fact-iran-nuclear-programme/no-assurance-peaceful"
+        quotes:
+          - id: iaea-2025-undeclared-programme-until-2000s
+            highlight: the Agency will not be in a position to provide assurance that Iran’s nuclear programme is exclusively peaceful.
       - phrase: Iran once ran a secret programme to develop weapons technology, and hid the evidence
-        href: "#fact-iran-nuclear-programme/past-weapons-work"
+        quotes:
+          - id: iaea-2011-weapons-work-information-credible
+            highlight: The information indicates that Iran has carried out activities relevant to the development of a nuclear explosive device. The information also indicates that prior to the end of 2003, these activities took place under a structured programme
+          - id: iaea-2015-weapons-work-before-2003
+            highlight: a range of activities relevant to the development of a nuclear explosive device were conducted in Iran prior to the end of 2003 as a coordinated effort
+          - id: iaea-2025-undeclared-programme-until-2000s
+            highlight:
+              - were part of an undeclared structured nuclear programme carried out by Iran until the early 2000s
+              - has sanitised locations as listed in this report, which has impeded Agency verification activities.
       - phrase: in 2021 it stopped the inspectors' extra visits
-        href: "#fact-iran-nuclear-programme/complementary-access-ended"
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: Since Iran stopped provisionally applying its Additional Protocol in February 2021, the Agency has not been able, inter alia, to conduct complementary access to any sites or other locations in Iran.
       - phrase: The inspectors' board later found it in breach of its obligations
-        href: "#fact-iran-nuclear-programme/board-non-compliance"
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: 'the Board adopted resolution GOV/2026/40 in which, inter alia, it: recalled that “Iran’s many failures to provide the Agency with full and timely cooperation regarding undeclared nuclear material and activities at multiple undeclared locations in Iran, as detailed in GOV/2025/25, constitute non-compliance with its obligations under its Safeguards Agreement'
       - phrase: US intelligence judged in 2025 that Iran was not building a bomb
-        href: "#fact-iran-nuclear-programme/ata-2025-not-building"
+        quotes:
+          - id: odni-2025-iran-not-building-a-weapon
+            highlight: We continue to assess Iran is not building a nuclear weapon
       - phrase: it warned that pressure on Iran's leader to build one was growing
-        href: "#fact-iran-nuclear-programme/ata-2025-not-building"
+        quotes:
+          - id: odni-2025-iran-not-building-a-weapon
+            highlight: Khamenei has not reauthorized the nuclear weapons program he suspended in 2003, though pressure has probably built on him to do so.
     verification:
       status: verified
       textHash: 96374d547789
-      checkedAt: 2026-11-20
+      checkedAt: 2026-11-29
   - heading: Iran already attacks its enemies, and a bomb would let it do so more freely
     visual:
-      cite: "#fact-iran-actions-abroad/argentine-court-buenos-aires-bombings"
+      cite: "#chart-court-record/argentine-court-buenos-aires-bombings,us-convictions-iran-directed-plots"
       kind: timeline
       title: Court cases over Iran-linked plots
     citations:
-      - phrase: A court in Argentina held Iran-backed Hezbollah responsible for two bombings in Buenos Aires
-        href: "#fact-iran-actions-abroad/argentine-court-buenos-aires-bombings"
-      - phrase: Men hired by Iran's Revolutionary Guards plotted to kill a journalist in America, and US courts have sentenced them
-        href: "#fact-iran-actions-abroad/us-convictions-iran-directed-plots"
+      - phrase: A court in Argentina held Iran-backed Hezbollah responsible for two bombings
+        quotes:
+          - id: buenos-aires-times-2024-court-holds-iran-behind-amia
+            highlight: Argentina’s Federal Criminal Cassation Court affirmed on Thursday that the deadly attacks on the Israeli Embassy and the AMIA Jewish community centre were the responsibility of the Islamic fundamentalist organisation Hezbollah, sponsored by the government of Iran.
+      - phrase: Men hired by Iran's Revolutionary Guards plotted to kill a journalist, and US courts have sentenced them
+        quotes:
+          - id: doj-2025-iran-hired-mob-to-kill-alinejad
+            highlight:
+              - were each sentenced yesterday to 25 years' in prison for their participation in a murder-for-hire plot targeting Masih Alinejad, a journalist, author, and human rights activist, on behalf of the Government of Iran.
+              - U.S. District Judge Colleen McMahon
+              - The IRGC offered AMIROV $500,000 for Ms. Alinejad's murder
+          - id: doj-2026-rivera-sentenced-alinejad-plot
+            highlight:
+              - Carlisle Rivera, also known as “Pop,” was sentenced to 15 years in prison for his participation in a murder-for-hire plot directed by the Government of Iran targeting Masih Alinejad, a journalist
+              - Rivera was hired by his criminal confederate, Farhad Shakeri, to murder Masih Alinejad on instructions from high-ranking members of the Islamic Revolutionary Guard Corps (IRGC).
       - phrase: Groups allied with Iran attacked US and coalition forces more than 200 times in 2023 and 2024
-        href: "#fact-iran-actions-abroad/attacks-on-us-forces-before-the-war"
+        href: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
     verification:
       status: verified
-      textHash: 6ce5e50fef4a
-      checkedAt: 2026-11-20
+      textHash: ff491bb33006
+      checkedAt: 2026-11-29
   - heading: An Iranian bomb could lead others in the region to build their own
     visual:
-      cite: "#fact-outside-attempts-to-change-hostile-regimes/saudi-2018-pledge"
+      cite: "#quote-mbs-2018-saudi-would-follow-iran-bomb,potter-mukhatzhanova-2008-predictions-failed"
       kind: quotes
       title: Would an Iranian bomb set off others?
     citations:
       - phrase: Saudi Arabia's crown prince has said his country would build a bomb if Iran did
-        href: "#fact-outside-attempts-to-change-hostile-regimes/saudi-2018-pledge"
+        quotes:
+          - id: mbs-2018-saudi-would-follow-iran-bomb
+            highlight: if Iran developed a nuclear bomb, we will follow suit as soon as possible
       - phrase: past fears that bombs would spread quickly mostly proved wrong
-        href: "#fact-outside-attempts-to-change-hostile-regimes/predicted-cascades-did-not-happen"
+        quotes:
+          - id: potter-mukhatzhanova-2008-predictions-failed
+            highlight: past predictions of rapid proliferation failed to materialize
     verification:
       status: verified
       textHash: 2e290eda6c03
-      checkedAt: 2026-11-20
+      checkedAt: 2026-11-29
   - heading: The strikes have stopped Iran making bomb-grade uranium, for now
     visual:
-      cite: "#fact-iran-nuclear-programme/strikes-halted-enrichment"
+      cite: "#quote-science-security-institute-2026-no-route-to-weapon-grade-uranium,us-iran-officials-2026-enrichment-not-resumed"
       kind: quotes
       title: What did the strikes do to Iran's enriched uranium and nuclear industry?
     citations:
-      - phrase: US officials, Iran and an independent institute all say Iran's enrichment has stopped
-        href: "#fact-iran-nuclear-programme/strikes-halted-enrichment"
+      - phrase: US and Iranian officials say Iran has not resumed enriching uranium
+        quotes:
+          - id: us-iran-officials-2026-enrichment-not-resumed
+            highlight: Iran has not resumed enriching uranium
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight: In 2026, U.S. and Iranian officials have said that Iran has not resumed enriching uranium.
+      - phrase: an independent institute reports massive destruction of its centrifuges
+        quotes:
+          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
+            highlight: With the massive destruction of its gas centrifuge program and installed centrifuge cascades
       - phrase: For the first time in 20 years, that institute sees no way for Iran to make bomb-grade uranium
-        href: "#fact-iran-nuclear-programme/no-route-to-weapons-grade"
+        quotes:
+          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
+            highlight: for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
       - phrase: before the first strikes US intelligence judged it under a week away
-        href: "#fact-iran-nuclear-programme/close-to-weapons-grade-before-strikes"
+        quotes:
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight: The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
       - phrase: no one can say where Iran's most enriched uranium is
-        href: "#fact-iran-nuclear-programme/stock-unaccounted-for"
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
       - phrase: past strikes on nuclear sites delayed programmes only modestly
-        href: "#fact-outside-attempts-to-change-hostile-regimes/strikes-delay-modestly"
+        quotes:
+          - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
+            highlight: There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
     verification:
       status: verified
-      textHash: 6ce01a83ea60
-      checkedAt: 2026-11-20
+      textHash: 2b1a0d80c68a
+      checkedAt: 2026-11-29
   - heading: So the US was right to strike, and must not let Iran rebuild
     citations:
       - phrase: Sanctions have rarely stopped a nuclear programme once it has started
-        href: "#fact-outside-attempts-to-change-hostile-regimes/nonproliferation-sanctions-three-of-22"
+        quotes:
+          - id: h-diplo-2019-sanctions-stop-3-of-22-programmes
+            highlight: As Miller’s analysis shows, once a program had started, sanctions succeeded in only three of 22 cases (135).
       - phrase: talks were under way when the strikes began
-        href: "#fact-decisions-law-and-diplomacy/talks-under-way-when-strikes-came"
+        quotes:
+          - id: iaea-2026-grossi-attended-geneva-talks
+            highlight:
+              - the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva
+              - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
+          - id: wikipedia-2026-talks-suspended-after-strikes
+            highlight:
+              - The fifth round of talks, held on May 23 in Rome
+              - Following the attack, the sixth round of US-Iran talks, scheduled in Oman on June 15, were indefinitely suspended
       - phrase: Iran had spent four years adding to its 60% uranium before the first strikes
-        href: "#fact-iran-nuclear-programme/sixty-percent-growth"
+        href: "#chart-sixty-percent-stock/sixty-percent-growth"
     verification:
       status: verified
       textHash: 3efeebfa7ca6
-      checkedAt: 2026-11-20
+      checkedAt: 2026-11-29
 researchNeeded:
   - The hardest step in building a nuclear bomb is enriching uranium, which means making it purer
   - Nuclear power plants need uranium enriched to only a few percent

@@ -4,16 +4,21 @@ import { useCallback, useEffect, useState } from 'react';
 import type { QuotedSource } from '@/lib/content/walkthrough';
 import { InfoSheet } from '@/components/topic/info-sheet';
 import { QuoteText } from '@/components/topic/quote-text';
+import { QUOTES_CHART } from '@/lib/content/quotes';
+
+/** Where the topic's whole list of quotes opens over the page. */
+const ALL_QUOTES = `#${QUOTES_CHART}--chart-${QUOTES_CHART}`;
 
 type SourcePopupsProps = {
-  /** The sources behind each cited finding, keyed by `<fact>--<section>`, the key its marker carries. */
+  /** The quotes behind each cited claim, keyed by `citationKey`, the key its marker carries. */
   sources: Record<string, QuotedSource[]>;
 };
 
 /**
- * Opens a claim's sources in a small pop-up when a reader taps its footnote
- * marker: each source's own words, the passages the finding rests on picked
- * out, and a link to the source itself. Nothing of ours is in it. It listens
+ * Opens a claim's quotes in a small pop-up when a reader taps its footnote
+ * marker: each source's own words, the passages the claim rests on picked
+ * out, and a link to the source itself, then a link to every quote on the
+ * topic, in the list a card of quotes opens. Nothing of ours is in it. It listens
  * on the document rather than wrapping the slideshows, so they stay server-rendered as they were.
  */
 export function SourcePopups({ sources }: SourcePopupsProps) {
@@ -48,6 +53,7 @@ export function SourcePopups({ sources }: SourcePopupsProps) {
           </figcaption>
         </figure>
       ))}
+      <p className="sv-source__all"><a href={ALL_QUOTES} onClick={close}>See all quotes</a></p>
     </InfoSheet>
   );
 }

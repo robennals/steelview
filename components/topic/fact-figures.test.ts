@@ -4,7 +4,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { figureExamplesFact } from '@/lib/content/__fixtures__/figure-examples';
 import { figureContext } from '@/lib/content/figure-props';
-import type { ComponentFigure } from '@/lib/content/types';
+import type { ComponentFigure, FigureOf } from '@/lib/content/types';
 import { FactFigure } from './fact-figures';
 import { SlideChart } from './slide-chart';
 
@@ -35,7 +35,10 @@ test('a long list filters by category and, since one speaker is quoted twice, by
 });
 
 test('on a slideshow card a collection of quotes shows only the quotes its point rests on, with how many there are in all', () => {
-  const html = renderToStaticMarkup(createElement(SlideChart, { slide: { fact, chart: 'postal-secrecy', label: 'Postal secrecy', href: '/x' }, fit: 'card', page, picked: ['Priscilla Southwell'] }));
+  // A card picks its quotes by id: here, both of Priscilla Southwell's.
+  const figure = fact.figures!.find(f => f.kind === 'quotes' && f.id === 'postal-secrecy') as FigureOf<'quotes'>;
+  const picked = figure.quotes.flatMap((q, i) => (q.speaker === 'Priscilla Southwell' ? [`${fact.id}--postal-secrecy-${i + 1}`] : []));
+  const html = renderToStaticMarkup(createElement(SlideChart, { slide: { fact, chart: 'postal-secrecy', label: 'Postal secrecy', href: '/x' }, fit: 'card', page, picked }));
   assert.match(html, /class="sv-chart sv-card-quotes"/);
   assert.doesNotMatch(html, /sv-quote-browser|sv-carousel/, 'neither the filterable list nor a slideshow of its own');
   const shown = [...html.matchAll(/<li class="sv-card-quotes__item"/g)];
@@ -43,7 +46,7 @@ test('on a slideshow card a collection of quotes shows only the quotes its point
   assert.doesNotMatch(html, /Richard Mawrey QC/, 'and no one else\'s');
   assert.match(html, /2 of 5 quotes · <span class="sv-card-quotes__all">See all<\/span>/);
   const named = renderToStaticMarkup(createElement(SlideChart, { slide: { fact, chart: 'postal-secrecy', label: 'Postal secrecy', href: '/x' }, fit: 'card', page }));
-  assert.equal([...named.matchAll(/<li class="sv-card-quotes__item"/g)].length, 1, 'a card naming no speaker shows the first quote');
+  assert.equal([...named.matchAll(/<li class="sv-card-quotes__item"/g)].length, 1, 'a card naming no quote shows the first');
 });
 
 test('a quote not in English is marked with its language and has its translation beside it, outside the quotation', () => {

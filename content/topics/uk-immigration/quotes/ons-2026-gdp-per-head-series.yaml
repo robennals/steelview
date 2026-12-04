@@ -1,0 +1,29 @@
+quote: |-
+  Title | Gross domestic product (Average) per head, CVM market prices (reference year = 2023) £: SA
+  Unit | £
+  2007 | 37625
+  2008 | 37300
+  2009 | 35339
+  2010 | 35850
+  2011 | 35856
+  2012 | 36160
+  2013 | 36537
+  2014 | 37411
+  2015 | 37937
+  2016 | 38467
+  2017 | 39415
+  2018 | 39831
+  2019 | 40125
+  2020 | 36033
+  2021 | 38972
+  2022 | 40554
+  2023 | 40126
+  2024 | 40153
+  2025 | 40546
+stance: supports
+title: Gross domestic product (Average) per head, CVM market prices (reference year = 2023), series IHXW, dataset PN2 (rows 2007–2025)
+url: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
+fileUrl: https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ihxw/pn2
+localFile: datasets/ons.gov.uk/timeseries-ihxw-pn2.csv
+publisher: Office for National Statistics
+date: 2026-08-13

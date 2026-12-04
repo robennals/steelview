@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { canonical, collectQuotes, figuresIn, quoteCorpus, quotedSomewhere } from './quoted-figures';
+import { backedRoughly, canonical, collectQuotes, figuresIn, quoteCorpus, quotedSomewhere } from './quoted-figures';
 
 test('extracts money, percentages and comma-grouped thousands', () => {
   assert.deepEqual(
@@ -233,4 +233,20 @@ test('table columns separated by plain spaces stay separate numbers', () => {
 
 test('a thin space groups thousands as a non-breaking one does', () => {
   assert.equal(quotedSomewhere('3,200,000', quoteCorpus(['Iran 3\u2009200\u2009000 displaced'])), true);
+});
+
+test('a claim may round a source\'s figure for readability, or bound it', () => {
+  const corpus = quoteCorpus(['The effect was 5.2%, against 0.65% for prices; 45,755 people came, and £3.9 billion was spent.']);
+  // Rounded to the precision the claim writes it to.
+  assert.ok(backedRoughly('5%', 'cut the lowest wages by about ', corpus));
+  assert.ok(backedRoughly('46,000', 'about ', corpus));
+  assert.ok(backedRoughly('£4 billion', 'about ', corpus));
+  assert.equal(backedRoughly('6%', 'about ', corpus), false, '5.2% does not round to 6%');
+  assert.equal(backedRoughly('5.1%', '', corpus), false, 'a figure written to a decimal place is held to it');
+  // A bound holds a figure on its side of it, within a factor of ten.
+  assert.ok(backedRoughly('1%', 'raises house prices by under ', corpus));
+  assert.equal(backedRoughly('1%', 'by over ', quoteCorpus(['It was 0.65%.'])), false, 'a bound is on one side of its figure');
+  assert.equal(backedRoughly('100%', 'under ', corpus), false, 'a bound ten times past the figure says nothing');
+  // Units must agree.
+  assert.equal(backedRoughly('5', 'about ', corpus), false);
 });

@@ -1,0 +1,100 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: iran-nuclear-programme
+  needed:
+    - measure: The size, enrichment level and location of Iran's enriched uranium at any date after 13 June 2025, verified by the IAEA.
+      why: Every argument about what the war achieved turns on whether the 60% uranium is buried, moved or being used. The IAEA "cannot provide any information" on it (as of 1 September 2026), and US and Iranian officials' statements cannot be checked.
+    - measure: A published US intelligence judgment, after February 2026, on whether Iran has decided to build a nuclear weapon.
+      why: The 2025 assessment said Iran was "not building" one; the 2026 assessment does not address the question. Whether Iran would have built a bomb without the war is a central disagreement, and no current official judgment is public.
+    - measure: The IAEA's February 2026 report itself, and the texts and votes of Board resolutions GOV/2025/38 (June 2025) and GOV/2025/71 (November 2025).
+      why: The February 2026 inspection count is read here only as quoted by ISIS, and the two 2025 votes are missing from the vote chart. Neither would change the picture much, but both are primary records.
+    - measure: The stock of enriched uranium in each 2016 quarter.
+      why: The 2016 IAEA reports say only that the stock "has not exceeded" the limit, so the chart starts in February 2017. Figures for 2016 would show the stock just after the deal took effect.
+- area: decisions-law-and-diplomacy
+  needed:
+    - measure: The text of the 1 May 2026 War Powers letter declaring that hostilities "have terminated"
+      why: It is known only through quotation by Lawfare and Jack Goldsmith; govinfo has no copy. The full text would show how the letter treated the blockade then running.
+    - measure: The full text of the June 2026 US–Iran memorandum of understanding
+      why: Only two clauses are quoted (the no-weapons pledge, via CRS, and safe passage, via the President's letter). Without the rest, its verification and enrichment terms cannot be set beside the 2015 deal's.
+    - measure: "Security Council resolution 2817 (11 March 2026): text and recorded vote"
+      why: Reported as condemning Iran's attacks on Gulf states and silent on the US and Israeli strikes, but UN sites refused automated fetches. It decides what the UN record says about the war's legality.
+    - measure: The 23 October 2026 memo from the Director of National Intelligence
+      why: Known only through ISW/CTP's quotation; DocumentCloud blocked the fetch. The "advanced stages" warning is a single-party claim until the memo can be read.
+    - measure: An Iranian or independent dated record of incidents during the April–July ceasefire
+      why: The incident record here comes from the President's War Powers letters and ISW/CTP. A record from the other side or a neutral monitor is needed to judge who fired first in each exchange.
+    - measure: A dataset of US uses of force coded by congressional authorisation, with duration and scale
+      why: CRS counts hundreds of instances but does not code them by authorisation, length or size, so whether unauthorised wars run longer or larger cannot be tested.
+    - measure: Polls after the 8 October pledge, with independents reported separately, from a repeated question
+      why: Pew reports no independents; Gallup and Quinnipiac each asked once. A repeated question would show whether opposition among independents and Republican support have moved since June.
+    - measure: Senate roll call 207 (23 July 2026) member record, and any votes after Congress returns from the midterm recess
+      why: Vote 207 has no archived member file, so its party split is missing; the vote series stops at 24 September.
+- area: human-and-financial-costs-of-the-war
+  needed:
+    - measure: Iranian deaths after 8 April 2026 from any count independent of the government, with a civilian–military split
+      why: HRANA's and Hengaw's counts stop at the April ceasefire. Fighting resumed in June and July, and the only later figures are the authorities' unsplit totals and Airwars' incident tallies, so the civilian toll of the war as a whole is unknown.
+    - measure: Civilian share of deaths in comparable air campaigns, measured by the same kind of incident-based count
+      why: Without a comparator, a civilian share of 13.5% (Hengaw) or just under half (HRANA) cannot be judged against other bombing campaigns.
+    - measure: A Defense Department cost estimate with its as-of date and method after 3 September 2026, and actual monthly obligations
+      why: AP's $47.1 bn has no stated as-of date, and CBO says DoD did not answer its questions; the monthly cost going forward ($2–3 bn by CBO) is an estimate, not a record.
+    - measure: US deaths in the first eight months of the Iraq war (March–October 2003), from the same DCAS tables
+      why: Totals compare wars of very different lengths; deaths over the same number of months would compare like with like.
+    - measure: Interceptor stocks and production rates from the Defense Department
+      why: CSIS figures are estimates from budget documents; the Pentagon does not publish stocks, so how far depletion limits further fighting cannot be checked.
+    - measure: The war cost as a share of the defence budget
+      why: A cost in billions means little without the budget it comes out of; no source found states it.
+- area: iran-actions-abroad
+  needed:
+    - measure: Iran-attributed plots abroad by year, split into foiled and carried out, from a source other than a single author
+      why: Whether Iran is mostly stopped or mostly succeeds bears on whether its record abroad can be contained by policing or needs stronger measures. No source found makes the split.
+    - measure: Houthi attacks on commercial shipping by week since October 2023 (ACLED Red Sea dataset)
+      why: ACLED keeps the counts behind a login, so the scale of Houthi attacks before the war cannot be shown or set against the panel's weapons findings.
+    - measure: Attacks on US forces in Iraq and Syria by month before October 2023 and after December 2024, counted the same way
+      why: The only monthly series covers fourteen months. A longer one would show whether the 2023–24 burst was unusual and whether attacks resumed during the 2026 war.
+    - measure: Wrongful detentions and hostage cases involving Iran, by year
+      why: No series was found, so whether hostage-taking has grown cannot be shown; only the February 2026 designation is on record.
+    - measure: The State Department's current State Sponsors of Terrorism list
+      why: state.gov refused automated requests; the last readable copy (31 December 2025) still lists Syria, so whether it has since been removed is unverified.
+    - measure: Case lists behind MI5's totals of plots and arrests
+      why: MI5 publishes totals without cases or definitions, so its figures cannot be checked or compared with other countries' counts.
+    - measure: Iran's funding of Hezbollah and other groups in dollars per year, from an audited or official estimate
+      why: The State Department says only "hundreds of millions of dollars", which cannot show whether support grew or shrank.
+- area: iran-government-and-its-people
+  needed:
+    - measure: Turnout in every parliamentary (Majlis) election since 1980, from one source (IPU Parline)
+      why: Only three parliamentary elections are shown. A full series would show whether the 2020 and 2024 lows break with the past as clearly as the presidential ones do.
+    - measure: A primary-source death count for the June 2009 post-election crackdown
+      why: Without it the 2009 crackdown cannot be set beside 2019, 2022 and 2026, so whether killing in crackdowns has grown over time rests on three events.
+    - measure: Preference for the Islamic Republic in every GAMAAN wave since 2019, and an offline or telephone survey asking the same question
+      why: One previous wave is known (about 20%). An independent, non-online measure would show whether the online sample overstates opposition, which decides how far the 13% can carry an argument about consent.
+    - measure: Street enforcement of hijab rules (warnings, arrests, closures) by month since 2024
+      why: The sources show the harsher law was not enacted, not whether enforcement of the existing rules eased. That is the difference between a narrow and a broad sign of moderation.
+    - measure: Defections, resignations or splits within the security forces and clergy since February 2026
+      why: Whether outside attacks weakened or rallied the regime turns on cohesion as well as on repression counts; no dataset was found.
+    - measure: Amnesty International's recorded executions in Iran for every year since 1981
+      why: Only 2023–2025 were read, so Amnesty's long-run Iran series cannot be set beside IHRNGO's 2008–2025 series.
+    - measure: Deaths per protest in comparable crackdowns in other countries, by the same counting method
+      why: Without a comparator, the scale of the January 2026 toll can be judged only against Iran's own earlier crackdowns.
+- area: oil-shipping-and-prices
+  needed:
+    - measure: A non-proprietary monthly series of Iranian crude exports from 2025 through October 2026 (for example OPEC secondary sources or EIA STEO tables)
+      why: Only three months of Vortexa figures could be checked, so how far the resumed blockade since July has cut Iran's exports cannot be shown.
+    - measure: Hormuz transits counted without relying on ship transponders (for example Lloyd's List or satellite imagery), for March–October 2026
+      why: PortWatch shows a few ships a day, while CENTCOM reports more than 3,000 transits in six months and Kpler reports Gulf exports near prewar levels. Which is right decides how far the strait is actually closed.
+    - measure: An independent count of attacks on and seizures of ships in and near Hormuz, by attacker, since February 2026
+      why: The only figures are CENTCOM's own tallies and a single Bloomberg count reported by ISW/CTP, so neither side's share of attacks on shipping can be checked.
+    - measure: Estimates beside CBO's of the war's contribution to US inflation
+      why: CBO's attribution is the only one found; BLS and the Federal Reserve do not attribute the rise in prices to the war.
+- area: outside-attempts-to-change-hostile-regimes
+  needed:
+    - measure: "A systematic study of containment: outcomes when outside powers held a hostile state in check over years without trying to topple it, with a stated definition of success."
+      why: Every study here measures an attempt to topple, coerce or disarm. The case for containment can only be argued from the failure rates of those alternatives, not from a success rate of its own; none was found.
+    - measure: "Results from these datasets restricted to cases like Iran: a middle-income, ethnically mixed state with some history of elections, not dependent on the US, and close to a nuclear weapon."
+      why: Kreps and Fuhrmann say past-success conditions are absent for Iran, and Downes and Monten's conditions for democracy fit Iran only partly. A restricted slice would show whether the general rates apply.
+    - measure: The regime-destabilisation slice of the Global Sanctions Data Base and a security-goal, US-sender slice of TIES.
+      why: The headline sanctions rates mix trade disputes with security goals. Both case files are released on request and were not obtained.
+    - measure: Pape's own count of how many of Economic Sanctions Reconsidered's successes survive his test, from the 1997 article.
+      why: The article is paywalled; only the exchange's abstract was read, so Pape's stricter rate cannot be shown beside the others.
+    - measure: Studies of particular kinds of outside help to an uprising from within, such as internet access, protection of exiles or sanctions aimed at the security forces, and whether each made the security forces likelier to defect.
+      why: Stephan and Chenoweth test only overt state backing and general sanctions, which made no difference to nonviolent campaigns. Whether narrower help does better is untested here.
+    - measure: Studies of whether outside attacks rally a population behind a repressive government, or weaken it.
+      why: Horowitz and Reiter find civilian vulnerability does not affect coercion success, the nearest systematic evidence found. No study of rally effects after air attacks was found.

@@ -10,102 +10,170 @@ summary:
 cards:
   - heading: Newcomers take years to join in, and Britain has far more of them
     visual:
-      cite: "#fact-integration-outcomes/foreign-born-share-quadrupled"
+      cite: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
       kind: series
       title: Foreign-born share of the population
     citations:
       - phrase: The share of residents of England and Wales born abroad has roughly quadrupled since 1951, to one in six
-        href: "#fact-integration-outcomes/foreign-born-share-quadrupled"
+        quotes:
+          - id: ons-2013-migration-half-of-population-growth
+            highlight: "the proportion of the usually resident population born abroad from 4.3 per cent (1.9 million) recorded in the 1951 Census"
+          - id: ons-2022-10-million-born-outside-uk
+            highlight:
+              - "10.0 million (16.8%) were born outside the UK"
+              - "This means that about one in six people in England and Wales were born outside the UK."
       - phrase: recent arrivals are the most likely to struggle with English
-        href: "#fact-integration-outcomes/recent-arrivals-struggle-with-english"
+        quotes:
+          - id: ons-2023-most-migrants-speak-english-well
+            highlight: "Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well."
       - phrase: residents from outside the EU who came decades ago are far more likely to give a UK-only national identity
-        href: "#fact-integration-outcomes/identity-rises-with-time"
+        quotes:
+          - id: ons-2023-earlier-arrivals-identify-as-british
+            highlight: "For example, 94% of non-EU-born residents who arrived before 1951 reported an identity from the UK only, compared with 81% for arrivals between 1981 and 1990, and 20% who arrived between 2011 and 2021."
     verification:
       status: verified
       textHash: 045aae31fe91
       checkedAt: 2026-11-20
   - heading: Some communities hold values far from the majority's
     visual:
-      cite: "#fact-integration-outcomes/muslim-attitudes-homosexuality"
+      cite: "#chart-attitudes-homosexuality/muslim-attitudes-homosexuality"
       kind: comparison
       title: Views on outlawing homosexuality
     citations:
       - phrase: British Muslims are markedly more conservative than the public on homosexuality
-        href: "#fact-integration-outcomes/muslim-attitudes-homosexuality"
+        quotes:
+          - id: henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
+            highlight: "Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)"
+          - id: channel-4-2016-52-percent-oppose-legal-homosexuality
+            highlight: "52% do not believe that homosexuality should be legal in Britain"
       - phrase: the polls are few and each has a flaw
-        href: "#fact-integration-outcomes/attitude-survey-methods"
+        quotes:
+          - id: channel-4-2016-icm-poll-of-1081-muslims-method
+            highlight: "Interviews were carried out face-to-face, in-home, in geographical areas in which minimum Muslims incidence was confirmed by Census to be a minimum of 20%."
+          - id: henry-jackson-society-2024-muslim-poll-method
+            highlight: "Sample collected using online panel"
+          - id: kashyap-lewis-2012-survey-sample-method
+            highlight: "The survey had an overall high rate of non-response at 79 percent."
     verification:
       status: verified
       textHash: d28b037464c3
       checkedAt: 2026-11-20
   - heading: Fear of seeming racist let gangs abuse children, and the state still does not count offenders
     visual:
-      cite: "#fact-crime-terrorism-and-group-exploitation/ethnicity-unrecorded-nationally"
+      cite: "#chart-ethnicity-not-recorded/ethnicity-unrecorded-nationally"
       kind: barChart
       title: Abuse suspects with no ethnicity recorded
     citations:
       - phrase: inquiries described the gangs who abused children as Asian men or men of Pakistani or southern Asian heritage
-        href: "#fact-crime-terrorism-and-group-exploitation/offenders-mostly-pakistani-heritage-in-places-investigated"
+        quotes:
+          - id: alexis-jay-2014-rotherham-pakistani-population-3-percent
+            highlight: "In Rotherham, the majority of known perpetrators were of Pakistani heritage including the five men convicted in 2010."
+          - id: crowther-2022-names-unreliable-guide-to-ethnicity
+            highlight: "the evidence plainly shows that the majority of CSE suspects in Telford during my Terms of Reference were men of southern Asian heritage"
+          - id: newsam-ridgway-2024-asian-as-recorded-description
+            highlight: "We have throughout much of this report used the term ‘Asian’ as this was how the ethnic origin of the suspected perpetrators was most commonly described in the contemporaneous records we have considered."
+          - id: newsam-ridgway-2022-most-offenders-british-asian
+            highlight: "It stated that the majority of offenders were British Asian men"
       - phrase: official reports found that fear of seeming racist held officials back
-        href: "#fact-crime-terrorism-and-group-exploitation/officials-feared-being-called-racist"
+        quotes:
+          - id: alexis-jay-2014-most-perpetrators-described-as-asian
+            highlight: "Several staff described their nervousness about identifying the ethnic origins of perpetrators for fear of being thought racist"
+          - id: crowther-2022-police-nervous-about-race
+            highlight: "WMP allowed a nervousness about race to become prevalent among officers, and that this led to a reluctance to police parts of Wellington, in particular."
+          - id: casey-2025-organisations-avoided-ethnicity-topic
+            highlight: "we found many examples of organisations avoiding the topic altogether for fear of appearing racist"
       - phrase: about 1,400 children were abused
-        href: "#fact-crime-terrorism-and-group-exploitation/rotherham-1400-children"
+        quotes:
+          - id: alexis-jay-2014-about-1400-children-exploited
+            highlight: "Our conservative estimate is that approximately 1400 children were sexually exploited over the full Inquiry period, from 1997 to 2013."
       - phrase: some staff were told not to mention the offenders' ethnicity
-        href: "#fact-crime-terrorism-and-group-exploitation/rotherham-staff-told-not-to-identify-ethnicity"
+        quotes:
+          - id: alexis-jay-2014-most-perpetrators-described-as-asian
+            highlight: "Several staff described their nervousness about identifying the ethnic origins of perpetrators for fear of being thought racist; others remembered clear direction from their managers not to do so."
       - phrase: Ethnicity is still not recorded for about two-thirds of abuse suspects in England and Wales
-        href: "#fact-crime-terrorism-and-group-exploitation/ethnicity-unrecorded-nationally"
+        href: "#chart-ethnicity-not-recorded/ethnicity-unrecorded-nationally"
       - phrase: most recorded child sexual abuse happens outside gangs
-        href: "#fact-crime-terrorism-and-group-exploitation/most-child-sexual-abuse-is-outside-groups"
+        quotes:
+          - id: casey-2025-500000-children-abused-a-year
+            highlight:
+              - "Police recorded crime data shows just over 100,000 offences of child sexual abuse and exploitation recorded in 2024"
+              - "has identified around 700 recorded offences of group-based child sexual exploitation in 2023."
+          - id: casey-2025-102878-child-abuse-offences-in-2024
+            highlight: "Therefore, there were 102,878 child sexual abuse offences in total recorded in England and Wales in 2024"
     verification:
       status: verified
       textHash: bd69b7738be0
       checkedAt: 2026-11-20
   - heading: Failure to integrate can grow, not fade, in the second generation
     visual:
-      cite: "#fact-crime-terrorism-and-group-exploitation/danish-descendants-offend-more-than-parents"
+      cite: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
       kind: comparison
       title: "Denmark: convictions by origin"
     citations:
       - phrase: men born to non-Western immigrants are convicted more often than the immigrants themselves
-        href: "#fact-crime-terrorism-and-group-exploitation/danish-descendants-offend-more-than-parents"
+        href: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
       - phrase: Their conviction rate has fallen over time, and no comparable British figures exist
-        href: "#fact-crime-terrorism-and-group-exploitation/danish-rate-fallen-and-no-british-figures"
+        quotes:
+          - id: danish-justice-ministry-2025-descendants-overrepresented-caveats
+            highlight: "denne gruppe er markant mindre kriminelt belastet i dag end tidligere i den forstand, at der er sket et fald i andelen, der bliver dømt for overtrædelse af straffeloven."
+          - id: migration-observatory-2026-naturalised-counted-as-british
+            highlight: "Government crime statistics do not include any information on country of birth."
       - phrase: Islamist extremists are the largest group of terrorist prisoners
-        href: "#fact-crime-terrorism-and-group-exploitation/islamists-largest-group-of-terrorist-prisoners-most-british"
+        quotes:
+          - id: home-office-2026-275-in-custody-for-terrorism
+            highlight: "of those in custody, the majority (57%) were categorised as holding Islamist-extremist views; a further 29% were categorised as holding extreme right-wing ideologies and 14% were categorised as holding other ideologies"
       - phrase: most terrorist prisoners give their nationality as British
-        href: "#fact-crime-terrorism-and-group-exploitation/most-terrorist-prisoners-british"
+        quotes:
+          - id: home-office-2026-terror-prisoners-82-percent-british
+            highlight: "the majority of persons in custody for terrorism and terrorism-connected offences in Great Britain have the United Kingdom as their self-declared nationality (226 out of 275, 82%)"
     verification:
       status: verified
       textHash: b49a34aa8170
       checkedAt: 2026-11-20
   - heading: Outcomes differ widely by origin, so who is chosen matters
     visual:
-      cite: "#fact-integration-outcomes/denmark-menapt-vs-western"
+      cite: "#chart-denmark/denmark-menapt-vs-western"
       kind: series
       title: "Denmark: net fiscal contribution by origin"
     citations:
       - phrase: immigrants from the Middle East, North Africa, Pakistan, Afghanistan and Turkey cost the public purse on average, while Western immigrants pay in
-        href: "#fact-integration-outcomes/denmark-menapt-vs-western"
+        href: "#chart-denmark/denmark-menapt-vs-western"
       - phrase: region of origin produces gaps as large as the reason for coming
-        href: "#fact-integration-outcomes/netherlands-by-region"
+        quotes:
+          - id: van-de-beek-2021-non-western-immigrants-cost-275000-euros
+            highlight:
+              - "On average, Western immigrants make a positive contribution of €25,000, while non-western immigrants cost nearly €275,000."
+              - "and Morocco, the Horn of Africa and Sudan with net cost of €550,000 to €600.000 per immigrant."
+          - id: van-de-beek-2021-only-labour-migration-net-positive
+            highlight:
+              - "Only labour migration generates a positive net contribution of, on average, €125,000 per immigrant."
+              - "Asylum migration shows a negative figure as well, amounting to an average of €475,000 per immigrant."
       - phrase: for an intake that came especially for asylum or family reunion
-        href: "#fact-integration-outcomes/denmark-intake-asylum-and-family"
+        quotes:
+          - id: danish-finance-ministry-2023-asylum-net-cost-work-net-gain
+            highlight: "Det er samtidig særligt indvandrere fra MENAPT- og øvrige ikke-vestlige lande, der er kommet til Danmark med asyl eller familiesammenføring som opholdsgrundlag, hvorimod vestlige indvandrere altovervejende er kommet til landet for at arbejde eller studere"
     verification:
       status: verified
       textHash: 766dcc39f7bf
       checkedAt: 2026-11-20
   - heading: Where crime is counted by nationality, some groups stand far apart
     visual:
-      cite: "#fact-crime-terrorism-and-group-exploitation/afghan-sex-offence-rate"
+      cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate,rates-vary-by-nationality,offence-types-differ"
       kind: estimateRange
       title: Conviction rates by nationality
     citations:
       - phrase: after adjusting for age and sex, Afghan nationals were convicted of sex offences at seven times the British rate in 2020–22
-        href: "#fact-crime-terrorism-and-group-exploitation/afghan-sex-offence-rate"
+        quotes:
+          - id: telegraph-2026-afghans-seven-times-sex-crime-rate
+            highlight:
+              - "The analysis by The Economist focused on the three years from 2020 to 2022, the most recent for which data were available."
+              - "After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed."
       - phrase: Albanian, Iraqi and Afghan citizens were cautioned or convicted of crimes far more often than British citizens
-        href: "#fact-crime-terrorism-and-group-exploitation/rates-vary-by-nationality"
+        href: "#chart-conviction-rates-by-origin/rates-vary-by-nationality"
       - phrase: across all offences, foreign nationals are convicted at about the British rate
-        href: "#fact-crime-terrorism-and-group-exploitation/offence-types-differ"
+        quotes:
+          - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
+            highlight: "non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population."
     verification:
       status: verified
       textHash: a1e1259668f1
@@ -113,15 +181,35 @@ cards:
   - heading: So admit far fewer, choose for integration, and measure the results
     citations:
       - phrase: the Ministry of Justice is appealing an order to publish convictions by nationality and offence
-        href: "#fact-crime-terrorism-and-group-exploitation/detailed-figures-withheld"
+        quotes:
+          - id: ico-2026-moj-refused-convictions-by-nationality
+            highlight:
+              - "The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups."
+              - "The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above."
+          - id: london-loves-business-2026-moj-fights-foreign-crime-data-release
+            highlight:
+              - "The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals"
+              - "The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)"
       - phrase: non-citizens are cautioned or convicted at about their share of adults
-        href: "#fact-crime-terrorism-and-group-exploitation/non-citizens-share-matches-population"
+        quotes:
+          - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
+            highlight: "non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population."
+          - id: migration-observatory-2026-non-citizens-13-5-percent-of-adults
+            highlight: "Migration Observatory calculations suggest that by 2025, roughly 13.5% of the adult population were non-citizens."
       - phrase: most people say their area is one where people from different backgrounds get on
-        href: "#fact-integration-outcomes/cohesion-stable"
+        quotes:
+          - id: dcms-2026-81-percent-say-backgrounds-get-along
+            highlight: "81% of adults agreed that their local area is a place where people from different backgrounds get along well together"
       - phrase: segregation has fallen
-        href: "#fact-integration-outcomes/segregation-fell"
+        quotes:
+          - id: catney-2023-segregation-declined-for-all-groups
+            highlight: "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
+          - id: catney-2023-white-british-segregation-fell-slightly
+            highlight: "decreased between 2011 and 2021 (to 0.53)"
       - phrase: most minority groups outscore White British pupils
-        href: "#fact-integration-outcomes/minority-pupils-outperform"
+        quotes:
+          - id: dfe-2024-white-british-pupils-attainment-gap
+            highlight: "They found that by the end of secondary school, most ethnic groups achieved higher GCSE grades than white British pupils in 2023."
     verification:
       status: verified
       textHash: 8b3e2971ff43

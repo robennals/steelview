@@ -1,0 +1,23 @@
+quote: |-
+  Table 14. Method of Voting, By Selected Characteristics: November 2020
+  (In thousands)
+
+  Percent distribution of methods of voting
+
+  Selected characteristics | | Total voted | In-person on Election Day | In-person Before Election Day | By mail | Don't know or Refused
+  TOTAL | | 154628 | 30.4 | 26 | 43 | 0.7
+  Age | 18 to 24 years | 13752 | 35.1 | 24.1 | 39.9 | 0.9
+   | 25 to 44 years | 47512 | 34.2 | 25.7 | 39.5 | 0.7
+   | 45 to 64 years | 53646 | 31.8 | 28.6 | 38.9 | 0.6
+   | 65 years and over | 39718 | 22.2 | 23.6 | 53.6 | 0.6
+  Region | Northeast | 27353 | 45 | 12 | 42.6 | 0.5
+   | Midwest | 34210 | 42 | 19.9 | 37.6 | 0.6
+   | South | 57064 | 29.2 | 46.4 | 23.6 | 0.8
+   | West | 36001 | 10.1 | 10.2 | 79.1 | 0.7
+stance: supports
+title: "Table 14. Method of Voting, By Selected Characteristics: November 2020 (CPS Voting and Registration Supplement)"
+url: https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-585.html
+fileUrl: https://www2.census.gov/programs-surveys/cps/tables/p20/585/table14.xlsx
+localFile: datasets/www2.census.gov/p20-585-table14.xlsx
+publisher: U.S. Census Bureau
+date: 2021-04

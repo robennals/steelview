@@ -1,0 +1,23 @@
+quote: |-
+  Table 14. Method of Voting, By Selected Characteristics: November 2022
+  (Numbers in thousands)
+
+  Percent distribution of methods of voting
+
+  Characteristics | | Total voted | In-person on Election Day | In-person Before Election Day | By mail | Don't know or Refused
+  Total | | 121916 | 49.5 | 18 | 31.8 | 0.7
+  Age | 18 to 24 years | 7372 | 54.7 | 14.6 | 29.1 | 1.5
+  Age | 25 to 44 years | 33798 | 53.6 | 15.3 | 30.3 | 0.8
+  Age | 45 to 64 years | 43661 | 52.7 | 18.8 | 27.8 | 0.8
+  Age | 65 years and over | 37086 | 41 | 20.3 | 38.3 | 0.4
+  Region | Northeast | 21812 | 72.1 | 7.2 | 20 | 0.7
+  Region | Midwest | 27183 | 66.1 | 12.9 | 20.6 | 0.4
+  Region | South | 43538 | 50.7 | 34.9 | 13.5 | 0.9
+  Region | West | 29383 | 15.7 | 5.8 | 77.9 | 0.7
+stance: supports
+title: "Table 14. Method of Voting, By Selected Characteristics: November 2022 (CPS Voting and Registration Supplement)"
+url: https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-586.html
+fileUrl: https://www2.census.gov/programs-surveys/cps/tables/p20/586/vote14_2022.xlsx
+localFile: datasets/www2.census.gov/p20-586-vote14_2022.xlsx
+publisher: U.S. Census Bureau
+date: 2023-04

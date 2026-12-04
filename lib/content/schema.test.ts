@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  factFrontmatterSchema,
+  factSchema,
+  quoteFileSchema,
   viewpointFrontmatterSchema,
   cruxFrontmatterSchema,
   topicFrontmatterSchema,
@@ -20,24 +21,17 @@ const source = {
 };
 
 test('a fact parses and defaults sources to an empty array', () => {
-  const parsed = factFrontmatterSchema.parse({ claim: 'A claim', status: 'unknown' });
+  const parsed = factSchema.parse({});
   assert.deepEqual(parsed.sources, []);
 });
 
 test('a fact accepts sources', () => {
-  const parsed = factFrontmatterSchema.parse({ claim: 'A claim', status: 'well-supported', sources: [source] });
+  const parsed = factSchema.parse({ sources: [source] });
   assert.equal(parsed.sources[0].publisher, 'Office for National Statistics');
 });
 
-test('an unknown fact status is rejected', () => {
-  const result = factFrontmatterSchema.safeParse({ claim: 'A claim', status: 'mostly-true' });
-  assert.equal(result.success, false);
-});
-
 test('a source url must be http or https', () => {
-  const result = factFrontmatterSchema.safeParse({
-    claim: 'A claim',
-    status: 'well-supported',
+  const result = factSchema.safeParse({
     sources: [{ ...source, url: 'ons.gov.uk/example' }],
   });
   assert.equal(result.success, false);
@@ -53,16 +47,14 @@ test('a source url must be a page a reader can open, not a data file', () => {
     'https://clerk.house.gov/evs/2026/roll307.xml',
     'https://stat.link/f9aut5',
   ]) {
-    const result = factFrontmatterSchema.safeParse({ claim: 'c', status: 'well-supported', sources: [{ ...source, url }] });
+    const result = factSchema.safeParse({ sources: [{ ...source, url }] });
     assert.equal(result.success, false, url);
   }
 });
 
 test('a source url may be a web page or a PDF, and keeps its data file in fileUrl', () => {
   for (const url of ['https://www.ons.gov.uk/economy/timeseries/abmi/pn2', 'https://www.iaea.org/sites/default/files/gov2026-50.pdf']) {
-    const parsed = factFrontmatterSchema.parse({
-      claim: 'c',
-      status: 'well-supported',
+    const parsed = factSchema.parse({
       sources: [{ ...source, url, fileUrl: 'https://www.example.org/data.xlsx' }],
     });
     assert.equal(parsed.sources[0].fileUrl, 'https://www.example.org/data.xlsx');
@@ -71,7 +63,7 @@ test('a source url may be a web page or a PDF, and keeps its data file in fileUr
 
 test('a source localFile must sit under datasets', () => {
   const parse = (localFile: string) =>
-    factFrontmatterSchema.safeParse({ claim: 'c', status: 'well-supported', sources: [{ ...source, localFile }] }).success;
+    factSchema.safeParse({ sources: [{ ...source, localFile }] }).success;
   assert.equal(parse('datasets/ons.gov.uk/uk1.zip'), true);
   assert.equal(parse('public/uk1.zip'), false);
 });
@@ -79,31 +71,27 @@ test('a source localFile must sit under datasets', () => {
 test('a source date accepts YYYY, YYYY-MM and YYYY-MM-DD but not prose', () => {
   for (const date of ['2024', '2024-11', '2024-11-28']) {
     assert.equal(
-      factFrontmatterSchema.safeParse({ claim: 'c', status: 'well-supported', sources: [{ ...source, date }] }).success,
+      factSchema.safeParse({ sources: [{ ...source, date }] }).success,
       true,
       date
     );
   }
   assert.equal(
-    factFrontmatterSchema.safeParse({ claim: 'c', status: 'well-supported', sources: [{ ...source, date: 'Nov 2024' }] })
+    factSchema.safeParse({ sources: [{ ...source, date: 'Nov 2024' }] })
       .success,
     false
   );
 });
 
 test('a source date given as a JS Date (YAML-coerced) normalizes to YYYY-MM-DD', () => {
-  const parsed = factFrontmatterSchema.parse({
-    claim: 'c',
-    status: 'well-supported',
+  const parsed = factSchema.parse({
     sources: [{ ...source, date: new Date('2024-11-28T00:00:00.000Z') }],
   });
   assert.equal(parsed.sources[0].date, '2024-11-28');
 });
 
 test('a source date given as the number 2024 (YAML-coerced) normalizes to "2024"', () => {
-  const parsed = factFrontmatterSchema.parse({
-    claim: 'c',
-    status: 'well-supported',
+  const parsed = factSchema.parse({
     sources: [{ ...source, date: 2024 }],
   });
   assert.equal(parsed.sources[0].date, '2024');
@@ -112,7 +100,7 @@ test('a source date given as the number 2024 (YAML-coerced) normalizes to "2024"
 test('a date regex checks month and day ranges, not just digit positions', () => {
   for (const date of ['2024-13-01', '2024-00-01', '2024-01-32', '2024-01-00', '2024-13']) {
     assert.equal(
-      factFrontmatterSchema.safeParse({ claim: 'c', status: 'well-supported', sources: [{ ...source, date }] })
+      factSchema.safeParse({ sources: [{ ...source, date }] })
         .success,
       false,
       date
@@ -126,9 +114,7 @@ test('lastUpdated also checks month and day ranges, not just digit positions', (
 });
 
 test('a genuinely malformed date is still rejected after normalization', () => {
-  const result = factFrontmatterSchema.safeParse({
-    claim: 'c',
-    status: 'well-supported',
+  const result = factSchema.safeParse({
     sources: [{ ...source, date: 'Nov 2024' }],
   });
   assert.equal(result.success, false);
@@ -140,7 +126,7 @@ test('lastUpdated given as a JS Date (YAML-coerced) normalizes to YYYY-MM-DD', (
     subtitle: 'What is actually being argued about.',
     lastUpdated: new Date('2026-08-18T00:00:00.000Z'),
     tags: ['UK'],
-    firstPublished: '2026-08-18', previewCharts: [{ fact: 'a', chart: 'series' }],
+    firstPublished: '2026-08-18', previewCharts: [{ chart: 'a' }],
   });
   assert.equal(parsed.lastUpdated, '2026-08-18');
 });
@@ -152,35 +138,6 @@ test('a viewpoint\'s frontmatter is its name: a summary, short name or order is 
   for (const field of [{ summary: 'One line.' }, { shortName: 'Control' }, { order: 1 }]) {
     assert.equal(viewpointFrontmatterSchema.safeParse({ name: 'Control first', ...field }).success, false);
   }
-});
-
-test('a fact may not carry an order — the field was removed, not renamed', () => {
-  const parsed = factFrontmatterSchema.parse({
-    claim: 'A claim',
-    status: 'well-supported',
-    order: 1,
-    sources: [],
-  });
-  assert.equal('order' in parsed, false);
-});
-
-test('a fact carries an optional supports pointing at the fact it is evidence for', () => {
-  const headline = factFrontmatterSchema.parse({ claim: 'A claim', status: 'well-supported' });
-  assert.equal(headline.supports, undefined);
-  const supporting = factFrontmatterSchema.parse({
-    claim: 'A detail',
-    status: 'well-supported',
-    supports: 'a-headline-fact',
-  });
-  assert.equal(supporting.supports, 'a-headline-fact');
-});
-
-test('an empty supports is rejected rather than read as "no parent"', () => {
-  assert.equal(
-    factFrontmatterSchema.safeParse({ claim: 'A claim', status: 'well-supported', supports: '' })
-      .success,
-    false
-  );
 });
 
 test('a crux requires a tension, a known kind, two viewpoints and two positions', () => {
@@ -201,7 +158,7 @@ test('a crux requires a tension, a known kind, two viewpoints and two positions'
 });
 
 test('a topic requires an ISO lastUpdated date', () => {
-  const base = { title: 'Immigration', subtitle: 'What is actually being argued about.', tags: ['UK'], firstPublished: '2026-08-18', previewCharts: [{ fact: 'a', chart: 'series' }] };
+  const base = { title: 'Immigration', subtitle: 'What is actually being argued about.', tags: ['UK'], firstPublished: '2026-08-18', previewCharts: [{ chart: 'a' }] };
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, lastUpdated: '2026-08-18' }).success, true);
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, lastUpdated: 'August 2026' }).success, false);
 });
@@ -209,7 +166,7 @@ test('a topic requires an ISO lastUpdated date', () => {
 /* ----------------------------------------------------------------- figures */
 
 test('every worked example of the visualization spec parses as a fact', () => {
-  const parsed = factFrontmatterSchema.parse(figureExamplesFrontmatter());
+  const parsed = factSchema.parse(figureExamplesFrontmatter());
   assert.deepEqual(parsed.figures?.map(f => f.kind), [
     'series', 'comparison', 'dataTable', 'section', 'keyFigures', 'timeline', 'periodTimeline', 'map',
     'barChart', 'compositionBar', 'estimateRange', 'quotes', 'quotes', 'pullQuote', 'claimCheck', 'caveatList',
@@ -218,14 +175,14 @@ test('every worked example of the visualization spec parses as a fact', () => {
 });
 
 test('tileMap and geoMap parse as a map with the matching default view, their preset names kept', () => {
-  const figures = factFrontmatterSchema.parse(figureExamplesFrontmatter()).figures ?? [];
+  const figures = factSchema.parse(figureExamplesFrontmatter()).figures ?? [];
   const views = figures.flatMap(f => (f.kind === 'map' ? [`${f.id}: ${f.preset}, ${f.default}`] : []));
   assert.deepEqual(views, ['rejection-by-state: us-states, tiles', 'voter-id-rules: us-states, tiles', 'postal-voting: world, map', 'asylum-per-head: europe, tiles']);
-  const parse = (figure: Record<string, unknown>) => factFrontmatterSchema.parse({ ...figureExamplesFrontmatter(), figures: [figure] }).figures?.[0];
+  const parse = (figure: Record<string, unknown>) => factSchema.parse({ ...figureExamplesFrontmatter(), figures: [figure] }).figures?.[0];
   const base = { id: 'm', title: 't', description: 'd', sources: [1], areaLabel: 'Area', valueLabel: 'v', data: {} };
   assert.deepEqual(parse({ ...base, kind: 'tileMap', map: 'europe-countries' }), { ...parse({ ...base, kind: 'map', preset: 'europe', default: 'tiles' }) });
   assert.deepEqual(parse({ ...base, kind: 'geoMap', regions: 'uk-itl1' }), { ...parse({ ...base, kind: 'map', preset: 'uk-regions' }) });
-  assert.equal(factFrontmatterSchema.safeParse({ ...figureExamplesFrontmatter(), figures: [{ ...base, kind: 'map', preset: 'europe-countries' }] }).success, false, 'the old names are the aliases\' only');
+  assert.equal(factSchema.safeParse({ ...figureExamplesFrontmatter(), figures: [{ ...base, kind: 'map', preset: 'europe-countries' }] }).success, false, 'the old names are the aliases\' only');
 });
 
 /** The fixture with figure `index` replaced, parsed; returns the paths of the issues. */
@@ -233,7 +190,7 @@ function figureIssuePaths(index: number, change: (figure: Record<string, unknown
   const data = figureExamplesFrontmatter();
   const figures = [...(data.figures as Record<string, unknown>[])];
   figures[index] = change(figures[index]);
-  const result = factFrontmatterSchema.safeParse({ ...data, figures });
+  const result = factSchema.safeParse({ ...data, figures });
   if (result.success) assert.fail('expected the figure to fail to parse');
   return result.error.issues.map(issue => issue.path.join('.'));
 }
@@ -308,7 +265,7 @@ test('a scatter plot has at least three points, each labelled in one to four cha
 
 test('readings and comparisons may name the table their values come from', () => {
   const data = figureExamplesFrontmatter();
-  const parsed = factFrontmatterSchema.parse({
+  const parsed = factSchema.parse({
     ...data,
     comparisons: (data.comparisons as Record<string, unknown>[]).map(c => ({ ...c, valuesFrom: 'Senate roll call 4' })),
   });
@@ -316,7 +273,7 @@ test('readings and comparisons may name the table their values come from', () =>
 });
 
 test('a topic requires an ISO firstPublished date', () => {
-  const base = { title: 'T', subtitle: 'S', lastUpdated: '2026-08-18', tags: ['UK'], previewCharts: [{ fact: 'alpha', chart: 'series' }] };
+  const base = { title: 'T', subtitle: 'S', lastUpdated: '2026-08-18', tags: ['UK'], previewCharts: [{ chart: 'alpha' }] };
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, firstPublished: '2026-08-18' }).success, true);
   assert.equal(topicFrontmatterSchema.safeParse(base).success, false);
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, firstPublished: 'August 2026' }).success, false);
@@ -324,12 +281,12 @@ test('a topic requires an ISO firstPublished date', () => {
 
 test('a topic needs at least one tag, with no repeats, and at least one preview chart', () => {
   const base = { title: 'T', subtitle: 'S', lastUpdated: '2026-08-18', firstPublished: '2026-08-18' };
-  const preview = [{ fact: 'alpha', chart: 'series' }];
+  const preview = [{ chart: 'alpha' }];
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, tags: ['UK'], previewCharts: preview }).success, true);
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, tags: [], previewCharts: preview }).success, false);
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, tags: ['UK', 'UK'], previewCharts: preview }).success, false);
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, tags: ['UK'], previewCharts: [] }).success, false);
-  assert.equal(topicFrontmatterSchema.safeParse({ ...base, tags: ['UK'], previewCharts: [{ fact: 'alpha', chart: '' }] }).success, false);
+  assert.equal(topicFrontmatterSchema.safeParse({ ...base, tags: ['UK'], previewCharts: [{ chart: '' }] }).success, false);
 });
 
 test('a series line may name a glossary entry, which must exist', () => {
@@ -348,7 +305,7 @@ function timelineEvent(change: (event: Record<string, unknown>) => Record<string
   const figures = [...(data.figures as Record<string, unknown>[])];
   const timeline = figures[5] as { events: Record<string, unknown>[] };
   figures[5] = { ...timeline, events: [change(timeline.events[0]), ...timeline.events.slice(1)] };
-  return factFrontmatterSchema.safeParse({ ...data, figures });
+  return factSchema.safeParse({ ...data, figures });
 }
 
 test('an item\'s `source: n` parses as `sources: [n]`, and `sources` is kept as written', () => {
@@ -373,8 +330,7 @@ test('an item gives `source` or `sources`, not both, and a required one gives on
 
 test('a series event and a period may cite several sources, or none', () => {
   const event = { period: '2020', label: 'A law' };
-  const series = (events: unknown[]) => factFrontmatterSchema.parse({
-    claim: 'c', status: 'unknown',
+  const series = (events: unknown[]) => factSchema.parse({
     series: {
       title: 't', description: 'd', periodLabel: 'Year', coverage: { from: '2020', to: '2021' }, events,
       readings: [{ id: 'r', label: 'l', unit: 'count', valueLabel: 'v', lines: [{ name: 'n', points: [{ period: '2020', value: 1 }, { period: '2021', value: 2 }] }] }],
@@ -386,8 +342,7 @@ test('a series event and a period may cite several sources, or none', () => {
 });
 
 test('a series line may carry its own source', () => {
-  const parsed = factFrontmatterSchema.parse({
-    claim: 'c', status: 'unknown',
+  const parsed = factSchema.parse({
     series: {
       title: 't', description: 'd', periodLabel: 'Year', coverage: { from: '2020', to: '2021' },
       readings: [{ id: 'r', label: 'l', unit: 'count', valueLabel: 'v', lines: [{ name: 'n', source, points: [{ period: '2020', value: 1 }, { period: '2021', value: 2 }] }] }],
@@ -406,18 +361,18 @@ function barValue(value: unknown) {
   const index = figures.findIndex(f => f.id === 'deaths-by-region');
   const bars = figures[index] as { items: Record<string, unknown>[] };
   figures[index] = { ...bars, items: [{ ...bars.items[0], value }, ...bars.items.slice(1)] };
-  return factFrontmatterSchema.safeParse({ ...data, figures });
+  return factSchema.safeParse({ ...data, figures });
 }
 
 test('a bar row or comparison row may carry a detail, but not an empty one', () => {
   const data = figureExamplesFrontmatter();
-  const parsed = factFrontmatterSchema.parse(data);
+  const parsed = factSchema.parse(data);
   const bars = parsed.figures?.find(f => f.kind === 'barChart' && f.id === 'wa-by-race');
   assert.ok(bars?.kind === 'barChart');
   assert.equal(bars.items[1].detail, "The State Auditor's name for the group");
   assert.equal(parsed.comparisons?.[0].items[0].detail, 'As the roll call records it');
   const figures = (data.figures as Record<string, unknown>[]).map(f => (f.id === 'wa-by-race' ? { ...f, items: (f.items as object[]).map(item => ({ ...item, detail: '' })) } : f));
-  assert.equal(factFrontmatterSchema.safeParse({ ...data, figures }).success, false);
+  assert.equal(factSchema.safeParse({ ...data, figures }).success, false);
 });
 
 test('a figure number is bare, qualified with a known word, or a range running upwards', () => {
@@ -432,8 +387,7 @@ test('a figure number is bare, qualified with a known word, or a range running u
 });
 
 test('a table cell may be a qualified number or a range, with or without sources', () => {
-  const cell = (value: unknown) => factFrontmatterSchema.safeParse({
-    claim: 'c', status: 'unknown',
+  const cell = (value: unknown) => factSchema.safeParse({
     figures: [{ kind: 'dataTable', id: 't', title: 't', description: 'd', sources: [1], caption: 'c', columns: [{ key: 'a', label: 'A' }, { key: 'b', label: 'B' }], rows: [{ a: 'x', b: value }] }],
   });
   assert.ok(cell({ value: 159, qualifier: 'at least' }).success);
@@ -449,7 +403,7 @@ test('key figures keep their sibling qualifier and accept the new words', () => 
   const figures = [...(data.figures as Record<string, unknown>[])];
   const keys = figures[4] as { figures: Record<string, unknown>[] };
   figures[4] = { ...keys, figures: [{ ...keys.figures[0], qualifier: 'over' }, { ...keys.figures[1], value: { low: 98, high: 99 } }] };
-  assert.ok(factFrontmatterSchema.safeParse({ ...data, figures }).success);
+  assert.ok(factSchema.safeParse({ ...data, figures }).success);
 });
 
 test('a scatter point takes a qualified coordinate but not a range', () => {
@@ -459,7 +413,7 @@ test('a scatter point takes a qualified coordinate but not a range', () => {
   const scatter = figures[index] as { points: Record<string, unknown>[] };
   const withX = (x: unknown) => {
     figures[index] = { ...scatter, points: [{ ...scatter.points[0], x }, ...scatter.points.slice(1)] };
-    return factFrontmatterSchema.safeParse({ ...data, figures }).success;
+    return factSchema.safeParse({ ...data, figures }).success;
   };
   assert.ok(withX({ value: 14, qualifier: 'about' }));
   assert.equal(withX({ low: 10, high: 14 }), false);
@@ -470,7 +424,7 @@ test('a map datum may be qualified or a range, keeping its label', () => {
   const figures = [...(data.figures as Record<string, unknown>[])];
   const map = figures[7] as { data: Record<string, unknown> };
   figures[7] = { ...map, data: { ...map.data, OK: { value: 4.3, qualifier: 'about', label: '~4' }, DE: { low: 5, high: 6 } } };
-  assert.ok(factFrontmatterSchema.safeParse({ ...data, figures }).success);
+  assert.ok(factSchema.safeParse({ ...data, figures }).success);
 });
 
 /* ------------------------------------------------------------------- dates */
@@ -484,8 +438,7 @@ test('a timeline event may be dated to a decade or a circa year, but not a span 
 });
 
 test('a table column may be a date column, and an unquoted YAML date in a cell stays a date', () => {
-  const parsed = factFrontmatterSchema.parse({
-    claim: 'c', status: 'unknown',
+  const parsed = factSchema.parse({
     figures: [{ kind: 'dataTable', id: 't', title: 't', description: 'd', sources: [1], caption: 'c', columns: [{ key: 'a', label: 'A' }, { key: 'b', label: 'B', format: 'date' }], rows: [{ a: 'x', b: new Date('2024-06-12') }] }],
   });
   const table = parsed.figures?.[0];
@@ -497,7 +450,7 @@ test('a table column may be a date column, and an unquoted YAML date in a cell s
 test('`quoteComparison`, the earlier name, parses as `quotes`, with no limit of four', () => {
   const quote = (n: number) => ({ text: `Quote ${n}`, speaker: `Speaker ${n}`, source: 1 });
   const figures = [{ kind: 'quoteComparison', id: 'old-name', question: 'Who said what?', quotes: [1, 2, 3, 4, 5].map(quote) }];
-  const parsed = factFrontmatterSchema.parse({ claim: 'c', status: 'complicated', figures });
+  const parsed = factSchema.parse({ figures });
   assert.equal(parsed.figures?.[0].kind, 'quotes');
   assert.equal(parsed.figures?.[0].kind === 'quotes' && parsed.figures[0].quotes.length, 5);
 });
@@ -518,7 +471,7 @@ test('a bar chart\'s rows give `value`, or with `series` a `values` map; only se
 });
 
 test('a dumbbell\'s end labels may be bare YAML years, kept as text', () => {
-  const parsed = factFrontmatterSchema.parse(figureExamplesFrontmatter());
+  const parsed = factSchema.parse(figureExamplesFrontmatter());
   const dumbbell = parsed.figures?.find(f => f.kind === 'barChart' && f.id === 'pre-vra-registration');
   assert.ok(dumbbell?.kind === 'barChart');
   assert.deepEqual(dumbbell.items[0].labels, { earlier: '1958', latest: '1964' });
@@ -553,4 +506,14 @@ test('an estimate chart on a log axis or switching groups checks its settings', 
   assert.match(messages({ switchGroups: true, estimates: [row('a', 2, 'A'), row('b', 3)] }).join(), /every estimate needs a `group`/);
   assert.match(messages({ switchGroups: true, defaultGroup: 'C', estimates: [row('a', 2, 'A'), row('b', 3, 'B')] }).join(), /not one of the estimates' groups/);
   assert.match(messages({ groupLabel: 'Compare', estimates: [row('a', 2, 'A'), row('b', 3, 'B')] }).join(), /needs `switchGroups`/);
+});
+
+test('a quote file gives a source\'s words and where they are from; a speaker is optional, and nothing else is accepted', () => {
+  const quote = { quote: 'Words.', stance: 'supports', title: 't', url: 'https://example.org/a', publisher: 'p', date: '2024' };
+  assert.equal(quoteFileSchema.safeParse(quote).success, true);
+  assert.equal(quoteFileSchema.safeParse({ ...quote, speaker: 'A minister', question: 'Is it so?', position: 'Government' }).success, true);
+  assert.equal(quoteFileSchema.safeParse({ ...quote, claim: 'c' }).success, false, 'strict');
+  assert.equal(quoteFileSchema.safeParse({ ...quote, id: 'a' }).success, false, 'its id is its file name');
+  assert.equal(quoteFileSchema.safeParse({ ...quote, url: 'https://example.org/data.xlsx' }).success, false, 'a page, not a data file');
+  assert.equal(quoteFileSchema.safeParse({ ...quote, quote: undefined }).success, false, 'the words are required');
 });

@@ -39,7 +39,8 @@ export function checkDerivedFigures(data: Record<string, unknown>): { verified: 
       }
       result = Number((100 - c.percent).toFixed(c.decimals));
     } else {
-      const series = data.series as { readings?: Array<{ id: string; lines: Array<{ name: string; points: Array<{ period: string; value: number }> }> }> } | undefined;
+      // A chart file's series is filed as its one additional series (lib/content/load.ts, chartAsFact).
+      const series = (data.series ?? (data.additionalSeries as unknown[] | undefined)?.[0]) as { readings?: Array<{ id: string; lines: Array<{ name: string; points: Array<{ period: string; value: number }> }> }> } | undefined;
       const points = series?.readings?.find(r => r.id === c.reading)?.lines.find(l => l.name === c.line)?.points.filter(p => Number(p.period) >= c.from && Number(p.period) <= c.to);
       if (!points?.length || points.length !== c.to - c.from + 1 || new Set(points.map(p => p.period)).size !== points.length) throw new Error(`Incomplete annual series for ${c.figure}`);
       result = Math.round(points.reduce((n, p) => n + p.value, 0) / points.length / c.roundTo) * c.roundTo;

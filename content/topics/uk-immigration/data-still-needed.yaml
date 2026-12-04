@@ -1,0 +1,96 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: immigration-against-the-long-run
+  needed:
+    - measure: Net migration per head on a common definition for the UK and other high-income countries, for the same years
+      why: The OECD publishes comparable permanent-type inflows, not net migration. The UN and World Bank series does publish net migration, but it puts the UK at about half the ONS figure for 2023, so it cannot be set beside ONS data without reconciliation.
+    - measure: Annual net migration by nationality and by reason before mid-2019 on the administrative-data method
+      why: ONS splits net migration by reason only from the year ending June 2019, so the route mix of earlier rises (such as the 2000s) cannot be shown on the same basis.
+    - measure: A long-run series of the share of the public wanting immigration reduced, on one question wording
+      why: The Ipsos tracker gives preferred levels only since 2015; longer series use different questions, so the report can give the latest reading and the direction of change but not a consistent line set against migration levels.
+    - measure: Projected old-age ratios for other ageing countries under their own migration variants
+      why: Without them the report cannot say whether the UK's ageing under each migration assumption is typical.
+- area: work-and-study-routes
+  needed:
+    - measure: Earnings and employment of Graduate route holders beyond their first year, and of those who later switched to work routes, against UK graduates over the same years
+      why: The only published comparison is first-year earnings for people who started before April 2022, so whether the route’s graduates catch up with or fall behind UK graduates is unknown.
+    - measure: Workers employed by sponsors whose licences were revoked, by sector and by reason for revocation
+      why: The official revocation series counts licences only. Without the sector, the reason or the number of workers affected, it cannot show how much of the rise was care-sector exploitation rather than paperwork failures elsewhere.
+    - measure: Prevalence of exploitation among sponsored care workers, with a visa-route flag in modern-slavery and labour-enforcement data
+      why: The Migration Advisory Committee described exploitation on the care route, but helpline and referral data do not record visa route, so its scale cannot be measured.
+    - measure: Medical school places and doctors joining the UK register by place of qualification, as annual series alongside overseas recruitment
+      why: Whether domestic training of doctors was capped while overseas recruitment rose is central to the training argument; the GMC and NHS England sources could not be retrieved for this report, so the doctor side rests on OECD stock figures.
+- area: immigration-economy-and-public-finances
+  needed:
+    - measure: A lifetime fiscal estimate covering every post-Brexit route — students, Graduate route, family, refugees and humanitarian schemes — on one method
+      why: The only route-level estimates cover Skilled Worker and Partner cohorts; a total for the post-2021 inflow, which the cost claims are about, does not exist.
+    - measure: Earnings and employment by visa route over years since arrival, including after settlement
+      why: HMRC cohort data are split only by EU and non-EU nationality, and the Home Office route snapshot is a single year, so whether low-paid routes catch up is not measured.
+    - measure: Net migration per head for the G7 over 2019–2025 on a common definition
+      why: Needed beside the GDP-per-head comparison to see whether the countries that stalled were the high-migration ones.
+    - measure: Any study attributing the 2019–2025 stall in UK GDP per head among migration, the pandemic, the energy shock and other causes
+      why: The chart shows timing only; the OBR scenarios are forward-looking models, not an attribution of what happened.
+    - measure: Migrants' actual use of public services (health, schools, social care) by route
+      why: Every fiscal model reviewed assumes migrants use services like residents of the same age, because the data do not exist.
+    - measure: The borrowing effect of the OBR's March 2026 net migration revision
+      why: The OBR reports the revision's effect on population and potential output, but no borrowing figure for it was found.
+    - measure: Total university income by source, so international fees can be expressed as a share of income
+      why: The HESA table used here covers fee income only.
+    - measure: The share of UK patents or inventors who were born abroad
+      why: No UK birthplace-based measure was found; the founders figure covers only the 100 fastest-growing companies.
+- area: immigration-housing-and-public-services
+  needed:
+    - measure: Registered patients per fully qualified FTE GP in England, monthly from September 2015
+      why: This is the direct test of whether GP numbers have kept pace with a growing population. NHS England Digital publishes both counts in its General Practice Workforce bulletin, but its site refuses automated download and the hand-saved copy is the series index page, which holds no figures.
+    - measure: Hospital activity and waiting lists per head of population, 2010–2026
+      why: No measure of hospital demand per person was gathered, so the report cannot say whether hospital pressure grew faster than the population.
+    - measure: A UK estimate of immigration's effect on private rents
+      why: The review behind the 4–6% house-price estimate draws its rent evidence from other countries, and the Migration Observatory says research gives "limited insight into the magnitude" of the effect on private rents, where recent migrants are concentrated.
+    - measure: Real day-to-day NHS spending per head in England, annual since 2010
+      why: The OBR's per-person spending chart and the think-tank series that would give this are behind sites that refuse automated download, so health spending appears here only as quoted totals for 2000 and 2022.
+    - measure: School place pressure by local authority (pupils against capacity)
+      why: National pupil numbers are falling, but pressure from migration can be local; no local-authority capacity data were gathered.
+- area: settlement-and-migrant-status
+  needed:
+    - measure: An official count of people holding indefinite leave to remain, by route, nationality and year granted
+      why: The Home Office and ONS publish grants, not holders, so every statement about how many people a change to existing indefinite leave would reach rests on one research estimate with a range of 621,000 to 820,000.
+    - measure: Employment, earnings, benefit receipt and social-housing tenancy of people with indefinite leave, by route and years since settlement
+      why: The fiscal case for and against changing settlement turns on what happens after settlement; only proxies exist (Universal Credit by recorded status, new social lettings by nationality), and neither isolates indefinite-leave holders reliably.
+    - measure: The Home Office settlement forecast for 2025–2030 by year and route, as data
+      why: The command paper publishes the totals and the 2028 peak in text, but the year-by-year and route-by-route forecast appears only as a chart image, so it cannot be plotted here.
+    - measure: How many people are subject to no recourse to public funds, and how many of them are children
+      why: No official count exists; council spending on families with no recourse is measured only among councils that report to the NRPF Network.
+    - measure: A comparison of standard waits for permanent residence across high-income countries from official sources
+      why: The statement that a ten-year baseline would make the UK an outlier comes from a parliamentary committee and a research group; a country-by-country table from each government's rules would let a reader check it.
+    - measure: Evidence on whether longer waits for settlement change where skilled workers choose to go, or prompt people already in the UK to leave
+      why: The available studies are of refugees and family migrants once in a country; the Migration Observatory says the effect on migration decisions is "impossible to predict".
+- area: integration-outcomes
+  needed:
+    - measure: Net fiscal contribution by country of birth and by generation, UK
+      why: No UK body publishes the annual or lifetime net fiscal contribution of immigrants and their children by country or region of origin, so the Danish, Dutch and Norwegian figures are the only ones available and come from countries whose immigrant intakes differ from the UK's.
+    - measure: Employment, earnings and school results by migrant generation, UK
+      why: The Census does not record parents' country of birth, and the official employment and GCSE series are by ethnicity, which mixes immigrants with UK-born people whose families arrived generations ago. Whether gaps close between the first and second generation cannot be read from them.
+    - measure: Published Index of Dissimilarity values and an isolation (exposure) index by ethnic group, 1991–2021
+      why: Catney and colleagues publish their segregation values only as a chart image, and the dissimilarity index measures evenness, not how many of a group's neighbours belong to the same group. An isolation index for the Pakistani and Bangladeshi groups would show whether neighbourhood exposure moved differently from evenness as those groups grew.
+    - measure: A current measure of ethnic segregation between schools
+      why: The only school-level measure found covers 2011 to 2016.
+    - measure: A repeated survey of social attitudes by religion and migrant generation, UK
+      why: The attitude evidence by religion is two one-off polls and one small 2009 academic survey. No British Social Attitudes or European Social Survey series by religion and generation was found, so whether attitudes change between generations cannot be tracked.
+    - measure: Local trust and cohesion measured against the local pace of immigration
+      why: The research reviewed relates trust to the level of ethnic diversity, not to how fast an area's population changed through immigration.
+    - measure: Denmark's net-contribution analysis for 2020 onwards
+      why: The latest edition found covers 2019; a combined 2020–2021 update was announced but not found published.
+    - measure: Foreign-born share of England and Wales for 1961–1991 in a published table
+      why: The ONS publishes the 1961, 1971, 1981 and 1991 Census shares only as a chart image, so the series here shows only the years the ONS states in text.
+- area: crime-terrorism-and-group-exploitation
+  needed:
+    - measure: Ethnicity, nationality and country of birth of suspects and convicted offenders in group-based child sexual exploitation, England and Wales, recorded for nearly all cases
+      why: Ethnicity is missing for about two-thirds of suspects in the national police datasets, so the over-representation found in three force areas can neither be confirmed nor ruled out nationally.
+    - measure: Sexual-offence (and child sexual offence) convictions by ethnicity per head of population, England and Wales, recent years
+      why: The Ministry of Justice's published ethnicity tables give counts of prosecutions and convictions, not rates per head, and do not separate offences against children or offences committed in groups; the ethnicity-facts-and-figures page found runs only to 2017.
+    - measure: Convictions by nationality and detailed offence, adjusted for age and sex, England and Wales, 2018 onwards
+      why: The Ministry of Justice publishes no convictions by nationality. Broad offence groups by nationality are known only from freedom-of-information releases, not adjusted for age; a request for detailed offences was refused, the Information Commissioner ordered its release in June 2026, and the Ministry of Justice has appealed.
+    - measure: Offending by generation (people born in the UK to immigrant parents), United Kingdom
+      why: Denmark publishes rates for immigrants and their descendants separately; UK crime statistics record nationality only, so there is no British equivalent.
+    - measure: Findings of the Independent Inquiry into Grooming Gangs and outcomes of Operation Beaconport
+      why: Both began in 2026; no findings had been published by October 2026.

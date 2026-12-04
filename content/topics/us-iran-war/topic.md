@@ -7,20 +7,9 @@ tags: [USA, Foreign policy]
 # The first chart shows how big the issue is; together they represent every
 # viewpoint with a strong chart it relies on. See AUTHORING.md, "Home-page preview charts".
 previewCharts:
-  - fact: human-and-financial-costs-of-the-war
-    chart: us-deaths-earlier-wars
-  - fact: iran-nuclear-programme
-    chart: sixty-percent-stock
-  - fact: iran-government-and-its-people
-    chart: ihrngo-executions-series
-  - fact: decisions-law-and-diplomacy
-    chart: series
-dataOrder:
-  - iran-nuclear-programme
-  - decisions-law-and-diplomacy
-  - human-and-financial-costs-of-the-war
-  - iran-actions-abroad
-  - iran-government-and-its-people
-  - oil-shipping-and-prices
-  - outside-attempts-to-change-hostile-regimes
+  - chart: us-deaths-earlier-wars
+  - chart: sixty-percent-stock
+  - chart: ihrngo-executions-series
+  - chart: house-votes-to-end-the-war
+  - chart: inspections
 ---

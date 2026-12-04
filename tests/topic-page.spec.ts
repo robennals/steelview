@@ -108,14 +108,14 @@ test('a card\'s chart opens in a sheet over its viewpoint', async ({ page }) => 
 });
 
 // A reader can arrive on an observation's own address (a shared link, or a
-// chart on the home page). Its sheet opens over the report, and Close leaves
-// it onto the report, not off the page.
+// chart on the home page). Its sheet opens over the topic, and Close leaves
+// it onto the topic, not off the page.
 test('arriving at an observation\'s address opens its chart\'s sheet, which closes onto the topic', async ({ page }) => {
   await page.goto(ASYLUM);
   const first = await openViewpoint(page, 'refuge');
   const href = await first.locator('.sv-deck__card').first().getByRole('link', { name: 'Explore this data' }).getAttribute('href');
   // The observation's own address on the topic page, not a report page.
-  expect(href).toMatch(/^#asylum-claims-and-decisions--[a-z0-9-]+$/);
+  expect(href).toMatch(/^#small-boat-decisions--[a-z0-9-]+$/);
   // A new tab, as a shared link opens in: on this page it would be a jump within it.
   const arrived = await page.context().newPage();
   await arrived.goto(`${ASYLUM}${new URL(href!, 'http://x').hash}`);
@@ -183,7 +183,7 @@ test('a card\'s "Explore this data" opens its chart alone, at the observation it
   // Titled with the chart it opened, not its collection.
   await expect(sheet.locator('.sv-modal__title')).toHaveText(await card.locator('.sv-graph-heading').first().innerText());
   await expectChartAlone(sheet);
-  await expect(page).toHaveURL(new RegExp(`${ASYLUM}#removals-and-what-stops-them--[a-z0-9-]+$`));
+  await expect(page).toHaveURL(new RegExp(`${ASYLUM}#refused-cohorts--[a-z0-9-]+$`));
 
   await page.keyboard.press('Escape');
   await expect(page.locator('dialog[open]')).toHaveCount(0);
@@ -196,12 +196,12 @@ test('a card\'s "Explore this data" opens its chart alone, at the observation it
 // `sixty-percent-growth` is on a chart the `nuclear` viewpoint's first card
 // is made with; `sixty-is-not-ninety` is on a chart no card shows.
 test('an observation\'s address opens the chart it is about, alone, if a card shows that chart', async ({ page }) => {
-  await page.goto('/topics/us-iran-war#iran-nuclear-programme--sixty-percent-growth');
+  await page.goto('/topics/us-iran-war#sixty-percent-stock--sixty-percent-growth');
   const sheet = page.locator('dialog[open]');
   await expectChartAlone(sheet);
   await expect(sheet.locator('.sv-modal__title')).toHaveText("Iran's uranium enriched to 60%");
 
-  await page.goto('/topics/us-iran-war#iran-nuclear-programme--sixty-is-not-ninety');
+  await page.goto('/topics/us-iran-war#enrichment-levels--sixty-is-not-ninety');
   await expect(page.getByRole('heading', { name: 'Viewpoints', level: 2 })).toBeVisible();
   await expect(page.locator('dialog[open]')).toHaveCount(0);
 });
@@ -279,9 +279,9 @@ test('on a phone, a short bar chart takes the height it needs, neither clipped n
   }
 });
 
-// `immigration-against-the-long-run/series` is the `economic-cost` viewpoint's first card.
+// `uk-migration` is the `economic-cost` viewpoint's first card.
 test('a chart\'s sheet is the data: its chart opens nothing more, and has its controls', async ({ page }) => {
-  const chart = await openChart(page, 'immigration-against-the-long-run', 'series');
+  const chart = await openChart(page, 'uk-migration', 'uk-migration');
   const sheet = page.locator('dialog[open]');
   await expect(chart).toBeVisible();
   await expect(sheet.locator('.sv-walk__explore')).toHaveCount(0);
@@ -294,7 +294,7 @@ test('a chart\'s sheet is the data: its chart opens nothing more, and has its co
   await expect(chart.locator('table').first()).toBeVisible();
 });
 
-// `work-and-study-routes/sponsor-revocations` has two readings, and is the
+// `sponsor-revocations` has two readings, and is the
 // `blame-underinvestment` viewpoint's third card.
 test('a card\'s chart with several readings opens in full with its "Show as" switch', async ({ page }) => {
   await page.goto(TOPIC);
@@ -308,21 +308,21 @@ test('a card\'s chart with several readings opens in full with its "Show as" swi
 
   const sheet = page.locator('dialog[open]');
   await expectChartAlone(sheet);
-  await expect(page).toHaveURL(/#work-and-study-routes--/);
+  await expect(page).toHaveURL(/#sponsor-revocations--/);
   // Its "Show as" dropdown offers every reading.
   await sheet.getByRole('button', { name: /^Show as:/ }).filter({ visible: true }).click();
   const showAs = sheet.getByRole('group', { name: 'Show as' }).filter({ visible: true });
   await expect(showAs.getByRole('button')).toHaveText(['Licences revoked and revocation rate', 'Registered sponsors']);
   await showAs.getByRole('button', { name: 'Registered sponsors' }).click();
-  await expect(sheet.locator('[id="work-and-study-routes--chart-sponsors"]')).toBeVisible();
-  await expect(sheet.locator('[id="work-and-study-routes--chart-revocations"]')).toBeHidden();
+  await expect(sheet.locator('[id="sponsor-revocations--chart-sponsors"]')).toBeVisible();
+  await expect(sheet.locator('[id="sponsor-revocations--chart-revocations"]')).toBeHidden();
   // Its sources and its "About this chart" come with it.
   await expect(sheet.locator('.sv-chart__about').filter({ visible: true }).first()).toBeVisible();
 });
 
 test('a pop-up closes around its chart, a graph keeping a wide shape, in the middle of the screen', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
-  await page.goto(`${ASYLUM}#asylum-claims-and-decisions--chart-series`);
+  await page.goto(`${ASYLUM}#people-claiming-asylum-in-the-uk--chart-people-claiming-asylum-in-the-uk`);
   const sheet = page.locator('dialog[open] .sv-modal__panel');
   const bottom = async (locator: Locator) => { const box = (await locator.boundingBox())!; return box.y + box.height; };
   // A sheet is shown only once its chart has arrived, and so has its final size.
@@ -343,7 +343,7 @@ test('a pop-up closes around its chart, a graph keeping a wide shape, in the mid
   // Rows of bars keep their own height, and the sheet closes around them too.
   // A fresh load each time, so the sheet measured is the one just opened.
   await page.goto('/');
-  await page.goto(`${ASYLUM}#removals-and-what-stops-them--chart-detention-issues`);
+  await page.goto(`${ASYLUM}#detention-issues--chart-detention-issues`);
   await settled();
   const bars = sheet.locator('.sv-comparison');
   expect(await bottom(sheet) - await bottom(bars.locator('.sv-comparison__scale'))).toBeLessThan(80);
@@ -355,14 +355,14 @@ test('a pop-up closes around its chart, a graph keeping a wide shape, in the mid
 
   // Rows that open fit whole too: the last row's tap target does not reach past the chart and make it scroll.
   await page.goto('/');
-  await page.goto('/topics/us-iran-war#human-and-financial-costs-of-the-war--deaths-in-the-thousands');
+  await page.goto('/topics/us-iran-war#iranian-deaths-by-counter--deaths-in-the-thousands');
   await settled();
   await expect(sheet.locator('.sv-row-detail').first()).toBeVisible();
   expect(await sheet.locator('.sv-slide').evaluate(slide => slide.scrollHeight - slide.clientHeight)).toBe(0);
 });
 
 test('a chart\'s subtitle line in its sheet opens its More panel', async ({ page }) => {
-  const chart = await openChart(page, 'immigration-against-the-long-run', 'series');
+  const chart = await openChart(page, 'uk-migration', 'uk-migration');
   const about = chart.locator('.sv-chart__about').first();
   await expect(about).toBeVisible();
   await expect(about).not.toHaveAttribute('open');
@@ -406,6 +406,23 @@ test('a source\'s quote picks out the passage the claim rests on', async ({ page
   await expect(popup.locator('blockquote mark').filter({ hasText: 'more small boats leaving from Belgium' })).toBeVisible();
   // The highlight ends at its words, not the space after them.
   for (const text of await popup.locator('blockquote mark').allTextContents()) expect(text).toBe(text.trim());
+});
+
+// A footnote opens just the quotes its claim cites, and leads on to every quote.
+test('a claim\'s footnote shows only the quotes it cites, and "See all quotes" opens the whole list over the page', async ({ page }) => {
+  await page.goto(ASYLUM);
+  const viewpoint = await openViewpoint(page, 'bar-and-remove');
+  await viewpoint.locator('.sv-deck__card').nth(2).locator('.sv-deck__reasoning a.sv-source-marker').first().click();
+  const popup = page.locator('dialog[open]');
+  // "The boats set off from France and Belgium" cites two Migration Observatory quotes.
+  await expect(popup.locator('figure.sv-source')).toHaveCount(2);
+  await expect(popup.locator('figure.sv-source figcaption').first()).toContainText('Migration Observatory');
+  await popup.getByRole('link', { name: 'See all quotes' }).click();
+  // The pop-up gives way to the list: one dialog, the quotes chart, in full.
+  const sheet = page.locator('dialog[open]');
+  await expect(sheet).toHaveCount(1);
+  await expect(sheet.locator('.sv-quote-browser .sv-graph-heading')).toHaveText('Every quote on this topic');
+  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText(/^Showing (\d+) of \1 quotes$/);
 });
 
 test.describe('a slideshow viewpoint on a phone', () => {
@@ -477,11 +494,13 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await page.locator(`${SLIDES_VIEWPOINT} .sv-row__toggle`).click(headCorner);
     const line = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).first().locator('.sv-deck__reasoning');
     await expect(line.locator('a.sv-cite')).toHaveCount(0);
-    const marker = line.locator('a.sv-source-marker').first();
-    await expect(marker).toHaveText('1');
+    // A claim citing quotes; one about data a card's chart draws opens that chart instead (below).
+    const marker = line.locator('a.sv-source-marker[data-sources]').first();
+    await expect(marker).toHaveText(/^\d+$/);
     await marker.click();
     const popup = page.locator('dialog[open]');
     await expect(popup.locator('.sv-modal__eyebrow')).toHaveText(/^Sources?$/);
+    await expect(popup.locator('blockquote mark').first()).toBeVisible();
     await expect(popup.locator('blockquote').first()).not.toBeEmpty();
     await expect(popup.locator('figcaption a').first()).toHaveAttribute('href', /^https?:/);
     await page.keyboard.press('Escape');
@@ -489,6 +508,21 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await expect(marker).toBeFocused();
   });
 
+
+  test('a claim about data a card\'s chart draws opens that chart, at the observation that shows it', async ({ page }) => {
+    await page.goto(SLIDES_TOPIC);
+    await page.locator(`${SLIDES_VIEWPOINT} .sv-row__toggle`).click(headCorner);
+    const marker = page.locator(`${SLIDES_VIEWPOINT} a.sv-source-marker:not([data-sources])`).first();
+    const address = (await marker.getAttribute('href'))!;
+    expect(address).toMatch(/^#[a-z0-9-]+--[a-z0-9-]+$/);
+    await marker.evaluate(element => (element as HTMLElement).click());
+    const [chart] = address.slice(1).split('--');
+    const sheet = page.locator('dialog.sv-modal');
+    await expect(sheet.locator(`[id="${chart}--chart-${chart}"]`)).toBeVisible();
+    // It opens alone, at the observation the claim cites, as a card's "Explore this data" does.
+    await expectChartAlone(sheet);
+    await expect(page).toHaveURL(new RegExp(`${address}$`));
+  });
 
   test('a card\'s point about a trend is drawn as a line over every year', async ({ page }) => {
     await page.goto(SLIDES_TOPIC);
@@ -650,17 +684,18 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(card.locator('.sv-deck__heading')).toContainText('Human-rights law stops removals');
   const quotes = card.locator('.sv-card-quotes');
   await expect(quotes.locator('.sv-chart__caption')).toContainText('What do the Home Office and others say human-rights law does to removals?');
-  // The Home Office's two quotes, stacked, and no slideshow within the slideshow.
+  // Just the two Home Office quotes its links file names, stacked, and no slideshow within the slideshow.
   await expect(quotes.locator('.sv-card-quotes__item')).toHaveCount(2);
   await expect(quotes.locator('.sv-card-quotes__item').first()).toContainText('Home Office');
   await expect(quotes.locator('.sv-carousel__dot')).toHaveCount(0);
-  await expect(quotes.locator('.sv-card-quotes__more')).toHaveText('2 of 6 quotes · See all');
-  // See all opens the whole collection, which a reader can filter.
+  await expect(quotes.locator('.sv-card-quotes__more')).toHaveText(/^2 of \d+ quotes · See all$/);
+  const total = (await quotes.locator('.sv-card-quotes__more').innerText()).match(/of (\d+) quotes/)![1];
+  // See all opens the topic's whole list of quotes, which a reader can filter.
   await quotes.locator('.sv-card-quotes__all').click();
   // The data, and only the data: not also a pop-up for the link that opens it.
   const sheet = page.locator('dialog[open]');
   await expect(sheet).toHaveCount(1);
-  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText('Showing 6 of 6 quotes');
+  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText(`Showing ${total} of ${total} quotes`);
   await expect(sheet.locator('.sv-quote-browser').getByRole('button', { name: 'Search quotes and speakers' })).toHaveCount(1);
   // Opened from See all, the card's two quotes come first, outlined, in the card's order.
   const items = sheet.locator('.sv-quote-browser__item');
@@ -679,16 +714,18 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(sheet.locator('.sv-quote-browser__item[data-highlighted]')).toHaveCount(1);
 });
 
-// us-vote-by-mail quotes in two reports: the Supreme Court in Watson v. RNC, and
-// research on whether rule changes move trust in results. The Watson quotes
-// are the `election-day-receipt` viewpoint's first card.
-test('a quotes chart opened in full lists every quote on its topic, which a reader can narrow to one question', async ({ page }) => {
-  await openChart(page, 'ballot-deadlines-and-counting-speed', 'watson', '/topics/us-vote-by-mail');
+// us-vote-by-mail's quotes include the Supreme Court in Watson v. RNC and
+// research on whether rule changes move trust in results, each answering a
+// question of its own. The Watson quotes are the `election-day-receipt`
+// viewpoint's first card.
+test('the topic\'s one chart of quotes lists every quote on it, which a reader can narrow to one question', async ({ page }) => {
+  await openChart(page, 'quotes', 'quotes', '/topics/us-vote-by-mail');
   const quotes = page.locator('dialog[open] .sv-quote-browser');
   await expect(quotes.locator('.sv-graph-heading')).toHaveText('Every quote on this topic');
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 5 of 5 quotes');
+  await expect(quotes.locator('.sv-control__status')).toHaveText(/^Showing (\d+) of \1 quotes$/);
+  const total = (await quotes.locator('.sv-control__status').innerText()).match(/of (\d+)/)![1];
   // Each question is a line of the Question dropdown.
   await quotes.getByRole('button', { name: 'Question: All' }).click();
   await quotes.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /Watson v\. RNC/ }).click();
-  await expect(quotes.locator('.sv-control__status')).toHaveText('Showing 3 of 5 quotes');
+  await expect(quotes.locator('.sv-control__status')).toHaveText(`Showing 3 of ${total} quotes`);
 });

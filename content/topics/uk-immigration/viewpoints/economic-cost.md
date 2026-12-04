@@ -10,11 +10,11 @@ More people moved to Britain in each year from 2021 to 2024 than in any year sin
 
 ### More people make the economy bigger, but barely make anyone richer
 
-Since 2019, output per person has barely moved, even as the economy as a whole grew. The budget watchdog expects no more: in its scenarios, migration moves output per person by under 1%, up or down, and extra migrants leave output per person lower if buildings and equipment do not keep up, which public investment does not do straight away. While Canada and Germany stalled too, so migration is not the only cause, a bigger economy is not a richer people.
+Since 2019, output per person has barely moved, even as the economy as a whole grew. The budget watchdog expects no more: in its scenarios, migration moves output per person by under 1%, up or down, and extra migrants leave output per person lower if buildings and equipment do not keep up, which public investment does not do straight away. Migration may not be the only cause, but a bigger economy is not a richer people.
 
 ### Migration is expected to add half of England's new households, and building falls short
 
-Migration accounts for just over half of the extra households expected in England, yet England is adding fewer homes each year than the households projected. About a third of private renters were born abroad, and rent growth dropped to less than half its peak as net migration fell. While immigration explains only a small part of the long rise in house prices, in countries like Britain it raises rents more than prices, and rent is what young people without a home of their own pay.
+Migration accounts for just over half of the extra households expected in England, yet England is adding fewer homes each year than the households projected. About a third of private renters were born abroad, and rents rose 3.8% in the year to September 2026, after net migration fell. While immigration explains only a small part of the long rise in house prices, in countries like Britain it raises rents more than prices, and rent is what young people without a home of their own pay.
 
 ### Low-paid routes bring people who cost more than they pay in
 
@@ -22,7 +22,7 @@ Skilled workers outside health and care are a large gain to the public purse. Bu
 
 ### The fall in numbers rests on rules a future government can undo
 
-Net migration has fallen by about four-fifths from its peak, and the net flow for work and study fell as visa rules tightened. A future minister can loosen those rules again, and promises have failed before: since the 2010 pledge, net migration has reached the promised "tens of thousands" only in 2020, during Covid, and later Conservative and Labour pledges named no number.
+Net migration has fallen by about four-fifths from its peak, and the net flow for work and study fell as visa rules tightened. A future minister can loosen those rules again, and promises have failed before: since the 2010 pledge, net migration has reached the promised "tens of thousands" only in 2020, during Covid, and Conservative and Labour pledges since 2019 named no number.
 
 ### So Parliament should set a binding cap and lengthen the wait to settle
 

@@ -8,9 +8,6 @@
 import type { Fact } from '@/lib/content/types';
 
 export const figureExamplesFact: Fact = {
-  "title": "Every figure kind, in reading order",
-  "claim": "A fixture fact that places a series, a comparison, a body section and one figure of every kind.",
-  "status": "complicated",
   "sources": [
     {
       "stance": "supports",

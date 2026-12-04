@@ -1,0 +1,12 @@
+quote: |-
+  WCS_03: Value of Windrush Compensation Scheme payments made
+
+  Quarter/Month | Cumulative amount paid | Cumulative Number of Preliminary claims paid | Cumulative number of claims receiving payment* | Cumulative Number of Primary claims receiving payment | Cumulative Number of Estate claims receiving payment | Cumulative Number of Close Family claims receiving payment | Cumulative amount Offered | Cumulative Number of Preliminary offers made | Cumulative number claims receiving value offer | Cumulative No. of Primary claims receiving value offer | Cumulative No. of Estate claims receiving value offer | Cumulative No. of Close Family claims receiving value offer | Cumulative number claims receiving value offer or a zero entitlement | Cumulative No. of Primary claims receiving value offer or a zero entitlement | Cumulative No. of Estate claims receiving value offer or a zero entitlement | Cumulative No. of Close Family claims receiving value offer or a zero entitlement
+  Aug-2026 | £133,475,539.07 | 2,048 | 4,221 | 2,289 | 238 | 1,694 | £138,849,799.48 | 1,947 | 4,294 | 2,316 | 246 | 1,732 | 10,756 | 6,044 | 1,145 | 3,567
+stance: supports
+title: "Windrush Compensation Scheme data: August 2026 (data tables)"
+url: https://www.gov.uk/government/statistics/windrush-compensation-scheme-data-august-2026
+fileUrl: https://assets.publishing.service.gov.uk/media/6ae1e5317fe45a08a4036e7b/windrush-compensation-scheme-data-tables-aug-2026.ods
+localFile: datasets/assets.publishing.service.gov.uk/windrush-compensation-scheme-data-tables-aug-2026.ods
+publisher: Home Office
+date: 2026-10-29

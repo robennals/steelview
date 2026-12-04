@@ -10,7 +10,7 @@ Asylum claims passed their 2002 peak and reached record levels in 2024 and 2025.
 
 ### Albanian claims stayed low once Britain began refusing and returning Albanians
 
-In December 2022 Britain signed a returns deal with Albania, then began refusing nearly all Albanian claims and sending people home, all inside the ECHR. Albanian claims stayed low, and by 2026 were the lowest since 2012. They fell by every route, so people did not just switch from boats to another way of claiming, though the count covers only people who claim asylum, not anyone who comes without claiming. While the first fall came before the deal, the deal and the refusals are plausibly a major reason the numbers stayed low.
+In December 2022 Britain signed a returns deal with Albania, then began refusing nearly all Albanian claims and sending people home, all inside the ECHR. Albanian claims stayed low, and by 2026 were the lowest since 2012. They fell by every route, so people did not just switch from boats to another way of claiming, though the count covers only people who claim asylum, not anyone who comes without claiming. While the first fall came before the deal, the deal is plausibly a major reason the numbers stayed low.
 
 ### Inside the ECHR, Britain has cut its decision queue and is refusing far more claims
 

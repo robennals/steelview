@@ -26,7 +26,7 @@ Skilled workers on the main visa earn a median of £56,600 a year, and the gover
 
 ### A longer wait would cost these families more, for years longer
 
-A single skilled worker pays about £9,900 in fees before settling after five years, and would pay £16,900 over ten. Until they settle, they are barred from most benefits, however long they have worked and paid tax.
+A single skilled worker pays about £9,900 in fees before settling after five years, and would pay £16,900 over ten. Until they settle, they are usually barred from most benefits, however long they have worked and paid tax.
 
 A ten-year wait would make Britain an outlier among rich countries, where five years is usual. And Britain has wronged lawful residents before: in the Windrush scandal, people with every right to be here were detained, removed and denied work and homes. While those victims already had the right to stay, which people on a path do not yet have, it shows how the state's mistakes about status fall on families.
 

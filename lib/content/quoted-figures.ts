@@ -188,3 +188,37 @@ export function quoteCorpus(quotes: readonly string[]): QuoteCorpus {
   }
   return tokens;
 }
+
+/** A canonical figure as a number, its unit, and the step it is stated to: `5%` is 5, `%`, 1; `46000` is 46000, ``, 1000. */
+function parseFigure(token: string): { value: number; unit: string; step: number } | undefined {
+  const match = token.match(/^([£$€]?)(\d+(?:\.(\d+))?)(%|bn|mn|tn|k)?$/);
+  if (!match) return undefined;
+  const [, currency, digits, decimals, scale = ''] = match;
+  const trailing = decimals ? 0 : (digits.match(/0+$/)?.[0].length ?? 0);
+  return { value: Number(digits), unit: `${currency}${scale}`, step: decimals ? 10 ** -decimals.length : 10 ** Math.min(trailing, digits.length - 1) };
+}
+
+/** Words before a figure that state a bound on it rather than its value. */
+const BELOW = /\b(?:under|below|less than|fewer than|up to|no more than|at most)\s*$/i;
+const ABOVE = /\b(?:over|above|more than|at least|exceeding)\s*$/i;
+
+/**
+ * Whether a figure a claim states is backed by a figure in `corpus`, allowing
+ * the claim to round for readability: a figure is backed by any source figure
+ * of the same unit that rounds to it at the precision it is written to (`about
+ * 5%` by 5.2%, `46,000` by 45,755), and a bound by any figure on its side of
+ * it, within a factor of ten (`under 1%` by 0.65%). `before` is the claim's
+ * text just before the figure, which says whether it is a bound.
+ */
+export function backedRoughly(figure: string, before: string, corpus: QuoteCorpus): boolean {
+  if (quotedSomewhere(figure, corpus)) return true;
+  const stated = parseFigure(canonical(figure));
+  if (!stated) return false;
+  return [...corpus].some(token => {
+    const source = parseFigure(token);
+    if (!source || source.unit !== stated.unit) return false;
+    if (BELOW.test(before)) return source.value < stated.value && source.value >= stated.value / 10;
+    if (ABOVE.test(before)) return source.value > stated.value && source.value <= stated.value * 10;
+    return Math.abs(source.value - stated.value) <= stated.step / 2 + 1e-9;
+  });
+}

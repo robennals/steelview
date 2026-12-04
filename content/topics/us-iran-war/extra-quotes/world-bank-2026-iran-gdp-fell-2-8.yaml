@@ -1,0 +1,14 @@
+quote: |-
+  GDP growth (annual %) - Iran, Islamic Rep. …
+
+  Selected Countries and Economies
+
+  Country | Most Recent Year | Most Recent Value
+  Iran, Islamic Rep. | 2025 | -2.8
+stance: supports
+title: "World Development Indicators: GDP growth (annual %), Iran"
+url: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IR
+fileUrl: https://api.worldbank.org/v2/country/IRN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100
+localFile: datasets/api.worldbank.org/ny-gdp-mktp-kd-zg-iran.json
+publisher: World Bank
+date: 2026-10-08

@@ -6,7 +6,7 @@ Abolish permanent settlement, even for people who already have it, and aim for m
 
 ### A wave of permanent settlement is about to arrive
 
-Settlement, or indefinite leave to remain, is the right to stay in Britain for life. The Home Office expects about 1.6 million people to settle by 2030, mostly from health and care, skilled-worker and Hong Kong visas issued since 2021. Once settled, a person can claim most of the benefits that people on temporary visas cannot. Voters should get to decide that before it happens.
+Settlement, or indefinite leave to remain, is the right to stay in Britain for life. The Home Office expects about 1.6 million people to settle by 2030, many of them from health and care, skilled-worker and Hong Kong visas issued since 2021. Once settled, a person can claim most of the benefits that people on temporary visas cannot. Voters should get to decide that before it happens.
 
 ### Settling low earners turns a working stay into a lifetime cost
 
@@ -24,7 +24,7 @@ While people with settlement outside the EU scheme were 2.7% of those on Univers
 
 ### Only more people leaving than arriving would undo the change
 
-Net migration added about 2.5 million people in 2021–24, and England is adding fewer homes each year than the households it expects. Lower arrivals would leave those people in place; only years in which more people leave than arrive would reverse it. Britain's past years of net emigration came when arrivals were a fraction of today's, but British citizens already leave on net, so arrivals need only fall below departures. While the population ages fastest with no net migration, most people wanted immigration reduced, and a country should not have to accept for ever a change it did not choose.
+Net migration added about 2.5 million people in 2021–24, and England is adding fewer homes each year than the households it expects. Lower arrivals would leave those people in place; only years in which more people leave than arrive would reverse it. Britain's past years of net emigration came when arrivals were a fraction of today's, but British citizens already leave on net, so arrivals need only fall below departures. While higher migration delays some of the costs of an ageing population, most people wanted immigration reduced, and a country should not have to accept for ever a change it did not choose.
 
 ### So replace settlement with renewable visas and keep benefits for citizens
 

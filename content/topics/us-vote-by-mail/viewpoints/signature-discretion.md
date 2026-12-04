@@ -22,7 +22,7 @@ In Washington, Black voters' ballots were rejected at four times white voters' r
 
 A federal court found that New Hampshire voters were not told their ballot had been rejected, and that the officials checking had no handwriting training or standards. Pennsylvania's top court ruled that its election law does not allow rejecting ballots because signatures do not match.
 
-While a federal appeals court let Texas go on rejecting ballots without notice, citing the risk of fraud, that was a short-term order, not a final ruling.
+While a federal appeals court let Texas go on rejecting ballots over signatures, citing the risk of fraud, that was a short-term order, not a final ruling.
 
 ### The answer is a better check, not no check
 

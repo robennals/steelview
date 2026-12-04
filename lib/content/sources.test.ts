@@ -27,8 +27,6 @@ function series(name: string, readingSources: boolean[]): Series {
 
 const fact: Fact = {
   id: 'example',
-  claim: 'c',
-  status: 'well-supported',
   body: 'b',
   sources: [source('fact-1'), source('fact-2')],
   series: series('main', [false, true]),

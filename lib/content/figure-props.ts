@@ -1,3 +1,4 @@
+import { QUOTES_CHART, quoteQuestion } from './quotes';
 import type * as R from '@/components/report';
 import { eventMarkers } from '@/components/topic/series-chart';
 import { aboutThisDataNote } from './figure-text';
@@ -42,7 +43,7 @@ export function figureContext(fact: Fact, asOf?: string, { panel = false } = {})
   };
 }
 
-/** The DOM id of a component figure: the same scheme as comparisons, so `#fact-<fact>/chart-<id>` resolves. */
+/** The DOM id of a component figure: the same scheme as comparisons, so `#chart-<chart>/chart-<id>` resolves. */
 export function figureDomId(fact: Pick<Fact, 'id'>, figureId: string): string {
   return `${fact.id}--chart-${figureId}`;
 }
@@ -365,7 +366,8 @@ type FigureQuote = FigureOf<'pullQuote'>['quote'] | FigureOf<'quotes'>['quotes']
 /** Quote ids are `<fact>--<figure id>-<n>`, one-based, so `quoteAnchor` stays unique on the page. */
 function quote(q: FigureQuote, n: number, f: { id: string }, c: FigureContext): R.Quote {
   return {
-    id: `${c.fact.id}--${f.id}-${n}`,
+    // The topic's chart of quotes names each by its file, so a card or a link can pick it out.
+    id: (c.fact.id === QUOTES_CHART && c.sources[q.sources[0] - 1]?.id) || `${c.fact.id}--${f.id}-${n}`,
     text: q.text,
     speaker: q.speaker,
     role: q.role,
@@ -398,6 +400,10 @@ function quotesOf(f: FigureOf<'quotes'>, c: FigureContext): R.Quote[] {
 export function topicQuotes(facts: Fact[], asOf?: string): R.Quote[] {
   return facts.flatMap(fact => {
     const context = figureContext(fact, asOf, { panel: true });
+    if (fact.id === QUOTES_CHART) {
+      // Its quotes answer questions of their own, or none.
+      return (fact.figures ?? []).flatMap(figure => (figure.kind === 'quotes' ? quotesOf(figure, context).map((q, i) => ({ ...q, tags: [quoteQuestion(fact, i)].filter((t): t is string => Boolean(t)) })) : []));
+    }
     return (fact.figures ?? []).flatMap(figure => (figure.kind === 'quotes' ? quotesOf(figure, context).map(q => ({ ...q, tags: [figure.question] })) : []));
   });
 }

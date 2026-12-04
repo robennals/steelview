@@ -28,15 +28,29 @@ function remarkEscapeHtml() {
 }
 
 /**
- * The href prefix that makes an ordinary markdown link a fact citation:
- * `[net migration reached 944,000](#fact-net-migration-2024/peak)`.
+ * The href prefix that makes an ordinary markdown link a citation of a chart:
+ * `[net migration reached 944,000](#chart-net-migration/peak)`, where `peak`
+ * is one of the chart's observations.
  *
- * Citations are deliberately plain markdown pointed at the anchor the fact
+ * Citations are deliberately plain markdown pointed at the anchor the chart
  * already has. No custom syntax means no second parser to keep in step with
  * remark, and authors write links they already know how to write.
  */
-const FACT_HREF_PREFIX = `#${anchorFor('fact', '')}`;
+const FACT_HREF_PREFIX = `#${anchorFor('chart', '')}`;
 const NEEDED_HREF = '#needed';
+
+/**
+ * The href prefix of a viewpoint's citation: the quotes that back a claim,
+ * `[most were granted protection](#quote-home-office-grants,unhcr-decisions)`.
+ */
+const QUOTE_HREF_PREFIX = `#${anchorFor('quote', '')}`;
+
+/** The quote ids `href` cites, or undefined if it is not a quote citation. */
+function citedQuoteIds(href: string): string[] | undefined {
+  if (!href.startsWith(QUOTE_HREF_PREFIX)) return undefined;
+  const ids = href.slice(QUOTE_HREF_PREFIX.length).split(',').filter(Boolean);
+  return ids.length > 0 ? ids : undefined;
+}
 
 /** The id cited by `href`, or undefined if it is not a fact citation. */
 function citedFactId(href: string): string | undefined {
@@ -59,11 +73,15 @@ function remarkMarkFactCitations({ footnotes, citationMarker }: Required<Pick<Re
     const markerKeys = new Map<Link, string>();
     visit(tree, 'link', (node: Link, index, parent) => {
       const factId = citedFactId(node.url);
-      if (node.url === NEEDED_HREF || factId) {
+      const quoteIds = citedQuoteIds(node.url);
+      if (node.url === NEEDED_HREF || factId || quoteIds) {
         if (!parent || index === undefined) return;
-        const marker = factId ? citationMarker?.(factId, node.url.slice(FACT_HREF_PREFIX.length).split('/')[1]) : undefined;
+        const section = factId ? node.url.slice(FACT_HREF_PREFIX.length).split('/')[1] : undefined;
+        const target: CitationTarget | undefined = quoteIds ? { quotes: quoteIds } : factId && section ? { chart: factId, section } : undefined;
+        const marker = target ? citationMarker?.(target, plainText(node)) : undefined;
+        // A claim about data a card's chart draws opens that chart; any other opens its quotes.
         const markers: Link[] = marker
-          ? [{ type: 'link', url: `#${marker.key}`, data: { hProperties: { className: ['sv-source-marker'], 'data-sources': marker.key, 'aria-label': `Source ${marker.label}` } }, children: [{ type: 'text', value: marker.label }] }]
+          ? [{ type: 'link', url: marker.href ?? `#${marker.key}`, data: { hProperties: { className: ['sv-source-marker'], ...(marker.href ? {} : { 'data-sources': marker.key }), 'aria-label': `${marker.href ? 'Chart' : 'Source'} ${marker.label}` } }, children: [{ type: 'text', value: marker.label }] }]
           : [];
         if (marker) markerKeys.set(markers[0], marker.key);
         parent.children.splice(index, 1, ...node.children, ...markers);
@@ -122,12 +140,16 @@ export type PanelTarget = {
   observation: string;
 };
 
+/** What a reader-facing citation names: the quotes that back it, or a chart's observation that shows it. */
+export type CitationTarget = { quotes: string[] } | { chart: string; section: string };
+
 type RenderOptions = {
   /**
-   * A cited claim's footnote marker, if it has one: the key its sources are
-   * read under, and the number it shows.
+   * A cited claim's footnote marker, if it has one, given what it cites and
+   * its words: the key its quotes are read under, the number it shows, and,
+   * for a chart, the address it opens instead.
    */
-  citationMarker?: (id: string, section: string | undefined) => { key: string; label: string } | undefined;
+  citationMarker?: (target: CitationTarget, phrase: string) => { key: string; label: string; href?: string } | undefined;
   /**
    * False leaves out `[n](#source-…)` footnotes: for a fact's prose shown away
    * from the fact, where the sources they point to are not on the page.
@@ -157,7 +179,7 @@ export async function renderMarkdown(md: string, slug: string, options: RenderOp
  *
  * Parsed with the same remark pipeline that renders the body rather than with
  * a regex, so what validation sees and what the reader sees can never drift:
- * a `#fact-…` inside a code span or an autolink-looking string is not a link
+ * a `#chart-…` inside a code span or an autolink-looking string is not a link
  * to remark and so is not a citation here either.
  */
 export function citedFactIds(md: string): string[] {
@@ -315,4 +337,20 @@ function rehypeGlossary({ namespace }: { namespace: string }) {
       ];
     });
   };
+}
+
+/**
+ * Every quote citation in a body, in document order, with duplicates kept:
+ * the quotes it names and the words it links. Parsed by remark, as
+ * `citedFactTargets` is, so validation sees what the reader sees.
+ */
+export function citedQuotes(md: string): Array<{ ids: string[]; phrase: string }> {
+  if (!md.trim()) return [];
+  const tree: Root = unified().use(remarkParse).use(remarkGfm).parse(md);
+  const found: Array<{ ids: string[]; phrase: string }> = [];
+  visit(tree, 'link', (node: Link) => {
+    const ids = citedQuoteIds(node.url);
+    if (ids) found.push({ ids, phrase: plainText(node) });
+  });
+  return found;
 }

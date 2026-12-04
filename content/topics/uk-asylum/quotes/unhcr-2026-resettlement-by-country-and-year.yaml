@@ -1,0 +1,98 @@
+quote: |-
+  year | coa_name | resettlement
+  1976 | Australia | 4374
+  1977 | Australia | 8124
+  1978 | Australia | 9597
+  1979 | Australia | 13450
+  1980 | Australia | 19954
+  1981 | Australia | 21847
+  1982 | Australia | 21917
+  1983 | Australia | 17054
+  1984 | Australia | 14769
+  1985 | Australia | 14850
+  1986 | Australia | 11840
+  1987 | Australia | 11101
+  1988 | Australia | 11076
+  1989 | Australia | 10887
+  1990 | Australia | 11948
+  1991 | Australia | 7745
+  1992 | Australia | 9981
+  1993 | Australia | 10930
+  1994 | Australia | 13554
+  1995 | Australia | 15407
+  1996 | Australia | 11099
+  1997 | Australia | 7815
+  1998 | Australia | 12559
+  1999 | Australia | 8403
+  2000 | Australia | 7327
+  2001 | Australia | 6657
+  2002 | Australia | 9172
+  2003 | Australia | 11854
+  2004 | Australia | 15967
+  2005 | Australia | 11638
+  2006 | Australia | 13436
+  2007 | Australia | 9622
+  2008 | Australia | 11005
+  2009 | Australia | 11080
+  2010 | Australia | 8516
+  2011 | Australia | 9226
+  2012 | Australia | 5933
+  2013 | Australia | 13169
+  2014 | Australia | 11573
+  2015 | Australia | 9386
+  2016 | Australia | 10586
+  2017 | Australia | 15115
+  2018 | Australia | 12706
+  2019 | Australia | 18240
+  2020 | Australia | 3687
+  2021 | Australia | 3343
+  2022 | Australia | 17327
+  2023 | Australia | 15223
+  2024 | Australia | 17211
+  2025 | Australia | 18806
+  1979 | United Kingdom of Great Britain and Northern Ireland | 2900
+  1980 | United Kingdom of Great Britain and Northern Ireland | 6850
+  1981 | United Kingdom of Great Britain and Northern Ireland | 2750
+  1982 | United Kingdom of Great Britain and Northern Ireland | 807
+  1983 | United Kingdom of Great Britain and Northern Ireland | 1222
+  1984 | United Kingdom of Great Britain and Northern Ireland | 803
+  1985 | United Kingdom of Great Britain and Northern Ireland | 529
+  1986 | United Kingdom of Great Britain and Northern Ireland | 833
+  1987 | United Kingdom of Great Britain and Northern Ireland | 435
+  1988 | United Kingdom of Great Britain and Northern Ireland | 715
+  1989 | United Kingdom of Great Britain and Northern Ireland | 723
+  1990 | United Kingdom of Great Britain and Northern Ireland | 650
+  1991 | United Kingdom of Great Britain and Northern Ireland | 490
+  1992 | United Kingdom of Great Britain and Northern Ireland | 620
+  1993 | United Kingdom of Great Britain and Northern Ireland | 510
+  1994 | United Kingdom of Great Britain and Northern Ireland | 260
+  1995 | United Kingdom of Great Britain and Northern Ireland | 70
+  1996 | United Kingdom of Great Britain and Northern Ireland | 20
+  2004 | United Kingdom of Great Britain and Northern Ireland | 150
+  2005 | United Kingdom of Great Britain and Northern Ireland | 175
+  2006 | United Kingdom of Great Britain and Northern Ireland | 379
+  2007 | United Kingdom of Great Britain and Northern Ireland | 511
+  2008 | United Kingdom of Great Britain and Northern Ireland | 722
+  2009 | United Kingdom of Great Britain and Northern Ireland | 955
+  2010 | United Kingdom of Great Britain and Northern Ireland | 715
+  2011 | United Kingdom of Great Britain and Northern Ireland | 454
+  2012 | United Kingdom of Great Britain and Northern Ireland | 1037
+  2013 | United Kingdom of Great Britain and Northern Ireland | 964
+  2014 | United Kingdom of Great Britain and Northern Ireland | 787
+  2015 | United Kingdom of Great Britain and Northern Ireland | 1865
+  2016 | United Kingdom of Great Britain and Northern Ireland | 5177
+  2017 | United Kingdom of Great Britain and Northern Ireland | 6210
+  2018 | United Kingdom of Great Britain and Northern Ireland | 5802
+  2019 | United Kingdom of Great Britain and Northern Ireland | 5612
+  2020 | United Kingdom of Great Britain and Northern Ireland | 823
+  2021 | United Kingdom of Great Britain and Northern Ireland | 1591
+  2022 | United Kingdom of Great Britain and Northern Ireland | 1188
+  2023 | United Kingdom of Great Britain and Northern Ireland | 732
+  2024 | United Kingdom of Great Britain and Northern Ireland | 1855
+  2025 | United Kingdom of Great Britain and Northern Ireland | 952
+stance: supports
+title: "Refugee Data Finder: solutions (year, country and resettlement fields)"
+url: https://www.unhcr.org/refugee-statistics/download
+fileUrl: https://api.unhcr.org/population/v1/solutions/?yearFrom=1951&yearTo=2025&coa=AUL&limit=200
+publisher: UNHCR
+date: 2026-06

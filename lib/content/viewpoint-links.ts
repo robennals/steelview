@@ -9,13 +9,47 @@ import { z } from 'zod';
  * into the linked markdown the rest of the site reads.
  */
 
-/** One citation: the `occurrence`th appearance of `phrase` in its passage links to `href`. */
+/**
+ * A quote a citation rests on, and the words of it that say what the claim
+ * says: shown picked out in the claim's footnote, and checked to be in the
+ * quote, and to hold every figure the claim states. Several passages when the
+ * claim rests on more than one part of the quote.
+ */
+export const citedQuoteSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  highlight: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]).optional(),
+}).strict();
+
+/**
+ * One citation: the `occurrence`th appearance of `phrase` in its passage,
+ * backed by the `quotes` it names, or `href`: `#chart-<id>/<observation>`, a
+ * chart a card shows, opened at the observation that shows the claim, or
+ * `#needed`, a claim queued for research.
+ */
 export const citationSchema = z.object({
   phrase: z.string().min(1),
-  href: z.string().regex(/^#\S+$/),
+  quotes: z.array(citedQuoteSchema).min(1).optional(),
+  href: z.string().regex(/^#(needed|chart-[a-z0-9-]+\/[a-z0-9-]+)$/).optional(),
   /** Which appearance of the phrase, counting every one in the passage; the first when absent. */
   occurrence: z.number().int().min(2).optional(),
-});
+}).strict().refine(citation => (citation.quotes === undefined) !== (citation.href === undefined), 'give `quotes` or `href`, not both');
+
+/** The link a citation becomes in the joined text: its quotes as `#quote-<id>,…`, or its `href`. */
+export function citationHref(citation: Pick<Citation, 'quotes' | 'href'>): string {
+  return citation.quotes ? `#quote-${citation.quotes.map(q => q.id).join(',')}` : citation.href!;
+}
+
+/**
+ * The key a claim's quotes are read under, behind its footnote marker: the
+ * quotes it cites and, since each is picked out where it says what this
+ * claim says, the claim's words.
+ */
+export function citationKey(quotes: readonly string[], phrase: string): string {
+  return `${quotes.join(',')}~${createHash('sha256').update(phrase).digest('hex').slice(0, 8)}`;
+}
+
+/** The passages a citation picks out of each quote it names, by quote id. */
+export type Highlights = Map<string, string[]>;
 
 export const VERIFICATION_STATUSES = ['unverified', 'verified', 'problems'] as const;
 
@@ -38,12 +72,14 @@ const passageFields = {
 };
 
 /**
- * The graph or quotes a card is made with, named by a citation target. `kind`
- * and `title` say what that is to a reader of this file, and are checked
- * against the chart the target resolves to.
+ * The graph or quotes a card is made with: `#chart-<id>/<observation>`, a
+ * chart opened at that observation, picking out what it marks (and what any
+ * further `,<observation>` marks), or `#quote-<id>,…`, the topic's chart of
+ * quotes showing those quotes. `kind` and `title` say what that is to a reader
+ * of this file, and are checked against the chart the target resolves to.
  */
 export const cardVisualSchema = z.object({
-  cite: z.string().regex(/^#fact-[a-z0-9-]+\/[a-z0-9-]+$/),
+  cite: z.string().regex(/^(#chart-[a-z0-9-]+\/[a-z0-9-]+(,[a-z0-9-]+)*|#quote-[a-z0-9-]+(,[a-z0-9-]+)*)$/),
   kind: z.string().min(1),
   title: z.string().min(1),
 });
@@ -119,9 +155,11 @@ export function unlinkify(linked: string): { text: string; citations: Citation[]
     last = match.index + match[0].length;
   }
   text += linked.slice(last);
-  const citations = found.map(({ phrase, href, at }) => {
+  const citations = found.map(({ phrase, href, at }): Citation => {
     const occurrence = occurrencesOf(text, phrase).indexOf(at) + 1;
-    return occurrence > 1 ? { phrase, href, occurrence } : { phrase, href };
+    const quotes = href.match(/^#quote-([a-z0-9,-]+)$/)?.[1].split(',').map(id => ({ id }));
+    const target = quotes ? { quotes } : { href };
+    return occurrence > 1 ? { phrase, ...target, occurrence } : { phrase, ...target };
   });
   return { text, citations };
 }
@@ -142,7 +180,9 @@ function occurrencesOf(text: string, phrase: string): number[] {
 export function linkify(text: string, citations: Citation[]): { linked: string; errors: string[] } {
   const errors: string[] = [];
   const spans: Array<{ start: number; end: number; href: string }> = [];
-  for (const { phrase, href, occurrence = 1 } of citations) {
+  for (const citation of citations) {
+    const { phrase, occurrence = 1 } = citation;
+    const href = citationHref(citation);
     const start = occurrencesOf(text, phrase)[occurrence - 1];
     if (start === undefined) {
       errors.push(`cites "${phrase}"${occurrence > 1 ? ` (appearance ${occurrence})` : ''}, which the text does not contain`);
@@ -181,6 +221,8 @@ export type JoinedViewpoint = {
   linkErrors: string[];
   /** Passages not yet verified as they stand, each with why. */
   unverified: string[];
+  /** What each quote citation picks out of the quotes it names, by `citationKey`. */
+  highlights: Map<string, Highlights>;
 };
 
 /** Each value that appears more than once, once. */
@@ -193,7 +235,11 @@ export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpo
   const linkErrors: string[] = [];
   const unverified: string[] = [];
   /** Link one passage's text, noting what does not line up and whether its check still holds for `checkedText`. */
+  const highlights = new Map<string, Highlights>();
   const linkPassage = (where: string, passage: { citations: Citation[]; verification: Verification }, plain: string, checkedText = plain) => {
+    for (const { phrase, quotes } of passage.citations) {
+      if (quotes) highlights.set(citationKey(quotes.map(q => q.id), phrase), new Map(quotes.map(q => [q.id, q.highlight === undefined ? [] : [q.highlight].flat()])));
+    }
     const { linked, errors } = linkify(plain, passage.citations);
     linkErrors.push(...errors.map((e) => `${where} ${e}`));
     const problem = verificationProblem(passage.verification, checkedText);
@@ -224,5 +270,5 @@ export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpo
   });
   for (const heading of entries.keys()) linkErrors.push(`the links file has an entry for "${heading}", which is no card's heading`);
 
-  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified };
+  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified, highlights };
 }
