@@ -199,6 +199,7 @@ series:
               value: 5273
 observationMarks:
   visa-holders-two-in-five-claims: {lines: ["Held a visa or other leave", "Illegal entry routes", "Other or unmatched"], at: "2025"}
+  visa-share-of-claims-rose: {lines: ["Held a visa or other leave", "Illegal entry routes", "Other or unmatched"], from: "2021", to: "2025"}
   graduate-claims-doubled: {lines: ["Graduate", "Study"], from: "2024", to: "2025"}
   other-work-visa-claims: {lines: ["Other work"], at: "2025"}
 ---
@@ -208,11 +209,15 @@ observationMarks:
 
 Of 85,891 people who claimed asylum in the year to June 2026, 41% (34,999) had held a visa or other leave, slightly more than the 40% (33,949) who arrived by small boat. [1](#source-asylum-prior-route-1) [2](#source-asylum-prior-route-2) [3](#source-asylum-prior-route-3) The Home Office notes the rise coincided with the rise in visa grants up to 2023, and that a claim can come long after the visa was granted, during or after the period of leave. [4](#source-asylum-prior-route-4)
 
+### Almost two in five people claiming asylum in 2025 had held a visa, up from about one in eight in 2021 {#asylum-prior-route--visa-share-of-claims-rose}
+
+The chart shows that almost two in five people who claimed asylum in 2025 had held a visa or other leave, against about one in eight in 2021. More still came by an illegal entry route, which includes small boats. [7](#source-asylum-prior-route-7)
+
 ## Observations {#asylum-prior-route--observations-visa-route}
 
 ### Graduate visa claims more than doubled as study-visa claims fell {#asylum-prior-route--graduate-claims-doubled}
 
-In the year to June 2026, claims from people who last held a study visa fell 35% and claims from work-visa holders rose 16%; Graduate visa holders' claims more than doubled to 5,130. [5](#source-asylum-prior-route-5) Each route's claims are a small fraction of the visas it issued. The dataset records the last leave held, not how the person first entered.
+In the year to June 2026, claims from people who last held a study visa fell 35% and claims from work-visa holders rose 16%; Graduate visa holders' claims more than doubled to 5,130. [5](#source-asylum-prior-route-5) The dataset records the last leave held, not how the person first entered.
 
 ## Subtleties {#asylum-prior-route--subtleties-visa-route}
 

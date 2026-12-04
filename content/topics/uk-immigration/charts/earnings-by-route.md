@@ -47,6 +47,7 @@ comparison:
 observationMarks:
   earnings-by-route: {rows: ["Skilled Worker main applicants"]}
   earnings-catch-up: {rows: ["UK full-time employees (ASHE, reference)"]}
+  health-and-care-earnings: {rows: ["Health and Care main applicants", "Care workers and home carers"]}
   earnings-dependants-family-and-ons: {rows: ["Skilled Worker dependants", "Health and Care dependants", "Family-route visa holders", "UK full-time employees (ASHE, reference)"]}
   earnings-share-with-paye: {rows: ["Skilled Worker main applicants", "Skilled Worker dependants"]}
   catch-up-data-limits: {rows: ["UK full-time employees (ASHE, reference)"]}
@@ -63,6 +64,10 @@ In 2023/24 median annual earnings were £56,600 for Skilled Worker main applican
 ### Recent non-EU cohorts caught up quickly; the 2024 and 2025 cohorts started lower {#earnings-by-route--earnings-catch-up}
 
 HMRC payroll data show each non-EU cohort from 2021 to 2023 earning around 95% of the UK median after one full year, falling to 90% for the 2024 cohort. The 2021 and 2023 entrants passed the overall median within two years; 2015 entrants took about six. The Migration Observatory says faster catch-up may reflect lower earners leaving the payroll. [7](#source-earnings-by-route-7) [8](#source-earnings-by-route-8) [9](#source-earnings-by-route-9) [10](#source-earnings-by-route-10)
+
+### Health and Care main applicants had median earnings of £30,900, and care workers £23,100 {#earnings-by-route--health-and-care-earnings}
+
+In 2023/24, Health and Care main applicants had median annual earnings of £30,900, and care workers and home carers £23,100. [1](#source-earnings-by-route-1) [2](#source-earnings-by-route-2)
 
 ## Subtleties {#earnings-by-route--subtleties-earnings-by-route}
 

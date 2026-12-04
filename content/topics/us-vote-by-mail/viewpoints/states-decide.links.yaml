@@ -6,71 +6,91 @@ summary:
   verification:
     status: verified
     textHash: 4ec0cc4710df
-    checkedAt: 2026-11-26
+    checkedAt: 2026-12-04
 cards:
-  - heading: The President has ordered new rules for mail ballots
+  - heading: The President is trying to set mail-ballot rules himself
+    visual:
+      cite: "#chart-federal-actions/two-orders"
+      kind: timeline
+      title: Federal moves on mail voting
     citations:
-      - phrase: "The President has signed two orders setting rules for mail ballots: one on return deadlines, one on a Postal Service ballot rule"
+      - phrase: The President has signed two orders setting rules for mail ballots
+        href: "#chart-federal-actions/two-orders"
+      - phrase: One addresses when ballots must arrive
         quotes:
           - id: crs-2026-executive-orders-and-mail-bills
-            highlight: President Donald Trump issued executive orders on March 25, 2025, and March 31, 2026, that include provisions related to mail voting. Among other topics, E.O. 14248 addresses deadlines for returning mail ballots and E.O. 14399 addresses the design and transmission of mail balloting materials.
+            highlight: E.O. 14248 addresses deadlines for returning mail ballots
+      - phrase: The other orders a Postal Service rule under which it would carry ballots only for voters on a state's list
+        quotes:
           - id: federal-register-2026-postal-ballot-rule-order
-            highlight: United States Postal Service Rulemaking on Mail-In and Absentee Ballots. … the Postmaster General is hereby directed to initiate a proposed rulemaking pursuant to 39 U.S.C. 401 and other applicable authority within 60 days of the date of this order.
-      - phrase: A court ruled that the 2025 order's deadline rules went beyond his power
+            highlight:
+              - the Postmaster General is hereby directed to initiate a proposed rulemaking
+              - Proposed provisions specifying that the USPS shall not transmit mail-in or absentee ballots from any individual unless those individuals have been enrolled on a State-specific list
+      - phrase: A court ruled that the first order's deadline rules went beyond his power
         quotes:
           - id: clearinghouse-2026-deadline-order-exceeded-authority
             highlight: the court concluded that the challenged EO sections exceeded the President's constitutional authority, violated the separation of powers, and conflicted with federal statutes such as the NVRA, the UOCAVA, and the HAVA.
           - id: clearinghouse-2026-deadline-order-permanently-enjoined
-            highlight:
-              - The Court permanently enjoined federal defendants, including the EAC and the Attorney General, from enforcing the invalidated provisions that required documentary proof of citizenship, alterations to federal post card forms, grant conditioning, and Election Day ballot receipt deadlines.
-              - On September 9, 2026, the defendants appealed this judgment to the United States Court of Appeals for the First Circuit (Case No. 26-2038).
-      - phrase: A court has blocked the Postal Service rule he ordered, for November 2026
+            highlight: The Court permanently enjoined federal defendants, including the EAC and the Attorney General, from enforcing the invalidated provisions that required documentary proof of citizenship, alterations to federal post card forms, grant conditioning, and Election Day ballot receipt deadlines.
+      - phrase: The Supreme Court let the second order stand as an internal directive
         quotes:
-          - id: brennan-center-2026-postal-ballot-rule-blocked
-            highlight:
-              - On September 4, the district court granted the preliminary injunction and dissolved the TRO, meaning the Final Rule remained blocked.
-              - This ruling means that the Final Rule will not take effect for the November 2026 midterm elections.
-          - id: supreme-court-2026-postal-rule-stay-denied
-            highlight: The application for stay presented to JUSTICE JACKSON and by her referred to the Court is denied. The Government is unlikely to succeed on the merits of its challenge to the District Court’s preliminary injunction.
-    verification:
-      status: verified
-      textHash: 86b9743a4a0c
-      checkedAt: 2026-11-20
-  - heading: The Constitution names state legislatures and Congress, not the President
-    citations:
-      - phrase: The Constitution's Elections Clause names state legislatures and Congress, not the President
-        quotes:
-          - id: us-constitution-1788-elections-clause
-            highlight: The times, places and manner of holding elections for Senators and Representatives, shall be prescribed in each state by the legislature thereof; but the Congress may at any time by law make or alter such regulations
-      - phrase: A President's part is to sign or veto what Congress passes
-        quotes:
-          - id: us-constitution-1788-presentment-clause
-            highlight: Every bill which shall have passed the House of Representatives and the Senate, shall, before it become a law, be presented to the President of the United States; if he approve he shall sign it, but if not he shall return it, with his objections
-      - phrase: the Supreme Court let the March 2026 order go ahead
-        quotes:
-          - id: supreme-court-2026-order-stay-lawfulness-undecided
-            highlight: But the Order itself does not harm the States, so the District Court lacked jurisdiction to bar the Government from trying to implement it.
           - id: supreme-court-2026-order-is-internal-directive
             highlight: The Order is an internal directive from the President to his subordinates mandating that certain agencies pursue certain policies. It neither requires nor forbids anything of anyone outside the Executive Branch.
-      - phrase: it did not decide whether the order was lawful
+          - id: supreme-court-2026-order-stay-lawfulness-undecided
+            highlight: But the Order itself does not harm the States, so the District Court lacked jurisdiction to bar the Government from trying to implement it.
+      - phrase: without deciding whether it is lawful
         quotes:
           - id: supreme-court-2026-order-stay-lawfulness-undecided
             highlight: The Court’s disposition of this application does not mean that any measure taken by the Government to implement the Order will necessarily be lawful. On that score, time will tell.
           - id: supreme-court-2026-dissent-lawfulness-not-addressed
             highlight: Today’s decision does not address whether the President’s attempts to interfere with States’ administration of the November 2026 elections are lawful.
+      - phrase: kept the Postal Service rule blocked for November 2026
+        quotes:
+          - id: supreme-court-2026-postal-rule-stay-denied
+            highlight: The application for stay presented to JUSTICE JACKSON and by her referred to the Court is denied.
+          - id: brennan-center-2026-postal-ballot-rule-blocked
+            highlight:
+              - On September 14, the Supreme Court denied defendants’ application for a stay.
+              - This ruling means that the Final Rule will not take effect for the November 2026 midterm elections.
     verification:
       status: verified
-      textHash: 753d3679bdb6
-      checkedAt: 2026-11-20
-  - heading: Each state has set its own mail rules, and changed them when it chose
+      textHash: 04b4982425f0
+      checkedAt: 2026-12-04
+      notes:
+        - The order directs a rule that would have the Postal Service carry ballots only for enrolled voters; the order itself binds only the executive branch. The deadline ruling is under appeal.
+  - heading: The Constitution gives election rules to state lawmakers and Congress
+    visual:
+      cite: "#quote-us-constitution-1788-elections-clause,us-constitution-1788-presentment-clause"
+      kind: quotes
+      title: Who does the Constitution let set the rules for federal elections?
+    citations:
+      - phrase: gives the "times, places and manner" of elections to each state's legislature, and lets Congress "make or alter such regulations"
+        quotes:
+          - id: us-constitution-1788-elections-clause
+            highlight: The times, places and manner of holding elections for Senators and Representatives, shall be prescribed in each state by the legislature thereof; but the Congress may at any time by law make or alter such regulations
+      - phrase: The President's part is to sign or return the bills Congress passes
+        quotes:
+          - id: us-constitution-1788-presentment-clause
+            highlight: Every bill which shall have passed the House of Representatives and the Senate, shall, before it become a law, be presented to the President of the United States; if he approve he shall sign it, but if not he shall return it
+      - phrase: it said arguments over them belong to lawmakers, not courts
+        quotes:
+          - id: supreme-court-2026-policy-for-legislatures-not-courts
+            highlight: policy arguments are properly directed to legislatures, not courts
+    verification:
+      status: verified
+      textHash: 5700e85bfe02
+      checkedAt: 2026-12-04
+      notes:
+        - State courts can review a legislature's election rules (Moore v. Harper), and Oregon's system came by citizen initiative, so "state lawmakers" is shorthand for each state's constitutional system.
+  - heading: Each state has chosen its own mail system, and changed it when it chose
     visual:
       cite: "#chart-state-rules-on-who-may-vote-by-mail/states-moved-both-ways"
       kind: series
       title: State rules on who may vote by mail
     citations:
-      - phrase: States have changed their mail-voting rules in both directions
+      - phrase: The number offering mail voting to every voter rose from 30 in 2016 to 38 in 2020, fell to 35 in 2022, and is expected to reach 37 in 2026
         href: "#chart-state-rules-on-who-may-vote-by-mail/states-moved-both-ways"
-      - phrase: Oregon's all-mail system came from its own voters, who voted for it directly
+      - phrase: Oregon's all-mail system came from its own voters, through a ballot initiative
         quotes:
           - id: ncsl-2026-all-mail-states-year-adopted
             highlight:
@@ -84,73 +104,86 @@ cards:
               - Utah | Utah Code Ann. § 20A-3a-202 | 2012 (Counties permitted to choose) | 2019 (The first year all counties opted for mostly mail elections) | HB 172
           - id: utah-legislature-2025-mail-ballots-on-request
             highlight: subject to certain exceptions, provides that, beginning in 2029, a voter will not receive a ballot by mail unless the voter requests to receive a ballot by mail;
-      - phrase: three states ended their extra days for late ballots in 2025
-        href: "#chart-deadlines-for-mail-ballots-to-arrive/back-to-2016-level"
-    verification:
-      status: verified
-      textHash: 5135e8b41d68
-      checkedAt: 2026-11-20
-  - heading: A national rule would override very different choices each region has made
-    visual:
-      cite: "#chart-how-voters-say-they-voted/west-votes-by-mail"
-      kind: series
-      title: How voters say they voted
-    citations:
-      - phrase: Mail voting is mainly a Western practice
-        href: "#chart-how-voters-say-they-voted/west-votes-by-mail"
-      - phrase: In much of the South, mail ballots are a small share of the vote
-        href: "#chart-state-mail-share/low-mail-states"
-    verification:
-      status: verified
-      textHash: d872df00c910
-      checkedAt: 2026-11-20
-  - heading: Congress may set rules, but should do so only where states cannot
-    citations:
-      - phrase: Congress already sets mail-ballot rules for military and overseas voters
+      - phrase: Three states ended their extra days for late ballots in 2025
         quotes:
-          - id: doj-2024-uocava-military-overseas-voting
-            highlight: UOCAVA requires that states and territories allow members of the uniformed services serving away from home, their family members, and U.S. citizens who are residing outside the country to register and vote absentee in federal elections.
-          - id: us-code-2009-uocava-state-duties
-            highlight: permit absent uniformed services voters and overseas voters to use absentee registration procedures and to vote by absentee ballot in general, special, primary, and runoff elections for Federal office
+          - id: ncsl-2026-states-ending-late-ballot-windows
+            highlight:
+              - North Dakota HB 1165 (2025) changed the receipt deadline for absentee ballots to be received before the close of polls on Election Day.
+              - Ohio SB 293 (2025) changed the receipt deadline for most absentee ballots to the close of polls on Election Day. Previously, ballots could be received four days after the election as long as they were postmarked by Election Day.
+              - Utah HB 300 (2025) required ballots to be received by the election officer by 8 p.m. on Election Day. Previously ballots could be returned by noon on the day of the canvass if postmarked by the day before Election Day.
+    verification:
+      status: verified
+      textHash: 5b01695b6a0e
+      checkedAt: 2026-12-04
+      notes:
+        - Kansas legislated an end to its grace period too, but a court has blocked it.
+  - heading: Support for mail voting is highest where states use it most
+    visual:
+      cite: "#chart-support-by-state-rule/support-higher-where-used"
+      kind: barChart
+      title: Support for mail voting, by state rule
+    citations:
+      - phrase: "Support for letting any voter vote by mail is highest in states that mail every voter a ballot and lowest in states that require an excuse, and that holds within each party: 46% of Republicans favour it in states that mail every voter a ballot, against 22% in states that require an excuse"
+        href: "#chart-support-by-state-rule/support-higher-where-used"
+      - phrase: Most voters in the West used mail even before the pandemic, while in the South most voters did not, even in 2020
+        quotes:
+          - id: census-2019-voting-method-by-age-region-2018
+            highlight:
+              - Selected characteristics | | Total voted | In-person on Election Day | In-person Before Election Day | By mail | Don't know or Refused
+              - " | West | 28483 | 28.5 | 5.6 | 65.2 | 0.7"
+          - id: census-2021-voting-method-by-age-region-2020
+            highlight:
+              - Selected characteristics | | Total voted | In-person on Election Day | In-person Before Election Day | By mail | Don't know or Refused
+              - " | South | 57064 | 29.2 | 46.4 | 23.6 | 0.8"
+    verification:
+      status: verified
+      textHash: 61808a80e49b
+      checkedAt: 2026-12-04
+      notes:
+        - The survey cannot say whether using mail voting builds support or supportive states adopt it. Pew asked only about letting any voter vote by mail.
+  - heading: Congress may set national rules, but has mostly left mail voting to the states
+    visual:
+      cite: "#chart-senate-votes/national-bills-stalled"
+      kind: comparison
+      title: Senate votes on national voting rules
+    citations:
+      - phrase: A Democratic bill requiring mail voting for any voter and a Republican photo-ID bill have both failed in the Senate
+        href: "#chart-senate-votes/national-bills-stalled"
       - phrase: Congress has strong power over federal elections
         quotes:
           - id: supreme-court-2013-congress-power-paramount
             highlight: The power of Congress over the “Times, Places and Manner” of congressional elections “is paramount, and may be exercised at any time, and to any extent which it deems expedient
           - id: supreme-court-2013-congress-regulates-how-elections-held
             highlight: Arizona is correct that the Elections Clause empowers Congress to regulate how federal elections are held, but not who may vote in them.
+      - phrase: Since 1970, every state must let voters who will be away on Election Day vote absentee for President
+        quotes:
+          - id: us-code-2024-states-must-allow-absentee-for-president
+            highlight: each State shall provide by law for the casting of absentee ballots for the choice of electors for President and Vice President, or for President and Vice President, by all duly qualified residents of such State who may be absent from their election district or unit in such State on the day such election is held
+      - phrase: since 1986 it must let service members and Americans abroad vote by mail
+        quotes:
+          - id: doj-2024-uocava-military-overseas-voting
+            highlight: The Uniformed and Overseas Citizens Absentee Voting Act, also known as UOCAVA, was enacted by Congress in 1986. UOCAVA requires that states and territories allow members of the uniformed services serving away from home, their family members, and U.S. citizens who are residing outside the country to register and vote absentee in federal elections.
+      - phrase: Who else may vote by mail it has left to the states
+        quotes:
+          - id: crs-2026-states-mail-voting-rules-overview
+            highlight:
+              - all states and the District of Columbia (DC) allowed at least some voters to receive their ballots by mail and 37 states and DC offered some form of no-excuse mail voting.
+              - Federal law requires all states to allow certain military and overseas voters to use mail voting in federal elections.
       - phrase: Bills now in Congress would push mail voting in opposite directions
         quotes:
           - id: crs-2026-executive-orders-and-mail-bills
             highlight:
               - the Voter Empowerment Act, the Universal Right to Vote by Mail Act, and the Vote at Home Act would require states to offer early and no-excuse mail voting, no-excuse mail voting, and all-mail elections, respectively, for federal races.
               - The Make Elections Great Again (MEGA) Act, the Mail Ballot Integrity Act, a proposed amendment to the Secure America Act, and a proposed amendment to the House-passed Safeguard American Voter Eligibility (SAVE America) Act would prohibit states from sending voters ballots for federal elections except on request
-      - phrase: national bills from both parties have stalled in the Senate
-        quotes:
-          - id: crs-2021-freedom-to-vote-act-cloture-failed
-            highlight: On September 14, 2021, Senator Klobuchar introduced S. 2747, the Freedom to Vote Act. On October 20, 2021, the Senate failed to invoke cloture on the motion to proceed to the bill.
-          - id: senate-2022-voting-rights-cloture-failed
-            highlight: "Not agreed to, 49-51: Motion to invoke cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 5746 (Legislative vehicle for the Freedom to Vote: John R. Lewis Act). Required 60-affirmative votes."
-          - id: senate-2026-voter-id-cloture-failed
-            highlight:
-              - "Vote Result: Cloture on the Motion to Proceed Rejected"
-              - "Measure Title: A bill to amend the Help America Vote Act of 2002 to require voters to provide photo identification."
     verification:
       status: verified
-      textHash: fd193d916198
-      checkedAt: 2026-11-20
-  - heading: So each state's voters, not the White House, should set their mail rules
-    visual:
-      cite: "#quote-supreme-court-2026-policy-for-legislatures-not-courts,supreme-court-2026-deadline-avoids-appearance-of-fraud,supreme-court-2026-not-whether-deadline-good-idea"
-      kind: quotes
-      title: What did the Supreme Court say about ballot deadlines in Watson v. RNC?
-    citations:
-      - phrase: belong to lawmakers, not courts
-        quotes:
-          - id: supreme-court-2026-policy-for-legislatures-not-courts
-            highlight: policy arguments are properly directed to legislatures, not courts
-          - id: supreme-court-2026-not-whether-deadline-good-idea
-            highlight: The question today is not whether requiring ballots to be received by election day is a good or bad idea
+      textHash: 84a23c3acc6a
+      checkedAt: 2026-12-04
+      notes:
+        - "The Democratic bill (Freedom to Vote: John R. Lewis Act, 2022) would have required no-excuse absentee voting in every state. The 1970 rule covers presidential elections only. The House-passed SAVE America Act had had no Senate vote by the sources read."
+        - '"Left to the states" is read from CRS: federal law requires mail voting only for military and overseas voters (plus the 1970 rule for absent voters in presidential elections), while states'' own rules range from excuse-only to all-mail.'
+  - heading: So each state's voters, through their lawmakers, should set their mail rules
     verification:
       status: verified
-      textHash: 7de8a9a41db2
-      checkedAt: 2026-11-20
+      textHash: b8275255df40
+      checkedAt: 2026-12-04

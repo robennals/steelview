@@ -100,7 +100,6 @@ figure:
           - 11
       mode: In person
 observationMarks:
-  mail-voters-often-not-alone: {rows: ["Dowling et al., December 2010 (published 2019)"]}
   pressure-rarely-reported: {rows: ["Oregon, 1990s, reported second-hand"]}
   in-person-not-fully-private: {rows: ["Same survey, in-person comparison"]}
   secrecy-doubts-matter: {rows: ["Gerber, Huber, Doherty and Dowling (published 2013)"]}
@@ -109,10 +108,6 @@ observationMarks:
   mail-voters-doubt-secrecy: {rows: ["Dowling et al., December 2010 (published 2019)"]}
 ---
 ## Observations {#privacy-surveys--observations-privacy-surveys}
-
-### Nearly a quarter of mail voters had someone else in the room {#privacy-surveys--mail-voters-often-not-alone}
-
-In the strongest survey, over 23 percent of mail voters had someone else in the room and more than six percent showed their ballot. [1](#source-privacy-surveys-1)
 
 ### Doubts about secrecy change behaviour {#privacy-surveys--secrecy-doubts-matter}
 

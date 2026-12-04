@@ -1,7 +1,7 @@
 ---
 formerly: immigration-economy-and-public-finances/g7-growth
 sources:
-  - ons-2026-real-gdp-series-title
+  - world-bank-2026-gdp-per-capita-dataset
 comparison:
   title: 'Change in GDP per head across the G7'
   subtitle: 'Real terms, 2019 to 2025'

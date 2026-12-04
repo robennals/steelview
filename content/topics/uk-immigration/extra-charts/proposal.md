@@ -35,8 +35,13 @@ observationMarks:
   eu-status-out-of-scope: {rows: ["Who is out of scope"]}
   status-of-earned-settlement: {whole: true}
   dependants-ten-year-route: {rows: ["Standard wait"]}
+  fifteen-years-below-degree: {rows: ["Longer baselines"]}
 ---
 ## Observations {#proposal--observations-proposal}
+
+### Skilled workers in jobs below degree level, including care, would wait fifteen years {#proposal--fifteen-years-below-degree}
+
+The proposal would make Skilled Workers in jobs below degree level (RQF 6), including care, wait fifteen years before applying for settlement, and refugees twenty. [3](#source-proposal-3)
 
 ### A year on, the core changes are not in the rules {#proposal--status-of-earned-settlement}
 

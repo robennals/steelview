@@ -39,7 +39,7 @@ comparison:
   note: >-
     Counted by this report from the 1,619 rows of Heritage's own data file (fraud_type column, case-insensitive match on the key word of each type name, so rows Heritage misspells, such as "Ineligable Voting" or "Fraudlent use of absentee ballots", are counted), covering outcomes dated 1982–2025. Heritage calls the list "a sampling" that is "not comprehensive", and it has no denominator of ballots cast. Of the 34 entries tagged "impersonation at the polls", 14 are also tagged as absentee-ballot fraud and 2 more describe mail ballots in their text, so at most 18 describe only in-person impersonation. All Heritage categories are shown.
 observationMarks:
-  detected-is-a-floor: {whole: true}
+  detected-is-a-floor: {rows: ["Impersonation fraud at the polls"]}
   heritage-impersonation-small: {rows: ["Impersonation fraud at the polls", "Fraudulent use of absentee ballots", "False registration", "Buying votes", "Illegal \"assistance\" at the polls", "Altering the vote count"]}
   heritage-impersonation-mail: {rows: ["Impersonation fraud at the polls"]}
   indiana-no-impersonation: {rows: ["Impersonation fraud at the polls"]}

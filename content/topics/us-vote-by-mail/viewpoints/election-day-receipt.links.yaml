@@ -6,39 +6,65 @@ summary:
   verification:
     status: verified
     textHash: 930a318cfaa2
-    checkedAt: 2026-11-26
+    checkedAt: 2026-12-04
 cards:
-  - heading: Election Day should be the last day a ballot can arrive
+  - heading: A ballot should be in by the time the polls close
     visual:
       cite: "#quote-supreme-court-2026-policy-for-legislatures-not-courts,supreme-court-2026-deadline-avoids-appearance-of-fraud,supreme-court-2026-not-whether-deadline-good-idea"
       kind: quotes
       title: What did the Supreme Court say about ballot deadlines in Watson v. RNC?
     citations:
-      - phrase: The Supreme Court left the choice of deadline to lawmakers
+      - phrase: The Supreme Court left the deadline to lawmakers
         quotes:
           - id: supreme-court-2026-policy-for-legislatures-not-courts
             highlight: policy arguments are properly directed to legislatures, not courts
           - id: supreme-court-2026-not-whether-deadline-good-idea
             highlight: The question today is not whether requiring ballots to be received by election day is a good or bad idea
-      - phrase: noted a reason they may choose Election Day
+      - phrase: named a reason they may choose Election Day
         quotes:
           - id: supreme-court-2026-deadline-avoids-appearance-of-fraud
             highlight: an election-day deadline avoids the appearance of fraud from late-arriving ballots
+      - phrase: Since 2024 the Postal Service has stamped mail when it reaches a regional centre, not when it is posted, and that has hit states that count by postmark hardest
+        quotes:
+          - id: inquirer-2026-late-mail-rejections-rising
+            highlight: The Postal Service further slowed down mail in 2024 when it implemented a centralized system that postmarks mail when it reaches regional centers, not when it first enters the mail stream. The delay has particularly affected mail voting, especially in states that rely on postmarks to determine if a ballot is valid.
     verification:
       status: verified
-      textHash: 3dca00e07209
-      checkedAt: 2026-11-20
-  - heading: Ballots that arrive late become something to fight over
+      textHash: 31c93c71a927
+      checkedAt: 2026-12-04
+      notes:
+        - The Court did not decide whether an Election Day deadline is a good idea, only that legislatures may choose it. The postmark finding is from press reporting; the Postal Service says more than 95% of mail ballots arrived on time in recent elections.
+  - heading: Late ballots keep the count open, and become something to fight over
+    visual:
+      cite: "#chart-grace-windows/grace-states-mixed"
+      kind: comparison
+      title: Grace periods for postmarked ballots
     citations:
-      - phrase: Pennsylvania's late-arriving ballots were kept apart on a Supreme Court justice's order, left out of the certified count, and fought over until 2021
+      - phrase: Ballots that arrive up to 20 days late still count in Washington
+        quotes:
+          - id: ncsl-2026-mail-ballot-receipt-deadlines
+            highlight:
+              - State | Mail Receipt by Election Day | Postmarked by Election Day | Absentee/Mail Ballot Deadline Details
+              - Washington | | ✓ | Must be received no later than the day before certification, which is 21 days after a general election and 14 days after a primary if postmarked on or before Election Day.
+      - phrase: fifteen states count some ballots that arrive after Election Day
+        quotes:
+          - id: ncsl-2026-states-ending-late-ballot-windows
+            highlight: Fifteen states, plus Guam, Puerto Rico, the Virgin Islands and Washington, D.C., will accept and count a mailed ballot if it is received after Election Day but postmarked on or before (sometimes only before) Election Day.
+      - phrase: In 2020, Pennsylvania's top court extended the deadline by three days
         quotes:
           - id: pbs-2020-alito-orders-late-ballots-separated
-            highlight: ordered county elections officials in Pennsylvania to keep separate mail-in ballots that arrived after Election Day
+            highlight: The state's top court granted a three-day extension, and the Supreme Court refused to block it.
+      - phrase: The 10,097 ballots that came in late were kept apart on a Supreme Court justice's order, left out of the certified count, and fought over into 2021
+        quotes:
           - id: inquirer-2020-pennsylvania-late-ballots-in-limbo
-            highlight: Late-arriving ballots remain excluded from Pennsylvania’s certified presidential vote tallies
+            highlight:
+              - There were 10,097 ballots received during the grace period
+              - Late-arriving ballots remain excluded from Pennsylvania’s certified presidential vote tallies
+          - id: pbs-2020-alito-orders-late-ballots-separated
+            highlight: ordered county elections officials in Pennsylvania to keep separate mail-in ballots that arrived after Election Day
           - id: scotusblog-2021-pennsylvania-late-ballot-case-denied
             highlight: Petition for certiorari denied on February 22, 2021.
-      - phrase: Those 10,097 ballots were far fewer than Biden's margin
+      - phrase: They were far fewer than the winning margin
         quotes:
           - id: inquirer-2020-pennsylvania-late-ballots-in-limbo
             highlight:
@@ -46,8 +72,10 @@ cards:
               - Joe Biden’s 81,000-vote victory in the state
     verification:
       status: verified
-      textHash: 0a44e949a6cf
-      checkedAt: 2026-11-20
+      textHash: 8d6cce351f6b
+      checkedAt: 2026-12-04
+      notes:
+        - Washington's window runs to the day before certification, 21 days after a general election, so 20 days late. No national source counts late ballots that were counted inside a grace period.
   - heading: Slow counts make people trust the result less
     visual:
       cite: "#chart-delay-trust-experiment/delay-lowers-trust"
@@ -56,31 +84,34 @@ cards:
     citations:
       - phrase: In a survey experiment, people told that a race took six days to call trusted the result less than people told nothing
         href: "#chart-delay-trust-experiment/delay-lowers-trust"
-      - phrase: MIT found counts were slower where states let mail ballots arrive after Election Day
+      - phrase: counts were slower where states let mail ballots arrive after Election Day
         quotes:
           - id: mit-election-lab-2024-hours-to-count-vote
             highlight: A MEDSL report found that “states were slower to report overall vote counts if they had large volumes of mail ballots, prohibited preprocessing mail ballots, and allowed mail ballots to arrive after Election Day.”
-      - phrase: Explaining the count in advance undid most of the drop
+      - phrase: explaining the count in advance undid most of the drop
         href: "#chart-delay-trust-experiment/explaining-the-delay-limits-the-drop"
-      - phrase: the 2020 fall in Republican trust cannot be separated from losing
-        quotes:
-          - id: mit-election-lab-2025-winner-loser-confidence-effect
-            highlight:
-              - During presidential election years, the nationwide confidence measure particularly reflects the well-known winner-loser effect, where supporters of the presidential winner experience a rise in confidence while supporters of the loser see a decline.
-              - In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively.
     verification:
       status: verified
-      textHash: 0367d9038803
-      checkedAt: 2026-11-20
+      textHash: 0dd6af457449
+      checkedAt: 2026-12-04
+      notes:
+        - The experiment tells respondents of a delay rather than watching voters after a real one. MIT's 2020 finding is an association that names late arrival alongside large mail volumes and bans on early processing; it does not separate them. Arizona, with no late window, was slowest in 2024.
   - heading: Most states already require ballots by Election Day, and more are returning to it
     visual:
       cite: "#chart-deadlines-for-mail-ballots-to-arrive/back-to-2016-level"
       kind: series
       title: Deadlines for mail ballots to arrive
     citations:
-      - phrase: The number of states counting ballots that arrive late peaked at 21 in 2020. It is down to 15, against 13 in 2016
+      - phrase: The number of states counting late ballots peaked at 21 in 2020 and is down to 15, against 13 in 2016
         href: "#chart-deadlines-for-mail-ballots-to-arrive/back-to-2016-level"
-      - phrase: states still counting late ballots include Texas, Alaska and Mississippi, as well as California and New York
+      - phrase: North Dakota, Ohio and Utah went back to an Election Day deadline in 2025
+        quotes:
+          - id: ncsl-2026-states-ending-late-ballot-windows
+            highlight:
+              - North Dakota HB 1165 (2025) changed the receipt deadline for absentee ballots to be received before the close of polls on Election Day.
+              - Ohio SB 293 (2025) changed the receipt deadline for most absentee ballots to the close of polls on Election Day.
+              - Utah HB 300 (2025) required ballots to be received by the election officer by 8 p.m. on Election Day.
+      - phrase: the states still counting late ballots include Texas, Alaska and Mississippi as well as California and New York
         quotes:
           - id: ncsl-2026-mail-ballot-receipt-deadlines
             highlight:
@@ -92,15 +123,17 @@ cards:
               - Texas | | ✓ | Must be received by 5 p.m. on the day after the election if postmarked on or before Election Day.
     verification:
       status: verified
-      textHash: 24e1214aeab7
-      checkedAt: 2026-11-20
-  - heading: Some voters miss a deadline, so states should help them meet it
+      textHash: 7d7ca426d201
+      checkedAt: 2026-12-04
+      notes:
+        - Kansas legislated the same change, but a court has blocked it. Counting military and overseas ballots, about 30 states accept some late ballots.
+  - heading: Some voters miss the deadline, so states should help them meet it
     visual:
       cite: "#chart-late-share-series/late-share-of-rejections"
       kind: series
       title: Late ballots among rejections
     citations:
-      - phrase: late arrival has caused 12.1% to 26.9% of rejected mail ballots since 2016, depending on the election
+      - phrase: late arrival has caused between 12.1% and 26.9% of rejected mail ballots in each general election since 2016
         href: "#chart-late-share-series/late-share-of-rejections"
       - phrase: Washington counts ballots that arrive weeks after Election Day
         quotes:
@@ -114,19 +147,30 @@ cards:
             highlight:
               - In Wisconsin ... lateness accounted for about 5,000 rejected mail ballots in the spring primary this year, or 78% of all tossed ballots. During the last spring election, in 2023, the figure was roughly 2,300, or 47% of all tossed votes.
               - In Michigan’s primary earlier this month, more than 10,000 mail ballots were rejected for arriving after the state’s deadline of 8 p.m. on Election Day. That is nearly double the number of ballots rejected in 2024. In Washington, the number of late-arriving mail ballots increased from about 16,000 to more than 20,000 in the same period.
-              - In Washington’s primary earlier this year, 75% of rejected mail ballots were tossed because they arrived too late.
+      - phrase: late ballots were the smallest share of rejections in 2020
+        href: "#chart-late-share-series/2020-low"
+      - phrase: when the most states had grace periods
+        href: "#chart-deadlines-for-mail-ballots-to-arrive/back-to-2016-level"
     verification:
       status: verified
-      textHash: d5f03afdf862
-      checkedAt: 2026-11-20
-  - heading: Big states show a count can finish within a day
+      textHash: 59810fe0e3d0
+      checkedAt: 2026-12-04
+      notes:
+        - Shares are of rejected ballots; rejections were 1.2% of returned mail ballots in 2024. That drop boxes and early mailing reduce late ballots is argued, not measured here.
+  - heading: Big states show a count can finish within hours
     visual:
       cite: "#chart-hours-to-count/most-votes-counted-within-hours"
       kind: barChart
       title: How long the count took
     citations:
-      - phrase: In 2024, most swing states counted nearly all their votes within hours
+      - phrase: five of the seven swing states counted 95% of their vote within nine hours of polls closing
         href: "#chart-hours-to-count/most-votes-counted-within-hours"
+      - phrase: Pennsylvania cut its count from 49 hours to 8
+        quotes:
+          - id: mit-election-lab-2024-hours-to-count-vote
+            highlight:
+              - State | Hours in 2020 | Hours in 2024 | Factor increase 2024/2020
+              - Pennsylvania | 49 | 8 | 0.16
       - phrase: Texas and Florida each counted more than ten million votes in about a day
         quotes:
           - id: mit-election-lab-2024-hours-to-count-vote
@@ -142,15 +186,13 @@ cards:
             highlight: States in the west and southwest — especially Washington, California, Nevada, Arizona, Utah, Colorado, and Alaska (not visualized) — stand out as having a larger proportion of votes left to count by the end of 24 hours.
     verification:
       status: verified
-      textHash: 38907f0035a4
-      checkedAt: 2026-11-20
+      textHash: 1779acc919ca
+      checkedAt: 2026-12-04
+      notes:
+        - These are unofficial reporting times, not the official canvass. MIT says the hours may be overstated by up to half an hour.
   - heading: So every state should require ballots by poll close, and count fast
-    visual:
-      cite: "#chart-preprocessing-four-hours/preprocessing-speeds-first-hours"
-      kind: comparison
-      title: Early processing and count speed
     citations:
-      - phrase: Letting officials prepare mail ballots before Election Day speeds up the first hours of the count
+      - phrase: which speeds the first hours of the count
         quotes:
           - id: election-updates-2024-preprocessing-speeds-early-count
             highlight:
@@ -158,5 +200,7 @@ cards:
               - First, pre-processing make a difference, although it makes the biggest difference in the early hours of counting.
     verification:
       status: verified
-      textHash: 1446fa2b4a43
-      checkedAt: 2026-11-20
+      textHash: 8f44e6b3a918
+      checkedAt: 2026-12-04
+      notes:
+        - By 24 hours after polls closed the early-processing gap between states "had essentially disappeared".

@@ -18,10 +18,11 @@ sources:
   - supreme-court-2026-postal-rule-stay-denied
   - brennan-center-2026-postal-ballot-rule-blocked
   - clearinghouse-2026-deadline-order-permanently-enjoined
+  - us-code-2024-states-must-allow-absentee-for-president
 figure:
   kind: dataTable
   title: 'Federal laws and bills on mail voting'
-  subtitle: 'Including orders, 1986–2026, status at 29 October 2026'
+  subtitle: 'Including orders, 1970–2026, status at 29 October 2026'
   description: 'What each federal law, bill or order does on mail voting, and where it stood on 29 October 2026.'
   caption: 'One card per law, bill or order'
   layout: timeline
@@ -41,6 +42,13 @@ figure:
       label: Status on 29 Oct 2026
       sortable: false
   rows:
+    - year: '1970'
+      measure: Voting Rights Act Amendments of 1970 (52 U.S.C. 10502)
+      does:
+        value: States must let voters who are away from home on Election Day vote absentee in presidential elections
+        sources:
+          - 17
+      status: In force
     - year: '1986'
       measure: Uniformed and Overseas Citizens Absentee Voting Act (UOCAVA)
       does:
@@ -144,6 +152,7 @@ figure:
           - 11
       status: Introduced
 observationMarks:
+  vra-1970-absentee: {rows: ["Voting Rights Act Amendments of 1970 (52 U.S.C. 10502)"]}
   congress-set-uocava-rules: {rows: ["Uniformed and Overseas Citizens Absentee Voting Act (UOCAVA)", "MOVE Act (amending UOCAVA)"]}
   bills-on-both-sides: {rows: ["Universal Right to Vote by Mail Act", "Vote at Home Act", "Make Elections Great Again (MEGA) Act", "Mail Ballot Integrity Act"]}
   federal-moves-to-narrow-mail: {rows: ["Make Elections Great Again (MEGA) Act", "Mail Ballot Integrity Act", "Executive Order 14399, Section 3"]}
@@ -152,6 +161,10 @@ observationMarks:
   save-america-status: {rows: ["SAVE America Act (Republican)"]}
 ---
 ## Observations {#federal-laws--observations-federal-laws}
+
+### Since 1970, states must let voters away from home vote absentee for President {#federal-laws--vra-1970-absentee}
+
+The Voting Rights Act Amendments of 1970 require every state to "provide by law for the casting of absentee ballots" in presidential elections by residents "who may be absent from their election district" on the day, if they apply at least seven days before. [17](#source-federal-laws-17) This covers presidential elections only, and voters who will be away, not every voter.
 
 ### Congress has already set national mail-ballot rules for military and overseas voters {#federal-laws--congress-set-uocava-rules}
 

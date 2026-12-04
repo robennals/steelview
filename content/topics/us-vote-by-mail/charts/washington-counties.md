@@ -55,9 +55,14 @@ comparison:
     - {label: Pend Oreille, value: 0.2}
     - {label: Columbia, value: 0.04}
 observationMarks:
+  county-raw-range: {rows: ["Franklin", "Columbia"]}
   low-rejection-counties-cure-more: {rows: ["Whitman", "Lincoln", "Clallam", "Skagit", "Pierce", "Pacific", "Lewis", "Island", "Thurston", "Grant", "Klickitat", "Cowlitz", "Whatcom", "Spokane", "Grays Harbor", "Mason", "Skamania", "Walla Walla", "Yakima", "Jefferson", "Chelan", "Garfield", "Stevens", "Ferry", "San Juan", "Douglas", "Pend Oreille", "Columbia"]}
 ---
 ## Observations {#washington-counties--observations-washington-counties}
+
+### County rates ran from 1.5% in Franklin to 0.04% in Columbia {#washington-counties--county-raw-range}
+
+Before any adjustment for who votes there, Washington's county rejection rates in 2020 "ranged from less than one-tenth of a percent to about 1.5 percent of ballots cast", against 0.72% statewide. [1](#source-washington-counties-1) Late ballots are left out.
 
 ### Low-rejection counties also cured more ballots {#washington-counties--low-rejection-counties-cure-more}
 
