@@ -186,13 +186,13 @@ test('in a sheet, Escape closes the More panel first, and only then the sheet', 
 });
 
 // Depends on authored us-voter-id content: the viewpoints `turned-away`,
-// `id-plus-access` and `states-decide`, whose cards between them are made with
-// bars, a bar chart, a series and a map.
+// `id-plus-access`, `states-decide` and `clean-rolls`, whose cards between them
+// are made with bars, bar charts, quotes, a series and a map.
 test('every chart kind leaves the same gap between its title and the line under it', async ({ page }) => {
   test.slow();
   await page.goto('/topics/us-voter-id');
   const gaps = new Map<number, string[]>();
-  for (const id of ['turned-away', 'id-plus-access', 'states-decide']) {
+  for (const id of ['turned-away', 'id-plus-access', 'states-decide', 'clean-rolls']) {
     const row = await openViewpoint(page, id);
     const cards = row.locator('.sv-deck__card');
     for (let i = 0; i < await cards.count(); i++) {
