@@ -34,7 +34,7 @@ figure:
     - {date: "2026-09-01", title: "No information on the size, composition or location of the enriched stock", description: "The IAEA \"cannot provide any information on the current size, composition or whereabouts\" of the stock.", category: "lost", source: 1}
 observationMarks:
   stock-unaccounted-for: {rows: ["Strikes on Iran's nuclear sites; verification stops and inspectors leave", "Inspections at 7 of 13 facilities not struck in 2025, none of the 8 struck", "No information on the size, composition or location of the enriched stock"]}
-  access-narrowed-in-steps: {rows: ["Iran stops applying the Additional Protocol, ending complementary access", "Inspections at 7 of 13 facilities not struck in 2025, none of the 8 struck"]}
+  access-narrowed-in-steps: {rows: ["Iran stops applying the Additional Protocol, ending complementary access", "Iranian law suspends cooperation with the IAEA", "Cairo agreement on inspection procedures, then ended by Iran", "Inspections at 7 of 13 facilities not struck in 2025, none of the 8 struck"]}
   verification-stopped: {rows: ["US and Israeli strikes; verification stops again", "One inspection, at the Bushehr power plant"]}
   complementary-access-ended: {rows: ["Iran stops applying the Additional Protocol, ending complementary access"]}
   board-non-compliance: {rows: ["IAEA Board: Iran's failures \"constitute non-compliance with its obligations\""]}
@@ -51,7 +51,7 @@ Grossi said after the June 2025 strikes that most of it, "but less than 70 perce
 
 ### Inspectors' access narrowed in steps, long before the war {#inspections--access-narrowed-in-steps}
 
-Complementary access ended in February 2021 and has not resumed. [1](#source-inspections-1) By February 2026 the IAEA had inspected about half the facilities not hit in June 2025, and none of those that were. [2](#source-inspections-2)
+Complementary access ended in February 2021 and has not resumed. [1](#source-inspections-1) After the June 2025 strikes an Iranian law suspended cooperation with the IAEA, and Iran ended a September agreement on inspection procedures in November. [1](#source-inspections-1) By February 2026 the IAEA had inspected about half the facilities not hit in June 2025, and none of those that were. [2](#source-inspections-2)
 
 ### In February 2021 Iran ended complementary access visits {#inspections--complementary-access-ended}
 
