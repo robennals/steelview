@@ -155,4 +155,4 @@ A cross-state match needs both states in the compact, so fewer members means few
 
 NPR reported in October 2023 that "Nine states — all Republican-led — have now withdrawn from ERIC" without a replacement. [3](#source-eric-reports-3) In order of departure they were Louisiana, Alabama, Missouri, Florida, West Virginia, Iowa, Ohio, Virginia and Texas. [4](#source-eric-reports-4) The chart marks the report, Hawaii's joining and Virginia's order to rejoin.
 
-Iowa objected to ERIC's bylaws, including its requirement that members contact eligible but unregistered people; Virginia cited data security. [4](#source-eric-reports-4) ERIC's current list has 27 states and the District of Columbia. [2](#source-eric-reports-2)
+Iowa objected to ERIC's bylaws, including its requirement that members contact eligible but unregistered people; Virginia cited data security. [4](#source-eric-reports-4) ERIC's current list has 27 states and the District of Columbia, Virginia among them, so eight of the nine that left are still out. [2](#source-eric-reports-2)
