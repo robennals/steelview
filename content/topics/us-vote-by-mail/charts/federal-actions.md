@@ -19,6 +19,7 @@ sources:
   - ncsl-2026-states-ending-late-ballot-windows
   - ncsl-2026-oregon-all-mail-by-initiative
   - ncsl-2026-no-excuse-and-deadline-states-by-year
+  - crs-2026-executive-orders-and-mail-bills
 figure:
   kind: timeline
   title: 'Federal moves on mail voting'
@@ -34,9 +35,9 @@ figure:
     - {date: '2021-10', title: Freedom to Vote Act fails cloture, description: It would have required every state to offer no-excuse absentee voting., category: congress, source: 2}
     - {date: '2022-01', title: 'Freedom to Vote: John R. Lewis Act fails cloture, 49–51', category: congress, source: 3}
     - {date: '2025', title: 'North Dakota, Ohio and Utah end grace periods', category: state, source: 15}
-    - {date: '2025-03', title: Executive Order 14248, description: 'Among other things it addresses deadlines for returning mail ballots; a federal court in Massachusetts permanently enjoined that part in July 2026.', category: president, source: 14}
+    - {date: '2025-03', title: Executive Order 14248, description: 'Among other things it addresses deadlines for returning mail ballots; a federal court in Massachusetts permanently enjoined that part in July 2026.', category: president, sources: [14, 18]}
     - {date: '2026-02', title: 'House passes SAVE America Act, 218–213', category: congress, source: 4}
-    - {date: '2026-03', title: Executive Order 14399 orders a Postal Service ballot rule, category: president, source: 7}
+    - {date: '2026-03', title: Executive Order 14399 orders a Postal Service ballot rule, category: president, sources: [7, 18]}
     - {date: '2026-06', title: 'Watson v. RNC: federal law allows late-arriving ballots', category: court, source: 13}
     - {date: '2026-07', title: 'House passes SAVE America Act again, with the defence bill', category: congress, source: 5}
     - {date: '2026-07', title: Kansas court blocks end of grace period, category: state, source: 15}
@@ -44,6 +45,7 @@ figure:
     - {date: '2026-08', title: 'Senate rejects photo-ID bill S. 5271, 52–46', category: congress, source: 6}
     - {date: '2026-09', title: USPS v. California keeps the ballot rule blocked, category: court, source: 11}
 observationMarks:
+  two-orders: {rows: ["Executive Order 14248", "Executive Order 14399 orders a Postal Service ballot rule"]}
   eo-14399-stands: {rows: ["Trump v. California lets EO 14399 proceed"]}
   receipt-deadlines-swung-back: {rows: ["North Dakota, Ohio and Utah end grace periods"]}
   why-this-chart: {whole: true}
@@ -55,6 +57,10 @@ observationMarks:
 More states counted late-arriving mailed ballots in 2020; by November 2026 NCSL expects the count of states requiring Election Day receipt to be "roughly the same as it was in November 2016" ([chart in the report on ballot deadlines](#chart-deadlines-for-mail-ballots-to-arrive/chart-receipt-deadline-states)). [17](#source-federal-actions-17)
 
 North Dakota, Ohio and Utah ended their [grace periods](#glossary-grace-period) in 2025. Kansas legislated an end too, but a district court in Kansas blocked it in July 2026, so Kansas still counts ballots arriving within three days. [15](#source-federal-actions-15) Detail by state is in [the report on ballot deadlines](#chart-deadlines-for-mail-ballots-to-arrive).
+
+### The President signed orders on mail ballots in March 2025 and March 2026 {#federal-actions--two-orders}
+
+Executive Order 14248, in March 2025, addresses among other things the deadlines for returning mail ballots, and Executive Order 14399, in March 2026, the design and transmission of mail-ballot materials. [18](#source-federal-actions-18) The second directs the Postal Service to propose a rule under which it would carry ballots only for voters on a state's list. [7](#source-federal-actions-7)
 
 ### The Supreme Court let the March 2026 order go ahead {#federal-actions--eo-14399-stands}
 
