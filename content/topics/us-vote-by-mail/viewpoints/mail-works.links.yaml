@@ -6,57 +6,70 @@ summary:
   verification:
     status: verified
     textHash: 809f1ffce5ff
-    checkedAt: 2026-11-26
+    checkedAt: 2026-12-04
 cards:
-  - heading: Bills in Congress and a presidential order would cut mail voting back
+  - heading: The federal government is moving to cut mail voting back
+    visual:
+      cite: "#chart-federal-actions/two-orders"
+      kind: timeline
+      title: Federal moves on mail voting
     citations:
-      - phrase: Two bills would stop states mailing ballots except on request, and an order would have the Postal Service carry ballots only for voters on a state list
+      - phrase: The President has signed two orders on mail ballots
+        href: "#chart-federal-actions/two-orders"
+      - phrase: The second orders a Postal Service rule under which it would carry ballots only for voters on a state's list
+        quotes:
+          - id: federal-register-2026-postal-ballot-rule-order
+            highlight:
+              - the Postmaster General is hereby directed to initiate a proposed rulemaking
+              - Proposed provisions specifying that the USPS shall not transmit mail-in or absentee ballots from any individual unless those individuals have been enrolled on a State-specific list
+      - phrase: Two bills in Congress would stop states mailing ballots to voters who have not asked for one
         quotes:
           - id: crs-2026-executive-orders-and-mail-bills
-            highlight: The Make Elections Great Again (MEGA) Act, the Mail Ballot Integrity Act, a proposed amendment to the Secure America Act, and a proposed amendment to the House-passed Safeguard American Voter Eligibility (SAVE America) Act would prohibit states from sending voters ballots for federal elections except on request
-          - id: federal-register-2026-postal-ballot-rule-order
-            highlight: Proposed provisions specifying that the USPS shall not transmit mail-in or absentee ballots from any individual unless those individuals have been enrolled on a State-specific list
-      - phrase: Utah, after years of mailing every voter a ballot, is moving to mail ballots only on request
-        quotes:
-          - id: ncsl-2026-all-mail-states-year-adopted
             highlight:
-              - State | Statute | Year Enacted | Year Implemented | Bill Number
-              - Utah | Utah Code Ann. § 20A-3a-202 | 2012 (Counties permitted to choose) | 2019 (The first year all counties opted for mostly mail elections) | HB 172
-          - id: utah-legislature-2025-mail-ballots-on-request
-            highlight: subject to certain exceptions, provides that, beginning in 2029, a voter will not receive a ballot by mail unless the voter requests to receive a ballot by mail;
-      - phrase: the Postal Service rule written under the order is blocked for November 2026
+              - The Make Elections Great Again (MEGA) Act, the Mail Ballot Integrity Act
+              - would prohibit states from sending voters ballots for federal elections except on request
+      - phrase: The Supreme Court let the order stand as an internal directive
         quotes:
-          - id: brennan-center-2026-postal-ballot-rule-blocked
-            highlight:
-              - On September 4, the district court granted the preliminary injunction and dissolved the TRO, meaning the Final Rule remained blocked.
-              - This ruling means that the Final Rule will not take effect for the November 2026 midterm elections.
-          - id: supreme-court-2026-postal-rule-stay-denied
-            highlight: The application for stay presented to JUSTICE JACKSON and by her referred to the Court is denied. The Government is unlikely to succeed on the merits of its challenge to the District Court’s preliminary injunction.
-      - phrase: the Supreme Court let the order itself go ahead
-        quotes:
-          - id: supreme-court-2026-order-stay-lawfulness-undecided
-            highlight: But the Order itself does not harm the States, so the District Court lacked jurisdiction to bar the Government from trying to implement it.
           - id: supreme-court-2026-order-is-internal-directive
             highlight: The Order is an internal directive from the President to his subordinates mandating that certain agencies pursue certain policies. It neither requires nor forbids anything of anyone outside the Executive Branch.
+          - id: supreme-court-2026-order-stay-lawfulness-undecided
+            highlight: But the Order itself does not harm the States, so the District Court lacked jurisdiction to bar the Government from trying to implement it.
+      - phrase: kept the Postal Service rule blocked for November 2026
+        quotes:
+          - id: supreme-court-2026-postal-rule-stay-denied
+            highlight: The application for stay presented to JUSTICE JACKSON and by her referred to the Court is denied.
+          - id: brennan-center-2026-postal-ballot-rule-blocked
+            highlight:
+              - On September 14, the Supreme Court denied defendants’ application for a stay.
+              - This ruling means that the Final Rule will not take effect for the November 2026 midterm elections.
+      - phrase: The rule could return for later elections
+        quotes:
+          - id: supreme-court-2026-postal-rule-stay-denied
+            highlight:
+              - there is at least a fair prospect that the final rule falls within the Postal Service’s statutory authority.
+              - But applying the rule in the 2026 elections would be arbitrary and capricious in violation of the Administrative Procedure Act because state and local election officials do not have sufficient time to reasonably implement the rule before the elections.
     verification:
       status: verified
-      textHash: 34c7f3b92dec
-      checkedAt: 2026-11-20
-  - heading: In the all-mail states, no known fraud has overturned an election
+      textHash: 44649ea925d3
+      checkedAt: 2026-12-04
+      notes:
+        - The Supreme Court did not decide whether the order is lawful. Neither bill has passed. The legal record was read up to 29 October 2026.
+        - '"The rule could return" rests on one justice''s concurrence (Kavanaugh), which found the rule plausibly lawful but too late for 2026; the Court''s order itself says only that the Government is unlikely to succeed against the injunction.'
+  - heading: States that mail every voter a ballot have done it for years without stolen elections
     visual:
       cite: "#chart-state-mail-share/all-mail-states-lead"
       kind: comparison
       title: Mail ballots as a share of turnout
     citations:
-      - phrase: Oregon, Washington, Utah and Colorado cast more than nine in ten ballots by mail
+      - phrase: Oregon, Washington, Hawaii, Utah and Colorado cast over 90% of their ballots by mail
         href: "#chart-state-mail-share/all-mail-states-lead"
-      - phrase: none of the elections thrown out for fraud in the Heritage Foundation's list was in one of them
+      - phrase: none of the elections thrown out for fraud in the Heritage Foundation's database was in Colorado, Oregon, Utah or Washington
         href: "#chart-voided-elections/hand-count-of-a-sample"
-      - phrase: found "little evidence of fraud in Oregon"
+      - phrase: found "little evidence of fraud in Oregon, where the entire state votes by mail"
         quotes:
           - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
             highlight: While there is little evidence of fraud in Oregon, where the entire state votes by mail, absentee balloting in other states has been one of the major sources of fraud.
-      - phrase: in 2024, all-mail states fell on both sides of the national rate of rejected mail ballots
+      - phrase: all-mail states fall on both sides of the national rate of rejected mail ballots
         quotes:
           - id: eac-2025-all-mail-states-rejection-no-different
             highlight: For the 2024 general election, the percentage of counted and rejected mail ballots was not significantly different when comparing states that conducted an all-mail election at a state level to those that did not.
@@ -77,15 +90,18 @@ cards:
             highlight: "Eight states and Washington, D.C., allow all elections to be conducted entirely by mail: California, Colorado, Hawaii, Nevada, Oregon, Utah, Vermont and Washington state."
     verification:
       status: verified
-      textHash: 042a0c3639fe
-      checkedAt: 2026-11-20
-  - heading: Every mail ballot is checked before it counts, and known schemes were caught
+      textHash: ceb029c9e4e3
+      checkedAt: 2026-12-04
+      notes:
+        - The voided elections are this topic's own hand count of the Heritage Foundation's database, which Heritage calls a sample; no quote states the absence by state, so the claim cites the chart. Hawaii is not among the four states the claim names. Those states' Heritage entries are individuals, often casting a dead or absent relative's ballot.
+        - The rejection comparison is for 2024.
+  - heading: Every mail ballot is checked, and the schemes we know of were caught
     visual:
       cite: "#chart-how-states-check-mail-ballots/checks-differ-by-state"
       kind: map
       title: How states check mail ballots
     citations:
-      - phrase: Every state checks returned envelopes before the ballot counts, though the checks differ
+      - phrase: Every state checks the returned envelope before the ballot counts, though the checks differ
         quotes:
           - id: ncsl-2026-how-states-verify-mail-ballots
             highlight:
@@ -94,19 +110,19 @@ cards:
               - Eight states require the signature of a witness in addition to the voter’s signature
               - Six states require voters to provide information such as a state ID, driver’s license, or Social Security number on their ballot envelope.
               - Three states require the absentee/mail ballot envelope to be notarized
-      - phrase: known schemes that overturned elections were exposed, and several of those elections were rerun
+      - phrase: The schemes that did overturn elections were exposed by an investigation, an election challenge or a paper trail, and several of those elections were rerun
         quotes:
           - id: nc-board-of-elections-2019-cd9-absentee-fraud
-            highlight:
-              - Dowless hired workers he paid in cash to collect absentee request forms, to collect absentee ballots, and to falsify absentee ballot witness certifications.
-              - the 2018 General Election for North Carolina’s 9th Congressional District was corrupted by fraud, improprieties, and irregularities so pervasive that its results are tainted
+            highlight: the substantial record before the State Board of Elections in this case lead this Board to unanimously conclude that the 2018 General Election for North Carolina’s 9th Congressional District was corrupted by fraud, improprieties, and irregularities so pervasive that its results are tainted
           - id: indiana-supreme-court-2004-east-chicago-absentee-fraud-rerun
             highlight:
-              - perverted the absentee voting process and compromised the integrity and results of that election.
+              - The trial court concluded that Pabey had proven "that a deliberate series of actions occurred" that "perverted the absentee voting process and compromised the integrity and results of that election."
               - We reverse the trial court's determination denying a special election and remand to the trial court with directions to promptly order a special election
           - id: cbs-2024-ganim-wins-bridgeport-rerun
             highlight: Bridgeport Mayor Joe Ganim has won a do-over election in Connecticut's most populous city, months after a judge threw out the results of the first one because of allegations of absentee ballot box stuffing during a Democratic primary.
-      - phrase: in Paterson's 2020 council election, postal inspectors found bundled ballots and nearly a quarter of the ward's mail ballots were rejected
+          - id: heritage-2026-overturned-elections-cases
+            highlight: After a surprising and extraordinary surge in absentee ballots seemed to result in a victory for Stinson, an investigation was undertaken.
+      - phrase: in Paterson's 2020 council election, postal inspectors found bundled ballots, and 24% of the ward's mail ballots were rejected
         quotes:
           - id: ballotpedia-2020-paterson-all-mail-election-voided
             highlight:
@@ -115,57 +131,59 @@ cards:
               - voided the May 12 election and ordered a redo election for Nov. 3, 2020.
           - id: nj-globe-2026-paterson-fraud-charges-dropped
             highlight: when the U.S. Postal Inspection Service found hundreds of mail-in ballots bound together in a series of mail deposit boxes.
-      - phrase: more than half the ballots set aside were corrected and counted
+      - phrase: North Carolina's 2018 scheme came to light through its lopsided mail vote
         quotes:
-          - id: eac-2025-mail-ballots-cured-2024
-            highlight:
-              - Among states that reported these data, 585,457 ballots were reported to have been set aside for curing, of which 317,191 were successfully cured by voters and 270,753 were ultimately rejected.
-              - At the national level, 1.5% of returned mail ballots entered the curing process, with 54.3% of these ballots being successfully cured by voters.
+          - id: heritage-2026-overturned-elections-cases
+            highlight: Officials became suspicious when 61% of the vote-by-mail ballots were cast for the Republican candidate, despite the fact that only 16% of the mail-by-ballot were registered Republicans.
+          - id: nc-board-of-elections-2019-cd9-absentee-fraud
+            highlight: Dowless hired workers he paid in cash to collect absentee request forms, to collect absentee ballots, and to falsify absentee ballot witness certifications.
     verification:
       status: verified
-      textHash: 648b5fe330dc
-      checkedAt: 2026-11-29
-  - heading: Mail helps voters who struggle at polling places, and mailing everyone a ballot adds voters
+      textHash: b15b15d92e8f
+      checkedAt: 2026-12-04
+      notes:
+        - Nine states and DC check only that the envelope is signed. The record covers schemes that were found; no source measures what was not. Paterson's winner has not been convicted.
+        - The "paper trail" is Bridgeport's drop-box surveillance video and North Carolina's mail-vote figures. The Heritage passage on the lopsided mail vote does not name North Carolina in the words quoted; the topic's table of cases attributes it to the 2018 NC-9 race.
+  - heading: Mail helps the voters polling places fail most
     visual:
       cite: "#chart-disability-difficulty/disabled-voters-find-mail-easier"
       kind: barChart
       title: Difficulty voting with a disability
     citations:
-      - phrase: Voters with disabilities report far less difficulty by mail than at the polling place
-        quotes:
-          - id: eac-2021-disabled-voters-mail-use-and-difficulty
-            highlight: 5% of people with disabilities experienced difficulties voting by mail, compared to 18% of those who voted at a polling place.
+      - phrase: Voters with disabilities who voted by mail were far less likely to report difficulty than those who voted at a polling place
+        href: "#chart-disability-difficulty/disabled-voters-find-mail-easier"
       - phrase: older voters use mail most
-        href: "#chart-how-voters-say-they-voted/older-voters-use-mail-most"
-      - phrase: sending every voter a ballot raised turnout by about two points
+        quotes:
+          - id: census-2025-voting-method-by-age-region-2024
+            highlight:
+              - Characteristics | | Total voted | In-person on Election Day | In-person Before Election Day | By mail | Don't know or Refused
+              - Age | 18 to 24 years | 13150 | 43.9 | 28.2 | 26.3 | 1.5
+              - Age | 25 to 44 years | 46488 | 45.2 | 27.6 | 26.4 | 0.8
+              - Age | 45 to 64 years | 51354 | 41.3 | 32.8 | 25.4 | 0.5
+              - Age | 65 years and over | 43317 | 30.2 | 32.4 | 36.8 | 0.6
+      - phrase: turnout rose by about two points
         quotes:
           - id: pnas-2020-universal-mail-raises-turnout-two-points
             highlight: VBM causes around a 2% increase (estimates range from 2.1 to 2.2%) in the share of the citizen voting-age population that turns out to vote.
-      - phrase: Texans newly able to vote by mail without an excuse switched how they voted, not whether
-        quotes:
-          - id: stanford-dpl-2021-no-excuse-absentee-no-turnout-gain
-            highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
-          - id: stanford-dpl-2021-absentee-replaced-early-voting
-            highlight: While rates of absentee voting increased by approximately 9.5 percentage points in Texas and 5.3 percentage points in Indiana, rates of early in person voting decreased by roughly 8.8 percentage points in Texas and 3.4 percentage points in Indiana
-      - phrase: it moved the Democratic share of turnout by only 0.1 points
+      - phrase: the Democratic share of turnout barely moved
         quotes:
           - id: pnas-2020-universal-mail-democratic-share-tiny
             highlight:
               - In this specification, we estimate that the Democratic turnout share increases by 0.7% as a result of VBM.
               - The inclusion of these trends attenuates the estimates dramatically, to only 0.1%, while also shrinking the standard errors.
-      - phrase: in years before the parties split over mail voting
-        href: "#chart-effect-estimates/studies-predate-split"
     verification:
       status: verified
-      textHash: 496bf31b1b32
-      checkedAt: 2026-11-20
-  - heading: Other democracies vote heavily by post, and Britain fixed its fraud without ending it
+      textHash: 48708c03dc01
+      checkedAt: 2026-12-04
+      notes:
+        - The turnout and party-share estimates come from California, Utah and Washington counties, 1996–2018, before the parties split over mail voting.
+  - heading: Big democracies vote by post, and Britain tackled its fraud without ending it
     visual:
       cite: "#chart-germany-postal-voting/germany-postal-share-rose"
       kind: series
       title: "Germany: postal voting"
     citations:
-      - phrase: Germany cast almost half its 2021 vote by post
+      - phrase: Germany cast 47% of its 2021 vote by post and 37% in 2025
         href: "#chart-germany-postal-voting/germany-postal-share-rose"
       - phrase: Switzerland votes about 90% by post
         quotes:
@@ -173,37 +191,53 @@ cards:
             highlight: Cantons report that around 90% of citizens now vote by post
           - id: swissinfo-2026-swiss-postal-voting-uncontroversial
             highlight: It’s estimated that over 90% of voters in Switzerland cast their ballots via mail
-      - phrase: after it let anyone vote by post, a court found thousands of postal votes falsified
+      - phrase: only 11 countries let every voter vote by post, they include the United States, Britain, Germany, Switzerland and Canada
+        href: "#chart-idea-postal-voting/large-democracies-vote-by-post"
+      - phrase: Britain let anyone vote by post in 2001, and in 2005 a court found thousands of postal votes falsified in Birmingham
         quotes:
+          - id: commons-library-2023-uk-postal-votes-since-1945
+            highlight: Since February 2001 it is possible to get a postal vote on demand
+          - id: election-court-2005-birmingham-banana-republic-fraud
+            highlight:
+              - evidence of electoral fraud that would disgrace a banana republic
+              - All political parties welcomed and supported postal voting on demand.
           - id: election-court-2013-birmingham-thousands-votes-falsified
             highlight:
               - In that judgment I set out in detail the opportunities for fraud that had arisen from the introduction of postal voting on demand.
               - In that judgment I held that in the two wards concerned (and in all probability in a number of other Birmingham wards) the Labour party candidates and their associates had falsified literally thousands of votes to secure election to the City Council.
-          - id: election-court-2015-postal-fraud-tower-hamlets
-            highlight: a combination of the extremely lax rules relating to the registration of electors and the introduction of postal voting on demand made personation once again viable. The ease of postal vote fraud and the difficulty of policing it led to such a great upsurge in personation that, in the Birmingham Case, the number of false votes was virtually half of all votes recorded as having been cast for the winning candidates.
-      - phrase: It added identity checks and banned campaigners from handling postal votes
+      - phrase: Britain added signature and birth-date checks in 2006
         quotes:
           - id: uk-legislation-2006-postal-vote-identifiers
             highlight: in sub-paragraph (1)(b), after “application” insert “ contains the applicant's signature and date of birth and ”
+      - phrase: Courts still voided elections over fraud in Woking in 2013 and Tower Hamlets in 2015
+        quotes:
+          - id: election-court-2013-birmingham-thousands-votes-falsified
+            highlight: Consequently I declare the election of Mr Bashir as councillor for the Maybury and Sheerwater Ward of Woking to have been avoided by such corrupt or illegal practices
+          - id: election-court-2015-postal-fraud-tower-hamlets
+            highlight: Their effect is firstly that Mr Rahman’s election as Mayor on 22 May 2014 was void, that is to say, it is as if it had never taken place.
+      - phrase: in 2022 Britain banned campaigners from handling postal votes
+        quotes:
           - id: uk-legislation-2022-campaigners-banned-handling-postal-votes
             highlight: A person who is a political campaigner in respect of a relevant election commits an offence if the person handles a postal voting document that has been issued to another person for use in that election.
-          - id: electoral-commission-2024-uk-postal-rejections-and-help
-            highlight: Data provided by Returning Officers on the proportion of postal votes rejected (where the personal identifiers of signature and date of birth cannot be verified)
-      - phrase: in recent years its Electoral Commission has found no evidence of large-scale fraud
+      - phrase: From 2019 to 2023 its election watchdog found no evidence of large-scale fraud
         quotes:
           - id: electoral-commission-2024-no-large-scale-fraud
-            highlight: In the past 5 years, there is no evidence of large-scale electoral fraud.
+            highlight: In the past 5 years, there is no evidence of large-scale electoral fraud. Of the 1,462 cases of alleged electoral fraud reported to police between 2019 and 2023, 11 led to convictions and the police issued 4 cautions.
     verification:
       status: verified
-      textHash: 8410af15b5f8
-      checkedAt: 2026-11-20
+      textHash: ead482ae5790
+      checkedAt: 2026-12-04
+      notes:
+        - Germany's share fell back in 2025. Switzerland has had occasional proven cases. Britain's figure (11 convictions from 1,462 allegations) is detected fraud, a floor.
   - heading: Voting at home rarely means voting under pressure
+    visual:
+      cite: "#chart-privacy-2010/mail-voters-often-not-alone"
+      kind: barChart
+      title: Privacy when voting, by method
     citations:
-      - phrase: nearly a quarter of mail voters have someone else in the room
-        quotes:
-          - id: plos-one-2019-mail-voting-not-private
-            highlight: we asked these voters whether anyone else was in the room with them when they cast their ballot and over 23 percent of respondents said that at least one other person was in the room with them when they filled out their ballot.
-      - phrase: in Oregon surveys 1% or fewer felt pressured by someone else's presence
+      - phrase: over 23% of mail voters had someone else in the room
+        href: "#chart-privacy-2010/mail-voters-often-not-alone"
+      - phrase: in Oregon surveys 1% or fewer felt pressured by another person being there
         quotes:
           - id: conversation-2020-oregon-few-felt-pressured
             highlight: two surveys undertaken taken after Oregon introduced universal vote by mail in 1998 found that as many as a third of voters completed their votes while others were present. Just 1%, or fewer, reported feeling pressured by the presence of another person.
@@ -211,29 +245,29 @@ cards:
         quotes:
           - id: conversation-2020-no-undue-influence-in-oregon
             highlight: there has been no evidence that undue influence on voters – like bribes or threats – has been a problem in Oregon elections conducted by mail.
-      - phrase: in one Oregon pilot about 5% said others had marked their ballots
-        quotes:
-          - id: la-times-2000-oregon-pilot-others-marked-ballots
-            highlight: In a pilot study, Rose gathered preliminary survey data this year on voters in Washington County, outside Portland. About 5% of 818 respondents said other people marked their ballots
-      - phrase: "polling places are not fully private either: in the same national survey, more than one in five in-person voters had no privacy screen"
-        quotes:
-          - id: plos-one-2019-mail-voting-not-private
-            highlight: However, 22 percent said there was no curtain or privacy screen around their voting space
+      - phrase: 22% of in-person voters had no curtain or privacy screen
+        href: "#chart-privacy-2010/in-person-no-screen"
     verification:
       status: verified
-      textHash: c2d851d6f445
-      checkedAt: 2026-11-20
+      textHash: 00ebbeda2856
+      checkedAt: 2026-12-04
+      notes:
+        - '"Little evidence" is fair: no study measures coercion of mail voters directly. The Oregon figures are second-hand, and an Oregon pilot found about 5% said others had marked their ballots.'
   - heading: So every voter should get the choice, under rules both parties can trust
-    visual:
-      cite: "#chart-mail-use-by-party/democrats-use-mail-more"
-      kind: comparison
-      title: Who voted by mail, by party
     citations:
-      - phrase: Democrats now use mail far more than Republicans
+      - phrase: Democrats now vote by mail far more than Republicans
         quotes:
           - id: mit-election-lab-2025-mail-use-by-party
             highlight: Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans.
-      - phrase: voters of the president's party are usually the more confident in the count
+      - phrase: a ban on campaigners handling ballots, as a bipartisan commission urged
+        quotes:
+          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
+            highlight: The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.
+      - phrase: The people who vote by mail trust the mail count most
+        quotes:
+          - id: pew-2026-mail-voters-trust-mail-count
+            highlight: Roughly three-quarters of mail and absentee voters (76%) are confident votes cast this way will be counted as voters intend. By comparison, about half of in-person voters (47%) are confident this will happen.
+      - phrase: each party's voters have usually trusted the count more when their side holds the White House
         quotes:
           - id: gallup-2022-incumbent-party-more-confident
             highlight: In most election years since 2004, Gallup has found that Americans who self-identify with the political party of the incumbent president have expressed greater confidence in election accuracy -- with two exceptions, 2008 and 2020.
@@ -241,11 +275,9 @@ cards:
             highlight:
               - with 84% of Democrats versus 28% of Republicans having faith in the accuracy of the vote.
               - In 2004, when George W. Bush was in office, Republicans were more confident than Democrats
-      - phrase: people who vote by mail trust the mail count
-        quotes:
-          - id: pew-2026-mail-voters-trust-mail-count
-            highlight: Roughly three-quarters of mail and absentee voters (76%) are confident votes cast this way will be counted as voters intend.
     verification:
       status: verified
-      textHash: 3dc6a94201f2
-      checkedAt: 2026-11-20
+      textHash: 5b73d958cc4c
+      checkedAt: 2026-12-04
+      notes:
+        - The commission urged stopping candidates and party workers from handling absentee ballots. Under Trump in 2020, Republicans were not the more confident party.

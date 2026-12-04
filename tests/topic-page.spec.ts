@@ -714,10 +714,10 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(sheet.locator('.sv-quote-browser__item[data-highlighted]')).toHaveCount(1);
 });
 
-// us-vote-by-mail's quotes include the Supreme Court in Watson v. RNC and
-// research on whether rule changes move trust in results, each answering a
-// question of its own. The Watson quotes are the `election-day-receipt`
-// viewpoint's first card.
+// us-vote-by-mail's quotes include the Supreme Court in Watson v. RNC, why the
+// secret ballot was brought in, and the Constitution on who sets election
+// rules, each answering a question of its own. The Watson quotes are the
+// `election-day-receipt` viewpoint's first card.
 test('the topic\'s one chart of quotes lists every quote on it, which a reader can narrow to one question', async ({ page }) => {
   await openChart(page, 'quotes', 'quotes', '/topics/us-vote-by-mail');
   const quotes = page.locator('dialog[open] .sv-quote-browser');
