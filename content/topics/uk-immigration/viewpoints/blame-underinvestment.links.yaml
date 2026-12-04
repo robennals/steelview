@@ -8,7 +8,7 @@ summary:
     textHash: 5cc23214898b
     checkedAt: 2026-12-04
     notes:
-      - '"Choices Britain made" is the viewpoint''s reading of the cards: too few doctors trained, care pay among the lowest in rich countries, and too little building. The fourth card grants that migration added most of the new demand for homes and pushed prices up a little.'
+      - '"Choices Britain made" is the viewpoint''s reading of the cards: too few doctors trained, care pay among the lowest in rich countries, and too little building. The fourth card grants that migration added most of the new demand for homes; the Migration Advisory Committee estimates the price effect in countries like the UK as modest.'
 cards:
   - heading: Health and care drove the surge in work visas
     visual:
@@ -121,10 +121,6 @@ cards:
         quotes:
           - id: ons-2026-families-households-size-1996-2025
             highlight: Average household size (number of people) | 2.36 | 2.37 | 2.36 | 2.38 | 2.42
-      - phrase: In countries like Britain, each extra point of immigrant share raises house prices by under 1%
-        quotes:
-          - id: migration-advisory-committee-2026-uk-estimates-negative
-            highlight: "When we look at countries most similar to the UK in terms of housing market indicators, the estimated effects show a modest increase, with a median house-price effect of 0.65% (mean: 0.97%)."
       - phrase: England is adding fewer homes a year than the households it expects
         href: "#chart-homes-against-households/building-below-household-growth"
       - phrase: has 439 homes per 1,000 people, against 517 across the EU
@@ -137,12 +133,12 @@ cards:
             highlight: below the EU average of 517 dwellings per thousand inhabitants in 2022
     verification:
       status: verified
-      textHash: 90b18e164ab8
+      textHash: f000030d7ce4
       checkedAt: 2026-12-04
       notes:
         - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.
         - 439 homes per 1,000 people is England's 2025 dwelling stock over its mid-2025 population, calculated here; it was 441 in 2021, so building has kept homes per person about flat. The EU average is for 2022.
-        - '"More people need not mean dearer homes if a country builds for them" is the card''s premise. Even with no net migration, England projects 1.13 million more households by 2032 as its people age (chart household-growth-by-variant).'
+        - '"More people need not mean more expensive homes if a country builds for them" is the card''s premise. Even with no net migration, England projects 1.13 million more households by 2032 as its people age (chart household-growth-by-variant).'
   - heading: The care workers came because Britain asked, yet they are treated as the problem
     visual:
       cite: "#chart-sponsor-revocations/revocations-at-a-record"
