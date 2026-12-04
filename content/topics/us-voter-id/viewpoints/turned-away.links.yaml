@@ -5,10 +5,10 @@
 summary:
   verification:
     status: verified
-    textHash: 5e5db7972956
-    checkedAt: 2026-11-26
+    textHash: "5e5db7972956"
+    checkedAt: 2026-12-04
 cards:
-  - heading: ID checks at the polls aim at a kind of fraud that is almost never found
+  - heading: Photo ID stops a kind of fraud that is almost never found
     visual:
       cite: "#chart-news21-methods/impersonation-rare-modern"
       kind: comparison
@@ -20,42 +20,41 @@ cards:
             highlight:
               - "A News21 analysis of 2,068 alleged election-fraud cases since 2000"
               - "Analysis of the resulting comprehensive News21 election fraud database turned up 10 cases of voter impersonation."
-      - phrase: another found about 31 incidents among more than 1 billion ballots
+      - phrase: Another found about 31 incidents among more than 1 billion ballots
         quotes:
           - id: levitt-2014-31-impersonation-incidents
             highlight:
               - "So far, I’ve found about 31 different incidents (some of which involve multiple ballots) since 2000, anywhere in the country."
               - "In general and primary elections alone, more than 1 billion ballots were cast in that period."
-      - phrase: a national study found strict ID had no effect on fraud, actual or perceived
-        quotes:
-          - id: nber-2019-strict-id-no-turnout-effect
-            highlight: Finally, strict ID requirements have no effect on fraud – actual or perceived.
       - phrase: the record held no evidence of such fraud in Indiana's whole history
         quotes:
           - id: scotus-2008-crawford-free-id-no-impersonation
-            highlight: The record contains no evidence of any such fraud actually occurring in Indiana at any time in its history.
-      - phrase: in 14 of 20 recorded cases, an ID check would not have reached the fraud
+            highlight: "The record contains no evidence of any such fraud actually occurring in Indiana at any time in its history."
+      - phrase: cases caught are only a floor
+        quotes:
+          - id: heritage-2025-fraud-map-proven-cases
+            highlight: "The Election Fraud Map displays a sampling of proven instances of election fraud."
+      - phrase: a national study found strict ID had no effect on fraud, actual or perceived
+        quotes:
+          - id: nber-2019-strict-id-no-turnout-effect
+            highlight: "Finally, strict ID requirements have no effect on fraud – actual or perceived."
+      - phrase: in 14 of 20 recorded cases, the fraud was done by officials or by mail, or by selling votes
         href: "#chart-case-methods/id-would-not-reach"
     verification:
       status: verified
-      textHash: 99567aaeeeac
-      checkedAt: 2026-11-20
+      textHash: "c4e813413b90"
+      checkedAt: 2026-12-04
+      notes:
+        - The Supreme Court upheld Indiana's law anyway, citing cases elsewhere. One other study finds strict ID raises confidence.
+        - '"Cases caught are only a floor" is the reasoning that a successful impersonation leaves no complaint; Heritage calls its own list "a sampling". No source measures the undetected rate.'
   - heading: Non-citizens' votes are too rare to justify demanding papers from every citizen
     visual:
       cite: "#chart-votes-found/votes-per-ballots"
       kind: comparison
       title: Non-citizen votes found
     citations:
-      - phrase: The votes by non-citizens that reviews have found are between about 1 and 22 per million ballots
-        quotes:
-          - id: ap-2025-iowa-35-noncitizens-voted
-            highlight: A review of Iowa's voter rolls found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election, despite them being ineligible to vote.
-          - id: nc-board-2017-ineligible-votes-changed-no-race
-            highlight:
-              - "Nearly 4.8 million N.C. voters participated in the 2016 general election"
-              - "41 non-citizens with legal status (green card, etc.) cast ballots."
-          - id: brennan-center-2017-30-suspected-noncitizen-votes
-            highlight: "election officials who oversaw the tabulation of 23.5 million votes in the 2016 general election referred only an estimated 30 incidents of suspected noncitizen voting for further investigation or prosecution. In other words, improper noncitizen votes accounted for 0.0001 percent of the 2016 votes in those jurisdictions."
+      - phrase: between about 1 and 22 per million ballots
+        href: "#chart-votes-found/votes-per-ballots"
       - phrase: far fewer than the margins in recent close races
         quotes:
           - id: ap-2020-georgia-recount-biden-lead-dropped
@@ -68,12 +67,10 @@ cards:
             highlight: "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election"
           - id: nc-board-2017-ineligible-votes-changed-no-race
             highlight: "Even assuming all ineligible ballots identified in this report were cast for the prevailing candidate, no races -- statewide or local -- would have had a different outcome than the one already certified by the state."
-      - phrase: The reviews that give a cause trace non-citizens on the lists to mistakes
+      - phrase: The reviews that give a cause trace non-citizens on the lists to mistakes, such as a clerk registering someone who had ticked "not a citizen"
         quotes:
           - id: texas-tribune-2026-nelson-warns-save-errors
-            highlight:
-              - "We are aware of instances in which state driver’s license records inaccurately reflect a person’s current citizenship status."
-              - "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
+            highlight: "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
           - id: npr-2025-texas-flags-citizens-cancelled
             highlight: "The county determined that another 14 people were registered in error because they had indicated on registration forms they were not citizens."
           - id: nc-board-2017-ineligible-votes-changed-no-race
@@ -82,50 +79,50 @@ cards:
             highlight: "while there is evidence of a small number of noncitizen registrations in Kansas, it is largely explained by administrative error, confusion, or mistake."
     verification:
       status: verified
-      textHash: c6847faf153d
-      checkedAt: 2026-11-20
-  - heading: In Kansas, demanding citizenship papers blocked far more citizens than non-citizens
+      textHash: "e4c20634baa1"
+      checkedAt: 2026-12-04
+      notes:
+        - Every count rests on government records, so it cannot rule out non-citizens no record shows as such.
+  - heading: In Kansas, demanding papers blocked far more citizens than non-citizens
     visual:
       cite: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
       kind: barChart
       title: "Kansas: blocked applicants and non-citizens"
     citations:
-      - phrase: Kansas blocked 31,089 applicants who did not show citizenship documents in time
-        quotes:
-          - id: kansas-district-court-2018-14770-on-suspense-list
-            highlight: These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV.
-      - phrase: Even the state's own expert's figures suggested nearly all those on its suspense list were citizens
+      - phrase: blocked 31,089 applicants who did not show them in time
+        href: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
+      - phrase: Even the state's own expert's figures implied that more than 99% of those still held back were citizens
         quotes:
           - id: kansas-district-court-2018-67-noncitizens-found
             highlight: "the corollary to Dr. Richman’s estimate that 0.7% of people on the Suspense List are noncitizens, is that more than 99% of the individuals on the suspense list are United States citizens."
-      - phrase: the court did not know how many actually lacked a document
+      - phrase: the court did not know how many of them lacked a document
         quotes:
           - id: kansas-district-court-2018-little-evidence-on-dpoc
             highlight: "There is no evidence about how many canceled and suspended applicants in fact lack DPOC"
-      - phrase: about one adult citizen in ten cannot quickly produce proof of citizenship
+      - phrase: about one adult citizen in ten cannot readily produce proof of citizenship
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
-            highlight: Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed.
+            highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed."
     verification:
       status: verified
-      textHash: 59ac6428253d
-      checkedAt: 2026-11-20
+      textHash: "695b210b9f3a"
+      checkedAt: 2026-12-04
+      notes:
+        - The expert's estimate covers the 14,770 still suspended in March 2016, not all 31,089. The one-in-ten survey was commissioned by voting-access groups.
   - heading: Texas's ID-number rule for mail ballots cost thousands of voters their vote
     visual:
       cite: "#chart-texas-march-2022/texas-march-2022-spike"
       kind: barChart
       title: Texas primary mail ballots rejected
     citations:
-      - phrase: In the first primary under its new rule, Texas rejected 12.38% of mail ballots
-        quotes:
-          - id: npr-2022-texas-primary-12-percent-rejected
-            highlight:
-              - "During the state's primary in March, state officials said 24,636 mail-in ballots were rejected in that election. That's a 12.38% rejection rate — far higher than in previous contests."
-              - "The surge in the rejection rate in March followed a voting law passed by Republicans in the state legislature in 2021 that created new ID requirements for mail ballots."
-      - phrase: about 90% of the voters rejected did not vote another way
+      - phrase: Texas rejected 12.38% of mail ballots, mostly for a missing or mismatched ID number
+        href: "#chart-texas-march-2022/texas-march-2022-spike"
+      - phrase: About 90% of the voters rejected did not vote another way, though most had voted in every general election from 2016 to 2020
         quotes:
           - id: votebeat-2025-texas-mail-rejections-cut-voting
-            highlight: The study found that 30,000 voters in that primary — or 1 out of 7 voters who started the process to vote by mail — had either their application or ballot rejected, and that “roughly 90% of these individuals did not find another way to participate in the 2022 primary.”
+            highlight:
+              - "“roughly 90% of these individuals did not find another way to participate in the 2022 primary.”"
+              - "About 85% of voters whose applications or ballots were rejected had voted in general elections in 2016, 2018, and 2020"
       - phrase: the rate fell sharply after that first primary
         quotes:
           - id: npr-2022-texas-primary-12-percent-rejected
@@ -146,19 +143,22 @@ cards:
               - "Texas | 982,362 | 99.4 | 8,304 | 0.8"
     verification:
       status: verified
-      textHash: 835fead0f454
-      checkedAt: 2026-11-29
-  - heading: Records checks flag many citizens, so a flag must start a check, not end a registration
+      textHash: "bb6e0f058a63"
+      checkedAt: 2026-12-04
+      notes:
+        - The 90% covers one primary; Texas mail voting is limited to groups such as over-65s. Later rejection figures are not split by reason.
+        - '"In 2022", as main''s pass corrected: the quoted EAC figures are for 2022; Texas''s 2024 rate is not in a quote cited here.'
+  - heading: Records checks flag many citizens, so a flag must start a question, not end a registration
     visual:
       cite: "#chart-flags-reversed/alabama-2024"
       kind: comparison
       title: Flagged voters later shown to be citizens
     citations:
       - phrase: Most people Alabama made inactive as non-citizens in 2024 were citizens
-        quotes:
-          - id: ap-2024-alabama-purge-flagged-3251
-            highlight: Approximately 2,000 of the 3,251 voters who were made inactive were legally registered citizens, according to testimony from the secretary of state’s chief of staff Clay Helms on Tuesday.
-      - phrase: In Texas and Alabama, more citizens were wrongly flagged than people were referred or removed
+        href: "#chart-flags-reversed/alabama-2024"
+      - phrase: In every program with a published follow-up, a large share of those flagged turned out to be citizens
+        href: "#chart-flags-reversed/flag-lists-shrink"
+      - phrase: in Texas and Alabama more citizens were wrongly flagged than people were referred or removed
         quotes:
           - id: texas-sos-2026-refers-117-cases
             highlight:
@@ -168,30 +168,21 @@ cards:
             highlight:
               - "Approximately 2,000 of the 3,251 voters who were made inactive were legally registered citizens"
               - "At least 159 people from the list were “disqualified” after the purge in August, meaning they will be removed from the voter rolls."
-      - phrase: Louisiana cut Black voters from about 44% of registered voters to under 1%
-        quotes:
-          - id: scotus-1965-louisiana-denied-black-voters
-            highlight:
-              - "beginning with the adoption of the Louisiana Constitution of 1898, when approximately 44% of all the registered voters in the State were Negroes, the State had put into effect a successful policy of denying Negro citizens the right to vote because of their race."
-              - "From the adoption of the 1921 interpretation test until 1944, the District Court’s opinion stated, the percentage of registered voters in Louisiana who were Negroes never exceeded one percent."
-              - "the proportion of registered voters who were Negroes rose from two-tenths of one percent"
     verification:
       status: verified
-      textHash: 96ef287bcc73
-      checkedAt: 2026-11-20
+      textHash: "63ee27ebd05f"
+      checkedAt: 2026-12-04
+      notes:
+        - Alabama's "most" is about 2,000 of 3,251 shown to be citizens; at least 159 were removed.
   - heading: The burden falls hardest on young, poor, Black and Hispanic citizens
     visual:
       cite: "#chart-licence-by-age-income/licence-by-age-income"
       kind: comparison
       title: Licence problems by age and income
     citations:
-      - phrase: The young and poor are most likely to lack an up-to-date licence
-        quotes:
-          - id: umd-cdce-2024-licence-gaps-by-age
-            highlight:
-              - "Younger Americans overall are far less likely to have a driver’s license with their current name and/or address, with 41% of those between the ages of 18-24 and 38% between the ages of 25-29 indicating this, compared to 24% between the ages of 30-49, 13% between the ages of 50-64, and 11% of adult citizens over the age of 65."
-              - "Thirty-nine percent of those with annual incomes under $30,000 do not have a license with their current name and/or address"
-      - phrase: Black and Hispanic citizens are at least three times as likely as white citizens to have no licence
+      - phrase: The young and the poor are the most likely to lack a licence with current details
+        href: "#chart-licence-by-age-income/licence-by-age-income"
+      - phrase: Black and Hispanic citizens are at least three times as likely as white citizens to have no licence at all
         quotes:
           - id: umd-cdce-2024-licence-gaps-by-race
             highlight: "Eighteen percent of Black adult citizens, 15% of Hispanic adult citizens, and 13% of Asian/Pacific Islander adult citizens do not have a license at all, compared to just 5% of White adult citizens."
@@ -205,7 +196,7 @@ cards:
             highlight: "we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
-      - phrase: were biggest among young, newly registered and Black voters
+      - phrase: were largest among young, newly registered and Black voters
         quotes:
           - id: gao-2014-turnout-drop-by-age
             highlight:
@@ -215,22 +206,24 @@ cards:
       - phrase: Campaigns contacted more non-white voters
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
-            highlight: However, the likelihood that non-white voters were contacted by a campaign increases by 4.7 percentage points, suggesting that parties’ mobilization might have offset modest effects of the laws on the participation of ethnic minorities.
+            highlight: "However, the likelihood that non-white voters were contacted by a campaign increases by 4.7 percentage points, suggesting that parties’ mobilization might have offset modest effects of the laws on the participation of ethnic minorities."
     verification:
       status: verified
-      textHash: ebacfc0b2d18
-      checkedAt: 2026-11-20
-  - heading: So keep the sworn promise of citizenship, and back it with records checks that give notice
+      textHash: "52fac2125086"
+      checkedAt: 2026-12-04
+      notes:
+        - A missing licence is not missing photo ID; the survey does not break photo ID down by group. The national study finds no extra effect on non-white voters.
+  - heading: So keep the sworn statement of citizenship, and back it with records checks that give notice
     citations:
       - phrase: the federal form's sworn statement of citizenship, made under penalty of perjury
         quotes:
           - id: scotus-2013-itca-federal-form-attestation-only
-            highlight: That “Federal Form,” developed by the federal Election Assistance Commission (EAC), requires only that an applicant aver, under penalty of perjury, that he is a citizen.
-      - phrase: would require proof of citizenship to register
+            highlight: "That “Federal Form,” developed by the federal Election Assistance Commission (EAC), requires only that an applicant aver, under penalty of perjury, that he is a citizen."
+      - phrase: which would require proof of citizenship to register
         quotes:
           - id: just-the-news-2026-house-passes-save-america
             highlight: "Safeguard American Voter Eligibility (SAVE) America Act, which requires individuals to present proof of citizenship to register to vote"
     verification:
       status: verified
-      textHash: 5d2f0c3c0f27
-      checkedAt: 2026-11-20
+      textHash: "409d400a8fe5"
+      checkedAt: 2026-12-04

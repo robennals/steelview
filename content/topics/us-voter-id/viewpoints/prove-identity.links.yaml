@@ -5,24 +5,26 @@
 summary:
   verification:
     status: verified
-    textHash: 05794b3a191b
-    checkedAt: 2026-11-26
+    textHash: "05794b3a191b"
+    checkedAt: 2026-12-04
 cards:
-  - heading: Fraud at the polls has happened, and when it works it leaves no trace
+  - heading: People have stolen votes by voting in other people's names
     visual:
       cite: "#chart-case-methods/in-person-ghost-voting"
       kind: comparison
       title: Twenty fraud cases by method
     citations:
-      - phrase: People have voted several times, or in other people's names
+      - phrase: Tammany Hall paid "repeaters" to vote several times each
         quotes:
           - id: scotus-2008-crawford-tammany-repeat-voting
             highlight: "his “repeaters” (individuals paid to vote multiple times)"
-          - id: seventh-circuit-1987-chicago-ghost-voters
-            highlight: "These ghost voters answer the call of precinct captains, who vote their proxies on election day or find some reliable party member to do so. Cooperative election judges refrain from challenging multiple votes by the same person under different names."
-          - id: scotus-2008-crawford-scattered-in-person-fraud
-            highlight: "After a partial investigation of the ghost voting, one voter was confirmed to have committed in-person voting fraud."
-      - phrase: frauds in Kansas City and Chicago led to hundreds of convictions
+      - phrase: Chicago's 1982 fraud cast ballots in the names of voters who had died or moved
+        quotes:
+          - id: seventh-circuit-1985-olinger-judges-cast-ballots
+            highlight: "On the day of the general election, Hicks distributed ballot applications, along with the names of registered voters who had moved away or died, to the election judges, including the appellant. The election judges completed the ballot applications with the names of the phantom voters. Then, using the fraudulent ballot applications, the election judges cast votes according to Hicks’ instructions."
+          - id: seventh-circuit-1985-howard-false-registrations
+            highlight: "Although the canvass disclosed that a number of persons who were registered to vote in the precinct had died, moved away, or for some other reason had become ineligible to vote, these persons were not struck from the list of eligible voters."
+      - phrase: The frauds in Kansas City and Chicago led to hundreds of convictions
         quotes:
           - id: us-attorney-wdmo-2015-milligan-259-convictions
             highlight: "U.S. Attorney Maurice M. Milligan and his staff prosecuted the resulting vote fraud cases for a total of 259 convictions."
@@ -30,7 +32,7 @@ cards:
             highlight: "Webb’s office cooperated with the FBI during its investigation and prosecuted sixty five individuals for federal election crimes; sixty-three of those were convicted."
           - id: doj-1985-chicago-58-convicted
             highlight: "In an investigation in the City of Chicago, fifty-eight individuals, including city employees and election judges, thus far have been convicted of vote fraud in the November 1982, general election."
-      - phrase: modern counts find few cases of voting as someone else at the polls
+      - phrase: Modern counts find few cases
         quotes:
           - id: news21-2012-10-impersonation-cases-found
             highlight: "Analysis of the resulting comprehensive News21 election fraud database turned up 10 cases of voter impersonation."
@@ -38,65 +40,71 @@ cards:
             highlight:
               - "So far, I’ve found about 31 different incidents (some of which involve multiple ballots) since 2000, anywhere in the country."
               - "In general and primary elections alone, more than 1 billion ballots were cast in that period."
-      - phrase: said good ID could deter this fraud
+      - phrase: the counts are of detected cases only
         quotes:
-          - id: carter-baker-2005-no-evidence-extensive-fraud
-            highlight: A good ID system could deter, detect, or eliminate several potential avenues of fraud— such as multiple voting or voting by individuals using the identities of others or those who are deceased — and thus it can enhance confidence.
+          - id: heritage-2025-fraud-map-proven-cases
+            highlight: "The Election Fraud Map displays a sampling of proven instances of election fraud."
+      - phrase: most frauds on record were done by officials or by mail
+        href: "#chart-case-methods/officials-or-mail"
     verification:
       status: verified
-      textHash: b53b684722c9
-      checkedAt: 2026-11-20
-  - heading: State reviews keep finding non-citizens on voter lists
+      textHash: "3df51c733d76"
+      checkedAt: 2026-12-04
+      notes:
+        - '"Hundreds of convictions" is Kansas City 1936 (hundreds) and Chicago 1982 (dozens) together.'
+        - The 20 cases are the ones the report lists, not a sample of all US fraud.
+  - heading: Where impersonation was organised, ID checks all but ended it, without lowering turnout
+    visual:
+      cite: "#quote-commons-library-2025-ni-organised-personation-1980s,electoral-commission-2003-ni-personation-unquantified"
+      kind: quotes
+      title: What happened to voting in other people's names once Northern Ireland required ID?
+    citations:
+      - phrase: people there voted in other people's names on a planned and organised scale
+        quotes:
+          - id: commons-library-2025-ni-organised-personation-1980s
+            highlight: "The then Chief Electoral Officer of Northern Ireland reported that in the early 1980s personation was taking place on a “planned and well organised basis”."
+      - phrase: It brought in ID in 1985 and photo ID in 2003
+        quotes:
+          - id: commons-library-2025-uk-photo-id-rules
+            highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
+      - phrase: tendered ballots, which are issued when someone has already voted in a person's name, were down 94% on 1983, and there was no evidence of a fall in turnout
+        quotes:
+          - id: commons-library-2025-ni-organised-personation-1980s
+            highlight: "There was no evidence to suggest a fall in turnout, but there was plenty of evidence that fraud declined sharply. At the 2005 UK General Election, just 55 tendered ballots were issued in Northern Ireland, a 94% reduction compared to 1983."
+      - phrase: the scale of the fraud was never measured
+        quotes:
+          - id: electoral-commission-2003-ni-personation-unquantified
+            highlight: "the precise extent of electoral fraud in Northern Ireland has never been quantified and therefore it is not possible to assess accurately the impact of the measures put in place to prevent it."
+    verification:
+      status: verified
+      textHash: "080f9b075bec"
+      checkedAt: 2026-12-04
+      notes:
+        - The 94% fall from 1983 to 2005 spans ID (1985), the 2002 registration changes and photo ID (2003). The Electoral Commission says the impact of the measures cannot be assessed accurately because fraud's extent was never quantified; "the trace of it all but vanished" rests on tendered ballots alone.
+        - The quotes do not define tendered ballots; "issued when someone has already voted in a person's name" is the standard meaning, as the topic's report on voter ID rules explains.
+  - heading: Non-citizens get onto the voter lists, and a sworn statement does not stop them
     visual:
       cite: "#chart-registrants-found/found-on-rolls"
       kind: comparison
       title: Non-citizens found on voter rolls
     citations:
-      - phrase: all five state reviews charted found or suspected non-citizens on the voter list
+      - phrase: Georgia, Iowa, Louisiana, Ohio and Kansas each found non-citizens on their voter lists
         href: "#chart-registrants-found/found-on-rolls"
-      - phrase: Ohio referred apparent non-citizens for prosecution in 2019, 2021, 2022 and 2024
-        quotes:
-          - id: ap-2024-ohio-refers-597-noncitizens
-            highlight:
-              - "Ohio’s elections chief on Wednesday referred for possible prosecution 597 apparent noncitizens who either registered to vote or cast a ballot in a recent election"
-              - "The total compares to 148 noncitizen cases referred in 2022, 117 in 2021 and 354 in 2019."
-      - phrase: The reviews that give a cause trace non-citizens on the lists to mistakes
+      - phrase: The reviews that give a cause trace them to mistakes, such as clerks registering people who had ticked "not a citizen"
         quotes:
           - id: texas-tribune-2026-nelson-warns-save-errors
-            highlight:
-              - "We are aware of instances in which state driver’s license records inaccurately reflect a person’s current citizenship status."
-              - "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
+            highlight: "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
           - id: npr-2025-texas-flags-citizens-cancelled
             highlight: "The county determined that another 14 people were registered in error because they had indicated on registration forms they were not citizens."
           - id: nc-board-2017-ineligible-votes-changed-no-race
             highlight: "A number of non-citizens said they were not aware that they were prohibited from voting."
           - id: kansas-district-court-2018-31089-denied-registration
             highlight: "while there is evidence of a small number of noncitizen registrations in Kansas, it is largely explained by administrative error, confusion, or mistake."
-      - phrase: the federal registration form asks people only to swear that they are citizens
-        quotes:
-          - id: scotus-2013-itca-federal-form-attestation-only
-            highlight: That “Federal Form,” developed by the federal Election Assistance Commission (EAC), requires only that an applicant aver, under penalty of perjury, that he is a citizen.
-    verification:
-      status: verified
-      textHash: 47a85ca95f7c
-      checkedAt: 2026-11-20
-  - heading: Even a few illegal votes matter when races turn on a handful
-    citations:
-      - phrase: Louisiana's top election official says some local elections are decided by a handful of votes
+      - phrase: Louisiana's top election official says some local races are decided by a handful of votes
         quotes:
           - id: louisiana-illuminator-2025-79-noncitizens-voted
-            highlight: While Landry said voter fraud is “not a systemic problem in Louisiana,” she noted that some local elections have been decided by just a handful of votes.
-      - phrase: The non-citizen votes found are at most about 22 per million ballots
-        quotes:
-          - id: ap-2025-iowa-35-noncitizens-voted
-            highlight: A review of Iowa's voter rolls found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election, despite them being ineligible to vote.
-          - id: nc-board-2017-ineligible-votes-changed-no-race
-            highlight:
-              - "Nearly 4.8 million N.C. voters participated in the 2016 general election"
-              - "41 non-citizens with legal status (green card, etc.) cast ballots."
-          - id: brennan-center-2017-30-suspected-noncitizen-votes
-            highlight: "election officials who oversaw the tabulation of 23.5 million votes in the 2016 general election referred only an estimated 30 incidents of suspected noncitizen voting for further investigation or prosecution. In other words, improper noncitizen votes accounted for 0.0001 percent of the 2016 votes in those jurisdictions."
-      - phrase: they are far fewer than the margins in recent close races
+            highlight: "While Landry said voter fraud is “not a systemic problem in Louisiana,” she noted that some local elections have been decided by just a handful of votes."
+      - phrase: the votes found are far fewer than the margins in recent close races
         quotes:
           - id: ap-2020-georgia-recount-biden-lead-dropped
             highlight: "Biden’s lead dropped from 12,670 to 11,779."
@@ -108,7 +116,7 @@ cards:
             highlight: "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election"
           - id: nc-board-2017-ineligible-votes-changed-no-race
             highlight: "Even assuming all ineligible ballots identified in this report were cast for the prevailing candidate, no races -- statewide or local -- would have had a different outcome than the one already certified by the state."
-      - phrase: The checks rest on government records
+      - phrase: the reviews find only people some government record already shows as non-citizens
         quotes:
           - id: texas-sos-2025-save-flags-2724
             highlight: "After running the entire Texas voter list with more than 18 million voters through the SAVE database"
@@ -120,92 +128,91 @@ cards:
             highlight: "The audit pairing state and federal databases"
     verification:
       status: verified
-      textHash: 5130e12b2bbe
-      checkedAt: 2026-11-20
-  - heading: Where photo ID came in after organised fraud, suspected fraud fell and turnout held
-    citations:
-      - phrase: Northern Ireland brought in ID after organised voting in other people's names
-        quotes:
-          - id: commons-library-2025-ni-organised-personation-1980s
-            highlight: The then Chief Electoral Officer of Northern Ireland reported that in the early 1980s personation was taking place on a “planned and well organised basis”.
-          - id: commons-library-2025-uk-photo-id-rules
-            highlight: Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003.
-      - phrase: Once it required photo ID, suspected personation fell sharply
-        quotes:
-          - id: commons-library-2025-ni-organised-personation-1980s
-            highlight: "there was plenty of evidence that fraud declined sharply. At the 2005 UK General Election, just 55 tendered ballots were issued in Northern Ireland, a 94% reduction compared to 1983."
-      - phrase: there was no evidence of a fall in turnout
-        quotes:
-          - id: commons-library-2025-ni-organised-personation-1980s
-            highlight: There was no evidence to suggest a fall in turnout, but there was plenty of evidence that fraud declined sharply.
-      - phrase: A national study found strict ID had no effect on fraud, actual or perceived
-        quotes:
-          - id: nber-2019-strict-id-no-turnout-effect
-            highlight: Finally, strict ID requirements have no effect on fraud – actual or perceived.
-    verification:
-      status: verified
-      textHash: e5d58d3031be
-      checkedAt: 2026-11-20
-  - heading: Few citizens lack photo ID, and strict ID laws show no clear effect on turnout
+      textHash: "e16f8b0951d0"
+      checkedAt: 2026-12-04
+      notes:
+        - Louisiana's Secretary of State also said fraud was not systemic, and did not say any non-citizen vote affected a local race.
+        - '"A sworn statement does not catch a mistake" is argument, not data.'
+  - heading: Few citizens lack photo ID, and the laws have not measurably cut turnout nationwide
     visual:
       cite: "#chart-documents-held/no-id-versus-outdated-id"
       kind: comparison
       title: Gaps in adult citizens' ID
     citations:
-      - phrase: Very few citizens have no photo ID at all; many more just have a licence with an old address
+      - phrase: Just over 1% of adult citizens have no photo ID of any kind
         quotes:
           - id: umd-cdce-2024-21-million-lack-licence
-            highlight:
-              - "Another 12% (28.6 million) have a non-expired license, but it does not have both their current address and current name. For these individuals, a mismatched address is the largest issue."
-              - "just over 1% of adult U.S. citizens do not have any form of government-issued photo identification, which amounts to nearly 2.6 million people."
-      - phrase: A national study found strict ID laws had no clear effect on registration or turnout
+            highlight: "just over 1% of adult U.S. citizens do not have any form of government-issued photo identification, which amounts to nearly 2.6 million people."
+      - phrase: Many more have a licence with an old address
+        quotes:
+          - id: umd-cdce-2024-21-million-lack-licence
+            highlight: "Another 12% (28.6 million) have a non-expired license, but it does not have both their current address and current name. For these individuals, a mismatched address is the largest issue."
+      - phrase: A national study of voter records found strict ID laws had no clear effect on registration or turnout, for any group
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
-            highlight: Using a difference-in-differences design on a 1.6-billion-observations panel dataset, 2008–2018, we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation.
-      - phrase: no extra effect on non-white voters compared with white voters
-        quotes:
-          - id: nber-2021-strict-id-no-turnout-effect
-            highlight: Based on this specification, we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively), and +1.4pp for the effect on the turnout of non-white voters relative to whites (with a 95 percent confidence interval of [-0.5; 3.2pp]).
+            highlight: "Using a difference-in-differences design on a 1.6-billion-observations panel dataset, 2008–2018, we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
       - phrase: Texas's ID-number rule for mail ballots rejected one in eight in its first primary
         quotes:
           - id: npr-2022-texas-primary-12-percent-rejected
             highlight:
               - "During the state's primary in March, state officials said 24,636 mail-in ballots were rejected in that election. That's a 12.38% rejection rate"
               - "The surge in the rejection rate in March followed a voting law passed by Republicans in the state legislature in 2021 that created new ID requirements for mail ballots."
-              - "the field on the ballot return envelope that requires either a partial Social Security number or driver's license number."
+      - phrase: under Georgia's rejections fell
+        quotes:
+          - id: eac-2019-mail-ballots-2018-by-state
+            highlight:
+              - "State | Total Voter Turnout | Total By-Mail Ballots Transmitted | By-Mail Ballots Returned by Voters, Total | By-Mail Ballots Returned by Voters, Pct. of Transmitted | Counted, Total | Counted, Pct. of Returned | Rejected, Total | Rejected, Pct. of Returned | Other, Total | Other, Pct. of Returned | In-Person Early Voters, Total | In-Person Early Voters, Pct. of Total Ballots Cast"
+              - "Georgia | 3,951,876 | 281,490 | 242,661 | 86.21 | 218,858 | 90.19 | 7,512 | 3.10 | 16,291 | 6.71 | 1,893,368 | 47.91"
+          - id: eac-2023-georgia-2022-mail-ballots
+            highlight: "1.5% of returned mail ballots rejected"
     verification:
       status: verified
-      textHash: 454fd36b7020
-      checkedAt: 2026-11-20
-  - heading: So states should ask for free photo ID, and check citizenship against records
+      textHash: "07805785396f"
+      checkedAt: 2026-12-04
+      notes:
+        - The ID survey was commissioned by voting-access groups. The national study covers ID at the polls, 2008–2018, and cannot rule out drops of a few points in particular states.
+  - heading: Check citizenship against records first, and ask for papers only when they fail
     visual:
-      cite: "#chart-support-for-photo-id-and-automatic-registration/photo-id-majorities"
-      kind: series
-      title: Support for photo ID and automatic registration
+      cite: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
+      kind: barChart
+      title: "Kansas: blocked applicants and non-citizens"
     citations:
-      - phrase: large majorities in both parties support photo ID
-        href: "#chart-support-for-photo-id-and-automatic-registration/photo-id-majorities"
-      - phrase: 83% of adults favour proof of citizenship when people first register
+      - phrase: blocked 31,089 applicants against 39 non-citizens confirmed on its rolls
+        href: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
+      - phrase: held back 1,634 applicants those records could not verify before they reached the list
         quotes:
-          - id: gallup-2024-84-percent-favor-photo-id
-            highlight: Two other election law policies are supported by even more Americans -- requiring photo identification to vote (84%) and providing proof of citizenship when registering to vote for the first time (83%).
-      - phrase: free to anyone without one, as in Georgia
-        quotes:
-          - id: ncsl-2026-georgia-free-voter-id
-            highlight: "Free voter ID card issued by the state or county."
-      - phrase: The government says it has checked more than 65 million voters in 26 states against federal records
+          - id: georgia-sos-2022-1634-noncitizens-tried-registering
+            highlight: "The review found that 1,634 people who had attempted to register to vote were not able to be verified by U.S. Citizenship and Immigration Services’ (USCIS) Systematic Alien Verification for Entitlements (SAVE) program. Due to Georgia’s existing citizenship check procedures, the noncitizens identified in the citizenship check were placed into “pending citizenship” status and were not able to vote."
+      - phrase: The federal government says it has now checked more than 65 million voters in 26 states against its records
         quotes:
           - id: npr-2026-sauer-says-order-hinders-checks
             highlight: "In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states"
-          - id: npr-2026-save-linked-to-social-security
-            highlight: "DHS overhauled SAVE last year by linking it for the first time with Social Security Administration records, which include most Americans."
-      - phrase: Kansas, which asked for papers first, blocked 31,089 applicants without papers, against 39 confirmed non-citizens on its rolls
+      - phrase: records can be wrong about a citizen
         quotes:
-          - id: kansas-district-court-2018-14770-on-suspense-list
-            highlight: These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV.
-          - id: kansas-district-court-2018-67-noncitizens-found
-            highlight: "there are only 39 confirmed noncitizens who successfully registered to vote between 1999 and 2013 when the DPOC law became effective."
+          - id: texas-tribune-2026-nelson-warns-save-errors
+            highlight: "We are aware of instances in which state driver’s license records inaccurately reflect a person’s current citizenship status."
     verification:
       status: verified
-      textHash: e47c05efb387
-      checkedAt: 2026-11-20
+      textHash: "2ecd44159251"
+      checkedAt: 2026-12-04
+      notes:
+        - "\"Not verified\" by SAVE is not confirmed: Georgia's office called the 1,634 non-citizens, but SAVE misses some citizens. The SAVE count is the government's, unaudited, with no published error rate."
+        - The 31,089 and the 39 cover different years (2013–16 and 1999–2013).
+  - heading: So states should ask for free photo ID, and check citizenship against records
+    citations:
+      - phrase: Large majorities in both parties back photo ID
+        href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
+      - phrase: 83% of adults favour proof of citizenship when people first register
+        quotes:
+          - id: gallup-2024-84-percent-favor-photo-id
+            highlight: "Two other election law policies are supported by even more Americans -- requiring photo identification to vote (84%) and providing proof of citizenship when registering to vote for the first time (83%)."
+      - phrase: free to anyone without one, as Georgia offers
+        quotes:
+          - id: ncsl-2026-georgia-free-voter-id
+            highlight:
+              - "Georgia"
+              - "Free voter ID card issued by the state or county."
+    verification:
+      status: verified
+      textHash: "53078d3f486c"
+      checkedAt: 2026-12-04
