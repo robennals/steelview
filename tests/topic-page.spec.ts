@@ -572,7 +572,7 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
 test('a viewpoint ends with a slide for suggestions, which opens the box to make one', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto(TOPIC);
-  const row = await openViewpoint(page, 'keep-our-word');
+  const row = await openViewpoint(page, 'open-and-build');
   // The argument ends at its conclusion: the count stops there, and the way on says it leads out.
   const points = await row.locator('.sv-deck__outline-item').count();
   await row.locator('.sv-deck__outline-item').last().click();
@@ -593,10 +593,10 @@ test('a viewpoint ends with a slide for suggestions, which opens the box to make
 
   await slide.getByRole('button', { name: 'Add a suggestion' }).click();
   const sheet = page.locator('dialog.sv-modal');
-  await expect(sheet.getByRole('heading', { name: 'Make “Welcome and keep our word” stronger' })).toBeVisible();
+  await expect(sheet.getByRole('heading', { name: 'Make “Welcome immigration” stronger' })).toBeVisible();
   await expect(sheet).toContainText('Strengthen an opposing viewpoint, or debate a crux.');
   await expect(sheet.getByPlaceholder('What would make this argument stronger?')).toBeVisible();
-  await expect(sheet.getByRole('combobox')).toContainText('Card 7: So keep the door open, and change the terms only for people who have not yet come');
+  await expect(sheet.getByRole('combobox')).toContainText('Card 7: So keep the door open, and spend the gains on homes and services');
   await expect(sheet).toContainText('Posting isn’t switched on here.');
   // With posting off there is nothing to sign in for.
   await expect(sheet.getByRole('button', { name: /Sign in/ })).toHaveCount(0);

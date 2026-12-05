@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: 0a07de0b6912
+    textHash: c150559816e0
     checkedAt: 2026-12-04
 cards:
   - heading: Immigration makes rich countries more productive and more inventive
@@ -39,6 +39,24 @@ cards:
         quotes:
           - id: imf-2020-migration-gains-may-be-overstated
             highlight: The residual presence of reverse causality would likely imply that the positive effects of immigration would be smaller.
+    verification:
+      status: verified
+      textHash: 0d7397e630dd
+      checkedAt: 2026-12-04
+      notes:
+        - The IMF figure is from Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010, quoted from the authors' Finance & Development article; "up to 2%" is the top of their range, and they call it lower than earlier estimates. The IMF quote was checked against the web page, not a PDF, which the IMF site would not serve.
+        - The 147-country result is Ortega and Peri's working paper (published 2014 as "Openness and income"), a single cross-section with instruments. Its size (about 6% more income per head per point) is left out as implausibly large.
+        - The patent figures are US-only. The founders sample is 100 UK firms chosen on growth in 2024–25.
+  - heading: Skilled migrants pay far more in than they take out
+    visual:
+      cite: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
+      kind: comparison
+      title: Lifetime fiscal contribution by visa route
+    citations:
+      - phrase: skilled workers outside health and care each add hundreds of thousands of pounds to the public purse over their lives
+        quotes:
+          - id: migration-advisory-committee-2025-skilled-workers-plus-689000
+            highlight: For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value
       - phrase: lower migration raises borrowing within five years
         quotes:
           - id: obr-2024-high-migration-cuts-borrowing-19-9-billion
@@ -47,12 +65,10 @@ cards:
             highlight: The lower migration scenario has the opposite effect with borrowing and debt £13.1 billion and 2.5 per cent of GDP higher.
     verification:
       status: verified
-      textHash: 3943d797016d
+      textHash: 692f34e93e4a
       checkedAt: 2026-12-04
       notes:
-        - The IMF figure is from Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010, quoted from the authors' Finance & Development article; "up to 2%" is the top of their range, and they call it lower than earlier estimates. The IMF quote was checked against the web page, not a PDF, which the IMF site would not serve.
-        - The 147-country result is Ortega and Peri's working paper (published 2014 as "Openness and income"), a single cross-section with instruments. Its size (about 6% more income per head per point) is left out as implausibly large.
-        - The patent figures are US-only. The founders sample is 100 UK firms chosen on growth in 2024–25. The borrowing scenario is for 200,000 fewer net migrants a year of all kinds.
+        - The borrowing scenario is for 200,000 fewer net migrants a year of all kinds, not skilled workers only.
   - heading: An ageing Britain needs workers, and its hospitals already rely on them
     visual:
       cite: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
@@ -76,6 +92,22 @@ cards:
       notes:
         - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), not forecasts, read off the card's chart of ONS projections.
         - Main's pass replaced the 641 and 525 figures in the older text, because no quote stated them and no card showed the projections chart. Here the projections chart is this card's chart, which draws both figures, so the rewrite's figures are kept.
+  - heading: Immigration has moved wages by only a few percent
+    visual:
+      cite: "#chart-wage-effects-by-percentile/small-wage-effects"
+      kind: comparison
+      title: EU immigration and UK-born wages
+    citations:
+      - phrase: Twenty-four years of EU immigration cut the lowest wages by about 5%, and raised wages from the middle up
+        quotes:
+          - id: migration-advisory-committee-2018-eu-wage-effect-by-percentile
+            highlight: Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
+    verification:
+      status: verified
+      textHash: 25b620017dec
+      checkedAt: 2026-12-04
+      notes:
+        - The wage figures are short-run estimates for UK-born workers, 1993–2017; "the lowest wages" is the 5th percentile.
   - heading: Migrants and their children become part of Britain
     visual:
       cite: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
@@ -117,7 +149,7 @@ cards:
       notes:
         - Moved from Open and build, with a sentence from Protect shared culture's checked citation on convictions added. The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population.
         - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
-  - heading: About 2.2 million people built their lives around a path the state set out
+  - heading: Britain should keep its word to the people it invited
     visual:
       cite: "#chart-settled-and-on-a-path/path-2-2-million"
       kind: barChart
@@ -133,45 +165,6 @@ cards:
             highlight: Worker visa main applicants (756,000)
           - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
             highlight: Dependants of people holding worker visas (645,000, of which 328,000 adults).
-    verification:
-      status: verified
-      textHash: e0dcd77b48a9
-      checkedAt: 2026-12-04
-      notes:
-        - Worker main applicants and their dependants are about 1.4 million of the 2.2 million; the worker count includes some visas that do not lead to settlement. Not everyone on a path will apply.
-  - heading: Changing the terms part-way through has been ruled an abuse of power before
-    visual:
-      cite: "#quote-high-court-2008-hsmp-made-clear-representation,high-court-2008-no-public-interest-outweighs-unfairness,home-office-2020-bno-settlement-after-5-years,ukvi-2026-skilled-worker-may-settle-after-5-years"
-      kind: quotes
-      title: What were people on a path to settlement told, and what did a court make of it?
-    citations:
-      - phrase: the High Court ruled in 2008 that this was "conspicuous unfairness and an abuse of power"
-        quotes:
-          - id: high-court-2008-hsmp-made-clear-representation
-            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
-          - id: high-court-2008-no-public-interest-outweighs-unfairness
-            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
-      - phrase: it told Hong Kong's British Nationals (Overseas) that after five years they "will be able to apply for settled status"
-        quotes:
-          - id: home-office-2020-bno-settlement-after-5-years
-            highlight: After 5 years in the UK and, provided they have stayed free of criminality, have supported themselves financially and otherwise complied with the terms of the visa, they will be able to apply for settled status
-      - phrase: the skilled-worker guidance says only that people "may be able to apply"
-        quotes:
-          - id: ukvi-2026-skilled-worker-may-settle-after-5-years
-            highlight: After 5 years, you may be able to apply to settle permanently in the UK
-    verification:
-      status: verified
-      textHash: f3d97a6f4670
-      checkedAt: 2026-12-04
-      notes:
-        - The 2008 ruling turned on what that scheme's documents promised; whether a court would read today's "may be able to apply" the same way is untested.
-        - BN(O) holders would keep a five-year route under the proposal; the quote shows how the state words its terms.
-  - heading: The longer wait would fall on the lower-paid workers and families Britain recruited
-    visual:
-      cite: "#chart-earnings-by-route/health-and-care-earnings"
-      kind: comparison
-      title: Median earnings by visa route
-    citations:
       - phrase: The government proposes applying its new rules
         quotes:
           - id: home-office-2025-changes-apply-to-everyone-without-ilr
@@ -180,48 +173,26 @@ cards:
         quotes:
           - id: migration-observatory-2026-standard-wait-five-to-ten-years
             highlight: the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years, with important exceptions
-      - phrase: Health and care workers on the main visa earn a median of £30,900 a year, and care workers £23,100
-        href: "#chart-earnings-by-route/health-and-care-earnings"
-      - phrase: the £50,270 a year that would keep a five-year route
-        quotes:
-          - id: migration-observatory-2026-standard-wait-five-to-ten-years
-            highlight: the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years
-          - id: migration-observatory-2026-shorter-waits-for-high-earners
-            highlight: 5 years less for migrants with taxable income of at least £50,270 a year
       - phrase: Care workers, in jobs below degree level, would wait fifteen years
         quotes:
           - id: migration-observatory-2026-standard-wait-five-to-ten-years
             highlight: Migrants on the Skilled Worker route in low or middle-skilled occupations (below RQF level 6) would have to wait fifteen years before applying for settlement.
-      - phrase: Most skilled workers' dependants earn too little as well
+      - phrase: the High Court ruled in 2008 that this was "conspicuous unfairness and an abuse of power"
         quotes:
-          - id: migration-observatory-2026-dependant-earnings-imply-ten-year-route
-            highlight: Median earnings were £30,200 among employed Skilled Worker dependants in 2023/4, and £22,100 for Health & Care dependants. Most would thus be expected to face a ten-year route.
-      - phrase: about half of adult skilled-worker dependants were not working
-        quotes:
-          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
-            highlight: HMRC data from 2023/24 show that around half of adult Skilled Worker dependants were not working
+          - id: high-court-2008-hsmp-made-clear-representation
+            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
+          - id: high-court-2008-no-public-interest-outweighs-unfairness
+            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
     verification:
       status: verified
-      textHash: 2296eab4662c
+      textHash: 1a2476c0bdb5
       checkedAt: 2026-12-04
       notes:
-        - Earnings are 2023/24 medians of those with PAYE earnings. Skilled Worker main applicants' median, £56,600, is above £50,270, so the typical one would keep a five-year route.
-        - The quote on fifteen years names Skilled Workers below RQF level 6, not care by name; care workers are an RQF 3 occupation, added to the route when the bar was below degree level.
-  - heading: So keep the door open, and change the terms only for people who have not yet come
-    visual:
-      cite: "#chart-ilr-polling/revoking-opposed-58-29"
-      kind: comparison
-      title: Polling on indefinite leave
-    citations:
-      - phrase: most people oppose taking settlement from those who hold it
-        quotes:
-          - id: yougov-2025-58-percent-oppose-removing-ilr
-            highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
-      - phrase: majorities want permanent residence to stay open to full-time workers and NHS staff
-        quotes:
-          - id: yougov-2025-most-want-ilr-holders-to-stay
-            highlight: "the majority of the public want to continue allowing permanent residency for: … those in full time work and paying taxes; … NHS workers;"
+        - Condensed from Keep our word's cards on the 2.2 million, the 2008 ruling and the longer wait, with every cited phrase and highlight unchanged. The 2008 ruling turned on what that scheme had promised; the skilled-worker guidance says only that people "may be able to apply".
+  - heading: So keep the door open, and spend the gains on homes and services
     verification:
       status: verified
-      textHash: cdef555d3ba6
+      textHash: 579a612cc42b
       checkedAt: 2026-12-04
+      notes:
+        - Values and proposals, which need no citation.
