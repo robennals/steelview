@@ -46,9 +46,13 @@ The top of `outline.md` records:
 read how each side argues produces a fuller first draft than a blank page, and
 a human finds what is wrong with a draft faster than they write one.
 
+**Three to five viewpoints.** Two viewpoints that reach the same remedy for
+overlapping reasons are one viewpoint; merge them before research starts,
+keeping the strongest arguments of each.
+
 For each viewpoint, the outline gives:
 
-- **A short stable id** — `nuclear`, `regime-change`, `war-powers` — used in
+- **A short stable id** — `nuclear`, `regime-change`, `deal-now` — used in
   every draft file instead of a number, so references survive reordering and
   redrafting. It normally becomes the viewpoint's filename in stage 6.
 - **A name**, a few words its holders would accept
