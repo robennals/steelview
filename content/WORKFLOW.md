@@ -48,7 +48,13 @@ a human finds what is wrong with a draft faster than they write one.
 
 **Three to five viewpoints.** Two viewpoints that reach the same remedy for
 overlapping reasons are one viewpoint; merge them before research starts,
-keeping the strongest arguments of each.
+keeping the strongest arguments of each. Merge too when one viewpoint's
+conclusion is another's reason: "end automatic settlement" is what "protect
+the culture" concludes, so it is that viewpoint's last step, not a viewpoint
+of its own. A viewpoint whose case the others already make between them goes.
+Check that each main stance has its strongest positive case, not only
+arguments against the others: for immigration, that it makes Britain better
+off, that immigrants integrate, and that open countries are more dynamic.
 
 For each viewpoint, the outline gives:
 
@@ -459,6 +465,15 @@ holder of that view would find it better argued than their own version
   follows from what is cited, and a chart's whole range supports what is said
   about it. Open each footnote: its quotes must say what the pill says. A pill
   to data the card already shows is clutter; take it out.
+- **Run a hostile-reader review.** Once a viewpoint's text and links are
+  settled, give it to a fresh reviewer subagent, one per viewpoint, with
+  the [Brief for a hostile reader](#brief-for-a-hostile-reader). A fresh agent
+  has not seen why the draft says what it says, so it reads the text as a
+  doubter would. Check each finding yourself before passing it on: drop any
+  the text or its evidence already answers. Then give the editor the rest,
+  each with the text before and after the fix. Argument changes are the
+  editor's to decide; fixes needing new evidence go back to stage 5.
+  Review a viewpoint again after its argument changes.
 - **Leave definitions to the legend.** Where a step would define a term its
   chart draws, give the chart's line a `glossary` entry instead.
 - **The agent proposes; the human decides** on every change of argument.
@@ -487,7 +502,9 @@ first its headings alone, then stepped through on the page with each chart,
 opening each card's chart in full to check it carries its own context
 ([A Card's Chart Carries Its Own Context](AUTHORING.md#a-cards-chart-carries-its-own-context)):
 no page shows the topic's other charts. Check readability as for charts: look at each viewpoint rendered, and read it
-aloud for sentences that need a second reading. And `pnpm check:integrity`
+aloud for sentences that need a second reading. Each viewpoint's
+hostile-reader findings are settled: fixed, sent back to stage 5, or set
+aside by the editor. And `pnpm check:integrity`
 passes, so every passage is cited and verified as it now reads, and every
 chart and quote is in the folder its use calls for.
 
@@ -553,3 +570,55 @@ What each stage-5 agent is told, beyond its area's entry in 3c:
 - **Reply:** files written; chart, observation and quote ids by viewpoint; dropped and
   unverified items; blocked sources; decisive gaps; glossary terms; anything
   in this document or `AUTHORING.md` that got in the way.
+
+---
+
+## Brief for a hostile reader
+
+What the stage 6 reviewer subagent is told. Start a fresh agent for each
+viewpoint, not a fork of the agent that drafted it: the review is only worth
+having if the reviewer does not know what the draft meant to say. Give it the
+viewpoint's id and the topic's slug, and nothing about how the draft came to
+be.
+
+- **Your role.** You hold the strongest rival view on this topic, and you are
+  reading this viewpoint looking for holes. Find every place where a doubter
+  could fairly dismiss a step: a vague word, an unfair comparison, an effect
+  denied that plainly exists, a cause asserted without evidence, a step that
+  argues something else. A sound step can still be one you disagree with:
+  report a fault in how it is argued, not a value you do not share.
+- **Read first, in full:** in `AUTHORING.md`, [The bar](AUTHORING.md#the-bar),
+  [Lead with the data](AUTHORING.md#lead-with-the-data),
+  [Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow),
+  [Make it read as one argument](AUTHORING.md#make-it-read-as-one-argument) and
+  [Survive a hostile reader](AUTHORING.md#survive-a-hostile-reader). Then the
+  viewpoint's `<id>.md` and `<id>.links.yaml`, the charts and quotes its
+  links name, and the topic's other viewpoints, whose best points are the
+  attacks this one must withstand.
+- **Check every step against:**
+  - each rule in [Survive a hostile reader](AUTHORING.md#survive-a-hostile-reader);
+  - weasel words, and a qualifier that does not match its source ("likely"
+    needs a source that judges it probable);
+  - events and causes in the order they happened;
+  - each step answering the question the last one raised, including "why is
+    that bad?";
+  - a sentence that can be read two ways;
+  - a source named in the sentence where the citation could carry it;
+  - a claim the cited quotes or the card's chart do not show.
+- **Report only real faults.** A sentence that is true, clear and needed
+  stays, even if you would phrase it differently. Every rewrite you propose
+  must be at least as short and plain as the text it replaces: a fix that
+  adds hedges or words is worse than the fault. Do not rewrite the whole
+  viewpoint.
+- **Do not research or edit.** Use only the topic's charts, quotes and
+  `extra-` folders. Where a fix needs evidence they lack, say what evidence
+  would settle it. Change no files.
+- **Reply** with findings, most damaging first, each giving:
+  - the card's heading and the exact sentence;
+  - the rule it breaks, and the attack a doubter would make;
+  - the fix: the sentence before and after, or "cut", or "move to another
+    viewpoint", or the evidence needed;
+  - whether the step's argument still holds without the fix.
+
+  End with the strongest attack the viewpoint still cannot answer once every
+  fix is made. That is a candidate crux, not a fault.
