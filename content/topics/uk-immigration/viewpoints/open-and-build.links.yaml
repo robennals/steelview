@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: c150559816e0
+    textHash: 54b4440e383c
     checkedAt: 2026-12-04
 cards:
   - heading: Immigration makes rich countries more productive and more inventive
@@ -149,50 +149,10 @@ cards:
       notes:
         - Moved from Open and build, with a sentence from Protect shared culture's checked citation on convictions added. The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population.
         - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
-  - heading: Britain should keep its word to the people it invited
-    visual:
-      cite: "#chart-settled-and-on-a-path/path-2-2-million"
-      kind: barChart
-      title: Settled, and on a path to settlement
-    citations:
-      - phrase: About 2.2 million people were on a five-year path to settlement at the end of 2024
-        quotes:
-          - id: migration-observatory-2026-2-2-million-on-5-year-paths
-            highlight: Around 2.2 million people – 53% of all those on temporary visas at the end of 2024 – held temporary visas that currently have a 5-year path to settlement.
-      - phrase: Most came to work, or came with someone who did
-        quotes:
-          - id: migration-observatory-2026-756000-worker-main-applicants
-            highlight: Worker visa main applicants (756,000)
-          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
-            highlight: Dependants of people holding worker visas (645,000, of which 328,000 adults).
-      - phrase: The government proposes applying its new rules
-        quotes:
-          - id: home-office-2025-changes-apply-to-everyone-without-ilr
-            highlight: we propose to apply these changes to everyone in the country today who has not already received indefinite leave to remain
-      - phrase: including a ten-year standard wait
-        quotes:
-          - id: migration-observatory-2026-standard-wait-five-to-ten-years
-            highlight: the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years, with important exceptions
-      - phrase: Care workers, in jobs below degree level, would wait fifteen years
-        quotes:
-          - id: migration-observatory-2026-standard-wait-five-to-ten-years
-            highlight: Migrants on the Skilled Worker route in low or middle-skilled occupations (below RQF level 6) would have to wait fifteen years before applying for settlement.
-      - phrase: the High Court ruled in 2008 that this was "conspicuous unfairness and an abuse of power"
-        quotes:
-          - id: high-court-2008-hsmp-made-clear-representation
-            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
-          - id: high-court-2008-no-public-interest-outweighs-unfairness
-            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
-    verification:
-      status: verified
-      textHash: 1a2476c0bdb5
-      checkedAt: 2026-12-04
-      notes:
-        - Condensed from Keep our word's cards on the 2.2 million, the 2008 ruling and the longer wait, with every cited phrase and highlight unchanged. The 2008 ruling turned on what that scheme had promised; the skilled-worker guidance says only that people "may be able to apply".
   - heading: So keep the door open, and spend the gains on homes and services
     verification:
       status: verified
-      textHash: 579a612cc42b
+      textHash: 7b821d2ccaf0
       checkedAt: 2026-12-04
       notes:
         - Values and proposals, which need no citation.

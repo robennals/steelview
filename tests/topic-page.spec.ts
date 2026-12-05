@@ -3,7 +3,7 @@ import { test, expect } from './hydrated-test';
 import { expectChartAlone, headCorner, openChart, openViewpoint } from './topic-rows';
 
 // These assertions depend on authored content: the topic title "UK
-// immigration", its viewpoint `blame-underinvestment`,
+// immigration", its viewpoints `open-and-build` and `blame-underinvestment`,
 // and which charts the uk-asylum viewpoints' cards are made with. Editing any
 // of that content's wording or cards will turn this suite red.
 
@@ -80,8 +80,8 @@ test('a crux is plain text: it links to nothing', async ({ page }) => {
 });
 
 test('a link to a viewpoint loaded cold brings up the viewpoint, opened', async ({ page }) => {
-  await page.goto(`${TOPIC}#viewpoint-blame-underinvestment`);
-  const viewpoint = page.locator('#viewpoint-blame-underinvestment');
+  await page.goto(`${TOPIC}#viewpoint-open-and-build`);
+  const viewpoint = page.locator('#viewpoint-open-and-build');
   await expect(viewpoint).toHaveAttribute('data-open', 'true');
   await expect(viewpoint).toBeInViewport();
 });
@@ -268,8 +268,7 @@ test('on a phone, a viewpoint fits the card showing, with no empty space', async
 test('on a phone, a short bar chart takes the height it needs, neither clipped nor padded', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(TOPIC);
-  // Its first card is the short bar chart of lifetime contribution by visa route.
-  const viewpoint = await openViewpoint(page, 'contribute-and-earn');
+  const viewpoint = await openViewpoint(page, 'open-and-build');
   await expect(viewpoint.locator('.sv-comparison__rows').first()).toBeAttached();
   const slides = viewpoint.locator('.sv-walk__chart:has(.sv-comparison__rows)');
   expect(await slides.count()).toBeGreaterThan(0);
@@ -387,7 +386,7 @@ test('a thumbnail still moves the row after it was closed on another card', asyn
 
 test('a keyboard reader keeps their place when a thumbnail opens the row', async ({ page }) => {
   await page.goto(TOPIC);
-  const row = page.locator('#viewpoint-blame-underinvestment');
+  const row = page.locator('#viewpoint-open-and-build');
   const thumb = row.locator('.sv-walk__thumb').nth(1);
   await thumb.focus();
   await page.keyboard.press('Enter');
@@ -572,7 +571,7 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
 test('a viewpoint ends with a slide for suggestions, which opens the box to make one', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto(TOPIC);
-  const row = await openViewpoint(page, 'open-and-build');
+  const row = await openViewpoint(page, 'keep-our-word');
   // The argument ends at its conclusion: the count stops there, and the way on says it leads out.
   const points = await row.locator('.sv-deck__outline-item').count();
   await row.locator('.sv-deck__outline-item').last().click();
@@ -593,10 +592,10 @@ test('a viewpoint ends with a slide for suggestions, which opens the box to make
 
   await slide.getByRole('button', { name: 'Add a suggestion' }).click();
   const sheet = page.locator('dialog.sv-modal');
-  await expect(sheet.getByRole('heading', { name: 'Make “Welcome immigration” stronger' })).toBeVisible();
+  await expect(sheet.getByRole('heading', { name: 'Make “Keep our word” stronger' })).toBeVisible();
   await expect(sheet).toContainText('Strengthen an opposing viewpoint, or debate a crux.');
   await expect(sheet.getByPlaceholder('What would make this argument stronger?')).toBeVisible();
-  await expect(sheet.getByRole('combobox')).toContainText('Card 7: So keep the door open, and spend the gains on homes and services');
+  await expect(sheet.getByRole('combobox')).toContainText('Card 6: So change the terms only for people who have not yet come');
   await expect(sheet).toContainText('Posting isn’t switched on here.');
   // With posting off there is nothing to sign in for.
   await expect(sheet.getByRole('button', { name: /Sign in/ })).toHaveCount(0);

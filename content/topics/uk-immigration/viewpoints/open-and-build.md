@@ -2,7 +2,7 @@
 name: Welcome immigration
 draft: ai
 ---
-Immigration makes Britain richer, more inventive and better able to carry an ageing population, newcomers and their children become part of it, and Britain should keep its word to those it invited.
+Immigration makes Britain richer, more inventive and better able to carry an ageing population, and newcomers and their children become part of it.
 
 ### Immigration makes rich countries more productive and more inventive
 
@@ -24,10 +24,6 @@ Twenty-four years of EU immigration cut the lowest wages by about 5%, and raised
 
 Most minority groups outscore White British pupils at GCSE, and minority pupils go to university at higher rates. Segregation between neighbourhoods fell for every ethnic group from 1991 to 2021. About four in five adults say people from different backgrounds get on well where they live. While recent arrivals are the most likely to struggle with English, people who came long ago are far more likely to speak it as their main language. And across all offences foreign nationals are convicted at about the British rate.
 
-### Britain should keep its word to the people it invited
-
-About 2.2 million people were on a five-year path to settlement at the end of 2024. Most came to work, or came with someone who did. The government proposes applying its new rules, including a ten-year standard wait, to everyone here not yet settled. Care workers, in jobs below degree level, would wait fifteen years. When ministers toughened one scheme for migrants already on it, the High Court ruled in 2008 that this was "conspicuous unfairness and an abuse of power". Parliament may set any terms it likes for people who have not yet come, but rules must mean what they say for the people who came on them.
-
 ### So keep the door open, and spend the gains on homes and services
 
-Freedom to work and trade together is how countries grow rich. So Britain should keep its doors open to people who come to work and study, and choose with care on the routes that cost more than they pay. It should keep the terms it gave the people already here, and spend the gains on homes, transport and services, so that everyone shares in the growth.
+Freedom to work and trade together is how countries grow rich. So Britain should keep its doors open to people who come to work and study, and choose with care on the routes that cost more than they pay. It should spend the gains on homes, transport and services, so that everyone shares in the growth.
