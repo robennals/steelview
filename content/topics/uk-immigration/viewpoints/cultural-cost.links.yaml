@@ -5,9 +5,33 @@
 summary:
   verification:
     status: verified
-    textHash: 42fc9996e539
+    textHash: 1a7dc362e467
     checkedAt: 2026-12-04
 cards:
+  - heading: Britain has just had the biggest wave of immigration on record
+    visual:
+      cite: "#chart-uk-migration/record-immigration-2021-to-2024"
+      kind: series
+      title: UK migration
+    citations:
+      - phrase: More people moved to Britain in each year from 2021 to 2024 than in any earlier year since the record began in 1964
+        href: "#chart-uk-migration/record-immigration-2021-to-2024"
+      - phrase: In those four years, net migration added about 2.5 million people
+        href: "#chart-uk-migration/four-years-gross-and-net"
+      - phrase: Migration is now almost all of the country's population growth
+        quotes:
+          - id: ons-2026-population-69-5-million-slowest-growth
+            highlight:
+              - net international migration to the UK was 222,900
+              - natural change, the difference between births and deaths, contributed an increase in population of 4,900
+          - id: migration-observatory-2026-net-migration-68-percent-of-growth
+            highlight: As a result, net migration has accounted for 99% of population growth since 2020.
+    verification:
+      status: verified
+      textHash: 6684325085a0
+      checkedAt: 2026-12-04
+      notes:
+        - The ONS advises caution comparing estimates before and after June 2021, when its method changed. The 2.5 million is the sum of the chart's yearly values for 2021 to 2024.
   - heading: Britain has far more newcomers, and recent arrivals share least of its language and identity
     visual:
       cite: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
@@ -170,7 +194,35 @@ cards:
       notes:
         - The analysis behind the sex-offence rates calls them "still uncertain"; a few serial offenders could skew them. They are for 2020–22 and by nationality, not heritage. The Danish figures are one year's accounts (2019), for an intake that came mainly for asylum or family reunion; the average cost fell by about a third from 2014.
         - The all-offences comparison counts cautions and convictions per head, not adjusted for age.
-  - heading: So admit far fewer, choose for integration, and measure the results
+  - heading: A wave of permanent settlement is about to arrive
+    visual:
+      cite: "#chart-settlement-forecast/forecast-1-6-million"
+      kind: estimateRange
+      title: People expected to settle
+    citations:
+      - phrase: The Home Office expects about 1.6 million people to settle in 2026 to 2030
+        quotes:
+          - id: home-office-2025-1-6-million-to-settle-2026-2030
+            highlight: the Home Office estimates that between 1.3 million and 2.2 million people will settle in the UK between 2026 and 2030 (central estimate 1.6m)
+      - phrase: The rise is driven by health and care, skilled-worker and Hong Kong visas issued since 2021
+        quotes:
+          - id: home-office-2025-154000-bno-visas-due-to-settle
+            highlight:
+              - the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022 will become eligible to settle in 2026 and 2027
+              - the significant increase in people granted a Health and Care entry clearance visa, including a significant cohort working in the care sector, totalling 616,000 between 2022 and 2024 will become eligible for settlement between 2027 and 2029
+          - id: home-office-2025-344000-skilled-worker-visas-2022-2024
+            highlight: Finally, the number of granted Skilled Worker entry clearance visas also spiked between 2022 and 2024, totalling 344,000. These visas will also become eligible for settlement between 2027 and 2029
+      - phrase: a person can claim benefits on the same terms as British citizens
+        quotes:
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight: Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
+    verification:
+      status: verified
+      textHash: 3a9d204e9aef
+      checkedAt: 2026-12-04
+      notes:
+        - The forecast range is 1.3–2.2 million, under current rules.
+  - heading: So admit far fewer, measure the results, and replace settlement with renewable visas
     citations:
       - phrase: the Ministry of Justice is appealing an order to publish convictions by nationality and offence
         quotes:
@@ -182,6 +234,47 @@ cards:
             highlight:
               - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
               - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
+      - phrase: The skilled-worker guidance says only that after five years, a worker "may be able to apply" to settle
+        quotes:
+          - id: ukvi-2026-skilled-worker-may-settle-after-5-years
+            highlight: After 5 years, you may be able to apply to settle permanently in the UK
+      - phrase: in 2012 the family route's wait went from two years to five
+        quotes:
+          - id: home-office-2025-2010-settlement-spike-discretionary
+            highlight: a 2012 policy change that increased the residence requirement for Family visas from 2 to 5 years
+          - id: home-office-2026-2012-family-settlement-wait-extended
+            highlight: Changes introduced in 2012, which extended the qualifying period for settlement from 2 to 5 years, mean that individuals who arrived for Family reasons after this policy change typically take longer to reach settlement
+      - phrase: the High Court struck down a change made part-way through one scheme in 2008
+        quotes:
+          - id: high-court-2008-hsmp-made-clear-representation
+            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
+          - id: high-court-2008-no-public-interest-outweighs-unfairness
+            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
+      - phrase: Today's law lets settlement be taken away only on individual grounds
+        quotes:
+          - id: legislation-2002-grounds-to-revoke-ilr
+            highlight:
+              - (1)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person—
+              - (a)is liable to deportation, but
+              - (b)cannot be deported for legal reasons.
+              - (2)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if—
+              - (a)the leave was obtained by deception,
+          - id: legislation-2002-ilr-revocable-if-refugee-status-ends
+            highlight: (3)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person, or someone of whom he is a dependant, ceases to be a refugee as a result of—
+      - phrase: British citizens already leave on net, by about 136,000 in 2025
+        quotes:
+          - id: ons-2026-non-eu-net-migration-350000
+            highlight: The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
+      - phrase: people with EU settled status, who far outnumber other holders
+        quotes:
+          - id: home-office-2026-euss-4-6-million-grants
+            highlight: Since the scheme was launched in 2018, just under 4.6 million settled status grants have been issued.
+          - id: migration-observatory-2025-622000-to-820000-non-eu-settled
+            highlight: The precise number of non-EU citizens with settlement is not known, but our estimates suggest it was likely to have been between 622,000 and 820,000 at the end of 2024.
+      - phrase: fall outside the reforms under the Brexit treaty
+        quotes:
+          - id: home-office-2025-euss-and-windrush-out-of-scope
+            highlight: In line with the UK’s obligations under the Withdrawal Agreement, settled status under the EU Settlement Scheme (EUSS) is out of scope for both this consultation and the planned reforms.
       - phrase: most people say their area is one where people from different backgrounds get on
         quotes:
           - id: dcms-2026-81-percent-say-backgrounds-get-along
@@ -194,7 +287,18 @@ cards:
         quotes:
           - id: dfe-2024-white-british-pupils-attainment-gap
             highlight: They found that by the end of secondary school, most ethnic groups achieved higher GCSE grades than white British pupils in 2023.
+      - phrase: most people oppose taking settlement from those who hold it
+        quotes:
+          - id: yougov-2025-58-percent-oppose-removing-ilr
+            highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
+      - phrase: ending new grants already splits the country evenly
+        quotes:
+          - id: yougov-2025-public-split-on-ending-ilr
+            highlight: "the prospect of ending the granting of ILR divides the public: 44% say they support doing so, while 43% are opposed."
     verification:
       status: verified
-      textHash: 00eb70f79951
+      textHash: 627dcdd8d2f0
       checkedAt: 2026-12-04
+      notes:
+        - Merged from the culture and End settlement conclusions, with End settlement's card on what skilled workers were promised folded in; every cited phrase and highlight is unchanged from the checked originals. That more people would leave than arrive is arithmetic on the British figure, not a forecast.
+        - How courts would treat a new Act removing settlement, including family-life claims, is untested. The settlement polls are one YouGov survey, September 2025.

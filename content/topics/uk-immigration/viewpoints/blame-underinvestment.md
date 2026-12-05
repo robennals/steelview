@@ -2,7 +2,7 @@
 name: Fix the real causes
 draft: ai
 ---
-Migrants are blamed for two choices Britain made: to recruit health and care staff abroad rather than train and pay its own, and not to build homes for the people who came. Earlier migrants and their children have done well, and the people who came now can too.
+Migrants are blamed for two choices Britain made: to recruit health and care staff abroad rather than train and pay its own, and not to build homes for the people who came.
 
 ### Health and care drove the surge in work visas
 
@@ -23,10 +23,6 @@ Since 2005, about two-thirds of Britain's population growth came from net migrat
 ### The care workers came because Britain asked, yet they are treated as the problem
 
 Every overseas care worker needed an employer licensed to sponsor them. Where employers abused the route, the workers were the victims: the Home Office cancelled a record number of employers' licences, for reasons including underpaying workers. Yet Britain closed the care visa to new overseas applicants in July 2025, and proposes that care workers already here wait fifteen years to settle, rather than five.
-
-### The children of earlier migrants are doing well
-
-Most minority groups outscore White British pupils at GCSE, and minority pupils go to university at higher rates. Segregation between neighbourhoods fell for every ethnic group from 1991 to 2021. About four in five adults say people from different backgrounds get on well where they live. While recent arrivals are the most likely to struggle with English, people who came long ago are far more likely to speak it as their main language.
 
 ### So train doctors, pay carers, and build homes
 

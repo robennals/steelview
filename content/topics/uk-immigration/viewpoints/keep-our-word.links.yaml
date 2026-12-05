@@ -5,9 +5,118 @@
 summary:
   verification:
     status: verified
-    textHash: 259276932a41
+    textHash: 0a07de0b6912
     checkedAt: 2026-12-04
 cards:
+  - heading: Immigration makes rich countries more productive and more inventive
+    visual:
+      cite: "#quote-imf-2016-migrant-share-raises-gdp-per-capita,nber-2012-immigrant-share-raises-income-via-productivity,nber-2025-immigrants-author-23-percent-of-us-patents"
+      kind: quotes
+      title: What the sources say
+    citations:
+      - phrase: Across rich countries, a one-point rise in the share of migrants in the adult population can raise GDP per head by up to 2% over the long term, mostly by raising productivity
+        quotes:
+          - id: imf-2016-migrant-share-raises-gdp-per-capita
+            highlight:
+              - migrants do significantly increase income per capita in advanced economies, mostly by raising labor productivity
+              - a 1 percentage point increase in the share of migrants in the adult population can raise GDP per capita by up to 2 percent over the long term
+      - phrase: Across 147 countries, a larger immigrant share has a large effect on long-run income per head, again through productivity
+        quotes:
+          - id: nber-2012-immigrant-share-raises-income-via-productivity
+            highlight:
+              - based on a cross-country regression of 147 countries
+              - has a large and significant effect on long-run income per capita
+              - the immigrant share in the population appears to increase total factor productivity
+      - phrase: in the United States, immigrants are 16% of inventors but wrote 23% of patents
+        quotes:
+          - id: nber-2025-immigrants-author-23-percent-of-us-patents
+            highlight: Immigrants represent 16 percent of inventors, but authored 23 percent of patents.
+      - phrase: in Britain, 54 of the 100 fastest-growing firms had a founder born abroad
+        quotes:
+          - id: entrepreneurs-network-2025-54-of-top-100-firms-foreign-founder
+            highlight: Our latest analysis reveals that 54 of the UK’s 100 fastest-growing companies have a foreign-born founder or co-founder.
+      - phrase: the IMF warns that its method may overstate the gains
+        quotes:
+          - id: imf-2020-migration-gains-may-be-overstated
+            highlight: The residual presence of reverse causality would likely imply that the positive effects of immigration would be smaller.
+      - phrase: lower migration raises borrowing within five years
+        quotes:
+          - id: obr-2024-high-migration-cuts-borrowing-19-9-billion
+            highlight: The lower migration scenario is symmetric to this, with lower receipts and spending, meaning that borrowing is £19.9 billion higher and debt 3.1 per cent of GDP higher in 2028-29.
+          - id: obr-2024-6-1-billion-to-serve-extra-migrants
+            highlight: The lower migration scenario has the opposite effect with borrowing and debt £13.1 billion and 2.5 per cent of GDP higher.
+    verification:
+      status: verified
+      textHash: 3943d797016d
+      checkedAt: 2026-12-04
+      notes:
+        - The IMF figure is from Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010, quoted from the authors' Finance & Development article; "up to 2%" is the top of their range, and they call it lower than earlier estimates. The IMF quote was checked against the web page, not a PDF, which the IMF site would not serve.
+        - The 147-country result is Ortega and Peri's working paper (published 2014 as "Openness and income"), a single cross-section with instruments. Its size (about 6% more income per head per point) is left out as implausibly large.
+        - The patent figures are US-only. The founders sample is 100 UK firms chosen on growth in 2024–25. The borrowing scenario is for 200,000 fewer net migrants a year of all kinds.
+  - heading: An ageing Britain needs workers, and its hospitals already rely on them
+    visual:
+      cite: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
+      kind: series
+      title: UK population projections
+    citations:
+      - phrase: Britain will age whatever happens, but fastest with no migration
+        href: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
+      - phrase: about a fifth of NHS staff in England are not British, and over a third of doctors
+        quotes:
+          - id: commons-library-2025-21-percent-of-nhs-staff-not-british
+            highlight: Overall, 21.3% of staff report a nationality other than British. For doctors this figure is 36.3%
+      - phrase: migration delays the strain of ageing rather than ending it
+        quotes:
+          - id: migration-observatory-2026-migration-delays-ageing-costs
+            highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
+    verification:
+      status: verified
+      textHash: ee9cfa5ac556
+      checkedAt: 2026-12-04
+      notes:
+        - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), not forecasts, read off the card's chart of ONS projections.
+        - Main's pass replaced the 641 and 525 figures in the older text, because no quote stated them and no card showed the projections chart. Here the projections chart is this card's chart, which draws both figures, so the rewrite's figures are kept.
+  - heading: Migrants and their children become part of Britain
+    visual:
+      cite: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
+      kind: comparison
+      title: GCSE results by ethnic group
+    citations:
+      - phrase: Most minority groups outscore White British pupils at GCSE
+        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
+      - phrase: minority pupils go to university at higher rates
+        quotes:
+          - id: dfe-2025-minorities-more-likely-to-go-to-university
+            highlight: Recent research shows that young people from almost all ethnic minority backgrounds were more likely to go to university by age 19 than White British pupils.
+      - phrase: Segregation between neighbourhoods fell for every ethnic group from 1991 to 2021
+        quotes:
+          - id: catney-2023-segregation-declined-for-all-groups
+            highlight:
+              - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
+              - between 1991 and 2021
+      - phrase: About four in five adults say people from different backgrounds get on well where they live
+        quotes:
+          - id: dcms-2026-81-percent-say-backgrounds-get-along
+            highlight: 81% of adults agreed that their local area is a place where people from different backgrounds get along well together
+      - phrase: recent arrivals are the most likely to struggle with English
+        quotes:
+          - id: ons-2023-most-migrants-speak-english-well
+            highlight: Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well.
+      - phrase: people who came long ago are far more likely to speak it as their main language
+        quotes:
+          - id: ons-2023-english-main-language-by-arrival
+            highlight: the residents who arrived earliest were more likely to have English as a main language, with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
+      - phrase: across all offences foreign nationals are convicted at about the British rate
+        quotes:
+          - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
+            highlight: non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
+    verification:
+      status: verified
+      textHash: 91eabc9b0566
+      checkedAt: 2026-12-04
+      notes:
+        - Moved from Open and build, with a sentence from Protect shared culture's checked citation on convictions added. The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population.
+        - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
   - heading: About 2.2 million people built their lives around a path the state set out
     visual:
       cite: "#chart-settled-and-on-a-path/path-2-2-million"
@@ -57,11 +166,11 @@ cards:
       notes:
         - The 2008 ruling turned on what that scheme's documents promised; whether a court would read today's "may be able to apply" the same way is untested.
         - BN(O) holders would keep a five-year route under the proposal; the quote shows how the state words its terms.
-  - heading: The government now proposes to make many of them wait longer, part-way through
+  - heading: The longer wait would fall on the lower-paid workers and families Britain recruited
     visual:
-      cite: "#quote-home-office-2025-changes-apply-to-everyone-without-ilr,home-affairs-committee-2026-transitional-protection-is-common,ein-2026-home-secretary-on-2022-arrivals-certainty"
-      kind: quotes
-      title: Should a longer wait for settlement apply to people already on the path?
+      cite: "#chart-earnings-by-route/health-and-care-earnings"
+      kind: comparison
+      title: Median earnings by visa route
     citations:
       - phrase: The government proposes applying its new rules
         quotes:
@@ -71,28 +180,6 @@ cards:
         quotes:
           - id: migration-observatory-2026-standard-wait-five-to-ten-years
             highlight: the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years, with important exceptions
-      - phrase: MPs found it "common" for the Home Office to protect people already on a route, though there is precedent for not doing so
-        quotes:
-          - id: home-affairs-committee-2026-transitional-protection-is-common
-            highlight:
-              - It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules
-              - but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
-      - phrase: the Home Secretary had still not said whether anyone already on the path would be protected
-        quotes:
-          - id: ein-2026-home-secretary-on-2022-arrivals-certainty
-            highlight: Later this year we will set out the new policy on settlement, taking into account all the consultation responses we have had, as well as any transitional arrangements we might decide to implement.
-    verification:
-      status: verified
-      textHash: b20e15a2b281
-      checkedAt: 2026-12-04
-      notes:
-        - The ten-year standard has exceptions; five years for BN(O) holders and partners of British citizens, and five years off for income of at least £50,270.
-  - heading: The longer wait would fall on the lower-paid workers and families Britain recruited
-    visual:
-      cite: "#chart-earnings-by-route/health-and-care-earnings"
-      kind: comparison
-      title: Median earnings by visa route
-    citations:
       - phrase: Health and care workers on the main visa earn a median of £30,900 a year, and care workers £23,100
         href: "#chart-earnings-by-route/health-and-care-earnings"
       - phrase: the £50,270 a year that would keep a five-year route
@@ -115,51 +202,12 @@ cards:
             highlight: HMRC data from 2023/24 show that around half of adult Skilled Worker dependants were not working
     verification:
       status: verified
-      textHash: 31538c6fc31c
+      textHash: 2296eab4662c
       checkedAt: 2026-12-04
       notes:
         - Earnings are 2023/24 medians of those with PAYE earnings. Skilled Worker main applicants' median, £56,600, is above £50,270, so the typical one would keep a five-year route.
         - The quote on fifteen years names Skilled Workers below RQF level 6, not care by name; care workers are an RQF 3 occupation, added to the route when the bar was below degree level.
-  - heading: A longer wait would cost these families more, for years longer
-    visual:
-      cite: "#chart-settlement-fees-europe/uk-settlement-fee-high-in-europe"
-      kind: comparison
-      title: Cost of permanent residence
-    citations:
-      - phrase: Britain already charges more for settlement than most of Europe
-        href: "#chart-settlement-fees-europe/uk-settlement-fee-high-in-europe"
-      - phrase: its fee is ten times what it costs the Home Office to process
-        quotes:
-          - id: home-office-2026-ilr-fee-3226
-            highlight:
-              - In-Country/Overseas | Fee Category | Current Fee | Fee from 08 October 2026 | % Change | Estimated Unit Cost | Maxima
-              - In-Country | Indefinite leave to remain - main applicant and dependants | £3,226 | £3,226 | 0% | £310 | £3,635
-      - phrase: A single skilled worker pays about £9,900 in fees before settling after five years
-        quotes:
-          - id: migration-observatory-2026-skilled-worker-fees-9900
-            highlight: For example, a migrant with no dependants who comes to the UK on a three-year Skilled Worker visa currently pays a total of around £9,900 in fees before obtaining settlement in five years, not including the employer’s Immigration Skills Charge.
-      - phrase: would pay £16,900
-        quotes:
-          - id: migration-observatory-2026-skilled-worker-fees-9900
-            highlight: If the same person instead waited for ten years, fees would increase to a total of £16,900, mostly because the Immigration Health Surcharge is paid for every year of residence.
-      - phrase: they are usually barred from most benefits
-        quotes:
-          - id: home-affairs-committee-2026-ilr-opens-most-benefits
-            highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
-      - phrase: A ten-year wait would make Britain an outlier among rich countries, where five years is usual
-        quotes:
-          - id: home-affairs-committee-2026-ten-years-makes-uk-an-outlier
-            highlight: The changes will make the UK an outlier among most high-income countries, where the standard settlement period is usually five years for those who have a path to settlement
-          - id: migration-observatory-2026-ten-years-more-restrictive-than-most
-            highlight: For those who do have a path to permanent status, a ten-year standard route to settlement for most migrants would make the UK more restrictive than most other high-income countries, though comparable to Switzerland and Japan.
-    verification:
-      status: verified
-      textHash: 73667847e24d
-      checkedAt: 2026-12-04
-      notes:
-        - Switzerland and Japan have ten-year routes.
-        - 'Ported with main''s correction: "they are barred" became "they are usually barred", as the quote says.'
-  - heading: So change the terms only for people who have not yet come
+  - heading: So keep the door open, and change the terms only for people who have not yet come
     visual:
       cite: "#chart-ilr-polling/revoking-opposed-58-29"
       kind: comparison
@@ -175,5 +223,5 @@ cards:
             highlight: "the majority of the public want to continue allowing permanent residency for: … those in full time work and paying taxes; … NHS workers;"
     verification:
       status: verified
-      textHash: 2ff56318a1f6
+      textHash: cdef555d3ba6
       checkedAt: 2026-12-04

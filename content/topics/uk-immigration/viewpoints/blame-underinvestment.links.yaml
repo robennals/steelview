@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: e71dd34048e6
+    textHash: 5cc23214898b
     checkedAt: 2026-12-04
     notes:
       - '"Choices Britain made" is the viewpoint''s reading of the cards: too few doctors trained, care pay among the lowest in rich countries, and too little building. The fourth card grants that migration added most of the new demand for homes; the Migration Advisory Committee estimates the price effect in countries like the UK as modest.'
@@ -23,7 +23,14 @@ cards:
           - id: home-office-2026-work-visas-peaked-at-613627
             highlight: Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce
       - phrase: Students, Ukrainians and Hong Kongers also came in large numbers
-        href: "#chart-routes/peak-by-route"
+        quotes:
+          - id: migration-observatory-2026-net-migration-171000-in-2025
+            highlight:
+              - a sharp decline from the unusually high levels in 2022 and 2023
+              - it reintroduced a post-study work route – which likely made the UK more attractive to international students – opened new humanitarian visa routes for Ukrainians and Hong Kongers
+              - UK universities recruited students overseas more actively
+          - id: home-office-2025-154000-bno-visas-due-to-settle
+            highlight: the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022
     verification:
       status: verified
       textHash: 373ae415276a
@@ -31,6 +38,7 @@ cards:
       notes:
         - '"About four-fifths" is calculated from the chart''s lines: work visas rose by 421,068 from 2019 to 2023, and Health and Care Worker visas by 348,157. Both counts include dependants, who outnumbered main applicants on the Health and Care route at the peak.'
         - Health and care visas were about 38% of all work visas issued from 2021 to 2025, and work was one of several large routes in net migration, alongside study, the Ukraine and Hong Kong schemes and asylum. The card claims only the surge in work visas.
+        - The routes chart this card once cited for students, Ukrainians and Hong Kongers is no longer on a card, so the claim cites the Migration Observatory's account of the 2022–2023 peak and the Home Office's BN(O) count instead.
   - heading: Britain trained too few doctors for an ageing population, and recruited the rest abroad
     visual:
       cite: "#chart-foreign-trained-doctors/uk-doctor-reliance"
@@ -175,42 +183,6 @@ cards:
         - '"Treated as the problem" is the viewpoint''s reading. The government gave the growth in visa numbers and concerns about exploitation as its reasons for closing the route.'
         - Revocations are a record in number; as a share of the much larger number of licensed employers, the chart shows them back at their mid-2010s level.
         - The quote on fifteen years names Skilled Workers below RQF level 6, not care by name; care workers are an RQF 3 occupation. These are proposals, not yet rules.
-  - heading: The children of earlier migrants are doing well
-    visual:
-      cite: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
-      kind: comparison
-      title: GCSE results by ethnic group
-    citations:
-      - phrase: Most minority groups outscore White British pupils at GCSE
-        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
-      - phrase: minority pupils go to university at higher rates
-        quotes:
-          - id: dfe-2025-minorities-more-likely-to-go-to-university
-            highlight: Recent research shows that young people from almost all ethnic minority backgrounds were more likely to go to university by age 19 than White British pupils.
-      - phrase: Segregation between neighbourhoods fell for every ethnic group from 1991 to 2021
-        quotes:
-          - id: catney-2023-segregation-declined-for-all-groups
-            highlight:
-              - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
-              - between 1991 and 2021
-      - phrase: About four in five adults say people from different backgrounds get on well where they live
-        quotes:
-          - id: dcms-2026-81-percent-say-backgrounds-get-along
-            highlight: 81% of adults agreed that their local area is a place where people from different backgrounds get along well together
-      - phrase: recent arrivals are the most likely to struggle with English
-        quotes:
-          - id: ons-2023-most-migrants-speak-english-well
-            highlight: Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well.
-      - phrase: people who came long ago are far more likely to speak it as their main language
-        quotes:
-          - id: ons-2023-english-main-language-by-arrival
-            highlight: the residents who arrived earliest were more likely to have English as a main language, with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
-    verification:
-      status: verified
-      textHash: 9e15c6745f94
-      checkedAt: 2026-12-04
-      notes:
-        - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
   - heading: So train doctors, pay carers, and build homes
     citations:
       - phrase: train more of its own doctors, as the NHS's own plan proposes
