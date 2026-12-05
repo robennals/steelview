@@ -1885,6 +1885,81 @@ finish, without the charts. Someone with no view should finish it thinking the
 case is plainly right and rests on data. If they would finish every viewpoint
 on the page thinking that, the page has done its job.
 
+### Survive a hostile reader
+
+A viewpoint is a steelman, so it should be bulletproof. Picture a reader who
+holds another view and reads looking for holes. Every obvious attack should
+bounce off, leaving only the disagreements the cruxes name. Woolly wording
+gives that reader a reason to dismiss the whole case. These rules are what
+such a reader finds first. The stage 6 review
+([Brief for a hostile reader](WORKFLOW.md#brief-for-a-hostile-reader)) checks
+each viewpoint against them.
+
+**Name the baseline behind every loaded word.** "Underfunded",
+"underinvestment", "cheap labour" and "low pay" each claim that something is
+below a standard. Say which standard: other countries, the past, or the past
+adjusted for an ageing population. "Investment" must say what it covers:
+public spending, infrastructure, or all of it. If no baseline shows the
+shortfall, drop the word and say what the evidence does show.
+
+**Compare fairly.** A comparison has to be fair to a reader who wants it to
+fail:
+
+- **Is Britain unusual?** If most rich countries do the same thing, it is
+  probably a shared, structural cause, not a British policy choice. Check
+  before blaming a British decision.
+- **Compare with the typical case.** Measure against the median or average of
+  comparable countries, not one country that happens to suit the point. If
+  you name one country, check it is not an outlier.
+- **Is the gap big enough to matter?** A difference of a few percent may be
+  noise. Say why the size of the gap matters, or leave it out.
+
+**Concede the true part, and measure it.** Do not deny an effect a reader can
+see for themselves. More people need more homes. Say how much of the change
+each cause explains: immigration, natural growth, smaller households, people
+crowding into a few places. Then argue about the response: "immigration added
+to demand, and Britain did not build the homes to meet it". An argument that
+claims only what is true is harder to attack than one that claims more.
+
+**Rule out the explanation a doubter would offer.** Before using a pattern as
+evidence, ask how a doubter would explain it away. "House prices doubled in
+London and in the North East alike, so immigration is not the cause" fails
+if prices doubled everywhere, or if people priced out of London moved north
+and pushed prices up there. Use the evidence only if it survives those
+explanations.
+
+**State the premise everything rests on, early.** If the argument only works
+when something is true, such as most migrants coming to work in care, make
+that its own step near the start, with its evidence. Do the same for any
+cause the argument relies on. Say that licences were cancelled *for abuse*,
+that the skill bar fell *below A-level*, that visas were *used to claim
+asylum*. Do not leave the reader to infer it.
+
+**One conclusion. A step that argues another belongs in another viewpoint.**
+Test each step: does the conclusion need it? A true and relevant point that
+argues for a different conclusion, such as treating migrants fairly, inside a
+viewpoint about underinvestment, goes elsewhere, or is cut. So does a point
+the conclusion does not depend on, such as how long settlement takes, in a
+viewpoint about whom to admit.
+
+**The facts in a step must agree, and must help it.** Read each step's facts
+together. Two facts that seem to contradict each other ("spends more than
+average" and "spends less than others") must be reconciled in the text. A fact
+that undercuts the step ("spending kept pace") must be answered or cut. Where
+a figure could mean two things, say which: did care vacancies stay low
+because more British workers took the jobs, or because fewer people work in
+care?
+
+**The remedy must survive the step's own evidence.** Do not propose a fix the
+evidence argues against: "raise pay" does not follow from the lowest vacancy
+rate in ten years. Nor is a fix that would apply to any problem enough:
+raising pay everywhere only raises prices. Say why this remedy fits this
+problem.
+
+**Words must not change what is measured.** "Lets in fewer skilled workers"
+and "lets in workers of lower average skill" are different claims. Use the
+one the data supports.
+
 ### Concessions and an independent voice
 
 **Could this be published standalone, elsewhere, unchanged?** Do not mention
@@ -2439,6 +2514,8 @@ Run this before opening a pull request.
       ([Make it read as one argument](#make-it-read-as-one-argument)).
 - [ ] It meets the strongest points of the other viewpoints, without naming
       them.
+- [ ] A hostile-reader review has run, and the editor has settled each of its
+      findings ([Survive a hostile reader](#survive-a-hostile-reader)).
 - [ ] The conclusion follows from the reasons, with a concrete choice or judgment.
 - [ ] The values it applies are stated in its own words, not linked.
 - [ ] Each empirical premise cites the quotes from credible sources that state
