@@ -5,33 +5,80 @@
 summary:
   verification:
     status: verified
-    textHash: 7d74978f70c2
+    textHash: 4de3ce8b35af
     checkedAt: 2026-12-04
 cards:
-  - heading: Americans voted for a President who promised to stop wars, and most oppose this one
+  - heading: Americans did not want this war, and both chambers of Congress have voted to end it
     visual:
-      cite: "#chart-gallup-june-by-party/most-disapprove-gallup"
-      kind: compositionBar
-      title: Approval of the war, by party
+      cite: "#chart-house-votes-to-end-the-war/house-passed-three-resolutions"
+      kind: series
+      title: House votes to end the war
     citations:
       - phrase: "\"I'm not going to start a war. I'm going to stop wars.\""
         quotes:
           - id: trump-2024-not-going-to-start-a-war
             highlight: I'm not going to start a war. I'm going to stop wars.
-      - phrase: nearly two in three Americans disapprove of the war
-        href: "#chart-gallup-june-by-party/most-disapprove-gallup"
-      - phrase: independents oppose it by more than two to one
-        href: "#chart-gallup-june-by-party/independents-opposed"
-      - phrase: the same campaign warned that Iran was "very close" to a nuclear weapon
+      - phrase: After narrowly rejecting three resolutions to end it, the House passed the next three
+        href: "#chart-house-votes-to-end-the-war/house-passed-three-resolutions"
+      - phrase: Most Senate votes failed, but in June the Senate passed one of the House's resolutions, 50 to 48
         quotes:
-          - id: trump-2024-first-president-no-new-wars
-            highlight: Iran is very close to having a nuclear weapon
+          - id: senate-2026-war-powers-agreed-50-48
+            highlight:
+              - "Question: On the Concurrent Resolution (H. Con. Res. 86)"
+              - "Vote Result: Concurrent Resolution Agreed to"
+          - id: senate-2026-war-powers-votes-list
+            highlight:
+              - "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
+              - "216 (49-50) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 181; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 181 | Jul 30"
+              - "207 (47-49) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 180 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 180 | Jul 23"
+              - "192 (47-50) | Rejected | On the Motion to Proceed: Motion to Proceed to S. J. Res. 185; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 185 | Jun 24"
+              - "184 (50-48) | Agreed to | On the Concurrent Resolution: H. Con. Res. 86; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 86 | Jun 23"
+              - "174 (47-48) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 172; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 172 | Jun 16"
+              - "129 (50-47) | Agreed to | On the Motion to Discharge: Motion to Discharge S.J.Res. 185; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 185 | May 19"
+              - "118 (49-50) | Rejected | On the Motion to Discharge: Motion to Discharge S. J. Res. 163; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 163 | May 13"
+              - "113 (47-50) | Rejected | On the Motion to Discharge: Motion to Discharge: S J. Res. 184 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 184 | Apr 30"
+              - "88 (46-51) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 114; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 114 | Apr 22"
+              - "79 (47-52) | Rejected | On the Motion to Discharge: Motion to Discharge: S. J. Res. 123; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 123 | Apr 15"
+              - "69 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge: S.J. Res. 116 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 116 | Mar 24"
+              - "58 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 118; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 118 | Mar 18"
+              - "46 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 104; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 104 | Mar 04"
+      - phrase: nearly two in three Americans disapprove of the war
+        quotes:
+          - id: gallup-2026-63-percent-disapprove-of-war
+            highlight: Disapprove | 63%
     verification:
       status: verified
-      textHash: a7f2d6bcbecd
+      textHash: 487c82cab8be
       checkedAt: 2026-12-04
       notes:
         - "Gallup, June: 63% disapprove of the military action. Pew in October found 65% disapproving of the President's handling. Most Republicans still approve."
+        - These are concurrent resolutions, which the President does not sign and which may not bind him; hence the conclusion's call for a binding vote. Twelve of the Senate's 14 votes failed, most of them procedural.
+  - heading: Only Congress can take the country to war, and it has not approved this one
+    visual:
+      cite: "#quote-constitution-1787-congress-declares-war,lawfare-2026-no-authorization-before-60-days"
+      kind: quotes
+      title: Who decides on war, and did the administration ask?
+    citations:
+      - phrase: The Constitution gives Congress, not the President, the power to declare war
+        quotes:
+          - id: constitution-1787-congress-declares-war
+            highlight: The Congress shall have Power … To declare War
+      - phrase: The administration did not ask Congress for approval before the War Powers law's 60-day mark
+        quotes:
+          - id: lawfare-2026-no-authorization-before-60-days
+            highlight: refusal to seek congressional authorization before the 60-day mark
+      - phrase: The President says he acted as Commander in Chief, to defend America's allies
+        quotes:
+          - id: white-house-2026-war-powers-letter-march
+            highlight:
+              - I acted pursuant to my constitutional authority as Commander in Chief and Chief Executive to conduct United States foreign relations.
+              - in collective self-defense of our regional allies, including Israel.
+    verification:
+      status: verified
+      textHash: d651a33985b6
+      checkedAt: 2026-12-04
+      notes:
+        - The administration's not seeking approval rests on Lawfare's account.
   - heading: Iran was not a danger that needed an American war
     visual:
       cite: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
@@ -56,17 +103,9 @@ cards:
             highlight: were found guilty of murder-for-hire, attempted murder in aid of racketeering, and related charges
           - id: doj-2026-rivera-sentenced-alinejad-plot
             highlight: sentenced to 15 years in prison for his participation in a murder-for-hire plot directed by the Government of Iran targeting Masih Alinejad
-      - phrase: US courts have sentenced the men hired for two of them
-        quotes:
-          - id: doj-2025-iran-hired-mob-to-kill-alinejad
-            highlight: were each sentenced yesterday to 25 years' in prison for their participation in a murder-for-hire plot targeting Masih Alinejad, a journalist, author, and human rights activist, on behalf of the Government of Iran.
-          - id: doj-2026-rivera-sentenced-alinejad-plot
-            highlight:
-              - Carlisle Rivera, also known as “Pop,” was sentenced to 15 years in prison for his participation in a murder-for-hire plot directed by the Government of Iran targeting Masih Alinejad, a journalist
-              - Rivera was hired by his criminal confederate, Farhad Shakeri, to murder Masih Alinejad on instructions from high-ranking members of the Islamic Revolutionary Guard Corps (IRGC).
     verification:
       status: verified
-      textHash: 39d2c2fb21df
+      textHash: 57b5575694a2
       checkedAt: 2026-12-04
       notes:
         - The same 2025 assessment warned that pressure to build a bomb had "probably built". The attacks were on US and coalition forces, October 2023 to December 2024. Three men were sentenced for the two Alinejad plots; the other US cases are charges.
@@ -98,16 +137,10 @@ cards:
             highlight: White House Budget Director Mitchell E. Daniels Jr. labeled that figure as 'very, very high' and estimated total war costs at between $50 billion to $60 billion.
           - id: crs-2014-war-on-terror-cost-1-6-trillion
             highlight: $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
-      - phrase: The war has also drawn down the missiles that defend US troops and allies from attack, which may force them to take more risks with what is left
-        quotes:
-          - id: csis-2026-interceptor-stocks-diminished
-            highlight: This has required extensive use of interceptors, with Patriot inventories now under 1,000 and THAAD inventories at about 250. Diminished stockpiles may force the United States and its coalition partners to take more risks with interceptions.
     verification:
       status: verified
-      textHash: 201059dfb01f
+      textHash: 14c513ae39ca
       checkedAt: 2026-12-04
-      notes:
-        - The interceptor figures are CSIS estimates.
   - heading: Families are paying for the war at the pump
     visual:
       cite: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
@@ -116,13 +149,7 @@ cards:
     citations:
       - phrase: The average price of a gallon of regular petrol rose by about half after the war began, and has fallen only a little since
         href: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
-      - phrase: Petrol cost a third more in September than a year before
-        quotes:
-          - id: bls-2026-cpi-up-3-7-percent
-            highlight:
-              - The energy index increased 20.4 percent for the 12 months ending September.
-              - the index for gasoline rising 34.2 percent over the same period
-      - phrase: government budget experts now expect inflation about half a point higher than they did before the war
+      - phrase: Government budget experts now expect inflation about half a point higher than they did before the war
         quotes:
           - id: cbo-2026-war-raises-inflation-projection
             highlight: inflation (measured year over year) in the price index for personal consumption expenditures (PCE) is now estimated to be 0.5 percentage points higher than the agency projected in February 2026
@@ -139,7 +166,7 @@ cards:
               - October 2026 | 3.334 | 100.00 | 100.00 | 1
     verification:
       status: verified
-      textHash: 6ea284510d5d
+      textHash: 7c41097ad4f9
       checkedAt: 2026-12-04
       notes:
         - $2.94 before the war, $4.50 at the May peak and $4.27 in the latest week, so "more than a dollar extra" holds. CBO's figure is for PCE inflation in early 2027.
@@ -179,7 +206,7 @@ cards:
       checkedAt: 2026-12-04
       notes:
         - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths."
-  - heading: So the US should end the war and bring its troops home
+  - heading: So Congress should end the war, and the US should bring its troops home
     citations:
       - phrase: end the blockade in a deal that reopens the Strait of Hormuz
         quotes:
@@ -193,7 +220,13 @@ cards:
               - the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
+      - phrase: two-thirds of each chamber would have to override a veto
+        quotes:
+          - id: lawfare-2026-trump-says-60-day-limit-met
+            highlight: And while joint resolutions avoid Chadha concerns, they only do so because they are subject to a presidential veto.
+          - id: constitution-1787-veto-override-two-thirds
+            highlight: If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House, by which it shall likewise be reconsidered, and if approved by two thirds of that House, it shall become a Law.
     verification:
       status: verified
-      textHash: 8d8b15c3b337
+      textHash: 8b0749d84e15
       checkedAt: 2026-12-04
