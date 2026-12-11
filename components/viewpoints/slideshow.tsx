@@ -48,12 +48,16 @@ export function Slideshow({ name, headings, children, afterword }: SlideshowProp
    * Move to a slide, and if the reader has scrolled down past the top of the
    * slideshow, bring its top back on screen: the next slide starts there, and
    * may be shorter than the one they were reading.
+   *
+   * The page moves at once, while the strip slides: Chrome cuts a smooth
+   * page scroll short when the strip starts its own smooth scroll, leaving
+   * the reader below the new slide.
    */
   const step = (to: number) => {
     go(to);
     const el = stage.current;
     if (!el || el.getBoundingClientRect().top >= parseFloat(getComputedStyle(el).scrollMarginTop)) return;
-    el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    el.scrollIntoView({ block: 'start', behavior: 'auto' });
   };
 
   return (
