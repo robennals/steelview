@@ -2,15 +2,15 @@
 name: Protect shared culture
 draft: ai
 ---
-A country's success comes more from its people's culture than from its land, and this case holds that Britain's culture is why people want to come here. More people have arrived than ever, most from outside the EU and many from countries whose outlooks differ sharply from Britain's, and cultures travel with people, part of them lasting for generations, so Britain should limit immigration from countries with very different cultures to a pace it can integrate, while still admitting people likely to make exceptional contributions.
+This case holds that a country's success comes more from its people's culture than from its land, and that Britain's culture is why people want to come here. More people have arrived than ever, most from outside the EU and many from countries whose outlooks differ sharply from Britain's, and cultures travel with people, part of them lasting for generations, so Britain should limit immigration from countries with very different cultures to a pace it can integrate, while still admitting people likely to make exceptional contributions.
 
-### A country's success comes more from its culture than from its land
+### This case holds that a country's success comes more from its culture than from its land
 
 Land alone does not make a country rich. Worldwide, a country's income is predicted much better by the early history of its people's ancestors than by its territory's, though the authors cannot say whether people carried culture, skills or institutions. The same study finds a mix of ancestral histories predicts higher income. In Europe, regions whose history left more trust and respect for others are richer, even within one country, and the study concludes culture is a cause. Inherited trust explains most income gaps between rich countries and Sweden. This case values Britain's culture: daring, fond of eccentrics, humble, tolerant and willing to try things. It holds this culture made Britain prosperous, safe and free, and draws people here.
 
 ### Cultures travel with people, and part of them lasts for generations
 
-People take their culture with them. In America, how much immigrants' daughters worked, and how many children they had, followed their parents' home countries. Where they lived as young adults copied the pattern in their parents' part of Europe. Immigrants' descendants in America have trust that tracks their forebears' homeland, even four generations on. Immigrants' children whose ancestors farmed with the plough hold less equal views of women's roles. Cultures do change: among immigrants' children, the plough's effect is about a quarter to a third of its effect across countries. So much of the gap closes in a generation, but part of it lasts.
+People take their culture with them. In America, how much immigrants' daughters worked, and how many children they had, followed their parents' home countries. Whether they lived with their parents as young adults copied the pattern in their parents' part of Europe. Immigrants' descendants in America have trust that tracks their forebears' homeland, even four generations on. Immigrants' children whose ancestors farmed with the plough hold less equal views of women's roles. Cultures do change: among immigrants' children, the plough's effect is about a quarter to a third of its effect across countries. So much of the gap closes in a generation, but part of it lasts.
 
 ### Since 2021, arrivals have hit record highs, most from outside the EU
 
@@ -18,7 +18,7 @@ More people moved to Britain in each year from 2021 to 2024 than in any year sin
 
 ### In the countries many arrivals come from, outlooks on gay people and women differ sharply
 
-Britain's tolerance treats women and gay people as equals, which this case values in itself, not just for its effects on crime or work. In 2019, 86% in Britain said homosexuality should be accepted, against 37% in India and 7% in Nigeria; 14% said men have more right to scarce jobs, against seven in ten or more there. Views shift and movers may differ, but part of a culture lasts, so these polls show the gap's direction here, not its size. Some such groups do well here: Indians at school, Filipino women in work. But in a 2024 poll for the Henry Jackson Society, only 28% of British Muslims said outlawing homosexuality would be undesirable, against 62% of the public.
+Britain's tolerance treats women and gay people as equals, which this case values in itself, not just for its effects on crime or work. In 2019, 86% in Britain said homosexuality should be accepted, against 37% in India and 7% in Nigeria; 14% said men have more right to scarce jobs, against seven in ten or more there. Views shift and movers may differ, but part of a culture lasts, so these polls show the gap's direction here, not its size. Some such groups do well here, such as Indians at school. But in a 2024 poll for the Henry Jackson Society, only 28% of British Muslims said outlawing homosexuality would be undesirable, against 62% of the public.
 
 ### Behaviour differs too: some groups live apart, seldom have partners from other groups, and fewer women work
 

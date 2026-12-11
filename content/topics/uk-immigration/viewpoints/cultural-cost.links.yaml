@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "43eec126996c"
+    textHash: "c4ec5eeb81f6"
     checkedAt: 2026-12-11
     notes:
       - 'Round 7 (review 5, S1 and S2): "People from very different cultures have arrived faster than ever" became "more people have arrived than ever, most from outside the EU and many from countries whose outlooks differ sharply from Britain''s", which is what cards 3 and 4 show: the record is of all arrivals, and no card counts arrivals by outlook (net migration by nationality for 2021–24, in the ONS Figure 6 downloads, would). "Britain''s culture is why people want to come here" is now framed as the case''s belief ("this case holds"), as card 1 frames it. "Comes from its culture, not its land" became "comes more from its people''s culture than from its land" (B1): the sources compare ancestry with territory and find culture a cause among rich countries and European regions, not that land plays no part. "Cultures travel with people and last" became "part of them lasting for generations" (B2).'
@@ -13,7 +13,7 @@ summary:
 researchNeeded:
   - "draws people here"
 cards:
-  - heading: A country's success comes more from its culture than from its land
+  - heading: This case holds that a country's success comes more from its culture than from its land
     visual:
       cite: "#quote-tabellini-2010-culture-causes-regional-development,putterman-weil-2010-ancestry-predicts-income,algan-cahuc-2010-inherited-trust-and-income-gaps"
       kind: quotes
@@ -27,7 +27,7 @@ cards:
         href: "#needed"
     verification:
       status: verified
-      textHash: "73529dd13855"
+      textHash: "c61b95c20d81"
       checkedAt: 2026-12-11
       notes:
         - 'A card of quotes, so its claims are read off the three quotes it shows and carry no pills. (1) Tabellini (JEEA 2010): culture measured by trust, respect for others and confidence in self-determination; instrumented by 19th-century literacy and past political institutions; "strongly correlated with current regional economic development, after controlling for ... national effects"; the abstract opens "Does culture have a causal effect on economic development? The data on European regions suggest that it does." The text says "the study concludes culture is a cause" and "even within one country" (national effects controlled). The abstract is the RePEc copy, which RePEc says it took from another version of the paper; Oxford Academic''s page (read through a fetch tool; it blocks direct download) gives the same opening sentences and the same content. (2) Putterman and Weil: early-development indicators "have much better predictive power for current GDP when one looks at the ancestors of the people who currently live in a country than when one considers the history on that country''s territory"; quoted from the NBER working paper as revised October 2009, the last version before the QJE article (2010), whose full text is paywalled; RePEc''s summary of the published abstract says the same. The concession "the authors cannot say whether people carried culture, skills, institutions or something else" is their own: "we can only speculate", listing "human capital, cultures, genes, institutions, and languages". (3) Algan and Cahuc (AER 2010): "The differences in income per capita in developed countries, relative to Sweden, are overwhelmingly explained by differences in inherited trust"; the text says "most of the income gaps between rich countries and Sweden". Quoted from the authors'' own copy (it thanks four referees; the AER abstract on aeaweb.org matches it word for word); its PDF prints ligatures as symbols ("di¤erences"), restored in the quote.'
@@ -50,7 +50,7 @@ cards:
               - the relative magnitudes suggest that internal norms (identified in the immigrant regressions) account for approximately a quarter to a third of the overall impact of the plough on gender roles.
     verification:
       status: verified
-      textHash: "8eb1cab3e67a"
+      textHash: "5b86771dfb04"
       checkedAt: 2026-12-11
       notes:
         - 'The bridge from "home-country cultures differ" to "the people who come from there differ": a card of quotes, each a study of immigrants'' children who grew up under the same laws and markets as everyone else. (1) Fernández and Fogli (AEJ: Macroeconomics 2009, abstract from aeaweb.org): second-generation American women''s work and fertility are explained by their country of ancestry''s past female labour-force participation and fertility, "even after controlling for education and spousal characteristics". The text: "how much immigrants'' daughters worked, and how many children they had, followed their parents'' home countries". (2) Giuliano (JEEA 2007, abstract via RePEc): second-generation immigrants'' living arrangements in the US in 1970 and 2000 duplicate "the European pattern"; the paper is about young adults living with their parents. (3) Algan and Cahuc (AER 2010): inherited trust "is significantly influenced by the country of origin", and trust in the source country in 2000 correlates with the trust of "fourth generation immigrants" (their Table III; "even four generations on"). (4) Alesina, Giuliano and Nunn (QJE 2013, abstract via RePEc): children of immigrants in Europe and the US with "a heritage of traditional plough use exhibit less equal beliefs about gender roles".'
@@ -127,15 +127,13 @@ cards:
         href: "#chart-attitudes-by-country/people-in-countries-not-migrants"
       - phrase: Indians at school
         href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
-      - phrase: Filipino women in work
-        href: "#chart-integration-by-country-of-birth/women-work-by-country"
       - phrase: only 28% of British Muslims said outlawing homosexuality would be undesirable, against 62% of the public
         quotes:
           - id: henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
             highlight: Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)
     verification:
       status: verified
-      textHash: "0fbed5bc1893"
+      textHash: "aa8d39934f52"
       checkedAt: 2026-12-11
       notes:
         - 'Round 7 (review 5, B3, B4), the editor''s decision: the outlook itself is the concern. The text now says the case values Britain''s equal treatment of women and gay people "in itself, not just for its effects on crime or work", so a group that does well on crime, school or work but holds a very different outlook is still within the case''s concern, and that is a value (crux favour-similar-cultures), not a factual claim. Conceded briefly in the text: some such groups do well here, "Indians at school" (Indian pupils'' average Attainment 8 was 59.4 in 2022/23, second only to Chinese, against 44.9 for White British; gcse-by-ethnicity) and "Filipino women in work" (about four in five women born in the Philippines were in work in 2021, against about seven in ten born in the UK, though 75% in the Philippines agreed men have more right to scarce jobs). Indian citizens'' low conviction rate is in the sex-offence card. The examples kept (India, Nigeria) are claimed to differ in outlook only, which the chart shows; no harm is claimed for them.'
@@ -325,5 +323,5 @@ cards:
         - '"And so on many Muslims": about nine in ten residents born in Pakistan or Bangladesh are Muslim, and four in five born in Iraq or Afghanistan (the chart observation born-in-pakistan-bangladesh-mostly-muslim); Pakistan and Bangladesh differ on most of the measures in cards 3 and 4, and the Middle East is one of the regions Pew finds least accepting. The text names this cost rather than leave a hostile reader to.'
         - 'The law: the Equality Act 2010, Schedule 3, paragraph 17, disapplies section 29 (the Act''s ban on discrimination in services and public functions) for anything a Minister does personally, or anyone does under a Minister''s authorisation, in immigration, so far as it relates to nationality or ethnic or national origins. The text now names the Act and the ban it lifts, not "the law" in general (W12); human-rights law is not addressed.'
         - 'Fix round 4 (B6): the OBR scenario lowers net migration in general, not by country; this remedy spares exceptional contributors, so its cost differs. "Limits that spare the most able would likely cost less" is the case''s inference, backed by the MAC''s lifetime estimate for Skilled Worker main applicants outside health and care (+£689,000 each; lifetime-by-route chart). It is not a costing of the remedy; fiscal contribution by nationality would settle it and the topic has none. (B1) "Limits set by outlook" became "the limits would fall hardest on people from regions whose outlooks differ most", so the text no longer commits the remedy to a test by home-country polls; the government sets the test, as the first paragraph says. The sentence "the most able of them can still come" was cut for length; the second paragraph says it.'
-        - 'Round 7 (review 5, B9, W7, B4). (B9) "That follows from culture, not race or faith" became "from outlook, not from race or faith as such": Pew finds acceptance particularly low among Muslims where it could analyse religion, and Nigeria shows only that faith does not explain the gap there. (W7) "Limits that spare the most able would likely cost less" had no source judging it likely; it became "keep some of the arrivals who pay in most", which the lifetime-by-route chart shows (Skilled Worker main applicants outside health and care, +£689,000 each). It is still not a costing of the remedy. (B4) "Some people, and some whole groups, who would have done well here will be turned away" concedes the groups card 4 names (Indians at school, Filipino women in work), not only individuals. (W8) The Equality Act sentence is unchanged; human-rights law (Article 14) is not addressed, and no source on it is in the topic.'
+        - 'Round 7 (review 5, B9, W7, B4). (B9) "That follows from culture, not race or faith" became "from outlook, not from race or faith as such": Pew finds acceptance particularly low among Muslims where it could analyse religion, and Nigeria shows only that faith does not explain the gap there. (W7) "Limits that spare the most able would likely cost less" had no source judging it likely; it became "keep some of the arrivals who pay in most", which the lifetime-by-route chart shows (Skilled Worker main applicants outside health and care, +£689,000 each). It is still not a costing of the remedy. (B4) "Some people, and some whole groups, who would have done well here will be turned away" concedes the groups card 4 names (Indians at school), not only individuals. (W8) The Equality Act sentence is unchanged; human-rights law (Article 14) is not addressed, and no source on it is in the topic.'
         - 'The moral objection to choosing by country is the crux favour-similar-cultures; the economic trade-off is growth-or-continuity.'
