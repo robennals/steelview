@@ -5,7 +5,7 @@ kind: prediction
 divides: [prove-identity, turned-away, id-plus-access]
 positions:
   - viewpoint: prove-identity
-    holds: "Voters who see their identity checked have a reason to trust the count."
+    holds: "Voters who know every new registrant proved citizenship and every voter showed ID have a reason to trust the count."
   - viewpoint: turned-away
     holds: "People mostly do not know their state's rule, and confidence moves with who won."
   - viewpoint: id-plus-access

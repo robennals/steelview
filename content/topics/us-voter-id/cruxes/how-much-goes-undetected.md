@@ -5,7 +5,7 @@ kind: assumption
 divides: [prove-identity, turned-away, clean-rolls]
 positions:
   - viewpoint: prove-identity
-    holds: "Detected cases are a floor, because a successful impersonation leaves no complaint."
+    holds: "Detected cases are a floor: records find only the non-citizens they already show, and a successful impersonation leaves no complaint."
   - viewpoint: turned-away
     holds: "Repeated checks with better databases keep finding tiny numbers, which is not what a hidden problem looks like."
   - viewpoint: clean-rolls

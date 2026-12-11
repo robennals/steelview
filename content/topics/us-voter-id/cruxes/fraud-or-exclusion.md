@@ -5,7 +5,7 @@ kind: priority
 divides: [prove-identity, turned-away, clean-rolls]
 positions:
   - viewpoint: prove-identity
-    holds: "Machines stole votes within living memory, and a free, uniform ID gives officials no discretion to abuse."
+    holds: "Stolen votes and non-citizen votes are real, and one rule asked of everyone, with free papers, gives officials no discretion to abuse."
   - viewpoint: turned-away
     holds: "Exclusion ran statewide for most of the twentieth century, and officials' removals still sweep up eligible voters."
   - viewpoint: clean-rolls

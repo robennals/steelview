@@ -7,7 +7,7 @@ positions:
   - viewpoint: states-decide
     holds: "Each state should choose which ID voters show, even if rules differ within one federal election; Congress guards only the right to vote."
   - viewpoint: prove-identity
-    holds: "A citizenship requirement that some states never check is not a national requirement."
+    holds: "Citizenship decides federal elections, so every state should require documentary proof from new registrants, built so citizens can meet it."
   - viewpoint: turned-away
     holds: "Any national rule should only be a floor protecting access, because a document mandate would spread Kansas's mistake to every state."
   - viewpoint: id-plus-access

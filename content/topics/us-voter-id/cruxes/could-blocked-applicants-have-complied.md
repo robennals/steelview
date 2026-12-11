@@ -5,9 +5,9 @@ kind: prediction
 divides: [prove-identity, turned-away, id-plus-access]
 positions:
   - viewpoint: prove-identity
-    holds: "With records checked first, few citizens would ever need to produce a paper."
+    holds: "Nearly all could, if the state accepts licences issued after proof, supplies free birth certificates and allows time; Kansas failed on design."
   - viewpoint: turned-away
     holds: "Millions of citizens cannot readily reach a birth certificate or passport, and eligible people would stay off the rolls."
   - viewpoint: id-plus-access
-    holds: "It depends on whether the state supplies free documents and help; without them the rule would block citizens."
+    holds: "Many could not readily, so papers should be asked only of the few whom records cannot clear, with free help to get them."
 ---
