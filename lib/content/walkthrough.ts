@@ -306,6 +306,23 @@ export function cardParagraphErrors(topic: Topic): string[] {
   }));
 }
 
+/** The most words a card made with a graph or quotes should carry. */
+export const CARD_WORD_LIMIT = 120;
+
+/**
+ * A card made with a graph or quotes keeps its text short, so the visual
+ * stays the focus. A warning, not an error: a long card is usually two points
+ * to split, or figures the visual already shows, but the fix is the editor's.
+ * A card of text, such as the conclusion, may run longer.
+ */
+export function longCardWarnings(topic: Topic): string[] {
+  return topic.viewpoints.flatMap(viewpoint => viewpointWalkthrough(topic, viewpoint).steps.flatMap(({ heading, markdown, cardVisual }) => {
+    const words = markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').split(/\s+/).filter(Boolean).length;
+    if (!cardVisual || words <= CARD_WORD_LIMIT) return [];
+    return [`viewpoint ${viewpoint.id}: "${heading}" runs to ${words} words, over ${CARD_WORD_LIMIT} — split it, or cut what its visual already shows`];
+  }));
+}
+
 /** A slideshow card's graph or quotes, with where it opens in full. */
 export type CardVisual = {
   chart: PreviewSlide;

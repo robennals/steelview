@@ -431,9 +431,10 @@ one `###` section per outline argument. Each section is a card:
 - **one visual**: a graph, named by the observation that shows the point, or
   the quotes the point rests on.
 
-Keep the text short so the visual is the focus, not a wall of text. A card of
-text with no visual, usually the conclusion, may run to two or three short
-paragraphs. The headings and lines,
+Keep the text short so the visual is the focus, not a wall of text: aim for
+40 to 80 words, and no more than 120, which `check:integrity` warns on. A card
+of text with no visual, usually the conclusion, may run longer, in two or
+three short paragraphs. The headings and lines,
 read card after card, make the whole argument, and each card shows the data it
 rests on. Everything a viewpoint says must be true and backed by what it cites
 ([Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow)).
@@ -606,7 +607,9 @@ be.
     that bad?";
   - a sentence that can be read two ways;
   - a source named in the sentence where the citation could carry it;
-  - a claim the cited quotes or the card's chart do not show.
+  - a claim the cited quotes or the card's chart do not show;
+  - a card with a visual over 120 words: say where to split it or what its
+    visual already shows, never how to squeeze it.
 - **Report only real faults.** A sentence that is true, clear and needed
   stays, even if you would phrase it differently. A rewrite may add words,
   for example to restore a missing premise or answer a rival's point. But it

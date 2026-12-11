@@ -1537,8 +1537,11 @@ backs it. A card made with a graph or quotes has no further paragraphs: what a
 doubting reader needs goes in the line, briefly, and the rest goes. The quotes
 behind each claim's footnote marker, and the whole list of quotes they lead to,
 are the way on to more.
-`check:integrity` fails on a second paragraph (rule M5). A card of text, with
-no visual, may still run to a few short paragraphs.
+`check:integrity` fails on a second paragraph (rule M5), and warns on a card
+with a visual over 120 words. Over that, the card usually makes two points
+(split it) or repeats figures its visual shows (cut them); do not get under
+the limit by dropping a premise or a concession. A card of text, with no
+visual, such as the conclusion, may run longer, in a few short paragraphs.
 
 **Choose the visual first.** For each step, pick the graph that shows the
 step's claim on its face, then write the line around it. A graph is the
@@ -1763,8 +1766,8 @@ For legal claims, distinguish an obligation to hear a claim from an obligation
 to grant protection; everyday wording must preserve the actual scope of the law.
 
 Aim for four to six sections: a heading of up to about fifteen words and a
-line of about 40 to 80, so a viewpoint runs to about 300–600 words. Keep the
-text short so the visual stays the focus. These are editing defaults, not
+line of about 40 to 80, and never over 120, so a viewpoint runs to about
+300–600 words. Keep the text short so the visual stays the focus. These are editing defaults, not
 quotas. Use fewer words when they suffice. Six sections
 is the target, not a hard limit. Past it, headings tend to read as a list of
 points rather than an argument, so first merge the claims that make the same
@@ -2416,6 +2419,7 @@ them.
 | Chart values (advisory): a qualified value by its `asPublished`, both ends of a range, against any of the item's sources | `scripts/check-figures.ts`, `lib/content/figure-text.ts` |
 | A viewpoint shows each graph, or each set of quotes, on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
 | A card made with a graph or quotes is one paragraph (M5) | `lib/content/walkthrough.ts` (`cardParagraphErrors`), run by `pnpm check:integrity` |
+| Card length (advisory): a card made with a graph or quotes is at most 120 words | `lib/content/walkthrough.ts` (`longCardWarnings`), run by `pnpm check:integrity` |
 | A card's `visual` in the links file resolves to a graph or quotes, and its `kind` and `title` are that chart's | `lib/content/walkthrough.ts` (`cardVisualErrors`), run by `pnpm check:integrity` |
 | A viewpoint's cards and its links-file entries match one to one by heading, no heading used twice; every cited phrase is in the text, and every passage is verified as it now reads | `lib/content/viewpoint-links.ts` (`joinViewpoint`), run by `pnpm check:integrity` |
 
