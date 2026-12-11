@@ -5,8 +5,8 @@
 summary:
   verification:
     status: verified
-    textHash: 15cd7d02b9e4
-    checkedAt: 2026-12-04
+    textHash: "ae30e4129056"
+    checkedAt: 2026-12-10
 cards:
   - heading: Most states now let anyone vote by mail, and the habit has stuck
     visual:
@@ -30,6 +30,10 @@ cards:
               - Utah | Utah Code Ann. § 20A-3a-202 | 2012 (Counties permitted to choose) | 2019 (The first year all counties opted for mostly mail elections) | HB 172
               - Vermont | Vt. Stat. Ann. tit. 17, § 2537a (General elections only.) | 2021 | 2022 | SB 15
               - Washington | Wash. Rev. Code § 29A.40.010 | 2011 | 2012 | HB 5124
+      - phrase: though Utah will stop in 2029
+        quotes:
+          - id: utah-legislature-2025-mail-ballots-on-request
+            highlight: beginning in 2029, a voter will not receive a ballot by mail unless the voter requests to receive a ballot by mail;
       - phrase: mail voting is still above its level before the pandemic
         quotes:
           - id: eac-2025-mail-share-above-pre-pandemic
@@ -38,10 +42,10 @@ cards:
               - for both 2016 and 2018, mail voting comprised approximately one-quarter of voter turnout.
     verification:
       status: verified
-      textHash: 8835548ac8eb
-      checkedAt: 2026-12-04
+      textHash: "002030185588"
+      checkedAt: 2026-12-10
       notes:
-        - '"Most states" is 37 of 50 expected in November 2026 (no-excuse or all-mail), up from 30 in 2016. The nine places include DC; Utah is due to stop mailing every voter a ballot in 2029.'
+        - '"Most states" is 37 of 50 expected in November 2026 (no-excuse or all-mail), up from 30 in 2016. The nine places include DC. From 2029 Utah will mail ballots only to voters who ask, though a request lasts for years.'
   - heading: The secret ballot was brought in to stop bribes and bullying
     visual:
       cite: "#quote-supreme-court-1992-vote-buyer-watched-ballot-cast,supreme-court-1992-secret-ballot-shields-the-dependent,aer-2008-chile-secret-ballot-ended-landlord-sway"
@@ -64,11 +68,11 @@ cards:
               - Before the reforms, localities with more pervasive patron-client relationships tended to exhibit a much stronger support for the right-wing parties, traditionally associated with the landed oligarchy. After the reform, however, this difference across localities completely disappeared.
     verification:
       status: verified
-      textHash: 01a382b0d4db
-      checkedAt: 2026-12-04
+      textHash: "01a382b0d4db"
+      checkedAt: 2026-12-10
       notes:
         - "\"A buyer who cannot check a vote has no reason to pay for it\" restates the reformers' argument the Supreme Court records (\"removing the knowledge of whether it had been successful\"). The Chile finding comes from the paper's abstract, which gives no figures. No study read measures vote buying among mail voters."
-  - heading: A ballot filled in at home has no booth
+  - heading: Nearly a quarter of mail voters surveyed filled in their ballot with someone else in the room
     visual:
       cite: "#chart-privacy-2010/mail-voters-often-not-alone"
       kind: barChart
@@ -80,75 +84,105 @@ cards:
         quotes:
           - id: plos-one-2019-mail-voting-not-private
             highlight: those who reported voting by mail harbor greater doubts about secrecy (compared to those who voted in-person on Election Day). They were almost 10 percentage points more likely to say their choices were not kept secret
-      - phrase: people who doubt their vote is secret are more swayed by others in how they vote
+      - phrase: people who doubt their vote is secret seem more swayed by others in how they vote
         quotes:
           - id: bjps-2013-secrecy-doubters-swayed-by-others
             highlight: regression analysis shows that social forces appear to have a greater effect on vote choices among people who doubt the formal secrecy of the ballot.
-      - phrase: few Oregon voters said they felt pressured
+      - phrase: Few Oregon voters said they felt pressured
         quotes:
           - id: conversation-2020-oregon-few-felt-pressured
             highlight: two surveys undertaken taken after Oregon introduced universal vote by mail in 1998 found that as many as a third of voters completed their votes while others were present. Just 1%, or fewer, reported feeling pressured by the presence of another person.
-      - phrase: pressure at home can go unreported
+      - phrase: in one Oregon county about 5% said other people had marked their ballots
         quotes:
-          - id: uk-cabinet-office-2016-household-influence-underreported
-            highlight: The ability to prove undue influence within households is hampered by the reluctance of individuals to report it.
           - id: la-times-2000-oregon-pilot-others-marked-ballots
-            highlight: About 5% of 818 respondents said other people marked their ballots, and 2.4% said other people signed their ballot envelopes. Rose suspects the real number is higher, because people are reluctant to admit being party to a crime.
+            highlight: In a pilot study, Rose gathered preliminary survey data this year on voters in Washington County, outside Portland. About 5% of 818 respondents said other people marked their ballots
+      - phrase: 22% of in-person voters had no privacy screen, though only 3% were asked there whom they voted for
+        quotes:
+          - id: plos-one-2019-mail-voting-not-private
+            highlight:
+              - Only three percent said someone at the polling place asked them who they were voting for
+              - 22 percent said there was no curtain or privacy screen around their voting space
     verification:
       status: verified
-      textHash: acebee795460
-      checkedAt: 2026-12-04
+      textHash: "f46b18141d57"
+      checkedAt: 2026-12-10
       notes:
-        - Someone being present is not pressure; the 2010 survey did not ask about pressure. The Oregon figures ("1%, or fewer") are known only second-hand, from a 1996 special election.
-  - heading: Where fraud has overturned elections, it has mostly come through the mail
+        - Someone being present is not pressure; the 2010 survey did not ask about pressure. The Oregon "1%, or fewer" figures are second-hand, from surveys after 1998. The Washington County pilot was preliminary, and "marked their ballots" does not say whether the voter was helped or pressed; its author suspected the real number was higher. The in-person figures are from the same 2010 survey.
+  - heading: Most elections voided in a sample of proven cases involved mail ballots
     visual:
       cite: "#chart-voided-elections/most-voidings-absentee"
       kind: comparison
       title: Voided elections, by what was found
     citations:
-      - phrase: 21 of the 32 elections thrown out or overturned involved absentee or mail ballots
+      - phrase: 21 involved absentee or mail ballots
         href: "#chart-voided-elections/most-voidings-absentee"
-      - phrase: called absentee ballots "the largest source of potential voter fraud"
-        quotes:
-          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
-            highlight: Absentee ballots remain the largest source of potential voter fraud.
-      - phrase: Paterson's 2020 council election, held entirely by mail, was voided
-        quotes:
-          - id: ballotpedia-2020-paterson-all-mail-election-voided
-            highlight:
-              - conducted the election entirely by-mail due to the coronavirus pandemic.
-              - voided the May 12 election and ordered a redo election for Nov. 3, 2020.
-      - phrase: known cases are few
-        href: "#chart-voided-elections/most-voidings-absentee"
-      - phrase: tens of millions of mail ballots
-        quotes:
-          - id: eac-2025-mail-rejection-rate-2024
-            highlight: Of the mail ballots that were returned by voters, 47,629,437 were reported as being counted
-      - phrase: they are only the ones that were caught
+      - phrase: Heritage Foundation's sample of proven cases
         quotes:
           - id: heritage-2025-fraud-map-proven-cases
             highlight:
               - The Election Fraud Map displays a sampling of proven instances of election fraud.
               - While not comprehensive
-      - phrase: in Cobb County, Georgia, an envelope the voter's spouse signed by mistake passed
+      - phrase: called absentee ballots "the largest source of potential voter fraud"
         quotes:
-          - id: georgia-sos-2020-cobb-signature-audit
-            highlight: The audit found that only two ballots should have been identified by Cobb County Elections Officials for cure notification that weren’t. In one case, the ballot was “mistakenly signed by the elector’s spouse,”
+          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
+            highlight: Absentee ballots remain the largest source of potential voter fraud.
+      - phrase: It saw little evidence of fraud in Oregon, which votes entirely by mail, but warned that vote buying is "far more difficult to detect" by mail
+        quotes:
+          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
+            highlight:
+              - While there is little evidence of fraud in Oregon, where the entire state votes by mail
+              - Vote buying schemes are far more difficult to detect when citizens vote by mail.
+      - phrase: Texas, which now lets voters under 65 vote by mail only with an excuse
+        quotes:
+          - id: stanford-dpl-2021-no-excuse-absentee-no-turnout-gain
+            highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
     verification:
       status: verified
-      textHash: 38c7351e2358
-      checkedAt: 2026-12-04
+      textHash: "12e5f2a0fbbc"
+      checkedAt: 2026-12-10
       notes:
-        - The 21 are this topic's hand count of 32 elections in Heritage's sample (16 mainly absentee, 5 absentee plus other illegal votes). The same commission found "little evidence of fraud in Oregon". In the Cobb case the voter had filled in the ballot; the spouse signed the envelope by mistake. Paterson's winner has not been convicted.
-  - heading: Few democracies let everyone vote by post, and Britain found fraud when it did
+        - 'The 21 are this topic''s hand count of 32 elections in Heritage''s sample (16 mainly absentee, 5 absentee plus other illegal votes); the 32 include 11 voided for other reasons. The chart''s note lists the cases: Texas (Weslaco, Kaufman County, Mission, Harris County), Alabama (Guntersville, Brighton, Wetumpka), Mississippi, Indiana, Missouri, West Virginia, Louisiana and Connecticut among them. No quote here gives each state''s mail rule in the year of its case, so the text says only that Texas now has an excuse rule, and draws no conclusion from it about limits. The last sentence is a count-based inference, not a measured effect: no source here shows fraud rising with the number of mail ballots. The commission reported in 2005.'
+  - heading: Few rich democracies let everyone vote by post, and Germany's top court ranks the polling station higher
     visual:
       cite: "#chart-idea-postal-voting/universal-postal-voting-is-rare"
       kind: map
       title: Who can vote by post
     citations:
-      - phrase: Only 11 countries let every voter vote by post from home
-        href: "#chart-idea-postal-voting/universal-postal-voting-is-rare"
-      - phrase: Britain became one in 2001
+      - phrase: Only about a quarter of rich democracies let every voter vote by post
+        quotes:
+          - id: idea-2023-postal-voting-oecd-comparison
+            highlight: 27% of OECD countries allow in-country postal voting for all voters
+      - phrase: its Constitutional Court held that a postal vote is cast with less public oversight, and that its integrity is not as well assured as at the polling station
+        quotes:
+          - id: german-constitutional-court-2013-postal-voting-upheld
+            highlight: Bei der Briefwahl ist die öffentliche Kontrolle der Stimmabgabe zurückgenommen (vgl. BVerfGE 123, 39 <75>). Auch ist die Integrität der Wahl nicht gleichermaßen gewährleistet wie bei der Urnenwahl im Wahllokal
+      - phrase: The court allowed it to raise turnout, and called voting at the ballot box the constitution's model
+        quotes:
+          - id: german-constitutional-court-2013-postal-voting-upheld
+            highlight:
+              - Die Zulassung der Briefwahl dient aber dem Ziel, eine möglichst umfassende Wahlbeteiligung zu erreichen
+              - dem verfassungsrechtlichen Leitbild der Urnenwahl
+      - phrase: ending postal voting in 1975 after every party condemned the serious fraud it brought
+        quotes:
+          - id: assemblee-nationale-1988-postal-vote-abolished-for-fraud
+            highlight:
+              - Lors des debats qui ont precede le vote de la loi no 75-1329 du 31 decembre 1975, toutes les tendances politiques representees au Parlement ont unanimement condamne le vote par correspondance, qui etait l'occasion de fraudes graves denoncees apres chaque consultation.
+              - C'est pourquoi la loi precitee a abroge le vote par correspondance
+          - id: idea-2013-france-abolished-postal-voting
+            highlight: In 1975, France introduced personal voting and abolished postal voting because of the incidence of fraud
+    verification:
+      status: verified
+      textHash: "a52ef884fda5"
+      checkedAt: 2026-12-10
+      notes:
+        - '"Rich democracies" stands for OECD members, 27% of which allow postal voting for all voters (International IDEA, 2023); the map counts 11 such countries among all 204 IDEA codes, including the US, Britain, Germany, Switzerland and Canada. The German court (2013) upheld postal voting without a stated reason, finding its limits on public oversight justified by turnout; the quote is in German. France widened proxy voting when it ended postal voting.'
+  - heading: Britain found fraud when it let everyone vote by post
+    visual:
+      cite: "#chart-uk-election-courts/uk-election-courts"
+      kind: timeline
+      title: "Britain: election-court cases"
+    citations:
+      - phrase: Britain let anyone vote by post in 2001
         quotes:
           - id: commons-library-2023-uk-postal-votes-since-1945
             highlight: Since February 2001 it is possible to get a postal vote on demand
@@ -158,39 +192,49 @@ cards:
             highlight: In that judgment I held that in the two wards concerned (and in all probability in a number of other Birmingham wards) the Labour party candidates and their associates had falsified literally thousands of votes to secure election to the City Council.
           - id: election-court-2005-birmingham-banana-republic-fraud
             highlight: evidence of electoral fraud that would disgrace a banana republic
-      - phrase: an election court later held that postal voting for all, with lax registration rules, had made voting in another person's name "once again viable"
+      - phrase: Britain began requiring postal voters' signatures and dates of birth in 2006
+        quotes:
+          - id: uk-legislation-2006-postal-vote-identifiers
+            highlight: in sub-paragraph (1)(b), after “application” insert “ contains the applicant's signature and date of birth and ”
+      - phrase: courts still voided elections over fraud involving postal votes in Woking in 2013 and Tower Hamlets in 2015
+        quotes:
+          - id: election-court-2013-birmingham-thousands-votes-falsified
+            highlight:
+              - the winnowing process of the Scrutiny produced a list of 22 suspect personal votes for Mr Bashir and 64 suspect postal votes.
+              - Consequently I declare the election of Mr Bashir as councillor for the Maybury and Sheerwater Ward of Woking to have been avoided by such corrupt or illegal practices
+          - id: election-court-2015-postal-fraud-tower-hamlets
+            highlight:
+              - The ease of postal vote fraud and the difficulty of policing it led to such a great upsurge in personation
+              - Their effect is firstly that Mr Rahman’s election as Mayor on 22 May 2014 was void, that is to say, it is as if it had never taken place.
+      - phrase: the court held that postal voting for all, with lax registration rules, had made voting in another person's name "once again viable"
         quotes:
           - id: election-court-2015-postal-fraud-tower-hamlets
             highlight: a combination of the extremely lax rules relating to the registration of electors and the introduction of postal voting on demand made personation once again viable.
-      - phrase: ending postal voting in 1975 after every party condemned the serious fraud it brought
+      - phrase: Britain has since banned campaigners from handling postal votes
         quotes:
-          - id: assemblee-nationale-1988-postal-vote-abolished-for-fraud
-            highlight:
-              - Lors des debats qui ont precede le vote de la loi no 75-1329 du 31 decembre 1975, toutes les tendances politiques representees au Parlement ont unanimement condamne le vote par correspondance, qui etait l'occasion de fraudes graves denoncees apres chaque consultation.
-              - C'est pourquoi la loi precitee a abroge le vote par correspondance
-          - id: idea-2013-france-abolished-postal-voting
-            highlight: In 1975, France introduced personal voting and abolished postal voting because of the incidence of fraud
-      - phrase: Britain kept postal voting and added identity checks
+          - id: uk-legislation-2022-campaigners-banned-handling-postal-votes
+            highlight: A person who is a political campaigner in respect of a relevant election commits an offence if the person handles a postal voting document that has been issued to another person for use in that election.
+      - phrase: its watchdog found no evidence of large-scale fraud of any kind from 2019 to 2023
         quotes:
-          - id: idea-2025-countries-allowing-postal-voting
-            highlight:
-              - Countries that allow in-country postal voting for all voters
-              - United Kingdom
-          - id: uk-legislation-2006-postal-vote-identifiers
-            highlight: in sub-paragraph (1)(b), after “application” insert “ contains the applicant's signature and date of birth and ”
+          - id: electoral-commission-2024-no-large-scale-fraud
+            highlight: In the past 5 years, there is no evidence of large-scale electoral fraud. Of the 1,462 cases of alleged electoral fraud reported to police between 2019 and 2023
+      - phrase: its government's own review found in 2016 that pressure inside households goes unreported
+        quotes:
+          - id: uk-cabinet-office-2016-household-influence-underreported
+            highlight: The ability to prove undue influence within households is hampered by the reluctance of individuals to report it.
     verification:
       status: verified
-      textHash: e972d2c8c99d
-      checkedAt: 2026-12-04
+      textHash: "56f01a40c7ba"
+      checkedAt: 2026-12-10
       notes:
-        - The 11 include the US, Britain, Germany, Switzerland and Canada, and 27% of OECD members allow it for all voters. The court's word is "personation". France widened proxy voting when it ended postal voting. Britain's Electoral Commission found no evidence of large-scale fraud in 2019–2023.
-  - heading: Mailing everyone a ballot adds few voters, and is trusted less
+        - The court's word is "personation". The 2006 law made applications carry a signature and date of birth, which officials check against the returned postal vote; no quote here states the checking, so the text says only that the law required them. Britain banned campaigners from handling postal votes in 2022 (Elections Act). The watchdog's 2019–2023 finding covers detected fraud of every kind, 11 convictions from 1,462 allegations, and most of that period comes before the 2022 ban. The household finding is from Sir Eric Pickles' 2016 review for the government.
+  - heading: Mailing everyone a ballot raises turnout by about two in every hundred eligible adults
     visual:
       cite: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
       kind: estimateRange
       title: Effects of mail-voting rules
     citations:
-      - phrase: turnout rose by about two points
+      - phrase: turnout rose by about two points of eligible adults
         href: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
       - phrase: Texans who became eligible at 65 switched how they voted, not whether they voted
         quotes:
@@ -198,35 +242,41 @@ cards:
             highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
           - id: stanford-dpl-2021-absentee-replaced-early-voting
             highlight: While rates of absentee voting increased by approximately 9.5 percentage points in Texas and 5.3 percentage points in Indiana, rates of early in person voting decreased by roughly 8.8 percentage points in Texas and 3.4 percentage points in Indiana
-      - phrase: in every Pew poll since 2020, fewer voters trusted the mail count than the in-person count, and no more than 42% of Republican voters have been confident in it in any poll
+      - phrase: when France ended postal voting in 1975, while widening voting by proxy, abstention fell at three of its four kinds of election, by the government's own figures
         quotes:
-          - id: pew-2026-confidence-mail-vs-in-person-count
+          - id: assemblee-nationale-1988-postal-vote-abolished-for-fraud
             highlight:
-              - "% of registered voters who are very/somewhat confident that votes cast __ across the U.S. will be counted as voters intend in the elections this November"
-              - date | Date | Vote type | Total | Democratic candidate supporters | Republican candidate supporters
-              - 2020-10 | Oct ’20 | In person | 91 | 90 | 92
-              - 2022-10 | Oct ’22 | In person | 84 | 95 | 79
-              - 2024-10 | Oct ’24 | In person | 85 | 93 | 77
-              - 2026-10 | Oct ’26 | In person | 79 | 81 | 84
-              - 2020-10 | Oct ’20 | By absentee or mail-in ballot | 59 | 77 | 36
-              - 2022-10 | Oct ’22 | By absentee or mail-in ballot | 62 | 88 | 37
-              - 2024-10 | Oct ’24 | By absentee or mail-in ballot | 61 | 85 | 38
-              - 2026-10 | Oct ’26 | By absentee or mail-in ballot | 53 | 64 | 42
-          - id: pew-2026-mail-voters-trust-mail-count
-            highlight: 42% of GOP voters say they are confident mail and absentee votes will be counted as intended – modestly higher than in past recent elections.
+              - C'est pourquoi la loi precitee a abroge le vote par correspondance, tout en etendant de facon concomitante le champ d'application du vote par procuration.
+              - Le taux moyen des abstentions municipales generales etait de 23,1 p 100 avant l'intervention de la loi du 31 decembre 1975 ; il est de 21,4 p 100 pour les elections municipales generales qui ont eu lieu depuis lors. Pour les elections presidentielles, les taux homologues sont de 18,4 p 100 et de 16,6 p 100 ; pour les elections cantonales generales, de 39 p 100 et de 33,6 p 100 ; pour les elections legislatives generales, de 21,5 p 100 et de 25,7 p 100.
     verification:
       status: verified
-      textHash: 3e89b16b63ac
-      checkedAt: 2026-12-04
+      textHash: "aee823a2ca94"
+      checkedAt: 2026-12-10
       notes:
-        - The turnout study covers California, Utah and Washington counties, 1996–2018, before the parties split over mail voting. "Republican voters" are Pew's supporters of Republican candidates, at most 42% confident in any reading. People who vote by mail trust the mail count most. No study tests whether limiting mail voting would raise losers' confidence.
+        - '"Two points" is of the citizen voting-age population (California, Utah and Washington counties, 1996–2018, before the parties split over mail voting). The French figures are the Interior Ministry''s own period averages, given in 1988 when it refused to restore postal voting; abstention rose at legislative elections, which the ministry put down to low turnout in June 1988. They are not a test of cause, and the text claims none. France offers a proxy vote, which most US states do not.'
+  - heading: Both parties' voters trust the in-person count, and far fewer trust the mail count
+    visual:
+      cite: "#chart-pew-count-by-mode/mail-below-in-person"
+      kind: series
+      title: Confidence in mail and in-person counts
+    citations:
+      - phrase: fewer voters trusted the mail count than the in-person count
+        href: "#chart-pew-count-by-mode/mail-below-in-person"
+      - phrase: In 2026, 84% of Republican and 81% of Democratic voters were confident that votes cast in person would be counted as intended. For mail ballots the figures were 42% and 64%, and in none of Pew's four polls have more than 42% of Republican voters been confident in the mail count
+        href: "#chart-pew-count-by-mode/mail-confidence-by-party"
+    verification:
+      status: verified
+      textHash: "3d830832c189"
+      checkedAt: 2026-12-10
+      notes:
+        - '"Republican" and "Democratic" voters are Pew''s supporters of each party''s candidates. Republicans'' low confidence in the mail count may follow what their leaders have said about it, and voters trust results less under rules they oppose (Clinton, 2026); whether limiting mail would raise trust overall is the crux on confidence, so the card claims only which method most voters of both parties trust now. People who vote by mail trust the mail count most.'
   - heading: So polling booths should be the default, with mail for anyone who needs it
     citations:
-      - phrase: Voters with disabilities
+      - phrase: Voters with disabilities who vote by mail report far less difficulty than those at a polling place
         quotes:
           - id: eac-2021-disabled-voters-mail-use-and-difficulty
-            highlight: More than 53% of people with disabilities voted by mail, compared to 42% of people without disabilities.
-      - phrase: older voters rely on mail more than others
+            highlight: 5% of people with disabilities experienced difficulties voting by mail, compared to 18% of those who voted at a polling place.
+      - phrase: voters 65 and over use mail more than any other age group
         quotes:
           - id: census-2025-voting-method-by-age-region-2024
             highlight:
@@ -235,15 +285,13 @@ cards:
               - Age | 25 to 44 years | 46488 | 45.2 | 27.6 | 26.4 | 0.8
               - Age | 45 to 64 years | 51354 | 41.3 | 32.8 | 25.4 | 0.5
               - Age | 65 years and over | 43317 | 30.2 | 32.4 | 36.8 | 0.6
-      - phrase: early voting, which reached its highest share yet in 2024
+      - phrase: early voting, which over a third of voters used in 2024
         quotes:
           - id: eac-2025-mail-share-above-pre-pandemic
             highlight: 35.2% voting in person before Election Day
-          - id: eac-2021-voting-mode-shares-2016-2020
-            highlight: In 2016, 25.3% of voters cast their ballots early in person, and 22% did so in 2018, compared to 30.6% for the 2020 general election.
     verification:
       status: verified
-      textHash: 303d133d3a10
-      checkedAt: 2026-12-04
+      textHash: "49381db6bc04"
+      checkedAt: 2026-12-10
       notes:
-        - '"Highest share yet" compares the EAC''s official counts for 2016, 2018, 2020 and 2024; the 2022 EAVS figure is not among the quotes read, though the Census survey also puts 2024 highest of 2018–2024.'
+        - The Census row for voters 65 and over is 36.8% by mail, against 25–26% in each younger group. The disability figures (5% against 18% reporting difficulty, 2020) compare voters who chose each method. The remedy keeps today's excuse categories in outline; it does not say who would judge need, or whether states or Congress would impose it (see the report's decisions for the editor).

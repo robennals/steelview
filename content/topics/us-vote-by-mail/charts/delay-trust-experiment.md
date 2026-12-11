@@ -25,7 +25,7 @@ comparison:
       value: 64.1
 observationMarks:
   delay-lowers-trust: {rows: ["Not told of a delay", "Told the race took six days to call"]}
-  explaining-the-delay-limits-the-drop: {rows: ["Saw the video, then told of the delay"]}
+  explaining-the-delay-limits-the-drop: {rows: ["Saw the video, not told of a delay", "Saw the video, then told of the delay"]}
 ---
 ## Observations {#delay-trust-experiment--observations-delay-trust-experiment}
 
@@ -35,8 +35,8 @@ In a survey experiment of nearly 10,000 Americans, 66.7% of those told nothing a
 
 A separate series of seven studies, with participants in the US and UK, found that seeing a candidate come from behind late in the count made people more suspicious of fraud, including when they were shown the real 2020 Georgia count. [3](#source-delay-trust-experiment-3) Its lead author suggests counting mail ballots earlier to avoid "such a drastic change in results near the end". [2](#source-delay-trust-experiment-2)
 
-### Explaining the count beforehand undid most of the drop {#delay-trust-experiment--explaining-the-delay-limits-the-drop}
+### Explaining the count beforehand narrowed the drop, but did not remove it {#delay-trust-experiment--explaining-the-delay-limits-the-drop}
 
-People who first saw a short video from Arizona's Secretary of State on how votes are counted, and were then told of the delay, trusted the result at 64.1%, close to the 66.7% of people told nothing (chart). [1](#source-delay-trust-experiment-1) The authors conclude that delays "induce distrust even without misinformation", and that explaining them in advance "mitigates" it. [1](#source-delay-trust-experiment-1)
+People who first saw a short video from Arizona's Secretary of State on how votes are counted, and were then told of the delay, trusted the result at 64.1%, against 69.1% of people who saw the video and were told nothing: a drop of five points, against six and a half without the video (chart). [1](#source-delay-trust-experiment-1) Set against people who saw no video and heard of no delay (66.7%), the gap was smaller, under three points. The authors conclude that delays "induce distrust even without misinformation", and that explaining them in advance "mitigates" it. [1](#source-delay-trust-experiment-1)
 
 Both studies tell respondents about a count rather than watch real voters after one, so neither measures how much a slow count moves trust in a real election.

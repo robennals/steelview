@@ -9,5 +9,5 @@ positions:
   - viewpoint: election-day-receipt
     holds: "Deadlines and fast counts would help most, because a result known within a day gives doubt less time to grow."
   - viewpoint: mail-works
-    holds: "It would mostly move distrust to the other side, because people trust the methods they use."
+    holds: "Distrust of mail follows what party leaders say about it, so restricting mail would not by itself win back trust."
 ---
