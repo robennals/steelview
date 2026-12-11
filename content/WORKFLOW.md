@@ -123,6 +123,12 @@ choices. The critique covers:
 - **Viewpoints that are categories**, not views anyone would say aloud.
 - **Weak arguments**: where a viewpoint's holders have a stronger argument
   than the one listed, name it.
+- **Wrong motivations**: where a viewpoint argues a reason its holders do not
+  mainly hold. Find out what actually moves the people who hold each view,
+  from how they argue it themselves, and check that the set of viewpoints
+  between them carries those motivations. If people's concern is cultural, a
+  viewpoint that argues it in economic terms, because economics is easier to
+  measure, has missed them.
 - **Claims that are really values**, which need no data, and **values that
   are really claims**, which do.
 - **Factual errors in the outline itself**, with a source. A live topic's
@@ -485,7 +491,11 @@ holder of that view would find it better argued than their own version
   doubter would. Check each finding yourself before passing it on: drop any
   the text or its evidence already answers. Rewrite the viewpoint from the
   rest, keeping the viewpoint's stance: a finding that only disputes its
-  values goes to the cruxes. Give the editor the rewrite with each change
+  values goes to the cruxes. A fix must not drop the viewpoint's main
+  reason. Where the evidence cannot carry the main reason as fact, state it
+  as the viewpoint's value or belief, concede what the data shows, and flag
+  it to the editor, rather than narrowing the viewpoint to the parts that are
+  easy to prove. Give the editor the rewrite with each change
   shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
