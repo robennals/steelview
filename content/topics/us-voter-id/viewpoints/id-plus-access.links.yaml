@@ -5,10 +5,12 @@
 summary:
   verification:
     status: verified
-    textHash: "d2af95c50dfe"
-    checkedAt: 2026-12-04
+    textHash: "b330f5a293b4"
+    checkedAt: 2026-12-10
+    notes:
+      - Card 4 backs "each side gets the safeguard its voters back" for photo ID and early voting directly; for the citizenship check it rests on the poll of proof of citizenship for first-time registrants, since no poll asks about a records check.
 cards:
-  - heading: Doubt about the count is growing, and it splits by party
+  - heading: Doubt about the count is growing, and it is not only about losing
     visual:
       cite: "#chart-not-at-all-confident/no-confidence-tripled"
       kind: barChart
@@ -16,39 +18,33 @@ cards:
     citations:
       - phrase: The share with no confidence at all in the vote has roughly tripled in 20 years, to about one in five
         href: "#chart-not-at-all-confident/no-confidence-tripled"
-      - phrase: in 2024 the gap between the parties hit a record 56 points
+      - phrase: Before the 2024 vote, the gap between the parties hit a record 56 points
         quotes:
           - id: gallup-2024-57-percent-confident-record-gap
             highlight: "This has led to a record-high 56-percentage-point partisan gap, with 84% of Democrats versus 28% of Republicans having faith in the accuracy of the vote."
-      - phrase: After each presidential election the winning side grows more confident and the losing side less
+      - phrase: Confidence usually swings to whichever side wins
         quotes:
           - id: mit-election-lab-2025-confidence-gap-narrowed
             highlight: "During presidential election years, the nationwide confidence measure particularly reflects the well-known winner-loser effect, where supporters of the presidential winner experience a rise in confidence while supporters of the loser see a decline."
           - id: caltech-mit-2014-winners-more-confident
             highlight: "among those who voted for the winning candidate, confidence in one's own vote increases by about 20 percentage points after an election. Among those who voted for the loser, confidence declines slightly, by about 2 percentage points."
-          - id: stewart-2018-winners-effect-faded
-            highlight: "In 2016, the even-more-dramatic electoral results produced an even greater shift in partisan confidence. One month before the election, Democrats were more confident by a margin of 15 points. Right after the election, Democrats were less confident, by 13 points."
+      - phrase: the gap narrowed after Republicans won
+        quotes:
+          - id: mit-election-lab-2025-confidence-gap-narrowed
+            highlight:
+              - "The partisan gap in confidence narrowed considerably."
+              - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
+      - phrase: in 2026 Republicans again trusted elections' honesty less than Democrats did, though their party held the White House and Congress
+        quotes:
+          - id: gallup-2026-49-percent-trust-honesty
+            highlight: "In 2026, 63% of Democrats are confident in the honesty of elections, higher than either Republicans (37%) or political independents (35%). The World Poll has asked about party identification in the U.S. only since 2024, when there was a 55-percentage-point divide in confidence between Democrats and Republicans. This divide closed to just four points in 2025 but has reopened this year, despite Republicans controlling both the White House and Congress."
     verification:
       status: verified
-      textHash: "9bd22167e8c6"
-      checkedAt: 2026-12-04
-  - heading: The people who run elections face threats and harassment
-    visual:
-      cite: "#chart-election-officials-2026/officials-threatened"
-      kind: barChart
-      title: What local election officials report
-    citations:
-      - phrase: About a third of local election officials report threats, harassment or abuse because of their job, and almost a quarter worry about being assaulted
-        href: "#chart-election-officials-2026/officials-threatened"
-      - phrase: three in four worry that false information about elections makes their job harder or more dangerous
-        href: "#chart-election-officials-2026/officials-blame-false-information"
-    verification:
-      status: verified
-      textHash: "7e1b34e1a43f"
-      checkedAt: 2026-12-04
+      textHash: "de4c5d04cfc7"
+      checkedAt: 2026-12-10
       notes:
-        - "The share reporting threats was 36% in 2024, 38% in 2025 and 32% in 2026: high, not rising. No survey measures what caused any threat."
-  - heading: Each side fears a different failure, and nearly everyone wants both prevented
+        - Gallup's 2026 figures measure confidence in the honesty of elections, a different question from the 2024 accuracy question; the card names the measure. Gallup's accuracy series also shows 2008 and 2020 as exceptions to the winner pattern, so the card says "usually".
+  - heading: Each side doubts a different safeguard, and most Americans want both
     visual:
       cite: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
       kind: comparison
@@ -64,46 +60,35 @@ cards:
               - "Nearly as many (85%) say it is important that “no ineligible voters are permitted to vote.”"
     verification:
       status: verified
-      textHash: "173dfcfa919f"
-      checkedAt: 2026-12-04
-  - heading: Rules passed by one side lower the other side's trust
+      textHash: "b4b760446d73"
+      checkedAt: 2026-12-10
+      notes:
+        - 72% of Democratic supporters are confident every qualified voter can vote, so the Democratic doubt is held by a minority of them; the card says only that Democrats are less sure than Republicans.
+  - heading: Voters trust results less under rules they oppose
     visual:
       cite: "#chart-sb202-effect-on-confidence/sb202-self-reported"
       kind: comparison
       title: "Georgia: SB 202's effect on confidence"
     citations:
-      - phrase: most Republicans said the 2021 election law raised their trust, and the largest group of Democrats said it lowered theirs
-        href: "#chart-sb202-effect-on-confidence/sb202-self-reported"
-      - phrase: voters trust results less when they oppose the rules used, even allowing for who won, and most of all for voter ID
+      - phrase: the 2021 law that put ID numbers on mail ballots
+        quotes:
+          - id: mit-election-lab-2024-sb202-officials-views
+            highlight:
+              - "the Republican-controlled General Assembly passed an omnibus reform bill known as the Election Integrity Act of 2021 (hereafter referred to as SB 202)."
+              - "SB 202 altered verification for absentee applications and ballots from signature verification to use of a driver’s license or state ID number."
+      - phrase: voters trust results less when they oppose the rules used, even allowing for who won, and especially for voter ID
         quotes:
           - id: clinton-2026-rules-voters-oppose-lower-confidence
             highlight:
               - "agreement with election procedures matters for voter confidence beyond well-established effects related to partisan control and electoral outcomes."
               - "Observational and experimental analyses consistently reveal that voters are less likely to express confidence in election results conducted using procedures they oppose. The effects are particularly large for voter identification laws"
-      - phrase: one would require proof of citizenship and voter ID
-        quotes:
-          - id: just-the-news-2026-house-passes-save-america
-            highlight: "which requires individuals to present proof of citizenship to register to vote and requires Americans to show ID when voting."
-      - phrase: the other would have required early voting and made ID states accept alternatives
-        quotes:
-          - id: crs-2021-freedom-to-vote-act-provisions
-            highlight:
-              - "require states to offer early voting and no-excuse absentee voting;"
-              - "require jurisdictions with voter identification requirements to accept specified information or documentation to satisfy ID requirements;"
-      - phrase: Neither has passed the Senate
-        quotes:
-          - id: senate-2022-freedom-to-vote-cloture-fails
-            highlight: "Not agreed to, 49-51: Motion to invoke cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 5746 (Legislative vehicle for the Freedom to Vote: John R. Lewis Act). Required 60-affirmative votes."
-          - id: fox-news-2026-save-america-budget-route
-            highlight: "That process is how Republicans hope to pass the SAVE America Act without Democrats getting the chance to block it with the filibuster."
     verification:
       status: verified
-      textHash: "022c03037fa6"
-      checkedAt: 2026-12-04
+      textHash: "f93988797189"
+      checkedAt: 2026-12-10
       notes:
-        - Clinton's finding is "particularly large" for voter ID among Republicans and independents. Four House Democrats voted for the 2025 SAVE Act.
-        - '"Voter ID", not "photo ID": the SAVE America Act requires ID when voting, as main''s pass corrected.'
-  - heading: Most Americans back both photo ID and early voting
+        - The Georgia figures are what voters said; the survey's authors caution that the Republican rise may partly be the winner's effect, which is why the card's measured claim rests on Clinton. SB 202 did more than change mail-ballot ID; the card names the change the chart's source describes.
+  - heading: Majorities in both parties back photo ID, early voting and proof of citizenship
     visual:
       cite: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
       kind: barChart
@@ -111,29 +96,44 @@ cards:
     citations:
       - phrase: 83% of adults back photo ID, and 80% back two weeks of early voting
         href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
-      - phrase: Large majorities in both parties back photo ID
+      - phrase: Each has a majority in both parties
         href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
-      - phrase: Democratic support has risen since 2023
+      - phrase: In 2024, 66% of Democrats and 96% of Republicans backed requiring first-time registrants to provide proof of citizenship
         quotes:
-          - id: pew-2024-95-and-69-percent-back-id
-            highlight: "The share of Democrats supporting this has risen from 61% to 69% since last year."
-          - id: pew-2025-83-percent-back-photo-id
-            highlight: "More than nine-in-ten Republicans (95%) and about seven-in-ten Democrats (71%) favor requiring all voters to show government-issued photo identification to vote."
-      - phrase: Republican support for two weeks of early voting has risen since 2024
-        quotes:
-          - id: pew-2025-83-percent-back-photo-id
-            highlight: "The partisan gap over in-person early voting is narrower, and support has grown among Republicans since last year. Today, majorities in both parties (89% of Democrats, 71% of Republicans) favor at least two weeks of early, in-person voting."
+          - id: gallup-2024-84-percent-favor-photo-id
+            highlight: "Requiring people who are registering to vote for the first time to provide proof of citizenship | 66% | 84% | 96% | -30%"
     verification:
       status: verified
-      textHash: "d107a5e12347"
-      checkedAt: 2026-12-04
+      textHash: "a16f30214792"
+      checkedAt: 2026-12-10
       notes:
-        - '"At least six in ten" is arithmetic from the two shares, asked of the same half-sample: 83% + 80% − 100% = 63%.'
-        - Gallup's differently worded early-voting item shows Republican support falling from 2016 to 2024.
-        - Pew's Democratic support for photo ID was 63% in 2018, 61% in 2021 and 2023, 69% in 2024 and 71% in 2025; only the 2023-on rise is in a quote's words.
-  - heading: So both parties should pass free ID and early voting together
+        - '"At least 63%" is arithmetic on two shares of the same population: 83% + 80% − 100% = 63%.'
+        - Gallup's question asks voters to provide proof, which a records check asks only of those it flags; the card says no poll asks about a records check.
+  - heading: So both parties should pass free ID, a citizenship check and early voting together
     citations:
-      - phrase: eight of the 10 strict photo-ID states let everyone vote early, starting two to four weeks before Election Day
+      - phrase: The non-citizens found in Georgia, and some found in Texas, were registered under their own names
+        quotes:
+          - id: ap-2024-georgia-audit-finds-20-noncitizens
+            highlight: "the 20 people who were conclusively identified as noncitizens lived in seven counties, mostly in metro Atlanta, and had filled out a sworn statement saying they were not citizens to get out of jury duty."
+          - id: texas-tribune-2026-nelson-warns-save-errors
+            highlight: "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
+      - phrase: paired photo ID with free cards, and asked states to make their best efforts to obtain proof of citizenship before registering voters
+        quotes:
+          - id: carter-baker-2005-states-should-reach-non-drivers
+            highlight:
+              - "States should provide an EAC-template ID with a photo to non-drivers free of charge."
+              - "all states should use their best efforts to obtain proof of citizenship before registering voters."
+      - phrase: which 89% of Democrats back
+        href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
+      - phrase: three states do not offer at all
+        quotes:
+          - id: ncsl-2026-47-states-offer-early-voting
+            highlight: "Three states—Alabama, Mississippi and New Hampshire—do not offer early in-person voting"
+      - phrase: a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow
+        quotes:
+          - id: ncsl-2026-id-laws-by-state
+            highlight: "Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted."
+      - phrase: Eight of the 10 strict photo-ID states already offer early voting to everyone, most from two weeks or more before Election Day
         quotes:
           - id: ncsl-2026-id-laws-by-state
             highlight:
@@ -150,23 +150,24 @@ cards:
               - "Tennessee | Twenty days before election"
               - "Wisconsin | Fourteen days preceding the election (in-person absentee)."
               - "Three states—Alabama, Mississippi and New Hampshire—do not offer early in-person voting"
-      - phrase: paired photo ID with free cards
+      - phrase: Even photo ID on its own fell short in the Senate in 2026
+        href: "#chart-senate-votes/national-bills-stalled"
+      - phrase: whole-list reviews like Texas's
         quotes:
-          - id: carter-baker-2005-states-should-reach-non-drivers
-            highlight: "States should provide an EAC-template ID with a photo to non-drivers free of charge."
-      - phrase: Texas's ID-number rule rejected more mail ballots, and Georgia's fewer
+          - id: texas-sos-2025-save-flags-2724
+            highlight: "After running the entire Texas voter list with more than 18 million voters through the SAVE database, the SOS has identified 2,724 potential noncitizens who are registered to vote in Texas."
+      - phrase: between about a sixth and nearly all of those flagged turned out to be citizens
+        href: "#chart-flags-reversed/flag-lists-shrink"
+      - phrase: Georgia kept the applicants its records check could not verify from voting
         quotes:
-          - id: npr-2022-texas-primary-12-percent-rejected
+          - id: georgia-sos-2022-1634-noncitizens-tried-registering
             highlight:
-              - "That's a 12.38% rejection rate — far higher than in previous contests."
-              - "The surge in the rejection rate in March followed a voting law passed by Republicans in the state legislature in 2021 that created new ID requirements for mail ballots."
-          - id: eac-2019-mail-ballots-2018-by-state
-            highlight:
-              - "State | Total Voter Turnout | Total By-Mail Ballots Transmitted | By-Mail Ballots Returned by Voters, Total | By-Mail Ballots Returned by Voters, Pct. of Transmitted | Counted, Total | Counted, Pct. of Returned | Rejected, Total | Rejected, Pct. of Returned | Other, Total | Other, Pct. of Returned | In-Person Early Voters, Total | In-Person Early Voters, Pct. of Total Ballots Cast"
-              - "Georgia | 3,951,876 | 281,490 | 242,661 | 86.21 | 218,858 | 90.19 | 7,512 | 3.10 | 16,291 | 6.71 | 1,893,368 | 47.91"
-          - id: eac-2023-georgia-2022-mail-ballots
-            highlight: "1.5% of returned mail ballots rejected"
-      - phrase: Studies disagree on whether ID itself raises trust
+              - "The review found that 1,634 people who had attempted to register to vote were not able to be verified by U.S. Citizenship and Immigration Services’ (USCIS) Systematic Alien Verification for Entitlements (SAVE) program. Due to Georgia’s existing citizenship check procedures, the noncitizens identified in the citizenship check were placed into “pending citizenship” status and were not able to vote."
+      - phrase: A free ID card still needs papers to get
+        quotes:
+          - id: scotus-2008-crawford-free-id-no-impersonation
+            highlight: "the State offers free photo identification to qualified voters able to establish their residence and identity."
+      - phrase: studies disagree on whether ID itself raises trust
         quotes:
           - id: milyo-2025-strict-id-raises-confidence
             highlight: "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections."
@@ -174,13 +175,19 @@ cards:
             highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud."
           - id: nber-2019-strict-id-no-turnout-effect
             highlight: "Finally, strict ID requirements have no effect on fraud – actual or perceived."
-      - phrase: trust has long followed winning
+      - phrase: voters trust results less under rules they oppose
         quotes:
-          - id: caltech-mit-2014-winners-more-confident
-            highlight: "Using approximately 30 national surveys over the past decade, we find a consistent relationship between voting for the winner and confidence in election administration."
-          - id: gallup-2024-57-percent-confident-record-gap
-            highlight: "In 2004, when George W. Bush was in office, Republicans were more confident than Democrats"
+          - id: clinton-2026-rules-voters-oppose-lower-confidence
+            highlight: "voters are less likely to express confidence in election results conducted using procedures they oppose."
+      - phrase: most back photo ID, early voting and proof of citizenship for new registrants
+        quotes:
+          - id: gallup-2024-84-percent-favor-photo-id
+            highlight: "76% of U.S. adults favor the concept of early voting. Two other election law policies are supported by even more Americans -- requiring photo identification to vote (84%) and providing proof of citizenship when registering to vote for the first time (83%)."
     verification:
       status: verified
-      textHash: "9710910e5946"
-      checkedAt: 2026-12-04
+      textHash: "835fc051ced9"
+      checkedAt: 2026-12-10
+      notes:
+        - Carter–Baker asked for "proof of citizenship"; the records check is one way to obtain it. Kansas, Mississippi and New Hampshire are the strict states without two weeks of early voting everywhere.
+        - The 2026 Senate vote was on S. 5271, a photo-ID-only bill, which got 52 votes against the 60 needed to end debate.
+        - No source measures losing-side confidence after an ID-and-access law passed with votes from both parties; the text says so.

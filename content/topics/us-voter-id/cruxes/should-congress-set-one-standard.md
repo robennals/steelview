@@ -5,7 +5,7 @@ kind: priority
 divides: [states-decide, prove-identity, turned-away, id-plus-access]
 positions:
   - viewpoint: states-decide
-    holds: "Which document a voter shows is for each state's voters to choose."
+    holds: "Each state should choose which ID voters show, even if rules differ within one federal election; Congress guards only the right to vote."
   - viewpoint: prove-identity
     holds: "A citizenship requirement that some states never check is not a national requirement."
   - viewpoint: turned-away

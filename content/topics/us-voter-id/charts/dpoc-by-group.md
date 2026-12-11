@@ -35,9 +35,14 @@ comparison:
       values: [4, 9]
 observationMarks:
   dpoc-by-group: {rows: ["Independents", "People of color", "Republicans"]}
+  dpoc-by-race: {rows: ["People of color", "White"]}
 ---
 ## Observations {#dpoc-by-group--observations-dpoc-by-group}
 
 ### Gaps in proof of citizenship cut across parties {#dpoc-by-group--dpoc-by-group}
 
 Every group has a gap, Republicans included; independents and people of color have the largest. [1](#source-dpoc-by-group-1) Because there are more white than nonwhite citizens, more white citizens in total lack ready access: over 12.9 million against over 8.4 million. [1](#source-dpoc-by-group-1)
+
+### People of color are less likely than white citizens to have proof of citizenship to hand {#dpoc-by-group--dpoc-by-race}
+
+11% of people of color cannot readily access proof of citizenship, against 8% of white Americans; 3% and 1% have none at all. [1](#source-dpoc-by-group-1)
