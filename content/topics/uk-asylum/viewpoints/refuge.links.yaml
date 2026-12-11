@@ -67,10 +67,6 @@ cards:
         quotes:
           - id: kirsten-mcconnachie-2025-few-reach-uk-directly
             highlight: Few refugees are able to enter the islands of the United Kingdom without first passing through the territory of another state, and the effect of s.37 of NABA 2022 is to exclude almost all refugees who enter or leave the UK from protection under article 31.
-      - phrase: Small boats have brought between 29,000 and 46,000 people a year since 2021
-        quotes:
-          - id: home-office-2026-29000-46000-boat-arrivals-a-year
-            highlight: However, since the YE December 2021 there have been between 29,000 and 46,000 small boat arrivals each year, with the highest number of arrivals in the YE December 2022 (45,774).
       - phrase: Britain gave a safe route to six times as many people as came by boat
         quotes:
           - id: home-office-2026-out-of-country-grants-by-year
@@ -79,28 +75,10 @@ cards:
               - "Of which out of country grants | 5,603 | 4,765 | 4,721 | 5,088 | 5,236 | 6,714 | 11,251 | 11,411 | 11,518 | 13,068 | 5,620 | 99,256 | 273,413 | 82,102 | 64,156 | 48,814 | 15,714 | 54,139 | 38,267"
           - id: home-office-2026-29000-46000-boat-arrivals-a-year
             highlight: with the highest number of arrivals in the YE December 2022 (45,774)
-      - phrase: most of them from Ukraine and Hong Kong
-        quotes:
-          - id: home-office-2026-ukraine-grants-peaked-2022
-            highlight: Figure 2 shows grants on the Ukraine visa schemes peaked in the YE December 2022 with 209,706 grants.
-          - id: home-office-2026-bno-visas-peaked-2022
-            highlight: BN(O) out-of-country visas peaked in the YE March 2022, with 86,439 granted, soon after the scheme opened.
-          - id: home-office-2026-bno-route-opened-2021
-            highlight: open to individuals who hold a BN(O) passport and are, or have recently been, resident in Hong Kong
-      - phrase: Asylum seekers are a small part of all the people who move to Britain
-        quotes:
-          - id: migration-observatory-2025-asylum-net-migration-not-down
-            highlight: Long-term immigration of asylum seekers was 96,000 in the year ending June 2025, making up 11% of all immigration
-      - phrase: about half of them within two years
-        quotes:
-          - id: home-office-2025-refugee-employment-45-to-48pc
-            highlight:
-              - The rate of employment reached around 45% after 2 years
-              - From 2 years after being granted refugee status onwards, the employment rate of asylum refugees remained stable between 48% and 51%.
     verification:
       status: verified
-      textHash: a283ac92ab08
-      checkedAt: 2026-11-29
+      textHash: 8c2673334115
+      checkedAt: 2026-12-10
       notes:
         - People seeking asylum were 11% of immigration in the year to June 2025, but 44% of net migration.
         - The UN figure says nearly two-thirds of refugees live in a country next to their own; it does not say they never reach Europe, and some neighbouring countries are European.
@@ -112,7 +90,7 @@ cards:
       kind: compositionBar
       title: How each nationality came, latest year
     citations:
-      - phrase: link the rise in asylum claims since 2022 to conflict in the Middle East and instability in the Horn of Africa and South Asia
+      - phrase: link the rise since 2022 to conflict in the Middle East and instability in the Horn of Africa and South Asia
         quotes:
           - id: migration-observatory-2026-claims-driven-by-events
             highlight: From 2022 onwards, the rise in asylum claims has similarly been shaped by global events, including ongoing conflicts in the Middle East and rising instability in the Horn of Africa and South Asia.
@@ -122,7 +100,7 @@ cards:
             highlight: The top 5 most common nationalities (Eritrean, Sudanese, Afghan, Somali, and Iranian) arriving on small boats in the YE June 2026 accounted for two-thirds of all small boat arrivals in that period.
           - id: migration-observatory-2026-syrian-arrivals-down-67pc
             highlight: The number of Syrians arriving by small boat fell by 67% between 2024 and 2025, a trend the Home Office has attributed to the fall of the Assad regime in December 2024.
-      - phrase: older ways of arriving, such as hiding in lorries, which were detected less and less as the boats grew
+      - phrase: hiding in lorries, which were detected less and less as the boats grew
         quotes:
           - id: home-office-2026-38086-illegal-arrivals-down-22pc
             highlight: Small boats have been the predominant recorded entry method for people arriving via illegal routes since 2020, when detected arrivals increased rapidly and detections on other illegal entry methods declined.
@@ -154,10 +132,10 @@ cards:
             highlight: Small boat arrivals in the YE June 2026 (33,374) were 23% lower than in the YE June 2025 (43,309)
     verification:
       status: verified
-      textHash: 210aeb79bc1d
-      checkedAt: 2026-11-29
+      textHash: 3f010662ccdb
+      checkedAt: 2026-12-10
       notes:
-        - '"The one route meant for refugees is resettlement": the Afghan schemes and family reunion were also routes for refugees, and Afghans crossed despite the largest of them. The UK Resettlement Scheme is the general one; the Afghan Resettlement Programme resettled 39,058.'
+        - 'The 4,589 is the UK Resettlement Scheme alone, the general route. The Afghan schemes (39,058 resettled) and family reunion (12,888 visas a year) were also routes for refugees, so the card names the scheme rather than calling it the only route.'
         - "Boats only partly replaced lorries: total detections more than tripled."
         - '"A few hundred places" is the government''s expectation of arrivals across UK Resettlement and three new sponsorship routes.'
   - heading: A safe route lets Britain choose who comes and how many
@@ -263,7 +241,7 @@ cards:
         quotes:
           - id: ministry-of-justice-2026-appeals-take-65-weeks
             highlight: The mean time for Asylum/Protection was 72 weeks
-      - phrase: most are kept from working
+      - phrase: Most are kept from working
         quotes:
           - id: home-office-2026-asylum-seekers-not-allowed-work
             highlight:
@@ -281,16 +259,10 @@ cards:
         quotes:
           - id: iza-2023-networks-strongest-pull-factor
             highlight: Our findings also suggest that employment bans are not a strong deterrence for asylum seekers given their modest association to asylum flows.
-      - phrase: ministers plan a new appeals body whose decision-makers need not be lawyers
-        quotes:
-          - id: house-of-commons-library-2026-bill-creates-iiaa
-            highlight:
-              - The bill would create a new organisation called the Independent Immigration Appeals Authority (IIAA) which would eventually replace the tribunal.
-              - Adjudicators wouldn’t have to be legally qualified or have legal experience.
     verification:
       status: verified
-      textHash: f9487b3d4640
-      checkedAt: 2026-11-29
+      textHash: 840094b8a26e
+      checkedAt: 2026-12-10
       notes:
         - Hotel use has fallen 71% from its peak since these 2024 shares.
         - First decisions are now fast; most of the wait is for appeals.

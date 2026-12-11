@@ -84,18 +84,10 @@ cards:
             highlight:
               - There is no published data on convicted offenders’ immigration status, such as whether they are an asylum seeker, refugee, family migrant, work migrant or international student.
               - However, the data do not show whether the people of these nationalities who were convicted of crimes had previously claimed asylum, had a different immigration status, or no status at all.
-      - phrase: the Ministry of Justice is appealing an order to publish more detailed figures
-        quotes:
-          - id: london-loves-business-2026-moj-fights-crime-data-release
-            highlight:
-              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
-              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
-          - id: ico-2026-convictions-by-nationality-request
-            highlight: The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
     verification:
       status: verified
-      textHash: 12d1a251a9b6
-      checkedAt: 2026-11-29
+      textHash: 4fbd5c1e1fc9
+      checkedAt: 2026-12-10
       notes:
         - The all-offences multiples are not adjusted for age and sex, unlike the sex-offence figure, and count cautions as well as convictions. The Economist calls the sex-offence figure "still uncertain".
         - The Swiss study behind "can bring that with them" covers childhood exposure to civil conflict or mass killing, so the text now says "amid war or mass killing" rather than "where violence is common and the law is weak". It finds the effect falls mostly on co-nationals, and that work access removes two-thirds of it.
@@ -196,8 +188,8 @@ cards:
             highlight: It is clear, then, that a stringent regime could be pursued outside of the ECHR, while remaining within the Refugee Convention.
     verification:
       status: verified
-      textHash: 478e39a7cee3
-      checkedAt: 2026-11-29
+      textHash: 606bf7508be1
+      checkedAt: 2026-12-10
       notes:
         - The 86% is of people who raised "rights-based applications" in January to September 2022. The Home Office says it cannot tell that they were released because of the claim.
   - heading: Where the crossing stopped working, people stopped crossing
@@ -248,8 +240,8 @@ cards:
             highlight: Although the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
     verification:
       status: verified
-      textHash: 43d416e16700
-      checkedAt: 2026-11-29
+      textHash: 83b5f63e2b23
+      checkedAt: 2026-12-10
       notes:
         - "The evidence that boats \"kept coming\" after the settlement ban covers its first 16 days. Which measure ended Australia's arrivals is disputed: the Kaldor Centre credits turnbacks, the government a chain of measures."
   - heading: So Britain should bar these claims, remove those who come, and leave the ECHR
