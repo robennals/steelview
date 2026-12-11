@@ -30,7 +30,7 @@ cards:
             highlight: In the 30th British Social Attitudes survey (2013), 40% of Anglicans and 35% of Catholics in Britain thought that being gay was “always” or “mostly” wrong.
     verification:
       status: verified
-      textHash: "a045affa4f8b"
+      textHash: "e7245d1914c2"
       checkedAt: 2026-12-11
       notes:
         - 'The list of attitudes, "a culture worth keeping" and "a country may protect such a culture" are the viewpoint''s values. Round 3 second fix: "This case believes these attitudes are rare in the world" was cut; no source measures it and the conclusion does not need it. Tolerance is the one trait the topic''s sources measure by group in Britain; the others (daring, eccentricity, humility, willingness to try things) are not measured by group or country in any source found.'
@@ -100,7 +100,7 @@ cards:
         href: "#chart-integration-by-country-of-birth/english-lags-by-country"
       - phrase: Fewer than a third of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in 2021, against four in five born in Poland, the Philippines or Australia
         href: "#chart-integration-by-country-of-birth/women-work-by-country"
-      - phrase: Among Pakistani and Bangladeshi Britons the gap is mainly among women, and a government commission gave cultural and religious reasons for it
+      - phrase: Among Pakistani and Bangladeshi Britons far fewer women than men work, and a government commission gave cultural and religious reasons for the difference
         quotes:
           - id: dwp-2023-pakistani-bangladeshi-gender-gap
             highlight:
@@ -108,14 +108,14 @@ cards:
               - The report cites cultural religious reasons for the differences between men and women in employment rates in the combined Pakistani and Bangladeshi ethnic group – 75% for men compared, with 46% for women in 2022.
     verification:
       status: verified
-      textHash: "5e41838dab02"
+      textHash: "b069b09a146c"
       checkedAt: 2026-12-11
       notes:
         - 'From Census 2021 custom tables (ONS "Create a custom dataset"), for every country of birth in the census''s 60-category grouping, so no country is picked out. Of arrivals before 1991, the share who cannot speak English well or at all is 34.8% for China, 24.6% for Bangladesh and Turkey and 22.8% for Pakistan, against 0.1% (Ireland, Jamaica) and 0.4% (Nigeria). Women aged 16–64 in work, all arrival years: Afghanistan 24.9%, Bangladesh 28.5%, Iraq 29.9%, Pakistan 30.9%; Poland 79.9%, Philippines 80.6%, Australia 80.3%; UK-born 68.5%.'
         - 'Round 3 second fix: women''s work is now one of the remedy''s measures (the conclusion), and the card says why it matters: the gap is among women (75% of Pakistani and Bangladeshi men in work in 2022, 46% of women, Annual Population Survey), and the Commission on Race and Ethnic Disparities, set up by the government, gave cultural and religious reasons for it. It bears on equality between the sexes, which card 1 measures with the "wives should obey" figure. "Without English, people cannot join in the life of the country" is the viewpoint''s judgment. "For some, thirty years have not been enough to learn it" was cut: the chart shows who does not speak English well, not who tried, and is not adjusted for age.'
         - 'Reported whichever way it cuts: earlier arrivals born in Iraq, North Africa and the Middle East score high on English and UK identity but low on women''s work, so adding the measure counts against them; the conclusion says the limits would fall on Iraq and Afghanistan for women''s work.'
         - The figures are one census, during the pandemic, not adjusted for age, route of entry or years in Britain. The conclusion states the premise that a country's next arrivals fare like its earlier ones, and answers it by following recent arrivals too.
-  - heading: A culture passes on through neighbours, friends and marriage, and Pakistani and Bangladeshi Britons lived most apart in 2011
+  - heading: This case holds that a culture passes on through neighbours, friends and marriage, and Pakistani and Bangladeshi Britons lived most apart in 2011
     visual:
       cite: "#chart-integration-by-ethnic-group/pakistani-bangladeshi-most-separate,south-asian-partners-least-mixed,uk-born-identify-as-british"
       kind: barChart
@@ -154,7 +154,7 @@ cards:
             highlight: A total of 480 interviews were completed. The survey had an overall high rate of non-response at 79 percent.
     verification:
       status: verified
-      textHash: "a80b2cb2b669"
+      textHash: "778a5af35197"
       checkedAt: 2026-12-11
       notes:
         - 'Round 3 second fix, the core link (review finding B1): "This case believes people take on a culture by living among, talking with and marrying into those who hold it" is the viewpoint''s premise joining the values in card 1 to the measures of English, neighbourhoods, partners and identity. It is stated as a belief because no British study tests it. The evidence: Kalmijn and Kraaykamp (2018) followed 1,250 second-generation Moroccan and Turkish people in the Netherlands across two waves (NELLS). Those with native Dutch friends and frequent contact with Dutch neighbours held more liberal values on homosexuality, sex before marriage, cohabitation and divorce, and the effect held in the panel model, so it is "not fully explained by reverse causality". Jobs and income had no lasting effect. The text says "grew more liberal" for this panel result.'
@@ -198,7 +198,7 @@ cards:
         quotes:
           - id: casey-2025-organisations-avoided-ethnicity-topic
             highlight: we found many examples of organisations avoiding the topic altogether for fear of appearing racist
-      - phrase: police had not recorded the ethnicity of about two-thirds of suspects
+      - phrase: the ethnicity of about two-thirds of suspects was not known or declared
         quotes:
           - id: casey-2025-ethnicity-unknown-changes-breakdown
             highlight:
@@ -208,7 +208,7 @@ cards:
             highlight: Poor or non-existent data collection makes it impossible to know whether any particular ethnic group is over‑represented as perpetrators of child sexual exploitation by networks.
     verification:
       status: verified
-      textHash: "f35f8e02e722"
+      textHash: "5f34f2641774"
       checkedAt: 2026-12-11
       notes:
         - 'Round 3 second fix (B7): Rotherham is narrowed to what the Jay inquiry found, that staff were nervous of naming the offenders'' ethnicity and some were told not to. Jay was also "confident that ethnic issues did not influence professional decision-making in individual cases", so the claim that fear held officials back from acting now rests on Telford (police reluctant to police parts of Wellington, a district of Telford, out of nervousness about race) and the national audit. "A law enforced more gently for one community" follows those.'
@@ -243,7 +243,7 @@ cards:
         quotes:
           - id: home-office-2026-skilled-workers-ten-year-pathway
             highlight: Skilled Workers will normally be on a ten-year pathway to settlement.
-      - phrase: Hong Kong's BN(O) holders and care workers here by May 2025 who earn £25,000 keep five
+      - phrase: Hong Kong's BN(O) holders and care workers on the route by May 2025 who earn £25,000 keep five
         quotes:
           - id: home-office-2026-honour-bno-commitment
             highlight: "Hong Kong BN(O): Settlement after five years, subject to route requirements."
@@ -251,7 +251,7 @@ cards:
             highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
     verification:
       status: verified
-      textHash: "8dba1e570d66"
+      textHash: "b37364c653c3"
       checkedAt: 2026-12-11
       notes:
         - 'Round 3 second fix (B4, option b, following the editor''s "new arrivals only"): "So integrating the people already here comes first" was cut, since the remedy''s settlement test does not reach people already here. The card''s point is now only that many are still to settle, so new limits must start low, which the conclusion does ("start below that country''s 2025 arrivals"). "199,628" became "roughly 200,000".'
@@ -286,7 +286,7 @@ cards:
             highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
     verification:
       status: verified
-      textHash: "61a0d983800b"
+      textHash: "76590603e2a7"
       checkedAt: 2026-12-11
       notes:
         - 'The value ("a people may keep its culture and choose who joins it") is stated as a value; the moral objection to favouring similar cultures is the crux favour-similar-cultures.'
