@@ -5,7 +5,7 @@ kind: priority
 divides: [cultural-cost, contribute-and-earn, blame-underinvestment]
 positions:
   - viewpoint: cultural-cost
-    holds: "The welfare state belongs to its members, and citizenship is what marks them."
+    holds: "The welfare state belongs to its members, and newcomers should become members only once they have shown they have integrated."
   - viewpoint: contribute-and-earn
     holds: "A share of the welfare state should be earned by working and paying in."
   - viewpoint: blame-underinvestment

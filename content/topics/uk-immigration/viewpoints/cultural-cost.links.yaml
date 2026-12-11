@@ -5,10 +5,10 @@
 summary:
   verification:
     status: verified
-    textHash: 45aa17e74ed5
-    checkedAt: 2026-12-10
+    textHash: "46d38a62514e"
+    checkedAt: 2026-12-11
     notes:
-      - '"Has taken in people faster than they come to share its language and identity" is the viewpoint''s reading of the first two cards: immigration was at a record from 2021 to 2024, and recent arrivals are the least likely to have English as their main language or a UK-only identity. It is in the past tense, since net migration fell to 171,000 in 2025. It no longer says "values", since the values card describes all British Muslims, not recent arrivals. "So few that more people leave than arrive" is the conclusion''s arithmetic on British net emigration of 136,000 in 2025. The summary no longer says the wave came "from very different cultures": no source in the topic gives the religion or culture of 2021–24 arrivals.'
+      - '"Newcomers take years to share Britain''s language and identity" is card 2: in the 2021 census, earlier arrivals far more often have English as their main language and a UK-only identity than recent ones (a snapshot by arrival period, which card 2 states as a conditional). "People from some countries do much better in English and work than others" is card 3: of arrivals before 1991, the share with good English ranges from about two-thirds (China) and three-quarters (Bangladesh, Turkey, Pakistan) to almost everyone (Ireland, Nigeria, Jamaica), and women''s work from about a quarter to four in five. It names English and work only, because on national identity the order by country reverses, which card 3 concedes in its text. The rest of the summary is the remedy argued in the conclusion. The old summary''s net-migration target and renewable visas "even for people who hold it" are gone, as the editor decided.'
 cards:
   - heading: Immigration reached its highest level on record from 2021 to 2024, and its net growth now comes from outside the EU
     visual:
@@ -45,7 +45,7 @@ cards:
       notes:
         - The ONS advises caution comparing estimates before and after June 2021, when its method changed. The 2.5 million is the sum of the chart's yearly values for 2021 to 2024.
         - '"All of the net inflow" counts nationality groups: non-EU+ net +350,000, EU+ net −42,000 and British net −136,000 in 2025. Non-EU+ includes non-EU Europeans such as Ukrainians. Nationality is not culture or religion; the topic has no breakdown of the 2021–24 wave by religion.'
-        - 'The card now gives net migration in 2025 (171,000, below every year from 2010 to 2018 on the chart, whose lowest in that span is 195,000 in 2012), so it does not argue from the peak as if it were today. Its point for the present is that many who came in the wave are now due to settle, which is card 7''s subject.'
+        - 'The card now gives net migration in 2025 (171,000, below every year from 2010 to 2018 on the chart, whose lowest in that span is 195,000 in 2012), so it does not argue from the peak as if it were today. Its point for the present is that many who came in the wave are now due to settle, which the conclusion draws on: with the wave still settling in, each country''s limit would start low.'
         - The 350,000 is non-EU+ net migration; the card now says British and EU citizens left on net, so it does not read as the national total. Non-EU+ includes Ukrainians and Hong Kongers. The card says why the non-EU split matters to the argument only that the next card's identity figures are for people born outside the EU; it does not claim nationality measures culture.
         - The share of births to mothers born abroad was cut; it counts mothers who arrived decades ago and EU-born mothers, so it supported neither the record nor the non-EU point.
   - heading: Far more residents were born abroad, and recent arrivals least often have English as their main language or a British identity
@@ -74,6 +74,26 @@ cards:
         - The language and identity figures are one 2021 snapshot by arrival period, not people followed over time, so the last sentence is put as a conditional. "Recent arrivals" are those who came in 2011–2021. The identity figures are for residents born outside the EU, and earlier arrivals came from different countries.
         - The heading now names what is measured, English as a main language, not "sharing" the language. Of 2011–2021 arrivals, 37% have English as their main language and a further 50% speak it well or very well; 11% do not speak it well (english-proficiency chart).
         - The 1980s figure (81%) is added beside the pre-1951 one, since the pre-1951 group are the oldest survivors; it also shows the timescale the conclusion relies on.
+  - heading: Decades after arriving, English and women's work still differ widely by country of birth
+    visual:
+      cite: "#chart-integration-by-country-of-birth/english-lags-by-country,women-work-by-country,identity-by-country"
+      kind: barChart
+      title: Integration by country of birth
+    citations:
+      - phrase: Of people who came before 1991, about one in four born in Bangladesh, Pakistan or Turkey still do not speak English well, against almost none born in Ireland, Nigeria or Jamaica
+        href: "#chart-integration-by-country-of-birth/english-lags-by-country"
+      - phrase: Fewer than a third of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in 2021, against four in five born in Poland, the Philippines or Australia
+        href: "#chart-integration-by-country-of-birth/women-work-by-country"
+      - phrase: earlier arrivals from Pakistan and Bangladesh more often call themselves only British than those from Ireland or Italy
+        href: "#chart-integration-by-country-of-birth/identity-by-country"
+    verification:
+      status: verified
+      textHash: "99401dd21457"
+      checkedAt: 2026-12-11
+      notes:
+        - 'New in round 3, for the editor''s reframing: the claim that people from some countries integrate further than others needed data by country of birth. It comes from Census 2021 custom tables (ONS "Create a custom dataset"), for every country of birth in the census''s 60-category grouping, so no country is picked out. Of arrivals before 1991, the share who cannot speak English well or at all is 24.6% for Bangladesh and Turkey, 22.8% for Pakistan and 34.8% for China, against 0.1% (Ireland, Jamaica) and 0.4% (Nigeria). Women aged 16–64 in work: Afghanistan 24.9%, Bangladesh 28.5%, Iraq 29.9%, Pakistan 30.9%; Poland 79.9%, Philippines 80.6%, Australia 80.3%; UK-born 68.5%. The ONS''s own top-10 figure (Bangladesh-born 74% with high English proficiency, all arrival years) agrees.'
+        - 'The counter-evidence is conceded in the text: on a UK-only national identity, arrivals before 1991 from Pakistan (90%) and Bangladesh (91%) are ahead of those from Ireland (36%) and Italy (34%), and the ONS finds non-EU-born residents more often UK-only than EU-born. The reply, that an identity alone does not let people talk with neighbours or work beside them, is the viewpoint''s judgment of what integration requires.'
+        - 'The figures are one census, during the pandemic, not adjusted for age, route of entry or years in Britain (women''s work counts all arrival years). The card claims only that outcomes differ by country of birth and that the record is known in advance; it makes no claim about why, and says so ("Whatever the reasons").'
   - heading: On whether homosexuality should stay legal, many British Muslims differ sharply from the majority
     visual:
       cite: "#chart-attitudes-homosexuality/muslim-attitudes-homosexuality"
@@ -254,7 +274,7 @@ cards:
         - The card now gives the large nationalities convicted less often than their share of the population (all offences, among the 50 largest nationalities), so the average is shown hiding differences both ways, and narrows the conclusion to whom Britain admits to work, study and join family. Afghans and many people from the Middle East and north Africa come through asylum or resettlement, which choosing by route does not reach; no source gives the route of entry of the offenders in these figures.
         - The Middle East and north Africa figure is the Economist's "three times", as quoted; the chart plots its central estimate.
         - The Danish public-finance figures this card used to cite were cut. They are one year's accounts for an intake that came mainly for asylum or family, and argue about money rather than culture.
-  - heading: A wave of permanent settlement is about to begin, though smaller than forecast
+  - heading: Britain already has a wave of newcomers about to settle for life, though fewer than forecast
     visual:
       cite: "#chart-settlement-forecast/forecast-1-6-million"
       kind: estimateRange
@@ -290,70 +310,19 @@ cards:
             highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
     verification:
       status: verified
-      textHash: 1a0193ee66de
-      checkedAt: 2026-12-10
+      textHash: "be2c3c63c205"
+      checkedAt: 2026-12-11
       notes:
+        - 'Round 3: kept, with a new heading and last sentence, because the remedy now reaches new arrivals only. The card no longer asks voters to decide whether people already here settle; its point is that Britain already has many newcomers to integrate, which is why the conclusion says each country''s limit would start low. "Integrating them comes first" is the viewpoint''s priority, not a factual claim.'
         - The forecast range is 1.3–2.2 million in 2026–2030, and 359,000–620,000 in the peak year, under the rules in force when it was made (2025) and historical settlement rates. The government's November 2026 response (CP 1707) lengthens the standard wait, so the forecast now overstates how many will settle; the heading and text now say so, and which groups keep five years. No revised forecast under the new rules has been published, so the card gives no new total. Care workers keep five years only if they meet a £25,000 salary and the sponsorship rules; skilled workers paid at least £50,271 may still settle after five.
-  - heading: Skilled workers were promised settlement only on terms the government sets, so Parliament can change the rules
+  - heading: So limit arrivals to the pace of integration, favour similar countries, and make settlement earned
     citations:
-      - phrase: Settlement makes a stay permanent once a newcomer meets an English requirement
+      - phrase: measures the census already takes by country of birth
+        href: "#chart-integration-by-country-of-birth/english-lags-by-country"
+      - phrase: How separately each group lives can be measured from the census too
         quotes:
-          - id: home-affairs-committee-2026-english-rules-from-2027
-            highlight: Changes to English language requirements for settlement, which were not under consultation, were introduced through changes to the immigration rules on 5 March 2026 and will come into force on 26 March 2027.
-      - phrase: The Immigration Rules say a skilled worker who meets the requirements after five years "will be granted settlement"
-        quotes:
-          - id: home-office-2025-skilled-worker-will-be-granted-settlement
-            highlight:
-              - SW 21.1. The applicant must have spent a continuous period of 5 years in the UK.
-              - SW 25.1. If the decision maker is satisfied all the suitability and eligibility requirements for settlement as a Skilled Worker are met, the applicant will be granted settlement, otherwise the application will be refused.
-      - phrase: the guidance says only that a worker "may be able to apply"
-        quotes:
-          - id: ukvi-2026-skilled-worker-may-settle-after-5-years
-            highlight: After 5 years, you may be able to apply to settle permanently in the UK
-      - phrase: being in Britain gives no automatic right to settle under the rules in force on arrival
-        quotes:
-          - id: home-office-2026-no-right-to-rules-on-arrival
-            highlight: Being in the UK does not give someone an automatic right to settle under the rules that existed when they first arrived.
-      - phrase: its new plans apply the longer wait to people already here, apart from a few named groups
-        quotes:
-          - id: home-office-2026-transitional-cohorts-only
-            highlight:
-              - These arrangements apply to clearly defined cohorts who were already in the UK before publication of the Immigration White Paper in May 2025.
-              - They do not create a wider exemption for everyone already living in the UK.
-      - phrase: MPs found it common to protect people already on a route, but found precedent for changing the rules for them too
-        quotes:
-          - id: home-affairs-committee-2026-transitional-protection-is-common
-            highlight: It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules—so that immigrants are covered by the rules that were in place at the time they received their visa, with regards to both settlement and other aspects of immigration policy—but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
-      - phrase: Today's law lets settlement be taken away only on individual grounds
-        quotes:
-          - id: legislation-2002-grounds-to-revoke-ilr
-            highlight:
-              - (1)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person—
-              - (a)is liable to deportation, but
-              - (b)cannot be deported for legal reasons.
-              - (2)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if—
-              - (a)the leave was obtained by deception,
-          - id: legislation-2002-ilr-revocable-if-refugee-status-ends
-            highlight: (3)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person, or someone of whom he is a dependant, ceases to be a refugee as a result of—
-      - phrase: the High Court struck down a change made part-way through one scheme in 2008
-        quotes:
-          - id: high-court-2008-hsmp-made-clear-representation
-            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
-          - id: high-court-2008-no-public-interest-outweighs-unfairness
-            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
-    verification:
-      status: verified
-      textHash: "602af88aff53"
-      checkedAt: 2026-12-10
-      notes:
-        - Split out of the conclusion so the legal case is its own step. A record of texts and rulings is a table, so this is a card of text.
-        - Settlement already requires English, and the requirements tighten from March 2027, so the first sentence now says settlement is granted once a newcomer meets an English requirement, and narrows the unknown to identity and values.
-        - The Immigration Rules' own wording, "will be granted settlement" once the requirements are met, is now conceded in the text beside the guidance's "may be able to apply"; the reply is that the requirements are the government's to set.
-        - The 2012 family-route change is no longer cited as a precedent; the Home Office says it applied to people who arrived after it, so it protected people already on the route.
-        - How courts would treat a new Act removing settlement, including claims to private and family life, is untested; no general removal has been attempted.
-        - The 2020 BN(O) policy statement said holders "will be able to apply" to settle after five years, the kind of clear promise the 2008 ruling turned on, and the government now keeps it. The card does not answer this; it is listed for the editor.
-  - heading: So admit far fewer, measure the results, and replace settlement with renewable visas
-    citations:
+          - id: catney-2023-index-of-dissimilarity-method
+            highlight: The Index of Dissimilarity (D), which captures the evenness of the spatial distribution of two groups, is one of the most commonly used measures of segregation
       - phrase: The Ministry of Justice is even appealing a ruling against its refusal to release convictions by nationality and offence
         quotes:
           - id: ico-2026-moj-refused-convictions-by-nationality
@@ -369,23 +338,11 @@ cards:
         quotes:
           - id: home-affairs-committee-2026-ilr-opens-most-benefits
             highlight: Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
-      - phrase: British citizens already leave on net, by about 136,000 in 2025
+      - phrase: Settlement already has an English requirement, which changes in 2027
         quotes:
-          - id: ons-2026-non-eu-net-migration-350000
-            highlight: The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
-      - phrase: just under 4.6 million grants have been made
-        quotes:
-          - id: home-office-2026-euss-4-6-million-grants
-            highlight: Since the scheme was launched in 2018, just under 4.6 million settled status grants have been issued.
-      - phrase: the Brexit treaty protects it
-        quotes:
-          - id: home-office-2025-euss-and-windrush-out-of-scope
-            highlight: In line with the UK’s obligations under the Withdrawal Agreement, settled status under the EU Settlement Scheme (EUSS) is out of scope for both this consultation and the planned reforms.
-      - phrase: EU citizens have left on net every year since mid-2022
-        quotes:
-          - id: ons-2026-eu-net-migration-minus-42000
-            highlight: it has been negative since YE June 2022
-      - phrase: Even in the budget watchdog's 2024 lower-migration scenario, in which net migration settles at 115,000 a year, borrowing in 2028-29 is £13 billion to £20 billion higher than in its central forecast
+          - id: home-affairs-committee-2026-english-rules-from-2027
+            highlight: Changes to English language requirements for settlement, which were not under consultation, were introduced through changes to the immigration rules on 5 March 2026 and will come into force on 26 March 2027.
+      - phrase: in the budget watchdog's 2024 lower-migration scenario, in which net migration settles at 115,000 a year, borrowing in 2028-29 is £13 billion to £20 billion higher than in its central forecast
         quotes:
           - id: obr-2024-high-migration-gdp-per-person-up-0-8
             highlight: The impacts in the lower migration scenario, in which net migration settles at 115,000 in 2028-29, are symmetric.
@@ -397,7 +354,7 @@ cards:
         quotes:
           - id: migration-observatory-2026-migration-delays-ageing-costs
             highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
-      - phrase: over a third of NHS doctors in England are not British
+      - phrase: Over a third of NHS doctors in England are not British
         quotes:
           - id: commons-library-2025-21-percent-of-nhs-staff-not-british
             highlight: For doctors this figure is 36.3%
@@ -415,24 +372,14 @@ cards:
         quotes:
           - id: dfe-2024-white-british-pupils-attainment-gap
             highlight: They found that by the end of secondary school, most ethnic groups achieved higher GCSE grades than white British pupils in 2023.
-      - phrase: Most people oppose taking settlement from those who hold it
-        quotes:
-          - id: yougov-2025-58-percent-oppose-removing-ilr
-            highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
-      - phrase: ending new grants already splits the country evenly
-        quotes:
-          - id: yougov-2025-public-split-on-ending-ilr
-            highlight: "the prospect of ending the granting of ILR divides the public: 44% say they support doing so, while 43% are opposed."
     verification:
       status: verified
-      textHash: "4cebafa8722f"
-      checkedAt: 2026-12-10
+      textHash: "da1aafc84d95"
+      checkedAt: 2026-12-11
       notes:
-        - That more people would leave than arrive is arithmetic on the British figure, not a forecast. The EU figure is the count of grants since 2018, not of current holders, which no official source gives.
-        - '"Over a third of NHS doctors" counts nationality, not where they trained; the Commons Library figures are for NHS staff in England.'
-        - The text does not say what a renewal would test, how "likely to share its language and laws" would be judged, or what renewable visas would mean for children born to visa holders. These are listed for the editor.
-        - 'The answer to the segregation and school figures no longer dismisses them as too old while relying on old evidence elsewhere: it grants that the case''s own evidence on values and on offending in Denmark also comes from earlier arrivals (card 6''s sex-offence figures are for foreign nationals in 2020–22, who lean towards recent arrivals), and says no data yet show how the recent wave will fare. The cohesion figure is current (2024/25), so it is answered with a value ("getting on is not sharing a way of life").'
-        - 'The end point of the net-emigration target is now "English and national identity", which card 2 measures, not "sense of belonging", on which the 2015 poll found Muslims at the national level. The text concedes it could take decades, since the identity figures come from people who arrived 30 to 40 years before the 2021 census.'
-        - 'The price is now measured: the OBR''s March 2024 lower-migration scenario, with net migration settling at 115,000 a year (200,000 below its central forecast), puts the cost at £13.1 billion more borrowing in 2028-29 with services per person held, £19.9 billion with spending as planned. These are five-year scenarios, which leave out the later costs of migrants ageing. Whether non-British NHS doctors would be put on renewable visas, exempted, or turned away is not said; it is listed for the editor.'
-        - '"The government resists even that" is now "The Ministry of Justice is even appealing", since the appeal concerns nationality by offence, not ethnicity, and the Ministry says it publishes other breakdowns.'
-        - The settlement polls are one YouGov survey, September 2025.
+        - 'Round 3 rewrite to the editor''s reframing. Dropped: the net-migration target (more people leaving than arriving), renewable visas in place of settlement, taking settlement from people who hold it, the EU settled-status paragraph, and the two YouGov settlement polls, which argued for the dropped remedy. The card on Parliament''s power to change settlement terms part-way was cut with them, since the remedy now reaches new arrivals only; the settlement-wave card stays, reframed as the reason limits would start low.'
+        - '"Culturally similar" is defined by country of birth, as the editor decided, and made testable: the countries whose earlier arrivals here have integrated, judged by English, work and how far they live alongside others. This is a choice the editor did not make in those words; it is listed for him.'
+        - 'The census measures English proficiency and employment by country of birth (card 3''s chart). Residential separation is measured from the census by the index of dissimilarity (Catney et al.), though their published figures are by ethnic group, not country of birth. The census is decennial; the text says Britain would need to measure more often.'
+        - 'The cost paragraph keeps the OBR lower-migration scenario (net migration settling at 115,000 a year; £13.1 billion more borrowing in 2028-29 with services per person held, £19.9 billion with spending as planned) as a conditional: "if fewer people come". The remedy limits rates by country rather than setting a total, so the scenario illustrates the cost of fewer arrivals; it is not a forecast of this policy.'
+        - 'The answer on earlier arrivals (cohesion, falling segregation, school results) is kept: they come from earlier arrivals, as does the case''s own evidence on values and on offending in Denmark. The text now draws a policy from it: tie each country''s limit to what is measured.'
+        - '"Over a third of NHS doctors" counts nationality, not where they trained; the Commons Library figures are for NHS staff in England. The text now says doctors would clear the bar of skills, answering how the remedy treats them.'

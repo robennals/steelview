@@ -70,6 +70,10 @@
       why: No UK body publishes the annual or lifetime net fiscal contribution of immigrants and their children by country or region of origin, so the Danish, Dutch and Norwegian figures are the only ones available and come from countries whose immigrant intakes differ from the UK's.
     - measure: Employment, earnings and school results by migrant generation, UK
       why: The Census does not record parents' country of birth, and the official employment and GCSE series are by ethnicity, which mixes immigrants with UK-born people whose families arrived generations ago. Whether gaps close between the first and second generation cannot be read from them.
+    - measure: Residential segregation and intermarriage by country of birth, England and Wales, Census 2021
+      why: English proficiency, employment and national identity are published by country of birth, but neighbourhood segregation and partnerships across groups are published only by ethnic group, if at all. Without them, a limit on arrivals tied to how separately each country's arrivals live cannot be set from published figures.
+    - measure: English proficiency and employment by country of birth between censuses
+      why: The census measures these by country of birth only once a decade, and no annual series by individual country of birth was found, so a limit cannot yet be reviewed each year.
     - measure: Published Index of Dissimilarity values and an isolation (exposure) index by ethnic group, 1991–2021
       why: Catney and colleagues publish their segregation values only as a chart image, and the dissimilarity index measures evenness, not how many of a group's neighbours belong to the same group. An isolation index for the Pakistani and Bangladeshi groups would show whether neighbourhood exposure moved differently from evenness as those groups grew.
     - measure: A current measure of ethnic segregation between schools

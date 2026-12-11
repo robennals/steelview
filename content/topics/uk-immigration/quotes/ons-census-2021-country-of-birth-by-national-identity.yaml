@@ -1,0 +1,8 @@
+quote: The main population base for census statistics. It includes people usually living in England and Wales and excludes non-UK born short-term residents and visitors.
+stance: supports
+title: "Census 2021 custom dataset, all usual residents: country of birth (60 categories) by national identity by year of arrival, England and Wales"
+url: https://www.ons.gov.uk/datasets/create
+fileUrl: https://api.beta.ons.gov.uk/v1/population-types/UR/census-observations?area-type=nat,K04000001&dimensions=country_of_birth_60a,national_identity_all_4a,year_arrival_uk_6a
+localFile: datasets/api.beta.ons.gov.uk/census2021-country-of-birth-60a-national-identity-4a-year-arrival-6a.json
+publisher: Office for National Statistics
+date: 2021-03-21
