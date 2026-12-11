@@ -32,7 +32,7 @@ observationMarks:
 ---
 ## Observations {#colorado-all-mail-turnout--observations-colorado-all-mail-turnout}
 
-### Turnout rose about 8 points, most among groups that vote least {#colorado-all-mail-turnout--largest-among-least-likely-voters}
+### Turnout rose about 8 points, more among groups that vote less {#colorado-all-mail-turnout--largest-among-least-likely-voters}
 
 After Colorado began mailing every registered voter a ballot in 2014, turnout among voters already registered rose about 8 points in the study's main model, adding about 900,000 ballots from 2014 to 2018. [1](#source-colorado-all-mail-turnout-1) The rise was largest for young voters, voters without a high-school diploma, and Asian American, Black and Latino voters, and smallest for voters with a graduate degree (chart). [1](#source-colorado-all-mail-turnout-1)
 
