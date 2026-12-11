@@ -652,6 +652,10 @@ be.
   viewpoint covers a question, take the attacks from the topic's charts.
 - **Readers never see the links file's notes.** A weakness its verification
   notes admit, but the text does not answer, is still a fault.
+- **Check the viewpoint argues what its holders care about.** If people who
+  hold this view mainly argue it on other grounds than the text does (a
+  cultural concern argued only in economic terms, say), report it under
+  "breaks the argument": the steelman has missed its own side.
 - **Review the summary, the remedy and the charts too.** Report a fault in
   the summary under "Summary". A remedy that does not meet the problem the
   viewpoint sets out is a fault for the editor to decide, not one to reword:
