@@ -14,7 +14,7 @@ Britain receives about 15 asylum claims a year for every 10,000 people who live 
 
 ### People come by boat because war drove them out and there is no safe way in
 
-Claims rose because the danger rose. Oxford researchers link the rise since 2022 to conflict in the Middle East and instability in the Horn of Africa and South Asia. Eritreans, Sudanese and Somalis are now among the largest groups crossing, and Syrian arrivals fell by two-thirds after Assad's government fell. Boats replaced hiding in lorries, which were detected less and less as the boats grew. What a refugee cannot do is come safely. The one route meant for refugees, resettlement, has resettled 4,589 people since 2021. It took no new referrals in 2025/26, and is reopening at a few hundred places at first, against 33,374 people who came by boat in the year to June 2026.
+Claims rose because the danger rose. Oxford researchers link the rise since 2022 to conflict in the Middle East and instability in the Horn of Africa and South Asia. Eritreans, Sudanese and Somalis are now among the largest groups crossing, and Syrian arrivals fell by two-thirds after Assad's government fell. Boats replaced hiding in lorries, which were detected less and less as the boats grew. What a refugee cannot do is come safely. The UK Resettlement Scheme has resettled 4,589 people since 2021. It took no new referrals in 2025/26, and is reopening at a few hundred places at first, against 33,374 people who came by boat in the year to June 2026.
 
 ### A safe route lets Britain choose who comes and how many
 

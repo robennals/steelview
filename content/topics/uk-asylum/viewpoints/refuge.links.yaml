@@ -132,10 +132,10 @@ cards:
             highlight: Small boat arrivals in the YE June 2026 (33,374) were 23% lower than in the YE June 2025 (43,309)
     verification:
       status: verified
-      textHash: 6a2a07281267
+      textHash: 3f010662ccdb
       checkedAt: 2026-12-10
       notes:
-        - '"The one route meant for refugees is resettlement": the Afghan schemes and family reunion were also routes for refugees, and Afghans crossed despite the largest of them. The UK Resettlement Scheme is the general one; the Afghan Resettlement Programme resettled 39,058.'
+        - 'The 4,589 is the UK Resettlement Scheme alone, the general route. The Afghan schemes (39,058 resettled) and family reunion (12,888 visas a year) were also routes for refugees, so the card names the scheme rather than calling it the only route.'
         - "Boats only partly replaced lorries: total detections more than tripled."
         - '"A few hundred places" is the government''s expectation of arrivals across UK Resettlement and three new sponsorship routes.'
   - heading: A safe route lets Britain choose who comes and how many
