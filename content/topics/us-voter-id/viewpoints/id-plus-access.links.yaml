@@ -161,7 +161,7 @@ cards:
             highlight:
               - "In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states, and has flagged 28,635 as potential noncitizens."
               - "the government had not yet released the system’s error rate"
-      - phrase: Arizona's wrongly showed everyone licensed before 1996 as a citizen, and eight such non-citizens voted in Maricopa County
+      - phrase: Arizona's showed everyone licensed before 1996 as a citizen without proof, and eight such non-citizens voted in Maricopa County
         quotes:
           - id: votebeat-2024-arizona-mvd-pre-1996-licences
             highlight: "the MVD has historically categorized anyone with a pre-1996 license as a U.S. citizen, even though the agency has not obtained their proof of citizenship, such as a birth certificate or passport."
@@ -181,7 +181,7 @@ cards:
               - "28 noncitizens attempted to register to vote after the DPOC law was passed but were thwarted by operation of that law."
     verification:
       status: verified
-      textHash: "3a5be2be8a25"
+      textHash: "28761d10b1ba"
       checkedAt: 2026-12-11
       notes:
         - The chart shows every state review it covers found some non-citizens on its lists by checking records. Under one in 2,000 is 28,635 of 65 million, the government's own unaudited count of voters already on the lists; a check of new registrants has no published rate, and new registrants include recently naturalised citizens whom records may not yet show.
@@ -303,11 +303,7 @@ cards:
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
-      - phrase: voters trust results less under rules they oppose
-        quotes:
-          - id: clinton-2026-rules-voters-oppose-lower-confidence
-            highlight: "voters are less likely to express confidence in election results conducted using procedures they oppose."
-      - phrase: studies disagree on whether ID itself raises trust
+      - phrase: Studies disagree on whether ID itself raises trust
         quotes:
           - id: milyo-2025-strict-id-raises-confidence
             highlight: "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections."
@@ -339,10 +335,11 @@ cards:
               - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
     verification:
       status: verified
-      textHash: "78165db7ed55"
+      textHash: "eca036207b35"
       checkedAt: 2026-12-11
       notes:
         - Carter–Baker asked for "proof of citizenship"; the records check, with a document for anyone it cannot clear, is one way to obtain it. The dissent was by Tom Daschle, joined by Spencer Overton and Raul Yzaguirre (the quote's title). Kansas, Mississippi and New Hampshire are the strict states without two weeks of early voting everywhere.
         - The case for one national law passed by both parties is stated as this viewpoint's judgement; no source measures losing-side confidence under rules passed by both parties against rules passed by one. HAVA passed the House with most of each party (Republicans 172–37, Democrats 184–11) and the Senate 92–2. It asked ID only of some first-time voters who registered by mail (52 U.S.C. §21083(b), the quote's title) and matched registrants' licence or Social Security numbers, but checked no one's citizenship against records; the text grants that it did not stop Republican trust collapsing in 2020 and says only that this fuller bargain is untested.
         - The concessions now in the text - most voters back proof from every new registrant (Gallup 83%), and fewer than half of Republican backers (45%, up from 35% in 2024) were confident non-citizens would be stopped while SAVE ran in 26 states - are what the papers-or-records crux turns on. No source links the 35% to 45% rise to the checks, so the text does not claim it.
+        - The bargain "answers each side's main doubt", not the safeguard each side asked for - most Republican voters asked for papers (card 7), and the bargain gives a records check instead. The costs paragraph rests its case on the 21 million alone; the finding that voters trust results less under rules they oppose is card 3's, and here it would cut both ways, since most voters back papers.
         - The 2026 Senate vote was on S. 5271, a photo-ID-only bill, which got 52 votes against the 60 needed to end debate. The bargain says nothing about mail ballots; that is listed for the editor.

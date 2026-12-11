@@ -45,12 +45,12 @@ cards:
         href: "#chart-registrants-found/found-on-rolls"
     verification:
       status: verified
-      textHash: "2bb32a9568c9"
+      textHash: "33d1d6772e79"
       checkedAt: 2026-12-11
       notes:
-        - '"Mistakes by officials or confused applicants" is the court''s "errors on the part of State employees, and/or confusion on the part of applicants". "Guards against both" is argument: a clerk cannot register someone without a citizenship document on file, and an applicant who misunderstands the rule cannot produce one. It does not claim a documents rule removes clerical error.'
+        - '"Mistakes by officials or confused applicants" is the court''s "errors on the part of State employees, and/or confusion on the part of applicants". The rule guarding against confused applicants is argument: an applicant who misunderstands the rule cannot produce a document. It guards against officials'' mistakes "only where the document is really seen", because cards 2 and 5 show licence offices that marked people as citizens without seeing proof, or did not keep the papers brought.'
         - '"No review estimates the rest" is the registrants-found chart''s note ("These are found cases; none of these reviews estimates undetected ones"); the how-much-goes-undetected crux holds the disagreement.'
-  - heading: Records miss non-citizens when no one checked the document behind them
+  - heading: Licence-office records have let non-citizens through
     visual:
       cite: "#chart-arizona-maricopa/arizona-eight-noncitizens"
       kind: comparison
@@ -62,13 +62,13 @@ cards:
             highlight: "The problem has been occurring since 2004, when Arizona enacted a unique law requiring documented proof of citizenship to vote."
           - id: arizona-ars-16-166-evidence-of-citizenship
             highlight: "The number of the applicant's driver license or nonoperating identification license issued after October 1, 1996 by the department of transportation or the equivalent governmental agency of another state within the United States if the agency indicates on the applicant's driver license or nonoperating identification license that the person has provided satisfactory proof of United States citizenship."
-      - phrase: its licence office marked everyone licensed before 1996 as a citizen without seeing any, so at least 218,000 voters were let through on that record alone; two had then been found to be non-citizens
+      - phrase: its licence office marked everyone licensed before 1996 as a citizen without seeing any, so at least 218,000 voters were recorded as citizens with no proof on file; by October 2024, two had been found to be non-citizens
         quotes:
           - id: votebeat-2024-arizona-mvd-pre-1996-licences
             highlight:
               - "the MVD has historically categorized anyone with a pre-1996 license as a U.S. citizen, even though the agency has not obtained their proof of citizenship, such as a birth certificate or passport."
               - "Only two on the list have so far been identified as noncitizens."
-              - "At least 218,000 of them are voters, according to data provided by the Secretary of State’s Office."
+              - "have been categorized in state records as U.S. citizens, without providing proof of citizenship. At least 218,000 of them are voters, according to data provided by the Secretary of State’s Office."
       - phrase: In New Jersey, licence-office software registered about 6,600 people who had told it they were not citizens; fewer than 400 voted
         quotes:
           - id: ap-2026-new-jersey-6600-noncitizens-registered
@@ -78,10 +78,11 @@ cards:
               - "fewer than 400 of the people registered that way went on to cast ballots."
     verification:
       status: verified
-      textHash: "cd3d9537a4d0"
+      textHash: "410f4d47a1f8"
       checkedAt: 2026-12-11
       notes:
         - The eight Maricopa non-citizens are shown by the card's chart; all held licences issued before October 1996 (its note). The card now says plainly that Arizona was already a documents state and that its licence route failed; the conclusion answers by accepting only a licence that states citizenship, from an office that kept a copy of the document, so the mark can be checked. No source shows how accurately such records are kept; that is evidence still needed.
+        - The heading says licence-office records, not documents, because New Jersey's failure was software that ignored a record saying "non-citizen", not an unchecked document. "Recorded as citizens with no proof on file" is Votebeat's wording; not all 218,000 registered on that record, since §16-166(G) deems anyone registered before 2004 to have given proof. The two non-citizens are Votebeat's count when it reported, on 3 October 2024.
         - New Jersey's fewer than 400 is the governor's preliminary analysis. The New Jersey case shows licence-office systems cannot be taken on trust, which is why the conclusion asks for a record that can be checked against the document.
   - heading: Records checks also flag citizens, who must then find papers anyway
     visual:
@@ -121,7 +122,7 @@ cards:
     citations:
       - phrase: About 21 million adult citizens cannot readily get to a birth certificate, passport or naturalisation papers, and 3.8 million have none at all
         href: "#chart-documents-held/dpoc-not-readily-available"
-      - phrase: It applies only to new registrations, as Arizona's does, so a voter already on the list proves citizenship again only on registering somewhere new
+      - phrase: It applies only to new registrations, as Arizona's does, so a voter already on the list proves citizenship only on registering somewhere new
         quotes:
           - id: arizona-ars-16-166-evidence-of-citizenship
             highlight: "any person who is registered in this state on the effective date of this amendment to this section is deemed to have provided satisfactory evidence of citizenship and shall not be required to resubmit evidence of citizenship unless the person is changing voter registration from one county to another."
@@ -139,7 +140,7 @@ cards:
             highlight: "the cards display the same gold star insignia for a citizen as for a lawfully present noncitizen."
     verification:
       status: verified
-      textHash: "26f6421cc11e"
+      textHash: "986ecf9e86c1"
       checkedAt: 2026-12-11
       notes:
         - The survey was commissioned by voting-access groups (chart's who-ran-the-survey observation). No source says how many of the 21 million are already registered or hold a licence that states citizenship, so the card claims only that the rule asks as few as it can, not how far the 21 million would shrink. That count is evidence still needed.
@@ -160,11 +161,13 @@ cards:
         quotes:
           - id: tenth-circuit-2020-kansas-dpoc-unconstitutional
             highlight: "we conclude the DPOC requirement unconstitutionally burdens the right to vote"
-      - phrase: About three in four of those held up had applied at the licence office, which for a time did not keep the citizenship papers people brought
+      - phrase: Most of those held up had applied at the licence office, which for a time did not keep the citizenship papers people brought
         quotes:
+          - id: kansas-district-court-2018-31089-denied-registration
+            highlight: "These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
           - id: kansas-district-court-2018-most-blocked-at-licence-office
             highlight:
-              - "approximately 75% were motor-voter applicants."
+              - "Of the 30,732 applicants whose applications were, as of March 31, 2016, suspended or canceled due to failure to provide DPOC, approximately 75% were motor-voter applicants."
               - "at least for some period the DOV did not accept DPOC offered by applicants if it was unnecessary to fulfill the proof of residency requirement to obtain a driver’s license."
       - phrase: Its hearing for people without papers added to the burden
         quotes:
@@ -178,12 +181,12 @@ cards:
               - "these applicants were not well enough informed about the DPOC requirement to locate their DPOC and provide it to the county election office in order to become registered"
     verification:
       status: verified
-      textHash: "a3a2c7fb1bdd"
+      textHash: "6b96e205a389"
       checkedAt: 2026-12-11
       notes:
-        - The 75% share is of the 30,732 suspended or cancelled as of 31 March 2016, the expert's count, close to the stipulated 31,089. "Even the rest far outnumbered the non-citizens stopped" is arithmetic on the court's figures (about a quarter of 30,732 is some 7,700, against 28).
+        - The court gives two counts that differ. Of the stipulated 31,089 denied, 16,802 (about 54%) applied at the licence office; of the expert's 30,732 suspended or cancelled as of 31 March 2016, about 75% did. "Most" is true on either count. "Even the rest far outnumbered the non-citizens stopped" is arithmetic on the court's figures (between about 7,700 and 14,300 on the two counts, against 28).
         - The court also inferred that others lacked quick access to documents, or could not or would not take the steps, and found no evidence of how many lacked papers. The card's answer (notice at once, time to supply papers) meets the uninformed, not those who will not act; whether citizens could comply under a better rule is the could-blocked-applicants-have-complied crux. Evidence that would settle it is Arizona's count of applicants rejected or registered federal-only for lack of proof since 2004.
-  - heading: "ID at the polls closes the other gap: voting in someone else's name"
+  - heading: "ID at the polls guards the other gap: voting in someone else's name"
     visual:
       cite: "#quote-commons-library-2025-ni-organised-personation-1980s,electoral-commission-2003-ni-personation-unquantified"
       kind: quotes
@@ -235,7 +238,7 @@ cards:
             highlight: "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
     verification:
       status: verified
-      textHash: "5c3bd09f204c"
+      textHash: "41dee6b4032b"
       checkedAt: 2026-12-11
       notes:
         - A tendered ballot is the one issued to a voter who arrives after someone else has voted in their name (Representation of the People Act 1983, rule 40). The 94% fall is measured from 1983, before the 1985 plain-ID rule, so it spans plain ID, photo ID (2003) and the 2002 register change; the card names all three and the Commission's caveat. No tendered-ballot counts for 1987–2001 have been found; they would show what plain ID alone did.
@@ -274,7 +277,7 @@ cards:
             highlight: "Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted."
     verification:
       status: verified
-      textHash: "40dda1ec1d5a"
+      textHash: "24dc5f45f4f3"
       checkedAt: 2026-12-11
       notes:
         - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar. The remedy now agrees with the bill that a licence must state citizenship to count at registration, and adds that the issuing office must keep a copy of the document; it departs from the bill at the polls, where any current government photo ID should do. The free birth certificate and a paper-only review are this viewpoint's proposals; no source measures their cost or how well such a review works.
