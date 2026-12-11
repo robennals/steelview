@@ -8,7 +8,7 @@ import { isComponentFigure } from './types';
 import type { Fact } from './types';
 import { QUOTES_CHART, QUOTES_TITLE, quotesChart } from './quotes';
 import { topicQuotes } from './figure-props';
-import { cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, cardParagraphErrors, slideCitations, viewpointWalkthrough } from './walkthrough';
+import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, cardParagraphErrors, slideCitations, viewpointWalkthrough } from './walkthrough';
 
 test('resolvePreviews returns the UK slides in authored order, each linked to its chart on the topic page', async () => {
   const slides = resolvePreviews(await loadTopic('uk-immigration'));
@@ -293,6 +293,20 @@ test('a card made with a graph is one paragraph; a card of text may have more', 
   assert.equal(errors.length, 1);
   assert.match(errors[0], /"With a graph" is made with a graph or quotes, so its point is one paragraph/);
   assert.deepEqual(cardParagraphErrors({ ...topic, viewpoints: [{ ...viewpoint, body: `Lead.\n\n### With a graph\n\n${graph}\n` }] }), []);
+});
+
+test('a card made with a graph is warned past the word limit, counting link text but not targets; a card of text is not', async () => {
+  const topic = await loadTopic('uk-asylum');
+  const cite = '#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals';
+  const visuals = new Map([['With a graph', { cite, kind: '', title: '' }]]);
+  const card = (words: number) => `[The queue has moved](${cite}) ${'word '.repeat(words - 4)}`.trim();
+  const viewpoint = (body: string) => ({ ...topic.viewpoints[0], body, visuals });
+  const warnings = (body: string) => longCardWarnings({ ...topic, viewpoints: [viewpoint(body)] });
+  assert.deepEqual(warnings(`Lead.\n\n### With a graph\n\n${card(CARD_WORD_LIMIT)}\n`), []);
+  const over = warnings(`Lead.\n\n### With a graph\n\n${card(CARD_WORD_LIMIT + 1)}\n`);
+  assert.equal(over.length, 1);
+  assert.match(over[0], new RegExp(`"With a graph" runs to ${CARD_WORD_LIMIT + 1} words`));
+  assert.deepEqual(warnings(`Lead.\n\n### With a graph\n\n${card(10)}\n\n### Of text\n\n${'word '.repeat(200)}\n`), []);
 });
 
 test('a card that names two findings about one timeline picks out the events of both', () => {
