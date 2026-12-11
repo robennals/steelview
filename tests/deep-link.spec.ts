@@ -195,8 +195,8 @@ test('every chart kind leaves the same gap between its title and the line under 
 });
 
 test('a section that moved to a chart keeps its address', async ({ page }) => {
-  await page.goto('/topics/us-iran-war#oil-shipping-and-prices--tanker-war');
-  await expect(page.locator('dialog.sv-modal .sv-modal__title')).toHaveText('Ships passing through the Strait of Hormuz');
+  await page.goto('/topics/uk-immigration#immigration-economy-and-public-finances--observations-founders');
+  await expect(page.locator('dialog.sv-modal .sv-modal__title')).toHaveText('Median earnings by visa route');
 });
 
 test('the address a sheet expands to opens the same chart', async ({ page }) => {
