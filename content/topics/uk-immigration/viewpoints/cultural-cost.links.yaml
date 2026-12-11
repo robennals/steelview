@@ -5,10 +5,12 @@
 summary:
   verification:
     status: verified
-    textHash: 1a7dc362e467
-    checkedAt: 2026-12-04
+    textHash: 45aa17e74ed5
+    checkedAt: 2026-12-10
+    notes:
+      - '"Has taken in people faster than they come to share its language and identity" is the viewpoint''s reading of the first two cards: immigration was at a record from 2021 to 2024, and recent arrivals are the least likely to have English as their main language or a UK-only identity. It is in the past tense, since net migration fell to 171,000 in 2025. It no longer says "values", since the values card describes all British Muslims, not recent arrivals. "So few that more people leave than arrive" is the conclusion''s arithmetic on British net emigration of 136,000 in 2025. The summary no longer says the wave came "from very different cultures": no source in the topic gives the religion or culture of 2021–24 arrivals.'
 cards:
-  - heading: Britain has just had the biggest wave of immigration on record
+  - heading: Immigration reached its highest level on record from 2021 to 2024, and its net growth now comes from outside the EU
     visual:
       cite: "#chart-uk-migration/record-immigration-2021-to-2024"
       kind: series
@@ -18,21 +20,35 @@ cards:
         href: "#chart-uk-migration/record-immigration-2021-to-2024"
       - phrase: In those four years, net migration added about 2.5 million people
         href: "#chart-uk-migration/four-years-gross-and-net"
-      - phrase: Migration is now almost all of the country's population growth
+      - phrase: Net migration fell to 171,000 in 2025, below any year from 2010 to 2018
         quotes:
-          - id: ons-2026-population-69-5-million-slowest-growth
+          - id: migration-observatory-2026-net-migration-171000-in-2025
+            highlight: Net migration was 171,000 in 2025, lower than the levels seen during the 2010s
+      - phrase: many who came in the wave are now due to settle
+        quotes:
+          - id: home-office-2025-154000-bno-visas-due-to-settle
             highlight:
-              - net international migration to the UK was 222,900
-              - natural change, the difference between births and deaths, contributed an increase in population of 4,900
-          - id: migration-observatory-2026-net-migration-68-percent-of-growth
-            highlight: As a result, net migration has accounted for 99% of population growth since 2020.
+              - the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022 will become eligible to settle in 2026 and 2027
+              - the significant increase in people granted a Health and Care entry clearance visa, including a significant cohort working in the care sector, totalling 616,000 between 2022 and 2024 will become eligible for settlement between 2027 and 2029
+      - phrase: In 2025, 350,000 more non-EU citizens came than left, while British and EU citizens left on net
+        quotes:
+          - id: ons-2026-non-eu-net-migration-350000
+            highlight:
+              - Provisional net migration was 350,000 for non-EU+ nationals in YE December 2025
+              - The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
+          - id: ons-2026-eu-net-migration-minus-42000
+            highlight: Net migration for EU+ nationals in YE December 2025 was negative 42,000
     verification:
       status: verified
-      textHash: 6684325085a0
-      checkedAt: 2026-12-04
+      textHash: "259d7e7a7b6a"
+      checkedAt: 2026-12-10
       notes:
         - The ONS advises caution comparing estimates before and after June 2021, when its method changed. The 2.5 million is the sum of the chart's yearly values for 2021 to 2024.
-  - heading: Britain has far more newcomers, and recent arrivals share least of its language and identity
+        - '"All of the net inflow" counts nationality groups: non-EU+ net +350,000, EU+ net −42,000 and British net −136,000 in 2025. Non-EU+ includes non-EU Europeans such as Ukrainians. Nationality is not culture or religion; the topic has no breakdown of the 2021–24 wave by religion.'
+        - 'The card now gives net migration in 2025 (171,000, below every year from 2010 to 2018 on the chart, whose lowest in that span is 195,000 in 2012), so it does not argue from the peak as if it were today. Its point for the present is that many who came in the wave are now due to settle, which is card 7''s subject.'
+        - The 350,000 is non-EU+ net migration; the card now says British and EU citizens left on net, so it does not read as the national total. Non-EU+ includes Ukrainians and Hong Kongers. The card says why the non-EU split matters to the argument only that the next card's identity figures are for people born outside the EU; it does not claim nationality measures culture.
+        - The share of births to mothers born abroad was cut; it counts mothers who arrived decades ago and EU-born mothers, so it supported neither the record nor the non-EU point.
+  - heading: Far more residents were born abroad, and recent arrivals least often have English as their main language or a British identity
     visual:
       cite: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
       kind: series
@@ -40,62 +56,72 @@ cards:
     citations:
       - phrase: One resident of England and Wales in six was born abroad in 2021, roughly four times the share in 1951
         href: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
-      - phrase: Those who came long ago are far more likely to have English as their main language
+      - phrase: Of those who came before 1971, 84% have English as their main language, against 37% of those who came in 2011 to 2021, though most of the rest speak it well
         quotes:
           - id: ons-2023-english-main-language-by-arrival
-            highlight: the residents who arrived earliest were more likely to have English as a main language, with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
-      - phrase: to give only a UK national identity
+            highlight:
+              - with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
+              - Recent arrivals tended to speak English well or very well, with 50% of arrivals between 2011 and 2021 reporting this.
+      - phrase: Among residents born outside the EU, 94% of those who came before 1951, and 81% of those who came in the 1980s, give only a UK national identity, against 20% of recent arrivals
         quotes:
           - id: ons-2023-earlier-arrivals-identify-as-british
-            highlight: For example, 94% of non-EU-born residents who arrived before 1951 reported an identity from the UK only, compared with 81% for arrivals between 1981 and 1990, and 20% who arrived between 2011 and 2021.
+            highlight: 94% of non-EU-born residents who arrived before 1951 reported an identity from the UK only, compared with 81% for arrivals between 1981 and 1990, and 20% who arrived between 2011 and 2021.
     verification:
       status: verified
-      textHash: 2f14562dadd9
-      checkedAt: 2026-12-04
+      textHash: 0eacb272ee2f
+      checkedAt: 2026-12-10
       notes:
-        - The language and identity figures are one 2021 snapshot by arrival period, not people followed over time. The identity figures are for residents born outside the EU.
-  - heading: Some communities hold values far from the majority's
+        - The language and identity figures are one 2021 snapshot by arrival period, not people followed over time, so the last sentence is put as a conditional. "Recent arrivals" are those who came in 2011–2021. The identity figures are for residents born outside the EU, and earlier arrivals came from different countries.
+        - The heading now names what is measured, English as a main language, not "sharing" the language. Of 2011–2021 arrivals, 37% have English as their main language and a further 50% speak it well or very well; 11% do not speak it well (english-proficiency chart).
+        - The 1980s figure (81%) is added beside the pre-1951 one, since the pre-1951 group are the oldest survivors; it also shows the timescale the conclusion relies on.
+  - heading: On whether homosexuality should stay legal, many British Muslims differ sharply from the majority
     visual:
       cite: "#chart-attitudes-homosexuality/muslim-attitudes-homosexuality"
       kind: comparison
       title: Views on outlawing homosexuality
     citations:
-      - phrase: In a 2024 poll, 28% of British Muslims said it would be undesirable to outlaw homosexuality, against 62% of the public
+      - phrase: In a 2024 online poll, only 28% of British Muslims said outlawing homosexuality would be a bad thing, against 62% of the public
         quotes:
           - id: henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
             highlight: Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)
-      - phrase: A 2015 poll found Muslims' sense of belonging to Britain as high as the public's
+          - id: henry-jackson-society-2024-muslim-poll-method
+            highlight:
+              - Fieldwork dates of 14th February – 12th March 2024 for British Muslims
+              - Sample collected using online panel
+      - phrase: In a 2015 poll in areas where many Muslims live, 52% said it should not be legal, though 86% felt a strong sense of belonging to Britain
         quotes:
           - id: channel-4-2016-86-percent-of-muslims-feel-belonging
-            highlight: A large majority of British Muslims feel a strong sense of belonging to Britain (86%). This is higher than the national average (83%)
-      - phrase: each poll has a flaw
-        quotes:
+            highlight: A large majority of British Muslims feel a strong sense of belonging to Britain (86%).
+          - id: channel-4-2016-52-percent-oppose-legal-homosexuality
+            highlight: 52% do not believe that homosexuality should be legal in Britain
           - id: channel-4-2016-icm-poll-of-1081-muslims-method
-            highlight: Interviews were carried out face-to-face, in-home, in geographical areas in which minimum Muslims incidence was confirmed by Census to be a minimum of 20%.
-          - id: henry-jackson-society-2024-muslim-poll-method
-            highlight: Sample collected using online panel
-          - id: kashyap-lewis-2012-survey-sample-method
-            highlight: The survey had an overall high rate of non-response at 79 percent.
-      - phrase: the evidence on younger generations is thin and mixed
+            highlight:
+              - in geographical areas in which minimum Muslims incidence was confirmed by Census to be a minimum of 20%
+              - Interviews took place between 25th April and 31st May 2015
+      - phrase: One study found three in four young Muslims backed legal same-sex marriage or civil unions, but were the most conservative group on whether homosexuality is moral
         quotes:
           - id: kashyap-lewis-2012-muslim-youth-liberalising-attitudes
             highlight: Like other youth, Muslim youth show liberalizing social attitudes across generations on gay marriage and legal abortion.
           - id: kashyap-lewis-2012-muslim-youth-conservative-on-homosexuality
-            highlight: Notably, Muslim youth are the most conservative when it comes to the morality of homosexuality, falling even slightly more conservative than their elders.
+            highlight:
+              - Notably, Muslim youth are the most conservative when it comes to the morality of homosexuality, falling even slightly more conservative than their elders.
+              - when it comes to the public policy question of gay marriage, a majority (74 percent) support legalizing either same-sex marriage or same-sex civil unions
     verification:
       status: verified
-      textHash: c637d374a099
-      checkedAt: 2026-12-04
+      textHash: "91cb0f3ed003"
+      checkedAt: 2026-12-10
       notes:
-        - The 2015 belonging poll interviewed Muslims only in areas at least 20% Muslim, face to face, and the national sample by telephone.
-        - '"No survey has tracked whether the gap is closing" is the charts'' own finding that no repeated survey tracks these attitudes by generation; no quote states it, so it is left as prose.'
-  - heading: Fear of seeming racist held back the response to gangs abusing children
+        - The 2024 poll is an online panel commissioned by a think tank; the 2015 poll interviewed Muslims only in areas at least 20% Muslim, weighted to all Muslims. The polls are of all Muslims, most of whom are not recent arrivals, so the card does not claim they describe the 2021–24 wave.
+        - The concession about young Muslims is now answered with the same study's own finding, that they were the most conservative group on whether homosexuality is moral, rather than with a later poll of all ages. The study had a 79% non-response rate. No repeated survey tracking these views by generation was found.
+        - The card now says in the text that the polls cover all British Muslims, not only recent arrivals; no source in the topic gives the religion of the 2021–24 arrivals, so the card shows a gap among residents and supports "favour those likely to share its laws", not a claim about the recent wave. The census rise in Muslims' share of the population (4.9% to 6.5%, 2011 to 2021) is no longer in the text, since it did not connect to the card's point and it includes births.
+        - The 2015 poll's finding on belonging (86% of Muslims against 83% nationally) is given in the text; the card's point is that belonging is not agreement on the law, and the conclusion now measures catching up by national identity, not belonging.
+  - heading: Fear of seeming racist helped let gangs abuse children for years, so Britain must record who offends
     visual:
       cite: "#quote-alexis-jay-2014-most-perpetrators-described-as-asian,crowther-2022-police-nervous-about-race,iicsa-2022-political-correctness-may-inhibit-data,casey-2025-organisations-avoided-ethnicity-topic"
       kind: quotes
       title: What did inquiries find about fear of seeming racist?
     citations:
-      - phrase: Inquiries in four towns described the gangs who abused children as Asian men or men of Pakistani or southern Asian heritage
+      - phrase: Inquiries in four towns described most of the men who abused children as Asian, or of Pakistani or southern Asian heritage
         quotes:
           - id: alexis-jay-2014-rotherham-pakistani-population-3-percent
             highlight: In Rotherham, the majority of known perpetrators were of Pakistani heritage including the five men convicted in 2010.
@@ -105,7 +131,15 @@ cards:
             highlight: We have throughout much of this report used the term ‘Asian’ as this was how the ethnic origin of the suspected perpetrators was most commonly described in the contemporaneous records we have considered.
           - id: newsam-ridgway-2022-most-offenders-british-asian
             highlight: It stated that the majority of offenders were British Asian men
-      - phrase: The inquiries found that fear of seeming racist held officials back
+      - phrase: In Rotherham, about 1,400 children were abused
+        quotes:
+          - id: alexis-jay-2014-about-1400-children-exploited
+            highlight: Our conservative estimate is that approximately 1400 children were sexually exploited over the full Inquiry period, from 1997 to 2013.
+      - phrase: police treated many victims with contempt
+        quotes:
+          - id: alexis-jay-2014-scale-underplayed-police-gave-no-priority
+            highlight: the Police gave no priority to CSE, regarding many child victims with contempt and failing to act on their abuse as a crime
+      - phrase: Inquiries there and in Telford, and a national audit, found that fear of seeming racist also held officials back
         quotes:
           - id: alexis-jay-2014-most-perpetrators-described-as-asian
             highlight: Several staff described their nervousness about identifying the ethnic origins of perpetrators for fear of being thought racist
@@ -113,15 +147,11 @@ cards:
             highlight: WMP allowed a nervousness about race to become prevalent among officers, and that this led to a reluctance to police parts of Wellington, in particular.
           - id: casey-2025-organisations-avoided-ethnicity-topic
             highlight: we found many examples of organisations avoiding the topic altogether for fear of appearing racist
-      - phrase: In Rotherham, about 1,400 children were abused
-        quotes:
-          - id: alexis-jay-2014-about-1400-children-exploited
-            highlight: Our conservative estimate is that approximately 1400 children were sexually exploited over the full Inquiry period, from 1997 to 2013.
-      - phrase: some staff were told not to mention the offenders' ethnicity
+      - phrase: some Rotherham staff were told not to mention the offenders' ethnicity
         quotes:
           - id: alexis-jay-2014-most-perpetrators-described-as-asian
             highlight: Several staff described their nervousness about identifying the ethnic origins of perpetrators for fear of being thought racist; others remembered clear direction from their managers not to do so.
-      - phrase: Police still do not record ethnicity for about two-thirds of abuse suspects, so no one can tell whether any group is over-represented
+      - phrase: In national figures on group-based abuse, police had not recorded the ethnicity of about two-thirds of suspects, so those figures cannot show whether any group is over-represented
         quotes:
           - id: casey-2025-ethnicity-unknown-changes-breakdown
             highlight:
@@ -139,30 +169,49 @@ cards:
             highlight: Therefore, there were 102,878 child sexual abuse offences in total recorded in England and Wales in 2024
     verification:
       status: verified
-      textHash: 8ed98cb3b5ea
-      checkedAt: 2026-12-04
+      textHash: "a354dc934cfa"
+      checkedAt: 2026-12-10
       notes:
-        - The inquiries describe ethnicity or heritage, not nationality or immigration status. The recording figure is for the national group-based abuse dataset in 2023.
-        - The same reports also found victims disbelieved and investigations under-resourced.
-  - heading: Where it is measured, problems can grow in the second generation
+        - The inquiries describe ethnicity or heritage, not nationality or immigration status, so this card argues for the "record who offends" remedy and for equal enforcement of the law, not for admitting fewer people. The recording figure is for the national group-based abuse dataset the audit reworked (2023).
+        - The heading now says fear "helped" let the abuse go on, and the text names another cause, Rotherham police's contempt for many victims. The same reports also found investigations under-resourced; Oldham's review found no evidence of a cover-up, so the fear finding is attributed only to Rotherham, Telford and the national audit.
+        - Local data do show over-representation (Greater Manchester, Operation Stovewood); the text now says only that the national figures cannot show it.
+        - '"A law enforced more gently for one community is not a shared law" is the viewpoint''s value judgment, drawn from the fear finding.'
+  - heading: In Denmark, men born to non-Western immigrants are convicted more often than non-Western immigrants
     visual:
       cite: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
       kind: comparison
       title: "Denmark: convictions by origin"
     citations:
-      - phrase: In Denmark, men born to non-Western immigrants are convicted more often than the immigrants themselves, after allowing for age
+      - phrase: In Denmark, men born to non-Western immigrants are convicted more often than non-Western immigrants are, after allowing for age, and about three times as often as men of Danish origin
         href: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
-      - phrase: that group's conviction rate has fallen over time
+      - phrase: this group's conviction rate has fallen over time
         quotes:
           - id: danish-justice-ministry-2025-descendants-overrepresented-caveats
             highlight: denne gruppe er markant mindre kriminelt belastet i dag end tidligere i den forstand, at der er sket et fald i andelen, der bliver dømt for overtrædelse af straffeloven.
+      - phrase: The figures allow for age but not income
+        quotes:
+          - id: danish-justice-ministry-2025-age-adjusted-crime-index
+            highlight: "Figur 3: Alderskorrigeret kriminalitetsindeks, straffeloven, for 15-79årige, fordelt efter køn og herkomst, 2023"
+      - phrase: many of Denmark's non-Western immigrants came as refugees or to join family
+        quotes:
+          - id: danish-finance-ministry-2023-asylum-net-cost-work-net-gain
+            highlight: Det er samtidig særligt indvandrere fra MENAPT- og øvrige ikke-vestlige lande, der er kommet til Danmark med asyl eller familiesammenføring som opholdsgrundlag
+      - phrase: two-thirds of Britain's non-EU arrivals in 2025 came to work or study
+        quotes:
+          - id: migration-observatory-2026-net-migration-171000-in-2025
+            highlight: In 2025, 67% of non-EU immigration was for work and study purposes.
+      - phrase: Britain publishes no such figures by generation
+        quotes:
+          - id: migration-observatory-2026-naturalised-counted-as-british
+            highlight: Government crime statistics do not include any information on country of birth.
     verification:
       status: verified
-      textHash: c5de94452ba4
-      checkedAt: 2026-12-04
+      textHash: "3ae1769cad81"
+      checkedAt: 2026-12-10
       notes:
-        - "The index is age-corrected: 262 for descendants of non-Western immigrants, 158 for non-Western immigrants and 88 for men of Danish origin, in 2023."
-  - heading: Outcomes differ widely by origin, so whom Britain chooses matters
+        - "The index is age-corrected: 262 for descendants of non-Western immigrants, 158 for non-Western immigrants and 88 for men of Danish origin, in 2023 (262/88 ≈ 3). It compares two different groups in one year; it does not follow sons against their own fathers. The heading now states the comparison in the source, descendants against immigrants, rather than “not faded”, which could be read as a claim that the rate has not fallen; it has."
+        - 'The figure title names only an age correction; the chart''s note says it does not correct for income or education. The text now answers the caveat: Denmark''s intake was largely refugees and family, unlike Britain''s mainly work and study intake, so the figures show a gap can persist, not that it will here.'
+  - heading: A few nationalities are convicted of sex offences far more often, so whom Britain chooses matters
     visual:
       cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
       kind: estimateRange
@@ -174,37 +223,48 @@ cards:
             highlight:
               - After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed.
               - It was based on Ministry of Justice (MoJ) data for cautions and convictions in England and Wales, split by offenders' nationality
-      - phrase: immigrants from the Middle East, north Africa, Pakistan, Afghanistan and Turkey cost the public purse on average, while Western immigrants pay in
+      - phrase: a figure its analysts call uncertain because a few repeat offenders, or quirks in reporting and detection, could skew it
         quotes:
-          - id: danish-finance-ministry-2023-net-contribution-by-origin-2019
+          - id: telegraph-2026-economist-says-rate-uncertain
+            highlight: 'However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."'
+      - phrase: People from the Middle East and north Africa were at about three times, and EU and East Asian nationals below the British rate
+        quotes:
+          - id: telegraph-2026-economist-says-rate-uncertain
             highlight:
-              - Gennemsnitlig nettobidrag (1.000 kr. pr. person) | 1.000 helårspersoner | Nettobidrag (mia. kr.)
-              - Heraf vestlige lande | 52 | 253 | 13
-              - Heraf MENAPT-lande | -79 | 157 | -12
-          - id: danish-finance-ministry-2023-menapt-country-definition
-            highlight: MENAPT-lande omfatter igennem hele analysen følgende lande
-      - phrase: across all offences foreign nationals are convicted at about the British rate
+              - Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons
+              - Those from the EU and East Asia were less likely to commit crimes than Britons.
+      - phrase: Across all offences, foreign nationals are convicted at about the British rate, and less often once age is allowed for
         quotes:
           - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
-            highlight: non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
+            highlight:
+              - non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
+              - The share of non-citizens among people convicted or incarcerated is lower when taking age into account.
+      - phrase: their gap on sex offences has narrowed since the mid-2010s
+        href: "#chart-conviction-rates-by-origin/sex-offence-gap-narrowed"
+      - phrase: Indians, Pakistanis and Chinese are under-represented in convictions
+        quotes:
+          - id: migration-observatory-2026-conviction-rates-vary-by-nationality
+            highlight: Among the 50 largest individual nationalities, some were underrepresented in the convictions data, including Indians, Pakistanis, French, and Chinese.
     verification:
       status: verified
-      textHash: 6d0ed0f48599
-      checkedAt: 2026-12-04
+      textHash: 4be813f2e3bc
+      checkedAt: 2026-12-10
       notes:
-        - The analysis behind the sex-offence rates calls them "still uncertain"; a few serial offenders could skew them. They are for 2020–22 and by nationality, not heritage. The Danish figures are one year's accounts (2019), for an intake that came mainly for asylum or family reunion; the average cost fell by about a third from 2014.
-        - The all-offences comparison counts cautions and convictions per head, not adjusted for age.
-  - heading: A wave of permanent settlement is about to arrive
+        - The sex-offence rates are for 2020–22 and by nationality, not heritage; naturalised citizens count as British. Foreign nationals' sex-offence rate fell from 1.8–2.0 times the British rate in 2012–15 to 1.2 times in 2024.
+        - The card now gives the large nationalities convicted less often than their share of the population (all offences, among the 50 largest nationalities), so the average is shown hiding differences both ways, and narrows the conclusion to whom Britain admits to work, study and join family. Afghans and many people from the Middle East and north Africa come through asylum or resettlement, which choosing by route does not reach; no source gives the route of entry of the offenders in these figures.
+        - The Middle East and north Africa figure is the Economist's "three times", as quoted; the chart plots its central estimate.
+        - The Danish public-finance figures this card used to cite were cut. They are one year's accounts for an intake that came mainly for asylum or family, and argue about money rather than culture.
+  - heading: A wave of permanent settlement is about to begin, though smaller than forecast
     visual:
       cite: "#chart-settlement-forecast/forecast-1-6-million"
       kind: estimateRange
       title: People expected to settle
     citations:
-      - phrase: The Home Office expects about 1.6 million people to settle in 2026 to 2030
+      - phrase: the Home Office expected about 1.6 million people to settle in 2026 to 2030
         quotes:
           - id: home-office-2025-1-6-million-to-settle-2026-2030
             highlight: the Home Office estimates that between 1.3 million and 2.2 million people will settle in the UK between 2026 and 2030 (central estimate 1.6m)
-      - phrase: The rise is driven by health and care, skilled-worker and Hong Kong visas issued since 2021
+      - phrase: driven by health and care, skilled-worker and Hong Kong visas issued since 2021
         quotes:
           - id: home-office-2025-154000-bno-visas-due-to-settle
             highlight:
@@ -212,44 +272,58 @@ cards:
               - the significant increase in people granted a Health and Care entry clearance visa, including a significant cohort working in the care sector, totalling 616,000 between 2022 and 2024 will become eligible for settlement between 2027 and 2029
           - id: home-office-2025-344000-skilled-worker-visas-2022-2024
             highlight: Finally, the number of granted Skilled Worker entry clearance visas also spiked between 2022 and 2024, totalling 344,000. These visas will also become eligible for settlement between 2027 and 2029
-      - phrase: a person can claim benefits on the same terms as British citizens
+      - phrase: At the peak in 2028 it expected about 450,000 in a year
+        href: "#chart-settlement-forecast/forecast-peak-and-assumption"
+      - phrase: more than twice the 199,628 granted in the year to June 2026
         quotes:
-          - id: home-affairs-committee-2026-ilr-opens-most-benefits
-            highlight: Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
+          - id: home-office-2026-settlement-grants-up-24-percent
+            highlight: In the YE June 2026, there were 199,628 settlement grants
+      - phrase: Its plans of November 2026 make most skilled workers wait ten years
+        quotes:
+          - id: home-office-2026-skilled-workers-ten-year-pathway
+            highlight: Skilled Workers will normally be on a ten-year pathway to settlement.
+      - phrase: Hong Kong's BN(O) holders and care workers here by May 2025 who earn £25,000 keep five
+        quotes:
+          - id: home-office-2026-honour-bno-commitment
+            highlight: "Hong Kong BN(O): Settlement after five years, subject to route requirements."
+          - id: home-office-2026-care-workers-keep-five-years
+            highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
     verification:
       status: verified
-      textHash: 3a9d204e9aef
-      checkedAt: 2026-12-04
+      textHash: 1a0193ee66de
+      checkedAt: 2026-12-10
       notes:
-        - The forecast range is 1.3–2.2 million, under current rules.
-  - heading: So admit far fewer, measure the results, and replace settlement with renewable visas
+        - The forecast range is 1.3–2.2 million in 2026–2030, and 359,000–620,000 in the peak year, under the rules in force when it was made (2025) and historical settlement rates. The government's November 2026 response (CP 1707) lengthens the standard wait, so the forecast now overstates how many will settle; the heading and text now say so, and which groups keep five years. No revised forecast under the new rules has been published, so the card gives no new total. Care workers keep five years only if they meet a £25,000 salary and the sponsorship rules; skilled workers paid at least £50,271 may still settle after five.
+  - heading: Skilled workers were promised settlement only on terms the government sets, so Parliament can change the rules
     citations:
-      - phrase: the Ministry of Justice is appealing an order to publish convictions by nationality and offence
+      - phrase: Settlement makes a stay permanent once a newcomer meets an English requirement
         quotes:
-          - id: ico-2026-moj-refused-convictions-by-nationality
+          - id: home-affairs-committee-2026-english-rules-from-2027
+            highlight: Changes to English language requirements for settlement, which were not under consultation, were introduced through changes to the immigration rules on 5 March 2026 and will come into force on 26 March 2027.
+      - phrase: The Immigration Rules say a skilled worker who meets the requirements after five years "will be granted settlement"
+        quotes:
+          - id: home-office-2025-skilled-worker-will-be-granted-settlement
             highlight:
-              - The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups.
-              - The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
-          - id: london-loves-business-2026-moj-fights-foreign-crime-data-release
-            highlight:
-              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
-              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
-      - phrase: The skilled-worker guidance says only that after five years, a worker "may be able to apply" to settle
+              - SW 21.1. The applicant must have spent a continuous period of 5 years in the UK.
+              - SW 25.1. If the decision maker is satisfied all the suitability and eligibility requirements for settlement as a Skilled Worker are met, the applicant will be granted settlement, otherwise the application will be refused.
+      - phrase: the guidance says only that a worker "may be able to apply"
         quotes:
           - id: ukvi-2026-skilled-worker-may-settle-after-5-years
             highlight: After 5 years, you may be able to apply to settle permanently in the UK
-      - phrase: in 2012 the family route's wait went from two years to five
+      - phrase: being in Britain gives no automatic right to settle under the rules in force on arrival
         quotes:
-          - id: home-office-2025-2010-settlement-spike-discretionary
-            highlight: a 2012 policy change that increased the residence requirement for Family visas from 2 to 5 years
-          - id: home-office-2026-2012-family-settlement-wait-extended
-            highlight: Changes introduced in 2012, which extended the qualifying period for settlement from 2 to 5 years, mean that individuals who arrived for Family reasons after this policy change typically take longer to reach settlement
-      - phrase: the High Court struck down a change made part-way through one scheme in 2008
+          - id: home-office-2026-no-right-to-rules-on-arrival
+            highlight: Being in the UK does not give someone an automatic right to settle under the rules that existed when they first arrived.
+      - phrase: its new plans apply the longer wait to people already here, apart from a few named groups
         quotes:
-          - id: high-court-2008-hsmp-made-clear-representation
-            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
-          - id: high-court-2008-no-public-interest-outweighs-unfairness
-            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
+          - id: home-office-2026-transitional-cohorts-only
+            highlight:
+              - These arrangements apply to clearly defined cohorts who were already in the UK before publication of the Immigration White Paper in May 2025.
+              - They do not create a wider exemption for everyone already living in the UK.
+      - phrase: MPs found it common to protect people already on a route, but found precedent for changing the rules for them too
+        quotes:
+          - id: home-affairs-committee-2026-transitional-protection-is-common
+            highlight: It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules—so that immigrants are covered by the rules that were in place at the time they received their visa, with regards to both settlement and other aspects of immigration policy—but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
       - phrase: Today's law lets settlement be taken away only on individual grounds
         quotes:
           - id: legislation-2002-grounds-to-revoke-ilr
@@ -261,33 +335,87 @@ cards:
               - (a)the leave was obtained by deception,
           - id: legislation-2002-ilr-revocable-if-refugee-status-ends
             highlight: (3)The Secretary of State may revoke a person’s indefinite leave to enter or remain in the United Kingdom if the person, or someone of whom he is a dependant, ceases to be a refugee as a result of—
+      - phrase: the High Court struck down a change made part-way through one scheme in 2008
+        quotes:
+          - id: high-court-2008-hsmp-made-clear-representation
+            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
+          - id: high-court-2008-no-public-interest-outweighs-unfairness
+            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
+    verification:
+      status: verified
+      textHash: "602af88aff53"
+      checkedAt: 2026-12-10
+      notes:
+        - Split out of the conclusion so the legal case is its own step. A record of texts and rulings is a table, so this is a card of text.
+        - Settlement already requires English, and the requirements tighten from March 2027, so the first sentence now says settlement is granted once a newcomer meets an English requirement, and narrows the unknown to identity and values.
+        - The Immigration Rules' own wording, "will be granted settlement" once the requirements are met, is now conceded in the text beside the guidance's "may be able to apply"; the reply is that the requirements are the government's to set.
+        - The 2012 family-route change is no longer cited as a precedent; the Home Office says it applied to people who arrived after it, so it protected people already on the route.
+        - How courts would treat a new Act removing settlement, including claims to private and family life, is untested; no general removal has been attempted.
+        - The 2020 BN(O) policy statement said holders "will be able to apply" to settle after five years, the kind of clear promise the 2008 ruling turned on, and the government now keeps it. The card does not answer this; it is listed for the editor.
+  - heading: So admit far fewer, measure the results, and replace settlement with renewable visas
+    citations:
+      - phrase: The Ministry of Justice is even appealing a ruling against its refusal to release convictions by nationality and offence
+        quotes:
+          - id: ico-2026-moj-refused-convictions-by-nationality
+            highlight:
+              - The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups.
+              - The Ministry of Justice (the MoJ) refused to provide the requested information
+              - The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
+          - id: london-loves-business-2026-moj-fights-foreign-crime-data-release
+            highlight:
+              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
+              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
+      - phrase: Settled people can claim benefits on the same terms as British citizens
+        quotes:
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight: Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens.
       - phrase: British citizens already leave on net, by about 136,000 in 2025
         quotes:
           - id: ons-2026-non-eu-net-migration-350000
             highlight: The provisional net migration of British nationals remained broadly stable, estimated at negative 136,000.
-      - phrase: people with EU settled status, who far outnumber other holders
+      - phrase: just under 4.6 million grants have been made
         quotes:
           - id: home-office-2026-euss-4-6-million-grants
             highlight: Since the scheme was launched in 2018, just under 4.6 million settled status grants have been issued.
-          - id: migration-observatory-2025-622000-to-820000-non-eu-settled
-            highlight: The precise number of non-EU citizens with settlement is not known, but our estimates suggest it was likely to have been between 622,000 and 820,000 at the end of 2024.
-      - phrase: fall outside the reforms under the Brexit treaty
+      - phrase: the Brexit treaty protects it
         quotes:
           - id: home-office-2025-euss-and-windrush-out-of-scope
             highlight: In line with the UK’s obligations under the Withdrawal Agreement, settled status under the EU Settlement Scheme (EUSS) is out of scope for both this consultation and the planned reforms.
+      - phrase: EU citizens have left on net every year since mid-2022
+        quotes:
+          - id: ons-2026-eu-net-migration-minus-42000
+            highlight: it has been negative since YE June 2022
+      - phrase: Even in the budget watchdog's 2024 lower-migration scenario, in which net migration settles at 115,000 a year, borrowing in 2028-29 is £13 billion to £20 billion higher than in its central forecast
+        quotes:
+          - id: obr-2024-high-migration-gdp-per-person-up-0-8
+            highlight: The impacts in the lower migration scenario, in which net migration settles at 115,000 in 2028-29, are symmetric.
+          - id: obr-2024-high-migration-cuts-borrowing-19-9-billion
+            highlight: The lower migration scenario is symmetric to this, with lower receipts and spending, meaning that borrowing is £19.9 billion higher and debt 3.1 per cent of GDP higher in 2028-29.
+          - id: obr-2024-6-1-billion-to-serve-extra-migrants
+            highlight: with borrowing £13.1 billion lower and debt 2.5 per cent of GDP lower by 2028-29
+      - phrase: Fewer newcomers would also bring the strain of an ageing population sooner
+        quotes:
+          - id: migration-observatory-2026-migration-delays-ageing-costs
+            highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
+      - phrase: over a third of NHS doctors in England are not British
+        quotes:
+          - id: commons-library-2025-21-percent-of-nhs-staff-not-british
+            highlight: For doctors this figure is 36.3%
       - phrase: most people say their area is one where people from different backgrounds get on
         quotes:
           - id: dcms-2026-81-percent-say-backgrounds-get-along
             highlight: 81% of adults agreed that their local area is a place where people from different backgrounds get along well together
-      - phrase: segregation has fallen
+      - phrase: segregation fell from 1991 to 2021
         quotes:
           - id: catney-2023-segregation-declined-for-all-groups
-            highlight: "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
+            highlight:
+              - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
+              - between 1991 and 2021
       - phrase: most minority groups outscore White British pupils at school
         quotes:
           - id: dfe-2024-white-british-pupils-attainment-gap
             highlight: They found that by the end of secondary school, most ethnic groups achieved higher GCSE grades than white British pupils in 2023.
-      - phrase: most people oppose taking settlement from those who hold it
+      - phrase: Most people oppose taking settlement from those who hold it
         quotes:
           - id: yougov-2025-58-percent-oppose-removing-ilr
             highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
@@ -297,8 +425,14 @@ cards:
             highlight: "the prospect of ending the granting of ILR divides the public: 44% say they support doing so, while 43% are opposed."
     verification:
       status: verified
-      textHash: 627dcdd8d2f0
-      checkedAt: 2026-12-04
+      textHash: "4cebafa8722f"
+      checkedAt: 2026-12-10
       notes:
-        - Merged from the culture and End settlement conclusions, with End settlement's card on what skilled workers were promised folded in; every cited phrase and highlight is unchanged from the checked originals. That more people would leave than arrive is arithmetic on the British figure, not a forecast.
-        - How courts would treat a new Act removing settlement, including family-life claims, is untested. The settlement polls are one YouGov survey, September 2025.
+        - That more people would leave than arrive is arithmetic on the British figure, not a forecast. The EU figure is the count of grants since 2018, not of current holders, which no official source gives.
+        - '"Over a third of NHS doctors" counts nationality, not where they trained; the Commons Library figures are for NHS staff in England.'
+        - The text does not say what a renewal would test, how "likely to share its language and laws" would be judged, or what renewable visas would mean for children born to visa holders. These are listed for the editor.
+        - 'The answer to the segregation and school figures no longer dismisses them as too old while relying on old evidence elsewhere: it grants that the case''s own evidence on values and on offending in Denmark also comes from earlier arrivals (card 6''s sex-offence figures are for foreign nationals in 2020–22, who lean towards recent arrivals), and says no data yet show how the recent wave will fare. The cohesion figure is current (2024/25), so it is answered with a value ("getting on is not sharing a way of life").'
+        - 'The end point of the net-emigration target is now "English and national identity", which card 2 measures, not "sense of belonging", on which the 2015 poll found Muslims at the national level. The text concedes it could take decades, since the identity figures come from people who arrived 30 to 40 years before the 2021 census.'
+        - 'The price is now measured: the OBR''s March 2024 lower-migration scenario, with net migration settling at 115,000 a year (200,000 below its central forecast), puts the cost at £13.1 billion more borrowing in 2028-29 with services per person held, £19.9 billion with spending as planned. These are five-year scenarios, which leave out the later costs of migrants ageing. Whether non-British NHS doctors would be put on renewable visas, exempted, or turned away is not said; it is listed for the editor.'
+        - '"The government resists even that" is now "The Ministry of Justice is even appealing", since the appeal concerns nationality by offence, not ethnicity, and the Ministry says it publishes other breakdowns.'
+        - The settlement polls are one YouGov survey, September 2025.

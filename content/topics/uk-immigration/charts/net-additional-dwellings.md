@@ -109,9 +109,9 @@ observationMarks:
 ---
 ## Observations {#net-additional-dwellings--observations-dwellings}
 
-### Building peaked in 2019-20, and has fallen in each year since 2021-22 {#net-additional-dwellings--building-peaked-before-migration}
+### Building peaked in 2019-20, and in 2024-25 was the lowest since 2015-16 {#net-additional-dwellings--building-peaked-before-migration}
 
-Net additions fell to 130,610 in 2012-13 after the financial crisis, rose to 248,590 in 2019-20, and have fallen in each year since 2021-22. [3](#source-net-additional-dwellings-3) [2](#source-net-additional-dwellings-2) Net migration peaked at 944,000 in the year to March 2023, so the latest fall in building came while net migration was at or near its peak. [4](#source-net-additional-dwellings-4)
+Net additions fell to 130,610 in 2012-13 after the financial crisis, rose to 248,590 in 2019-20, and were 208,600 in 2024-25, the fewest since 2015-16. [3](#source-net-additional-dwellings-3) [2](#source-net-additional-dwellings-2)
 
 ## Subtleties {#net-additional-dwellings--subtleties-dwellings}
 

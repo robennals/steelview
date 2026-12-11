@@ -5,10 +5,12 @@
 summary:
   verification:
     status: verified
-    textHash: 259276932a41
-    checkedAt: 2026-12-04
+    textHash: 00ed24e9d60c
+    checkedAt: 2026-12-10
+    notes:
+      - The cards cite what the summary claims; May 2025 is when the Immigration White Paper announced the longer wait, the cut-off the government itself uses for care workers.
 cards:
-  - heading: About 2.2 million people built their lives around a path the state set out
+  - heading: About 2.2 million people were on a path to settlement the state set out
     visual:
       cite: "#chart-settled-and-on-a-path/path-2-2-million"
       kind: barChart
@@ -26,154 +28,215 @@ cards:
             highlight: Dependants of people holding worker visas (645,000, of which 328,000 adults).
     verification:
       status: verified
-      textHash: e0dcd77b48a9
-      checkedAt: 2026-12-04
+      textHash: f612c634ba1d
+      checkedAt: 2026-12-10
       notes:
-        - Worker main applicants and their dependants are about 1.4 million of the 2.2 million; the worker count includes some visas that do not lead to settlement. Not everyone on a path will apply.
-  - heading: Changing the terms part-way through has been ruled an abuse of power before
+        - Worker main applicants and their dependants are about 1.4 million of the 2.2 million, nearly two-thirds. The Migration Observatory says the worker count includes some visas that do not lead to settlement, such as intra-company transfers (10% of new worker visas in 2024); taking even a fifth of the workers out still leaves well over half, so "most" holds. The 2.2 million itself is the Observatory's count of visas that have a five-year path.
+        - The heading no longer says these people "built their lives around" the path, since no source shows how far the path shaped their choices; card 3 rests the unfairness on what they were told instead.
+        - The 2.2 million is everyone on a five-year path, not the number who now face ten years. It includes about 189,000 BN(O) holders, who keep five years, refugees on other terms, and skilled workers paid above £50,271. The text now says not all of them face the longer wait; no source gives how many do.
+  - heading: The government has decided that many of them must wait longer, part-way through
     visual:
-      cite: "#quote-high-court-2008-hsmp-made-clear-representation,high-court-2008-no-public-interest-outweighs-unfairness,home-office-2020-bno-settlement-after-5-years,ukvi-2026-skilled-worker-may-settle-after-5-years"
-      kind: quotes
-      title: What were people on a path to settlement told, and what did a court make of it?
-    citations:
-      - phrase: the High Court ruled in 2008 that this was "conspicuous unfairness and an abuse of power"
-        quotes:
-          - id: high-court-2008-hsmp-made-clear-representation
-            highlight: the terms of the scheme, properly interpreted in context and read with the guidance and the rules, contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined.
-          - id: high-court-2008-no-public-interest-outweighs-unfairness
-            highlight: Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
-      - phrase: it told Hong Kong's British Nationals (Overseas) that after five years they "will be able to apply for settled status"
-        quotes:
-          - id: home-office-2020-bno-settlement-after-5-years
-            highlight: After 5 years in the UK and, provided they have stayed free of criminality, have supported themselves financially and otherwise complied with the terms of the visa, they will be able to apply for settled status
-      - phrase: the skilled-worker guidance says only that people "may be able to apply"
-        quotes:
-          - id: ukvi-2026-skilled-worker-may-settle-after-5-years
-            highlight: After 5 years, you may be able to apply to settle permanently in the UK
-    verification:
-      status: verified
-      textHash: f3d97a6f4670
-      checkedAt: 2026-12-04
-      notes:
-        - The 2008 ruling turned on what that scheme's documents promised; whether a court would read today's "may be able to apply" the same way is untested.
-        - BN(O) holders would keep a five-year route under the proposal; the quote shows how the state words its terms.
-  - heading: The government now proposes to make many of them wait longer, part-way through
-    visual:
-      cite: "#quote-home-office-2025-changes-apply-to-everyone-without-ilr,home-affairs-committee-2026-transitional-protection-is-common,ein-2026-home-secretary-on-2022-arrivals-certainty"
+      cite: "#quote-home-office-2026-no-right-to-rules-on-arrival,home-office-2026-transitional-cohorts-only,home-office-2026-skilled-workers-ten-year-pathway,home-office-2026-care-workers-keep-five-years"
       kind: quotes
       title: Should a longer wait for settlement apply to people already on the path?
     citations:
-      - phrase: The government proposes applying its new rules
+      - phrase: In November 2026 the government confirmed that the standard wait for settlement will rise from five years to ten for people already here, not only for newcomers
         quotes:
-          - id: home-office-2025-changes-apply-to-everyone-without-ilr
-            highlight: we propose to apply these changes to everyone in the country today who has not already received indefinite leave to remain
-      - phrase: including a ten-year standard wait
+          - id: home-office-2026-white-paper-cut-off
+            highlight: The White Paper publicly announced the Government's intention to move the standard pathway to settlement from five to 10 years.
+          - id: home-office-2026-transitional-cohorts-only
+            highlight: They do not create a wider exemption for everyone already living in the UK.
+      - phrase: Being in Britain, it said, gives no automatic right to settle under the rules in force when someone arrived
         quotes:
-          - id: migration-observatory-2026-standard-wait-five-to-ten-years
-            highlight: the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years, with important exceptions
-      - phrase: MPs found it "common" for the Home Office to protect people already on a route, though there is precedent for not doing so
+          - id: home-office-2026-no-right-to-rules-on-arrival
+            highlight: Being in the UK does not give someone an automatic right to settle under the rules that existed when they first arrived.
+      - phrase: Five years stays for Hong Kongers
         quotes:
-          - id: home-affairs-committee-2026-transitional-protection-is-common
-            highlight:
-              - It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules
-              - but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
-      - phrase: the Home Secretary had still not said whether anyone already on the path would be protected
+          - id: home-office-2026-honour-bno-commitment
+            highlight: "Hong Kong BN(O): Settlement after five years, subject to route requirements."
+      - phrase: for workers paid at least £50,271
         quotes:
-          - id: ein-2026-home-secretary-on-2022-arrivals-certainty
-            highlight: Later this year we will set out the new policy on settlement, taking into account all the consultation responses we have had, as well as any transitional arrangements we might decide to implement.
+          - id: home-office-2026-skilled-workers-ten-year-pathway
+            highlight: A Skilled Worker who is paid at least £50,271 by their sponsor may continue to qualify for settlement after five years.
+      - phrase: for some NHS and school staff
+        quotes:
+          - id: home-office-2026-public-service-five-years
+            highlight: The new framework already recognises the contribution made by RQF6 or above public-sector workers in health and education through a permanent five-year settlement pathway.
+      - phrase: for care workers on the route before May 2025 who earn at least £25,000
+        quotes:
+          - id: home-office-2026-care-workers-keep-five-years
+            highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
+      - phrase: Other skilled workers will normally wait ten years
+        quotes:
+          - id: home-office-2026-skilled-workers-ten-year-pathway
+            highlight: Skilled Workers will normally be on a ten-year pathway to settlement.
+      - phrase: so will the partners who came with them
+        quotes:
+          - id: home-office-2026-partners-settle-together
+            highlight: a partner who arrives with the principal applicant will continue to be able to settle at the same time, provided they meet the relevant requirements
     verification:
       status: verified
-      textHash: b20e15a2b281
-      checkedAt: 2026-12-04
+      textHash: dcce24019616
+      checkedAt: 2026-12-10
       notes:
-        - The ten-year standard has exceptions; five years for BN(O) holders and partners of British citizens, and five years off for income of at least £50,270.
-  - heading: The longer wait would fall on the lower-paid workers and families Britain recruited
+        - The government response (CP 1707, 2 November 2026) replaced the November 2025 proposal. It dropped the proposed fifteen-year wait for jobs below degree level. The Skilled Worker settlement rules in HC 791 take effect on 27 January 2027.
+        - '"So will the partners": the response lets a partner who arrives with the worker settle at the same time as the worker, so on the ten-year path, ten years.'
+        - '"Some NHS and school staff": the permanent five-year route covers public-sector health and education jobs at degree level; the response also gives a one-off five-year route to staff below degree level on national pay scales who came before May 2025. Refugees and partners of British citizens are left out of the list; their terms are set elsewhere in the response.'
+  - heading: Changing the terms part-way through has been ruled an abuse of power before
+    visual:
+      cite: "#quote-high-court-2008-change-applied-to-migrants-already-here,high-court-2008-no-expectation-rules-stay-fixed,high-court-2008-hsmp-made-clear-representation,high-court-2008-no-public-interest-outweighs-unfairness,home-office-2025-skilled-worker-will-be-granted-settlement,ukvi-2026-skilled-worker-may-settle-after-5-years"
+      kind: quotes
+      title: What were people on a path to settlement told, and what did a court make of it?
+    citations:
+      - phrase: In 2006 ministers changed the tests for staying and settling on one work scheme, for migrants already on it too
+        quotes:
+          - id: high-court-2008-change-applied-to-migrants-already-here
+            highlight: the new scheme changed the criteria for extensions and settlement and made them applicable to new entrants as well as migrants already in the UK under the old scheme
+      - phrase: arguing, as the government does now, that people could not expect the rules they arrived under to last
+        quotes:
+          - id: high-court-2008-no-expectation-rules-stay-fixed
+            highlight: I do not accept that those who receive a grant of leave in a category have a legitimate expectation that the rules for further grants of leave within that category which existed at the time of their first grant of leave will apply to them for the rest of the time that they spend in the UK.
+          - id: home-office-2026-no-right-to-rules-on-arrival
+            highlight: Being in the UK does not give someone an automatic right to settle under the rules that existed when they first arrived.
+      - phrase: In 2008 the High Court ruled that applying the change to them was "conspicuous unfairness and an abuse of power", finding no public interest that outweighed it
+        quotes:
+          - id: high-court-2008-no-public-interest-outweighs-unfairness
+            highlight:
+              - I am unable to see a sufficient public interest which outweighs the unfairness, which I am satisfied the changes visit upon those already admitted under the programme.
+              - Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
+      - phrase: The court read that scheme's papers as promising its terms would last
+        quotes:
+          - id: high-court-2008-hsmp-made-clear-representation
+            highlight: contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined
+      - phrase: The rules skilled workers came under said one who met the requirements after five years "will be granted settlement"
+        quotes:
+          - id: home-office-2025-skilled-worker-will-be-granted-settlement
+            highlight:
+              - SW 21.1. The applicant must have spent a continuous period of 5 years in the UK.
+              - SW 25.1. If the decision maker is satisfied all the suitability and eligibility requirements for settlement as a Skilled Worker are met, the applicant will be granted settlement, otherwise the application will be refused.
+    verification:
+      status: verified
+      textHash: "f46be5530449"
+      checkedAt: 2026-12-10
+      notes:
+        - The court weighed the unfairness against the public interest and found none that outweighed it; the text now says so, and grants that the 2006 change could leave people unable to stay at all, which is harsher than a longer wait.
+        - 'The rules are quoted from Appendix Skilled Worker as it stood before the May 2025 White Paper (GOV.UK page updated 12 March 2025, archived 28 March 2025): "Skilled Worker is a route to settlement", five years'' continuous residence, and "will be granted settlement" once the requirements are met. That is the Immigration Rules'' own wording, stronger than the GOV.UK guidance, which says a worker "may be able to apply"; both are on the card.'
+        - '"No court has yet said whether that is a promise too" states the open legal question. The 2008 ruling turned on a "clear representation" the court read in that scheme''s papers, that the terms on joining would last; the text says so, and today''s rules contain no such statement. The government''s own response notes that, without transitional provisions, applications are ordinarily decided under the rules in force at the time.'
+        - The court's finding that the migrants were not "guaranteed" settlement, since they had to meet the conditions, is in the card's quotes; the card no longer quotes it in the text.
+  - heading: The longer wait falls on lower-paid workers, including care workers Britain recruited
     visual:
       cite: "#chart-earnings-by-route/health-and-care-earnings"
       kind: comparison
       title: Median earnings by visa route
     citations:
-      - phrase: Health and care workers on the main visa earn a median of £30,900 a year, and care workers £23,100
-        href: "#chart-earnings-by-route/health-and-care-earnings"
-      - phrase: the £50,270 a year that would keep a five-year route
+      - phrase: Skilled workers paid under £50,271 must wait longer, unless they are in a group named above
         quotes:
-          - id: migration-observatory-2026-standard-wait-five-to-ten-years
-            highlight: the standard waiting period before a migrant becomes eligible for settlement would increase from five to ten years
-          - id: migration-observatory-2026-shorter-waits-for-high-earners
-            highlight: 5 years less for migrants with taxable income of at least £50,270 a year
-      - phrase: Care workers, in jobs below degree level, would wait fifteen years
+          - id: home-office-2026-skilled-workers-ten-year-pathway
+            highlight:
+              - Skilled Workers will normally be on a ten-year pathway to settlement.
+              - A Skilled Worker who is paid at least £50,271 by their sponsor may continue to qualify for settlement after five years.
+      - phrase: £50,271 is well above what a typical full-time worker in Britain earns
         quotes:
-          - id: migration-observatory-2026-standard-wait-five-to-ten-years
-            highlight: Migrants on the Skilled Worker route in low or middle-skilled occupations (below RQF level 6) would have to wait fifteen years before applying for settlement.
-      - phrase: Most skilled workers' dependants earn too little as well
+          - id: home-office-2026-skilled-workers-ten-year-pathway
+            highlight: A Skilled Worker who is paid at least £50,271 by their sponsor may continue to qualify for settlement after five years.
+          - id: ons-2024-median-full-time-pay-37430
+            highlight: Median gross annual earnings for full-time employees were £37,430 in April 2024
+      - phrase: Care workers on the route before May 2025 keep five years only if they earn at least £25,000 a year
         quotes:
-          - id: migration-observatory-2026-dependant-earnings-imply-ten-year-route
-            highlight: Median earnings were £30,200 among employed Skilled Worker dependants in 2023/4, and £22,100 for Health & Care dependants. Most would thus be expected to face a ten-year route.
-      - phrase: about half of adult skilled-worker dependants were not working
+          - id: home-office-2026-care-workers-keep-five-years
+            highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
+      - phrase: Those who fall short can apply for a further five-year visa instead
         quotes:
-          - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
-            highlight: HMRC data from 2023/24 show that around half of adult Skilled Worker dependants were not working
+          - id: home-office-2026-further-five-year-care-visa
+            highlight: Those who do not qualify for settlement after five years will be able to apply for a further five-year Health and Care visa
+      - phrase: many care workers came when the country needed them
+        quotes:
+          - id: home-office-2026-care-workers-came-when-needed
+            highlight: Many care workers came to the UK when the country needed them.
+      - phrase: Care workers cost the public purse more than they pay over their lives, but so does a typical UK resident of their age
+        quotes:
+          - id: migration-advisory-committee-2025-care-workers-minus-36000
+            highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: 31538c6fc31c
-      checkedAt: 2026-12-04
+      textHash: "e14fb2cb926a"
+      checkedAt: 2026-12-10
       notes:
-        - Earnings are 2023/24 medians of those with PAYE earnings. Skilled Worker main applicants' median, £56,600, is above £50,270, so the typical one would keep a five-year route.
-        - The quote on fifteen years names Skilled Workers below RQF level 6, not care by name; care workers are an RQF 3 occupation, added to the route when the bar was below degree level.
+        - '"Half of care workers on the visa earned under £23,100" is read off the card''s chart: the 2023/24 median of care workers and home carers on the Health and Care visa with payroll earnings, part-time work included, which the text now says. Pay has risen since, with the legal minimum wage, so the share under £25,000 today is likely lower; no source gives it. The heading no longer says "many" care workers, only that the wait includes care workers below the threshold.'
+        - The UK full-time median was £37,430 in April 2024, so the £50,271 line is about a third above it.
+        - '"Paid under £50,271" is the general rule; workers in the public-service and transitional groups named on card 2 keep five years whatever they earn above their own threshold.'
+        - The care workers' lifetime figure is −£36,000 at a 3% discount rate; Health and Care dependants fall short of their own age-matched comparator, so the comparison is made for care workers only.
   - heading: A longer wait would cost these families more, for years longer
     visual:
-      cite: "#chart-settlement-fees-europe/uk-settlement-fee-high-in-europe"
-      kind: comparison
-      title: Cost of permanent residence
+      cite: "#quote-migration-observatory-2026-settlement-incentive-evidence-mixed,home-affairs-committee-2026-likely-more-child-poverty,migration-observatory-2026-skilled-worker-fees-9900,home-affairs-committee-2026-ilr-opens-most-benefits"
+      kind: quotes
+      title: What the sources say
     citations:
-      - phrase: Britain already charges more for settlement than most of Europe
-        href: "#chart-settlement-fees-europe/uk-settlement-fee-high-in-europe"
-      - phrase: its fee is ten times what it costs the Home Office to process
+      - phrase: A single skilled worker pays about £9,900 in fees before settling after five years, and £16,900 after ten, mostly because a health charge is paid for every year
         quotes:
-          - id: home-office-2026-ilr-fee-3226
+          - id: migration-observatory-2026-skilled-worker-fees-9900
             highlight:
-              - In-Country/Overseas | Fee Category | Current Fee | Fee from 08 October 2026 | % Change | Estimated Unit Cost | Maxima
-              - In-Country | Indefinite leave to remain - main applicant and dependants | £3,226 | £3,226 | 0% | £310 | £3,635
-      - phrase: A single skilled worker pays about £9,900 in fees before settling after five years
+              - a migrant with no dependants who comes to the UK on a three-year Skilled Worker visa currently pays a total of around £9,900 in fees before obtaining settlement in five years
+              - If the same person instead waited for ten years, fees would increase to a total of £16,900, mostly because the Immigration Health Surcharge is paid for every year of residence.
+      - phrase: migrants on such visas have less power to bargain for better pay than those who have settled
         quotes:
-          - id: migration-observatory-2026-skilled-worker-fees-9900
-            highlight: For example, a migrant with no dependants who comes to the UK on a three-year Skilled Worker visa currently pays a total of around £9,900 in fees before obtaining settlement in five years, not including the employer’s Immigration Skills Charge.
-      - phrase: would pay £16,900
+          - id: migration-observatory-2026-settlement-incentive-evidence-mixed
+            highlight: Migrants with permanent residence have more bargaining power than those on work visas who are tied to their employers, which can lead to better pay and conditions.
+      - phrase: MPs judged the plan would likely mean more child poverty
         quotes:
-          - id: migration-observatory-2026-skilled-worker-fees-9900
-            highlight: If the same person instead waited for ten years, fees would increase to a total of £16,900, mostly because the Immigration Health Surcharge is paid for every year of residence.
-      - phrase: they are usually barred from most benefits
+          - id: home-affairs-committee-2026-likely-more-child-poverty
+            highlight: it appears likely that no matter how the policy is applied it will lead to more child poverty
+      - phrase: people are usually barred from most benefits
         quotes:
           - id: home-affairs-committee-2026-ilr-opens-most-benefits
             highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
-      - phrase: A ten-year wait would make Britain an outlier among rich countries, where five years is usual
-        quotes:
-          - id: home-affairs-committee-2026-ten-years-makes-uk-an-outlier
-            highlight: The changes will make the UK an outlier among most high-income countries, where the standard settlement period is usually five years for those who have a path to settlement
-          - id: migration-observatory-2026-ten-years-more-restrictive-than-most
-            highlight: For those who do have a path to permanent status, a ten-year standard route to settlement for most migrants would make the UK more restrictive than most other high-income countries, though comparable to Switzerland and Japan.
     verification:
       status: verified
-      textHash: 73667847e24d
-      checkedAt: 2026-12-04
+      textHash: 99c8ae7fe6a0
+      checkedAt: 2026-12-10
       notes:
-        - Switzerland and Japan have ten-year routes.
-        - 'Ported with main''s correction: "they are barred" became "they are usually barred", as the quote says.'
-  - heading: So change the terms only for people who have not yet come
-    visual:
-      cite: "#chart-ilr-polling/revoking-opposed-58-29"
-      kind: comparison
-      title: Polling on indefinite leave
+        - The fee figures are the Migration Observatory's, for a single applicant on a three-year Skilled Worker visa, excluding the employer's Immigration Skills Charge.
+        - The card now leads with the harms a holder fears most. The Migration Observatory says permanent residents have more bargaining power than workers tied to their employers; the same passage finds the evidence on whether a longer wait helps or hinders integration mixed. The Home Affairs Committee found the plan likely to mean more child poverty "no matter how the policy is applied".
+        - Cut, because each was unsourced or did not earn its place - "A longer wait does not force anyone to leave", which has no source for every route, and the point that the health charge is set at an average payer's use, which did not say why it mattered.
+        - The comparison with researcher fees in eight European countries, the ten-times-cost fee ratio and the "outlier among rich countries" point were cut; the first compared a different route, the second does not grow with the wait, and the third argued against a ten-year wait for newcomers, which the conclusion accepts.
+  - heading: So keep five years for everyone who came before the change was announced
     citations:
-      - phrase: most people oppose taking settlement from those who hold it
+      - phrase: before May 2025, when the government announced the longer wait
         quotes:
-          - id: yougov-2025-58-percent-oppose-removing-ilr
-            highlight: The majority of Britons (58%) are opposed to removing indefinite leave to remain status from those who already hold it.
-      - phrase: majorities want permanent residence to stay open to full-time workers and NHS staff
+          - id: home-office-2026-white-paper-cut-off
+            highlight: The White Paper publicly announced the Government's intention to move the standard pathway to settlement from five to 10 years.
+          - id: home-office-2026-care-workers-keep-five-years
+            highlight: before publication of the Immigration White Paper in May 2025
+      - phrase: The government chose May 2025 as its cut-off for care workers because only people who came later "would have been aware of the intended change"
         quotes:
-          - id: yougov-2025-most-want-ilr-holders-to-stay
-            highlight: "the majority of the public want to continue allowing permanent residency for: … those in full time work and paying taxes; … NHS workers;"
+          - id: home-office-2026-care-workers-keep-five-years
+            highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement
+          - id: home-office-2026-white-paper-cut-off
+            highlight: Its publication therefore provides a clear and transparent cut-off point, after which new applicants would have been aware of the intended change in settlement policy.
+      - phrase: MPs who examined the plan found it "common" for the Home Office to protect people already on a route, though there is precedent for changing the rules for them too
+        quotes:
+          - id: home-affairs-committee-2026-transitional-protection-is-common
+            highlight: It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules—so that immigrants are covered by the rules that were in place at the time they received their visa, with regards to both settlement and other aspects of immigration policy—but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
+      - phrase: They found it hard to see a justification for changing the terms of people who came before 2021
+        quotes:
+          - id: home-affairs-committee-2026-pre-2021-arrivals-need-not-change
+            highlight: it is difficult to see a justification for applying the changes to this cohort
+      - phrase: accepted that some people already here must wait longer if the government is to reduce the impact of recent high immigration
+        quotes:
+          - id: home-affairs-committee-2026-weigh-fairness-to-british-people
+            highlight: understand that extending routes to settlement for at least some people already in the UK is essential for the Government to be able to meet its objective of reducing the impact of the large number of immigrants who arrived to the UK in recent years
+      - phrase: since people pay the health charge and claim few benefits for longer
+        quotes:
+          - id: migration-observatory-2026-skilled-worker-fees-9900
+            highlight: If the same person instead waited for ten years, fees would increase to a total of £16,900, mostly because the Immigration Health Surcharge is paid for every year of residence.
+          - id: home-affairs-committee-2026-ilr-opens-most-benefits
+            highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
     verification:
       status: verified
-      textHash: 2ff56318a1f6
-      checkedAt: 2026-12-04
+      textHash: "7ae101ec73bb"
+      checkedAt: 2026-12-10
+      notes:
+        - The remedy's cut-off is May 2025, when the White Paper announced the change. The text no longer says the government "already accepts this for some", since it says its protections for named groups "do not create a wider exemption"; it rests the point on the government's own reason for the May 2025 date, that later arrivals would have been aware of the change, which applies to everyone who came before it.
+        - The Home Affairs Committee drew its line at people who arrived before 2021, and accepted that some later arrivals must wait longer. The text now says both, quotes the "precedent" half of the "common" finding, and answers with the viewpoint's value judgement. It grants the cost of the remedy, more settlements in the next few years than the government wants; no source gives how many of the 2.2 million the new rules move to ten years.
+        - The last paragraph answers the rival's fiscal case for a longer wait as a value, not a fact. "Rules must mean what they say, in the sense people reasonably took them" is the editor's wording and a value statement; no source shows how migrants understood the rules.
+        - The polling card was dropped. It asked about taking settlement from people who already hold it, which no one now proposes, and no poll has asked about people still on the path.

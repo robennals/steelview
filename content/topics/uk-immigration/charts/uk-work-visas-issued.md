@@ -414,9 +414,9 @@ observationMarks:
 
 For the eleven years to mid-2021 there were fewer than 200,000 work visas a year, partly because EU nationals needed no visa while free movement lasted. Health and Care Worker and Skilled Worker visas drove the rise to 613,627 in 2023, and together made up 76% of work visas that year. [2](#source-uk-work-visas-issued-2) The total was 234,841 in the year to June 2026. [1](#source-uk-work-visas-issued-1)
 
-### Health and Care Worker visas were about four-fifths of the rise in work visas from 2019 to 2023 {#uk-work-visas-issued--health-and-care-drove-the-rise}
+### Health and Care Worker visas were most of the rise in work visas from 2019 to 2023 {#uk-work-visas-issued--health-and-care-drove-the-rise}
 
-Counting dependants, work visas roughly tripled from 2019 to 2023, to 613,627. Health and Care Worker visas, a route that opened in 2020, made up about four-fifths of the rise, calculated here from the chart's lines. [2](#source-uk-work-visas-issued-2)
+Counting dependants, work visas roughly tripled from 2019 to 2023, to 613,627. Health and Care Worker visas, a route that opened in 2020, made up most of the rise, calculated here from the chart's lines. Part of that is a relabelling: health workers sponsored before the route opened are counted under "Other sponsored work", so not all of the route's growth was new. [2](#source-uk-work-visas-issued-2)
 
 ### The skill threshold was cut to A-level equivalent in 2020, care workers were added in 2022, and the threshold rose again in July 2025 {#uk-work-visas-issued--skill-threshold-lowered-then-raised}
 

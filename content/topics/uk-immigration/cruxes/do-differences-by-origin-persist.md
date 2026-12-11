@@ -5,7 +5,7 @@ kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "Where countries measure it, some groups' outcomes stay apart or worsen, and Britain cannot assume it is different."
+    holds: "Where countries measure it, some groups' outcomes stay apart into the next generation; Britain does not measure it, so cannot assume it is different."
   - viewpoint: open-and-build
-    holds: "The children of earlier migrants are doing well, and the foreign figures describe intakes unlike Britain's."
+    holds: "Britain's own measures of earlier migrants' children show them catching up, and no British data yet show otherwise."
 ---

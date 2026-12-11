@@ -7,7 +7,7 @@ positions:
   - viewpoint: cultural-cost
     holds: "Voters never agreed to these numbers, and Parliament should be free to act on their will, even for settlement already granted."
   - viewpoint: keep-our-word
-    holds: "People planned their lives around a five-year path and should be allowed to finish it."
+    holds: "Everyone who came on a five-year path before the change was announced should settle on the terms they were given."
   - viewpoint: contribute-and-earn
     holds: "Terms can change for people not yet settled, but settlement already granted should stand."
 ---

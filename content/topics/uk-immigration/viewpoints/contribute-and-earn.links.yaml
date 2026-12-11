@@ -5,32 +5,51 @@
 summary:
   verification:
     status: verified
-    textHash: 9c83617e2419
-    checkedAt: 2026-12-04
+    textHash: fd8416ac807a
+    checkedAt: 2026-12-10
+    notes:
+      - '"Pay in more than they cost" is the lifetime fiscal measure the first card cites: taxes paid minus public spending received, from the Migration Advisory Committee.'
 cards:
-  - heading: The gain comes from who comes, not how many
+  - heading: Whether a newcomer adds to the public purse depends on what they earn
     visual:
-      cite: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
+      cite: "#chart-lifetime-by-route/skilled-workers-gain-care-workers-cost"
       kind: comparison
       title: Lifetime fiscal contribution by visa route
     citations:
-      - phrase: skilled workers outside health and care each add hundreds of thousands of pounds to the public purse over their lives
+      - phrase: add, on average, hundreds of thousands of pounds to the public purse over their lives
         quotes:
           - id: migration-advisory-committee-2025-skilled-workers-plus-689000
             highlight: For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value
+      - phrase: Care workers, and the adult family members of health and care workers, cost more than they pay
+        quotes:
+          - id: migration-advisory-committee-2025-care-workers-minus-36000
+            highlight: For care workers, the lifetime contribution is estimated to be -£36,000
+          - id: migration-advisory-committee-2025-care-dependants-minus-67000
+            highlight: There average lifetime contributions are +£3,000 and -£67,000 respectively.
+      - phrase: A care worker costs about the same as a typical UK resident of the same age
+        quotes:
+          - id: migration-advisory-committee-2025-care-workers-minus-36000
+            highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
       - phrase: the top tenth of earners provide almost two-fifths of it
         quotes:
           - id: migration-advisory-committee-2025-top-tenth-give-39-percent
             highlight: We estimate that the top 10% of earners in the SW (excl. H&C) cohort … account for 39% of the total contribution of this cohort
-      - phrase: for lower earners, a temporary stay is better for the public purse than a permanent one
+      - phrase: migrants who earn more leave the national debt lower than it would otherwise be
         quotes:
-          - id: migration-advisory-committee-2025-temporary-better-for-lower-earners
-            highlight: Among the lower-earning skilled worker groups, temporary migration will be more beneficial than permanent migration from a fiscal perspective.
+          - id: obr-2024-shorter-stays-lower-debt-23-percent
+            highlight: In the higher earnings scenario, where migrants generate extra tax revenue relative to their consumption of government services and benefits, debt as a share of GDP ends up about 40 per cent of GDP lower.
     verification:
       status: verified
-      textHash: eb03156ecf70
-      checkedAt: 2026-12-04
-  - heading: When Britain loosened the rules, low-paid visas surged and checks lapsed
+      textHash: 291762fb20b0
+      checkedAt: 2026-12-10
+      notes:
+        - Skilled workers outside health and care average +£689,000; care workers −£36,000; Health and Care adult dependants −£67,000 (2022/23 cohort, present values at a 3% discount rate). The chart marks all three rows.
+        - The age comparison is for care workers only. Health and Care adult dependants fall short of their own age-matched comparator (+£84,000), so the sentence does not extend it to them.
+        - The watchdog's debt figure is from its September 2024 long-run scenarios, to 2073-74. Debt still rises in the long run in that scenario, so the text says higher earnings leave it "lower than it would otherwise be", not that they cut it. Its five-year scenarios, in which lower migration raises borrowing, are a different horizon.
+        - The heading no longer ranks "who comes" above "how many", which the card does not compare; it says only that the gain depends on earnings, which the routes and the top-tenth figure show.
+        - '"Typical UK resident" is the Migration Advisory Committee''s comparator, the median UK resident of the same age. The reply to it is limited to work routes, where Britain chooses whom to recruit, so it does not reach partners of British citizens.'
+        - The sentence that a temporary stay is better for lower-paid skilled workers is now only in the conclusion, where the remedy uses it.
+  - heading: When Britain loosened the rules, visas for lower-paid work surged
     visual:
       cite: "#chart-uk-work-visas-issued/skill-threshold-lowered-then-raised"
       kind: series
@@ -40,145 +59,224 @@ cards:
         quotes:
           - id: home-office-2025-2020-system-cut-skills-threshold
             highlight: new immigration policies in 2020 … reducing the overall skills threshold for migration from degree-level (Regulated Qualifications Framework Level 6 or RQF 6) to A-Level-equivalent (RQF 3)
-      - phrase: in 2022 care workers were let in below even that bar
+      - phrase: in 2022 care workers were let in below even that bar, to boost the care workforce
         quotes:
           - id: home-office-2022-care-workers-below-a-level-bar
             highlight: disapplying the usual requirement that a role must be skilled to at least Regulated Qualification Framework (RQF) level 3
           - id: home-office-2026-work-visas-peaked-at-613627
             highlight: Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce
-      - phrase: The number of employers licensed to hire migrants quadrupled
-        href: "#chart-sponsor-revocations/skilled-sponsors-quadrupled"
-      - phrase: in 2021 to 2023 the Home Office cancelled under one licence in a hundred a year, against two or three in a hundred in the mid-2010s
-        href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
-      - phrase: Many of those employers had been helping migrants get round the rules, or underpaying and exploiting them
+      - phrase: Counting family members, work visas roughly tripled from 2019 to 2023
+        href: "#chart-uk-work-visas-issued/health-and-care-drove-the-rise"
+      - phrase: EU workers needed no visa while Britain was in the EU
         quotes:
-          - id: home-office-2025-1948-sponsor-licences-revoked
-            highlight: Many of the employers had been using work visas to help migrants circumvent immigration rules, as well as undercutting domestic workers by underpaying and exploiting migrant staff reliant on their jobs to stay in the country.
-          - id: home-office-2025-reasons-licences-revoked
-            highlight: underpayment of workers
-      - phrase: adult social care was among the sectors with the most abuse
+          - id: home-office-2026-work-visas-peaked-at-613627
+            highlight: During this time the UK was a member of the European Union (EU) and, as such, EU nationals did not require a visa to work in the UK due to freedom of movement.
+      - phrase: most of it came through the Health and Care visa
+        href: "#chart-uk-work-visas-issued/health-and-care-drove-the-rise"
+      - phrase: Care workers on it earned a median of £23,100 a year
         quotes:
-          - id: home-office-2025-1948-sponsor-licences-revoked
-            highlight: Adult social care, hospitality, retail and construction are among the sectors with the highest levels of abuse, data shows.
+          - id: home-office-2025-care-worker-earnings-by-occupation
+            highlight: 6145 Care Workers and Home Carers | 32,000 | £23,100 | 84%
+      - phrase: about two-fifths of what skilled workers on the main visa earned
+        quotes:
+          - id: home-office-2025-median-earnings-by-work-route
+            highlight: In financial year 2023 to 2024, median annual adjusted earnings for main applicants granted entry clearance visas were £56,600 for Skilled Workers
       - phrase: In July 2025 the skill bar went back to degree level
         quotes:
           - id: migration-advisory-committee-2025-skill-bar-raised-to-degree-2025
             highlight: On 22 July 2025, the government raised the skill threshold to occupations that are Regulated Qualifications Framework (RQF) Level 6+ (equivalent to an undergraduate degree)
-      - phrase: work visas have since fallen by three-fifths
-        quotes:
-          - id: home-office-2026-work-visas-down-18-percent-to-234841
-            highlight: 62% fewer than the YE December 2023 when the number of work visas peaked
     verification:
       status: verified
-      textHash: 52643a4ff360
+      textHash: 7f33d61eaa65
       checkedAt: 2026-12-10
       notes:
-        - "The revocation rate is Skilled Worker licences revoked in a year over sponsors registered at its end: 0.1%, 0.5% and 0.4% in 2021 to 2023; 2.1% to 2.8% in 2014 to 2017; 2.5% in 2025. Sponsors went from 28,734 at the end of 2019 to 123,911 at the end of 2025."
-        - Work visas were 613,627 in 2023 and 234,841 in the year to June 2026; before 2021 EU nationals needed no visa, so the earlier level is not a like-for-like baseline.
-  - heading: Recruiting care workers abroad came at a cost, and care has not needed it since
+        - Work visas, counting dependants, rose by 421,068 from 2019 to 2023 and Health and Care Worker visas by 348,157. The route opened in 2020, so some health workers sponsored in 2019 sit in "Other sponsored work"; the text says "most", not "four-fifths", to allow for that.
+        - '"Part of the rise was EU workers now needing one" follows from the Home Office''s statement that EU nationals needed no visa under free movement; no source measures how much.'
+        - Care workers' £23,100 is 2023/24 median earnings of Health and Care main applicants in that occupation, against £56,600 for Skilled Worker main applicants (41%, so "about two-fifths"); the Home Office advises caution in comparing routes, and the figures include part-time work. The text now says "care workers on it", since the route also carried nurses, doctors and family members; the route's main applicants as a whole earned a median of £30,900. No source gives care workers' share of the route's main applicants in 2022–23.
+        - The government opened the route to care workers "to boost the social care workforce"; the card now says so, so the surge is not told as a change of rules alone.
+  - heading: Checks on employers fell behind, and when they caught up they found abuse
+    visual:
+      cite: "#chart-sponsor-revocations/revocation-rate-not-a-record"
+      kind: series
+      title: UK sponsor licences revoked
+    citations:
+      - phrase: The number of employers licensed to hire migrants quadrupled from 2019 to 2025
+        href: "#chart-sponsor-revocations/skilled-sponsors-quadrupled"
+      - phrase: in 2021 to 2023 the Home Office cancelled at most one licence in two hundred a year, against about one in a hundred in 2018 to 2020
+        href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
+      - phrase: Once it stepped up its checks
+        quotes:
+          - id: home-office-2025-1948-sponsor-licences-revoked
+            highlight: This surge in compliance activity follows just 261 and 247 licences being revoked in the same period in 2021 to 2022 and 2022 to 2023 respectively.
+      - phrase: the rate reached 2.5 in a hundred in 2025
+        href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
+      - phrase: Many of the employers that lost licences in 2024–25 had helped migrants get round the rules, or underpaid and exploited them
+        quotes:
+          - id: home-office-2025-1948-sponsor-licences-revoked
+            highlight:
+              - Between July 2024 and June 2025, 1,948 licences allowing companies to bring in migrant workers were revoked
+              - Many of the employers had been using work visas to help migrants circumvent immigration rules, as well as undercutting domestic workers by underpaying and exploiting migrant staff reliant on their jobs to stay in the country.
+      - phrase: adult social care was among the sectors with the most abuse
+        quotes:
+          - id: home-office-2025-1948-sponsor-licences-revoked
+            highlight: Adult social care, hospitality, retail and construction are among the sectors with the highest levels of abuse, data shows.
+    verification:
+      status: verified
+      textHash: 5fbf78dec774
+      checkedAt: 2026-12-10
+      notes:
+        - "The revocation rate is Skilled Worker licences revoked in a year over sponsors registered at its end: 0.96%, 1.32% and 0.96% in 2018 to 2020; 0.1%, 0.5% and 0.4% in 2021 to 2023; 2.5% in 2025. All are after the 2016 change of definition, so they compare like with like. Sponsors went from 28,734 at the end of 2019 to 123,911 at the end of 2025."
+        - The revocation series has no sector breakdown; the Home Office names adult social care among the sectors with the most abuse, across all revocations.
+        - The heading claims only that checks did not keep pace and found abuse once stepped up, not that weak checks caused the abuse; no source shows when the abuse began. Revocations stayed at a few hundred a year while the number of sponsors quadrupled, and a fast-growing register holds many new licences, so the low rate is partly arithmetic; the card says "fell behind", not "lapsed".
+        - 'The fall in work visas after late 2023 is no longer on this card: fewer visas is not a measure of abuse, and part of the fall came from ending care workers'' dependants.'
+  - heading: Recruiting care workers abroad came at a cost, and vacancies have not risen as it slowed
     visual:
       cite: "#chart-social-care-workforce/vacancies-held-as-recruitment-fell"
       kind: series
       title: Adult social care workforce
     citations:
-      - phrase: care workers recruited abroad cost the public purse about £36,000 each
+      - phrase: Care workers recruited abroad cost the public purse more than they pay
         quotes:
           - id: migration-advisory-committee-2025-care-workers-minus-36000
             highlight: For care workers, the lifetime contribution is estimated to be -£36,000
-      - phrase: the adult family members of health and care workers about £67,000 each
-        href: "#chart-lifetime-by-route/care-route-net-cost"
-      - phrase: Visas tied to one employer left care workers open to exploitation
+      - phrase: Low pay, and visas tied to one employer, left them open to exploitation
         quotes:
           - id: migration-advisory-committee-2023-low-pay-drives-care-exploitation
-            highlight: Migrants in the sector on the H&CW visa are even more susceptible to exploitation as their right to reside in the UK is directly linked to their employer, creating a power imbalance.
-      - phrase: about 107,000 fewer care posts are filled by British workers
-        quotes:
-          - id: skills-for-care-2026-british-share-83-to-65-percent
-            highlight: This equates to around 107,000 fewer posts filled by people with a British nationality.
-      - phrase: fewer British people start in care
-        quotes:
-          - id: skills-for-care-2026-fewer-british-starters
-            highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles
-      - phrase: from about 105,000 arrivals in 2023/24 to 30,000 in 2025/26
+            highlight:
+              - Underfunding and consequential low pay contributes to the exploitation of workers in the social care sector.
+              - Migrants in the sector on the H&CW visa are even more susceptible to exploitation as their right to reside in the UK is directly linked to their employer, creating a power imbalance.
+      - phrase: from 105,000 in 2023/24 to 30,000 in 2025/26
         quotes:
           - id: skills-for-care-2026-2024-sponsorship-restrictions
             highlight: the estimated number of people starting direct care providing roles in the independent sector, after having arrived in the UK, showed a large decrease from 105,000 in 2023/24, to 30,000 in 2025/26
-      - phrase: filled care posts have still risen
+      - phrase: the vacancy rate fell to its lowest in ten years
+        href: "#chart-social-care-workforce/care-vacancies-fell"
+      - phrase: Filled posts rose by 22,000, fewer than the 30,000 who still came
         quotes:
           - id: skills-for-care-2026-overseas-recruits-cut-vacancies
-            highlight: Between 2024/25 and 2025/26, the number of filled posts increased by around 22,000 and the number of vacant posts decreased by around 11,500.
-      - phrase: the vacancy rate is the lowest in ten years
-        href: "#chart-social-care-workforce/care-vacancies-fell"
+            highlight:
+              - Between 2024/25 and 2025/26, the number of filled posts increased by around 22,000 and the number of vacant posts decreased by around 11,500. During the same period, 30,000 staff arrived from outside the UK to work in the sector.
+      - phrase: fewer vacancies elsewhere may also have helped
+        quotes:
+          - id: skills-for-care-2026-inactivity-and-wider-vacancies-matter
+            highlight: At the same time, vacancies across the wider economy fell, which may have reduced competition for workers from other sectors.
+      - phrase: About 107,000 fewer care posts are filled by British workers than in 2021/22
+        quotes:
+          - id: skills-for-care-2026-british-share-83-to-65-percent
+            highlight:
+              - The proportion of workers with a British nationality in the local authority and independent sectors has decreased from 83% in 2021/22 to 65% in 2025/26.
+              - This equates to around 107,000 fewer posts filled by people with a British nationality.
+      - phrase: because fewer British people start in care
+        quotes:
+          - id: skills-for-care-2026-fewer-british-starters
+            highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles
+      - phrase: With the route closed only in July 2025
+        quotes:
+          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
+            highlight: the closure of the Health and Care Worker visa route to new overseas applicants from July 2025
     verification:
       status: verified
-      textHash: fad967273f18
-      checkedAt: 2026-12-04
+      textHash: 806461cef24a
+      checkedAt: 2026-12-10
       notes:
-        - "The lifetime figures are the Migration Advisory Committee's for those arriving in 2022/23. Its age-matched comparison puts a care worker's cost broadly in line with the median UK resident of the same age, so the cost is that of a typical low earner, not something peculiar to migrants."
-        - The 107,000 is local authority and independent employers, 2021/22 to 2025/26. Skills for Care says the fall comes from fewer British starters, but does not say whether overseas recruitment caused it.
-        - The 22,000 rise in filled posts in 2025/26 came in a year when 30,000 people arrived from abroad to start care jobs, so it does not show British recruits replacing overseas ones. Under a year of data follows the route's closure in July 2025.
-  - heading: Visas to study have become a way to stay
+        - The lifetime cost of a care worker (−£36,000) is about the same as the median UK resident of the same age; the first card says so, and this card does not repeat the figure.
+        - "The 30,000 who arrived in 2025/26 is more than the 22,000 rise in filled posts; the card now says so in the text, and that the rise did not come from workers in Britain; the point about fewer vacancies elsewhere now follows the fall in the vacancy rate it may help explain. The heading claims only that vacancies did not rise, not that care coped without recruits from abroad. Skills for Care credits international recruitment with part of the fall in vacancies, and says fewer vacancies elsewhere in the economy may have helped; it does not say how much each contributed."
+        - The 107,000 is local authority and independent employers, 2021/22 to 2025/26. It is given as the reason the outcome is uncertain, not as a cost of recruiting abroad; no source says overseas recruitment caused it.
+  - heading: Students who switched straight to work mostly took jobs below graduate level, almost half in care
     visual:
-      cite: "#chart-asylum-prior-route/visa-share-of-claims-rose"
-      kind: series
-      title: Asylum claims by route held before
+      cite: "#chart-graduate-switcher-jobs/graduate-switchers-jobs"
+      kind: comparison
+      title: Jobs taken by switchers into sponsored work
     citations:
-      - phrase: Of the people who came to study in 2020, two in five still had permission to be in Britain five years later, against fewer than one in five of those who came in 2012 to 2016
+      - phrase: Of the people who came to study in 2020, two in five still had permission to be in Britain five years later
         quotes:
           - id: home-office-2026-2020-study-cohort-most-still-here
-            highlight: around 17% to 18% of those arriving between 2012 and 2016 retaining leave after 5 years. This rose to 25% for the 2019 cohort, before increasing to 41% for the 2020 Study cohorts.
-      - phrase: Graduate-visa holders in work earned a median of about £21,000 a year
+            highlight: before increasing to 41% for the 2020 Study cohorts
+      - phrase: up from a quarter of those who came in 2019, and fewer than one in five of those who came in 2012 to 2016
         quotes:
-          - id: migration-advisory-committee-2024-graduate-route-median-21000
-            highlight: The median monthly income of the matched cohort who are in work is £1,750 (equivalent to £21,000 annually).
-      - phrase: almost half of students who switched to a work visa became care workers
+          - id: home-office-2026-2020-study-cohort-most-still-here
+            highlight: around 17% to 18% of those arriving between 2012 and 2016 retaining leave after 5 years. This rose to 25% for the 2019 cohort
+      - phrase: only 42% took graduate-level jobs, against 75% of British graduates
+        quotes:
+          - id: migration-advisory-committee-2024-69-percent-switchers-go-skilled
+            highlight:
+              - This compares to 75% of domestic graduates who are in these roles.
+              - In contrast, only 42% of those switching directly from the Student route to a sponsored working route are in these roles.
+      - phrase: almost half became care workers
         quotes:
           - id: migration-advisory-committee-2024-half-of-student-switchers-in-care
             highlight: Almost half of student switchers work as Senior care workers or Care workers (49%)
-      - phrase: in 2025, almost two in five people claiming asylum had held a visa, up from about one in eight in 2021
-        href: "#chart-asylum-prior-route/visa-share-of-claims-rose"
+      - phrase: 69% of those who switched to work took graduate-level jobs
+        quotes:
+          - id: migration-advisory-committee-2024-69-percent-switchers-go-skilled
+            highlight: 'Amongst those switching from the Graduate route to a sponsored working visa, 69% were switching into occupations that are classified as: Managers, directors, and senior officials; Professional occupations; or Associate professional and technical occupations.'
     verification:
       status: verified
-      textHash: 0513f73ba861
+      textHash: 83e425a92aba
       checkedAt: 2026-12-10
       notes:
-        - The £21,000 is the median over the first year on the graduate visa, for those in work; it rises to about £24,000 by the year's last three months. The Migration Advisory Committee puts home graduates at £26,000 fifteen months after graduating.
-        - '"Held a visa" is the last leave held, and a claim can come long after the visa was granted; the data do not show why anyone came. In the year to June 2026 the share was 41%, against 40% who came by small boat.'
-        - The graduate figure is the year to June 2026.
+        - '"Graduate-level jobs" are managerial, professional and associate professional and technical occupations, as the Migration Advisory Committee defines them. The switches are those made between July 2021 and December 2023.'
+        - '"Permission to be in Britain" is any leave, not settlement. The rise began before the pandemic year, with the 2019 cohort at 25%. The 2020 cohort was the first that could take the graduate visa, so part of its rise may be that route, which the card says did well; the heading now names only the students who switched straight to work, the group the evidence shows took jobs below graduate level.'
+        - The share who had settled after five years (under 1%) is cut, since time as a student does not count towards the usual five-year path, so it could not be otherwise. No count of direct switchers against graduate-route switchers is in the topic.
+        - The asylum share of visa holders, once on this card, covers every kind of visa, not study visas, and claims from study-visa holders fell in the latest year, so it has been cut from this card.
   - heading: Count the family, not just the worker
     visual:
       cite: "#chart-earnings-by-route/earnings-dependants-family-and-ons"
       kind: comparison
       title: Median earnings by visa route
     citations:
-      - phrase: health and care visas went to more family members than workers
-        quotes:
-          - id: migration-advisory-committee-2023-care-visa-dependant-ratio-1-21
-            highlight: Over this period, the dependant ratio for those on the H&CW visa was 1.21 compared to 0.77 for other occupations on the SW visa
-      - phrase: family-visa holders and the dependants of health and care workers earn well under half what skilled workers on the main visa earn
+      - phrase: family members who work earn about half what the workers earn
         quotes:
           - id: home-office-2025-median-earnings-by-work-route
             highlight:
               - In financial year 2023 to 2024, median annual adjusted earnings for main applicants granted entry clearance visas were £56,600 for Skilled Workers
-              - For dependants, median annual adjusted earnings were £30,200, £22,100, and £27,200 for the same visa routes, respectively.
-          - id: home-office-2025-family-visa-median-earnings-20200
-            highlight: In financial year 2023 to 2024, median annual adjusted earnings were £20,200 for a granted Family-related entry clearance visa.
-      - phrase: about half of adult skilled-worker dependants were not working at all
+              - For dependants, median annual adjusted earnings were £30,200
+      - phrase: about half had no job on tax records
         quotes:
           - id: migration-observatory-2026-hundreds-of-thousands-fail-work-rule
             highlight: HMRC data from 2023/24 show that around half of adult Skilled Worker dependants were not working
+      - phrase: over a lifetime roughly pay their way
+        quotes:
+          - id: migration-advisory-committee-2025-care-dependants-minus-67000
+            highlight: There average lifetime contributions are +£3,000 and -£67,000 respectively.
+      - phrase: workers brought 1.21 family members each in the year to September 2023
+        quotes:
+          - id: migration-advisory-committee-2023-care-visa-dependant-ratio-1-21
+            highlight:
+              - Between October 2022 to September 2023
+              - Over this period, the dependant ratio for those on the H&CW visa was 1.21 compared to 0.77 for other occupations on the SW visa
+      - phrase: the adults among them cost the public purse about £67,000 each on average, more than the £54,000 the average health and care worker adds
+        quotes:
+          - id: migration-advisory-committee-2025-care-dependants-minus-67000
+            highlight: There average lifetime contributions are +£3,000 and -£67,000 respectively.
+          - id: migration-advisory-committee-2025-health-care-workers-plus-54000
+            highlight: For the H&C main applicants (Figure 17), the lifetime fiscal contribution is positive (£54,000)
+      - phrase: Care workers lost the right to bring family in 2024
+        quotes:
+          - id: home-office-2025-care-visas-fell-68-percent
+            highlight: the Spring 2024 policy measures no longer permitting Care Workers to bring dependants
     verification:
       status: verified
-      textHash: d2e4e41bfd06
-      checkedAt: 2026-12-04
+      textHash: 7959ab1d478d
+      checkedAt: 2026-12-10
       notes:
-        - "Earnings are 2023/24 medians of those with PAYE earnings: £20,200 for family-route visa holders and £22,100 for Health and Care dependants, against £56,600 for Skilled Worker main applicants."
-        - The 1.21 family members per worker is for October 2022 to September 2023. Care workers lost the right to bring family in spring 2024.
+        - Earnings are 2023/24 medians of those with payroll earnings. Skilled Worker dependants earned £30,200 against £56,600 for main applicants; Health and Care dependants £22,100 against £30,900. The "not working" figure is from tax (payroll) records, so it leaves out self-employment.
+        - Lifetime figures are the Migration Advisory Committee's for the 2022/23 cohort. Skilled Worker adult dependants average +£3,000; Health and Care adult dependants −£67,000, against +£54,000 for the average Health and Care main applicant. The 1.21 is the route's ratio of all dependants, children included, to workers, across nurses, doctors and care workers; the −£67,000 is for adults only, and the text now says "the adults among them". The comparison is with the average health and care worker, named with its figure, not with skilled workers in general.
+        - The 79% share of the route's visas in the year to June 2026 is no longer in the text, since as a share of a route closed to new care recruits it read as the 2024 change failing; the clause that replaced it, that families of those sponsored earlier could still follow, is gone too, since read after the 2024 change it meant workers sponsored before 2024, and the Home Office's statement is about workers sponsored before a further limit in July 2025 on medium-skilled jobs.
+        - Family-route visa holders (partners of British citizens and settled residents) are a separate route and are not discussed here; the chart shows their earnings for comparison.
   - heading: So choose who comes, count their families, and police each route
     citations:
       - phrase: The routes for the most talented are a small slice of work visas
         href: "#chart-uk-work-visas-issued/talent-routes-are-small"
+      - phrase: for them a temporary stay is better for the public purse
+        quotes:
+          - id: migration-advisory-committee-2025-temporary-better-for-lower-earners
+            highlight: Among the lower-earning skilled worker groups, temporary migration will be more beneficial than permanent migration from a fiscal perspective.
     verification:
       status: verified
-      textHash: 2e5ebe75b0c7
-      checkedAt: 2026-12-04
+      textHash: fd8aefed58f5
+      checkedAt: 2026-12-10
+      notes:
+        - The source says a temporary stay beats a permanent one for lower-earning skilled workers; a longer wait before settling is a partial step towards that, not what the source tests. Left as the editor wrote it, narrowed to lower-paid skilled workers, pending the editor's decision (B8).
+        - The sentence does not say whether the longer wait applies to people already on a path to settlement.
+        - No card argues why the talent routes should grow; the top-tenth evidence covers Skilled Worker main applicants, not the talent routes. Kept as the editor wrote it, pending his decision (B10).
