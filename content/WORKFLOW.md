@@ -52,6 +52,15 @@ keeping the strongest arguments of each. Merge too when one viewpoint's
 conclusion is another's reason: "end automatic settlement" is what "protect
 the culture" concludes, so it is that viewpoint's last step, not a viewpoint
 of its own. A viewpoint whose case the others already make between them goes.
+
+**Don't merge away a position with a bill behind it.** A position held widely
+enough to have a significant bill behind it gets a viewpoint of its own,
+rather than being folded into a more moderate one with a similar aim. That
+viewpoint makes the bill's case as strongly as its best advocates would,
+while staying defensible: its evidence backs every claim, and it concedes the
+bill's costs in the text and answers them. For US voter ID, the SAVE America
+Act's demand for documentary proof of citizenship is one viewpoint, and the
+moderate case for checking records while guaranteeing access is another.
 Check that each main stance has its strongest positive case, not only
 arguments against the others: for immigration, that it makes Britain better
 off, that immigrants integrate, and that open countries are more dynamic.
@@ -108,7 +117,9 @@ better than the drafting session does, because it is not defending its own
 choices. The critique covers:
 
 - **Missing viewpoints**: positions real people argue at length that the set
-  does not cover, with an example of someone arguing each.
+  does not cover, with an example of someone arguing each. A position with a
+  significant bill behind it that the set has merged into a milder one is
+  missing too.
 - **Viewpoints that are categories**, not views anyone would say aloud.
 - **Weak arguments**: where a viewpoint's holders have a stronger argument
   than the one listed, name it.
