@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: 00ed24e9d60c
+    textHash: ec8569912eab
     checkedAt: 2026-12-10
     notes:
       - The cards cite what the summary claims; May 2025 is when the Immigration White Paper announced the longer wait, the cut-off the government itself uses for care workers.
@@ -233,7 +233,7 @@ cards:
             highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
     verification:
       status: verified
-      textHash: "7ae101ec73bb"
+      textHash: "9e2599da3555"
       checkedAt: 2026-12-10
       notes:
         - The remedy's cut-off is May 2025, when the White Paper announced the change. The text no longer says the government "already accepts this for some", since it says its protections for named groups "do not create a wider exemption"; it rests the point on the government's own reason for the May 2025 date, that later arrivals would have been aware of the change, which applies to everyone who came before it.

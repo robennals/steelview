@@ -2,7 +2,7 @@
 name: Keep our word
 draft: ai
 ---
-People who came lawfully on a five-year path to settlement should be able to settle on the terms they were given; a longer wait should apply only to people who came after it was announced.
+People who were lawfully on a five-year path to settlement should be able to settle on the terms they were given; a longer wait should apply only to people who came after it was announced.
 
 ### About 2.2 million people were on a path to settlement the state set out
 
@@ -26,7 +26,7 @@ A longer wait keeps workers tied to the employer who sponsors them for longer, a
 
 ### So keep five years for everyone who came before the change was announced
 
-Parliament may set any terms it likes for people who come after it has said what they are. But everyone who came on a five-year path before May 2025, when the government announced the longer wait, should be able to settle after five years if they meet the conditions they were given. Rules must mean what they say, in the sense people reasonably took them: meet the conditions for five years, and you can apply to settle.
+Parliament may set any terms it likes for people who come after it has said what they are. But everyone who was on a five-year path before May 2025, when the government announced the longer wait, should be able to settle after five years if they meet the conditions they were given. Rules must mean what they say, in the sense people reasonably took them: meet the conditions for five years, and you can apply to settle.
 
 The government chose May 2025 as its cut-off for care workers because only people who came later "would have been aware of the intended change". That reason is just as true of every worker and family who came before then.
 
