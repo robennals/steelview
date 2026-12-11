@@ -1,11 +1,11 @@
 ---
-title: "Whether differences by origin last into the next generation"
-tension: "A country choosing who to admit wants to know how different groups fare over generations. It also wants every child judged on their own merits. Britain does not track this directly, so each side is reasoning from partial evidence."
+title: "Whether the cultures people bring last in Britain"
+tension: "A country choosing who to admit wants to know whether newcomers' outlooks change once they arrive, and how far their children's do. It also wants every child judged on their own merits. Britain does not measure this, so each side reasons from partial evidence."
 kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "In some groups, living apart, poor English and few women working have lasted decades, so differences cannot be assumed to fade in a generation."
+    holds: "Cultures travel with people and fade only over generations, so outlooks in the countries people come from are a fair guide to those who come."
   - viewpoint: open-and-build
     holds: "Britain's own measures of earlier migrants' children show them catching up, and no British data yet show otherwise."
 ---
