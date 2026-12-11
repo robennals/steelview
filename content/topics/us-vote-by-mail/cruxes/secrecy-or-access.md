@@ -7,5 +7,5 @@ positions:
   - viewpoint: mail-exception
     holds: "The booth protects the voter whose spouse, employer or carer wants a say, and access should come from early voting."
   - viewpoint: mail-works
-    holds: "A ballot filled in beside family is usually a choice, and for some voters the alternative is no vote at all."
+    holds: "Some risk to secrecy is worth it to bring in voters who would otherwise not vote, and booths stay open for anyone who wants one."
 ---

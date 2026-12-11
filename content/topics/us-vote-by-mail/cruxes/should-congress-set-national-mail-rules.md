@@ -7,7 +7,7 @@ positions:
   - viewpoint: states-decide
     holds: "States differ, and a rule set in each state is one its own voters can change; Congress should act only for voters away from home."
   - viewpoint: mail-works
-    holds: "Every state should let any voter vote by mail, and Congress should not stop states that mail every voter a ballot."
+    holds: "Every state should mail every voter a ballot, but adopt it itself; Congress should neither impose it nor ban it."
   - viewpoint: mail-exception
     holds: "National limits are justified where mail voting weakens the secrecy and integrity every state's voters share."
 ---

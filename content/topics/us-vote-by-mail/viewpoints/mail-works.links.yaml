@@ -5,10 +5,10 @@
 summary:
   verification:
     status: verified
-    textHash: "5f5b488743ee"
-    checkedAt: 2026-12-10
+    textHash: "c9e4bde34d58"
+    checkedAt: 2026-12-11
     notes:
-      - '"Little sign of fraud" rests on the Carter–Baker commission''s 2005 remark on Oregon (card 2); no source here gives a rate of detected fraud per mail ballot in Oregon or any other state.'
+      - '"Brings more people to vote" rests on the turnout studies (cards 3 and 4); "most of all those who vote least" on the Colorado study (card 4), one state. "Its risks are small against that gain" is the weighing the conclusion argues, card by card; the secrecy risk is stated there as a judgement of values.'
 cards:
   - heading: The President is moving to cut mail voting back, and bills in Congress would go further
     visual:
@@ -94,6 +94,124 @@ cards:
       checkedAt: 2026-12-10
       notes:
         - The commission remarked on Oregon in 2005, before Washington and Colorado mailed every voter a ballot; it did not investigate Oregon, and the same passage says "better precautions are needed" there and that vote buying is "far more difficult to detect" by mail. Hawaii and Utah began in 2019–2020. No source here gives a rate of detected fraud per mail ballot by state.
+  - heading: Mailing every voter a ballot brings more people in; merely allowing it does not
+    visual:
+      cite: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
+      kind: estimateRange
+      title: Effects of mail-voting rules
+    citations:
+      - phrase: turnout rose by about two points of eligible adults
+        href: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
+      - phrase: Merely letting voters ask for a mail ballot did not raise turnout in Texas
+        quotes:
+          - id: stanford-dpl-2021-no-excuse-absentee-no-turnout-gain
+            highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
+      - phrase: The Democratic share of turnout barely moved, though that was before 2020, when the parties split over mail voting
+        quotes:
+          - id: pnas-2020-universal-mail-democratic-share-tiny
+            highlight:
+              - In this specification, we estimate that the Democratic turnout share increases by 0.7% as a result of VBM.
+              - The inclusion of these trends attenuates the estimates dramatically, to only 0.1%, while also shrinking the standard errors.
+          - id: mit-election-lab-2025-mail-use-by-party
+            highlight: Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans.
+    verification:
+      status: verified
+      textHash: "8b4a16209961"
+      checkedAt: 2026-12-11
+      notes:
+        - The turnout and party-share estimates come from California, Utah and Washington counties, 1996–2018. No study here measures the party-share effect after 2020. The Texas study covers voters becoming free to vote by mail without an excuse at 65 (Indiana too); "so the gain comes from mailing ballots out" is the inference from the two studies together. The disability comparison moved to the Colorado card.
+  - heading: In Colorado, turnout rose most among the voters who vote least
+    visual:
+      cite: "#chart-colorado-all-mail-turnout/largest-among-least-likely-voters"
+      kind: estimateRange
+      title: "Colorado: turnout after every voter got a ballot"
+    citations:
+      - phrase: turnout among voters already registered rose about 8 points by one study's main estimate
+        href: "#chart-colorado-all-mail-turnout/largest-among-least-likely-voters"
+      - phrase: about as much for Republicans as for Democrats
+        href: "#chart-colorado-all-mail-turnout/similar-for-both-parties"
+      - phrase: While the study's own checks found smaller rises
+        quotes:
+          - id: electoral-studies-2021-colorado-all-mail-raised-turnout
+            highlight:
+              - The CPS results show a 5.8 percentage-point effect.
+              - In this robustness check, we estimate overall turnout effects of about 2.9 percentage points in Models 1 and 2. While these estimates are smaller in magnitude than our main results, the effects are still substantial in magnitude and statistically significant.
+      - phrase: Colorado opened voting centres at the same time
+        quotes:
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: The Voter Access and Modernized Elections Act of 2013 mandated that mail ballots be sent to every registered voter for most elections; eliminated assigned polling places while establishing voter service and polling centers where any voter in a county can cast a ballot—either early or on Election Day
+      - phrase: Voters with disabilities who voted by mail also reported far less difficulty than those at a polling place
+        quotes:
+          - id: eac-2021-disabled-voters-mail-use-and-difficulty
+            highlight: 5% of people with disabilities experienced difficulties voting by mail, compared to 18% of those who voted at a polling place.
+    verification:
+      status: verified
+      textHash: "a62e28419387"
+      checkedAt: 2026-12-11
+      notes:
+        - Bonica, Grumbach, Hill and Jefferson (Electoral Studies, 2021) measure voters registered before 2010, which keeps out Colorado's same-day registration but not its voting centres; the text concedes both the voting centres and the smaller estimates (5.8 points from the Census survey for Colorado, about 2.9 across all mail-every-voter states). "Every estimate was a gain" reads the three overall estimates the quote gives, all positive and, the authors say, statistically significant. Only the study's central estimates are quoted; its confidence intervals are in figures not read here. One state, 2014–2018, before the parties split over mail.
+  - heading: Colorado's counties spent less per vote, and mail voters were as satisfied as others
+    visual:
+      cite: "#quote-pew-trusts-2016-colorado-costs-fell-voters-satisfied"
+      kind: quotes
+      title: What the sources say
+    citations:
+      - phrase: its counties spent about $9.56 per vote in 2014, down from nearly $16 in 2008
+        quotes:
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: The 46 (of 64) counties with data available spent about $9.56 per vote in the 2014 general election, compared with nearly $16 in 2008.
+      - phrase: a bigger presidential election like 2008 may cost less per vote
+        quotes:
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: Given that turnout is generally higher in a presidential election than in a midterm election (2,426,253 ballots were cast in 2008, compared with 2,075,858 in 2014), economies of scale may result in lower costs per vote in presidential years.
+      - phrase: Mail voters were as satisfied as in-person voters, at 95% against 96%
+        quotes:
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: Among mail voters, 95 percent indicated that they were satisfied or very satisfied with their voting experience, compared with 96 percent of in-person voters.
+      - phrase: nearly two-thirds returned their ballot in person, usually to a drop box, rather than by mail
+        quotes:
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: Nearly two-thirds of voters in the 2014 general election said they returned their ballots in person, rather than by mail. Of these voters, almost 80 percent said it took them less than 10 minutes to get to a designated location, usually a drop box.
+    verification:
+      status: verified
+      textHash: "00500a417df4"
+      checkedAt: 2026-12-11
+      notes:
+        - Pew's figures cover 46 of 64 counties and five cost categories, and the 2013 law also replaced assigned polling places with voting centres and added same-day registration, so the fall in cost per vote is the whole package's, not mail's alone; the heading and text say "after", not "because of". The satisfaction survey is of 1,500 Coloradans in 2014. No national cost study was found.
+  - heading: A booth protects a secret vote in a way a kitchen table cannot
+    visual:
+      cite: "#chart-privacy-2010/mail-voters-often-not-alone"
+      kind: barChart
+      title: Privacy when voting, by method
+    citations:
+      - phrase: so that a vote buyer could not watch a bribed voter cast his ballot
+        quotes:
+          - id: supreme-court-1992-vote-buyer-watched-ballot-cast
+            highlight: the vote buyer could simply place a ballot in the hands of the bribed voter and watch until he placed it in the polling box
+      - phrase: over 23% of mail voters had someone else in the room, and over 6% showed someone their ballot
+        href: "#chart-privacy-2010/mail-voters-often-not-alone"
+      - phrase: In Oregon, 1% or fewer said they felt pressured
+        quotes:
+          - id: conversation-2020-oregon-few-felt-pressured
+            highlight: Just 1%, or fewer, reported feeling pressured by the presence of another person.
+      - phrase: pressure can go unreported
+        quotes:
+          - id: uk-cabinet-office-2016-household-influence-underreported
+            highlight: The ability to prove undue influence within households is hampered by the reluctance of individuals to report it.
+      - phrase: A researcher found no evidence by 2020 that bribes or threats had been a problem in Oregon's mail elections
+        quotes:
+          - id: conversation-2020-no-undue-influence-in-oregon
+            highlight: there has been no evidence that undue influence on voters – like bribes or threats – has been a problem in Oregon elections conducted by mail.
+      - phrase: one Oregon pilot found about 5% said others had marked their ballots
+        quotes:
+          - id: la-times-2000-oregon-pilot-others-marked-ballots
+            highlight: About 5% of 818 respondents said other people marked their ballots, and 2.4% said other people signed their ballot envelopes. Rose suspects the real number is higher, because people are reluctant to admit being party to a crime.
+    verification:
+      status: verified
+      textHash: "4898636026a8"
+      checkedAt: 2026-12-11
+      notes:
+        - The card now concedes the secrecy cost as the rival view states it and does not answer it with evidence, since none measures coercion of mail voters; it names the weighing as a judgement of values, which the secrecy-or-access crux carries. The 23% and 6% come from a 2010 national survey; the Oregon figures come from surveys after 1998, known second-hand; the Oregon pilot (Washington County, 2000) was preliminary. The same 2010 survey found 22% of in-person voters had no privacy screen, so a booth protects secrecy better rather than perfectly; the heading says "protects", not "guarantees".
   - heading: Every state checks mail ballots, and the schemes that overturned elections were local
     visual:
       cite: "#chart-how-states-check-mail-ballots/checks-differ-by-state"
@@ -140,36 +258,100 @@ cards:
       checkedAt: 2026-12-10
       notes:
         - '"Checks do not catch every scheme" concedes that these schemes got past the envelope checks and were exposed later. The record covers schemes that were found; no source measures what was not. The schemes named are the Philadelphia state senate special (1993), East Chicago (2003), North Carolina''s 9th District (2018), Paterson (2020) and Bridgeport (2023); the paper trail is Bridgeport''s drop-box video and North Carolina''s mail-vote figures. Paterson''s fraud charges were later dropped. The 2024 count is set against a list of detected cases covering four decades, as scale, not as a rate. The Cobb County audit was dropped: it sampled only accepted envelopes, one county in one year, and found one signed by a spouse.'
-  - heading: Mailing every voter a ballot brings more people in
+  - heading: Few mail ballots are rejected, and a chance to fix them saves over half
     visual:
-      cite: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
-      kind: estimateRange
-      title: Effects of mail-voting rules
+      cite: "#chart-cure-2024/more-than-half-cured"
+      kind: comparison
+      title: Mail ballots set aside for curing
     citations:
-      - phrase: turnout rose by about two points of eligible adults
-        href: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
-      - phrase: Merely letting voters ask for a mail ballot did not raise turnout in Texas
+      - phrase: In 2024, 1.2% of returned mail ballots were rejected
         quotes:
-          - id: stanford-dpl-2021-no-excuse-absentee-no-turnout-gain
-            highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
-      - phrase: The Democratic share of turnout barely moved, though that was before 2020, when the parties split over mail voting
+          - id: eac-2025-mail-rejection-rate-2024
+            highlight: a rejection rate of 1.2% of the mail ballots that were returned
+      - phrase: most often for a signature that did not match or was incomplete
         quotes:
-          - id: pnas-2020-universal-mail-democratic-share-tiny
-            highlight:
-              - In this specification, we estimate that the Democratic turnout share increases by 0.7% as a result of VBM.
-              - The inclusion of these trends attenuates the estimates dramatically, to only 0.1%, while also shrinking the standard errors.
-          - id: mit-election-lab-2025-mail-use-by-party
-            highlight: Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans.
-      - phrase: voters with disabilities who voted by mail reported far less difficulty than those at a polling place
+          - id: eac-2025-signature-mismatch-top-rejection-reason
+            highlight: Ballot envelope had a non-matching or incomplete signature | 40.7%
+      - phrase: more than half the ballots flagged were cured and counted
+        href: "#chart-cure-2024/more-than-half-cured"
+      - phrase: Thirty-five states and DC already require officials to give that notice and chance
         quotes:
-          - id: eac-2021-disabled-voters-mail-use-and-difficulty
-            highlight: 5% of people with disabilities experienced difficulties voting by mail, compared to 18% of those who voted at a polling place.
+          - id: ncsl-2026-35-states-require-cure-notice
+            highlight: Thirty-five states and Washington, D.C., have ballot curing processes statewide requiring election officials to notify voters when there is a missing signature or a signature discrepancy—and requiring that voters must be given an opportunity to correct it.
     verification:
       status: verified
-      textHash: "72aca0b0a423"
+      textHash: "6e64408b69dd"
+      checkedAt: 2026-12-11
+      notes:
+        - The cure figures cover only states that reported curing data in 2024 (twelve curing states, including Georgia, Oregon and Pennsylvania, could not); the chart says so. The national cure rate was 54.3%. A rejected ballot is not proven genuine, and the cured share does not show how many forgeries were stopped; that is the strict-and-fair crux. Signature rejections fall unevenly by age, county and race in Washington, which the signature-discretion viewpoint takes up.
+  - heading: Most votes are counted within hours, and the post delivers almost every ballot
+    visual:
+      cite: "#chart-hours-to-count/most-votes-counted-within-hours"
+      kind: barChart
+      title: How long the count took
+    citations:
+      - phrase: Mail ballots slow a count
+        quotes:
+          - id: mit-election-lab-2024-hours-to-count-vote
+            highlight: A MEDSL report found that “states were slower to report overall vote counts if they had large volumes of mail ballots, prohibited preprocessing mail ballots, and allowed mail ballots to arrive after Election Day.”
+      - phrase: a count that takes longer than expected lowers trust
+        quotes:
+          - id: pnas-nexus-2024-count-delay-lowers-trust
+            highlight: informing voters about longer-than-expected vote counting time induces a large, significant decrease in trust in the election.
+      - phrase: it took about two hours to count a majority of the national vote, and every state had counted more than 75% of its presidential vote within about five days
+        quotes:
+          - id: mit-election-lab-2024-hours-to-count-vote
+            highlight:
+              - Nationally, it took only about 2 hours to count a majority of the vote
+              - every state had counted and reported more than 75% of votes cast for either presidential candidate within about 5 days.
+      - phrase: Counts were slower where states barred preparing mail ballots before Election Day
+        quotes:
+          - id: mit-election-lab-2024-hours-to-count-vote
+            highlight: prohibited preprocessing mail ballots
+          - id: election-updates-2024-preprocessing-speeds-early-count
+            highlight: Within four hours of the polls closing, the average state with no pre-processing had reported 63% of its votes, compared to 78% that didn’t restrict pre-processing.
+      - phrase: the Postal Service says it delivered 97.73% of ballots from voters to officials within three days
+        quotes:
+          - id: usps-2024-ballots-delivered-within-days
+            highlight: The Postal Service successfully returned 97.73 percent of ballots from voters to local election officials in fewer than three days.
+      - phrase: late arrival still caused 17.8% of rejections
+        quotes:
+          - id: eac-2025-signature-mismatch-top-rejection-reason
+            highlight: Ballot was not received on time/missed the deadline | 17.8%
+    verification:
+      status: verified
+      textHash: "7c6e677c4dc6"
+      checkedAt: 2026-12-11
+      notes:
+        - The Postal Service figure is its own report on the 2024 general election, not an audit. Late arrival also reflects voters posting late and states' deadlines, not only the post; since 2024 regional postmarking has affected postmark states (late-ballots reserve chart). The slow-count states were mostly heavy-mail western states, which the text concedes ("Mail ballots slow a count"); the early-processing gap had largely closed within a day. The trust experiment told respondents of a delay rather than observing a real count.
+  - heading: Many voters distrust the mail count, so its rules must be ones both parties accept
+    visual:
+      cite: "#chart-pew-count-by-mode/mail-confidence-by-party"
+      kind: series
+      title: Confidence in mail and in-person counts
+    citations:
+      - phrase: fewer voters trusted the mail count than the in-person count
+        href: "#chart-pew-count-by-mode/mail-below-in-person"
+      - phrase: no more than 42% of Republican voters have trusted it
+        href: "#chart-pew-count-by-mode/mail-confidence-by-party"
+      - phrase: Republicans' confidence in elections fell to a new low in 2020, amid then-President Trump's public questioning of mail voting
+        quotes:
+          - id: gallup-2022-incumbent-party-more-confident
+            highlight: In 2020, amid then-President Donald Trump's public questioning of the validity of mail voting in the upcoming election, Republicans' confidence in voting integrity dropped to a new low of 44%, while Democrats' confidence remained high
+      - phrase: Democrats' confidence in the mail count fell too, from 85% in 2024 to 64% in 2026
+        quotes:
+          - id: pew-2026-mail-voters-trust-mail-count
+            highlight: 64% of Democratic voters say they are confident mail and absentee votes will be counted as voters intend – down from 88% in the 2022 midterm elections and 85% among Kamala Harris’ voters in the 2024 presidential election.
+      - phrase: voters trust results less when they oppose the rules used
+        quotes:
+          - id: election-law-blog-2026-rule-agreement-shapes-confidence
+            highlight: Observational and experimental analyses consistently reveal that voters are less likely to express confidence in election results conducted using procedures they oppose.
+    verification:
+      status: verified
+      textHash: "8ad5b5943f3c"
       checkedAt: 2026-12-10
       notes:
-        - The turnout and party-share estimates come from California, Utah and Washington counties, 1996–2018. No study here measures the party-share effect after 2020. The Texas study covers voters becoming free to vote by mail without an excuse at 65 (Indiana too); "so the gain comes from mailing ballots out" is the inference from the two studies together. The disability comparison is between voters who chose each method, and the text says so. Voters with disabilities and older voters keep mail under the rival view too, so the card leads on turnout.
+        - Gallup measures confidence in the accuracy of elections overall, not in the mail count, and "amid" reports timing, not a measured cause. "Republican" and "Democratic" voters are Pew's supporters of each party's candidates; the 2024 Democratic figure is Harris voters. Clinton's study (APSR, 2026) finds the rule effect largest for voter ID and among Republicans and independents. No study here shows which mail rules would raise the losing side's confidence.
   - heading: Several big democracies let anyone vote by post, and Britain tightened its rules rather than end it
     visual:
       cite: "#chart-germany-postal-voting/germany-postal-share-rose"
@@ -224,81 +406,59 @@ cards:
       checkedAt: 2026-12-10
       notes:
         - Germany's share fell back in 2025 from its pandemic-year high. Germany and Britain let any voter ask for a postal vote; neither mails every voter a ballot unasked, so the card shows postal voting for all can work in peer democracies, not universal mailing as such. Britain's watchdog figure (11 convictions from 1,462 allegations) is detected fraud of every kind, a floor, and most of its period comes before the 2022 ban; the text claims no effect of the ban. Britain's 2016 review found household pressure under-reported. Switzerland has had occasional proven cases.
-  - heading: Few Oregon mail voters report feeling pressured
-    visual:
-      cite: "#chart-privacy-2010/mail-voters-often-not-alone"
-      kind: barChart
-      title: Privacy when voting, by method
+  - heading: So every state should mail every voter a ballot, under rules that let voters and both parties check it
     citations:
-      - phrase: over 23% had someone else in the room, and over 6% showed someone their ballot
-        href: "#chart-privacy-2010/mail-voters-often-not-alone"
-      - phrase: In Oregon, where up to a third voted with others present, 1% or fewer said they felt pressured
+      - phrase: in Colorado it cost less per vote
         quotes:
-          - id: conversation-2020-oregon-few-felt-pressured
-            highlight: two surveys undertaken taken after Oregon introduced universal vote by mail in 1998 found that as many as a third of voters completed their votes while others were present. Just 1%, or fewer, reported feeling pressured by the presence of another person.
-      - phrase: Pressure can go unreported
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: Costs decreased by an average of 40 percent in five election administration-related categories.
+      - phrase: Every proven scheme that overturned an election was confined to one city or district
         quotes:
-          - id: uk-cabinet-office-2016-household-influence-underreported
-            highlight: The ability to prove undue influence within households is hampered by the reluctance of individuals to report it.
-      - phrase: one Oregon pilot found about 5% said others had marked their ballots; its author suspected more
+          - id: cbs-2024-ganim-wins-bridgeport-rerun
+            highlight: a judge threw out the results of the first one because of allegations of absentee ballot box stuffing during a Democratic primary.
+          - id: nc-board-of-elections-2019-cd9-absentee-fraud
+            highlight: the 2018 General Election for North Carolina’s 9th Congressional District was corrupted by fraud, improprieties, and irregularities so pervasive that its results are tainted
+      - phrase: over 47 million mail ballots counted in 2024
         quotes:
-          - id: la-times-2000-oregon-pilot-others-marked-ballots
-            highlight: About 5% of 818 respondents said other people marked their ballots, and 2.4% said other people signed their ballot envelopes. Rose suspects the real number is higher, because people are reluctant to admit being party to a crime.
-      - phrase: a researcher wrote in 2020 that there had been no evidence that bribes or threats were a problem in Oregon's mail elections, held since 2000
+          - id: eac-2025-mail-rejection-rate-2024
+            highlight: Of the mail ballots that were returned by voters, 47,629,437 were reported as being counted
+      - phrase: a state can keep places to vote in person, as Colorado does
         quotes:
-          - id: conversation-2020-no-undue-influence-in-oregon
-            highlight: there has been no evidence that undue influence on voters – like bribes or threats – has been a problem in Oregon elections conducted by mail.
-          - id: ncsl-2026-all-mail-states-year-adopted
+          - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
+            highlight: establishing voter service and polling centers where any voter in a county can cast a ballot—either early or on Election Day
+      - phrase: Many voters, most of all Republicans, distrust the mail count
+        quotes:
+          - id: pew-2026-confidence-mail-vs-in-person-count
             highlight:
-              - State | Statute | Year Enacted | Year Implemented | Bill Number
-              - Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
-    verification:
-      status: verified
-      textHash: "ed4ef1d1bd88"
-      checkedAt: 2026-12-10
-      notes:
-        - The 23% and 6% come from a 2010 national survey; the Oregon figures come from surveys after 1998, known second-hand. The Oregon pilot (Washington County, 2000) was preliminary. "No evidence" reports an absence of known cases, not a study that searched for them; no study here measures coercion of mail voters directly, which is the crux on undetected fraud. The earlier comparison with passers-by at polling places was cut, since a passer-by cannot use what they see to pay or punish a voter.
-  - heading: Many voters distrust the mail count, so its rules must be ones both parties accept
-    visual:
-      cite: "#chart-pew-count-by-mode/mail-confidence-by-party"
-      kind: series
-      title: Confidence in mail and in-person counts
-    citations:
-      - phrase: fewer voters trusted the mail count than the in-person count
-        href: "#chart-pew-count-by-mode/mail-below-in-person"
-      - phrase: no more than 42% of Republican voters have trusted it
-        href: "#chart-pew-count-by-mode/mail-confidence-by-party"
-      - phrase: Republicans' confidence in elections fell to a new low in 2020, amid then-President Trump's public questioning of mail voting
+              - 2026-10 | Oct ’26 | In person | 79 | 81 | 84
+              - 2026-10 | Oct ’26 | By absentee or mail-in ballot | 53 | 64 | 42
+      - phrase: as 47 states and DC already allow, and see it arrive and be accepted
         quotes:
-          - id: gallup-2022-incumbent-party-more-confident
-            highlight: In 2020, amid then-President Donald Trump's public questioning of the validity of mail voting in the upcoming election, Republicans' confidence in voting integrity dropped to a new low of 44%, while Democrats' confidence remained high
-      - phrase: Democrats' confidence in the mail count fell too, from 85% in 2024 to 64% in 2026
+          - id: npr-2024-ballot-tracking-and-drop-box-security
+            highlight:
+              - You can track your ballot in 47 states and D.C.
+              - getting notifications when their ballot has arrived back at the elections office, and whether it's been accepted.
+      - phrase: Drop boxes should be fixed down, sealed, watched by camera and emptied by teams from both parties
         quotes:
-          - id: pew-2026-mail-voters-trust-mail-count
-            highlight: 64% of Democratic voters say they are confident mail and absentee votes will be counted as voters intend – down from 88% in the 2022 midterm elections and 85% among Kamala Harris’ voters in the 2024 presidential election.
-      - phrase: voters trust results less when they oppose the rules used
+          - id: npr-2024-ballot-tracking-and-drop-box-security
+            highlight: As a rule, Danetz says, drop boxes are securely mounted if they're in an unstaffed location, often with some type of surveillance. They have tamper-proof seals, and when it's time to remove ballots, she adds, that work is usually done by bipartisan teams.
+      - phrase: cameras on Bridgeport's drop boxes helped expose ballot stuffing there in 2023
+        quotes:
+          - id: ct-mirror-2023-bridgeport-primary-rerun-ordered
+            highlight:
+              - a video surfaced of Democratic Town Committee vice chairwoman Wanda Geter-Pataky apparently placing multiple absentee ballots into one of the four absentee ballot drop boxes in the city.
+              - 2,100 hours of surveillance videos of the city's four drop boxes show only about 420 people placing ballots in them.
+      - phrase: campaigners should be banned from handling ballots, as a bipartisan commission urged
+        quotes:
+          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
+            highlight: The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.
+      - phrase: voters trust results less under rules they oppose
         quotes:
           - id: election-law-blog-2026-rule-agreement-shapes-confidence
             highlight: Observational and experimental analyses consistently reveal that voters are less likely to express confidence in election results conducted using procedures they oppose.
     verification:
       status: verified
-      textHash: "8ad5b5943f3c"
-      checkedAt: 2026-12-10
+      textHash: "5f9afbc38f75"
+      checkedAt: 2026-12-11
       notes:
-        - Gallup measures confidence in the accuracy of elections overall, not in the mail count, and "amid" reports timing, not a measured cause. "Republican" and "Democratic" voters are Pew's supporters of each party's candidates; the 2024 Democratic figure is Harris voters. Clinton's study (APSR, 2026) finds the rule effect largest for voter ID and among Republicans and independents. No study here shows which mail rules would raise the losing side's confidence.
-  - heading: So states should be free to mail every voter a ballot, under rules both parties can trust
-    citations:
-      - phrase: Democrats now vote by mail far more than Republicans
-        quotes:
-          - id: mit-election-lab-2025-mail-use-by-party
-            highlight: Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans.
-      - phrase: campaigners should be banned from handling ballots, as a bipartisan commission urged
-        quotes:
-          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
-            highlight: The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.
-    verification:
-      status: verified
-      textHash: "f042c5fe70b9"
-      checkedAt: 2026-12-10
-      notes:
-        - The commission urged stopping candidates and party workers from handling absentee ballots; it did not back mail voting for all. Ballot tracking was dropped from the remedy, since no card supports it. "Every state should let any voter vote by mail" is addressed to states, not a call for a national rule.
+        - The stance changed at the editor's decision (round 3) from "states should be free to" mail every voter a ballot to "every state should". The rules named are the ones a source here describes; none is shown by a study to raise trust or cut fraud, so the text says what each lets voters and parties check, not what it achieves. Tracking shows that a ballot arrived and was accepted, not who filled it in. Drop boxes were also attacked in 2024 (incendiary devices in Portland and Vancouver, Washington, damaged hundreds of ballots; same NPR page). The Bridgeport video shows a drop box used for the scheme as well as cameras exposing it. "Congress should neither impose it nor ban it" is a remedy, not an empirical claim; the reason given is the Clinton finding on rules voters oppose. "Every proven scheme ... was confined to one city or district" cites two of the schemes from card 7; the full list is there.
