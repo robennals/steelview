@@ -147,7 +147,8 @@ figure:
       values: {english: 100, women: 42.9}
       detail: "Few residents born here arrived before 1991, so the English share rests on few people."
 observationMarks:
-  english-lags-by-country: {rows: ["Bangladesh", "Pakistan", "Turkey", "China", "Ireland", "Nigeria", "Jamaica"]}
+  english-lags-by-country: {rows: ["Bangladesh", "Pakistan", "Turkey", "China", "Iraq", "Iran", "Poland"]}
+  measures-fall-on-many-countries: {rows: ["China", "Turkey", "Hong Kong", "India", "Afghanistan", "Iraq", "Iran", "Somalia", "Born in the UK"]}
   women-work-by-country: {rows: ["Afghanistan", "Bangladesh", "Iraq", "Pakistan", "Poland", "Philippines", "Australia", "Born in the UK"]}
   born-in-pakistan-bangladesh-mostly-muslim: {rows: ["Pakistan", "Bangladesh", "Iraq", "Afghanistan", "Turkey", "China"]}
   snapshot-not-cause: {whole: true}
@@ -156,11 +157,15 @@ observationMarks:
 
 ### Thirty years on, English still differs widely by country of birth {#integration-by-country-of-birth--english-lags-by-country}
 
-Of residents who came before 1991, about a third of those born in China, and about one in four born in Bangladesh, Pakistan or Turkey, could not speak English well or at all in 2021. Almost everyone born in Ireland, Nigeria or Jamaica had good English. Across the ten largest countries of birth, the ONS finds that people who arrived longer ago more often have English as their main language. [1](#source-integration-by-country-of-birth-1) [2](#source-integration-by-country-of-birth-2)
+Of residents who came before 1991, about a third of those born in China, and about one in four born in Bangladesh, Pakistan or Turkey, could not speak English well or at all in 2021, against fewer than one in twenty-five born in Iraq, Iran or Poland, where English is not the main language, and almost no one born in Ireland, Nigeria or Jamaica. Across the ten largest countries of birth, the ONS finds that people who arrived longer ago more often have English as their main language. [1](#source-integration-by-country-of-birth-1) [2](#source-integration-by-country-of-birth-2)
 
 ### Women's work differs widely by country of birth {#integration-by-country-of-birth--women-work-by-country}
 
 Fewer than a third of women aged 16 to 64 born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in March 2021, against about four in five born in Poland, the Philippines or Australia, and about seven in ten born in the UK. [3](#source-integration-by-country-of-birth-3)
+
+### English and women's work fall short for many countries, not only mainly Muslim ones {#integration-by-country-of-birth--measures-fall-on-many-countries}
+
+Besides Bangladesh, Pakistan and Turkey, English lags most for earlier arrivals born in China, about a third of whom lack good English, and next for those born in Hong Kong or India, about one in six, against about one in fourteen of all who were born abroad and came before 1991. Fewer than half of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan, and in Somalia, Iran, Turkey or China, were in work, against about seven in ten women born in the UK. Of residents here born in China or Hong Kong, almost none are Muslim; of those born in India, about one in ten; and of those born in Iran, about one in three. [2](#source-integration-by-country-of-birth-2) [3](#source-integration-by-country-of-birth-3) [4](#source-integration-by-country-of-birth-4)
 
 ### Most residents born in Pakistan or Bangladesh are Muslim {#integration-by-country-of-birth--born-in-pakistan-bangladesh-mostly-muslim}
 

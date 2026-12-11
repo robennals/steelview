@@ -1360,7 +1360,7 @@ figure:
       year: "2021"
       sources: [8]
 observationMarks:
-  rates-vary-by-nationality: {rows: ["Albania", "Iraq", "Afghanistan", "Pakistan", "India", "China"]}
+  rates-vary-by-nationality: {rows: ["Albania", "Iraq", "Afghanistan", "Iran", "Jamaica", "Zimbabwe", "Bangladesh", "Pakistan", "India", "China"]}
   afghan-sex-offence-rate: {rows: ["Afghanistan", "Middle East and north Africa", "Sub-Saharan Africa", "European Union", "East Asia and Oceania"]}
   offence-types-differ: {rows: ["Drug offences", "Sexual offences", "Violence against the person", "Public order offences", "All offences"]}
   sex-offence-gap-narrowed: {rows: ["2012", "2013", "2014", "2015", "2024"]}
@@ -1384,7 +1384,7 @@ In 2020–22, after adjusting for age and sex, Afghan nationals were cautioned o
 
 ### Rates vary widely by nationality {#conviction-rates-by-origin--rates-vary-by-nationality}
 
-Per head of population in 2021, Albanian citizens were cautioned or convicted at 13 times the British rate, Iraqis at 6.5 times and Afghans at 4.2 times; Pakistani citizens were at 0.81 times, Indians at 0.44 and Chinese at 0.24. [8](#source-conviction-rates-by-origin-8) The Migration Observatory says Albania's population is probably undercounted, so its true rate may be "substantially lower". [8](#source-conviction-rates-by-origin-8) Among the 50 largest nationalities, Albanians, Iraqis and Afghans were over-represented in convictions and Indians, Pakistanis, French and Chinese under-represented. [3](#source-conviction-rates-by-origin-3)
+Per head of population in 2021, Albanian citizens were cautioned or convicted at 13 times the British rate, Iraqis at 6.5 times, Afghans at 4.2 times, Iranians at 4.0 times, Jamaicans at 3.4 times and Zimbabweans at 3.3 times; Bangladeshi citizens were at 0.91 times, Pakistani citizens were at 0.81 times, Indians at 0.44 and Chinese at 0.24. [8](#source-conviction-rates-by-origin-8) The Migration Observatory says Albania's population is probably undercounted, so its true rate may be "substantially lower". [8](#source-conviction-rates-by-origin-8) Among the 50 largest nationalities, Albanians, Iraqis and Afghans were over-represented in convictions and Indians, Pakistanis, French and Chinese under-represented. [3](#source-conviction-rates-by-origin-3)
 
 ### Drug and sex offences run above the British rate, violence and public order below {#conviction-rates-by-origin--offence-types-differ}
 

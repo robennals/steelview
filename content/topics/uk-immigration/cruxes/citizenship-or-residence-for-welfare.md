@@ -5,7 +5,7 @@ kind: priority
 divides: [cultural-cost, contribute-and-earn, blame-underinvestment]
 positions:
   - viewpoint: cultural-cost
-    holds: "The welfare state belongs to its members, and newcomers should become members only once they have shown they have integrated."
+    holds: "Settlement, which opens up benefits on citizens' terms, should be earned by new arrivals with good English, steady work and a clean record."
   - viewpoint: contribute-and-earn
     holds: "A share of the welfare state should be earned by working and paying in."
   - viewpoint: blame-underinvestment
