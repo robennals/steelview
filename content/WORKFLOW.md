@@ -495,7 +495,9 @@ holder of that view would find it better argued than their own version
   reason. Where the evidence cannot carry the main reason as fact, state it
   as the viewpoint's value or belief, concede what the data shows, and flag
   it to the editor, rather than narrowing the viewpoint to the parts that are
-  easy to prove. Give the editor the rewrite with each change
+  easy to prove. Don't cut evidence for the main reason to reach a card
+  count: there is no limit on cards, only the 120 words for a card with a
+  visual. Give the editor the rewrite with each change
   shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
