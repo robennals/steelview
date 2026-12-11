@@ -501,6 +501,20 @@ holder of that view would find it better argued than their own version
   follows from what is cited, and a chart's whole range supports what is said
   about it. Open each footnote: its quotes must say what the pill says. A pill
   to data the card already shows is clutter; take it out.
+- **Research a premise before calling it a value.** Where a premise sounds
+  like belief but a body of work bears on it ("a country's culture, not its
+  land, explains its success"), find that work and cite it. Only what no
+  evidence can settle is the viewpoint's value.
+- **Check that two figures measure the same people before setting one
+  against the other.** Convictions by nationality count only foreign
+  citizens; an inquiry into offenders of a given heritage counts mostly
+  British citizens. Explain the difference in the text rather than offering
+  one as the answer to the other.
+- **A stand-in measure is fine where direct data don't exist.** Polls in the
+  countries people come from can stand for the culture they bring, if
+  evidence shows that culture travels with migrants. State that link,
+  concede its limit briefly, and send the remaining doubt to a crux, rather
+  than dropping the measure.
 - **Run a hostile-reader review.** Once a viewpoint's text and links are
   settled, give it to a fresh reviewer subagent, one per viewpoint, with
   the [Brief for a hostile reader](#brief-for-a-hostile-reader). A fresh agent
@@ -520,7 +534,10 @@ holder of that view would find it better argued than their own version
   outlook and behaviour to ones that are merely easy to get (exam results
   standing in for culture, say). Each fix report starts with the main reason,
   before and after, and names any claim that a cut card or quote leaves
-  unsupported. Give the editor the rewrite with each change
+  unsupported. Before cutting evidence as off the point, check whether it
+  supports the main reason another way: offending by people born in Britain
+  is off the point for a case about arrivals, but it is the point for a case
+  that cultures persist. Give the editor the rewrite with each change
   shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
