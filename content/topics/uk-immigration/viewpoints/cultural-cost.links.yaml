@@ -5,10 +5,11 @@
 summary:
   verification:
     status: verified
-    textHash: "36c47b17ff57"
+    textHash: "43fde62e5d6f"
     checkedAt: 2026-12-11
     notes:
       - 'The first sentence is the viewpoint''s value, in the editor''s words (intellectual daring, eccentricity, intellectual humility, tolerance of difference, willingness to try things). "Newcomers take it on by speaking, living and marrying among other Britons" is the viewpoint''s premise joining the value to its measures; card 5 states it as the case''s belief and gives the one longitudinal study found (Kalmijn and Kraaykamp, the Netherlands), which supports the neighbours-and-friends half. No British study of this was found, and none on intermarriage. "Decades on, fewer speak English well" is card 4 (arrivals before 1991, by country of birth); "more live apart and few marry out" is card 5 (segregation index and partners of another ethnic group, 2011, by ethnic group). Round 3 second fix: "learn English later" became "decades on, fewer speak English well", since one census cannot show when people learned it.'
+      - 'Round 4 (editor''s decisions): national identity is dropped; the summary now names the measures the editor chose, in the order of the cards: where people live and whom they marry (card 2), English and women''s work (card 3), attitudes (card 1, "less tolerant") and offending ("offend far more": card 5, Afghan nationals'' sex-offence rate, age- and sex-adjusted, seven times the British rate in 2020–22; card 6, Denmark). "Living, working and marrying" replaces "speaking, living and marrying", as women''s work is a measure; it is the viewpoint''s premise, stated as a belief in card 2.'
 cards:
   - heading: Britain's culture prizes daring, eccentricity and tolerance, and on tolerance many British Muslims differ sharply
     visual:
@@ -36,6 +37,212 @@ cards:
         - 'The list of attitudes, "a culture worth keeping" and "a country may protect such a culture" are the viewpoint''s values. Round 3 second fix: "This case believes these attitudes are rare in the world" was cut; no source measures it and the conclusion does not need it. Tolerance is the one trait the topic''s sources measure by group in Britain; the others (daring, eccentricity, humility, willingness to try things) are not measured by group or country in any source found.'
         - 'Round 3 second fix: the card now leads with the poll its chart plots (J.L. Partners for the Henry Jackson Society, 2024, online: 28% of British Muslims and 62% of the public said outlawing homosexuality would be undesirable). The 2015 homosexuality figure (52% disagreed and 18% agreed, against 11% of the public, ICM for Channel 4) is no longer in the text; it is in the chart''s observation. The 2015 figure the text now gives is a second attitude measured by group, on equality between the sexes: 39% of Muslims agreed that wives should always obey their husbands, against 5% of the British population, from the same ICM poll as assessed by the Casey Review, which judged it valid for areas at least 20% Muslim (45% of British Muslims live there).'
         - 'Conceded and answered: many Christians also think being gay wrong (40% of Anglicans and 35% of Catholics, 2013), but that measures a moral view, not support for a ban, which is what the 2024 question measures. Card 5 applies the same test to young British Muslims. Not in the text: the polls are by religion, not country of birth, and countries the remedy''s other measures favour (Nigeria, Ghana) are also socially conservative at home; no source in the topic measures these attitudes among their arrivals here. So the conclusion adds attitudes as a measure only "where polls can tell".'
+  - heading: This case holds that a culture passes on through neighbours, friends and marriage, and Pakistani and Bangladeshi Britons lived most apart in 2011
+    visual:
+      cite: "#chart-integration-by-ethnic-group/pakistani-bangladeshi-most-separate,south-asian-partners-least-mixed"
+      kind: barChart
+      title: Integration by ethnic group
+    citations:
+      - phrase: A Dutch study following the children of Moroccan and Turkish immigrants found those with Dutch friends and neighbours grew more liberal about sex and marriage
+        quotes:
+          - id: kalmijn-kraaykamp-2018-social-mixing-fosters-liberal-values
+            highlight:
+              - Social integration, as exemplified by having contacts with majority neighbours (b = −.090), and having majority friends (b = −.190), does foster the adoption of more liberal values.
+              - they are clearly not fully explained by reverse causality, with liberal values leading to more integration.
+              - So, cultural change is predominately nurtured by social mixing, and not so much by migrants being economically successful.
+          - id: kalmijn-kraaykamp-2018-second-generation-sample-and-findings
+            highlight: Employing Dutch longitudinal information on 1250 second-generation Moroccan and Turkish migrants we investigate cultural assimilation using attitude questions on marriage and sexuality (including measures of homophobia).
+      - phrase: In 2011, Pakistani and Bangladeshi people were the most residentially segregated ethnic groups
+        quotes:
+          - id: casey-2016-segregation-highest-pakistani-bangladeshi
+            highlight: levels of residential segregation are highest for Pakistani and Bangladeshi ethnic populations relative to other ethnic groups;
+      - phrase: the minorities least likely to have a partner of another group
+        quotes:
+          - id: ons-2014-bangladeshi-pakistani-least-in-inter-ethnic-couples
+            highlight:
+              - White British couples were the least likely to be in an inter-ethnic relationship with around 1 in 25 (4%). This in part reflects that the White British group are the largest group (81% of the overall population) and as such have a greater opportunity to be in a relationship with someone who is also White British.
+              - The next least likely were Bangladeshi (7%), Pakistani (9%) and Indian (12%).
+      - phrase: Segregation has fallen for every group since
+        quotes:
+          - id: catney-2023-segregation-declined-for-all-groups
+            highlight: "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
+      - phrase: over nine in ten people here born in Pakistan or Bangladesh belong to them
+        href: "#chart-integration-by-ethnic-group/ethnic-group-stands-for-origin"
+      - phrase: One small 2009 study found young British Muslims the most disapproving of homosexuality, yet 74% would allow same-sex unions
+        quotes:
+          - id: kashyap-lewis-2012-muslim-youth-conservative-on-homosexuality
+            highlight: Notably, Muslim youth are the most conservative when it comes to the morality of homosexuality, falling even slightly more conservative than their elders. However, when it comes to the public policy question of gay marriage, a majority (74 percent) support legalizing either same-sex marriage or same-sex civil unions.
+          - id: kashyap-lewis-2012-survey-sample-method
+            highlight: A total of 480 interviews were completed. The survey had an overall high rate of non-response at 79 percent.
+    verification:
+      status: verified
+      textHash: "f67e008a775a"
+      checkedAt: 2026-12-11
+      notes:
+        - 'Round 3 second fix, the core link (review finding B1): "This case believes people take on a culture by living among, talking with and marrying into those who hold it" is the viewpoint''s premise joining the values in card 1 to the measures of English, neighbourhoods and partners. It is stated as a belief because no British study tests it. The evidence: Kalmijn and Kraaykamp (2018) followed 1,250 second-generation Moroccan and Turkish people in the Netherlands across two waves (NELLS). Those with native Dutch friends and frequent contact with Dutch neighbours held more liberal values on homosexuality, sex before marriage, cohabitation and divorce, and the effect held in the panel model, so it is "not fully explained by reverse causality". Jobs and income had no lasting effect. The text says "grew more liberal" for this panel result.'
+        - 'What the same study shows that cuts the other way or limits it: the strongest single influence was the parents'' religious orthodoxy, which the children''s own mixing hardly mediated; the effects of mixing were smaller in the panel model than in the cross-section; it is the Netherlands, not Britain; and it measures friends and neighbours, not marriage. It also found children of parents who were poorly integrated socially and culturally were more conservative, which fits the premise. No study of intermarriage and attitudes, and none in Britain, was found.'
+        - 'Segregation: index of dissimilarity across wards, 2011, Pakistani 70, Bangladeshi 67, Black Caribbean 62, Black African 59, Indian 57, White 56, Chinese 42 (Catney 2015, as charted in the Casey Review 2016). The 2021 values by group exist only as a chart image, so the heading says "in 2011". Partners: of people living as a couple in 2011, Bangladeshi 7%, Pakistani 9%, Indian 12%, Black African 22%, Chinese 31%, Black Caribbean 43%; White British 4%, lowest of all, which the ONS says partly reflects that group''s size; the text says "the minorities least likely", and the chart shows White British. Partners count cohabiting couples, not only marriage.'
+        - 'Counter-evidence reported in the text: segregation fell for every group from 1991 to 2021 (Catney 2023).'
+        - 'Round 4 (editor''s decision): national identity is dropped from this viewpoint entirely, as neither important nor an accurate measure, since claiming two identities is more socially acceptable for some groups than others. The identity series and its observations were removed from the integration-by-ethnic-group and integration-by-country-of-birth charts, which no other viewpoint or crux uses; their quotes moved to extra-quotes.'
+        - 'Round 4, ethnic group as a stand-in for origin: segregation, partners and the 2022 employment gap are published by ethnic group, while the limits are set by country. Census 2021 (ethnic group by country of birth, England and Wales): 94.3% of residents born in Pakistan were in the Pakistani group and 98.0% of those born in Bangladesh in the Bangladeshi group; of the Pakistani group, 59.2% were born in the UK and 37.0% in Pakistan; of the Bangladeshi group, 55.0% in the UK and 41.5% in Bangladesh. The census does not record parents'' country of birth, so it cannot confirm where UK-born members'' families came from; the chart observation says so. The text says "over nine in ten" for the country-to-group direction, which holds for both.'
+        - 'Round 3 second fix (B3): the text reports the one study of young British Muslims (Kashyap and Lewis; fieldwork 2009, 480 interviews in areas at least 10% Muslim, 79% non-response), which cuts both ways: the most conservative of the groups compared on the morality of homosexuality, slightly more so than their elders, yet 74% for legal same-sex marriage or civil unions. By the test card 1 applies to Christians, that is a moral view more than a wish to ban. Whether the British-born share the attitudes card 1 values is left open, as the crux do-differences-by-origin-persist.'
+  - heading: Decades after arriving, English still differs widely by country of birth, and so does women's work
+    visual:
+      cite: "#chart-integration-by-country-of-birth/english-lags-by-country,women-work-by-country"
+      kind: barChart
+      title: Integration by country of birth
+    citations:
+      - phrase: Of people who came before 1991, about a third born in China, and one in four born in Bangladesh, Pakistan or Turkey, do not speak English well, against almost none born in Ireland, Nigeria or Jamaica
+        href: "#chart-integration-by-country-of-birth/english-lags-by-country"
+      - phrase: Fewer than a third of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in 2021, against four in five born in Poland, the Philippines or Australia
+        href: "#chart-integration-by-country-of-birth/women-work-by-country"
+      - phrase: Among Pakistani and Bangladeshi Britons far fewer women than men work, and a government commission gave cultural and religious reasons for the difference
+        quotes:
+          - id: dwp-2023-pakistani-bangladeshi-gender-gap
+            highlight:
+              - The report of the Commission on Race and Ethnic Disparities shows that
+              - The report cites cultural religious reasons for the differences between men and women in employment rates in the combined Pakistani and Bangladeshi ethnic group – 75% for men compared, with 46% for women in 2022.
+    verification:
+      status: verified
+      textHash: "b069b09a146c"
+      checkedAt: 2026-12-11
+      notes:
+        - 'From Census 2021 custom tables (ONS "Create a custom dataset"), for every country of birth in the census''s 60-category grouping, so no country is picked out. Of arrivals before 1991, the share who cannot speak English well or at all is 34.8% for China, 24.6% for Bangladesh and Turkey and 22.8% for Pakistan, against 0.1% (Ireland, Jamaica) and 0.4% (Nigeria). Women aged 16–64 in work, all arrival years: Afghanistan 24.9%, Bangladesh 28.5%, Iraq 29.9%, Pakistan 30.9%; Poland 79.9%, Philippines 80.6%, Australia 80.3%; UK-born 68.5%.'
+        - 'Round 3 second fix: women''s work is now one of the remedy''s measures (the conclusion), and the card says why it matters: the gap is among women (75% of Pakistani and Bangladeshi men in work in 2022, 46% of women, Annual Population Survey), and the Commission on Race and Ethnic Disparities, set up by the government, gave cultural and religious reasons for it. It bears on equality between the sexes, which card 1 measures with the "wives should obey" figure. "Without English, people cannot join in the life of the country" is the viewpoint''s judgment. "For some, thirty years have not been enough to learn it" was cut: the chart shows who does not speak English well, not who tried, and is not adjusted for age.'
+        - 'Reported whichever way it cuts: earlier arrivals born in Iraq, North Africa and the Middle East score high on English but low on women''s work, so adding the measure counts against them; the conclusion says the limits would fall on Iraq and Afghanistan for women''s work.'
+        - The figures are one census, during the pandemic, not adjusted for age, route of entry or years in Britain. The conclusion states the premise that a country's next arrivals fare like its earlier ones, and answers it by following recent arrivals too.
+  - heading: Fear of seeming racist helped let gangs abuse children for years, so Britain must record who offends
+    visual:
+      cite: "#quote-alexis-jay-2014-most-perpetrators-described-as-asian,crowther-2022-police-nervous-about-race,iicsa-2022-political-correctness-may-inhibit-data,casey-2025-organisations-avoided-ethnicity-topic"
+      kind: quotes
+      title: What did inquiries find about fear of seeming racist?
+    citations:
+      - phrase: Inquiries in four towns described most of the men who abused children as Asian, or of Pakistani or southern Asian heritage
+        quotes:
+          - id: alexis-jay-2014-rotherham-pakistani-population-3-percent
+            highlight: In Rotherham, the majority of known perpetrators were of Pakistani heritage including the five men convicted in 2010.
+          - id: crowther-2022-names-unreliable-guide-to-ethnicity
+            highlight: the evidence plainly shows that the majority of CSE suspects in Telford during my Terms of Reference were men of southern Asian heritage
+          - id: newsam-ridgway-2024-asian-as-recorded-description
+            highlight: We have throughout much of this report used the term ‘Asian’ as this was how the ethnic origin of the suspected perpetrators was most commonly described in the contemporaneous records we have considered.
+          - id: newsam-ridgway-2022-most-offenders-british-asian
+            highlight: It stated that the majority of offenders were British Asian men
+      - phrase: In Rotherham, about 1,400 children were abused
+        quotes:
+          - id: alexis-jay-2014-about-1400-children-exploited
+            highlight: Our conservative estimate is that approximately 1400 children were sexually exploited over the full Inquiry period, from 1997 to 2013.
+      - phrase: police treated many victims with contempt
+        quotes:
+          - id: alexis-jay-2014-scale-underplayed-police-gave-no-priority
+            highlight: the Police gave no priority to CSE, regarding many child victims with contempt and failing to act on their abuse as a crime
+      - phrase: Staff there were nervous of naming the offenders' ethnicity, and some were told not to
+        quotes:
+          - id: alexis-jay-2014-most-perpetrators-described-as-asian
+            highlight: Several staff described their nervousness about identifying the ethnic origins of perpetrators for fear of being thought racist; others remembered clear direction from their managers not to do so.
+      - phrase: In Telford, nervousness about race made police reluctant to police parts of the town
+        quotes:
+          - id: crowther-2022-police-nervous-about-race
+            highlight: WMP allowed a nervousness about race to become prevalent among officers, and that this led to a reluctance to police parts of Wellington, in particular.
+      - phrase: A national audit found many organisations avoiding the subject for fear of seeming racist
+        quotes:
+          - id: casey-2025-organisations-avoided-ethnicity-topic
+            highlight: we found many examples of organisations avoiding the topic altogether for fear of appearing racist
+      - phrase: the ethnicity of about two-thirds of suspects was not known or declared
+        quotes:
+          - id: casey-2025-ethnicity-unknown-changes-breakdown
+            highlight:
+              - Ethnicity | Number | Percentage
+              - Not declared | 4,404 | 66%
+          - id: iicsa-2022-no-area-kept-ethnicity-data
+            highlight: Poor or non-existent data collection makes it impossible to know whether any particular ethnic group is over‑represented as perpetrators of child sexual exploitation by networks.
+    verification:
+      status: verified
+      textHash: "5f34f2641774"
+      checkedAt: 2026-12-11
+      notes:
+        - 'Round 3 second fix (B7): Rotherham is narrowed to what the Jay inquiry found, that staff were nervous of naming the offenders'' ethnicity and some were told not to. Jay was also "confident that ethnic issues did not influence professional decision-making in individual cases", so the claim that fear held officials back from acting now rests on Telford (police reluctant to police parts of Wellington, a district of Telford, out of nervousness about race) and the national audit. "A law enforced more gently for one community" follows those.'
+        - The inquiries describe ethnicity or heritage, not nationality or immigration status, so this card argues for recording who offends and for equal enforcement of the law, not for admitting fewer people. The conclusion now asks for country of birth and immigration status to be recorded too (B8), so the records can bear on limits set by country. The recording figure (66% not declared) is for the national group-based abuse dataset the audit reworked (2023); the text no longer adds "so those figures cannot show whether any group is over-represented" for length, but the IICSA quote cited with it says so.
+        - The heading says fear "helped" let the abuse go on, and the text names another cause, Rotherham police's contempt for many victims. The same reports also found investigations under-resourced; Oldham's review found no evidence of a cover-up. Jay also notes that across the UK the greatest numbers of perpetrators of child sexual exploitation are white men; the card is about how these gangs were handled, not about who offends most overall.
+        - '"A law enforced more gently for one community is not a shared law" is the viewpoint''s value judgment.'
+  - heading: Some nationalities are convicted of sex offences far more often, and the government has fought to keep fuller figures back
+    visual:
+      cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
+      kind: estimateRange
+      title: Conviction rates by nationality
+    citations:
+      - phrase: After adjusting for age and sex, Afghan nationals in England and Wales were cautioned or convicted of sex offences at an estimated seven times the British rate in 2020 to 2022
+        quotes:
+          - id: telegraph-2026-afghans-seven-times-sex-crime-rate
+            highlight:
+              - The analysis by The Economist focused on the three years from 2020 to 2022, the most recent for which data were available. After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed.
+              - It was based on Ministry of Justice (MoJ) data for cautions and convictions in England and Wales, split by offenders' nationality
+      - phrase: people from the Middle East and north Africa at about three times
+        quotes:
+          - id: telegraph-2026-economist-says-rate-uncertain
+            highlight: Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons
+      - phrase: Across all offences, foreign nationals are convicted at about the British rate
+        quotes:
+          - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
+            highlight: non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
+      - phrase: Indians, Pakistanis and Chinese less often
+        quotes:
+          - id: migration-observatory-2026-conviction-rates-vary-by-nationality
+            highlight: Among the 50 largest individual nationalities, some were underrepresented in the convictions data, including Indians, Pakistanis, French, and Chinese.
+      - phrase: these figures are by nationality, not origin, so migrants who become British count as British
+        quotes:
+          - id: migration-observatory-2026-naturalised-counted-as-british
+            highlight: Note that naturalised citizens (i.e., people who migrated to the UK and later acquired British citizenship) are recorded as British in these statistics. Government crime statistics do not include any information on country of birth.
+      - phrase: the analysts call the Afghan figure uncertain because a few serial offenders could skew it
+        quotes:
+          - id: telegraph-2026-economist-says-rate-uncertain
+            highlight: 'However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."'
+      - phrase: the Ministry of Justice appealed a ruling against its refusal to release convictions by nationality
+        quotes:
+          - id: ico-2026-moj-refused-convictions-by-nationality
+            highlight:
+              - The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups.
+              - The Ministry of Justice (the MoJ) refused to provide the requested information
+              - The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
+          - id: london-loves-business-2026-moj-fights-foreign-crime-data-release
+            highlight:
+              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
+              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
+    verification:
+      status: verified
+      textHash: "01734f81d8f6"
+      checkedAt: 2026-12-11
+      notes:
+        - 'Round 4: restored on the editor''s decision (it had been cut only to keep to 8 cards). Offending is now one of the remedy''s measures. The editor''s three concessions are in the text: the figures are by nationality, not origin (naturalised citizens count as British, and no crime statistics record country of birth); they are uncertain; and the Ministry of Justice fought their release (it refused the request, the Information Commissioner ruled in June 2026 that it must release counts of five or more, and it appealed to the First-tier Tribunal).'
+        - 'The editor''s brief says "the ranges from chance alone are wide". The chart draws chance ranges for the other comparisons but not for the five sex-offence groups read from The Economist''s chart, whose confidence intervals are not reproduced, so no source gives the width of the Afghan range. The text uses what the source does say: The Economist calls the figure "still uncertain" and says a few serial offenders, or quirks in reporting and detection, could skew it. The Telegraph reports 409 Afghan sex offences over 15 years, so the figure rests on few cases.'
+        - 'Reported whichever way it cuts: across all offences foreign nationals are cautioned or convicted at about their share of the adult population (13.1% in 2024), and less often once age is allowed for; among the 50 largest nationalities, Indians, Pakistanis and Chinese are under-represented (Pakistani citizens at 0.81 times the British rate per head in 2021, not age-adjusted). The conclusion says so, so the offending measure would not count against Pakistan. Foreign nationals'' sex-offence rate fell from 1.8–2.0 times the British rate in 2012–15 to 1.2 times in 2024 (on the chart); cut for length.'
+        - 'Nationality is the right unit for limits on new arrivals, who arrive as foreign nationals, but misses settled migrants who naturalise; that is why the conclusion asks for offending to be recorded and published by country of birth and immigration status too. The Middle East and north Africa figure is The Economist''s "three times", as The Telegraph quotes it; the chart plots the central estimate read from The Economist''s chart (about 3.5).'
+  - heading: In Denmark, men born to non-Western immigrants are convicted more often than the immigrants themselves
+    visual:
+      cite: "#chart-denmark-offending-by-origin/danish-gap-grows-in-generation-born-there"
+      kind: comparison
+      title: "Denmark: convictions by origin"
+    citations:
+      - phrase: the index does not correct for income or education
+        quotes:
+          - id: danish-justice-ministry-2025-age-adjusted-crime-index
+            highlight: "Figur 3: Alderskorrigeret kriminalitetsindeks, straffeloven, for 15-79årige, fordelt efter køn og herkomst, 2023"
+      - phrase: this group's rate has fallen
+        quotes:
+          - id: danish-justice-ministry-2025-descendants-overrepresented-caveats
+            highlight: denne gruppe er markant mindre kriminelt belastet i dag end tidligere i den forstand, at der er sket et fald i andelen, der bliver dømt for overtrædelse af straffeloven.
+      - phrase: Britain publishes no comparable figures
+        quotes:
+          - id: migration-observatory-2026-naturalised-counted-as-british
+            highlight: Government crime statistics do not include any information on country of birth.
+    verification:
+      status: verified
+      textHash: "ffef5557fdfb"
+      checkedAt: 2026-12-11
+      notes:
+        - 'Round 4: restored on the editor''s decision, leading with the editor''s key point. The index is age-corrected, men aged 15–79, Criminal Code convictions, 2023 (Danish Ministry of Justice research unit, Figure 3): descendants of non-Western immigrants 262, non-Western immigrants 158, descendants of Western immigrants 131, average 100, Danish origin 88, Western immigrants 85. The index figures are read off the card''s chart (danish-gap-grows-in-generation-born-there), so they carry no separate citation; the quote gives 262 in words.'
+        - '"The gap grows in the generation raised in the country, so it is hard to put down to the hardship of arriving" is the viewpoint''s inference, in the editor''s words. The doubter''s answer is that the rise is generic to the second generation, since first-generation migrants are selected; so the text adds that sons of Western immigrants also exceed the immigrants (131 against 85) but reach half the non-Western sons'' index. These are different groups in one year, not sons compared with their own fathers; the chart observation says so.'
+        - 'The editor''s four concessions are in the text: the index corrects for age only (the figure title says "alderskorrigeret", age-corrected; the chart note says it does not correct for income or education); "non-Western" lumps many countries together (the category''s plain reading; no quote is cited for it); the group''s conviction rate has fallen over time (the research unit says so); and Denmark is not Britain, which publishes no figures by country of birth or generation.'
+        - 'Not in the text, cut since round 3 for length: many of Denmark''s non-Western immigrants came as refugees or to join family, while two-thirds of Britain''s non-EU arrivals in 2025 came to work or study, so the figures show that a gap can last into the generation born in the country, not that it will in Britain. "Denmark is not Britain" stands for this.'
   - heading: Immigration reached its highest level on record from 2021 to 2024, despite years of promises to cut it
     visual:
       cite: "#chart-uk-migration/record-immigration-2021-to-2024"
@@ -90,131 +297,6 @@ cards:
       notes:
         - 'Round 3 second fix: the "main language" sentence (37% of recent arrivals against 84% of earlier ones) was cut. Main language is not fluency, and most recent arrivals without English as a main language speak it well; the remedy measures fluency, which the 11% against 4% gives.'
         - The figures are one 2021 snapshot by arrival period, not people followed over time, and the text says so; the last sentence stays a conditional. Earlier arrivals came from different countries, so the gap between periods is not only the effect of time (english-proficiency chart, "snapshot-not-cohort").
-  - heading: Decades after arriving, English still differs widely by country of birth, and so does women's work
-    visual:
-      cite: "#chart-integration-by-country-of-birth/english-lags-by-country,women-work-by-country"
-      kind: barChart
-      title: Integration by country of birth
-    citations:
-      - phrase: Of people who came before 1991, about a third born in China, and one in four born in Bangladesh, Pakistan or Turkey, do not speak English well, against almost none born in Ireland, Nigeria or Jamaica
-        href: "#chart-integration-by-country-of-birth/english-lags-by-country"
-      - phrase: Fewer than a third of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in 2021, against four in five born in Poland, the Philippines or Australia
-        href: "#chart-integration-by-country-of-birth/women-work-by-country"
-      - phrase: Among Pakistani and Bangladeshi Britons far fewer women than men work, and a government commission gave cultural and religious reasons for the difference
-        quotes:
-          - id: dwp-2023-pakistani-bangladeshi-gender-gap
-            highlight:
-              - The report of the Commission on Race and Ethnic Disparities shows that
-              - The report cites cultural religious reasons for the differences between men and women in employment rates in the combined Pakistani and Bangladeshi ethnic group – 75% for men compared, with 46% for women in 2022.
-    verification:
-      status: verified
-      textHash: "b069b09a146c"
-      checkedAt: 2026-12-11
-      notes:
-        - 'From Census 2021 custom tables (ONS "Create a custom dataset"), for every country of birth in the census''s 60-category grouping, so no country is picked out. Of arrivals before 1991, the share who cannot speak English well or at all is 34.8% for China, 24.6% for Bangladesh and Turkey and 22.8% for Pakistan, against 0.1% (Ireland, Jamaica) and 0.4% (Nigeria). Women aged 16–64 in work, all arrival years: Afghanistan 24.9%, Bangladesh 28.5%, Iraq 29.9%, Pakistan 30.9%; Poland 79.9%, Philippines 80.6%, Australia 80.3%; UK-born 68.5%.'
-        - 'Round 3 second fix: women''s work is now one of the remedy''s measures (the conclusion), and the card says why it matters: the gap is among women (75% of Pakistani and Bangladeshi men in work in 2022, 46% of women, Annual Population Survey), and the Commission on Race and Ethnic Disparities, set up by the government, gave cultural and religious reasons for it. It bears on equality between the sexes, which card 1 measures with the "wives should obey" figure. "Without English, people cannot join in the life of the country" is the viewpoint''s judgment. "For some, thirty years have not been enough to learn it" was cut: the chart shows who does not speak English well, not who tried, and is not adjusted for age.'
-        - 'Reported whichever way it cuts: earlier arrivals born in Iraq, North Africa and the Middle East score high on English and UK identity but low on women''s work, so adding the measure counts against them; the conclusion says the limits would fall on Iraq and Afghanistan for women''s work.'
-        - The figures are one census, during the pandemic, not adjusted for age, route of entry or years in Britain. The conclusion states the premise that a country's next arrivals fare like its earlier ones, and answers it by following recent arrivals too.
-  - heading: This case holds that a culture passes on through neighbours, friends and marriage, and Pakistani and Bangladeshi Britons lived most apart in 2011
-    visual:
-      cite: "#chart-integration-by-ethnic-group/pakistani-bangladeshi-most-separate,south-asian-partners-least-mixed,uk-born-identify-as-british"
-      kind: barChart
-      title: Integration by ethnic group
-    citations:
-      - phrase: A Dutch study that followed the children of Moroccan and Turkish immigrants found that those with Dutch friends and neighbours grew more liberal about sex and marriage
-        quotes:
-          - id: kalmijn-kraaykamp-2018-social-mixing-fosters-liberal-values
-            highlight:
-              - Social integration, as exemplified by having contacts with majority neighbours (b = −.090), and having majority friends (b = −.190), does foster the adoption of more liberal values.
-              - they are clearly not fully explained by reverse causality, with liberal values leading to more integration.
-              - So, cultural change is predominately nurtured by social mixing, and not so much by migrants being economically successful.
-          - id: kalmijn-kraaykamp-2018-second-generation-sample-and-findings
-            highlight: Employing Dutch longitudinal information on 1250 second-generation Moroccan and Turkish migrants we investigate cultural assimilation using attitude questions on marriage and sexuality (including measures of homophobia).
-      - phrase: In 2011, Pakistani and Bangladeshi people were the most residentially segregated ethnic groups
-        quotes:
-          - id: casey-2016-segregation-highest-pakistani-bangladeshi
-            highlight: levels of residential segregation are highest for Pakistani and Bangladeshi ethnic populations relative to other ethnic groups;
-      - phrase: the minorities least likely to have a partner of another group
-        quotes:
-          - id: ons-2014-bangladeshi-pakistani-least-in-inter-ethnic-couples
-            highlight:
-              - White British couples were the least likely to be in an inter-ethnic relationship with around 1 in 25 (4%). This in part reflects that the White British group are the largest group (81% of the overall population) and as such have a greater opportunity to be in a relationship with someone who is also White British.
-              - The next least likely were Bangladeshi (7%), Pakistani (9%) and Indian (12%).
-      - phrase: Segregation has fallen for every group since
-        quotes:
-          - id: catney-2023-segregation-declined-for-all-groups
-            highlight: "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
-      - phrase: nearly all their British-born children call themselves British
-        href: "#chart-integration-by-ethnic-group/uk-born-identify-as-british"
-      - phrase: one small 2009 study found young British Muslims the most disapproving of homosexuality, yet 74% would allow same-sex unions
-        quotes:
-          - id: kashyap-lewis-2012-muslim-youth-conservative-on-homosexuality
-            highlight: Notably, Muslim youth are the most conservative when it comes to the morality of homosexuality, falling even slightly more conservative than their elders. However, when it comes to the public policy question of gay marriage, a majority (74 percent) support legalizing either same-sex marriage or same-sex civil unions.
-          - id: kashyap-lewis-2012-survey-sample-method
-            highlight: A total of 480 interviews were completed. The survey had an overall high rate of non-response at 79 percent.
-    verification:
-      status: verified
-      textHash: "778a5af35197"
-      checkedAt: 2026-12-11
-      notes:
-        - 'Round 3 second fix, the core link (review finding B1): "This case believes people take on a culture by living among, talking with and marrying into those who hold it" is the viewpoint''s premise joining the values in card 1 to the measures of English, neighbourhoods, partners and identity. It is stated as a belief because no British study tests it. The evidence: Kalmijn and Kraaykamp (2018) followed 1,250 second-generation Moroccan and Turkish people in the Netherlands across two waves (NELLS). Those with native Dutch friends and frequent contact with Dutch neighbours held more liberal values on homosexuality, sex before marriage, cohabitation and divorce, and the effect held in the panel model, so it is "not fully explained by reverse causality". Jobs and income had no lasting effect. The text says "grew more liberal" for this panel result.'
-        - 'What the same study shows that cuts the other way or limits it: the strongest single influence was the parents'' religious orthodoxy, which the children''s own mixing hardly mediated; the effects of mixing were smaller in the panel model than in the cross-section; it is the Netherlands, not Britain; and it measures friends and neighbours, not marriage. It also found children of parents who were poorly integrated socially and culturally were more conservative, which fits the premise. No study of intermarriage and attitudes, and none in Britain, was found.'
-        - 'Segregation: index of dissimilarity across wards, 2011, Pakistani 70, Bangladeshi 67, Black Caribbean 62, Black African 59, Indian 57, White 56, Chinese 42 (Catney 2015, as charted in the Casey Review 2016). The 2021 values by group exist only as a chart image, so the heading says "in 2011". Partners: of people living as a couple in 2011, Bangladeshi 7%, Pakistani 9%, Indian 12%, Black African 22%, Chinese 31%, Black Caribbean 43%; White British 4%, lowest of all, which the ONS says partly reflects that group''s size; the text says "the minorities least likely", and the chart shows White British. Partners count cohabiting couples, not only marriage.'
-        - 'Counter-evidence reported in the text: segregation fell for every group from 1991 to 2021 (Catney 2023); of people born in the UK, 98.3% of the Pakistani and 98.2% of the Bangladeshi groups gave a UK national identity (alone or with another) in 2021, against 93.0% Black African, 93.7% Chinese and 71.6% White Irish. Earlier arrivals from Pakistan and Bangladesh also mostly give a UK identity (95.0%, against 39.4% born in Ireland), on the integration-by-country-of-birth chart; that clause was cut for length.'
-        - 'Round 3 second fix (B3): "a label is not an outlook", and the repeat of the 2015 poll (86% belonging, 52% against legal homosexuality), were cut. That poll could not separate the British-born. The text now reports the one study of young British Muslims (Kashyap and Lewis; fieldwork 2009, 480 interviews in areas at least 10% Muslim, 79% non-response), which cuts both ways: the most conservative of the groups compared on the morality of homosexuality, slightly more so than their elders, yet 74% for legal same-sex marriage or civil unions. By the test card 1 applies to Christians, that is a moral view more than a wish to ban. Whether the British-born share the attitudes card 1 values is left open, as the crux do-differences-by-origin-persist.'
-  - heading: Fear of seeming racist helped let gangs abuse children for years, so Britain must record who offends
-    visual:
-      cite: "#quote-alexis-jay-2014-most-perpetrators-described-as-asian,crowther-2022-police-nervous-about-race,iicsa-2022-political-correctness-may-inhibit-data,casey-2025-organisations-avoided-ethnicity-topic"
-      kind: quotes
-      title: What did inquiries find about fear of seeming racist?
-    citations:
-      - phrase: Inquiries in four towns described most of the men who abused children as Asian, or of Pakistani or southern Asian heritage
-        quotes:
-          - id: alexis-jay-2014-rotherham-pakistani-population-3-percent
-            highlight: In Rotherham, the majority of known perpetrators were of Pakistani heritage including the five men convicted in 2010.
-          - id: crowther-2022-names-unreliable-guide-to-ethnicity
-            highlight: the evidence plainly shows that the majority of CSE suspects in Telford during my Terms of Reference were men of southern Asian heritage
-          - id: newsam-ridgway-2024-asian-as-recorded-description
-            highlight: We have throughout much of this report used the term ‘Asian’ as this was how the ethnic origin of the suspected perpetrators was most commonly described in the contemporaneous records we have considered.
-          - id: newsam-ridgway-2022-most-offenders-british-asian
-            highlight: It stated that the majority of offenders were British Asian men
-      - phrase: In Rotherham, about 1,400 children were abused
-        quotes:
-          - id: alexis-jay-2014-about-1400-children-exploited
-            highlight: Our conservative estimate is that approximately 1400 children were sexually exploited over the full Inquiry period, from 1997 to 2013.
-      - phrase: police treated many victims with contempt
-        quotes:
-          - id: alexis-jay-2014-scale-underplayed-police-gave-no-priority
-            highlight: the Police gave no priority to CSE, regarding many child victims with contempt and failing to act on their abuse as a crime
-      - phrase: Staff there were nervous of naming the offenders' ethnicity, and some were told not to
-        quotes:
-          - id: alexis-jay-2014-most-perpetrators-described-as-asian
-            highlight: Several staff described their nervousness about identifying the ethnic origins of perpetrators for fear of being thought racist; others remembered clear direction from their managers not to do so.
-      - phrase: In Telford, nervousness about race made police reluctant to police parts of the town
-        quotes:
-          - id: crowther-2022-police-nervous-about-race
-            highlight: WMP allowed a nervousness about race to become prevalent among officers, and that this led to a reluctance to police parts of Wellington, in particular.
-      - phrase: A national audit found many organisations avoiding the subject for fear of seeming racist
-        quotes:
-          - id: casey-2025-organisations-avoided-ethnicity-topic
-            highlight: we found many examples of organisations avoiding the topic altogether for fear of appearing racist
-      - phrase: the ethnicity of about two-thirds of suspects was not known or declared
-        quotes:
-          - id: casey-2025-ethnicity-unknown-changes-breakdown
-            highlight:
-              - Ethnicity | Number | Percentage
-              - Not declared | 4,404 | 66%
-          - id: iicsa-2022-no-area-kept-ethnicity-data
-            highlight: Poor or non-existent data collection makes it impossible to know whether any particular ethnic group is over‑represented as perpetrators of child sexual exploitation by networks.
-    verification:
-      status: verified
-      textHash: "5f34f2641774"
-      checkedAt: 2026-12-11
-      notes:
-        - 'Round 3 second fix (B7): Rotherham is narrowed to what the Jay inquiry found, that staff were nervous of naming the offenders'' ethnicity and some were told not to. Jay was also "confident that ethnic issues did not influence professional decision-making in individual cases", so the claim that fear held officials back from acting now rests on Telford (police reluctant to police parts of Wellington, a district of Telford, out of nervousness about race) and the national audit. "A law enforced more gently for one community" follows those.'
-        - The inquiries describe ethnicity or heritage, not nationality or immigration status, so this card argues for recording who offends and for equal enforcement of the law, not for admitting fewer people. The conclusion now asks for country of birth and immigration status to be recorded too (B8), so the records can bear on limits set by country. The recording figure (66% not declared) is for the national group-based abuse dataset the audit reworked (2023); the text no longer adds "so those figures cannot show whether any group is over-represented" for length, but the IICSA quote cited with it says so.
-        - The heading says fear "helped" let the abuse go on, and the text names another cause, Rotherham police's contempt for many victims. The same reports also found investigations under-resourced; Oldham's review found no evidence of a cover-up. Jay also notes that across the UK the greatest numbers of perpetrators of child sexual exploitation are white men; the card is about how these gangs were handled, not about who offends most overall.
-        - '"A law enforced more gently for one community is not a shared law" is the viewpoint''s value judgment.'
   - heading: Britain already has a wave of newcomers about to settle, though fewer than forecast
     visual:
       cite: "#chart-settlement-forecast/forecast-1-6-million"
@@ -258,20 +340,24 @@ cards:
         - The forecast range is 1.3–2.2 million in 2026–2030, and 359,000–620,000 in the peak year, under the rules in force when it was made (2025) and historical settlement rates. The government's November 2026 response (CP 1707) lengthens the standard wait, so the forecast now overstates how many will settle; the heading and text say so, and which groups keep five years. No revised forecast under the new rules has been published. Care workers keep five years only if they meet a £25,000 salary and the sponsorship rules; skilled workers paid at least £50,271 may still settle after five.
   - heading: So favour groups that integrate well, let each limit follow the measures, and make settlement earned
     citations:
-      - phrase: the law lets ministers set immigration rules by nationality
+      - phrase: The law lets ministers authorise immigration rules by nationality or by ethnic or national origin
         quotes:
           - id: legislation-2010-immigration-may-distinguish-by-nationality
             highlight: 17 (1) This paragraph applies in relation to race discrimination so far as relating to— (a) nationality, or (b) ethnic or national origins. (2) Section 29 does not apply to anything done by a relevant person in the exercise of [...] (3) A relevant person is— (a) a Minister of the Crown acting personally, or (b) a person acting in accordance with a relevant authorisation.
-      - phrase: about nine in ten people here born in Pakistan or Bangladesh are Muslim
+      - phrase: most they pick out are countries whose people here are mainly Muslim
         href: "#chart-integration-by-country-of-birth/born-in-pakistan-bangladesh-mostly-muslim"
-      - phrase: Pakistani and Bangladeshi Britons do well on identity
-        href: "#chart-integration-by-ethnic-group/uk-born-identify-as-british"
-      - phrase: their children outscore White British pupils at GCSE
-        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
-      - phrase: Limits would also fall on China and Turkey for English
-        href: "#chart-integration-by-country-of-birth/english-lags-by-country"
-      - phrase: on Iraq and Afghanistan for women's work
+      - phrase: about nine in ten of them Muslim
+        href: "#chart-integration-by-country-of-birth/born-in-pakistan-bangladesh-mostly-muslim"
+      - phrase: Limits would also fall on Iraq and Afghanistan for women's work
         href: "#chart-integration-by-country-of-birth/women-work-by-country"
+      - phrase: and offending, on Albania for offending
+        href: "#chart-conviction-rates-by-origin/rates-vary-by-nationality"
+      - phrase: on Turkey and China for English
+        href: "#chart-integration-by-country-of-birth/english-lags-by-country"
+      - phrase: Pakistani and Bangladeshi pupils outscore White British pupils at GCSE
+        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
+      - phrase: Pakistani nationals are convicted less often than British ones
+        href: "#chart-conviction-rates-by-origin/rates-vary-by-nationality"
       - phrase: borrowing in the budget watchdog's 2024 lower-migration scenario is £13 billion to £20 billion higher in 2028-29
         quotes:
           - id: obr-2024-high-migration-gdp-per-person-up-0-8
@@ -286,12 +372,12 @@ cards:
             highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
     verification:
       status: verified
-      textHash: "76590603e2a7"
+      textHash: "006a6780d9b8"
       checkedAt: 2026-12-11
       notes:
         - 'The value ("a people may keep its culture and choose who joins it") is stated as a value; the moral objection to favouring similar cultures is the crux favour-similar-cultures.'
-        - 'Round 3 second fix: the measures are now English, women''s work (B2), where people live, whom they partner, children''s national identity, and, "where polls can tell", tolerance (card 1''s polls on homosexuality and on wives obeying husbands). The polls are by religion, not country of birth, so attitudes cannot yet set a country''s limit; the text says "where polls can tell", and "new data by country of birth" covers it. The census does not record a child''s parents'' country of birth either (english-proficiency subtlety), so the children''s measures also need new data.'
-        - 'Whom the limits hit, reported fairly (W13): Pakistani and Bangladeshi Britons do well on identity (card 5) and their children outscore White British pupils at GCSE (Bangladeshi 51.9 and Pakistani 47.0 Attainment 8 against White British 44.9, 2022/23), but fare badly on English (card 4), women''s work (card 4), segregation and partners (card 5). Earlier arrivals from China (34.8% without good English) and Turkey (24.6%) fare as badly on English; women born in Iraq (29.9% in work) and Afghanistan (24.9%) work least. The GCSE concession moved here from the closing line, so the viewpoint ends on its conclusion.'
-        - 'Religion: the Equality Act 2010, Schedule 3 paragraph 17, lets ministers authorise distinctions by nationality or ethnic or national origins in immigration; paragraph 18 allows religion-based distinctions only on narrow grounds. The text says what the case does (chooses by country and measured results, not religion) and states plainly that country goes with religion: 92.9% of residents born in Pakistan and 92.7% born in Bangladesh gave their religion as Muslim in 2021.'
-        - 'Round 3 second fix (B6): the premise that a country''s next arrivals fare like its earlier ones is now stated, with its answer: they come by other routes, so each limit follows recent arrivals too. Settlement (B4): "for people arriving after the rule is announced, not those already here" now reads one way: people already here, settled or not, keep the terms in force for them. The government''s own plan (CP 1448) would apply earned settlement to everyone not yet settled; this is listed for the editor. Recording (B8): police should record country of birth and immigration status as well as ethnicity, so the records can bear on limits set by country.'
+        - 'Round 4 (editor''s decisions): the measures are where people live, whom they marry (partners of another group), English, women''s work, attitudes "where polls can tell" (card 1''s polls on homosexuality and on wives obeying husbands), and offending (cards on grooming, sex offences by nationality, and Denmark). National identity is dropped entirely. "Who offend no more than others" states the measure; the data behind it are by nationality in Britain and by origin and generation only in Denmark, which is why the remedy asks for offending to be recorded and published by ethnicity, country of birth and immigration status. The polls are by religion, not country of birth, so attitudes cannot yet set a country''s limit; the text says "where polls can tell", and "new data by country of birth" covers it. The census does not record a child''s parents'' country of birth either (english-proficiency subtlety), so the children''s measures also need new data.'
+        - 'Whom the limits hit, reported openly (round 4, editor''s decision 5): the measures, not religion, choose the countries, but most of those they pick out are countries whose residents here are mainly Muslim (Census 2021, residents by country of birth: Pakistan 92.9% Muslim, Bangladesh 92.7%, Iraq 79.1%, Afghanistan 76.0%, Turkey 53.2%; China 0.4%). People born in Pakistan or Bangladesh fare badly on English and women''s work (card 3), and the Pakistani and Bangladeshi groups live most apart and seldom marry out (card 2, where the text says the groups stand in for origin). Earlier arrivals from China (34.8% without good English) and Turkey (24.6%) fare as badly on English; women born in Iraq (29.9% in work) and Afghanistan (24.9%) work least. On offending, Albanian (13 times the British rate per head, 2021), Iraqi (6.5) and Afghan (4.2) citizens are over-represented in cautions and convictions, not age-adjusted; the Migration Observatory says Albania''s population is probably undercounted, so its rate may be substantially lower. The census does not give Albania separately, so its residents'' religion is not shown; the text does not call it Muslim. Concessions: Pakistani and Bangladeshi pupils outscore White British pupils at GCSE (Bangladeshi 51.9 and Pakistani 47.0 Attainment 8 against White British 44.9, 2022/23), and Pakistani citizens are cautioned or convicted at 0.81 times the British rate per head (2021); "neither shows how people live or what they believe" answers both.'
+        - 'The law: the Equality Act 2010, Schedule 3 paragraph 17, disapplies section 29 for anything a Minister does personally, or anyone does under a Minister''s authorisation, in immigration, so far as it relates to nationality or ethnic or national origins. The text says only what the law allows, in the editor''s words, and nothing about what it forbids.'
+        - 'Round 3 second fix (B6): the premise that a country''s next arrivals fare like its earlier ones is now stated, with its answer: they come by other routes, so each limit follows recent arrivals too. Settlement (B4): "for people arriving after the rule is announced, not those already here" now reads one way: people already here, settled or not, keep the terms in force for them. The government''s own plan (CP 1448) would apply earned settlement to everyone not yet settled; this is listed for the editor. Recording (B8, widened in round 4): offending should be recorded and published by ethnicity, country of birth and immigration status, so the records can bear on limits set by country; the sex-offences and Denmark cards show why.'
         - 'Costs: the OBR 2024 lower-migration scenario as a conditional on "the same skills" (net migration settling at 115,000; £13.1 billion more borrowing with services per person held, £19.9 billion with spending as planned); ageing. Cut for length this round: "These limits have costs" and the NHS doctors sentence (36.3% of NHS doctors in England are not British; doctors would clear the bar of skills), and the sentence on publishing how each group fares.'
