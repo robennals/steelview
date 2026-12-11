@@ -5,9 +5,48 @@
 summary:
   verification:
     status: verified
-    textHash: 4fb151b9d7da
+    textHash: 54b4440e383c
     checkedAt: 2026-12-04
 cards:
+  - heading: Immigration makes rich countries more productive and more inventive
+    visual:
+      cite: "#quote-imf-2016-migrant-share-raises-gdp-per-capita,nber-2012-immigrant-share-raises-income-via-productivity,nber-2025-immigrants-author-23-percent-of-us-patents"
+      kind: quotes
+      title: What the sources say
+    citations:
+      - phrase: Across rich countries, a one-point rise in the share of migrants in the adult population can raise GDP per head by up to 2% over the long term, mostly by raising productivity
+        quotes:
+          - id: imf-2016-migrant-share-raises-gdp-per-capita
+            highlight:
+              - migrants do significantly increase income per capita in advanced economies, mostly by raising labor productivity
+              - a 1 percentage point increase in the share of migrants in the adult population can raise GDP per capita by up to 2 percent over the long term
+      - phrase: Across 147 countries, a larger immigrant share has a large effect on long-run income per head, again through productivity
+        quotes:
+          - id: nber-2012-immigrant-share-raises-income-via-productivity
+            highlight:
+              - based on a cross-country regression of 147 countries
+              - has a large and significant effect on long-run income per capita
+              - the immigrant share in the population appears to increase total factor productivity
+      - phrase: in the United States, immigrants are 16% of inventors but wrote 23% of patents
+        quotes:
+          - id: nber-2025-immigrants-author-23-percent-of-us-patents
+            highlight: Immigrants represent 16 percent of inventors, but authored 23 percent of patents.
+      - phrase: in Britain, 54 of the 100 fastest-growing firms had a founder born abroad
+        quotes:
+          - id: entrepreneurs-network-2025-54-of-top-100-firms-foreign-founder
+            highlight: Our latest analysis reveals that 54 of the UK’s 100 fastest-growing companies have a foreign-born founder or co-founder.
+      - phrase: the IMF warns that its method may overstate the gains
+        quotes:
+          - id: imf-2020-migration-gains-may-be-overstated
+            highlight: The residual presence of reverse causality would likely imply that the positive effects of immigration would be smaller.
+    verification:
+      status: verified
+      textHash: 0d7397e630dd
+      checkedAt: 2026-12-04
+      notes:
+        - The IMF figure is from Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010, quoted from the authors' Finance & Development article; "up to 2%" is the top of their range, and they call it lower than earlier estimates. The IMF quote was checked against the web page, not a PDF, which the IMF site would not serve.
+        - The 147-country result is Ortega and Peri's working paper (published 2014 as "Openness and income"), a single cross-section with instruments. Its size (about 6% more income per head per point) is left out as implausibly large.
+        - The patent figures are US-only. The founders sample is 100 UK firms chosen on growth in 2024–25.
   - heading: Skilled migrants pay far more in than they take out
     visual:
       cite: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
@@ -53,7 +92,7 @@ cards:
       notes:
         - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), not forecasts, read off the card's chart of ONS projections.
         - Main's pass replaced the 641 and 525 figures in the older text, because no quote stated them and no card showed the projections chart. Here the projections chart is this card's chart, which draws both figures, so the rewrite's figures are kept.
-  - heading: Immigration has moved wages, and output per person, by only a few percent
+  - heading: Immigration has moved wages by only a few percent
     visual:
       cite: "#chart-wage-effects-by-percentile/small-wage-effects"
       kind: comparison
@@ -63,59 +102,13 @@ cards:
         quotes:
           - id: migration-advisory-committee-2018-eu-wage-effect-by-percentile
             highlight: Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
-      - phrase: migration changes output per person by under 1%, up or down
-        quotes:
-          - id: obr-2026-gdp-per-person-effect-uncertain
-            highlight: Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction
-          - id: obr-2024-high-scenario-net-migration-515000
-            highlight: Based on these assumptions, GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged.
-          - id: obr-2024-fixed-capital-lowers-productivity
-            highlight: GDP in 2028-29 is still higher but by a smaller amount (1 per cent), but GDP per person is then 0.4 per cent below our central forecast.
-          - id: obr-2024-high-migration-gdp-per-person-up-0-8
-            highlight: This boosts the impact on GDP to 2.2 per cent in 2028-29 and raises GDP per person 0.8 per cent above our forecast. The impacts in the lower migration scenario, in which net migration settles at 115,000 in 2028-29, are symmetric.
-      - phrase: 54 of Britain's 100 fastest-growing firms had a founder born abroad
-        quotes:
-          - id: entrepreneurs-network-2025-54-of-top-100-firms-foreign-founder
-            highlight: Our latest analysis reveals that 54 of the UK’s 100 fastest-growing companies have a foreign-born founder or co-founder.
     verification:
       status: verified
-      textHash: 07101e88d024
+      textHash: 25b620017dec
       checkedAt: 2026-12-04
       notes:
-        - The wage figures are short-run estimates for UK-born workers, 1993–2017; "the lowest wages" is the 5th percentile. The founders sample is 100 firms chosen on growth in 2024–25.
-  - heading: Immigration adds a little to housing costs, and building would meet it
-    visual:
-      cite: "#chart-house-price-and-rent-effects/rent-effects"
-      kind: barChart
-      title: Immigration and house prices and rents
-    citations:
-      - phrase: In countries like Britain, a one-point rise in the immigrant share raises house prices by under 1%, and rents by a little more
-        quotes:
-          - id: migration-advisory-committee-2026-uk-estimates-negative
-            highlight:
-              - "When we look at countries most similar to the UK in terms of housing market indicators, the estimated effects show a modest increase, with a median house-price effect of 0.65% (mean: 0.97%)."
-              - "In UK-like countries, the median estimate is 0.81% (mean: 0.89%)"
-      - phrase: Immigration explains only about 4–6% of the long rise in house prices
-        quotes:
-          - id: migration-advisory-committee-2026-explains-4-6-percent-of-prices
-            highlight: Taken at face value, this implies that immigration can explain approximately 4-6% of the total increase in UK house prices over the last three decades.
-      - phrase: Falling interest rates likely more than account for the rise in prices against incomes
-        quotes:
-          - id: bank-of-england-2019-falling-interest-rates-explain-house-prices
-            highlight: It shows that the rise in house prices relative to incomes between 1985 and 2018 can be more than accounted for by the substantial decline in the real risk-free interest rate observed over the period.
-      - phrase: migration is just over half of England's expected household growth
-        href: "#chart-household-growth-by-variant/migration-share-of-household-growth"
-      - phrase: Migrants are almost half of London's construction workers
-        quotes:
-          - id: migration-advisory-committee-2026-46-percent-london-builders-migrants
-            highlight: Migrants make up around 46% of construction employment in London
-    verification:
-      status: verified
-      textHash: 74295d4f3db2
-      checkedAt: 2026-12-04
-      notes:
-        - The interest-rate finding is one Bank of England staff paper (the authors' view), on prices relative to incomes, 1985–2018; hence "likely".
-  - heading: The children of earlier migrants are doing well
+        - The wage figures are short-run estimates for UK-born workers, 1993–2017; "the lowest wages" is the 5th percentile.
+  - heading: Migrants and their children become part of Britain
     visual:
       cite: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
       kind: comparison
@@ -145,14 +138,21 @@ cards:
         quotes:
           - id: ons-2023-english-main-language-by-arrival
             highlight: the residents who arrived earliest were more likely to have English as a main language, with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
+      - phrase: across all offences foreign nationals are convicted at about the British rate
+        quotes:
+          - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
+            highlight: non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
     verification:
       status: verified
-      textHash: 9e15c6745f94
+      textHash: 91eabc9b0566
       checkedAt: 2026-12-04
       notes:
+        - Moved from Open and build, with a sentence from Protect shared culture's checked citation on convictions added. The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population.
         - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
   - heading: So keep the door open, and spend the gains on homes and services
     verification:
       status: verified
-      textHash: 64dc32af48d7
+      textHash: 7b821d2ccaf0
       checkedAt: 2026-12-04
+      notes:
+        - Values and proposals, which need no citation.

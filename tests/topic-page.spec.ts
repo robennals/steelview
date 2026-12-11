@@ -279,7 +279,7 @@ test('on a phone, a short bar chart takes the height it needs, neither clipped n
   }
 });
 
-// `uk-migration` is the `economic-cost` viewpoint's first card.
+// `uk-migration` is the `cultural-cost` viewpoint's first card.
 test('a chart\'s sheet is the data: its chart opens nothing more, and has its controls', async ({ page }) => {
   const chart = await openChart(page, 'uk-migration', 'uk-migration');
   const sheet = page.locator('dialog[open]');

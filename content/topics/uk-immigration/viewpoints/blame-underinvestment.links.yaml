@@ -23,7 +23,14 @@ cards:
           - id: home-office-2026-work-visas-peaked-at-613627
             highlight: Visas on the Health and Care Worker route, in particular, grew sharply following the expansion of the route in February 2022 to boost the social care workforce
       - phrase: Students, Ukrainians and Hong Kongers also came in large numbers
-        href: "#chart-routes/peak-by-route"
+        quotes:
+          - id: migration-observatory-2026-net-migration-171000-in-2025
+            highlight:
+              - a sharp decline from the unusually high levels in 2022 and 2023
+              - it reintroduced a post-study work route – which likely made the UK more attractive to international students – opened new humanitarian visa routes for Ukrainians and Hong Kongers
+              - UK universities recruited students overseas more actively
+          - id: home-office-2025-154000-bno-visas-due-to-settle
+            highlight: the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022
     verification:
       status: verified
       textHash: 373ae415276a
@@ -31,6 +38,7 @@ cards:
       notes:
         - '"About four-fifths" is calculated from the chart''s lines: work visas rose by 421,068 from 2019 to 2023, and Health and Care Worker visas by 348,157. Both counts include dependants, who outnumbered main applicants on the Health and Care route at the peak.'
         - Health and care visas were about 38% of all work visas issued from 2021 to 2025, and work was one of several large routes in net migration, alongside study, the Ukraine and Hong Kong schemes and asylum. The card claims only the surge in work visas.
+        - The routes chart this card once cited for students, Ukrainians and Hong Kongers is no longer on a card, so the claim cites the Migration Observatory's account of the 2022–2023 peak and the Home Office's BN(O) count instead.
   - heading: Britain trained too few doctors for an ageing population, and recruited the rest abroad
     visual:
       cite: "#chart-foreign-trained-doctors/uk-doctor-reliance"
