@@ -9,5 +9,5 @@ positions:
   - viewpoint: turned-away
     holds: "People mostly do not know their state's rule, and confidence moves with who won."
   - viewpoint: id-plus-access
-    holds: "Only if both sides accept it: voters trust results less under rules they oppose, and no bipartisan rule has been tested by a defeat."
+    holds: "Only if both sides accept it: voters trust results less under rules they oppose, and a bargain answering both doubts is untested."
 ---

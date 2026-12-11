@@ -5,10 +5,10 @@
 summary:
   verification:
     status: verified
-    textHash: "6d6ead1952ff"
+    textHash: "934719bce7ee"
     checkedAt: 2026-12-11
     notes:
-      - The summary's design (free papers, time to get them) is the remedy the conclusion sets out; cards 4 and 5 give the evidence for why it is needed.
+      - The summary's design (free birth certificates, time to get them) is the remedy the conclusion sets out; cards 4 and 5 give the evidence for why it is needed. "So that citizens can meet the rule" is the aim of that design, not a measured result.
 cards:
   - heading: Non-citizens have got onto voter lists past a sworn statement
     visual:
@@ -22,17 +22,14 @@ cards:
         quotes:
           - id: scotus-2013-itca-federal-form-attestation-only
             highlight: "requires only that an applicant aver, under penalty of perjury, that he is a citizen."
-      - phrase: In Kansas, 39 non-citizens registered despite the sworn statement, and the court traced most cases to mistakes
+      - phrase: In Kansas, 39 non-citizens registered despite the sworn statement, and the court traced most cases to mistakes by officials or confused applicants
         quotes:
           - id: kansas-district-court-2018-31089-denied-registration
             highlight:
               - "Of these, 39 successfully registered to vote despite the attestation requirement"
+              - "show errors on the part of State employees, and/or confusion on the part of applicants."
               - "while there is evidence of a small number of noncitizen registrations in Kansas, it is largely explained by administrative error, confusion, or mistake."
-      - phrase: In North Carolina, some non-citizens said they did not know they could not vote
-        quotes:
-          - id: nc-board-2017-ineligible-votes-changed-no-race
-            highlight: "A number of non-citizens said they were not aware that they were prohibited from voting."
-      - phrase: the votes found are far fewer than the margins in recent close races
+      - phrase: The votes found are far fewer than the margins in recent close races
         quotes:
           - id: ap-2020-georgia-recount-biden-lead-dropped
             highlight: "Biden’s lead dropped from 12,670 to 11,779."
@@ -44,43 +41,48 @@ cards:
             highlight: "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election"
           - id: nc-board-2017-ineligible-votes-changed-no-race
             highlight: "Even assuming all ineligible ballots identified in this report were cast for the prevailing candidate, no races -- statewide or local -- would have had a different outcome than the one already certified by the state."
+      - phrase: they are only the cases records happened to show, and no review estimates the rest
+        href: "#chart-registrants-found/found-on-rolls"
     verification:
       status: verified
-      textHash: "111182c02e63"
+      textHash: "2bb32a9568c9"
       checkedAt: 2026-12-11
       notes:
-        - '"Relies on the honesty, and the understanding, of the person it is meant to screen" is argument from what the form asks; the Kansas and North Carolina quotes show it failing against mistakes as well as lies.'
-        - '"Each came from someone the sworn statement let through" says only that those found got onto the lists despite it; no source counts non-citizens no review found (the how-much-goes-undetected crux).'
-  - heading: Records checks miss non-citizens the records get wrong or never saw
+        - '"Mistakes by officials or confused applicants" is the court''s "errors on the part of State employees, and/or confusion on the part of applicants". "Guards against both" is argument: a clerk cannot register someone without a citizenship document on file, and an applicant who misunderstands the rule cannot produce one. It does not claim a documents rule removes clerical error.'
+        - '"No review estimates the rest" is the registrants-found chart''s note ("These are found cases; none of these reviews estimates undetected ones"); the how-much-goes-undetected crux holds the disagreement.'
+  - heading: Records miss non-citizens when no one checked the document behind them
     visual:
       cite: "#chart-arizona-maricopa/arizona-eight-noncitizens"
       kind: comparison
       title: Maricopa County non-citizen referrals
     citations:
-      - phrase: Arizona's licence office marked everyone licensed before 1996 as a citizen without seeing proof, and the state let those records stand in for proof for at least 218,000 voters
+      - phrase: Arizona has required proof of citizenship since 2004, and accepts a licence whose record shows the office saw proof
+        quotes:
+          - id: votebeat-2024-arizona-mvd-pre-1996-licences
+            highlight: "The problem has been occurring since 2004, when Arizona enacted a unique law requiring documented proof of citizenship to vote."
+          - id: arizona-ars-16-166-evidence-of-citizenship
+            highlight: "The number of the applicant's driver license or nonoperating identification license issued after October 1, 1996 by the department of transportation or the equivalent governmental agency of another state within the United States if the agency indicates on the applicant's driver license or nonoperating identification license that the person has provided satisfactory proof of United States citizenship."
+      - phrase: its licence office marked everyone licensed before 1996 as a citizen without seeing any, so at least 218,000 voters were let through on that record alone; two had then been found to be non-citizens
         quotes:
           - id: votebeat-2024-arizona-mvd-pre-1996-licences
             highlight:
               - "the MVD has historically categorized anyone with a pre-1996 license as a U.S. citizen, even though the agency has not obtained their proof of citizenship, such as a birth certificate or passport."
+              - "Only two on the list have so far been identified as noncitizens."
               - "At least 218,000 of them are voters, according to data provided by the Secretary of State’s Office."
-              - "The problem has been occurring since 2004, when Arizona enacted a unique law requiring documented proof of citizenship to vote."
-      - phrase: In New Jersey, a licence-office software error registered about 6,600 people who had said they were not citizens
+      - phrase: In New Jersey, licence-office software registered about 6,600 people who had told it they were not citizens; fewer than 400 voted
         quotes:
           - id: ap-2026-new-jersey-6600-noncitizens-registered
             highlight:
               - "About 6,600 people who indicated they were noncitizens while obtaining New Jersey driver's licenses and other state IDs were improperly registered to vote in 2023 and 2024"
               - "blamed a Motor Vehicle Commission system software error"
-      - phrase: a House inquiry found that immigration records covered only people in the country legally, so others left no trail to match
-        quotes:
-          - id: house-report-1998-no-immigration-paper-trail
-            highlight: "Undocumented or illegal aliens do not have a paper trail at the INS. The INS only keeps records on documented, legal aliens."
+              - "fewer than 400 of the people registered that way went on to cast ballots."
     verification:
       status: verified
-      textHash: "a41457d9dfd1"
+      textHash: "cd3d9537a4d0"
       checkedAt: 2026-12-11
       notes:
-        - The eight Maricopa non-citizens are shown by the card's chart; all held licences issued before October 1996 (its note). Arizona required proof for state elections, so this is a records failure inside a proof-of-citizenship state, which the conclusion's design answers by accepting only a licence issued after proof was seen.
-        - The House inquiry is the 1998 report on the Dornan–Sanchez contest; it describes the INS's records then. Today's federal check also uses Social Security records, which give citizenship only for some people (flags-reversed chart). The New Jersey preliminary count is that fewer than 400 of the 6,600 voted; the card does not claim more.
+        - The eight Maricopa non-citizens are shown by the card's chart; all held licences issued before October 1996 (its note). The card now says plainly that Arizona was already a documents state and that its licence route failed; the conclusion answers by accepting only a licence that states citizenship, from an office that kept a copy of the document, so the mark can be checked. No source shows how accurately such records are kept; that is evidence still needed.
+        - New Jersey's fewer than 400 is the governor's preliminary analysis. The New Jersey case shows licence-office systems cannot be taken on trust, which is why the conclusion asks for a record that can be checked against the document.
   - heading: Records checks also flag citizens, who must then find papers anyway
     visual:
       cite: "#chart-flags-reversed/flag-lists-shrink"
@@ -91,22 +93,26 @@ cards:
         quotes:
           - id: texas-tribune-2026-nelson-warns-save-errors
             highlight: "We are aware of instances in which state driver’s license records inaccurately reflect a person’s current citizenship status."
-      - phrase: the federal check may not confirm people who became citizens through a parent
-        quotes:
-          - id: npr-2025-save-47-million-checked
-            highlight: "if an individual with acquired citizenship has not received a Certificate of Citizenship from USCIS (e.g., some foreign-born children of U.S. citizens) or is not designated as a U.S. citizen in [Social Security Administration] records, SAVE may not be able to confirm that individual’s U.S. citizenship."
       - phrase: Georgia's system can leave new citizens' registrations pending until they send a passport or certificate
         quotes:
           - id: ajc-2026-georgia-naturalised-citizens-left-pending
             highlight:
               - "The system may then be unable to automatically verify those individuals’ updated citizenship status, leaving their voter registration applications pending. To resolve the issue, applicants must send proof of citizenship to their local county election officials, including a copy of their passport or naturalization certificate."
+      - phrase: A records check asks far fewer people for papers than a documents rule does
+        quotes:
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight: "The tally of 2,724 potential noncitizens is about 0.015% of the state’s voters."
+          - id: umd-cdce-2024-21-million-lack-dpoc
+            highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
+      - phrase: which fall on many new citizens
+        href: "#chart-flags-reversed/flag-lists-shrink"
     verification:
       status: verified
-      textHash: "7b4df1b63ebe"
+      textHash: "201ef8ce78e4"
       checkedAt: 2026-12-11
       notes:
-        - '"Between about a sixth and nearly all" is read off the chart: Denton County 16.7%, North Carolina 97.6%.'
-        - '"One rule, asked of every new registrant, treats everyone alike" is the viewpoint''s value. That a documents rule is simpler to run than a records match is argued, not measured; the records programs'' error rates are the evidence the card gives.'
+        - '"Between about a sixth and nearly all" is read off the chart: Denton County 16.7%, North Carolina 97.6%. "Fall on many new citizens" is the chart''s observation that licence records keep showing people as non-citizens after they naturalise, with Georgia''s pending new citizens.'
+        - The card concedes the scale (Texas flagged about 0.015% of its list; about 9% of adult citizens lack ready proof). "One rule, asked of every new registrant, treats everyone alike" is the viewpoint's value, and the papers-or-records and which-error-is-worse cruxes hold the disagreement.
   - heading: About one citizen in ten has no proof to hand, so the rule must bring papers within reach
     visual:
       cite: "#chart-documents-held/dpoc-not-readily-available"
@@ -115,27 +121,29 @@ cards:
     citations:
       - phrase: About 21 million adult citizens cannot readily get to a birth certificate, passport or naturalisation papers, and 3.8 million have none at all
         href: "#chart-documents-held/dpoc-not-readily-available"
-      - phrase: It applies only to new registrations, as Arizona's does
+      - phrase: It applies only to new registrations, as Arizona's does, so a voter already on the list proves citizenship again only on registering somewhere new
         quotes:
           - id: arizona-ars-16-166-evidence-of-citizenship
             highlight: "any person who is registered in this state on the effective date of this amendment to this section is deemed to have provided satisfactory evidence of citizenship and shall not be required to resubmit evidence of citizenship unless the person is changing voter registration from one county to another."
-      - phrase: Applicants for a REAL ID licence already show such papers
-        quotes:
-          - id: ncsl-2026-save-america-act-nine-things
-            highlight: "applicants for REAL ID cards provide documentary evidence of citizenship status"
-      - phrase: accept a licence issued after the office saw proof, as Arizona does, along with tribal ID
+      - phrase: It accepts tribal ID
         quotes:
           - id: arizona-ars-16-166-evidence-of-citizenship
-            highlight:
-              - "The number of the applicant's driver license or nonoperating identification license issued after October 1, 1996 by the department of transportation or the equivalent governmental agency of another state within the United States if the agency indicates on the applicant's driver license or nonoperating identification license that the person has provided satisfactory proof of United States citizenship."
-              - "The applicant's bureau of Indian affairs card number, tribal treaty card number or tribal enrollment number."
+            highlight: "The applicant's bureau of Indian affairs card number, tribal treaty card number or tribal enrollment number."
+      - phrase: a licence that states citizenship, as a handful of states' licences do
+        quotes:
+          - id: ncsl-2026-save-america-act-nine-things
+            highlight: "A handful of states denote citizenship status directly on driver’s licenses"
+      - phrase: it carries the same gold star for a lawfully present non-citizen
+        quotes:
+          - id: ncsl-2026-save-america-act-nine-things
+            highlight: "the cards display the same gold star insignia for a citizen as for a lawfully present noncitizen."
     verification:
       status: verified
-      textHash: "f981aac42296"
+      textHash: "26f6421cc11e"
       checkedAt: 2026-12-11
       notes:
-        - The survey was commissioned by voting-access groups (chart's who-ran-the-survey observation). No source says how many of the 21 million hold a REAL ID licence or are already registered, so the card claims only that those groups need show nothing more, not how far the 21 million would shrink.
-        - Arizona's exemption for existing registrants lapses when a voter moves county; a federal rule would need its own definition of a new registration.
+        - The survey was commissioned by voting-access groups (chart's who-ran-the-survey observation). No source says how many of the 21 million are already registered or hold a licence that states citizenship, so the card claims only that the rule asks as few as it can, not how far the 21 million would shrink. That count is evidence still needed.
+        - In Arizona, "somewhere new" is another county; under a federal rule it would be another state. Movers are asked again each time. The free birth certificate is this viewpoint's proposal; no source says what it would cost.
   - heading: Kansas shows what a careless rule costs, not that every rule must fail
     visual:
       cite: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
@@ -162,52 +170,76 @@ cards:
         quotes:
           - id: kansas-district-court-2018-most-blocked-at-licence-office
             highlight: "The Court finds that this alternative procedure adds, not subtracts, from the burdensomeness of the law."
+      - phrase: the court inferred that some were not well enough informed of the rule
+        quotes:
+          - id: kansas-district-court-2018-little-evidence-on-dpoc
+            highlight:
+              - "There is no evidence about how many canceled and suspended applicants in fact lack DPOC"
+              - "these applicants were not well enough informed about the DPOC requirement to locate their DPOC and provide it to the county election office in order to become registered"
     verification:
       status: verified
-      textHash: "252c9191571e"
+      textHash: "a3a2c7fb1bdd"
       checkedAt: 2026-12-11
       notes:
-        - The 75% share is of the 30,732 suspended or cancelled as of 31 March 2016, the expert's count, which is close to the stipulated 31,089. The court found no evidence of how many of those held up lacked a document, so the card says only that part of the failure was the state's, not how many a better-run rule would have registered.
-        - The court also inferred that some applicants did not know the rule or could not or would not take the steps; the conclusion's notice and time to answer meet the first, not the last.
-  - heading: "Photo ID closes the other gap: voting in someone else's name"
+        - The 75% share is of the 30,732 suspended or cancelled as of 31 March 2016, the expert's count, close to the stipulated 31,089. "Even the rest far outnumbered the non-citizens stopped" is arithmetic on the court's figures (about a quarter of 30,732 is some 7,700, against 28).
+        - The court also inferred that others lacked quick access to documents, or could not or would not take the steps, and found no evidence of how many lacked papers. The card's answer (notice at once, time to supply papers) meets the uninformed, not those who will not act; whether citizens could comply under a better rule is the could-blocked-applicants-have-complied crux. Evidence that would settle it is Arizona's count of applicants rejected or registered federal-only for lack of proof since 2004.
+  - heading: "ID at the polls closes the other gap: voting in someone else's name"
     visual:
       cite: "#quote-commons-library-2025-ni-organised-personation-1980s,electoral-commission-2003-ni-personation-unquantified"
       kind: quotes
       title: What happened to voting in other people's names once Northern Ireland required ID?
     citations:
-      - phrase: Police there still suspected it under a plain ID rule
+      - phrase: In Northern Ireland, where such voting was organised
+        quotes:
+          - id: commons-library-2025-ni-organised-personation-1980s
+            highlight: "in the early 1980s personation was taking place on a “planned and well organised basis”."
+      - phrase: police suspected it under a plain ID rule, though no one could prove how much
         quotes:
           - id: electoral-commission-2003-ni-personation-unquantified
-            highlight: "the experience of RUC officers on duty at polling stations certainly suggests that abuse is taking place."
+            highlight:
+              - "No evidence has been presented and the review has been unable to discover any concrete proof that it occurs at a significant level."
+              - "the experience of RUC officers on duty at polling stations certainly suggests that abuse is taking place."
           - id: commons-library-2025-uk-photo-id-rules
             highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
-      - phrase: After photo ID came in, alongside a cleaner register, voters rarely found their vote already cast, and there was no evidence of lower turnout
+      - phrase: By 2005, after plain ID, photo ID and a cleaner register, ballots issued to people whose vote had already been cast were 94% fewer than in 1983, with no evidence of lower turnout
         quotes:
           - id: commons-library-2025-ni-organised-personation-1980s
             highlight:
               - "There was no evidence to suggest a fall in turnout, but there was plenty of evidence that fraud declined sharply."
               - "At the 2005 UK General Election, just 55 tendered ballots were issued in Northern Ireland, a 94% reduction compared to 1983."
+          - id: legislation-gov-uk-1983-tendered-ballot-papers
+            highlight: "applies for a ballot paper after another person has voted in person either as the elector or his proxy"
+          - id: commons-library-2025-uk-photo-id-rules
+            highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
           - id: electoral-commission-2003-ni-register-drop-reasons
             highlight: "the removal of the practice of carrying names forward from the previous register for a period of one year"
-      - phrase: modern US counts find very few such cases
+      - phrase: The official review cannot say which measure did how much
+        quotes:
+          - id: electoral-commission-2003-ni-personation-unquantified
+            highlight: "the precise extent of electoral fraud in Northern Ireland has never been quantified and therefore it is not possible to assess accurately the impact of the measures put in place to prevent it."
+      - phrase: US counts now find very few such cases
         quotes:
           - id: levitt-2014-31-impersonation-incidents
             highlight: "So far, I’ve found about 31 different incidents (some of which involve multiple ballots) since 2000, anywhere in the country."
-      - phrase: just over 1% of adult citizens have no photo ID at all
+      - phrase: just over 1% of adult citizens have no photo ID
         quotes:
           - id: umd-cdce-2024-21-million-lack-licence
             highlight: "just over 1% of adult U.S. citizens do not have any form of government-issued photo identification, which amounts to nearly 2.6 million people."
-      - phrase: a national study found strict ID laws had no clear effect on turnout
+      - phrase: A government study found turnout falls of 2 to 3 points in two states
+        quotes:
+          - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
+            highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
+      - phrase: a national study found no clear effect
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight: "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
     verification:
       status: verified
-      textHash: "e83ceb3c6412"
+      textHash: "5c3bd09f204c"
       checkedAt: 2026-12-11
       notes:
-        - Tendered ballots are issued when a voter arrives to find their vote already cast; the quotes do not define them. The fall spans photo ID and the 2002 register change, both named; the Commission says the measures' impact cannot be assessed accurately.
-        - The national study cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; "no clear effect" is its finding.
+        - A tendered ballot is the one issued to a voter who arrives after someone else has voted in their name (Representation of the People Act 1983, rule 40). The 94% fall is measured from 1983, before the 1985 plain-ID rule, so it spans plain ID, photo ID (2003) and the 2002 register change; the card names all three and the Commission's caveat. No tendered-ballot counts for 1987–2001 have been found; they would show what plain ID alone did.
+        - The national study (2008–2018) cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; the card sets the two side by side.
   - heading: So new registrants should prove citizenship with a document, and voters should show photo ID
     citations:
       - phrase: as the SAVE America Act would
@@ -216,22 +248,25 @@ cards:
             highlight: "a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship."
       - phrase: let them supply it until polls close on election day, counting the registration from the day they applied, as Arizona's law does
         quotes:
+          - id: arizona-ars-16-121-01-proof-notice
+            highlight:
+              - "any application for registration shall be accompanied by satisfactory evidence of citizenship as prescribed in section 16-166, subsection F"
+              - "The county recorder or other officer in charge of elections shall send a notice to the applicant as prescribed in section 16-134, subsection B."
           - id: arizona-ars-16-134-time-to-supply-proof
             highlight:
-              - "the county recorder shall notify the applicant within ten business days of receipt of the registration form"
+              - "if the missing or illegible information includes any of the information prescribed by section 16-121.01, subsection A or C, shall state that the registration cannot be completed until the information is supplied."
               - "If the missing or illegible information is supplied before 7:00 p.m. on election day, that person is deemed to have been registered on the date the registration was first received."
       - phrase: let an official weigh other evidence, as the SAVE America Act provides
         quotes:
           - id: govinfo-2026-save-america-act-text
             highlight: "each State shall establish a process under which an applicant who cannot provide documentary proof of United States citizenship under paragraph (1) may, if the applicant signs an attestation under penalty of perjury that the applicant is a citizen of the United States and eligible to vote in elections for Federal office, submit such other evidence to the appropriate State or local official demonstrating that the applicant is a citizen of the United States"
-      - phrase: it accepts a licence on its own only if the licence shows citizenship, which most REAL ID licences do not, and it gives states no money and no time to prepare
+      - phrase: as most of those found were
+        href: "#chart-registrants-found/found-on-rolls"
+      - phrase: At the polls it requires an ID that shows citizenship, which most licences do not, and it gives states no money and no time to prepare
         quotes:
-          - id: govinfo-2026-save-america-act-text
-            highlight: "A form of identification issued consistent with the requirements of the REAL ID Act of 2005 that indicates the applicant is a citizen of the United States."
           - id: ncsl-2026-save-america-act-nine-things
             highlight:
-              - "A handful of states denote citizenship status directly on driver’s licenses"
-              - "the cards display the same gold star insignia for a citizen as for a lawfully present noncitizen."
+              - "The bill’s identification requirements also specify that a voter ID document must indicate that the individual is a U.S. citizen. A handful of states denote citizenship status directly on driver’s licenses"
               - "The bill does not authorize federal funding for the new state responsibilities it creates, and it includes no phase-in period."
       - phrase: a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow
         quotes:
@@ -239,8 +274,9 @@ cards:
             highlight: "Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted."
     verification:
       status: verified
-      textHash: "00d2ff91192b"
+      textHash: "40dda1ec1d5a"
       checkedAt: 2026-12-11
       notes:
-        - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar but adds a name-change affidavit. The free birth certificate is this viewpoint's proposal; no source says what one would cost to supply.
-        - Kansas also had a hearing alternative, which its court found added to the burden (card 5); the official's review proposed here should be decided on papers sent in, but no source measures how well such a process works.
+        - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar. The remedy now agrees with the bill that a licence must state citizenship to count at registration, and adds that the issuing office must keep a copy of the document; it departs from the bill at the polls, where any current government photo ID should do. The free birth certificate and a paper-only review are this viewpoint's proposals; no source measures their cost or how well such a review works.
+        - Arizona's grace period applies to proof of citizenship because §16-121.01(C) sends an application without it to the §16-134(B) notice, whose deadline covers information required by §16-121.01(C). In practice Arizona also registers applicants on the federal form without proof for federal races only; this viewpoint rejects that fallback.
+        - '"As most of those found were" reads off the registrants-found chart: every review it shows found non-citizens already on the lists, and Kansas''s 39 registered before its rule. The records check proposed for those already registered is the safeguard card 3 describes, with notice and time to answer; it is the smallest addition that reaches them.'

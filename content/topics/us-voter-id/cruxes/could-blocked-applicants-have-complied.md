@@ -5,7 +5,7 @@ kind: prediction
 divides: [prove-identity, turned-away, id-plus-access]
 positions:
   - viewpoint: prove-identity
-    holds: "Nearly all could, if the state accepts licences issued after proof, supplies free birth certificates and allows time; Kansas failed on design."
+    holds: "Nearly all could, if the rule accepts licences that state citizenship, supplies free birth certificates and allows time; Kansas failed on design."
   - viewpoint: turned-away
     holds: "Millions of citizens cannot readily reach a birth certificate or passport, and eligible people would stay off the rolls."
   - viewpoint: id-plus-access
