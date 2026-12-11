@@ -5,7 +5,7 @@ kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "Integration takes decades, so the faster people arrive from very different cultures, the more residents at any time have not yet integrated."
+    holds: "Integration takes decades, so faster arrival from very different cultures leaves more residents part-way through at any time, and less shared between neighbours."
   - viewpoint: open-and-build
     holds: "With enough homes, services and work, newcomers settle in; how fast they come matters less than what is built for them."
 ---

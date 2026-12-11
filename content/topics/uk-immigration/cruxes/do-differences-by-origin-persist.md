@@ -5,7 +5,7 @@ kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "Cultures travel with people and fade only over generations, so outlooks in the countries people come from are a fair guide to those who come."
+    holds: "Cultures travel with people and part lasts for generations, so outlooks in the countries people come from show the direction of newcomers' differences."
   - viewpoint: open-and-build
     holds: "Britain's own measures of earlier migrants' children show them catching up, and no British data yet show otherwise."
 ---
