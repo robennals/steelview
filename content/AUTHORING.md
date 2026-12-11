@@ -1681,10 +1681,10 @@ Iran is [the only state without nuclear weapons enriching uranium to 60%](#quote
 …
 ```
 
-Under each heading, write the line and then the evidence, as
+Under each heading, write the line, as
 [Lead with the data](#lead-with-the-data) describes, in ordinary prose with no
-bullet lists. The line completes the step and names the data behind it; the
-evidence gives the rest of what supports it and explains why. Deal with the strongest relevant difficulty in the
+bullet lists. The line completes the step, names the data behind it and says
+why it matters. Deal with the strongest relevant difficulty in the
 section it bears on, rather than collecting objections at the end. The last
 section states the policy or judgment the earlier sections support, and its
 heading says what that is. A sequence of unrelated true headings is not an
@@ -1762,9 +1762,9 @@ into a certainty, a correlation into a cause, or one subgroup into everyone.
 For legal claims, distinguish an obligation to hear a claim from an obligation
 to grant protection; everyday wording must preserve the actual scope of the law.
 
-Aim for four to six sections of about 100 words each: a heading of up to about
-fifteen words, a line of 25 to 55, and evidence of up to about 80, so a
-viewpoint runs to about 450–600 words. These are editing defaults, not
+Aim for four to six sections: a heading of up to about fifteen words and a
+line of about 40 to 80, so a viewpoint runs to about 300–600 words. Keep the
+text short so the visual stays the focus. These are editing defaults, not
 quotas. Use fewer words when they suffice. Six sections
 is the target, not a hard limit. Past it, headings tend to read as a list of
 points rather than an argument, so first merge the claims that make the same
@@ -1905,9 +1905,10 @@ shortfall, drop the word and say what the evidence does show.
 **Compare fairly.** A comparison has to be fair to a reader who wants it to
 fail:
 
-- **Is Britain unusual?** If most rich countries do the same thing, it is
-  probably a shared, structural cause, not a British policy choice. Check
-  before blaming a British decision.
+- **Is this country unusual?** If most comparable countries do the same
+  thing, it is probably a shared, structural cause, not one country's policy
+  choice. Check before blaming a national decision. The same goes for one
+  state against the others.
 - **Compare with the typical case.** Measure against the median or average of
   comparable countries, not one country that happens to suit the point. If
   you name one country, check it is not an outlier.
@@ -1955,6 +1956,10 @@ evidence argues against: "raise pay" does not follow from the lowest vacancy
 rate in ten years. Nor is a fix that would apply to any problem enough:
 raising pay everywhere only raises prices. Say why this remedy fits this
 problem.
+
+**A concession goes in the text.** Readers see the text and its sources, not
+the links file's notes. A weakness the notes admit must be answered in the
+text, or the claim it weakens narrowed.
 
 **Words must not change what is measured.** "Lets in fewer skilled workers"
 and "lets in workers of lower average skill" are different claims. Use the
