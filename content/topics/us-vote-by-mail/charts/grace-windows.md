@@ -51,6 +51,7 @@ comparison:
       highlight: true
 observationMarks:
   grace-states-mixed: {rows: ["Texas", "Alaska", "Mississippi (business days)", "California", "New York"]}
+  windows-up-to-20-days: {rows: ["Washington"]}
   fifteen-versus-thirty: {rows: ["Washington", "Illinois", "Alaska", "District of Columbia", "Maryland", "California", "New York", "Oregon", "New Jersey", "Mississippi (business days)", "West Virginia", "Nevada", "Kansas", "Massachusetts", "Virginia", "Texas"]}
 ---
 ## Observations {#grace-windows--observations-grace-windows}
@@ -60,6 +61,10 @@ observationMarks:
 The Supreme Court described Mississippi as "one of roughly 30 States" counting late-arriving ballots. [2](#source-grace-windows-2) NCSL's 15 states are those that do so for ordinary domestic mail ballots.
 
 Its separate count for military and overseas voters is "Thirty states and Washington, D.C.", which accept at least some such ballots after Election Day. [1](#source-grace-windows-1) Both numbers are right; they count different ballots.
+
+### Fifteen states and DC count postmarked ballots that arrive late, Washington for up to 20 days {#grace-windows--windows-up-to-20-days}
+
+Fifteen states and DC count a domestic mail ballot that arrives after Election Day if it was postmarked in time; the other 35 states require it by Election Day. [1](#source-grace-windows-1) Washington's window is the longest: a ballot counts if it arrives by the day before certification, 21 days after a general election, so up to 20 days late. [1](#source-grace-windows-1)
 
 ### States still counting late ballots include Texas, Alaska and Mississippi, as well as California and New York {#grace-windows--grace-states-mixed}
 

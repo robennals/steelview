@@ -2,28 +2,28 @@
 name: States decide
 draft: ai
 ---
-The states make mail-voting rules, and presidents have no say in them.
+Each state should set its own mail-voting rules, with Congress acting only for voters away from home, and no President should set them by order.
 
-### The President is trying to set mail-ballot rules himself
+### The President has tried to set rules for mail ballots by order
 
-The President has signed two orders setting rules for mail ballots. One addresses when ballots must arrive. The other orders a Postal Service rule under which it would carry ballots only for voters on a state's list. Neither came from a state legislature or from Congress. A court ruled that the first order's deadline rules went beyond his power. The Supreme Court let the second order stand as an internal directive, without deciding whether it is lawful, but kept the Postal Service rule blocked for November 2026.
+The President has signed two orders on mail ballots. One sought an Election Day deadline for ballots to arrive; a federal court ruled that this part of the order went beyond his power, and the government has appealed. The other told the Postal Service to write a rule on terms he set. Its final rule would refuse ballots a state mails unless the state enrols each voter with the Postal Service and its envelopes meet the Postal Service's standards, though states still choose whom to enrol. The Supreme Court let the order stand as an internal directive, but kept the rule blocked for November 2026.
 
 ### The Constitution gives election rules to state lawmakers and Congress
 
-The Constitution's Elections Clause gives the "times, places and manner" of elections to each state's legislature, and lets Congress "make or alter such regulations". The President's part is to sign or return the bills Congress passes. When the Supreme Court ruled on ballot deadlines in 2026, it said arguments over them belong to lawmakers, not courts. So a President who writes election rules by order takes a power the Constitution gave to others.
+The Constitution's Elections Clause gives the "times, places and manner" of elections for Congress to each state's legislature, and lets Congress "make or alter such regulations". The President's part is to sign or return the bills Congress passes. In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive after Election Day, so there was no federal deadline for the President to enforce. While two dissenting justices said Congress can let an agency write election rules, and a third thought the Postal Service's rule may be within its powers, that rule was written because the President ordered it, on his terms.
 
 ### Each state has chosen its own mail system, and changed it when it chose
 
-States have moved both ways. The number offering mail voting to every voter rose from 30 in 2016 to 38 in 2020, fell to 35 in 2022, and is expected to reach 37 in 2026. Oregon's all-mail system came from its own voters, through a ballot initiative. Utah, after years of mailing every voter a ballot, is moving to mail ballots only on request. Three states ended their extra days for late ballots in 2025. Each state can change course when its voters want.
+States have moved both ways. The number offering mail voting to every voter rose from 30 in 2016 to 37 by mid-2026, after a peak of 38 in the pandemic year of 2020, when ten more states also added a COVID-19 excuse for that year only. Oregon's all-mail system came from its own voters, through a ballot initiative. Utah, after years of mailing every voter a ballot, is moving to mail ballots only on request. Three states ended their extra days for late ballots in 2025. Each state can change course.
 
-### Support for mail voting is highest where states use it most
+### Voters in different states want different mail rules
 
-Support for letting any voter vote by mail is highest in states that mail every voter a ballot and lowest in states that require an excuse, and that holds within each party: 46% of Republicans favour it in states that mail every voter a ballot, against 22% in states that require an excuse. The country is also split by region. Most voters in the West used mail even before the pandemic, while in the South most voters did not, even in 2020. Any one national rule, for more mail or for less, would override what one region or the other has chosen.
+In states that mail every voter a ballot, 73% of adults favour letting any voter vote by mail. In states that require an excuse, 45% do. The gap holds within each party: 46% of Republicans against 22%, and 91% of Democrats against 71%. Whether using mail builds support or supportive states adopt it, voters in different states now want different things. So a national rule on whether any voter may vote by mail would either be favoured by fewer than half of adults in excuse states, or undo a rule that 73% favour in states that mail every voter a ballot.
 
 ### Congress may set national rules, but has mostly left mail voting to the states
 
-Congress has strong power over federal elections, but it has used it on mail voting only for voters away from home. Since 1970, every state must let voters who will be away on Election Day vote absentee for President, and since 1986 it must let service members and Americans abroad vote by mail. Who else may vote by mail it has left to the states. Bills now in Congress would push mail voting in opposite directions. A Democratic bill requiring mail voting for any voter and a Republican photo-ID bill have both failed in the Senate. If Congress set one rule for everyone, it could swing each time control of Congress changed.
+Congress has strong power over federal elections, but it has used it to say who may vote by mail only for voters away from home. Every state must let voters who will be away on Election Day vote absentee for President, and since 1986 it must let service members and Americans abroad vote by mail. National bills have stalled in the Senate: in 2022 a bill making every state let any voter vote by mail fell short of the 60 votes needed. In 2026 the House passed a bill that would end mailing every voter a ballot in eight states and DC, and Republicans have sought a way to pass it without facing the filibuster.
 
-### So each state's voters, through their lawmakers, should set their mail rules
+### So each state's voters, through their lawmakers or at the ballot box, should set their mail rules
 
-Fifty states, each able to change its own rules, give voters more say than one national rule. Congress should step in only for voters a state's own rules could leave out, as it has for those away from home. And the President should leave election rules to the lawmakers the Constitution names.
+Rules set in each state are rules its own voters can change. Congress should step in only for voters who are away from home on Election Day, as it has for service members, Americans abroad and voters away from their district when choosing a President. That means a voter's options depend on their state. But every state lets some voters vote by mail, and a voter who wants more can press their state to change, as Oregon's voters did by ballot initiative. And the President should leave election rules to the lawmakers the Constitution names.

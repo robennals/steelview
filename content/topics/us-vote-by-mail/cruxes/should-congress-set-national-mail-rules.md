@@ -5,9 +5,9 @@ kind: priority
 divides: [states-decide, mail-works, mail-exception]
 positions:
   - viewpoint: states-decide
-    holds: "States differ and answer to their own voters, while a national rule would swing with whoever holds Washington."
+    holds: "States differ, and a rule set in each state is one its own voters can change; Congress should act only for voters away from home."
   - viewpoint: mail-works
-    holds: "A citizen's access to a mail ballot should not depend on the state they live in."
+    holds: "Every state should mail every voter a ballot, but adopt it itself; a Congress that may impose it may as readily ban it."
   - viewpoint: mail-exception
     holds: "National limits are justified where mail voting weakens the secrecy and integrity every state's voters share."
 ---

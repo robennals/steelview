@@ -11,7 +11,5 @@ previewCharts:
     reading: share-of-population
   - chart: lifetime-by-route
   - chart: care-worker-pay
-  - chart: settlement-forecast
-  - chart: foreign-born-share-of-the-population
   - chart: settled-and-on-a-path
 ---

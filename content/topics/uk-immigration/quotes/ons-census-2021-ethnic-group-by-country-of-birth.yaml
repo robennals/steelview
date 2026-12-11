@@ -1,0 +1,8 @@
+quote: The main population base for census statistics. It includes people usually living in England and Wales and excludes non-UK born short-term residents and visitors.
+stance: supports
+title: "Census 2021 custom dataset, all usual residents: ethnic group (20 categories) by country of birth (60 categories), England and Wales"
+url: https://www.ons.gov.uk/datasets/create
+fileUrl: https://api.beta.ons.gov.uk/v1/population-types/UR/census-observations?area-type=nat,K04000001&dimensions=ethnic_group_tb_20b,country_of_birth_60a
+localFile: datasets/api.beta.ons.gov.uk/census2021-ethnic-group-20b-country-of-birth-60a.json
+publisher: Office for National Statistics
+date: 2021-03-21

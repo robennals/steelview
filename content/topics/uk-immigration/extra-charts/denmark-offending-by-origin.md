@@ -29,15 +29,20 @@ comparison:
   note: >-
     From Figure 3 of the Danish Ministry of Justice research unit's Kriminalitet og herkomst 2023, built on Statistics Denmark registers. 'Descendants' are people born in Denmark to immigrant parents. The index corrects for age only, not for income or education. Women's indices are lower and are not shown. Values are read from the figure's data labels.
 observationMarks:
-  danish-descendants-offend-more-than-parents: {rows: ["Descendants of non-Western immigrants", "Non-Western immigrants"]}
+  danish-gap-grows-in-generation-born-there: {rows: ["Descendants of non-Western immigrants", "Non-Western immigrants", "Danish origin", "Descendants of Western immigrants", "Western immigrants"]}
+  danish-descendants-convicted-three-times: {rows: ["Descendants of non-Western immigrants", "Danish origin", "Descendants of Western immigrants"]}
   danish-index-reading: {rows: ["Descendants of non-Western immigrants"]}
   danish-rate-fallen-and-no-british-figures: {rows: ["Descendants of non-Western immigrants"]}
 ---
 ## Observations {#denmark-offending-by-origin--observations-denmark-offending-by-origin}
 
-### In Denmark, descendants of non-Western immigrants are convicted more often than non-Western immigrants {#denmark-offending-by-origin--danish-descendants-offend-more-than-parents}
+### In Denmark, men born to non-Western immigrants are convicted three times as often as men of Danish origin {#denmark-offending-by-origin--danish-descendants-convicted-three-times}
 
-After correcting for age, men born in Denmark to non-Western immigrant parents had a Criminal Code conviction index of 262 in 2023 (100 is the average), against 158 for non-Western immigrants and 88 for men of Danish origin. [1](#source-denmark-offending-by-origin-1) The research unit says most men convicted are of Danish origin. [2](#source-denmark-offending-by-origin-2) [3](#source-denmark-offending-by-origin-3) The index does not correct for income or education.
+After correcting for age, men born in Denmark to non-Western immigrant parents had a Criminal Code conviction index of 262 in 2023 (100 is the average), about three times the 88 for men of Danish origin and twice the 131 for men born to Western immigrants. Non-Western immigrants themselves were at 158 and Western immigrants at 85. [1](#source-denmark-offending-by-origin-1) The research unit says most men convicted are of Danish origin. [2](#source-denmark-offending-by-origin-2) [3](#source-denmark-offending-by-origin-3) The index does not correct for income or education.
+
+### Men born in Denmark to non-Western immigrants are convicted more often than non-Western immigrants themselves {#denmark-offending-by-origin--danish-gap-grows-in-generation-born-there}
+
+After correcting for age, men born in Denmark to non-Western immigrants had an index of 262 in 2023, above the 158 for non-Western immigrants and three times the 88 for men of Danish origin. Men born to Western immigrants were also above Western immigrants, at 131 against 85, but at half the index of men born to non-Western immigrants. These are different groups measured in one year, not sons compared with their own fathers. [1](#source-denmark-offending-by-origin-1)
 
 ## Subtleties {#denmark-offending-by-origin--subtleties-denmark-offending-by-origin}
 

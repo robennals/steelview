@@ -5,70 +5,98 @@
 summary:
   verification:
     status: verified
-    textHash: 54b4440e383c
-    checkedAt: 2026-12-04
+    textHash: 9ce60b385fa6
+    checkedAt: 2026-12-10
+    notes:
+      - '"Bigger" is total GDP, which the budget watchdog finds higher with more migration in every case; the first card concedes that its effect on income per person in Britain is small, up or down. "Has made rich countries more productive" is the IMF''s cross-country finding. "Earlier migrants and their children" narrows the integration claim to what the fifth card shows. "Welcome people who come to work" is the conclusion card''s remedy.'
 cards:
-  - heading: Immigration makes rich countries more productive and more inventive
+  - heading: Immigration has made rich countries more productive, and migrants invent and found firms
     visual:
-      cite: "#quote-imf-2016-migrant-share-raises-gdp-per-capita,nber-2012-immigrant-share-raises-income-via-productivity,nber-2025-immigrants-author-23-percent-of-us-patents"
+      cite: "#quote-imf-2016-migrant-share-raises-gdp-per-capita,nber-2025-immigrants-author-23-percent-of-us-patents,entrepreneurs-network-2025-42-percent-of-founders-born-abroad"
       kind: quotes
       title: What the sources say
     citations:
-      - phrase: Across rich countries, a one-point rise in the share of migrants in the adult population can raise GDP per head by up to 2% over the long term, mostly by raising productivity
+      - phrase: Across rich countries, migrants raise income per head over the long term, mostly by making workers more productive
         quotes:
           - id: imf-2016-migrant-share-raises-gdp-per-capita
             highlight:
               - migrants do significantly increase income per capita in advanced economies, mostly by raising labor productivity
-              - a 1 percentage point increase in the share of migrants in the adult population can raise GDP per capita by up to 2 percent over the long term
-      - phrase: Across 147 countries, a larger immigrant share has a large effect on long-run income per head, again through productivity
+              - over the long term
+      - phrase: A later IMF study warns that such estimates may overstate the gains, but still finds them positive
         quotes:
-          - id: nber-2012-immigrant-share-raises-income-via-productivity
+          - id: imf-2020-migration-gains-may-be-overstated
             highlight:
-              - based on a cross-country regression of 147 countries
-              - has a large and significant effect on long-run income per capita
-              - the immigrant share in the population appears to increase total factor productivity
+              - estimated positive effects of immigration
+              - The residual presence of reverse causality would likely imply that the positive effects of immigration would be smaller.
       - phrase: in the United States, immigrants are 16% of inventors but wrote 23% of patents
         quotes:
           - id: nber-2025-immigrants-author-23-percent-of-us-patents
             highlight: Immigrants represent 16 percent of inventors, but authored 23 percent of patents.
-      - phrase: in Britain, 54 of the 100 fastest-growing firms had a founder born abroad
+      - phrase: in Britain, 42% of the founders of the 100 fastest-growing firms were born abroad, against about 16% of the population
         quotes:
-          - id: entrepreneurs-network-2025-54-of-top-100-firms-foreign-founder
-            highlight: Our latest analysis reveals that 54 of the UK’s 100 fastest-growing companies have a foreign-born founder or co-founder.
-      - phrase: the IMF warns that its method may overstate the gains
+          - id: entrepreneurs-network-2025-42-percent-of-founders-born-abroad
+            highlight: Among the 219 founders and co-founders behind this year’s companies, 91 – or 42% – were born overseas.
+          - id: entrepreneurs-network-2025-foreign-born-16-percent-of-population
+            highlight: the foreign-born population of the United Kingdom stood at around 16% in 2023
+      - phrase: Britain's budget watchdog finds that more migration makes the economy bigger, with only a small effect on income per person, up or down
         quotes:
-          - id: imf-2020-migration-gains-may-be-overstated
-            highlight: The residual presence of reverse causality would likely imply that the positive effects of immigration would be smaller.
+          - id: obr-2024-high-scenario-net-migration-515000
+            highlight: GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged
+          - id: obr-2026-gdp-per-person-effect-uncertain
+            highlight: Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction
+      - phrase: it calls the effect on productivity, where the IMF found the gain, much more uncertain
+        quotes:
+          - id: obr-2026-migration-boosts-participation
+            highlight: But the impact on productivity is much more uncertain.
+          - id: imf-2016-migrant-share-raises-gdp-per-capita
+            highlight: mostly by raising labor productivity
     verification:
       status: verified
-      textHash: 0d7397e630dd
-      checkedAt: 2026-12-04
+      textHash: "a479646227d7"
+      checkedAt: 2026-12-10
       notes:
-        - The IMF figure is from Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010, quoted from the authors' Finance & Development article; "up to 2%" is the top of their range, and they call it lower than earlier estimates. The IMF quote was checked against the web page, not a PDF, which the IMF site would not serve.
-        - The 147-country result is Ortega and Peri's working paper (published 2014 as "Openness and income"), a single cross-section with instruments. Its size (about 6% more income per head per point) is left out as implausibly large.
-        - The patent figures are US-only. The founders sample is 100 UK firms chosen on growth in 2024–25.
-  - heading: Skilled migrants pay far more in than they take out
+        - The IMF result is Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010. The card no longer gives their "up to 2%", which is the top of their range; it states only the direction, which the article states without qualification.
+        - The 147-country cross-section (Ortega and Peri) is cut, since its size was judged implausible and it covers mostly poorer countries.
+        - The OBR's 2024 figure is its high-migration scenario (200,000 more a year) with migrants as productive and as likely to work as residents; total GDP is also higher in its other two cases (1% and 2.2%).
+        - The patent figures are US-only. The founders sample is 100 UK firms chosen on growth in 2024–25; the text now gives the founders' share born abroad (91 of 219, 42%) against the foreign-born share of the population (about 16%, 2023), rather than the count of firms with any foreign-born founder, which had no baseline.
+        - 'The heading now says "has made" and names inventing and founding firms, since the per-head finding is cross-country and the invention evidence is the US and one UK sample. The two sources on income per head are reconciled in the text: the IMF''s long-run gain works through productivity, and the OBR calls the effect on productivity "much more uncertain". The OBR''s five-year scenarios assume migrants as productive as residents, which the note above states; no cited quote states that assumption, so the text does not.'
+  - heading: Skilled workers outside health and care pay far more in than they take out
     visual:
-      cite: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
+      cite: "#chart-lifetime-by-route/skilled-workers-gain-care-workers-cost"
       kind: comparison
       title: Lifetime fiscal contribution by visa route
     citations:
-      - phrase: skilled workers outside health and care each add hundreds of thousands of pounds to the public purse over their lives
+      - phrase: Skilled workers outside health and care add an average of about £690,000 each to the public purse over their lives
         quotes:
           - id: migration-advisory-committee-2025-skilled-workers-plus-689000
             highlight: For SW (excl. H&C) main applicants (Fig 16), the average lifetime contribution is a substantial +£689,000 in present value
-      - phrase: lower migration raises borrowing within five years
+      - phrase: Health and care workers as a whole pay in too, about £54,000 each
         quotes:
-          - id: obr-2024-high-migration-cuts-borrowing-19-9-billion
-            highlight: The lower migration scenario is symmetric to this, with lower receipts and spending, meaning that borrowing is £19.9 billion higher and debt 3.1 per cent of GDP higher in 2028-29.
-          - id: obr-2024-6-1-billion-to-serve-extra-migrants
-            highlight: The lower migration scenario has the opposite effect with borrowing and debt £13.1 billion and 2.5 per cent of GDP higher.
+          - id: migration-advisory-committee-2025-health-care-workers-plus-54000
+            highlight: For the H&C main applicants (Figure 17), the lifetime fiscal contribution is positive (£54,000)
+      - phrase: though almost two-fifths of that comes from the top tenth of earners
+        quotes:
+          - id: migration-advisory-committee-2025-top-tenth-give-39-percent
+            highlight: We estimate that the top 10% of earners in the SW (excl. H&C) cohort … account for 39% of the total contribution of this cohort
+      - phrase: about the same as the median UK resident of their age
+        quotes:
+          - id: migration-advisory-committee-2025-care-workers-minus-36000
+            highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
+      - phrase: the average UK resident of skilled workers' ages adds about £117,000
+        quotes:
+          - id: migration-advisory-committee-2025-uk-resident-average-minus-39000
+            highlight:
+              - We can adjust the UK comparator group to have the same age distribution as the SW (excl. H&C) main applicants.
+              - For this UK comparator group, the mean lifetime contribution is +£117,000 and median of -£47,000.
     verification:
       status: verified
-      textHash: 692f34e93e4a
-      checkedAt: 2026-12-04
+      textHash: "360856a0c660"
+      checkedAt: 2026-12-10
       notes:
-        - The borrowing scenario is for 200,000 fewer net migrants a year of all kinds, not skilled workers only.
+        - All figures are the Migration Advisory Committee's lifetime present values for the 2022/23 Skilled Worker cohort, at a 3% discount rate. The £690,000 is a mean; the top tenth of earners provide 39% of it.
+        - 'The care workers'' −£36,000 and the adult dependants'' −£67,000 are on the card''s chart. The comparison is now stated as the MAC makes it, with the age-matched UK median, and grants that the age-matched mean is higher (+£117,000 for the skilled-worker age mix); the text now gives that figure and says whose ages it matches, so it does not read as care workers costing less than the average. "And the care still has to be done" is cut: whether care can fill its posts at home is the open crux will-care-recruit-at-home.'
+        - The top tenth's share (39%) is now in the text, so the £690,000 average is not read as what a typical skilled worker adds.
+        - Lower migration of all kinds raising borrowing (OBR) moved to the conclusion, where it answers the cost of services.
   - heading: An ageing Britain needs workers, and its hospitals already rely on them
     visual:
       cite: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
@@ -77,38 +105,53 @@ cards:
     citations:
       - phrase: Britain will age whatever happens, but fastest with no migration
         href: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
-      - phrase: about a fifth of NHS staff in England are not British, and over a third of doctors
+      - phrase: About a fifth of NHS staff in England are not British, and over a third of doctors
         quotes:
           - id: commons-library-2025-21-percent-of-nhs-staff-not-british
             highlight: Overall, 21.3% of staff report a nationality other than British. For doctors this figure is 36.3%
+      - phrase: By 2074 there would be 641 people aged 65 or over for every 1,000 aged 16 to 64 with no net migration, 580 with 105,000 net migrants a year, and 525 with 230,000
+        href: "#chart-projections/migration-slows-ageing-but-does-not-stop-it"
+      - phrase: Even after doubling medical school places, the NHS in England expects about one in ten of its staff to be recruited abroad in fifteen years
+        quotes:
+          - id: nhs-england-2023-ltwp-international-reliance
+            highlight:
+              - Double the number of medical school training places
+              - In 15 years’ time, we expect around 9–10.5% of our workforce to be recruited from overseas
       - phrase: migration delays the strain of ageing rather than ending it
         quotes:
           - id: migration-observatory-2026-migration-delays-ageing-costs
             highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
     verification:
       status: verified
-      textHash: ee9cfa5ac556
-      checkedAt: 2026-12-04
+      textHash: "0d742aa86e52"
+      checkedAt: 2026-12-10
       notes:
-        - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), not forecasts, read off the card's chart of ONS projections.
-        - Main's pass replaced the 641 and 525 figures in the older text, because no quote stated them and no card showed the projections chart. Here the projections chart is this card's chart, which draws both figures, so the rewrite's figures are kept.
-  - heading: Immigration has moved wages by only a few percent
+        - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), read off the card's chart of ONS projections. The text now gives the low-migration path (105,000 a year, 580) beside zero and the principal projection (230,000 a year, 525), so the comparison is not only with the extreme; zero is kept because Protect shared culture proposes net migration below zero. On ONS's pension-age measure the rise is smaller (280 to 329 by 2049).
+        - The NHS Long Term Workforce Plan (2023) covers England. Its "nearly a quarter now" recruited from overseas is no longer in the text, since beside the 21.3% of staff who are not British it read as the same measure.
+  - heading: Over twenty-four years, EU immigration moved UK-born workers' wages by only a few percent
     visual:
       cite: "#chart-wage-effects-by-percentile/small-wage-effects"
       kind: comparison
       title: EU immigration and UK-born wages
     citations:
-      - phrase: Twenty-four years of EU immigration cut the lowest wages by about 5%, and raised wages from the middle up
+      - phrase: EU immigration from 1993 to 2017 left the lowest wages about 5% lower in the short run than they would otherwise have been, and raised wages from the middle up
         quotes:
           - id: migration-advisory-committee-2018-eu-wage-effect-by-percentile
-            highlight: Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
+            highlight:
+              - Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
+              - the model only estimates the short-run response to migration
+      - phrase: No study yet covers the system since Brexit
+        quotes:
+          - id: migration-observatory-2026-no-post-brexit-wage-studies
+            highlight: To our knowledge, there are not yet any similar studies on the impacts of post-Brexit migration.
     verification:
       status: verified
-      textHash: 25b620017dec
-      checkedAt: 2026-12-04
+      textHash: "7f31fb50490d"
+      checkedAt: 2026-12-10
       notes:
-        - The wage figures are short-run estimates for UK-born workers, 1993–2017; "the lowest wages" is the 5th percentile.
-  - heading: Migrants and their children become part of Britain
+        - The wage figures are short-run estimates for UK-born workers, 1993–2017, of wages against what they would otherwise have been; "the lowest wages" is the 5th percentile. The text now says "in the short run". Spread over 24 years, the effect is about a fifth of a per cent a year.
+        - The heading now names EU immigration and UK-born workers, and "small" is limited to "over those years", since no study covers the larger post-Brexit inflow. The promise that gains "should reach first" the lowest-paid was cut, since the remedy has no measure aimed at them; the card now just says they lost out.
+  - heading: Earlier migrants and their children have become part of Britain
     visual:
       cite: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
       kind: comparison
@@ -120,12 +163,14 @@ cards:
         quotes:
           - id: dfe-2025-minorities-more-likely-to-go-to-university
             highlight: Recent research shows that young people from almost all ethnic minority backgrounds were more likely to go to university by age 19 than White British pupils.
-      - phrase: Segregation between neighbourhoods fell for every ethnic group from 1991 to 2021
+      - phrase: Every ethnic group became more evenly spread across neighbourhoods from 1991 to 2021
         quotes:
           - id: catney-2023-segregation-declined-for-all-groups
             highlight:
               - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
               - between 1991 and 2021
+          - id: catney-2023-index-of-dissimilarity-method
+            highlight: The Index of Dissimilarity (D), which captures the evenness of the spatial distribution of two groups, is one of the most commonly used measures of segregation
       - phrase: About four in five adults say people from different backgrounds get on well where they live
         quotes:
           - id: dcms-2026-81-percent-say-backgrounds-get-along
@@ -134,25 +179,57 @@ cards:
         quotes:
           - id: ons-2023-most-migrants-speak-english-well
             highlight: Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well.
-      - phrase: people who came long ago are far more likely to speak it as their main language
+      - phrase: only 1 to 2% of any arrival group cannot speak it at all
         quotes:
           - id: ons-2023-english-main-language-by-arrival
-            highlight: the residents who arrived earliest were more likely to have English as a main language, with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
-      - phrase: across all offences foreign nationals are convicted at about the British rate
+            highlight: a very small proportion of non-UK-born residents reported not speaking English at all, around 1 to 2% in each arrival group
+      - phrase: Foreign nationals make up about as large a share of people cautioned or convicted as of the adult population, and a smaller share once their younger ages are allowed for
         quotes:
           - id: migration-observatory-2026-non-citizens-13-percent-of-convictions
-            highlight: non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
+            highlight:
+              - non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
+              - The share of non-citizens among people convicted or incarcerated is lower when taking age into account.
+      - phrase: rates vary by nationality
+        quotes:
+          - id: migration-observatory-2026-conviction-rates-vary-by-nationality
+            highlight: Among the 50 largest individual nationalities, some were underrepresented in the convictions data, including Indians, Pakistanis, French, and Chinese. Others were overrepresented, such as Albanians, Iraqis, and Afghans.
     verification:
       status: verified
-      textHash: 91eabc9b0566
-      checkedAt: 2026-12-04
+      textHash: 4d56f8227b92
+      checkedAt: 2026-12-10
       notes:
-        - Moved from Open and build, with a sentence from Protect shared culture's checked citation on convictions added. The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population.
-        - The school figures are by ethnic group, mostly UK-born pupils in England; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. The English figures are one 2021 snapshot, not people followed over time.
+        - The school figures are by ethnic group, mostly UK-born pupils in England, so they show how the children and grandchildren of earlier migrants are doing, not today's arrivals; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. No British data yet follow the children of the 2021–24 arrivals.
+        - The English figures are one 2021 snapshot, not people followed over time.
+        - The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population, and the text now says it is a share, not a rate; naturalised migrants count as British. Rates vary by nationality, which the text now says.
+        - The heading now says "earlier migrants", and the text says no British data yet follow the children of the recent arrivals, so the card argues from the record of earlier waves rather than claiming it for today's.
   - heading: So keep the door open, and spend the gains on homes and services
+    citations:
+      - phrase: England is adding fewer homes than the households it expects
+        quotes:
+          - id: mhclg-2025-208600-net-additional-dwellings
+            highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
+          - id: ons-2025-242000-extra-households-a-year
+            highlight: an average of 242,000 additional households per year
+      - phrase: immigration raises housing costs only a little, and is unlikely to be a main cause of their rise
+        quotes:
+          - id: migration-advisory-committee-2026-housing-effects-small
+            highlight:
+              - the literature generally suggests positive but relatively small effects
+              - Immigration, therefore, appears unlikely to be a dominant driver of rising housing costs in the UK.
+      - phrase: That gain comes early, while newcomers are young; the costs that come as they age fall outside the forecast
+        quotes:
+          - id: migration-observatory-2026-short-forecasts-miss-later-costs
+            highlight: Short-term forecasts like these are particularly likely to find a positive impact from migration, because they do not account for the costs that come later as migrants age.
+      - phrase: higher migration still cuts borrowing by 2028-29, even after paying for the same level of services for the newcomers
+        quotes:
+          - id: obr-2024-6-1-billion-to-serve-extra-migrants
+            highlight: providing equivalent service provision to the additional migrants in the high scenario would require an additional £6.1 billion in 2028-29. On this basis, in this scenario a portion of the higher receipts generated by the additional migrants is offset by higher spending, so that while migration still improves the public finances it does so by less than in the unadjusted DEL scenario, with borrowing £13.1 billion lower and debt 2.5 per cent of GDP lower by 2028-29.
     verification:
       status: verified
-      textHash: 7b821d2ccaf0
-      checkedAt: 2026-12-04
+      textHash: 547e6b1538bd
+      checkedAt: 2026-12-10
       notes:
-        - Values and proposals, which need no citation.
+        - "\"People who want to come and work here should be free to\" is a value; \"Britain gains when they do\" rests on the first two cards. \"Keep its doors open\" and \"choose with care\" are the editor's remedy; it does not yet say which of the 2025 changes (degree-level skill bar, care visa closed to new applicants) it would undo, which is left to the editor."
+        - The OBR scenario is 200,000 more net migrants a year, of all kinds, to 2028-29. The text now says the gain comes early and later costs of ageing fall outside the forecast. Whether the gains should go first on things that last, such as homes and transport, is left to the editor, since it would change the remedy's wording.
+        - 'The housing concession is now measured: the Migration Advisory Committee finds immigration''s effect on housing costs "positive but relatively small", and "unlikely to be a dominant driver" of their rise.'
+        - The housing comparison is one year's net additions against the ONS's 2022–2032 yearly average; the ONS says its projections are not building targets.

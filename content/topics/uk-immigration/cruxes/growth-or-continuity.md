@@ -5,7 +5,7 @@ kind: tradeoff
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "A shared way of life is slow to build and cannot be bought back once lost."
+    holds: "Britain's culture made it prosperous; it is slow to build and cannot be bought back once lost, so it is worth some lost growth."
   - viewpoint: open-and-build
     holds: "People free to work together leave everyone better off, and cultures have always changed."
 ---

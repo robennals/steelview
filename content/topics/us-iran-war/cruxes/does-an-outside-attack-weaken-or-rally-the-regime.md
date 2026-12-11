@@ -5,7 +5,7 @@ kind: prediction
 divides: [regime-change, lost-path]
 positions:
   - viewpoint: regime-change
-    holds: "Pressure damages the means of repression and shows Iranians the regime can be beaten."
+    holds: "Most Iranians were glad to see the regime weakened, not rallied to it, but outside force cannot decide who wins."
   - viewpoint: lost-path
     holds: "Attacks give the regime an enemy to rally against and cover for crushing dissent."
 ---

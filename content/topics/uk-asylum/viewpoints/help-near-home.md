@@ -2,32 +2,44 @@
 name: Help them there
 draft: ai
 ---
-Britain can protect far more refugees near the countries they fled than by housing the few who reach its shores.
+Britain should stop granting asylum to people who cross from safe countries, bring in a set number of refugees chosen from abroad, and spend its refugee aid near the wars they fled, where each pound supports many more people.
 
 ### Most refugees never get near a boat
 
-Most of the world's refugees stay in the countries next to the one they fled. They are the people without the money or the strength to go further. Reaching the Channel means travelling thousands of miles and paying smugglers for the crossing, and most of those who manage it are adult men. So an asylum system that helps whoever arrives helps the people best able to travel. It does little for a widow with small children in a camp on Sudan's border, and her need is greater.
+Most of the world's refugees stay in the countries next to the one they fled. Reaching the Channel means travelling through Europe and paying smugglers for the last stretch, and about three in four who crossed in 2025 were adult men. So an asylum system that helps whoever arrives by boat helps the people best able to make that journey. It does little for a widow with small children who fled Sudan to Chad, and help should reach her first. Women and children often follow later through family reunion, but only once a man has taken the risk, and only while Britain lets them. Britain paused that route in September 2025.
 
 ### By the time someone reaches the Channel, the danger is behind them
 
-The boats set off from France and Belgium. While most people who arrived by small boat and got a decision were granted protection, so their fear of home was real, they were no longer in that danger when they stepped into the boat. The crossing adds a new one: people die in the Channel. And a rule that gives protection to anyone who completes the journey invites the journey. One European study finds that the strongest pull to a country is people from home who are already there, so each arrival makes the next more likely.
+The boats set off from France and Belgium. Most small-boat arrivals who got a decision were granted protection, so Britain's own officials judged their fear of home real. But in France or Belgium, where they could claim asylum, they were already safe from it. The crossing adds a new danger: 162 people died in the Channel from 2018 to 2025.
 
-### The same money would protect many more people near home
+### Help near home supports many more people for each pound
 
-Supporting asylum seekers in Britain costs about £4 billion a year. A hotel place cost between £127 and £148 per person per night. Sheltering and feeding a refugee in a country next to the conflict costs a small part of that. Yet nearly a fifth of Britain's overseas aid is now spent inside Britain, on refugees and asylum seekers. Every pound spent on a hotel here is a pound not spent where it would help several people instead of one.
+Supporting asylum seekers in Britain cost about £4 billion in 2024-25. A hotel place cost about £170 a day, and other housing about £27 a day. In 2026 the UN asks donors for USD 1.6 billion to support 5.9 million refugees and local people around Sudan: less than a dollar a day for each person. The help there is more basic. But it reaches many people for the cost of one here.
 
-### Help that the public does not agree to will not last
+### Nearly a fifth of Britain's aid is spent inside Britain
 
-A country can only keep helping while its people are willing. Britain gave visas to hundreds of thousands of Ukrainians and Hong Kongers, and its people opened their homes to Ukrainians. The boats are different. In one 2025 poll, 38% of adults wanted recent small-boat arrivals made to leave, but only 16% said the same of asylum seekers who came through the legal process. People are generous when their government decides who comes.
+Aid rules let Britain count the first year of support for refugees and asylum seekers here as aid. In 2025 that took nearly a fifth of its aid, £2,403 million. Britain sets its aid as a share of national income. Except in 2022 and 2023, when Britain added extra aid to meet these costs, each pound spent here is a pound not spent abroad.
 
-### A country can end the boats and still protect refugees
+### Far fewer Britons would remove asylum seekers who come legally than those who cross
 
-Australia turned asylum boats back at sea from late 2013, and arrivals fell to almost none. It did so while staying in the Refugee Convention, and it went on resettling refugees from abroad. Denmark now receives about a fifth as many asylum claims per head as Britain, yet it grants protection at about the same rate as the rest of the EU. While Britain dropped its own turnback policy as rarely safe in the Channel, and Denmark has changed several rules since 2015, both show that fewer arrivals need not mean refusing people in real danger.
+Britain gave visas to hundreds of thousands of Ukrainians, and its people opened their homes to them. Most of those hosts said they would consider hosting people from other countries in a future crisis. The boats are different. In one 2025 poll, 38% of adults wanted recent small-boat arrivals made to leave, but only 16% said the same of asylum seekers who came through the legal process. Britain should give help its people will keep backing, and more than twice as many would send away people who cross as people who come legally.
 
-### So Britain should stop granting asylum to those who cross, and spend the savings where the refugees are
+### Ending the boats need not mean turning away refugees
 
-People who cross from a safe country should be returned there, or have their claims heard elsewhere, and should not win a home in Britain by crossing. No one should be sent back to danger. That rule stays.
+Australia's boat arrivals fell to almost none from 2014. While fewer people reached Australia in all than in its peak boat years, it kept resettling refugees from abroad: about 9,000 to 19,000 a year since 2014, apart from a dip in 2020 and 2021. Ending the boats did not end its protection. It let Australia choose whom to protect.
 
-Britain should then spend what it saves on the countries next to each conflict, which shelter most of the refugees, and on the diplomacy that ends wars. And each year it should bring in a fixed number of refugees itself, chosen with the United Nations from the camps: the sick, children alone and women at risk before young men with money.
+### Where crossing ended in a return home, far fewer people claimed asylum
 
-This asks two hard things. A safe country must agree to take back the people who cross, and Rwanda took no asylum seekers. And the number Britain resettles must be large. The government plans a few hundred places at first. At that scale, "help them there" is only a polite way of saying no.
+In December 2022 Britain signed a returns deal with Albania, then began refusing nearly all Albanian claims and sending people home. Albanian asylum claims, by every route, fell from their 2022 peak, and by 2026 were the lowest since 2012. While the first fall in crossings came before the deal, the deal is plausibly a major reason Albanian boat arrivals stayed low. Albanians could be sent home because few faced danger there. Most people who cross are granted protection, so returning them means a safe country, such as France, agreeing to take them back.
+
+### So Britain should stop granting asylum to those who cross, and spend its aid where the refugees are
+
+People who cross from a safe country, where the danger was already behind them, should be returned there, or have their claims heard in another safe country that agrees to take them. They should not win a home in Britain by crossing. No one should be sent back to danger. That rule stays.
+
+As fewer people cross and wait here, Britain should move the aid that paid for their first year here to the countries next to each conflict, which shelter most of the refugees. And each year it should bring in a set number of refugees itself, chosen with the United Nations from the countries next to each conflict: the sick, children alone and women at risk, rather than whoever can reach the Channel.
+
+This asks three hard things. First, a safe country must agree to take back most of the people who cross. Rwanda took no asylum seekers, and France took back about 4% of the people who crossed from September 2025 to June 2026, and the pilot has since ended. Without such a partner, barring claims only leaves people waiting: under a 2023 law, many claims were simply put on hold. Nor has any country shown that return to a third country stops the boats on its own. Australia's rule that boat arrivals would never settle there did not, until it also turned boats back, which Britain has dropped as rarely safe in the Channel.
+
+Second, partners cost money. Britain spent £715 million on the Rwanda scheme and that 2023 law, and the Home Secretary put the cost of each return to France at about £56,000. The plan saves money only if, once crossing ends in return, few people still cross.
+
+Third, the number Britain resettles must be large. The government expects only hundreds of arrivals at first, across resettlement and three new sponsorship routes, rising to the low thousands as crossings fall. At that scale, "help them there" is only a polite way of saying no.

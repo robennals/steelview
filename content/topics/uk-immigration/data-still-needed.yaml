@@ -70,12 +70,20 @@
       why: No UK body publishes the annual or lifetime net fiscal contribution of immigrants and their children by country or region of origin, so the Danish, Dutch and Norwegian figures are the only ones available and come from countries whose immigrant intakes differ from the UK's.
     - measure: Employment, earnings and school results by migrant generation, UK
       why: The Census does not record parents' country of birth, and the official employment and GCSE series are by ethnicity, which mixes immigrants with UK-born people whose families arrived generations ago. Whether gaps close between the first and second generation cannot be read from them.
+    - measure: Residential segregation and intermarriage by country of birth, England and Wales, Census 2021
+      why: English proficiency, employment and national identity are published by country of birth, but neighbourhood segregation and partnerships across groups are published only by ethnic group, and the latest values by group found are for 2011 (the ONS's 2014 inter-ethnic relationships article; Catney's 2011 segregation index as charted in the Casey Review). Without them, a limit tied to how separately each country's arrivals live, and whom they partner, cannot be set from published figures.
+    - measure: Attitudes such as tolerance of homosexuality, by country of birth and by generation, from a large probability survey
+      why: The only British evidence on attitudes by group is polls of British Muslims (ICM 2015, sampled only in areas at least 20% Muslim; J.L. Partners 2024, online) and one small 2009 study of young Muslims. None gives country of birth or separates the British-born, and none measures attitudes such as intellectual daring or willingness to try things, so whether a British identity among the children of arrivals goes with shared attitudes cannot be tested.
+    - measure: English proficiency and employment by country of birth between censuses
+      why: The census measures these by country of birth only once a decade, and no annual series by individual country of birth was found, so a limit cannot yet be reviewed each year.
     - measure: Published Index of Dissimilarity values and an isolation (exposure) index by ethnic group, 1991–2021
       why: Catney and colleagues publish their segregation values only as a chart image, and the dissimilarity index measures evenness, not how many of a group's neighbours belong to the same group. An isolation index for the Pakistani and Bangladeshi groups would show whether neighbourhood exposure moved differently from evenness as those groups grew.
     - measure: A current measure of ethnic segregation between schools
       why: The only school-level measure found covers 2011 to 2016.
     - measure: A repeated survey of social attitudes by religion and migrant generation, UK
       why: The attitude evidence by religion is two one-off polls and one small 2009 academic survey. No British Social Attitudes or European Social Survey series by religion and generation was found, so whether attitudes change between generations cannot be tracked.
+    - measure: Whether mixing with other Britons changes the attitudes of immigrants and their children, UK
+      why: The one longitudinal study found (Kalmijn and Kraaykamp 2018) is Dutch, follows second-generation Moroccan and Turkish people, and measures friends and neighbours, not marriage. No British study was found linking English, neighbourhood mixing or intermarriage to attitudes such as tolerance of homosexuality or equality between the sexes, so the premise that a culture's attitudes pass on through mixing rests in Britain on that study and on belief.
     - measure: Local trust and cohesion measured against the local pace of immigration
       why: The research reviewed relates trust to the level of ethnic diversity, not to how fast an area's population changed through immigration.
     - measure: Denmark's net-contribution analysis for 2020 onwards

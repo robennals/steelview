@@ -16,8 +16,6 @@ test('resolvePreviews returns the UK slides in authored order, each linked to it
     'uk-migration/uk-migration',
     'lifetime-by-route/lifetime-by-route',
     'care-worker-pay/care-worker-pay',
-    'settlement-forecast/settlement-forecast',
-    'foreign-born-share-of-the-population/foreign-born-share-of-the-population',
     'settled-and-on-a-path/settled-and-on-a-path',
   ]);
   assert.equal(slides[0].label, slides[0].fact.additionalSeries![0].title);

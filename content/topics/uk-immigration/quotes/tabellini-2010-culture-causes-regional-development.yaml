@@ -1,0 +1,9 @@
+quote: |-
+  Does culture have a causal effect on economic development? The data on European regions suggest that it does. Culture is measured by indicators of individual values and beliefs, such as trust and respect for others, and confidence in individual selfdetermination. To isolate the exogenous variation in culture, I rely on two historical variables used as instruments: the literacy rate at the end of the XIXth century, and the political institutions in place over the past several centuries. The political and social history of Europe provides a rich source of variation in these two variables at a regional level. The exogenous component of culture due to history is strongly correlated with current regional economic development, after controlling for contemporaneous education, urbanization rates around 1850 and national effects.
+stance: supports
+title: "Culture and Institutions: Economic Development in the Regions of Europe"
+url: https://doi.org/10.1111/j.1542-4774.2010.tb00537.x
+fileUrl: https://ideas.repec.org/a/bla/jeurec/v8y2010i4p677-716.html
+localFile: datasets/ideas.repec.org/tabellini-2010-jeea.html
+publisher: Guido Tabellini, Journal of the European Economic Association 8(4)
+date: 2010-06

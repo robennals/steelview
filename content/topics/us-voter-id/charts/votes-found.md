@@ -34,6 +34,7 @@ observationMarks:
   detected-is-a-floor: {rows: ["Ohio", "North Carolina", "Iowa"]}
   some-noncitizens-vote: {rows: ["Brennan Center survey", "Ohio", "North Carolina", "Iowa"]}
   votes-per-ballots: {rows: ["Brennan Center survey", "Iowa"]}
+  state-records-checks: {rows: ["Ohio", "North Carolina", "Iowa"]}
   referrals-not-convictions: {rows: ["Ohio"]}
 ---
 ## Observations {#votes-found--observations-votes-found}
@@ -47,6 +48,10 @@ Each review charted found some non-citizen voters; the chart shows the rate for 
 Iowa's 2024 rate is the highest in the chart, and North Carolina's 2016 rate is less than half of it. [1](#source-votes-found-1) [5](#source-votes-found-5)
 
 The lowest bar, the Brennan Center's 2016 survey, comes from interviews with officials in 42 jurisdictions with large non-citizen populations, not a records check; New York City declined to take part. [6](#source-votes-found-6) The Brennan Center is an advocacy organisation.
+
+### State records checks found between about 2 and 22 per million ballots {#votes-found--state-records-checks}
+
+Leaving out the Brennan Center's interview survey, the three state reviews charted range from Ohio's 2020 rate to Iowa's 2024 rate. [3](#source-votes-found-3) [5](#source-votes-found-5) [1](#source-votes-found-1)
 
 ### Referrals rarely become prosecutions {#votes-found--referrals-not-convictions}
 

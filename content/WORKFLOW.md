@@ -52,6 +52,24 @@ keeping the strongest arguments of each. Merge too when one viewpoint's
 conclusion is another's reason: "end automatic settlement" is what "protect
 the culture" concludes, so it is that viewpoint's last step, not a viewpoint
 of its own. A viewpoint whose case the others already make between them goes.
+
+**Don't merge away a position with a bill behind it.** A position held widely
+enough to have a significant bill behind it gets a viewpoint of its own,
+rather than being folded into a more moderate one with a similar aim. That
+viewpoint makes the bill's case as strongly as its best advocates would,
+while staying defensible: its evidence backs every claim, and it concedes the
+bill's costs in the text and answers them. For US voter ID, the SAVE America
+Act's demand for documentary proof of citizenship is one viewpoint, and the
+moderate case for checking records while guaranteeing access is another.
+**A viewpoint argues a position, not a policy design.** Its remedy goes no
+further into detail than its holders take it. Where they leave a detail to
+the government (which countries, what threshold, how a test is scored), the
+viewpoint leaves it too. Its cards show the value it rests on, the facts that
+make the problem real, and the remedy, and no more: a simple case is a few
+cards. A detail of design belongs in the viewpoint only when the position
+cannot work without it, or when the details are what its holders and their
+rivals actually argue about.
+
 Check that each main stance has its strongest positive case, not only
 arguments against the others: for immigration, that it makes Britain better
 off, that immigrants integrate, and that open countries are more dynamic.
@@ -64,6 +82,14 @@ For each viewpoint, the outline gives:
 - **A name**, a few words its holders would accept
   ([Names](AUTHORING.md#names)), and **a summary**: a proposition someone
   would say aloud ([Summaries](AUTHORING.md#summaries)).
+- **Its main reason and its remedy, in one sentence**, as its holders put
+  them, at the level of detail they argue them. For cultural-cost: "Britain's
+  culture is part of what makes it Britain; people from very different
+  cultures have arrived faster than ever; so limit arrivals from those
+  cultures to the pace at which they can integrate, while still admitting
+  people who will contribute exceptionally." The human approves this line
+  with the outline. Every later rewrite and fix is checked against it, and
+  any change to it goes to the human.
 - **Its arguments**, usually four to six, each as its holder would make it, in a
   sentence or two. Each opens with a one-line claim that becomes a section
   heading in stage 6, so the claims read alone should add up to the summary
@@ -108,10 +134,18 @@ better than the drafting session does, because it is not defending its own
 choices. The critique covers:
 
 - **Missing viewpoints**: positions real people argue at length that the set
-  does not cover, with an example of someone arguing each.
+  does not cover, with an example of someone arguing each. A position with a
+  significant bill behind it that the set has merged into a milder one is
+  missing too.
 - **Viewpoints that are categories**, not views anyone would say aloud.
 - **Weak arguments**: where a viewpoint's holders have a stronger argument
   than the one listed, name it.
+- **Wrong motivations**: where a viewpoint argues a reason its holders do not
+  mainly hold. Find out what actually moves the people who hold each view,
+  from how they argue it themselves, and check that the set of viewpoints
+  between them carries those motivations. If people's concern is cultural, a
+  viewpoint that argues it in economic terms, because economics is easier to
+  measure, has missed them.
 - **Claims that are really values**, which need no data, and **values that
   are really claims**, which do.
 - **Factual errors in the outline itself**, with a source. A live topic's
@@ -467,14 +501,44 @@ holder of that view would find it better argued than their own version
   follows from what is cited, and a chart's whole range supports what is said
   about it. Open each footnote: its quotes must say what the pill says. A pill
   to data the card already shows is clutter; take it out.
+- **Research a premise before calling it a value.** Where a premise sounds
+  like belief but a body of work bears on it ("a country's culture, not its
+  land, explains its success"), find that work and cite it. Only what no
+  evidence can settle is the viewpoint's value.
+- **Check that two figures measure the same people before setting one
+  against the other.** Convictions by nationality count only foreign
+  citizens; an inquiry into offenders of a given heritage counts mostly
+  British citizens. Explain the difference in the text rather than offering
+  one as the answer to the other.
+- **A stand-in measure is fine where direct data don't exist.** Polls in the
+  countries people come from can stand for the culture they bring, if
+  evidence shows that culture travels with migrants. State that link,
+  concede its limit briefly, and send the remaining doubt to a crux, rather
+  than dropping the measure.
 - **Run a hostile-reader review.** Once a viewpoint's text and links are
   settled, give it to a fresh reviewer subagent, one per viewpoint, with
   the [Brief for a hostile reader](#brief-for-a-hostile-reader). A fresh agent
   has not seen why the draft says what it says, so it reads the text as a
   doubter would. Check each finding yourself before passing it on: drop any
   the text or its evidence already answers. Rewrite the viewpoint from the
-  rest, and give the editor the rewrite with each change shown before and
-  after, the changes that alter the argument first. The editor decides
+  rest, keeping the viewpoint's stance: a finding that only disputes its
+  values goes to the cruxes. A fix must not drop the viewpoint's main
+  reason. Where the evidence cannot carry the main reason as fact, state it
+  as the viewpoint's value or belief, concede what the data shows, and flag
+  it to the editor, rather than narrowing the viewpoint to the parts that are
+  easy to prove. Don't cut evidence for the main reason to reach a card
+  count: there is no limit on cards, only the 120 words for a card with a
+  visual. Answer a demand for detail the holders leave open with a
+  sentence saying so, not with new machinery. Where a measure stands in
+  for the main reason, say why it tracks it, and prefer direct measures of
+  outlook and behaviour to ones that are merely easy to get (exam results
+  standing in for culture, say). Each fix report starts with the main reason,
+  before and after, and names any claim that a cut card or quote leaves
+  unsupported. Before cutting evidence as off the point, check whether it
+  supports the main reason another way: offending by people born in Britain
+  is off the point for a case about arrivals, but it is the point for a case
+  that cultures persist. Give the editor the rewrite with each change
+  shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
 - **Leave definitions to the legend.** Where a step would define a term its
@@ -588,8 +652,12 @@ be.
   reading this viewpoint looking for holes. Find every place where a doubter
   could fairly dismiss a step: a vague word, an unfair comparison, an effect
   denied that plainly exists, a cause asserted without evidence, a step that
-  argues something else. A sound step can still be one you disagree with:
-  report a fault in how it is argued, not a value you do not share.
+  argues something else.
+- **A moral objection is not a defect.** A viewpoint must survive attacks on
+  its evidence and its logic: every factual claim is backed by its sources,
+  and the conclusion follows. A reader who rejects the viewpoint's values has
+  found a crux, not a weakness. Report it as a candidate crux, and do not ask
+  for the stance to change.
 - **Read first, in full:** in `AUTHORING.md`, [The bar](AUTHORING.md#the-bar),
   [Lead with the data](AUTHORING.md#lead-with-the-data),
   [Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow),
@@ -626,6 +694,16 @@ be.
   viewpoint covers a question, take the attacks from the topic's charts.
 - **Readers never see the links file's notes.** A weakness its verification
   notes admit, but the text does not answer, is still a fault.
+- **Check the viewpoint argues what its holders care about.** If people who
+  hold this view mainly argue it on other grounds than the text does (a
+  cultural concern argued only in economic terms, say), report it under
+  "breaks the argument": the steelman has missed its own side. Likewise if
+  the summary and conclusion would no longer satisfy a holder of the main
+  reason given in the topic's outline.
+- **Don't ask for detail the holders leave open.** "Which countries, by what
+  test?" is not a fault in a viewpoint whose holders leave that to the
+  government. Report it only if the position cannot work without the
+  detail, and then as a remedy gap for the editor.
 - **Review the summary, the remedy and the charts too.** Report a fault in
   the summary under "Summary". A remedy that does not meet the problem the
   viewpoint sets out is a fault for the editor to decide, not one to reword:

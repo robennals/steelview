@@ -295,12 +295,12 @@ test('a chart\'s sheet is the data: its chart opens nothing more, and has its co
 });
 
 // `sponsor-revocations` has two readings, and is the
-// `blame-underinvestment` viewpoint's fifth card.
+// `contribute-and-earn` viewpoint's third card.
 test('a card\'s chart with several readings opens in full with its "Show as" switch', async ({ page }) => {
   await page.goto(TOPIC);
-  const viewpoint = await openViewpoint(page, 'blame-underinvestment');
-  await viewpoint.locator('.sv-deck__outline-item').nth(4).click();
-  const card = viewpoint.locator('.sv-deck__card').nth(4);
+  const viewpoint = await openViewpoint(page, 'contribute-and-earn');
+  await viewpoint.locator('.sv-deck__outline-item').nth(2).click();
+  const card = viewpoint.locator('.sv-deck__card').nth(2);
   await expect(card).toBeInViewport();
   // A card draws the one reading its point is about, with no switch.
   await expect(card.getByRole('button', { name: /^Show as:/ }).filter({ visible: true })).toHaveCount(0);
@@ -434,7 +434,7 @@ test.describe('a slideshow viewpoint on a phone', () => {
     const deck = page.locator(`${SLIDES_VIEWPOINT} .sv-deck`);
     await expect(deck.locator('.sv-deck__outline')).toBeHidden();
     const card = deck.locator('.sv-deck__card').first();
-    await expect(card.locator('.sv-deck__heading')).toContainText('fleeing real danger');
+    await expect(card.locator('.sv-deck__heading')).toContainText('in real danger');
     await expect(card.locator('.sv-deck__reasoning')).toContainText('would face danger if sent back');
     // One graph a card: a phone has room for no more.
     await expect(card.locator('.sv-chart')).toHaveCount(1);
@@ -530,7 +530,7 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await row.locator('.sv-row__toggle').click(headCorner);
     await row.getByRole('button', { name: /^Point 4:/ }).click();
     const card = row.locator('.sv-deck__card').nth(3);
-    await expect(card.locator('.sv-deck__heading')).toContainText('Claiming asylum');
+    await expect(card.locator('.sv-deck__heading')).toContainText('Being refused asylum');
     await expect(card.locator('.sv-chart__caption')).toContainText('Asylum claims and later returns');
     // The share each year, as lines, from the first year of claims to the last.
     const graph = card.locator('.sv-chart__variant[data-variant="preview-portrait"]');
@@ -552,18 +552,18 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
   // With the list showing, the numbered circles would only repeat it.
   await expect(page.locator(`${SLIDES_VIEWPOINT} .sv-deck__points`)).toBeHidden();
   // One card per step of the argument, the last its conclusion. Readers' suggestions are outside that list.
-  await expect(outline.locator('li')).toHaveCount(7);
+  await expect(outline.locator('li')).toHaveCount(8);
   await expect(outline.locator('li').last()).toContainText('So Britain should open safe routes, decide claims fairly, and let people work');
   await expect(outline.locator('.sv-deck__afterword')).toHaveText('Readers’ suggestions');
   const conclusion = outline.getByRole('button', { name: /So Britain should open safe routes/ });
   await conclusion.click();
   await expect(conclusion).toHaveAttribute('aria-current', 'step');
   // Its line cites a table, which reads as more text, so the card gives its evidence in full.
-  const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(6);
+  const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(7);
   await expect(card).toBeInViewport();
   await expect(card.locator('.sv-chart')).toHaveCount(0);
   await expect(card.locator('.sv-deck__reasoning')).toContainText('set resettlement numbers');
-  await expect(card.locator('.sv-deck__prose')).toContainText('would still apply');
+  await expect(card.locator('.sv-deck__prose')).toContainText('would still bar');
 });
 
 // The browser tests run with no database (playwright.config.ts), so feedback
@@ -595,7 +595,7 @@ test('a viewpoint ends with a slide for suggestions, which opens the box to make
   await expect(sheet.getByRole('heading', { name: 'Make “Keep our word” stronger' })).toBeVisible();
   await expect(sheet).toContainText('Strengthen an opposing viewpoint, or debate a crux.');
   await expect(sheet.getByPlaceholder('What would make this argument stronger?')).toBeVisible();
-  await expect(sheet.getByRole('combobox')).toContainText('Card 6: So change the terms only for people who have not yet come');
+  await expect(sheet.getByRole('combobox')).toContainText('Card 6: So keep five years for everyone who came before the change was announced');
   await expect(sheet).toContainText('Posting isn’t switched on here.');
   // With posting off there is nothing to sign in for.
   await expect(sheet.getByRole('button', { name: /Sign in/ })).toHaveCount(0);
@@ -649,9 +649,9 @@ test('a closed slideshow viewpoint previews its graphs, and a graph opens the ro
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto(SLIDES_TOPIC);
   const row = page.locator(SLIDES_VIEWPOINT);
-  // A graph on each of its first six cards; its conclusion is a card of text.
+  // A graph on each of its first seven cards; its conclusion is a card of text.
   const thumbs = row.locator('.sv-walk__thumb');
-  await expect(thumbs).toHaveCount(6);
+  await expect(thumbs).toHaveCount(7);
   await expect(thumbs.nth(3)).toContainText('4. A safe route lets Britain choose who comes');
   await thumbs.nth(3).click();
   await expect(row.locator('.sv-deck__outline-item[aria-current]')).toContainText('A safe route lets Britain choose who comes');

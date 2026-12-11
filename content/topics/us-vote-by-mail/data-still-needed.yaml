@@ -6,6 +6,14 @@
       why: The Congressional Research Service charts the survey back to 2004, but only as an image; Census's own method-of-voting table starts in 2018. The longer run would show how far mail had grown before the pandemic.
     - measure: Effects of universal or no-excuse mail voting on turnout and party share in 2022 and 2024
       why: Both studies here end in 2018 or 2020, before mail voting split sharply by party. A partisan effect could look different now that Democrats use mail far more than Republicans.
+    - measure: Election costs per vote before and after mailing every voter a ballot, in states other than Colorado and for the reform's mail part alone
+      why: The only cost figure here is Pew's 2016 Colorado brief, which covers 46 counties and a package that also replaced polling places with voting centres. Whether mailing every voter a ballot saves money elsewhere is unmeasured.
+    - measure: Studies testing whether ballot tracking, cure notices or watched drop boxes raise confidence in mail ballots or reduce fraud
+      why: The rules the mail-voting case proposes are described by sources here, but none is shown to change trust or detected fraud.
+    - measure: Hours to count 95% of the vote in each state that mails every voter a ballot (Oregon, Washington, Colorado, Utah, Hawaii), and whether their voters' trust in the count differs from other states'
+      why: MIT gives hours-to-95% only for seven swing states and names the all-mail states only as slow after a day. How slow a count under universal mail is, and whether voters used to it trust it less, would size the cost of mailing every voter a ballot.
+    - measure: Support for mail voting in a state before and after it began mailing every voter a ballot
+      why: Pew finds support highest where every voter already gets a ballot, but one survey cannot say whether using mail builds support or supportive states adopt it. That decides whether the trust cost of adopting it against most voters' wishes fades.
     - measure: Mail voting by rural and urban residence
       why: Census's method table gives age, race, education and region but not metropolitan status, so the claim that rural voters rely on mail cannot be checked from it.
 - area: mail-ballot-rejection-and-signature-checks

@@ -5,8 +5,8 @@
 summary:
   verification:
     status: verified
-    textHash: 4de3ce8b35af
-    checkedAt: 2026-12-04
+    textHash: 56b6883e81d2
+    checkedAt: 2026-12-10
 cards:
   - heading: Americans did not want this war, and both chambers of Congress have voted to end it
     visual:
@@ -14,45 +14,59 @@ cards:
       kind: series
       title: House votes to end the war
     citations:
+      - phrase: The President campaigned saying "I don't have wars."
+        quotes:
+          - id: presidency-project-2024-trump-no-new-wars
+            highlight: I don't have wars.
       - phrase: "\"I'm not going to start a war. I'm going to stop wars.\""
         quotes:
           - id: trump-2024-not-going-to-start-a-war
             highlight: I'm not going to start a war. I'm going to stop wars.
-      - phrase: After narrowly rejecting three resolutions to end it, the House passed the next three
+      - phrase: Most voters already opposed the war in early March
+        quotes:
+          - id: quinnipiac-2026-53-percent-oppose-war
+            highlight:
+              - Fifty-three percent of voters oppose the U.S. military action against Iran, while 40 percent support it.
+              - were surveyed from March 6th – 8th
+      - phrase: by June nearly two in three Americans disapproved
+        quotes:
+          - id: gallup-2026-63-percent-disapprove-of-war
+            highlight:
+              - Results are based on telephone interviews conducted June 1-15, 2026
+              - Disapprove | 63%
+      - phrase: Most Republicans back it, but independents oppose it by more than two to one
+        quotes:
+          - id: gallup-2026-63-percent-disapprove-of-war
+            highlight:
+              - "| Total | Republican | Independent | Democrat"
+              - Approve | 34% | 79% | 26% | 8%
+              - Disapprove | 63% | 19% | 68% | 90%
+      - phrase: After narrowly rejecting three resolutions to end the war, the House passed the next three
         href: "#chart-house-votes-to-end-the-war/house-passed-three-resolutions"
-      - phrase: Most Senate votes failed, but in June the Senate passed one of the House's resolutions, 50 to 48
+      - phrase: In June the Senate passed one of them, 50 to 48
         quotes:
           - id: senate-2026-war-powers-agreed-50-48
             highlight:
               - "Question: On the Concurrent Resolution (H. Con. Res. 86)"
+              - "Vote Date: June 23, 2026"
               - "Vote Result: Concurrent Resolution Agreed to"
           - id: senate-2026-war-powers-votes-list
-            highlight:
-              - "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
-              - "216 (49-50) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 181; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 181 | Jul 30"
-              - "207 (47-49) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 180 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 180 | Jul 23"
-              - "192 (47-50) | Rejected | On the Motion to Proceed: Motion to Proceed to S. J. Res. 185; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 185 | Jun 24"
-              - "184 (50-48) | Agreed to | On the Concurrent Resolution: H. Con. Res. 86; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 86 | Jun 23"
-              - "174 (47-48) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 172; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 172 | Jun 16"
-              - "129 (50-47) | Agreed to | On the Motion to Discharge: Motion to Discharge S.J.Res. 185; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 185 | May 19"
-              - "118 (49-50) | Rejected | On the Motion to Discharge: Motion to Discharge S. J. Res. 163; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 163 | May 13"
-              - "113 (47-50) | Rejected | On the Motion to Discharge: Motion to Discharge: S J. Res. 184 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 184 | Apr 30"
-              - "88 (46-51) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 114; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 114 | Apr 22"
-              - "79 (47-52) | Rejected | On the Motion to Discharge: Motion to Discharge: S. J. Res. 123; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 123 | Apr 15"
-              - "69 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge: S.J. Res. 116 from the Committee on Foreign Relations; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 116 | Mar 24"
-              - "58 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J.Res. 118; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 118 | Mar 18"
-              - "46 (47-53) | Rejected | On the Motion to Discharge: Motion to Discharge S.J. Res. 104; A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. | S.J.Res. 104 | Mar 04"
-      - phrase: nearly two in three Americans disapprove of the war
+            highlight: "184 (50-48) | Agreed to | On the Concurrent Resolution: H. Con. Res. 86; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 86 | Jun 23"
+      - phrase: Such resolutions may not bind the President
         quotes:
-          - id: gallup-2026-63-percent-disapprove-of-war
-            highlight: Disapprove | 63%
+          - id: lawfare-2026-trump-says-60-day-limit-met
+            highlight: While Section 5(c) of the War Powers Resolution initially gave Congress the power to compel the president to remove U.S. armed forces from ongoing hostilities through a concurrent resolution, the Supreme Court’s subsequent decision in INS v. Chadha brought such arrangements into serious constitutional doubt.
+      - phrase: its latest vote, in September, failed 49 to 50
+        quotes:
+          - id: senate-2026-war-powers-votes-list
+            highlight: "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
     verification:
       status: verified
-      textHash: 487c82cab8be
-      checkedAt: 2026-12-04
+      textHash: 1d1030fe918b
+      checkedAt: 2026-12-10
       notes:
-        - "Gallup, June: 63% disapprove of the military action. Pew in October found 65% disapproving of the President's handling. Most Republicans still approve."
-        - These are concurrent resolutions, which the President does not sign and which may not bind him; hence the conclusion's call for a binding vote. Twelve of the Senate's 14 votes failed, most of them procedural.
+        - Quinnipiac (registered voters, 6–8 March) and Gallup (adults, 1–15 June) ask different questions. Gallup's independents disapprove 68% to 26%.
+        - The Senate list is the latest available to the topic (to 24 September 2026).
   - heading: Only Congress can take the country to war, and it has not approved this one
     visual:
       cite: "#quote-constitution-1787-congress-declares-war,lawfare-2026-no-authorization-before-60-days"
@@ -63,84 +77,163 @@ cards:
         quotes:
           - id: constitution-1787-congress-declares-war
             highlight: The Congress shall have Power … To declare War
-      - phrase: The administration did not ask Congress for approval before the War Powers law's 60-day mark
+      - phrase: Presidents have used force abroad hundreds of times without a declaration of war
+        quotes:
+          - id: crs-2023-hundreds-of-uses-of-force-abroad
+            highlight:
+              - hundreds of instances in which the United States has used military forces abroad in situations of military conflict or potential conflict
+              - Eleven times in its history, the United States has formally declared war against foreign nations.
+      - phrase: this one cited his power as Commander in Chief
+        quotes:
+          - id: white-house-2026-war-powers-letter-march
+            highlight: I acted pursuant to my constitutional authority as Commander in Chief and Chief Executive to conduct United States foreign relations.
+      - phrase: it sets a 60-day limit on fighting that Congress has not approved
+        quotes:
+          - id: lawfare-2026-trump-says-60-day-limit-met
+            highlight:
+              - the War Powers Resolution’s 60-day cut-off
+              - the Trump administration’s violation of the 60-day cut-off made the ongoing use of military force unlawful
+      - phrase: The administration did not ask Congress for approval before that 60-day mark
         quotes:
           - id: lawfare-2026-no-authorization-before-60-days
             highlight: refusal to seek congressional authorization before the 60-day mark
-      - phrase: The President says he acted as Commander in Chief, to defend America's allies
+      - phrase: it said the fighting had ended with the April ceasefire
         quotes:
-          - id: white-house-2026-war-powers-letter-march
+          - id: lawfare-2026-trump-says-60-day-limit-met
             highlight:
-              - I acted pursuant to my constitutional authority as Commander in Chief and Chief Executive to conduct United States foreign relations.
-              - in collective self-defense of our regional allies, including Israel.
+              - “There has been no exchange of fire between United States Forces and Iran since April 7, 2026,” the letter asserted
+              - "”have terminated[,]”"
+      - phrase: a claim one legal scholar called highly misleading
+        quotes:
+          - id: goldsmith-2026-hostilities-terminated-claim-misleading
+            highlight: the 'hostilities' ... that began on Feb. 28 had 'terminated' due to the April 7 ceasefire ... highly misleading
+      - phrase: From June it struck Iran again, each time citing an Iranian attack
+        quotes:
+          - id: white-house-2026-war-powers-letter-july-7
+            highlight:
+              - military action commenced on June 9, 2026; June 26, 2026; and June 28, 2026
+              - Iran again attacked several neutral-flagged commercial vessels transiting the Strait of Hormuz between July 6-7, 2026. At my direction, United States Armed Forces responded, commencing on July 7, 2026, with defensive strikes against targets within Iran
+          - id: white-house-2026-war-powers-letter-june-9
+            highlight: Iran engaged a United States Army AH-64 Apache helicopter, forcing its crash landing. In response, at my direction, on June 9, 2026, United States Armed Forces commenced precision strikes against numerous targets within Iran
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
+              - Following another Iranian attack against a neutral-flagged commercial vessel on June 27, 2026, United States Armed Forces responded at my direction on June 28, 2026, with precision strikes
     verification:
       status: verified
-      textHash: d651a33985b6
-      checkedAt: 2026-12-04
+      textHash: 63846a07c53c
+      checkedAt: 2026-12-10
       notes:
-        - The administration's not seeking approval rests on Lawfare's account.
-  - heading: Iran was not a danger that needed an American war
+        - "\"The War Powers law is Congress's answer\" is the viewpoint's reading of the law's purpose, set against the record of presidents using force without a declaration."
+        - The letters for June 9, June 26, June 28 and July 7 each describe the strikes as a response to an Iranian attack. Later letters are not cited.
+  - heading: US intelligence judged Iran was not building a bomb, and talks on inspections were under way
     visual:
-      cite: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
-      kind: series
-      title: Attacks on US forces in Iraq and Syria
+      cite: "#chart-official-statements-on-weapons-work/ata-2025-not-building,ata-2026-silent"
+      kind: timeline
+      title: Official statements on weapons work
     citations:
-      - phrase: In 2025 US intelligence judged that Iran was not building a nuclear weapon
+      - phrase: In May 2025, US intelligence judged Iran probably under a week from enough bomb-grade uranium for one bomb
+        quotes:
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight:
+              - enough weapons-grade HEU for one nuclear weapon
+              - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
+      - phrase: in March 2025 it judged Iran was not building a nuclear weapon
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: We continue to assess Iran is not building a nuclear weapon
-      - phrase: Groups allied with Iran attacked US troops in Iraq and Syria more than 200 times
-        href: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
-      - phrase: four in five of those attacks came in four months, to January 2024
-        href: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-came-in-a-burst"
-      - phrase: none of those plots led to a killing
+      - phrase: though pressure on its leader to build one had probably grown
         quotes:
-          - id: doj-2011-plot-to-kill-saudi-ambassador
-            highlight: their alleged participation in a plot directed by elements of the Iranian government to murder the Saudi Ambassador
-          - id: doj-2024-irgc-plot-against-trump
-            highlight: Shakeri Was Tasked by Iranian Regime with Surveilling and Plotting to Assassinate President-Elect Donald J. Trump
-          - id: doj-2025-iran-hired-mob-to-kill-alinejad
-            highlight: were found guilty of murder-for-hire, attempted murder in aid of racketeering, and related charges
-          - id: doj-2026-rivera-sentenced-alinejad-plot
-            highlight: sentenced to 15 years in prison for his participation in a murder-for-hire plot directed by the Government of Iran targeting Masih Alinejad
+          - id: odni-2025-iran-not-building-a-weapon
+            highlight: though pressure has probably built on him to do so
+      - phrase: The June 2025 strikes then devastated Iran's nuclear sites
+        quotes:
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight: the devastation of its nuclear infrastructure sustained during the 12-Day War
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: These attacks took place between 13–24 June 2025.
+      - phrase: Afterwards Iran refused inspectors access to key sites
+        quotes:
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight: Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.
+      - phrase: as of October 2026, neither US officials nor the UN agency had described evidence that Iran was secretly making bomb fuel
+        quotes:
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight: Neither the U.S. government nor the IAEA have publicly described evidence that Iran is conducting covert fissile material production nuclear activities.
+      - phrase: talks were under way, with the UN agency's head advising on inspections
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight:
+              - The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva, in which he provided advice on issues relevant to the verification of Iran’s nuclear programme.
+              - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
     verification:
       status: verified
-      textHash: 57b5575694a2
-      checkedAt: 2026-12-04
+      textHash: d0b746b6598c
+      checkedAt: 2026-12-10
       notes:
-        - The same 2025 assessment warned that pressure to build a bomb had "probably built". The attacks were on US and coalition forces, October 2023 to December 2024. Three men were sentenced for the two Alinejad plots; the other US cases are charges.
+        - The not-building judgment is from March 2025, before the June 2025 strikes, and the text and heading now date and attribute it; the chart shows it and the 2026 assessment, which says Iran meant to recover and does not judge a weapons decision. Both are in the text.
+        - The CRS report is dated 13 October 2026 and speaks in the present tense, so the text dates the claim to October 2026 rather than to February. No pre-war public statement on whether Iran had restarted enrichment is in the topic.
+  - heading: Iran's attacks on Americans did not need a war
+    visual:
+      cite: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-came-in-a-burst"
+      kind: series
+      title: Attacks on US forces in Iraq and Syria
+    citations:
+      - phrase: Groups allied with Iran attacked US troops in Iraq and Syria more than 200 times from October 2023
+        href: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
+      - phrase: men hired to kill a journalist on Iran's behalf are in prison
+        quotes:
+          - id: doj-2025-iran-hired-mob-to-kill-alinejad
+            highlight: were each sentenced yesterday to 25 years' in prison for their participation in a murder-for-hire plot targeting Masih Alinejad, a journalist, author, and human rights activist, on behalf of the Government of Iran
+          - id: doj-2026-rivera-sentenced-alinejad-plot
+            highlight: was sentenced to 15 years in prison for his participation in a murder-for-hire plot directed by the Government of Iran targeting Masih Alinejad, a journalist
+      - phrase: The man charged in 2024 with plotting, for Iran, to kill the President-elect was then at large and believed to be in Iran
+        quotes:
+          - id: doj-2024-irgc-plot-against-trump
+            highlight:
+              - Shakeri Was Tasked by Iranian Regime with Surveilling and Plotting to Assassinate President-Elect Donald J. Trump
+              - were charged today in a criminal complaint
+              - Shakeri remains at large and is believed to reside in Iran.
+    verification:
+      status: verified
+      textHash: 22e5c396daef
+      checkedAt: 2026-12-10
+      notes:
+        - The tracker runs from October 2023 to 3 December 2024. "Four in five … in the first four months" and "far fewer … in the rest of 2024" are read off the chart, which shows 180 of 223 attacks from October 2023 to January 2024 and a smaller rise from August to November 2024. No count for 2025 to February 2026 is in the topic, and the text says the count ends.
+        - The Shakeri plot is a charge, and the text says so. The Justice Department's "remains at large and is believed to reside in Iran" is from November 2024, so the text dates it and keeps the hedge.
   - heading: The war is costing Americans billions, and the bill keeps growing
     visual:
       cite: "#chart-cost-estimates/cost-38-to-47-billion,monthly-cost-going-forward"
       kind: estimateRange
       title: Estimates of the Iran war's cost
     citations:
-      - phrase: The Pentagon's figure for its cost has nearly doubled since April
+      - phrase: By the Pentagon's latest count, the war has cost $47 billion, nearly twice its figure in April
         quotes:
           - id: npr-2026-war-cost-25-billion
             highlight: Twenty-five billion dollars - that's how much the Pentagon estimates the war with Iran is costing.
           - id: ap-2026-war-cost-47-billion
             highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
-      - phrase: each further month of fighting adds $2–3 billion
+      - phrase: each further month of fighting would add $2–3 billion
         quotes:
           - id: cbo-2026-war-cost-dod-38-billion
             highlight: if the level of violence remained as low as it was in May and June, an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.
-      - phrase: the war has cost far less than Iraq so far
+      - phrase: far less than the war in Iraq cost
         quotes:
           - id: ap-2026-war-cost-47-billion
             highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
           - id: crs-2014-war-on-terror-cost-1-6-trillion
             highlight: $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
-      - phrase: it ended up costing more than thirteen times the White House's forecast
+      - phrase: in June the administration asked Congress for $87.6 billion more, $67.1 billion of it to pay the Pentagon for this war
         quotes:
-          - id: cfr-2005-iraq-war-cost-forecast
-            highlight: White House Budget Director Mitchell E. Daniels Jr. labeled that figure as 'very, very high' and estimated total war costs at between $50 billion to $60 billion.
-          - id: crs-2014-war-on-terror-cost-1-6-trillion
-            highlight: $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
+          - id: cbo-2026-war-cost-dod-38-billion
+            highlight: This past June, the Administration requested $87.6 billion in supplemental appropriations, of which $67.1 billion was for DoD to pay for the conflict.
     verification:
       status: verified
-      textHash: 14c513ae39ca
-      checkedAt: 2026-12-04
+      textHash: 6dbf2f9c87ef
+      checkedAt: 2026-12-10
+      notes:
+        - The Pentagon figures are running totals at two dates, not forecasts. CBO's monthly figure is a projection that depends on how intense the fighting is. Most of the Pentagon's September figure is replacing munitions.
+        - The topic does not say whether Congress has passed the June request.
   - heading: Families are paying for the war at the pump
     visual:
       cite: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
@@ -149,34 +242,19 @@ cards:
     citations:
       - phrase: The average price of a gallon of regular petrol rose by about half after the war began, and has fallen only a little since
         href: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
-      - phrase: Government budget experts now expect inflation about half a point higher than they did before the war
-        quotes:
-          - id: cbo-2026-war-raises-inflation-projection
-            highlight: inflation (measured year over year) in the price index for personal consumption expenditures (PCE) is now estimated to be 0.5 percentage points higher than the agency projected in February 2026
-      - phrase: oil, after allowing for inflation, is still below its 1981, 2008 and 2022 peaks
-        quotes:
-          - id: eia-2026-imported-crude-price-monthly
-            highlight:
-              - "Month | Consumer Price Index (1982-84=1) | Imported Crude Oil Price ($/barrel): Nominal | Imported Crude Oil Price ($/barrel): Real | Forecast Values"
-              - January 1981 | 0.872 | 38.85 | 148.55 | 0
-              - July 2008 | 2.190 | 127.77 | 194.52 | 0
-              - June 2022 | 2.950 | 112.06 | 126.68 | 0
-              - May 2026 | 3.340 | 99.01 | 98.85 | 0
-              - September 2026 | 3.332 | 97.81 | 97.89 | 1
-              - October 2026 | 3.334 | 100.00 | 100.00 | 1
     verification:
       status: verified
-      textHash: 7c41097ad4f9
-      checkedAt: 2026-12-04
+      textHash: bf8b858ec94e
+      checkedAt: 2026-12-10
       notes:
-        - $2.94 before the war, $4.50 at the May peak and $4.27 in the latest week, so "more than a dollar extra" holds. CBO's figure is for PCE inflation in early 2027.
-  - heading: Americans are dying in a war they did not need
+        - $2.94 before the war, $4.50 at the May peak and $4.27 in the latest week, so "more than a dollar a gallon more" holds; the chart shows the 2022 record above today's price.
+  - heading: Americans have died in a war they did not need
     visual:
       cite: "#chart-us-military-casualties-in-the-iran-war/half-of-deaths-non-hostile"
       kind: series
       title: US military casualties in the Iran war
     citations:
-      - phrase: Twenty-two US service members have died in the war, half of them not in combat
+      - phrase: Twenty-two US service members have died in the war, eleven of them in enemy attacks
         quotes:
           - id: dod-2026-us-casualties-by-month
             highlight:
@@ -186,7 +264,7 @@ cards:
               - '"total":"3", "casualty_CATEGORIES":"TOTAL NON-HOSTILE DEATHS"'
           - id: task-purpose-2026-865-us-wounded
             highlight: "This summer the Pentagon split deaths and injuries in the war into two separate categories: one for Operation Epic Fury and one listed as 'overseas operations,' covering casualties since July."
-      - phrase: hundreds have been wounded
+      - phrase: 865 have been wounded
         quotes:
           - id: task-purpose-2026-865-us-wounded
             highlight: Since Feb. 28, 865 service members have been wounded in the war
@@ -196,37 +274,49 @@ cards:
             highlight:
               - "Table 12. Operation Iraqi Freedom: Casualty Summary by Casualty Category (as of July 16, 2020)"
               - Total Deaths 4,418
-      - phrase: a country US intelligence judged was not building a bomb
-        quotes:
-          - id: odni-2025-iran-not-building-a-weapon
-            highlight: We continue to assess Iran is not building a nuclear weapon
     verification:
       status: verified
-      textHash: d9658c5854d4
-      checkedAt: 2026-12-04
+      textHash: 4f582c750383
+      checkedAt: 2026-12-10
       notes:
-        - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths."
+        - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths. Eleven in enemy attacks is total deaths less non-hostile deaths (15 − 8 + 7 − 3)."
   - heading: So Congress should end the war, and the US should bring its troops home
     citations:
       - phrase: end the blockade in a deal that reopens the Strait of Hormuz
         quotes:
           - id: isw-2026-mecca-pact-seeks-new-ceasefire
             highlight: those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
-      - phrase: no inspector has seen Iran's most enriched uranium since June 2025
+      - phrase: in October the intelligence chief warned that Iran had substantially increased its efforts to target US personnel
         quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight:
-              - The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
-              - the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
-      - phrase: two-thirds of each chamber would have to override a veto
+          - id: isw-2026-dni-iran-targeting-us-personnel
+            highlight: Director of National Intelligence Jay Clayton warned in a memo on October 23 that Iran has “substantially increased” its efforts to target US personnel.
+      - phrase: Two-thirds of each chamber would have to override a veto
         quotes:
           - id: lawfare-2026-trump-says-60-day-limit-met
             highlight: And while joint resolutions avoid Chadha concerns, they only do so because they are subject to a presidential veto.
           - id: constitution-1787-veto-override-two-thirds
             highlight: If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House, by which it shall likewise be reconsidered, and if approved by two thirds of that House, it shall become a Law.
+      - phrase: research finds that Congress, not only the President, shapes how long America's wars last
+        quotes:
+          - id: chicago-press-2010-congress-shapes-wars
+            highlight:
+              - Congress materially shapes the initiation, scope, and duration of major military actions
+              - the balance of party power in the legislature trumps conventional strategic variables in explaining the duration of U.S. military conflicts
+      - phrase: No inspector has seen that uranium since June 2025
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
+          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
+            highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
+      - phrase: as of September the UN agency still had no access to any of Iran's enrichment plants
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
     verification:
       status: verified
-      textHash: 8b0749d84e15
-      checkedAt: 2026-12-04
+      textHash: ed4e44fe851c
+      checkedAt: 2026-12-10
+      notes:
+        - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched. Whether the withdrawal is part of the Hormuz deal is left to the editor.
+        - Kriner's research, as his publisher summarises it, finds that Congress shapes how long wars last. The text no longer claims that a failed vote matters.
+        - That giving up the blockade costs leverage over the uranium is conceded in the text; that the search "is not worth more American lives" is the viewpoint's value judgment.

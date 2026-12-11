@@ -1,0 +1,45 @@
+quote: |-
+  Q31. And which one of these comes closer to your opinion? Homosexuality should be accepted by society OR Homosexuality should not be accepted by society
+
+  Country | Survey | Homosexuality should be accepted by society | Homosexuality should not be accepted by society | DK/Refused | Total
+  United States | Spring, 2019 | 72 | 21 | 7 | 100
+  Canada | Spring, 2019 | 85 | 10 | 4 | 100
+  France | Spring, 2019 | 86 | 11 | 3 | 100
+  Germany | Spring, 2019 | 86 | 11 | 2 | 100
+  Greece | Spring, 2019 | 48 | 47 | 5 | 100
+  Italy | Spring, 2019 | 75 | 20 | 5 | 100
+  Netherlands | Spring, 2019 | 92 | 8 | 1 | 100
+  Spain | Spring, 2019 | 89 | 10 | 1 | 100
+  Sweden | Spring, 2019 | 94 | 5 | 2 | 100
+  United Kingdom | Spring, 2019 | 86 | 11 | 4 | 100
+  Bulgaria | Spring, 2019 | 32 | 48 | 20 | 100
+  Czech Republic | Spring, 2019 | 59 | 26 | 14 | 100
+  Hungary | Spring, 2019 | 49 | 39 | 12 | 100
+  Lithuania | Spring, 2019 | 28 | 45 | 27 | 100
+  Poland | Spring, 2019 | 47 | 42 | 10 | 100
+  Slovakia | Spring, 2019 | 44 | 46 | 10 | 100
+  Russia | Spring, 2019 | 14 | 74 | 12 | 100
+  Ukraine | Spring, 2019 | 14 | 69 | 17 | 100
+  Australia | Spring, 2019 | 81 | 14 | 5 | 100
+  India | Spring, 2019 | 37 | 37 | 26 | 100
+  Indonesia | Spring, 2019 | 9 | 80 | 11 | 100
+  Japan | Spring, 2019 | 68 | 22 | 10 | 100
+  Philippines | Spring, 2019 | 73 | 24 | 3 | 100
+  South Korea | Spring, 2019 | 44 | 53 | 3 | 100
+  Israel | Spring, 2019 | 47 | 45 | 8 | 100
+  Lebanon | Spring, 2019 | 13 | 85 | 2 | 100
+  Tunisia | Spring, 2019 | 9 | 72 | 18 | 100
+  Turkey | Spring, 2019 | 25 | 57 | 18 | 100
+  Kenya | Spring, 2019 | 14 | 83 | 3 | 100
+  Nigeria | Spring, 2019 | 7 | 91 | 2 | 100
+  South Africa | Spring, 2019 | 54 | 38 | 8 | 100
+  Argentina | Spring, 2019 | 76 | 19 | 4 | 100
+  Brazil | Spring, 2019 | 67 | 23 | 10 | 100
+  Mexico | Spring, 2019 | 69 | 24 | 7 | 100
+stance: supports
+title: "Topline questionnaire, Spring 2019 Global Attitudes Survey (The Global Divide on Homosexuality Persists), Q31, Spring 2019 rows"
+url: https://www.pewresearch.org/global/wp-content/uploads/sites/2/2020/06/PG_2020.06.25_Global-Views-Homosexuality_TOPLINE.pdf
+localFile: datasets/www.pewresearch.org/PG_2020.06.25_Global-Views-Homosexuality_TOPLINE.pdf
+publisher: Pew Research Center
+date: 2020-06-25
+quoteUnit: "%"

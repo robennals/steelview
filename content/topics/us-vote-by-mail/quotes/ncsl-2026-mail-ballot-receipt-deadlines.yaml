@@ -11,12 +11,14 @@ quote: |-
 
   State | Mail Receipt by Election Day | Postmarked by Election Day | Absentee/Mail Ballot Deadline Details
   Alaska | | ✓ | Must be received within 10 days if postmarked on or before Election Day.
+  Arizona | ✓ | | Must be received by 7 p.m. on Election Day.
   California | | ✓ | Must be received no later than seven days after Election Day.
   District of Columbia | | ✓ | Must be received within ten days of the election if postmarked on or before Election Day.
   Illinois | | ✓ | Must be received within 14 days of the election if postmarked on or before Election Day.
   Kansas | | ✓ | Must be received by the third day after an election if postmarked by Election Day. Note: the current statute is temporarily enjoined, thus the requirement for ballots to be received by 7 p.m. on Election Day is not currently in effect.
   Maryland | | ✓ | Must be received within 10 days after the election by 10 a.m. if postmarked on or before Election Day.
   Massachusetts | | ✓ | Must be received by 5 p.m. on the third day after the election if postmarked on or before Election Day.
+  Michigan | ✓ | | Must be received by the close of polls on Election Day.
   Mississippi | | ✓ | Must be received within five business days of the election if postmarked on or before Election Day.
   Nevada | | ✓ | Must be received by 5 p.m. on the fourth day following the election if postmarked by Election Day. Ballots with unclear postmarks received by the third day following the election are deemed to have been postmarked on or before Election Day.
   New Jersey | | ✓ | Must be received within 144 hours (six days) of the close of the polls if postmarked on or before Election Day. Mail-delivered ballots without postmarks that arrive within 48 hours of the close of the polls will be considered valid.
@@ -26,6 +28,7 @@ quote: |-
   Virginia | | ✓ | Must be received before noon on the third day after the election if postmarked by Election Day. Beginning Jan. 1, 2027, ballots postmarked by Election Day must be received by 5 p.m. on the third day after the election.
   Washington | | ✓ | Must be received no later than the day before certification, which is 21 days after a general election and 14 days after a primary if postmarked on or before Election Day.
   West Virginia | | ✓ | Must be received before the canvass (which begins on the fifth day after the election) if postmarked on or before Election Day.
+  Wisconsin | ✓ | | Must be received by 8 p.m. on Election Day.
 
   Ballot Receipt Deadlines for Military and Overseas Voters ...
 
