@@ -7,6 +7,7 @@
  * editing without breaking the dev server.
  */
 import { ContentError, listTopicSlugs, loadTopic } from '../lib/content/load';
+import { longCardWarnings } from '../lib/content/walkthrough';
 
 async function main(): Promise<void> {
   const slugs = await listTopicSlugs();
@@ -16,8 +17,9 @@ async function main(): Promise<void> {
 
   for (const slug of slugs) {
     try {
-      await loadTopic(slug, undefined, { validateIntegrity: true });
+      const topic = await loadTopic(slug, undefined, { validateIntegrity: true });
       console.log(`✓ ${slug}`);
+      for (const warning of longCardWarnings(topic)) console.log(`  warning: ${warning}`);
     } catch (error) {
       const message = error instanceof ContentError ? error.message : String(error);
       failures.push(`${slug}: ${message}`);

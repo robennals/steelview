@@ -1537,8 +1537,11 @@ backs it. A card made with a graph or quotes has no further paragraphs: what a
 doubting reader needs goes in the line, briefly, and the rest goes. The quotes
 behind each claim's footnote marker, and the whole list of quotes they lead to,
 are the way on to more.
-`check:integrity` fails on a second paragraph (rule M5). A card of text, with
-no visual, may still run to a few short paragraphs.
+`check:integrity` fails on a second paragraph (rule M5), and warns on a card
+with a visual over 120 words. Over that, the card usually makes two points
+(split it) or repeats figures its visual shows (cut them); do not get under
+the limit by dropping a premise or a concession. A card of text, with no
+visual, such as the conclusion, may run longer, in a few short paragraphs.
 
 **Choose the visual first.** For each step, pick the graph that shows the
 step's claim on its face, then write the line around it. A graph is the
@@ -1681,10 +1684,10 @@ Iran is [the only state without nuclear weapons enriching uranium to 60%](#quote
 …
 ```
 
-Under each heading, write the line and then the evidence, as
+Under each heading, write the line, as
 [Lead with the data](#lead-with-the-data) describes, in ordinary prose with no
-bullet lists. The line completes the step and names the data behind it; the
-evidence gives the rest of what supports it and explains why. Deal with the strongest relevant difficulty in the
+bullet lists. The line completes the step, names the data behind it and says
+why it matters. Deal with the strongest relevant difficulty in the
 section it bears on, rather than collecting objections at the end. The last
 section states the policy or judgment the earlier sections support, and its
 heading says what that is. A sequence of unrelated true headings is not an
@@ -1762,9 +1765,9 @@ into a certainty, a correlation into a cause, or one subgroup into everyone.
 For legal claims, distinguish an obligation to hear a claim from an obligation
 to grant protection; everyday wording must preserve the actual scope of the law.
 
-Aim for four to six sections of about 100 words each: a heading of up to about
-fifteen words, a line of 25 to 55, and evidence of up to about 80, so a
-viewpoint runs to about 450–600 words. These are editing defaults, not
+Aim for four to six sections: a heading of up to about fifteen words and a
+line of about 40 to 80, and never over 120, so a viewpoint runs to about
+300–600 words. Keep the text short so the visual stays the focus. These are editing defaults, not
 quotas. Use fewer words when they suffice. Six sections
 is the target, not a hard limit. Past it, headings tend to read as a list of
 points rather than an argument, so first merge the claims that make the same
@@ -1884,6 +1887,86 @@ premises the argument would fall without.
 finish, without the charts. Someone with no view should finish it thinking the
 case is plainly right and rests on data. If they would finish every viewpoint
 on the page thinking that, the page has done its job.
+
+### Survive a hostile reader
+
+A viewpoint is a steelman, so it should be bulletproof. Picture a reader who
+holds another view and reads looking for holes. Every obvious attack should
+bounce off, leaving only the disagreements the cruxes name. Woolly wording
+gives that reader a reason to dismiss the whole case. These rules are what
+such a reader finds first. The stage 6 review
+([Brief for a hostile reader](WORKFLOW.md#brief-for-a-hostile-reader)) checks
+each viewpoint against them.
+
+**Name the baseline behind every loaded word.** "Underfunded",
+"underinvestment", "cheap labour" and "low pay" each claim that something is
+below a standard. Say which standard: other countries, the past, or the past
+adjusted for an ageing population. "Investment" must say what it covers:
+public spending, infrastructure, or all of it. If no baseline shows the
+shortfall, drop the word and say what the evidence does show.
+
+**Compare fairly.** A comparison has to be fair to a reader who wants it to
+fail:
+
+- **Is this country unusual?** If most comparable countries do the same
+  thing, it is probably a shared, structural cause, not one country's policy
+  choice. Check before blaming a national decision. The same goes for one
+  state against the others.
+- **Compare with the typical case.** Measure against the median or average of
+  comparable countries, not one country that happens to suit the point. If
+  you name one country, check it is not an outlier.
+- **Is the gap big enough to matter?** A difference of a few percent may be
+  noise. Say why the size of the gap matters, or leave it out.
+
+**Concede the true part, and measure it.** Do not deny an effect a reader can
+see for themselves. More people need more homes. Say how much of the change
+each cause explains: immigration, natural growth, smaller households, people
+crowding into a few places. Then argue about the response: "immigration added
+to demand, and Britain did not build the homes to meet it". An argument that
+claims only what is true is harder to attack than one that claims more.
+
+**Rule out the explanation a doubter would offer.** Before using a pattern as
+evidence, ask how a doubter would explain it away. "House prices doubled in
+London and in the North East alike, so immigration is not the cause" fails
+if prices doubled everywhere, or if people priced out of London moved north
+and pushed prices up there. Use the evidence only if it survives those
+explanations.
+
+**State the premise everything rests on, early.** If the argument only works
+when something is true, such as most migrants coming to work in care, make
+that its own step near the start, with its evidence. Do the same for any
+cause the argument relies on. Say that licences were cancelled *for abuse*,
+that the skill bar fell *below A-level*, that visas were *used to claim
+asylum*. Do not leave the reader to infer it.
+
+**One conclusion. A step that argues another belongs in another viewpoint.**
+Test each step: does the conclusion need it? A true and relevant point that
+argues for a different conclusion, such as treating migrants fairly, inside a
+viewpoint about underinvestment, goes elsewhere, or is cut. So does a point
+the conclusion does not depend on, such as how long settlement takes, in a
+viewpoint about whom to admit.
+
+**The facts in a step must agree, and must help it.** Read each step's facts
+together. Two facts that seem to contradict each other ("spends more than
+average" and "spends less than others") must be reconciled in the text. A fact
+that undercuts the step ("spending kept pace") must be answered or cut. Where
+a figure could mean two things, say which: did care vacancies stay low
+because more British workers took the jobs, or because fewer people work in
+care?
+
+**The remedy must survive the step's own evidence.** Do not propose a fix the
+evidence argues against: "raise pay" does not follow from the lowest vacancy
+rate in ten years. Nor is a fix that would apply to any problem enough:
+raising pay everywhere only raises prices. Say why this remedy fits this
+problem.
+
+**A concession goes in the text.** Readers see the text and its sources, not
+the links file's notes. A weakness the notes admit must be answered in the
+text, or the claim it weakens narrowed.
+
+**Words must not change what is measured.** "Lets in fewer skilled workers"
+and "lets in workers of lower average skill" are different claims. Use the
+one the data supports.
 
 ### Concessions and an independent voice
 
@@ -2336,6 +2419,7 @@ them.
 | Chart values (advisory): a qualified value by its `asPublished`, both ends of a range, against any of the item's sources | `scripts/check-figures.ts`, `lib/content/figure-text.ts` |
 | A viewpoint shows each graph, or each set of quotes, on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
 | A card made with a graph or quotes is one paragraph (M5) | `lib/content/walkthrough.ts` (`cardParagraphErrors`), run by `pnpm check:integrity` |
+| Card length (advisory): a card made with a graph or quotes is at most 120 words | `lib/content/walkthrough.ts` (`longCardWarnings`), run by `pnpm check:integrity` |
 | A card's `visual` in the links file resolves to a graph or quotes, and its `kind` and `title` are that chart's | `lib/content/walkthrough.ts` (`cardVisualErrors`), run by `pnpm check:integrity` |
 | A viewpoint's cards and its links-file entries match one to one by heading, no heading used twice; every cited phrase is in the text, and every passage is verified as it now reads | `lib/content/viewpoint-links.ts` (`joinViewpoint`), run by `pnpm check:integrity` |
 
@@ -2439,6 +2523,8 @@ Run this before opening a pull request.
       ([Make it read as one argument](#make-it-read-as-one-argument)).
 - [ ] It meets the strongest points of the other viewpoints, without naming
       them.
+- [ ] A hostile-reader review has run, and the editor has settled each of its
+      findings ([Survive a hostile reader](#survive-a-hostile-reader)).
 - [ ] The conclusion follows from the reasons, with a concrete choice or judgment.
 - [ ] The values it applies are stated in its own words, not linked.
 - [ ] Each empirical premise cites the quotes from credible sources that state
