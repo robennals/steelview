@@ -2,7 +2,7 @@
 name: Protect shared culture
 draft: ai
 ---
-A country is its culture as well as its land, and Britain's culture is part of why people want to come here. People from very different cultures have arrived faster than ever, so Britain should limit immigration from countries with very different cultures to a pace it can integrate, while still admitting people likely to make exceptional contributions.
+A country is its culture as well as its land, and Britain's culture is part of why people want to come here. Arrivals hit record highs from 2021, many from countries with very different cultures, so Britain should limit immigration from countries with very different cultures to a pace it can integrate, while still admitting people likely to make exceptional contributions.
 
 ### Britain is its culture as well as its land, and that culture is worth keeping
 
@@ -18,11 +18,11 @@ Tolerance in Britain includes treating women and gay people as equals. In 2019, 
 
 ### Behaviour differs too: some groups live apart, seldom marry out, and fewer women work
 
-This case holds that culture passes on through neighbours and friends: a Dutch study found immigrants' children with Dutch friends and neighbours grew more liberal. In 2011, the latest year with figures by group, Pakistani and Bangladeshi people were the most residentially segregated ethnic groups, and the minorities least likely to have a partner of another group. More than half of each group were born here, and most of the rest in Pakistan or Bangladesh. Fewer than a third of working-age women born in Bangladesh or Pakistan were in work in 2021, against seven in ten born in the UK. A government commission gave cultural and religious reasons why far fewer Pakistani and Bangladeshi women than men work.
+This case holds that culture passes on through neighbours and friends: a Dutch study found immigrants' children with Dutch friends and neighbours grew more liberal. In 2011, the latest year with figures by group, Pakistani and Bangladeshi people were the most residentially segregated ethnic groups, and the minorities least likely to have a partner of another group. By 2021, more than half of each group were born here, and most of the rest in Pakistan or Bangladesh. Fewer than a third of working-age women born in Bangladesh or Pakistan were in work in 2021, against seven in ten born in the UK. A government commission gave cultural and religious reasons why far fewer Pakistani and Bangladeshi women than men work.
 
-### Some nationalities are convicted of sex offences far more often than Britons
+### Some nationalities are cautioned or convicted for sex offences far more often than Britons
 
-Different outlooks on women can show in how some men treat them. Adjusted for age and sex, Afghan nationals were cautioned or convicted of sex offences at an estimated seven times the British rate in 2020–22, people from the Middle East and north Africa at about three times, and sub-Saharan Africans about twice. The analysts call it uncertain, since a few serial offenders could skew it. For all foreign nationals, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, foreign nationals are convicted at about the British rate, or less once their younger ages are allowed for, and Indians, Pakistanis and Chinese less often.
+Different outlooks on women can show in how some men treat them. Adjusted for age and sex, Afghan nationals were cautioned or convicted of sex offences at an estimated seven times the British rate in 2020–22, people from the Middle East and north Africa at about three times, and sub-Saharan Africans about twice. The analysts call it uncertain. How offenders came, perhaps as refugees, is not recorded and may explain part. For all foreign nationals, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, foreign nationals are convicted at about the British rate, or less once their younger ages are allowed for, and Indians, Pakistanis and Chinese less often.
 
 ### Integration takes decades, so the pace of arrivals matters
 
@@ -30,7 +30,7 @@ Of people who came before 1991, about a third born in China, and one in four bor
 
 ### So limit immigration from very different cultures to a pace Britain can integrate
 
-A people may keep its culture and choose who joins it. So Britain should set limits on immigration from countries whose cultures differ most from its own, so that people arrive no faster than Britain can integrate them. The government would set which countries and what limits. The Equality Act exempts immigration rules that ministers authorise by nationality or by ethnic or national origin from its ban on race discrimination.
+A people may keep its culture and choose who joins it. So Britain should set limits on immigration from countries whose cultures differ most from its own, so that people arrive no faster than Britain can integrate them. The government would set which countries and what limits. The Equality Act lets ministers, and those they authorise, treat people differently by nationality or by ethnic or national origin in immigration, without breaking its ban on race discrimination in public functions.
 
 This is not a call for no immigration. People likely to make exceptional contributions, such as leading scientists, doctors and founders of businesses, could still come from anywhere, and arrivals from countries with cultures close to Britain's would not be limited in this way.
 

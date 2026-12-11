@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "ec71c28b4f43"
+    textHash: "97f20b359fc2"
     checkedAt: 2026-12-11
     notes:
       - 'Round 5 (simplify): the summary is the editor''s main reason. "A country is its culture as well as its land" is the value (card 1). "Britain''s culture is part of why people want to come here" is the case''s belief, stated as such in card 1 and listed in researchNeeded: no source on why migrants choose Britain was found (the British Council''s surveys of how the UK is seen could not be fetched). "People from very different cultures have arrived faster than ever" is cards 2 (record arrivals, most from outside the EU, Indians, Pakistanis, Chinese and Nigerians among the commonest) and 3 to 5 (how different: outlook by country, behaviour here, offending). "To a pace it can integrate" rests on card 6. "Exceptional contributions" is the conclusion''s exception.'
@@ -71,7 +71,7 @@ cards:
       checkedAt: 2026-12-11
       notes:
         - 'The record (each year 2021 to 2024 above every year from 1964) is read off the card''s chart at record-immigration-2021-to-2024, so it carries no pill; the method change is conceded beside it.'
-        - 'Where people come from, the shift the brief asks for: of 813,000 long-term arrivals in 2025, 627,000 were non-EU+ nationals (EU+ is the EU plus Iceland, Liechtenstein, Norway and Switzerland, so the text says "the EU and its close neighbours"); the ONS names Indian, Pakistani, Chinese and Nigerian as regularly among the top five non-EU+ nationalities, and EU+ net migration has been negative since mid-2022. "Outside the EU" is the claim, not "outside Europe": non-EU+ includes Ukrainians and Albanians. The ONS does not publish a ranking of nationalities across the whole 2021–24 wave in text; its yearly figures by nationality are in its Figure 6 downloads, not used here.'
+        - 'Where people come from, the shift the brief asks for: of 813,000 long-term arrivals in 2025, 627,000 were non-EU+ nationals (EU+ is the EU plus Iceland, Liechtenstein, Norway and Switzerland, so "outside the EU" in the text means outside the EU and those four); the ONS names Indian, Pakistani, Chinese and Nigerian as regularly among the top five non-EU+ nationalities, and EU+ net migration has been negative since mid-2022. "Outside the EU" is the claim, not "outside Europe": non-EU+ includes Ukrainians and Albanians. The ONS does not publish a ranking of nationalities across the whole 2021–24 wave in text; its yearly figures by nationality are in its Figure 6 downloads, not used here.'
         - 'The foreign-born share (16.8% in 2021, 4.3% in 1951; 16.8/4.3 = 3.9, "roughly four times") comes from two ONS quotes; its chart is now in extra-charts, since no card shows it.'
         - 'Cut in round 5: the tens-of-thousands pledges, the 2019 manifesto and the 41% and 16% Ipsos figures; the main reason does not rest on broken promises or on polling.'
         - 'Fix round 4 (B4): the net figure is back, since the conclusion is about who stays, not who passes through: adding the chart''s values for 2021 to 2024 gives about 2.5 million net migration (and about 4.8 million arrivals). The 2025 fall is conceded and answered from the chart: 813,000 arrivals in 2025 were still more than in any year before 2018. "Outside the EU" is not by itself "very different cultures" (Hong Kongers and Americans are outside the EU too); the heading says only "outside the EU", and cards 3 to 5 show the difference. Non-EU net migration by nationality for 2021–24 would close the gap; it is in the ONS Figure 6 downloads, not used.'
@@ -127,7 +127,7 @@ cards:
             highlight:
               - White British couples were the least likely to be in an inter-ethnic relationship with around 1 in 25 (4%). This in part reflects that the White British group are the largest group (81% of the overall population) and as such have a greater opportunity to be in a relationship with someone who is also White British.
               - The next least likely were Bangladeshi (7%), Pakistani (9%) and Indian (12%).
-      - phrase: More than half of each group were born here, and most of the rest in Pakistan or Bangladesh
+      - phrase: more than half of each group were born here, and most of the rest in Pakistan or Bangladesh
         href: "#chart-integration-by-ethnic-group/ethnic-group-stands-for-origin"
       - phrase: Fewer than a third of working-age women born in Bangladesh or Pakistan were in work in 2021, against seven in ten born in the UK
         href: "#chart-integration-by-country-of-birth/women-work-by-country"
@@ -147,7 +147,7 @@ cards:
             highlight: Employing Dutch longitudinal information on 1250 second-generation Moroccan and Turkish migrants we investigate cultural assimilation using attitude questions on marriage and sexuality (including measures of homophobia).
     verification:
       status: verified
-      textHash: "c6c11464c878"
+      textHash: "819ad8f9c73f"
       checkedAt: 2026-12-11
       notes:
         - 'Behaviour, measured directly: where people live (segregation index across wards, 2011: Pakistani 70, Bangladeshi 67, the highest), whom they live with (partners of another ethnic group, 2011: Bangladeshi 7%, Pakistani 9%, the lowest minorities; White British 4%, which the ONS puts partly down to the group''s size), and women''s work by country of birth (Census 2021: Bangladesh 28.5%, Pakistan 30.9%; born in the UK 68.5%).'
@@ -155,7 +155,7 @@ cards:
         - 'Why women''s work counts: the commission set up by the government gave cultural and religious reasons for the gap between Pakistani and Bangladeshi men (75% in work, 2022) and women (46%). The text says the reasons were the commission''s.'
         - 'Why mixing matters: "This case holds that culture passes on through neighbours and friends" is the premise, stated as belief; the one longitudinal study found (Kalmijn and Kraaykamp 2018, 1,250 second-generation Moroccan and Turkish people in the Netherlands) supports it for friends and neighbours, "not fully explained by reverse causality". Marriage is no longer named as a channel, since the study does not measure it.'
         - 'Fix round 4: the card now opens with why mixing matters (the Dutch study), then the figures (B3). The bridge from ethnic group to origin runs the right way: more than half of each group were born in the UK and most of the rest in Pakistan or Bangladesh (the chart''s ethnic-group-stands-for-origin observation), which also shows the gaps among people born here (W4). Women''s work is compared with UK-born women (68.5%, "seven in ten"), the typical case, not with Poland and the Philippines; Afghanistan and Iraq, whose people came largely by refugee routes, are dropped so the comparison is the two countries the commission''s cultural explanation covers (Bangladesh 28.5%, Pakistan 30.9%) (W5). "The latest year with figures by group" says why 2011 (W6): the 2021 values by group exist only as a chart image; card 6 concedes that segregation fell for every group to 2021.'
-  - heading: Some nationalities are convicted of sex offences far more often than Britons
+  - heading: Some nationalities are cautioned or convicted for sex offences far more often than Britons
     visual:
       cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
       kind: estimateRange
@@ -171,10 +171,12 @@ cards:
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight: Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons, and sub-Saharan Africans were two times more likely, according to the analysis.
-      - phrase: The analysts call it uncertain, since a few serial offenders could skew it
+      - phrase: The analysts call it uncertain
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight: 'However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."'
+      - phrase: How offenders came, perhaps as refugees, is not recorded
+        href: "#chart-conviction-rates-by-origin/nationality-not-heritage-or-status"
       - phrase: the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024
         href: "#chart-conviction-rates-by-origin/sex-offence-gap-narrowed"
       - phrase: Across all offences, foreign nationals are convicted at about the British rate, or less once their younger ages are allowed for
@@ -189,7 +191,7 @@ cards:
             highlight: Among the 50 largest individual nationalities, some were underrepresented in the convictions data, including Indians, Pakistanis, French, and Chinese.
     verification:
       status: verified
-      textHash: "4381c0965d54"
+      textHash: "aa47dd2cfe24"
       checkedAt: 2026-12-11
       notes:
         - 'One card now carries the offending evidence, as the brief allows: the sex-offence rates by nationality (The Economist''s analysis of Ministry of Justice data, age- and sex-standardised, 2020–22), with the analysts'' own caution and the all-offence counter-record (foreign nationals at about their share; Indians, Pakistanis and Chinese under-represented) in the text.'
@@ -235,7 +237,7 @@ cards:
         - '"The more residents at any time have not yet learned English, found work or mixed with other Britons" follows from the premises: if integration takes decades, faster arrival means more people part-way through it at any time. The three named are what this card and card 4 measure (W11). That speed itself slows integration is not claimed; it is the crux does-speed-of-arrival-matter.'
   - heading: So limit immigration from very different cultures to a pace Britain can integrate
     citations:
-      - phrase: The Equality Act exempts immigration rules that ministers authorise by nationality or by ethnic or national origin from its ban on race discrimination
+      - phrase: The Equality Act lets ministers, and those they authorise, treat people differently by nationality or by ethnic or national origin in immigration
         quotes:
           - id: legislation-2010-immigration-may-distinguish-by-nationality
             highlight: 17 (1) This paragraph applies in relation to race discrimination so far as relating to— (a) nationality, or (b) ethnic or national origins. (2) Section 29 does not apply to anything done by a relevant person in the exercise of [...] (3) A relevant person is— (a) a Minister of the Crown acting personally, or (b) a person acting in accordance with a relevant authorisation.
@@ -265,7 +267,7 @@ cards:
             highlight: But in Nigeria, for example, acceptance of homosexuality is low among Christians and Muslims alike (6% and 8%, respectively).
     verification:
       status: verified
-      textHash: "e4f35377af0e"
+      textHash: "4e3a83be5a20"
       checkedAt: 2026-12-11
       notes:
         - 'The remedy is the editor''s main reason, at the level its holders argue it: limits on immigration from countries whose cultures differ most, to a pace Britain can integrate; not no immigration; exceptional contributors still come. Which countries, and what limits, are left to the government in one sentence. Cut this round as policy machinery: which countries fall short on which measure, thresholds and weights, limits that rise as groups fare better, data-collection demands, and settlement rules.'
