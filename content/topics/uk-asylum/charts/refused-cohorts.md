@@ -238,7 +238,7 @@ series:
             - {period: '2024', value: 5.8}
             - {period: '2025', value: 4}
 observationMarks:
-  fewer-refused-recorded-leaving: {lines: ["Returns as a share of all claims", "Returns as a share of refused and withdrawn"], from: "2007", to: "2025"}
+  fewer-refused-recorded-leaving: {lines: ["Returns as a share of all claims", "Returns as a share of refused", "Returns as a share of refused and withdrawn"], from: "2007", to: "2025"}
   refusals-outrun-returns: {lines: ["Refused at latest outcome", "Recorded as returned (enforced or voluntary)"], from: "2021", to: "2025"}
   not-recorded-leaving: {lines: ["Refused at latest outcome", "Withdrawn at latest outcome", "Recorded as returned (enforced or voluntary)"], from: "2010", to: "2024"}
   observatory-cohort-figures: {lines: ["Returns as a share of refused", "Returns as a share of refused and withdrawn"], from: "2010", to: "2022"}
