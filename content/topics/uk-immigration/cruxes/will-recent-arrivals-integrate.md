@@ -5,7 +5,7 @@ kind: prediction
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "Integration takes years and goes further for people from some countries than others, so arrivals should be limited to what Britain can integrate."
+    holds: "Integration takes decades and goes further for some groups than others, so people should arrive no faster than Britain can integrate them."
   - viewpoint: open-and-build
     holds: "Earlier migrants' children have done well, and a country that builds the homes and services integration needs can expect the same."
 ---

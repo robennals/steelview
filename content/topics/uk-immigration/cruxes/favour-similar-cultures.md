@@ -5,7 +5,7 @@ kind: priority
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "A country may keep its culture by favouring people from countries whose earlier arrivals and their children have integrated well into it."
+    holds: "A country may keep its culture by limiting arrivals from countries whose cultures differ most from its own."
   - viewpoint: open-and-build
     holds: "Newcomers should be welcomed for the work they come to do, not ranked by the country they were born in."
 ---

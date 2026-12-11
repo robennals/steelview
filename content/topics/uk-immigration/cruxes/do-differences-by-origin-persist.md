@@ -5,7 +5,7 @@ kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "Separate neighbourhoods, marrying within the group and poor English last decades in some groups, and these are how a culture's attitudes pass on."
+    holds: "In some groups, living apart, poor English and few women working have lasted decades, so differences cannot be assumed to fade in a generation."
   - viewpoint: open-and-build
     holds: "Britain's own measures of earlier migrants' children show them catching up, and no British data yet show otherwise."
 ---
