@@ -2,7 +2,7 @@
 name: No Iranian bomb
 draft: ai
 ---
-Iran must never get a nuclear weapon. Keeping it from one was worth a war, and the US must keep its blockade until inspectors can account for Iran's uranium and visit every site.
+Iran must never get a nuclear weapon. Keeping it from one was worth a war. The US must keep its blockade until inspectors can account for Iran's 60% uranium and visit every site they need to see, and then lift it.
 
 ### Before the 2025 strikes, Iran was one short step from enough uranium for a bomb
 
@@ -14,7 +14,7 @@ Iran's word could not settle what the uranium was for. Before 2004 it ran a secr
 
 ### Iran already attacks its enemies, and a bomb could shield it from reply
 
-Iran's government already uses violence abroad. US courts have sentenced men hired on behalf of Iran's Revolutionary Guards for plots to kill a journalist in New York. Britain's domestic security service says it tracked more than twenty potentially lethal Iran-backed plots in a single year. In the 1990s, Iran-backed Hezbollah bombed two targets in Buenos Aires, an Argentine court found. The danger is this: if a bomb made other countries afraid to hit Iran back, it could attack more freely, and might one day use the bomb. In 2018 Saudi Arabia's crown prince said that if Iran built a bomb, his country would too, so one bomb could start a race.
+Iran's government already uses violence abroad. US courts have sentenced men hired on behalf of Iran's Revolutionary Guards for plots to kill a journalist in New York. Britain's domestic security service says it tracked more than twenty potentially lethal Iran-backed plots in a single year. In the 1990s, Iran-backed Hezbollah bombed two targets in Buenos Aires, an Argentine court found. A US president warned in 2012 that an Iranian bomb would embolden Iran's proxies. One study finds that Pakistan's bomb, by shielding it against all-out retaliation from India, encouraged it to act more aggressively. In 2018 Saudi Arabia's crown prince said that if Iran built a bomb, his country would too, so one bomb could start a race.
 
 ### Deals and sanctions could not stop Iran for good, and the strikes have set it back, for now
 
@@ -32,10 +32,10 @@ Iran's oil exports collapsed after the US blockade began in April, to the lowest
 
 Bombing alone is not enough. One study finds that Israel's 1981 strike on Iraq's reactor started a secret Iraqi bomb programme. What ended that programme was a war followed by close inspection. Libya gave up its programme in 2003 and let inspectors in, though only after more than 20 years of sanctions. Countries are most likely to give up a programme when they face sanctions, with force in the background, and are offered face-saving rewards. While past air campaigns won what they demanded only about a third of the time, that is a reason to pair the pressure with a way out, not to stop it.
 
-### So the US was right to go to war in 2026, and must keep the blockade until inspectors can account for the uranium
+### So the US was right to go to war in 2026, and should lift the blockade only once inspectors can account for the uranium
 
 The choice was never between war and a peaceful Iran. Talks were under way, with the UN agency's head advising. But Iran had ended its inspection agreement in November, and eight months after the 2025 strikes, inspectors had still not been back to any bombed site. Waiting meant trusting those talks while a government with a record of hidden weapons work planned to rebuild, with 440.9 kg of 60% uranium out of sight. The war has not got inspectors back either, which is why the pressure must stay.
 
 The war has killed thousands of Iranians and 22 Americans, and pushed up what American drivers pay for petrol. Those costs are real. But a bomb, once built, is rarely given up: of the ten countries that have built nuclear weapons, only one has.
 
-So the US should keep the blockade until Iran stops enriching, shows where its uranium is, and lets inspectors see every site. While the standoff keeps oil dear, lifting the blockade before inspectors are back would give up the pressure that brought Iran to sign the June agreement. Overthrowing Iran's government should not be the aim: when outsiders impose a new government, the risk of civil war more than doubles.
+So the US should keep the blockade until inspectors can account for the 440.9 kg of 60% uranium and can again visit every site they need to see, as Iran let them do in 2018. Those visits would also check what officials now only say, that Iran has not resumed enriching. Iran could meet this condition: its foreign minister says the uranium lies under the rubble and Iran has no plan to recover it, so letting inspectors see where it is should cost Iran little. Once inspectors can do both, the US should lift the blockade, and ships could again carry Iran's oil. Lifting it sooner, while the standoff keeps oil dear, would give up the pressure that brought Iran to sign the June agreement. Overthrowing Iran's government should not be the aim: when outsiders impose a new government, the risk of civil war more than doubles.

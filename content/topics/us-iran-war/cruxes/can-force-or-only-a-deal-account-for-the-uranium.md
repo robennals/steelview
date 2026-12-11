@@ -7,7 +7,7 @@ positions:
   - viewpoint: deal-now
     holds: "Bombs cannot find buried material; only inspectors can, and only an agreement will let them in."
   - viewpoint: nuclear
-    holds: "Iran will let inspectors in only when it has no other choice, so pressure, not a deal alone, is what brings verification."
+    holds: "Iran lets inspectors in only when it must, so the blockade stays until they can account for the uranium, and lifting it is the reward."
   - viewpoint: lost-path
     holds: "Iran let inspectors in when the last deal rewarded it, and has kept them out without one; easing sanctions is what brings them back."
   - viewpoint: regime-change
