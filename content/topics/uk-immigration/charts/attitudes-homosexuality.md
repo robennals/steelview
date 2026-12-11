@@ -5,7 +5,6 @@ sources:
   - channel-4-2016-39-percent-say-wives-should-obey
   - henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
   - henry-jackson-society-2024-muslim-poll-method
-  - dcms-2026-40-percent-trust-neighbours
 comparison:
   title: 'Views on outlawing homosexuality'
   subtitle: 'British Muslims and the general public, one 2024 poll'

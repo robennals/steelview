@@ -5,7 +5,7 @@ kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "English and work still differ by country of birth decades after arrival, and abroad some gaps last a generation; Britain should measure, not assume."
+    holds: "Separate neighbourhoods, marrying within the group and poor English last for decades in some groups, and calling oneself British does not show shared attitudes."
   - viewpoint: open-and-build
     holds: "Britain's own measures of earlier migrants' children show them catching up, and no British data yet show otherwise."
 ---
