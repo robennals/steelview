@@ -5,7 +5,7 @@ kind: prediction
 divides: [regime-change, lost-path, nuclear]
 positions:
   - viewpoint: regime-change
-    holds: "Almost anything would be better, and Iranians would build their own government if given the chance."
+    holds: "A government Iranians win for themselves would be far better than this one, but it has to come from inside, not be imposed."
   - viewpoint: lost-path
     holds: "Imposed regime change has usually brought civil war, and collapse would endanger the people it was meant to free."
   - viewpoint: nuclear

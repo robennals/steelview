@@ -2,30 +2,32 @@
 name: Deal now
 draft: ai
 ---
-Use what the war has won to make a deal now.
+The US should trade its blockade of Iran's oil for nuclear limits that inspectors can check, and do it now, because the strikes' setback will wear off and every month of standoff costs.
 
-### The war has set Iran back further than anything before it
+### The strikes have set Iran's enrichment back, but only for a time
 
-The US holds the upper hand. For the first time in 20 years, a leading group of nuclear experts sees no route for Iran to make bomb-grade uranium. Before the first strikes, US intelligence judged Iran under a week away. US and Iranian officials both say Iran has not resumed enriching uranium. But those experts will not say how long the setback will last, and past strikes on nuclear sites have delayed programmes only modestly. Every month without inspectors gives Iran time to rebuild.
+The strikes have done real damage. For the first time in 20 years, a leading group of nuclear experts sees no route for Iran to make bomb-grade uranium in its known enrichment plants. US and Iranian officials both say Iran has not resumed enriching uranium, though no inspector has checked either claim. But setbacks wear off, and past strikes on nuclear sites have delayed programmes only modestly. The same experts say that before the strikes, Iran could have made a first bomb within months. Now, they say, it would need more than a year, and US intelligence reportedly judged in May 2026 that Iran was 9 to 12 months from being able to build one.
 
 ### The blockade is what the US has to trade
 
-The US also holds something Iran badly wants: its oil sales. Iran's oil exports collapsed after the US blockade began in April, to the lowest level since early 2020. Qatar is pushing a plan in which Iran reopens the Strait of Hormuz and the US lifts its blockade. That trade is the opening for a deal, once nuclear limits are added to it.
+The US also holds something Iran wants: its oil sales. Iran's oil exports collapsed after the first US blockade began in April, to the lowest level since early 2020. Two US research groups, in a joint assessment, judge that the blockade was critical to getting Iran to sign the June agreement, in which Iran reaffirmed its promise never to make nuclear weapons. That agreement did not get inspectors into any of Iran's enrichment plants. The blockade resumed in July. In late October Qatar was pushing a plan in which Iran reopens the Strait of Hormuz and the US lifts its blockade. Limits that inspectors can check should be part of the price.
 
-### Only inspectors can find the missing uranium, and Iran must let them in
+### Only inspectors can account for the uranium, and Iran must let them in
 
-Bombs cannot finish this job. No inspector has seen Iran's 60% uranium since June 2025, and the UN agency cannot say how much is left or where it is. Iran says it is under rubble, and no one has checked. Only inspectors on the ground can find it, and they need Iran to let them in. Pressure alone rarely does that: once a nuclear programme has started, sanctions have stopped it in only 3 of 22 cases.
+The danger a deal can remove is the uranium. No inspector has seen Iran's 60% uranium since June 2025, and getting from 60% to the 90% that bombs use takes relatively little more work. Iran says the uranium is under rubble, and US officials say they are watching it. But after the 2025 strikes the UN agency's head put most of it, but less than 70%, in the tunnels at Isfahan, and the agency cannot say how much is left or where it is. Between the June 2025 and February 2026 strikes, Iran suspended its cooperation by law, and inspectors saw none of the bombed sites. Only inspectors can check what is left, and Iran must let them in.
 
 ### Deals with inspectors have held programmes back before
 
-A deal can work. Under the 2015 deal, Iran's uranium stock stayed under its limit until about a year after the US left. Libya gave up its programme in 2003 and let inspectors in. Countries give up a programme most often when they face sanctions, with force on the table, and are offered face-saving rewards. That is the position the US is in now. Even in June, in the middle of the war, Iran signed a promise never to make nuclear weapons.
+A deal can work. Under the 2015 deal, Iran's uranium stock stayed under its limit until about a year after the US left. Inspectors did not find everything: Iran kept material or contaminated equipment from its old secret programme at one site until 2018. That is why a new deal must open every site. Libya gave up its programme in 2003 and let inspectors in. Countries are most likely to give up a programme when they face sanctions, with force in the background, and are offered a reward that lets their leaders save face. Lifting the blockade can be that reward.
 
-### Every month of standoff chokes the route for a fifth of the world's oil, and risks a wider war
+### Every month of standoff risks a wider war
 
-Waiting is costly and dangerous. The Strait of Hormuz normally carries oil equal to about a fifth of what the world uses. Tracked shipping through it fell almost to nothing when the war began, and has stayed far below normal. While other sources report more ships than tracking shows, the clashes go on: in October officials counted 23 attacks on ships near the strait, and the Houthis in Yemen fired missiles and drones at Saudi Arabia. Any of these clashes could widen the war. Each further month of fighting also costs the US $2–3 billion.
+Waiting is dangerous. The Strait of Hormuz normally carries oil equal to about a fifth of what the world uses. Escorted ships are getting through again, and lost oil output has fallen from its May peak. But about 5 million barrels a day of production was still shut down in September, and in late October oil cost nearly three-quarters more than before the war. A nuclear deal alone would not fix that. In just the first two weeks of October, shipping security officials counted 23 attacks on ships near the strait. In late October, US officials told allies to prepare for possible new US strikes after the midterms, and for Iran to strike back at them.
 
 ### So the US should trade its blockade for limits inspectors can check, now
 
-The US should lift the blockade step by step, as inspectors confirm that Iran has opened every site, shown where its uranium is and stopped enriching. Trust is not enough. The June agreement broke down within three weeks, and two US research groups judge that Iran worked through the ceasefire to rebuild its missiles and drones. That calls for checks at every step, not for giving up. Ceasefires last longer when they come with strong terms, such as outside monitors and guarantees.
+The US should lift the blockade step by step, as inspectors confirm that Iran has opened every site, shown where its uranium is and stopped enriching.
 
-While a meeting in Tehran in late October made no progress, that is a reason to keep pressing while the US holds these cards. A deal that can be checked serves Americans better than a war without end.
+Trust is not enough, and neither is waiting. The June agreement broke down within a month, and regional mediators made no progress in Tehran in late October. The same two research groups judge that Iran worked to rebuild its missiles and drones from the April ceasefire on. That calls for checks at every step, not for giving up. A nuclear deal will not stop the missiles, and oil money may help pay for them. But a missile without a bomb is a smaller danger than a missile with one.
+
+While lifting the blockade would let Iran's rulers sell oil again, a government whose uranium is accounted for, with inspectors at every site, is a smaller danger than a poorer one whose uranium no one can see. Nor is this backing down: the US trades pressure for the inspections the pressure was meant to win, and the blockade can return if Iran cheats. Lifting it one checked step at a time gives Iran a reason to let inspectors in at each step, instead of waiting for it to give in all at once.
