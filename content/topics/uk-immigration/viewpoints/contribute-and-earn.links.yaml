@@ -36,7 +36,7 @@ cards:
       kind: series
       title: UK work visas issued
     citations:
-      - phrase: In 2020 the skill bar for a work visa was cut from degree level to A-level standard
+      - phrase: In 2020 the skill bar for a work visa was cut from degree level to A-level
         quotes:
           - id: home-office-2025-2020-system-cut-skills-threshold
             highlight: new immigration policies in 2020 … reducing the overall skills threshold for migration from degree-level (Regulated Qualifications Framework Level 6 or RQF 6) to A-Level-equivalent (RQF 3)
@@ -49,8 +49,6 @@ cards:
       - phrase: The number of employers licensed to hire migrants quadrupled
         href: "#chart-sponsor-revocations/skilled-sponsors-quadrupled"
       - phrase: in 2021 to 2023 the Home Office cancelled under one licence in a hundred a year, against two or three in a hundred in the mid-2010s
-        href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
-      - phrase: By 2025 it was cancelling them at the old rate again
         href: "#chart-sponsor-revocations/revocation-rate-not-a-record"
       - phrase: Many of those employers had been helping migrants get round the rules, or underpaying and exploiting them
         quotes:
@@ -66,14 +64,14 @@ cards:
         quotes:
           - id: migration-advisory-committee-2025-skill-bar-raised-to-degree-2025
             highlight: On 22 July 2025, the government raised the skill threshold to occupations that are Regulated Qualifications Framework (RQF) Level 6+ (equivalent to an undergraduate degree)
-      - phrase: work visas have since fallen by three-fifths from their peak
+      - phrase: work visas have since fallen by three-fifths
         quotes:
           - id: home-office-2026-work-visas-down-18-percent-to-234841
             highlight: 62% fewer than the YE December 2023 when the number of work visas peaked
     verification:
       status: verified
-      textHash: 2df42848a983
-      checkedAt: 2026-12-04
+      textHash: 52643a4ff360
+      checkedAt: 2026-12-10
       notes:
         - "The revocation rate is Skilled Worker licences revoked in a year over sponsors registered at its end: 0.1%, 0.5% and 0.4% in 2021 to 2023; 2.1% to 2.8% in 2014 to 2017; 2.5% in 2025. Sponsors went from 28,734 at the end of 2019 to 123,911 at the end of 2025."
         - Work visas were 613,627 in 2023 and 234,841 in the year to June 2026; before 2021 EU nationals needed no visa, so the earlier level is not a like-for-like baseline.
@@ -139,14 +137,10 @@ cards:
             highlight: Almost half of student switchers work as Senior care workers or Care workers (49%)
       - phrase: in 2025, almost two in five people claiming asylum had held a visa, up from about one in eight in 2021
         href: "#chart-asylum-prior-route/visa-share-of-claims-rose"
-      - phrase: Claims from people on the graduate visa more than doubled in a year
-        quotes:
-          - id: home-office-2026-study-claims-fell-graduate-doubled
-            highlight: Most of this increase was driven by claims from Graduate visas, which more than doubled to 5,130
     verification:
       status: verified
-      textHash: 4bbe9d1c28b2
-      checkedAt: 2026-12-04
+      textHash: 0513f73ba861
+      checkedAt: 2026-12-10
       notes:
         - The £21,000 is the median over the first year on the graduate visa, for those in work; it rises to about £24,000 by the year's last three months. The Migration Advisory Committee puts home graduates at £26,000 fifteen months after graduating.
         - '"Held a visa" is the last leave held, and a claim can come long after the visa was granted; the data do not show why anyone came. In the year to June 2026 the share was 41%, against 40% who came by small boat.'

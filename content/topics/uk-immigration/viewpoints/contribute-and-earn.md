@@ -10,7 +10,7 @@ On average, skilled workers outside health and care each add hundreds of thousan
 
 ### When Britain loosened the rules, low-paid visas surged and checks lapsed
 
-In 2020 the skill bar for a work visa was cut from degree level to A-level standard, and in 2022 care workers were let in below even that bar. Work visas more than doubled in two years. The number of employers licensed to hire migrants quadrupled, yet in 2021 to 2023 the Home Office cancelled under one licence in a hundred a year, against two or three in a hundred in the mid-2010s. By 2025 it was cancelling them at the old rate again. Many of those employers had been helping migrants get round the rules, or underpaying and exploiting them, and adult social care was among the sectors with the most abuse. In July 2025 the skill bar went back to degree level, and work visas have since fallen by three-fifths from their peak.
+In 2020 the skill bar for a work visa was cut from degree level to A-level, and in 2022 care workers were let in below even that bar. Work visas more than doubled in two years. The number of employers licensed to hire migrants quadrupled, yet in 2021 to 2023 the Home Office cancelled under one licence in a hundred a year, against two or three in a hundred in the mid-2010s. Many of those employers had been helping migrants get round the rules, or underpaying and exploiting them, and adult social care was among the sectors with the most abuse. In July 2025 the skill bar went back to degree level, and work visas have since fallen by three-fifths.
 
 ### Recruiting care workers abroad came at a cost, and care has not needed it since
 
@@ -18,7 +18,7 @@ Over their lives, care workers recruited abroad cost the public purse about £36
 
 ### Visas to study have become a way to stay
 
-A study visa should end in leaving, or in skills that make someone worth keeping. Of the people who came to study in 2020, two in five still had permission to be in Britain five years later, against fewer than one in five of those who came in 2012 to 2016. Graduate-visa holders in work earned a median of about £21,000 a year, and almost half of students who switched to a work visa became care workers. Visas have become a common way in for people who go on to claim asylum: in 2025, almost two in five people claiming asylum had held a visa, up from about one in eight in 2021. Claims from people on the graduate visa more than doubled in a year.
+A study visa should end in leaving, or in skills that make someone worth keeping. Of the people who came to study in 2020, two in five still had permission to be in Britain five years later, against fewer than one in five of those who came in 2012 to 2016. Graduate-visa holders in work earned a median of about £21,000 a year, and almost half of students who switched to a work visa became care workers. Visas have become a common way in for people who go on to claim asylum: in 2025, almost two in five people claiming asylum had held a visa, up from about one in eight in 2021.
 
 ### Count the family, not just the worker
 
