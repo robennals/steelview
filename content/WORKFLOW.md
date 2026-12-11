@@ -473,8 +473,9 @@ holder of that view would find it better argued than their own version
   has not seen why the draft says what it says, so it reads the text as a
   doubter would. Check each finding yourself before passing it on: drop any
   the text or its evidence already answers. Rewrite the viewpoint from the
-  rest, and give the editor the rewrite with each change shown before and
-  after, the changes that alter the argument first. The editor decides
+  rest, keeping the viewpoint's stance: a finding that only disputes its
+  values goes to the cruxes. Give the editor the rewrite with each change
+  shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
 - **Leave definitions to the legend.** Where a step would define a term its
@@ -588,8 +589,12 @@ be.
   reading this viewpoint looking for holes. Find every place where a doubter
   could fairly dismiss a step: a vague word, an unfair comparison, an effect
   denied that plainly exists, a cause asserted without evidence, a step that
-  argues something else. A sound step can still be one you disagree with:
-  report a fault in how it is argued, not a value you do not share.
+  argues something else.
+- **A moral objection is not a defect.** A viewpoint must survive attacks on
+  its evidence and its logic: every factual claim is backed by its sources,
+  and the conclusion follows. A reader who rejects the viewpoint's values has
+  found a crux, not a weakness. Report it as a candidate crux, and do not ask
+  for the stance to change.
 - **Read first, in full:** in `AUTHORING.md`, [The bar](AUTHORING.md#the-bar),
   [Lead with the data](AUTHORING.md#lead-with-the-data),
   [Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow),
