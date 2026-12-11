@@ -74,7 +74,7 @@ cards:
             highlight:
               - State | Statute | Year Enacted | Year Implemented | Bill Number
               - Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
-      - phrase: While Utah will send ballots only to voters who ask from 2029, a request lasts eight years
+      - phrase: From 2029 Utah will mail ballots only to voters who ask, though a request lasts eight years
         quotes:
           - id: utah-legislature-2025-mail-ballots-on-request
             highlight:
@@ -94,7 +94,7 @@ cards:
             highlight: While there is little evidence of fraud in Oregon, where the entire state votes by mail, absentee balloting in other states has been one of the major sources of fraud.
     verification:
       status: verified
-      textHash: "00bebbd7fb3a"
+      textHash: "dd009fdaba40"
       checkedAt: 2026-12-11
       notes:
         - The commission remarked on Oregon in 2005, before Washington and Colorado mailed every voter a ballot; it did not investigate Oregon, and the same passage says vote buying is "far more difficult to detect" by mail and that vote by mail is "not a panacea for declining participation" (a 2005 remark; the turnout studies in cards 3 and 4 measure the effect since). Hawaii and Utah began in 2019–2020. No source here gives Utah's legislature's reason for the 2029 change, or how many Utah voters hold standing requests. No source here gives a rate of detected fraud per mail ballot by state.
@@ -178,7 +178,7 @@ cards:
         quotes:
           - id: conversation-2020-oregon-few-felt-pressured
             highlight: Just 1%, or fewer, reported feeling pressured by the presence of another person.
-      - phrase: a British government review found such pressure at home goes unreported
+      - phrase: a British government review found such pressure at home often goes unreported
         quotes:
           - id: uk-cabinet-office-2016-household-influence-underreported
             highlight: The ability to prove undue influence within households is hampered by the reluctance of individuals to report it.
@@ -192,17 +192,17 @@ cards:
             highlight: there has been no evidence that undue influence on voters – like bribes or threats – has been a problem in Oregon elections conducted by mail.
     verification:
       status: verified
-      textHash: "6e36d0fd6489"
+      textHash: "7f7f9f5ff8a9"
       checkedAt: 2026-12-11
       notes:
         - The card concedes the secrecy cost as the rival view states it and does not answer it with evidence, since none measures coercion of mail voters; the size of the unseen risk is an empirical gap (the how-much-mail-fraud-goes-undetected crux), and the weighing is a value (secrecy-or-access). The 23% and 6% come from a 2010 national survey; the Oregon figures come from surveys after 1998, known second-hand; the Oregon pilot (Washington County, 2000) was preliminary. The British review speaks of households in Britain, not Oregon. The same 2010 survey found 22% of in-person voters had no privacy screen, so a booth protects secrecy better rather than perfectly; the heading says "protects", not "guarantees".
-  - heading: Every state checks mail ballots, and the elections stolen with them were local
+  - heading: Every state checks mail ballots, and the elections voided over them were mostly local
     visual:
       cite: "#chart-how-states-check-mail-ballots/checks-differ-by-state"
       kind: map
       title: How states check mail ballots
     citations:
-      - phrase: Every state checks the returned envelope before the ballot counts, though nine states and DC check only that it is signed
+      - phrase: Every state checks the returned envelope before the ballot counts, though nine states and DC do not compare the signature with the one on file
         quotes:
           - id: ncsl-2026-how-states-verify-mail-ballots
             highlight:
@@ -210,7 +210,7 @@ cards:
               - Nine states, the Virgin Islands and Washington, D.C., verify that an absentee/mail ballot envelope has been signed but do not conduct signature verification
       - phrase: about two-thirds of the elections voided in one collection of proven cases involved mail or absentee ballots
         href: "#chart-voided-elections/most-voidings-absentee"
-      - phrase: from a city primary up to one congressional seat
+      - phrase: each was for a local or state office, apart from one congressional seat
         quotes:
           - id: cbs-2024-ganim-wins-bridgeport-rerun
             highlight: because of allegations of absentee ballot box stuffing during a Democratic primary
@@ -232,7 +232,7 @@ cards:
             highlight: Of the mail ballots that were returned by voters, 47,629,437 were reported as being counted
     verification:
       status: verified
-      textHash: "402e346f6212"
+      textHash: "e8dceb90d4b4"
       checkedAt: 2026-12-11
       notes:
         - '"Checks do not catch every scheme" concedes that these schemes got past the envelope checks and were exposed later, by an investigation, an election challenge or a paper trail. The voided-elections chart is this report''s hand count of Heritage''s file, a sample: 21 of 32 voided elections involved absentee or mail ballots, 1992–2023, all local or state-legislative races and one congressional seat (North Carolina''s 9th, 2018). "Each was found and the result thrown out" describes what a voided election is; it says nothing of schemes never found, which the last sentence concedes. The 2024 count is scale, not a rate set against the cases. Paterson''s fraud charges were later dropped.'
@@ -254,7 +254,7 @@ cards:
         quotes:
           - id: dartmouth-2020-inexperienced-mail-voters-rejected-more
             highlight: inexperienced mail voters were three and 2.75 times more likely, respectively, in the 2016 and 2018 General Elections to have their ballots rejected than experienced mail voters
-      - phrase: states that mail every voter a ballot rejected about the same share in 2024 as other states
+      - phrase: states that do so rejected about the same share in 2024 as other states
         quotes:
           - id: eac-2025-all-mail-states-rejection-no-different
             highlight: For the 2024 general election, the percentage of counted and rejected mail ballots was not significantly different when comparing states that conducted an all-mail election at a state level to those that did not.
@@ -266,7 +266,7 @@ cards:
             highlight: Thirty-five states and Washington, D.C., have ballot curing processes statewide requiring election officials to notify voters when there is a missing signature or a signature discrepancy—and requiring that voters must be given an opportunity to correct it.
     verification:
       status: verified
-      textHash: "58f440439294"
+      textHash: "19b8215e9f04"
       checkedAt: 2026-12-11
       notes:
         - 1.2% of 47,957,093 returned is about one in 83, given as "about one in eighty". The Florida figures are 3 (2016) and 2.75 (2018) times; Washington's auditor found first-time voters rejected more too (signature-discretion takes it up). The all-mail comparison is the EAC's significance test at state level; it does not say how first-time voters fare in those states. The cure figures cover only states that reported curing data in 2024 (twelve curing states, including Georgia, Oregon and Pennsylvania, could not); the chart says so. The national cure rate was 54.3%. A rejected ballot is not proven genuine, and the cured share does not show how many forgeries were stopped; that is the strict-and-fair crux.
@@ -310,7 +310,7 @@ cards:
         quotes:
           - id: usps-2024-ballots-delivered-within-days
             highlight: The agency successfully processed, transported and delivered 99.88 percent of ballots from voters to election officials within seven days
-      - phrase: late arrival caused 17.8% of rejections
+      - phrase: ballots arriving late, whether posted late or slowed in the mail, caused 17.8% of rejections
         quotes:
           - id: eac-2025-signature-mismatch-top-rejection-reason
             highlight: Ballot was not received on time/missed the deadline | 17.8%
@@ -322,13 +322,13 @@ cards:
               - In Michigan’s primary earlier this month, more than 10,000 mail ballots were rejected for arriving after the state’s deadline of 8 p.m. on Election Day. That is nearly double the number of ballots rejected in 2024.
     verification:
       status: verified
-      textHash: "494c2970fd34"
+      textHash: "dbf44dd70c97"
       checkedAt: 2026-12-11
       notes:
         - MIT names Washington, Utah and Colorado (all mailing every voter a ballot) among the western states with the most left to count after 24 hours; it gives hours-to-95% only for seven swing states, so no exact figure for the all-mail states is quoted. Arizona's 147 hours is about six days; MIT says its hours may be overstated by up to half an hour plus media reporting time. The early-processing gap had largely closed within a day. The trust experiment told respondents of a delay rather than observing a real count, and measured delay "longer than expected". The Postal Service figure is its own report, not an audit. Late arrival also reflects voters posting late and states' deadlines, not only the post; since 2024 regional postmarking has affected postmark states.
-  - heading: So every state should mail every voter a ballot, under rules that let anyone check it was counted
+  - heading: So every state should mail every voter a ballot, under rules that let each voter check their ballot was accepted
     citations:
-      - phrase: Every election voided in one large collection of proven cases was local, up to one congressional seat
+      - phrase: Every election voided in one large collection of proven cases was for a local or state office, apart from one congressional seat
         href: "#chart-voided-elections/most-voidings-absentee"
       - phrase: a count with many mail ballots is slower
         quotes:
@@ -360,13 +360,13 @@ cards:
         quotes:
           - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
             highlight: The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.
-      - phrase: most states already have the first two
+      - phrase: most states already offer ballot tracking and a chance to fix a signature
         quotes:
           - id: npr-2024-ballot-tracking-and-drop-box-security
             highlight: You can track your ballot in 47 states and D.C.
           - id: ncsl-2026-35-states-require-cure-notice
             highlight: Thirty-five states and Washington, D.C., have ballot curing processes statewide
-      - phrase: What they do is let any voter or party see that a ballot arrived and was counted
+      - phrase: What they do is let each voter see that their ballot arrived and was accepted
         quotes:
           - id: npr-2024-ballot-tracking-and-drop-box-security
             highlight: getting notifications when their ballot has arrived back at the elections office, and whether it's been accepted.
@@ -386,7 +386,7 @@ cards:
             highlight: July 22nd the House passed the bill, which would end universal mail voting in eight states and DC
     verification:
       status: verified
-      textHash: "3d2201ab9244"
+      textHash: "50dcdf903ddf"
       checkedAt: 2026-12-11
       notes:
         - The weighing ("worth those costs", "worth that too") is a value, stated as one; the secrecy-or-access and more-voters-or-agreed-rules cruxes carry it. "Most can be reduced" refers to rejections (cure) and late post (deadlines, drop boxes), not to the two costs then named as remaining. The 22% is Pew's August 2025 figure for Republicans in states requiring an excuse; Clinton's study (APSR, 2026) finds the rule effect largest for voter ID and among Republicans and independents. The support chart cannot say whether using mail voting builds support or supportive states adopt it, and the text says so. The rules named are the ones a source here describes; none is shown by a study to raise trust or cut fraud, which the text concedes. Drop boxes were also attacked in 2024 (incendiary devices in Portland and Vancouver, Washington, damaged hundreds of ballots; same NPR page). "A Congress that may impose it may as readily end it" is the reason for state adoption, a reading of Congress's power, not an empirical claim; it replaces round 3's reason (voters trust results less under rules they oppose), which cut against mailing every voter a ballot where most voters oppose it.
