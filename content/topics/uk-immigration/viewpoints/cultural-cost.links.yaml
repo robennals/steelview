@@ -5,10 +5,10 @@
 summary:
   verification:
     status: verified
-    textHash: "46d38a62514e"
+    textHash: "cecd8e72b067"
     checkedAt: 2026-12-11
     notes:
-      - '"Newcomers take years to share Britain''s language and identity" is card 2: in the 2021 census, earlier arrivals far more often have English as their main language and a UK-only identity than recent ones (a snapshot by arrival period, which card 2 states as a conditional). "People from some countries do much better in English and work than others" is card 3: of arrivals before 1991, the share with good English ranges from about two-thirds (China) and three-quarters (Bangladesh, Turkey, Pakistan) to almost everyone (Ireland, Nigeria, Jamaica), and women''s work from about a quarter to four in five. It names English and work only, because on national identity the order by country reverses, which card 3 concedes in its text. The rest of the summary is the remedy argued in the conclusion. The old summary''s net-migration target and renewable visas "even for people who hold it" are gone, as the editor decided.'
+      - '"Recent arrivals are the most likely not to speak English well" is card 2 (11% of 2011–2021 arrivals cannot speak English well, the highest of any arrival period, against 4% of pre-1971 arrivals). "Decades after arriving, people from some countries still do much better in English and work than others" is card 3 (English among arrivals before 1991; women''s work counts all arrival years, so "decades after arriving" is read with English). Round 3 fixes: "take years to share Britain''s language and identity" stated as fact what card 2 gives as a conditional, and counted identity, which the case no longer uses; "only as fast as it can integrate them" named a pace the remedy never set, so the summary now says how the limit moves. "Publish who offends" names the offending cards'' remedy. The rest is the remedy argued in the conclusion.'
 cards:
   - heading: Immigration reached its highest level on record from 2021 to 2024, and its net growth now comes from outside the EU
     visual:
@@ -40,15 +40,15 @@ cards:
             highlight: Net migration for EU+ nationals in YE December 2025 was negative 42,000
     verification:
       status: verified
-      textHash: "259d7e7a7b6a"
-      checkedAt: 2026-12-10
+      textHash: "19cdeb27ecf0"
+      checkedAt: 2026-12-11
       notes:
         - The ONS advises caution comparing estimates before and after June 2021, when its method changed. The 2.5 million is the sum of the chart's yearly values for 2021 to 2024.
         - '"All of the net inflow" counts nationality groups: non-EU+ net +350,000, EU+ net −42,000 and British net −136,000 in 2025. Non-EU+ includes non-EU Europeans such as Ukrainians. Nationality is not culture or religion; the topic has no breakdown of the 2021–24 wave by religion.'
         - 'The card now gives net migration in 2025 (171,000, below every year from 2010 to 2018 on the chart, whose lowest in that span is 195,000 in 2012), so it does not argue from the peak as if it were today. Its point for the present is that many who came in the wave are now due to settle, which the conclusion draws on: with the wave still settling in, each country''s limit would start low.'
-        - The 350,000 is non-EU+ net migration; the card now says British and EU citizens left on net, so it does not read as the national total. Non-EU+ includes Ukrainians and Hong Kongers. The card says why the non-EU split matters to the argument only that the next card's identity figures are for people born outside the EU; it does not claim nationality measures culture.
+        - "The 350,000 is non-EU+ net migration; the card says British and EU citizens left on net, so it does not read as the national total. Non-EU+ includes Ukrainians and Hong Kongers. In round 3 the closing sentence pointing to the next card's identity figures was cut with those figures; the card does not claim nationality measures culture."
         - The share of births to mothers born abroad was cut; it counts mothers who arrived decades ago and EU-born mothers, so it supported neither the record nor the non-EU point.
-  - heading: Far more residents were born abroad, and recent arrivals least often have English as their main language or a British identity
+  - heading: Far more residents were born abroad, and recent arrivals are the most likely not to speak English well
     visual:
       cite: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
       kind: series
@@ -56,85 +56,42 @@ cards:
     citations:
       - phrase: One resident of England and Wales in six was born abroad in 2021, roughly four times the share in 1951
         href: "#chart-foreign-born-share-of-the-population/foreign-born-share-quadrupled"
-      - phrase: Of those who came before 1971, 84% have English as their main language, against 37% of those who came in 2011 to 2021, though most of the rest speak it well
+      - phrase: Of those who came in 2011 to 2021, 11% cannot speak English well, against 4% of those who came before 1971
+        quotes:
+          - id: ons-2023-most-migrants-speak-english-well
+            highlight: Arrivals between 2011 and 2021 contained the highest percentage of residents who reported not speaking English well (11%) compared with 4% of arrivals before 1971 who reported not speaking English well.
+      - phrase: Only 37% of the recent arrivals have English as their main language, against 84% of the earlier ones
         quotes:
           - id: ons-2023-english-main-language-by-arrival
-            highlight:
-              - with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
-              - Recent arrivals tended to speak English well or very well, with 50% of arrivals between 2011 and 2021 reporting this.
-      - phrase: Among residents born outside the EU, 94% of those who came before 1951, and 81% of those who came in the 1980s, give only a UK national identity, against 20% of recent arrivals
-        quotes:
-          - id: ons-2023-earlier-arrivals-identify-as-british
-            highlight: 94% of non-EU-born residents who arrived before 1951 reported an identity from the UK only, compared with 81% for arrivals between 1981 and 1990, and 20% who arrived between 2011 and 2021.
+            highlight: with 84% of arrivals before 1971 reporting this compared with 37% of arrivals between 2011 and 2021
     verification:
       status: verified
-      textHash: 0eacb272ee2f
-      checkedAt: 2026-12-10
+      textHash: "fbaf7c8836ad"
+      checkedAt: 2026-12-11
       notes:
-        - The language and identity figures are one 2021 snapshot by arrival period, not people followed over time, so the last sentence is put as a conditional. "Recent arrivals" are those who came in 2011–2021. The identity figures are for residents born outside the EU, and earlier arrivals came from different countries.
-        - The heading now names what is measured, English as a main language, not "sharing" the language. Of 2011–2021 arrivals, 37% have English as their main language and a further 50% speak it well or very well; 11% do not speak it well (english-proficiency chart).
-        - The 1980s figure (81%) is added beside the pre-1951 one, since the pre-1951 group are the oldest survivors; it also shows the timescale the conclusion relies on.
-  - heading: Decades after arriving, English and women's work still differ widely by country of birth
+        - 'Round 3 fix: the card now leads with the measure the remedy uses, who cannot speak English well (11% of 2011–2021 arrivals against 4% of pre-1971 arrivals, the ONS''s own figures), and gives "main language" second. The national-identity figures were cut, so the case measures integration the same way throughout, by English and work (card 3 says why).'
+        - The figures are one 2021 snapshot by arrival period, not people followed over time, and the text now says so; the last sentence stays a conditional. Earlier arrivals came from different countries, so the gap between periods is not only the effect of time (english-proficiency chart, "snapshot-not-cohort").
+  - heading: Decades after arriving, English still differs widely by country of birth, and so does women's work
     visual:
       cite: "#chart-integration-by-country-of-birth/english-lags-by-country,women-work-by-country,identity-by-country"
       kind: barChart
       title: Integration by country of birth
     citations:
-      - phrase: Of people who came before 1991, about one in four born in Bangladesh, Pakistan or Turkey still do not speak English well, against almost none born in Ireland, Nigeria or Jamaica
+      - phrase: Of people who came before 1991, about a third born in China, and one in four born in Bangladesh, Pakistan or Turkey, do not speak English well, against almost none born in Ireland, Nigeria or Jamaica
         href: "#chart-integration-by-country-of-birth/english-lags-by-country"
-      - phrase: Fewer than a third of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in 2021, against four in five born in Poland, the Philippines or Australia
+      - phrase: Fewer than a third of working-age women born in Afghanistan, Bangladesh, Iraq or Pakistan were in work in 2021, whenever they arrived, against four in five born in Poland, the Philippines or Australia
         href: "#chart-integration-by-country-of-birth/women-work-by-country"
       - phrase: earlier arrivals from Pakistan and Bangladesh more often call themselves only British than those from Ireland or Italy
         href: "#chart-integration-by-country-of-birth/identity-by-country"
     verification:
       status: verified
-      textHash: "99401dd21457"
+      textHash: "6fba9b8bc37f"
       checkedAt: 2026-12-11
       notes:
-        - 'New in round 3, for the editor''s reframing: the claim that people from some countries integrate further than others needed data by country of birth. It comes from Census 2021 custom tables (ONS "Create a custom dataset"), for every country of birth in the census''s 60-category grouping, so no country is picked out. Of arrivals before 1991, the share who cannot speak English well or at all is 24.6% for Bangladesh and Turkey, 22.8% for Pakistan and 34.8% for China, against 0.1% (Ireland, Jamaica) and 0.4% (Nigeria). Women aged 16–64 in work: Afghanistan 24.9%, Bangladesh 28.5%, Iraq 29.9%, Pakistan 30.9%; Poland 79.9%, Philippines 80.6%, Australia 80.3%; UK-born 68.5%. The ONS''s own top-10 figure (Bangladesh-born 74% with high English proficiency, all arrival years) agrees.'
-        - 'The counter-evidence is conceded in the text: on a UK-only national identity, arrivals before 1991 from Pakistan (90%) and Bangladesh (91%) are ahead of those from Ireland (36%) and Italy (34%), and the ONS finds non-EU-born residents more often UK-only than EU-born. The reply, that an identity alone does not let people talk with neighbours or work beside them, is the viewpoint''s judgment of what integration requires.'
-        - 'The figures are one census, during the pandemic, not adjusted for age, route of entry or years in Britain (women''s work counts all arrival years). The card claims only that outcomes differ by country of birth and that the record is known in advance; it makes no claim about why, and says so ("Whatever the reasons").'
-  - heading: On whether homosexuality should stay legal, many British Muslims differ sharply from the majority
-    visual:
-      cite: "#chart-attitudes-homosexuality/muslim-attitudes-homosexuality"
-      kind: comparison
-      title: Views on outlawing homosexuality
-    citations:
-      - phrase: In a 2024 online poll, only 28% of British Muslims said outlawing homosexuality would be a bad thing, against 62% of the public
-        quotes:
-          - id: henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
-            highlight: Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)
-          - id: henry-jackson-society-2024-muslim-poll-method
-            highlight:
-              - Fieldwork dates of 14th February – 12th March 2024 for British Muslims
-              - Sample collected using online panel
-      - phrase: In a 2015 poll in areas where many Muslims live, 52% said it should not be legal, though 86% felt a strong sense of belonging to Britain
-        quotes:
-          - id: channel-4-2016-86-percent-of-muslims-feel-belonging
-            highlight: A large majority of British Muslims feel a strong sense of belonging to Britain (86%).
-          - id: channel-4-2016-52-percent-oppose-legal-homosexuality
-            highlight: 52% do not believe that homosexuality should be legal in Britain
-          - id: channel-4-2016-icm-poll-of-1081-muslims-method
-            highlight:
-              - in geographical areas in which minimum Muslims incidence was confirmed by Census to be a minimum of 20%
-              - Interviews took place between 25th April and 31st May 2015
-      - phrase: One study found three in four young Muslims backed legal same-sex marriage or civil unions, but were the most conservative group on whether homosexuality is moral
-        quotes:
-          - id: kashyap-lewis-2012-muslim-youth-liberalising-attitudes
-            highlight: Like other youth, Muslim youth show liberalizing social attitudes across generations on gay marriage and legal abortion.
-          - id: kashyap-lewis-2012-muslim-youth-conservative-on-homosexuality
-            highlight:
-              - Notably, Muslim youth are the most conservative when it comes to the morality of homosexuality, falling even slightly more conservative than their elders.
-              - when it comes to the public policy question of gay marriage, a majority (74 percent) support legalizing either same-sex marriage or same-sex civil unions
-    verification:
-      status: verified
-      textHash: "91cb0f3ed003"
-      checkedAt: 2026-12-10
-      notes:
-        - The 2024 poll is an online panel commissioned by a think tank; the 2015 poll interviewed Muslims only in areas at least 20% Muslim, weighted to all Muslims. The polls are of all Muslims, most of whom are not recent arrivals, so the card does not claim they describe the 2021–24 wave.
-        - The concession about young Muslims is now answered with the same study's own finding, that they were the most conservative group on whether homosexuality is moral, rather than with a later poll of all ages. The study had a 79% non-response rate. No repeated survey tracking these views by generation was found.
-        - The card now says in the text that the polls cover all British Muslims, not only recent arrivals; no source in the topic gives the religion of the 2021–24 arrivals, so the card shows a gap among residents and supports "favour those likely to share its laws", not a claim about the recent wave. The census rise in Muslims' share of the population (4.9% to 6.5%, 2011 to 2021) is no longer in the text, since it did not connect to the card's point and it includes births.
-        - The 2015 poll's finding on belonging (86% of Muslims against 83% nationally) is given in the text; the card's point is that belonging is not agreement on the law, and the conclusion now measures catching up by national identity, not belonging.
+        - 'From Census 2021 custom tables (ONS "Create a custom dataset"), for every country of birth in the census''s 60-category grouping, so no country is picked out. Of arrivals before 1991, the share who cannot speak English well or at all is 34.8% for China, 24.6% for Bangladesh and Turkey and 22.8% for Pakistan, against 0.1% (Ireland, Jamaica) and 0.4% (Nigeria). Women aged 16–64 in work, all arrival years: Afghanistan 24.9%, Bangladesh 28.5%, Iraq 29.9%, Pakistan 30.9%; Poland 79.9%, Philippines 80.6%, Australia 80.3%; UK-born 68.5%.'
+        - 'Round 3 fixes: China, the lowest on English, is now named, so the list is not chosen by religion. The women''s figure is said to count all arrival years ("whenever they arrived"), and the heading claims decades only for English. "Whatever the reasons, a country''s record is known before anyone is admitted" was cut; the conclusion now concedes that a country''s record does not allow for the route its earlier arrivals came by, and answers it.'
+        - 'The counter-evidence is conceded in the text: on a UK-only national identity, arrivals before 1991 from Pakistan (90%) and Bangladesh (91%) are ahead of those from Ireland (36%) and Italy (34%). The text now says plainly why the case measures English and work instead: an identity does not let people talk with neighbours or work beside them. That is the viewpoint''s judgment of what integration requires, and identity is no longer used as evidence anywhere in the case.'
+        - The figures are one census, during the pandemic, not adjusted for age, route of entry or years in Britain.
   - heading: Fear of seeming racist helped let gangs abuse children for years, so Britain must record who offends
     visual:
       cite: "#quote-alexis-jay-2014-most-perpetrators-described-as-asian,crowther-2022-police-nervous-about-race,iicsa-2022-political-correctness-may-inhibit-data,casey-2025-organisations-avoided-ethnicity-topic"
@@ -167,6 +124,10 @@ cards:
             highlight: WMP allowed a nervousness about race to become prevalent among officers, and that this led to a reluctance to police parts of Wellington, in particular.
           - id: casey-2025-organisations-avoided-ethnicity-topic
             highlight: we found many examples of organisations avoiding the topic altogether for fear of appearing racist
+      - phrase: police in Telford were reluctant to police parts of the town
+        quotes:
+          - id: crowther-2022-police-nervous-about-race
+            highlight: WMP allowed a nervousness about race to become prevalent among officers, and that this led to a reluctance to police parts of Wellington, in particular.
       - phrase: some Rotherham staff were told not to mention the offenders' ethnicity
         quotes:
           - id: alexis-jay-2014-most-perpetrators-described-as-asian
@@ -179,31 +140,24 @@ cards:
               - Not declared | 4,404 | 66%
           - id: iicsa-2022-no-area-kept-ethnicity-data
             highlight: Poor or non-existent data collection makes it impossible to know whether any particular ethnic group is over‑represented as perpetrators of child sexual exploitation by networks.
-      - phrase: most recorded child sexual abuse happens outside gangs
-        quotes:
-          - id: casey-2025-500000-children-abused-a-year
-            highlight:
-              - Police recorded crime data shows just over 100,000 offences of child sexual abuse and exploitation recorded in 2024
-              - has identified around 700 recorded offences of group-based child sexual exploitation in 2023.
-          - id: casey-2025-102878-child-abuse-offences-in-2024
-            highlight: Therefore, there were 102,878 child sexual abuse offences in total recorded in England and Wales in 2024
     verification:
       status: verified
-      textHash: "a354dc934cfa"
-      checkedAt: 2026-12-10
+      textHash: "d56a9a8d9341"
+      checkedAt: 2026-12-11
       notes:
+        - 'Round 3 fix: "a law enforced more gently for one community" now follows the Telford finding it rests on (police reluctant to police parts of Wellington, a district of Telford, out of nervousness about race), not Rotherham''s, which was about naming offenders'' ethnicity. The clause that most recorded child sexual abuse happens outside gangs (about 700 group-based offences against about 103,000 in all, 2023–24) was cut for length; the card argues for recording who offends, not about the scale of gang abuse.'
         - The inquiries describe ethnicity or heritage, not nationality or immigration status, so this card argues for the "record who offends" remedy and for equal enforcement of the law, not for admitting fewer people. The recording figure is for the national group-based abuse dataset the audit reworked (2023).
         - The heading now says fear "helped" let the abuse go on, and the text names another cause, Rotherham police's contempt for many victims. The same reports also found investigations under-resourced; Oldham's review found no evidence of a cover-up, so the fear finding is attributed only to Rotherham, Telford and the national audit.
         - Local data do show over-representation (Greater Manchester, Operation Stovewood); the text now says only that the national figures cannot show it.
-        - '"A law enforced more gently for one community is not a shared law" is the viewpoint''s value judgment, drawn from the fear finding.'
-  - heading: In Denmark, men born to non-Western immigrants are convicted more often than non-Western immigrants
+        - '"A law enforced more gently for one community is not a shared law" is the viewpoint''s value judgment, drawn from the Telford finding.'
+  - heading: In Denmark, men born to non-Western immigrants are convicted three times as often as men of Danish origin
     visual:
-      cite: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
+      cite: "#chart-denmark-offending-by-origin/danish-descendants-convicted-three-times"
       kind: comparison
       title: "Denmark: convictions by origin"
     citations:
-      - phrase: In Denmark, men born to non-Western immigrants are convicted more often than non-Western immigrants are, after allowing for age, and about three times as often as men of Danish origin
-        href: "#chart-denmark-offending-by-origin/danish-descendants-offend-more-than-parents"
+      - phrase: In Denmark in 2023, after allowing for age, men born to non-Western immigrants were convicted about three times as often as men of Danish origin, and twice as often as men born to Western immigrants
+        href: "#chart-denmark-offending-by-origin/danish-descendants-convicted-three-times"
       - phrase: this group's conviction rate has fallen over time
         quotes:
           - id: danish-justice-ministry-2025-descendants-overrepresented-caveats
@@ -226,12 +180,13 @@ cards:
             highlight: Government crime statistics do not include any information on country of birth.
     verification:
       status: verified
-      textHash: "3ae1769cad81"
-      checkedAt: 2026-12-10
+      textHash: "1bbfeba41987"
+      checkedAt: 2026-12-11
       notes:
-        - "The index is age-corrected: 262 for descendants of non-Western immigrants, 158 for non-Western immigrants and 88 for men of Danish origin, in 2023 (262/88 ≈ 3). It compares two different groups in one year; it does not follow sons against their own fathers. The heading now states the comparison in the source, descendants against immigrants, rather than “not faded”, which could be read as a claim that the rate has not fallen; it has."
-        - 'The figure title names only an age correction; the chart''s note says it does not correct for income or education. The text now answers the caveat: Denmark''s intake was largely refugees and family, unlike Britain''s mainly work and study intake, so the figures show a gap can persist, not that it will here.'
-  - heading: A few nationalities are convicted of sex offences far more often, so whom Britain chooses matters
+        - "The index is age-corrected, men aged 15–79, 2023: 262 for descendants of non-Western immigrants, 131 for descendants of Western immigrants, 88 for men of Danish origin (262/88 ≈ 3.0; 262/131 = 2.0). Non-Western immigrants are at 158 and Western immigrants at 85."
+        - 'Round 3 fix: the card used to lead with descendants against non-Western immigrants ("need not fade with each generation"). Sons of Western immigrants also stand above their parents'' generation (131 against 85), so that rise may reflect how first-generation migrants are selected rather than culture, and the figures compare different groups in one year, not sons with their own fathers. The card now leads with the comparison that holds: against men of Danish origin, and against men born to Western immigrants, both born in Denmark. The chart''s observation was rewritten to match.'
+        - 'The chart''s note says the index does not correct for income or education. The text answers the caveat: Denmark''s intake was largely refugees and family, unlike Britain''s mainly work and study intake, so the figures show a gap can persist, not that it will here. The card ties to the remedy''s call to publish outcomes by generation.'
+  - heading: A few nationalities are convicted of sex offences far more often, yet the government is fighting to withhold convictions by nationality
     visual:
       cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
       kind: estimateRange
@@ -247,11 +202,11 @@ cards:
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight: 'However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."'
-      - phrase: People from the Middle East and north Africa were at about three times, and EU and East Asian nationals below the British rate
+      - phrase: People from the Middle East and north Africa were at about three times, sub-Saharan Africans at about twice, and EU and East Asian nationals below the British rate
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight:
-              - Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons
+              - Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons, and sub-Saharan Africans were two times more likely, according to the analysis.
               - Those from the EU and East Asia were less likely to commit crimes than Britons.
       - phrase: Across all offences, foreign nationals are convicted at about the British rate, and less often once age is allowed for
         quotes:
@@ -259,22 +214,32 @@ cards:
             highlight:
               - non-UK citizens made up 13.1% of people given cautions or convictions in 2024, and 12.1% of the prison population in June 2025. This was roughly similar to their share of the adult population.
               - The share of non-citizens among people convicted or incarcerated is lower when taking age into account.
-      - phrase: their gap on sex offences has narrowed since the mid-2010s
-        href: "#chart-conviction-rates-by-origin/sex-offence-gap-narrowed"
       - phrase: Indians, Pakistanis and Chinese are under-represented in convictions
         quotes:
           - id: migration-observatory-2026-conviction-rates-vary-by-nationality
             highlight: Among the 50 largest individual nationalities, some were underrepresented in the convictions data, including Indians, Pakistanis, French, and Chinese.
+      - phrase: the Ministry of Justice is appealing a ruling against its refusal to release convictions by nationality and offence
+        quotes:
+          - id: ico-2026-moj-refused-convictions-by-nationality
+            highlight:
+              - The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups.
+              - The Ministry of Justice (the MoJ) refused to provide the requested information
+              - The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
+          - id: london-loves-business-2026-moj-fights-foreign-crime-data-release
+            highlight:
+              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
+              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
     verification:
       status: verified
-      textHash: 4be813f2e3bc
-      checkedAt: 2026-12-10
+      textHash: "f6cc13a94cdd"
+      checkedAt: 2026-12-11
       notes:
+        - 'Round 3 fix: the card no longer ends "so whom Britain admits to work, study and join family matters". The groups it leads with (Afghans, the Middle East and north Africa) often come through asylum or resettlement, which limits on work, study and family visas do not reach, and on all offences the remedy''s measures point the other way for some countries (Pakistanis and Chinese are under-represented in convictions, but lag on English or women''s work). The card now ties to the remedies it does support: publishing convictions by nationality (the MoJ appeal, moved here from the conclusion) and a clean record for settlement. The sub-Saharan Africa row (about twice) is restored. The clause that the foreign-national gap on sex offences narrowed since the mid-2010s was cut for length; the chart still shows it.'
         - The sex-offence rates are for 2020–22 and by nationality, not heritage; naturalised citizens count as British. Foreign nationals' sex-offence rate fell from 1.8–2.0 times the British rate in 2012–15 to 1.2 times in 2024.
-        - The card now gives the large nationalities convicted less often than their share of the population (all offences, among the 50 largest nationalities), so the average is shown hiding differences both ways, and narrows the conclusion to whom Britain admits to work, study and join family. Afghans and many people from the Middle East and north Africa come through asylum or resettlement, which choosing by route does not reach; no source gives the route of entry of the offenders in these figures.
-        - The Middle East and north Africa figure is the Economist's "three times", as quoted; the chart plots its central estimate.
+        - The card gives the large nationalities convicted less often than their share of the population (all offences, among the 50 largest nationalities), so the average is shown hiding differences both ways. No source gives the route of entry of the offenders in these figures.
+        - The Middle East and north Africa and sub-Saharan Africa figures are the Economist's "three times" and "two times", as the Telegraph quotes them; the chart plots central estimates read from the Economist's chart (about 3.5 and 2.5).
         - The Danish public-finance figures this card used to cite were cut. They are one year's accounts for an intake that came mainly for asylum or family, and argue about money rather than culture.
-  - heading: Britain already has a wave of newcomers about to settle for life, though fewer than forecast
+  - heading: Britain already has a wave of newcomers about to settle, though fewer than forecast
     visual:
       cite: "#chart-settlement-forecast/forecast-1-6-million"
       kind: estimateRange
@@ -310,30 +275,17 @@ cards:
             highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
     verification:
       status: verified
-      textHash: "be2c3c63c205"
+      textHash: "ada682de1c3a"
       checkedAt: 2026-12-11
       notes:
-        - 'Round 3: kept, with a new heading and last sentence, because the remedy now reaches new arrivals only. The card no longer asks voters to decide whether people already here settle; its point is that Britain already has many newcomers to integrate, which is why the conclusion says each country''s limit would start low. "Integrating them comes first" is the viewpoint''s priority, not a factual claim.'
+        - 'Round 3: kept, because the remedy reaches new arrivals only. Its point is that Britain already has many newcomers to integrate, which is why the conclusion says each country''s limit would start below its 2025 arrivals. "Integrating the people already here comes first" is the viewpoint''s priority, not a factual claim. Round 3 fix: "the right to stay in Britain for life" and "here for life" became "with no end date", since settlement can lapse after long absence or be revoked.'
         - The forecast range is 1.3–2.2 million in 2026–2030, and 359,000–620,000 in the peak year, under the rules in force when it was made (2025) and historical settlement rates. The government's November 2026 response (CP 1707) lengthens the standard wait, so the forecast now overstates how many will settle; the heading and text now say so, and which groups keep five years. No revised forecast under the new rules has been published, so the card gives no new total. Care workers keep five years only if they meet a £25,000 salary and the sponsorship rules; skilled workers paid at least £50,271 may still settle after five.
-  - heading: So limit arrivals to the pace of integration, favour similar countries, and make settlement earned
+  - heading: So set each country's limit by how its newcomers fare, favour fluent English, and make settlement earned
     citations:
-      - phrase: measures the census already takes by country of birth
+      - phrase: how earlier arrivals from each country have fared here in English and in work
         href: "#chart-integration-by-country-of-birth/english-lags-by-country"
-      - phrase: How separately each group lives can be measured from the census too
-        quotes:
-          - id: catney-2023-index-of-dissimilarity-method
-            highlight: The Index of Dissimilarity (D), which captures the evenness of the spatial distribution of two groups, is one of the most commonly used measures of segregation
-      - phrase: The Ministry of Justice is even appealing a ruling against its refusal to release convictions by nationality and offence
-        quotes:
-          - id: ico-2026-moj-refused-convictions-by-nationality
-            highlight:
-              - The complainant requested various information regarding convictions including the total number of convictions broken down by nationality and headline offence groups.
-              - The Ministry of Justice (the MoJ) refused to provide the requested information
-              - The Commissioner’s decision is that the MoJ has failed to demonstrate that section 12 is engaged, and that section 40(2) applies to information where the numbers are less than five but does not apply to any numbers of five or above.
-          - id: london-loves-business-2026-moj-fights-foreign-crime-data-release
-            highlight:
-              - The Ministry of Justice has launched a legal challenge to prevent the publication of detailed crime statistics on foreign nationals
-              - The Ministry of Justice has now appealed the decision to the First-tier Tribunal (General Regulatory Chamber)
+      - phrase: measures the census already takes by country of birth
+        href: "#chart-integration-by-country-of-birth/women-work-by-country"
       - phrase: Settled people can claim benefits on the same terms as British citizens
         quotes:
           - id: home-affairs-committee-2026-ilr-opens-most-benefits
@@ -358,28 +310,36 @@ cards:
         quotes:
           - id: commons-library-2025-21-percent-of-nhs-staff-not-british
             highlight: For doctors this figure is 36.3%
-      - phrase: most people say their area is one where people from different backgrounds get on
+      - phrase: Care visas rose mainly through workers from India, Pakistan, Bangladesh, Zimbabwe, Ghana and Nigeria
+        quotes:
+          - id: home-office-2026-care-visas-peaked-at-145823
+            highlight: The rise was primarily due to an increase in South Asian (Indian, Pakistani, and Bangladeshi) and Sub-Saharan African (Zimbabwean, Ghanaian, and Nigerian) nationals coming to work as care workers.
+      - phrase: the limits would fall on those from Pakistan and Bangladesh
+        href: "#chart-integration-by-country-of-birth/women-work-by-country"
+      - phrase: overseas recruitment of care workers ended in July 2025
+        quotes:
+          - id: home-office-2026-care-visas-peaked-at-145823
+            highlight: following the end to overseas recruitment of care workers in July 2025
+      - phrase: Most people say their area is one where people from different backgrounds get on
         quotes:
           - id: dcms-2026-81-percent-say-backgrounds-get-along
             highlight: 81% of adults agreed that their local area is a place where people from different backgrounds get along well together
-      - phrase: segregation fell from 1991 to 2021
+      - phrase: segregation fell for every group from 1991 to 2021
         quotes:
           - id: catney-2023-segregation-declined-for-all-groups
             highlight:
               - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
               - between 1991 and 2021
-      - phrase: most minority groups outscore White British pupils at school
-        quotes:
-          - id: dfe-2024-white-british-pupils-attainment-gap
-            highlight: They found that by the end of secondary school, most ethnic groups achieved higher GCSE grades than white British pupils in 2023.
+      - phrase: Bangladeshi and Pakistani pupils, most of them children or grandchildren of earlier arrivals, score above White British pupils at school
+        href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
     verification:
       status: verified
-      textHash: "da1aafc84d95"
+      textHash: "ff9e4771858d"
       checkedAt: 2026-12-11
       notes:
-        - 'Round 3 rewrite to the editor''s reframing. Dropped: the net-migration target (more people leaving than arriving), renewable visas in place of settlement, taking settlement from people who hold it, the EU settled-status paragraph, and the two YouGov settlement polls, which argued for the dropped remedy. The card on Parliament''s power to change settlement terms part-way was cut with them, since the remedy now reaches new arrivals only; the settlement-wave card stays, reframed as the reason limits would start low.'
-        - '"Culturally similar" is defined by country of birth, as the editor decided, and made testable: the countries whose earlier arrivals here have integrated, judged by English, work and how far they live alongside others. This is a choice the editor did not make in those words; it is listed for him.'
-        - 'The census measures English proficiency and employment by country of birth (card 3''s chart). Residential separation is measured from the census by the index of dissimilarity (Catney et al.), though their published figures are by ethnic group, not country of birth. The census is decennial; the text says Britain would need to measure more often.'
-        - 'The cost paragraph keeps the OBR lower-migration scenario (net migration settling at 115,000 a year; £13.1 billion more borrowing in 2028-29 with services per person held, £19.9 billion with spending as planned) as a conditional: "if fewer people come". The remedy limits rates by country rather than setting a total, so the scenario illustrates the cost of fewer arrivals; it is not a forecast of this policy.'
-        - 'The answer on earlier arrivals (cohesion, falling segregation, school results) is kept: they come from earlier arrivals, as does the case''s own evidence on values and on offending in Denmark. The text now draws a policy from it: tie each country''s limit to what is measured.'
-        - '"Over a third of NHS doctors" counts nationality, not where they trained; the Commons Library figures are for NHS staff in England. The text now says doctors would clear the bar of skills, answering how the remedy treats them.'
+        - 'Round 3 fix, the "pace" (review B6): the heading no longer promises a pace the text never set. The pace is now defined as the remedy works: each country''s yearly limit rises when its newcomers take up English and work quickly and falls when they lag. The text concedes that the case does not show fast change by itself lowers trust (the cohesion research measures an area''s mix, not how fast it changed), and rests on card 2''s arithmetic: if taking up English takes years, faster arrival means more residents at any time who cannot yet speak it well. A new crux, `does-speed-of-arrival-matter`, names the open question.'
+        - 'Round 3 fix, earlier arrivals (B1): the old reply dismissed the school and segregation evidence as "from earlier arrivals" while setting limits from earlier arrivals'' record. The text now concedes that the next generation has caught up at school (Bangladeshi 51.9 and Pakistani 47.0 Attainment 8 against White British 44.9, 2022/23; most pupils in these groups were born in the UK), and rests the limits on how the arrivals themselves fare in English and work. Earlier arrivals'' record is the starting guide; each country''s limit then follows its newcomers.'
+        - 'Round 3 fixes: "culturally similar" is no longer defined as an integration record (W8); the text says the record is the best guide Britain has to cultures like its own. Residential separation was dropped from the measures (W9, and so the case measures English and work throughout, as card 3 says). "Start low" now has a baseline: below each country''s arrivals in 2025 (W10). The route concession (B2) is in the text and answered: fluent English or valuable skills still let a skilled worker in. The settlement test applies to people who arrive after it is announced (W7), as the editor set. The fiscal scenario is conditioned on "the same mix of skills" (W11). Care workers are answered (W12): the rise in care visas came mainly from India, Pakistan, Bangladesh, Zimbabwe, Ghana and Nigeria; on card 3''s chart Zimbabwe, Ghana and Nigeria are among the best on English and women''s work and Pakistan and Bangladesh among the worst, and overseas recruitment of care workers ended in July 2025.'
+        - 'The MoJ appeal sentence moved to the sex-offence card. "Publish how each group fares by nationality, origin and generation" now covers the sex-offence card (nationality), the grooming card (ethnicity) and the Denmark card (generation).'
+        - 'The cost paragraph keeps the OBR lower-migration scenario (net migration settling at 115,000 a year; £13.1 billion more borrowing in 2028-29 with services per person held, £19.9 billion with spending as planned) as a conditional. The remedy limits rates by country rather than setting a total, so the scenario illustrates the cost of fewer arrivals; it is not a forecast of this policy.'
+        - '"Over a third of NHS doctors" counts nationality, not where they trained; the Commons Library figures are for NHS staff in England.'
