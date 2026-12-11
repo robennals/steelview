@@ -5,7 +5,7 @@ kind: assumption
 divides: [nuclear, lost-path]
 positions:
   - viewpoint: nuclear
-    holds: "Near-weapons-grade uranium needs only a decision to become a bomb, and with inspectors shut out no one could check Iran's; that unchecked risk justified war."
+    holds: "Near-weapons-grade uranium needs only a decision to become a bomb; with the bombed sites closed to inspectors, no one could check. That risk justified war."
   - viewpoint: lost-path
     holds: "Iran had the material but no programme, and a capability under watch could have been contained without war."
 ---

@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: 3fe59520ce09
+    textHash: 9fe6cd8cf598
     checkedAt: 2026-12-11
 cards:
   - heading: Before the 2025 strikes, Iran was one short step from enough uranium for a bomb
@@ -83,7 +83,7 @@ cards:
       notes:
         - "\"Hid the evidence\" is the IAEA's \"sanitised locations\". The chart's no-assurance-peaceful observation marks the row titled with the \"no credible indications\" phrase; the assurance finding itself is in that observation's text and in the quote cited here."
         - The card now gives the state of things when the 2026 war began, not only before the June 2025 strikes. "Rebuild its nuclear sites" is the 2026 assessment's "recover from the devastation of its nuclear infrastructure"; that assessment does not address whether Iran had decided to build a weapon. That complementary access "could catch hidden work" is the plain purpose of visits to any site the IAEA needs to see; the quotes show it had them in 2018 and lost them in 2021. The Pentagon's July 2025 estimate was cut, so the text no longer sets it beside later estimates that measure something else.
-  - heading: Iran already attacks its enemies, and a bomb could shield it from all-out retaliation
+  - heading: Iran already plots attacks on its enemies, and a bomb could shield it from all-out retaliation
     visual:
       cite: "#chart-court-record/argentine-court-buenos-aires-bombings,us-convictions-iran-directed-plots"
       kind: timeline
@@ -117,7 +117,7 @@ cards:
             highlight: if Iran developed a nuclear bomb, we will follow suit as soon as possible
     verification:
       status: verified
-      textHash: 52262b2935ff
+      textHash: 161b51919152
       checkedAt: 2026-12-11
       notes:
         - The heading now says what Kapur shows, a shield against all-out retaliation, not against any reply; the text adds that India still hit back. The crown prince's words stand as his stated intent; the inference that one bomb "could start a race" was cut, since past predictions of a rush to the bomb mostly failed (extra-quotes/potter-mukhatzhanova-2008-predictions-failed). The card's premise, that a bomb would shield Iran and let it act more freely, rests on two sources. Obama's 2012 AIPAC speech is an official US judgment about Iran specifically ("it would embolden Iran's proxies"). Kapur's study is evidence from a real case, Pakistan after 1998. Kapur names a second cause too (international attention to Kashmir) and his reading is disputed by other scholars, hence "one study finds". The earlier unsourced clause "might one day use the bomb" was cut.
@@ -132,7 +132,7 @@ cards:
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
             highlight: In 2026, U.S. and Iranian officials have said that Iran has not resumed enriching uranium.
-      - phrase: An independent institute judges that, for the first time in 20 years, Iran has no route it can identify to make bomb-grade uranium in its known enrichment plants
+      - phrase: An independent institute judges that, for the first time in 20 years, Iran has no known route to make bomb-grade uranium in its known enrichment plants
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
@@ -160,7 +160,7 @@ cards:
             highlight: There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
     verification:
       status: verified
-      textHash: 3b68e33bb906
+      textHash: d5c798d6df2f
       checkedAt: 2026-12-11
       notes:
         - The card now separates the two rounds of strikes. The Institute's May 2026 report says the 2026 war did no significant further damage to enrichment (so the "no route" finding is the 2025 strikes' work) but hit four to seven weaponization sites, at least one with capability rebuilt after June 2025, and "further set back" Iran. Four of those sites are the IDF's identifications and three the Institute's own. The Institute names the reports that US intelligence found no setback and disputes them; FDD's report of a 9-to-12-month US estimate (May 2026, via Reuters, not read) is cited as one such report. FDD itself calls that a low-end estimate. No inspector has checked any of it, as the text says.
@@ -292,7 +292,7 @@ cards:
             highlight: Of our 53 cases of air power coercion, 19 (36 percent) were successes and 34 (64 percent) were failures,
     verification:
       status: verified
-      textHash: a4a1112da066
+      textHash: da153918ab40
       checkedAt: 2026-12-11
       notes:
         - Three of 22 is for programmes already under way; the same reviewer notes sanctions deterred others from starting, hence "sanctions alone". "Patience" is the card's own reading of Libya's 20-plus years; the conclusion concedes the blockade has not yet won access to the uranium or the enrichment plants. The air-power count covers 1917–1999. Osirak's effect is disputed (the chart's own observation), hence "one study finds". The card argues for a way out; the conclusion's remedy names none beyond the blockade's end, which is listed for the editor.
@@ -332,7 +332,7 @@ cards:
             highlight:
               - Epic Fury "total":"15", "casualty_CATEGORIES":"TOTAL DEATHS"
               - Overseas Operations "total":"7", "casualty_CATEGORIES":"TOTAL DEATHS"
-      - phrase: the average price of petrol rose by about half after it began
+      - phrase: the average US price of petrol rose by about half after it began
         quotes:
           - id: eia-2026-gasoline-price-weekly
             highlight:
@@ -351,7 +351,7 @@ cards:
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: While the new Iranian regime is widely perceived as more motivated to decide to make nuclear weapons, its means to do so are severely degraded as is its confidence in trying.
-      - phrase: of the ten countries that have built nuclear weapons, only one has
+      - phrase: of the ten countries that have built nuclear weapons, only one has given them up
         quotes:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
             highlight:
@@ -399,7 +399,7 @@ cards:
             highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
     verification:
       status: verified
-      textHash: 9f82fca0a411
+      textHash: dc6d4a6779a7
       checkedAt: 2026-12-11
       notes:
         - The heading now names the 2026 war, and the case for it rests on what was true in February 2026 (inspectors out, a plan to rebuild, the uranium unseen), not on May 2025's "under a week". The text says so plainly ("That risk, as it stood then, justified the war"); the further setback, from the Institute's May 2026 report, is named as a gain, not as the justification. That talks would have failed is not claimed; the text says waiting meant trusting them.
