@@ -205,6 +205,8 @@ test('a card\'s claims carry footnote markers, not links, and its graph opens in
   assert.match(step.reasoningHtml, /^This<a [^>]*data-sources="[^"]+"[^>]*>1<\/a> and that<a [^>]*>2<\/a>\.$/);
   assert.match(step.evidenceHtml, /^<p>that<a [^>]*data-sources="[^"]+"[^>]*>2<\/a>\.<\/p>$/);
   assert.doesNotMatch(step.reasoningHtml + step.evidenceHtml, /sv-cite/);
+  // A card made with a graph shows its whole section, every paragraph, above the graph.
+  assert.match(step.html, /^<p>This<a [^>]*>1<\/a> and that<a [^>]*>2<\/a>\.<\/p>\s*<p>that<a [^>]*>2<\/a>\.<\/p>$/);
   assert.deepEqual(step.cardVisual?.panel, { fact: fact.id, observation: `${fact.id}--${first}` });
 });
 
