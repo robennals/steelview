@@ -38,9 +38,10 @@ cards:
             highlight: the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022
     verification:
       status: verified
-      textHash: 1617cf24433c
-      checkedAt: 2026-12-10
+      textHash: "e7071688a4b5"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs (the rise and the EU caveat; the health and care route and the other routes; the conclusion). Re-read against the previous text: every claim, qualifier and concession is unchanged (the closing sentence now opens "So the jump"); no figure or source changed, and the cited phrases are intact.'
         - Work visas rose by 421,068 from 2019 to 2023, and Health and Care Worker visas by 348,157, so "most" of the rise. The card does not say "four-fifths", since the route opened only in 2020 and health workers sponsored before then sit in "Other sponsored work", so part of the rise is a relabelling; the chart's observation now says "most" too. Both counts include dependants, who outnumbered main applicants on the Health and Care route at the peak.
         - The 2019 baseline leaves out EU workers, who needed no visa until free movement ended at the end of 2020; the card now says so in a sentence of its own, so it does not read as the cause of the tripling.
         - Health and care visas were about 38% of all work visas issued from 2021 to 2025, and work was one of several large routes in net migration. The card claims only the surge in work visas, and says students, Ukrainians and Hong Kongers came through other routes.
@@ -104,9 +105,10 @@ cards:
             highlight: Train more NHS staff domestically. This will mean that we can reduce reliance on international recruitment and agency staff.
     verification:
       status: verified
-      textHash: 5787632b8e3d
-      checkedAt: 2026-12-10
+      textHash: "3e6d15896a00"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (training gap; reliance on doctors trained abroad; the 2023 surge and the NHS plan). Re-read against the previous text: the wording is unchanged apart from the breaks, so every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - Doctors per 1,000 people are OECD figures for 2024; Canada (2.7) is named, since it has fewer than Britain (3.49). Italy is no longer named, since its jump between 2019 and 2023 may reflect a change of measure.
         - Medical graduates per 100,000 people were 7.5 in Britain and 11.2 in Germany in 2000. In 2022 Britain trained 13.5, against 14.1 in the Netherlands, 13.9 in Sweden, 13.2 in Spain, 12.5 in Germany and 11.9 in France, so "about as many as its neighbours". "Has not made up the doctors it lacked" reads the 2024 stock, 3.49 per 1,000 against Germany's 4.75.
         - The share trained abroad does not track training alone. Canada trains about half as many per person as Britain and relies less on doctors from abroad (24.6%), and every English-speaking country on the chart (Ireland 43.4%, New Zealand 42.4%, the UK 38.3%, Australia 31.4%, the US 25.0%, Canada 24.6%) is above the OECD average of 19.6%. The card now concedes this in the text, and rests the step on the NHS plan's own figures and aim.
@@ -130,7 +132,7 @@ cards:
         quotes:
           - id: kings-fund-2026-care-worker-pay-comparators
             highlight: In 2012/13, care workers were paid more than retail sales assistants, but in 2023/24 they were paid roughly the same.
-      - phrase: experienced care workers earn just 7p an hour more than new starters
+      - phrase: Experienced care workers earn just 7p an hour more than new starters
         quotes:
           - id: kings-fund-2026-care-worker-pay-comparators
             highlight: Those with several years’ experience earn just 7p more an hour on average (mean) than those with less than one year’s experience, down from 33p more an hour in 2016.
@@ -142,9 +144,10 @@ cards:
             highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles.
     verification:
       status: verified
-      textHash: b791d7d2f256
-      checkedAt: 2026-12-10
+      textHash: "ee2080691ba7"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening paragraph, the lead-in "What sets Britain apart is pay.", three bullets (pay against the average wage, against shop work, for experience) and a closing sentence. Re-read against the previous text: every claim, qualifier and concession is unchanged (the joining ", and" before the 7p figure was dropped, and its phrase now opens with a capital "Experienced", changed to match in this file); no figure or source changed, and the cited phrases are intact.'
         - The pay comparison is the OECD's, for 2018, and measures pay against each country's average wage, which the heading now says; in money, British care workers earn more than some countries above Britain on the chart. Its "personal care workers" include childcare workers. The Migration Advisory Committee's own comparison, on a different measure, also puts the UK below the EU (71% of average earnings against 79%).
         - The UK's foreign-born share of long-term care workers (24.4%) is for 2019, before the care visa, against an OECD average of 26%.
         - 'The 2018 figure is brought up to date with the King''s Fund''s comparison over time, which answers whether care pay has caught up: care workers went from being paid more than retail sales assistants (2012/13) to roughly the same (2023/24), and the pay premium for experience fell from 33p an hour (2016) to 7p. Median care pay rose 23% in real terms from 2015/16, in step with the legal minimum, so the card says pay fell behind other jobs, not that it fell.'
@@ -169,9 +172,10 @@ cards:
             highlight: It would also be highly damaging for the sector in the long term if the necessarily limited and short-term relief brought by immigration policy were used as an ‘excuse’ not to address the more fundamental problems the sector faces.
     verification:
       status: verified
-      textHash: 0f66f9a08946
-      checkedAt: 2026-12-10
+      textHash: "7bbd4deabc62"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (the advisers'' diagnosis; their recommendation and what the government did; the concession and the warning), and a semicolon and a ", but" became sentence breaks. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The card's quotes show the rest of the line. The Migration Advisory Committee (2023) says "the underlying cause of these workforce difficulties is the underfunding of the social care sector", that it recommended adding care workers to the visa "as part of a package of 19 other recommendations", that its "main recommendation was to introduce a minimum rate of pay … above the National Living Wage", and that "the government has not responded to or implemented any of these other recommendations as part of a social care package". "By late 2023" is the report's date (13 December 2023); "had not acted on the rest" keeps to that.
         - '"Underfunded" now has its baseline, the committee''s 2022 comparison: public funding of social care fell 7% in real terms in the decade before the pandemic, while health spending per person rose 16%.'
         - The 185,000 who started care jobs from March 2022 to March 2024 are the King's Fund's figure, on the card.
@@ -216,9 +220,10 @@ cards:
             highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
     verification:
       status: verified
-      textHash: 5db72799411f
-      checkedAt: 2026-12-10
+      textHash: "0ff6741a25b5"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (where demand came from; building; the migration projections). Re-read against the previous text: the wording is unchanged apart from the breaks, so every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.
         - Building peaked at 248,590 net additional homes in 2019-20. The 208,600 of 2024-25 is the lowest since 2015-16 (195,530). The card no longer says building fell "every year" from 2021-22, since the 2022-23 fall was 170 homes, nor ties the fall to the migration peak, since most of it came after net migration began to fall.
         - 'The household figures are the ONS''s 2022-based variants against the 2022 base of 23,540,824 households, calculated here: zero net migration gives 24,670,656 in 2032 (about 1.13 million more, 113,000 a year); low international migration gives 25,744,716 (about 2.20 million more, 220,000 a year). The low variant assumes net migration to England of 108,500 a year from mid-2030; the years before that are a transition, so the 220,000 is an average over a period in which net migration starts higher. The card grants in the text that with no net migration today''s building would outpace household growth.'
@@ -280,9 +285,10 @@ cards:
             highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
     verification:
       status: verified
-      textHash: 1212f3d4cb2a
-      checkedAt: 2026-12-10
+      textHash: "26226feeed17"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the two long paragraphs became seven short ones (doctors and care pay; the money care needs; homes; the cut-migration objection; care''s workforce; vacancies; homes under each projection), with ", and councils pay" made its own sentence ("And councils pay"). Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The NHS plan covers England. The pay remedy is what the Migration Advisory Committee recommended, a fully funded minimum rate for care workers above the legal minimum where care is publicly funded.
         - '"That needs new money" replaces the earlier claim that Britain already spends about as much as Germany or France, which contradicted "underfunded" and had no source for a wage floor redirecting existing money. The Health Foundation''s age-adjusted figure and the Homecare Association''s council rates are the baseline. The Homecare Association speaks for homecare providers, and its minimum price is its own calculation; the text says "homecare" and attributes the shortfall to what providers need.'
         - 'The care paragraph no longer says it is "too early to tell": recruitment of care workers from abroad had fallen steeply well before the July 2025 closure, and the latest year already shows care coping without hiring Britons. Vacancies fell to 6.1% in 2025/26, while posts filled by British workers fell by 40,000 that year and 30,000 recruits still arrived. The Institute for Government finds the workforce''s growth since 2021/22 "entirely dependent on international recruitment".'

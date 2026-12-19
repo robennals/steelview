@@ -44,7 +44,7 @@ cards:
             highlight: GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged
           - id: obr-2026-gdp-per-person-effect-uncertain
             highlight: Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction
-      - phrase: it calls the effect on productivity, where the IMF found the gain, much more uncertain
+      - phrase: It calls the effect on productivity, where the IMF found the gain, much more uncertain
         quotes:
           - id: obr-2026-migration-boosts-participation
             highlight: But the impact on productivity is much more uncertain.
@@ -52,9 +52,10 @@ cards:
             highlight: mostly by raising labor productivity
     verification:
       status: verified
-      textHash: "a479646227d7"
-      checkedAt: 2026-12-10
+      textHash: "5e68954c6d42"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (the cross-country gain and the IMF caveat; inventors and founders; the budget watchdog), with the semicolon before "it calls the effect on productivity" made a full stop, so that phrase now opens with a capital I, changed to match in this file. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The IMF result is Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010. The card no longer gives their "up to 2%", which is the top of their range; it states only the direction, which the article states without qualification.
         - The 147-country cross-section (Ortega and Peri) is cut, since its size was judged implausible and it covers mostly poorer countries.
         - The OBR's 2024 figure is its high-migration scenario (200,000 more a year) with migrants as productive and as likely to work as residents; total GDP is also higher in its other two cases (1% and 2.2%).
@@ -90,9 +91,10 @@ cards:
               - For this UK comparator group, the mean lifetime contribution is +£117,000 and median of -£47,000.
     verification:
       status: verified
-      textHash: "360856a0c660"
-      checkedAt: 2026-12-10
+      textHash: "40b635b856ec"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (skilled workers; health and care workers and care workers; families). "While the adult family members ... cost more than they pay, that is a reason" became "The adult family members ... cost more than they pay. But that is a reason", the same concession. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - All figures are the Migration Advisory Committee's lifetime present values for the 2022/23 Skilled Worker cohort, at a 3% discount rate. The £690,000 is a mean; the top tenth of earners provide 39% of it.
         - 'The care workers'' −£36,000 and the adult dependants'' −£67,000 are on the card''s chart. The comparison is now stated as the MAC makes it, with the age-matched UK median, and grants that the age-matched mean is higher (+£117,000 for the skilled-worker age mix); the text now gives that figure and says whose ages it matches, so it does not read as care workers costing less than the average. "And the care still has to be done" is cut: whether care can fill its posts at home is the open crux will-care-recruit-at-home.'
         - The top tenth's share (39%) is now in the text, so the £690,000 average is not read as what a typical skilled worker adds.
@@ -123,9 +125,10 @@ cards:
             highlight: higher migration could be seen as delaying some of the fiscal challenges of an ageing population rather than a way of resolving them permanently
     verification:
       status: verified
-      textHash: "0d742aa86e52"
-      checkedAt: 2026-12-10
+      textHash: "884af31ba550"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (ageing under each migration level; reliance of the NHS on staff from abroad; the concession that migrants age too), with "; but without it" made ". But without it". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), read off the card's chart of ONS projections. The text now gives the low-migration path (105,000 a year, 580) beside zero and the principal projection (230,000 a year, 525), so the comparison is not only with the extreme; zero is kept because Protect shared culture proposes net migration below zero. On ONS's pension-age measure the rise is smaller (280 to 329 by 2049).
         - The NHS Long Term Workforce Plan (2023) covers England. Its "nearly a quarter now" recruited from overseas is no longer in the text, since beside the 21.3% of staff who are not British it read as the same measure.
   - heading: Over twenty-four years, EU immigration moved UK-born workers' wages by only a few percent
@@ -195,9 +198,10 @@ cards:
             highlight: Among the 50 largest individual nationalities, some were underrepresented in the convictions data, including Indians, Pakistanis, French, and Chinese. Others were overrepresented, such as Albanians, Iraqis, and Afghans.
     verification:
       status: verified
-      textHash: 4d56f8227b92
-      checkedAt: 2026-12-10
+      textHash: "34a6e0f0e827"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs (school, neighbourhoods and getting on; English; crime; the missing data on recent arrivals'' children). Re-read against the previous text: the wording is unchanged apart from the breaks, so every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The school figures are by ethnic group, mostly UK-born pupils in England, so they show how the children and grandchildren of earlier migrants are doing, not today's arrivals; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. No British data yet follow the children of the 2021–24 arrivals.
         - The English figures are one 2021 snapshot, not people followed over time.
         - The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population, and the text now says it is a share, not a rate; naturalised migrants count as British. Rates vary by nationality, which the text now says.
@@ -226,9 +230,10 @@ cards:
             highlight: providing equivalent service provision to the additional migrants in the high scenario would require an additional £6.1 billion in 2028-29. On this basis, in this scenario a portion of the higher receipts generated by the additional migrants is offset by higher spending, so that while migration still improves the public finances it does so by less than in the unadjusted DEL scenario, with borrowing £13.1 billion lower and debt 2.5 per cent of GDP lower by 2028-29.
     verification:
       status: verified
-      textHash: 547e6b1538bd
-      checkedAt: 2026-12-10
+      textHash: "3e1b37b0a142"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the second paragraph split into four (the homes concession; the advisers on housing costs; the watchdog on borrowing; how to spend the gains). "While more people need more homes and services, and England is adding fewer homes than the households it expects, that is a failure to build" became "Yes, more people need ... it expects. But that is a failure to build", the same concession. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - "\"People who want to come and work here should be free to\" is a value; \"Britain gains when they do\" rests on the first two cards. \"Keep its doors open\" and \"choose with care\" are the editor's remedy; it does not yet say which of the 2025 changes (degree-level skill bar, care visa closed to new applicants) it would undo, which is left to the editor."
         - The OBR scenario is 200,000 more net migrants a year, of all kinds, to 2028-29. The text now says the gain comes early and later costs of ageing fall outside the forecast. Whether the gains should go first on things that last, such as homes and transport, is left to the editor, since it would change the remedy's wording.
         - 'The housing concession is now measured: the Migration Advisory Committee finds immigration''s effect on housing costs "positive but relatively small", and "unlikely to be a dominant driver" of their rise.'
