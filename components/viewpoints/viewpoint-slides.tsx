@@ -33,6 +33,8 @@ function StepCard({ step, index }: StepCardProps) {
         <>
           <p className="sv-deck__details">{reasoning}</p>
           <ExplorableChart>
+            {/* A label over the graph, as a newspaper sets one over an exhibit. The graph's own title says what it is. */}
+            <p className="sv-deck__exhibit" aria-hidden="true">Evidence</p>
             <div className="sv-slide"><LazyChart index={index} /></div>
             <ExploreLink {...visual.panel} href={`#${visual.panel.observation}`} />
           </ExplorableChart>
