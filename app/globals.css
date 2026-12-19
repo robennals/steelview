@@ -1988,6 +1988,8 @@
      card, heading and line make the argument. On a card with a graph, the
      line and the graph are all there is. */
   .sv-deck__details { flex: none; margin: 0 0 0.75rem; max-width: var(--measure); font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.5; color: var(--ink-2); }
+  .sv-deck__details.prose-body > * { margin-block: 0 0.6em; }
+  .sv-deck__details.prose-body > :last-child { margin-bottom: 0; }
 
   /* The graph fills the rest of the card, under its own title, set small: it
      names what is drawn, while the card's heading says what it shows. */

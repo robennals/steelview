@@ -8,7 +8,7 @@ import { isComponentFigure } from './types';
 import type { Fact } from './types';
 import { QUOTES_CHART, QUOTES_TITLE, quotesChart } from './quotes';
 import { topicQuotes } from './figure-props';
-import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, cardParagraphErrors, slideCitations, viewpointWalkthrough } from './walkthrough';
+import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, longParagraphErrors, PARAGRAPH_WORD_LIMIT, slideCitations, viewpointWalkthrough } from './walkthrough';
 
 test('resolvePreviews returns the UK slides in authored order, each linked to its chart on the topic page', async () => {
   const slides = resolvePreviews(await loadTopic('uk-immigration'));
@@ -282,15 +282,15 @@ test('the topic\'s quotes are one chart: each quote under its file\'s id, narrow
   assert.deepEqual(quotes.map(q => q.tags), [['Is it so?'], []]);
 });
 
-test('a card made with a graph is one paragraph; a card of text may have more', async () => {
+test('no paragraph or bullet of a viewpoint, its summary included, runs past the paragraph limit', async () => {
   const topic = await loadTopic('uk-asylum');
-  const graph = '[The queue has moved to appeals](#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals).';
-  const visuals = new Map([['With a graph', { cite: '#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals', kind: '', title: '' }]]);
-  const viewpoint = { ...topic.viewpoints[0], body: `Lead.\n\n### With a graph\n\n${graph}\n\nA second paragraph.\n\n### Of text\n\nA value.\n\nAnother paragraph.\n`, visuals };
-  const errors = cardParagraphErrors({ ...topic, viewpoints: [viewpoint] });
-  assert.equal(errors.length, 1);
-  assert.match(errors[0], /"With a graph" is made with a graph or quotes, so its point is one paragraph/);
-  assert.deepEqual(cardParagraphErrors({ ...topic, viewpoints: [{ ...viewpoint, body: `Lead.\n\n### With a graph\n\n${graph}\n` }] }), []);
+  const words = (n: number) => `[The queue has moved](#chart-x/y) ${'word '.repeat(n - 4)}`.trim();
+  const errors = (summary: string, body: string) => longParagraphErrors({ ...topic, viewpoints: [{ ...topic.viewpoints[0], summary, body, visuals: new Map() }] });
+  const fits = words(PARAGRAPH_WORD_LIMIT);
+  assert.deepEqual(errors('Lead.', `### A step\n\n${fits}\n\n${fits}\n\n- **A point** ${words(PARAGRAPH_WORD_LIMIT - 2)}\n- ${fits}\n`), [], 'paragraphs and bullets are counted one by one, link targets not at all');
+  const over = words(PARAGRAPH_WORD_LIMIT + 1);
+  assert.equal(errors('Lead.', `### A step\n\n${fits}\n\n- ${fits}\n- ${over}\n`).length, 1);
+  assert.match(errors(over, '### A step\n\nShort.')[0], new RegExp(`the summary has a paragraph of ${PARAGRAPH_WORD_LIMIT + 1} words`));
 });
 
 test('a card made with a graph is warned past the word limit, counting link text but not targets; a card of text is not', async () => {
