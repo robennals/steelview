@@ -24,9 +24,10 @@ cards:
             highlight: "Arizona is correct that the Elections Clause empowers Congress to regulate how federal elections are held, but not who may vote in them."
     verification:
       status: verified
-      textHash: "69ffd923e3f7"
-      checkedAt: 2026-12-10
+      textHash: "d31ba7958e5d"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("write them; he signs" became "write them. He signs"); no figure or source changed, and the cited phrases are intact.'
         - That a rule on what ID voters show is about "how" elections are held is the viewpoint's reading; no court has ruled on a national ID-at-the-polls law.
   - heading: Courts have stopped a president setting voting rules by order
     visual:
@@ -62,9 +63,10 @@ cards:
             highlight: "The Court’s disposition of this application does not mean that any measure taken by the Government to implement the Order will necessarily be lawful. On that score, time will tell."
     verification:
       status: verified
-      textHash: "151d7e46300b"
-      checkedAt: 2026-12-10
+      textHash: "961bcedf3bdd"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - Both rulings are from federal district courts, the trial level; the Massachusetts ruling is quoted from a law-school case summary. The Supreme Court's stay did not reach the merits.
   - heading: A bad state rule mostly burdens that state's voters
     visual:
@@ -84,9 +86,10 @@ cards:
             highlight: "As of the latest updates from the AP, Miller-Meeks won with unofficial results showing her at 206,955 votes to Bohannan’s 206,157 — a 798-vote margin"
     verification:
       status: verified
-      textHash: "420010a17d96"
-      checkedAt: 2026-12-10
+      textHash: "0571665dbd8d"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("While a state''s rules also help elect a Congress that governs everyone, the non-citizen votes" became "A state''s rules also help elect a Congress that governs everyone. But the non-citizen votes"); no figure or source changed, and the cited phrases are intact.'
         - The concession covers the effect of a loose rule on a shared result. The effect of a strict rule on turnout is taken up in the card on ID at the polls.
   - heading: Each party's national bill would force its own rules on every state
     visual:
@@ -116,9 +119,10 @@ cards:
         href: "#chart-senate-votes/national-bills-stalled"
     verification:
       status: verified
-      textHash: "91d2718cd5e0"
-      checkedAt: 2026-12-10
+      textHash: "953059732d78"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the two bills became bullets, followed by two short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (only a full stop became a colon before the bullets); no figure or source changed, and the cited phrases are intact.'
         - The SAVE America Act itself, with proof of citizenship, has had no Senate cloture vote. The 21 million is a national survey commissioned by voting-access groups; "cannot readily get" includes people who hold papers but could not reach them quickly.
         - '"ID to vote", not "photo ID": the SAVE America Act requires ID when voting.'
   - heading: Congress was right to step in where states shut voters out
@@ -142,9 +146,10 @@ cards:
               - "There is no doubt that these improvements are in large part because of the Voting Rights Act."
     verification:
       status: verified
-      textHash: "592ab12b6bfd"
-      checkedAt: 2026-12-10
+      textHash: "336285fb90c3"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the two sentences became two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The 2004 table's largest remaining gap is Virginia's, 10.8 points, which is why the card says five of the six.
   - heading: ID at the polls has not shut voters out on that scale
     visual:
@@ -170,9 +175,10 @@ cards:
               - "Virginia | 61.1 | 38.3 | 22.8 | 68.2 | 57.4 | 10.8"
     verification:
       status: verified
-      textHash: "b33d26f35c32"
-      checkedAt: 2026-12-10
+      textHash: "7821c2fe11df"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("in two states, and the biggest" became "in two states. And the biggest"); no figure or source changed, and the cited phrases are intact.'
         - The national study covers ID at the polls, not proof of citizenship at registration, which the conclusion takes up with Kansas. GAO's turnout gaps and the 1965 registration gaps are different measures, both of how far Black voters fell behind white voters; the comparison is of scale. GAO says its estimates do not carry to other states or years, and the two states disputed its comparison.
   - heading: So Congress should protect the right to vote, and leave ID to each state
     citations:
@@ -202,8 +208,9 @@ cards:
               - "presents to the appropriate State or local election official a copy of a current utility bill, bank statement, government check, paycheck, or other government document that shows the name and address of the voter"
     verification:
       status: verified
-      textHash: "acd0f08b076d"
-      checkedAt: 2026-12-10
+      textHash: "361f98c4b912"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into six short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("While that means voters ... face different rules, a single rule" became "That means voters ... face different rules. But a single rule"; "Congress should leave the choice of ID" became "So Congress should leave the choice of ID"); no figure or source changed, and the cited phrases are intact.'
         - The same appeals court also held, in Fish, that the 1993 voter registration law (NVRA) pre-empted Kansas's rule for applicants at motor-vehicle offices. The text rests Kansas on the constitutional holding, a limit on every government, not on a rule Congress chose. The viewpoint does not say whether the NVRA's limit on what a state may ask of federal-form applicants should stay; that is listed for the editor.
         - HAVA also requires a licence number or the last four digits of a Social Security number on a registration form; that is a registration detail, not ID shown to vote.
