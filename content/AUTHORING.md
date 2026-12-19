@@ -1519,32 +1519,37 @@ point of the argument with the evidence for it. A card is three things:
 
 - **The heading: the point.** One sentence of the argument, under about fifteen
   words ([Write an argument someone can follow](#write-an-argument-someone-can-follow)).
-- **The line: the section's only paragraph.** Usually two to four sentences,
-  about 40 to 80 words, that complete the step: they give the data the point
-  rests on, as pills, say what it shows for the argument, and make any
-  concession the point needs to be fair. It sits under the heading, and nothing
-  is hidden behind it. **The argument must hold together**: keep every premise
-  the step's conclusion needs, even if the line runs longer. "Iran had enough
+- **The text: short paragraphs, and bullets where the points are parallel.**
+  About 40 to 120 words that complete the step: open with the point, give the
+  data it rests on, as pills, say what it shows for the argument, and make any
+  concession the point needs to be fair. **No paragraph or bullet runs past
+  about four lines (60 words)**; split a long one, or turn its parallel points
+  into bullets. Use bullets for parallel items (several studies, places,
+  groups or costs), each opening with a short bold summary where that helps
+  (`- **Trust makes regions richer.** In Europe, …`), or with its own opening
+  words in bold. Use short paragraphs for a chain of reasoning, where each
+  step leans on the last. The text sits under the heading, and nothing is
+  hidden behind it. **The argument must hold together**: keep every premise
+  the step's conclusion needs, even if the text runs longer. "Iran had enough
   uranium for a bomb" proves nothing without "enriching uranium is the hard
   part of making one". Brevity gives way to a complete argument, never the
   other way round.
 - **One visual: a graph, or quotes.** The links file names it
   (`visual.cite`). It fills the rest of the card.
 
-That combination is the whole card: a reader who reads the headings and lines,
+That combination is the whole card: a reader who reads the headings and text,
 card after card, gets the whole argument, and sees on each card the data that
-backs it. A card made with a graph or quotes has no further paragraphs: what a
-doubting reader needs goes in the line, briefly, and the rest goes. The quotes
-behind each claim's footnote marker, and the whole list of quotes they lead to,
-are the way on to more.
-`check:integrity` fails on a second paragraph (rule M5), and warns on a card
-with a visual over 120 words. Over that, the card usually makes two points
+backs it. What a doubting reader needs goes in the text, briefly, and the rest
+goes. The quotes behind each claim's footnote marker, and the whole list of
+quotes they lead to, are the way on to more.
+`check:integrity` fails on a paragraph or bullet over 60 words, the summary's
+included (rule M5), and warns on a card with a visual over 120 words. Over that, the card usually makes two points
 (split it) or repeats figures its visual shows (cut them); do not get under
 the limit by dropping a premise or a concession. A card of text, with no
 visual, such as the conclusion, may run longer, in a few short paragraphs.
 
 **Choose the visual first.** For each step, pick the graph that shows the
-step's claim on its face, then write the line around it. A graph is the
+step's claim on its face, then write the text around it. A graph is the
 default, named by the observation that shows the point
 (`#chart-<id>/<observation>`). Quotes are for a point that rests on what people
 with standing have said, such as a government's own statement: the card names
@@ -1557,7 +1562,7 @@ the step is not a data claim.
 passage of text reads as more text, which the card already gives. A card with
 no visual is a card of text, which is right for a value, a legal reading or the
 conclusion, and should otherwise be rare. Name the visual that shows the point
-the line makes: "The economy grew, but people did not get richer" is shown by
+the text makes: "The economy grew, but people did not get richer" is shown by
 GDP per head, not total GDP, or the reader sees total GDP rising beside a claim
 about people's incomes.
 
@@ -1684,9 +1689,9 @@ Iran is [the only state without nuclear weapons enriching uranium to 60%](#quote
 …
 ```
 
-Under each heading, write the line, as
-[Lead with the data](#lead-with-the-data) describes, in ordinary prose with no
-bullet lists. The line completes the step, names the data behind it and says
+Under each heading, write the text, as
+[Lead with the data](#lead-with-the-data) describes: short paragraphs, and
+bullets only for parallel points. The text completes the step, names the data behind it and says
 why it matters. Deal with the strongest relevant difficulty in the
 section it bears on, rather than collecting objections at the end. The last
 section states the policy or judgment the earlier sections support, and its
@@ -1717,6 +1722,15 @@ failed however good its argument. In practice:
   the view. If a sentence could be taken two ways, rewrite it so only the
   one you mean fits.
 - **Read it aloud.** If a sentence needs a second reading, rewrite it.
+- **Sound like a person, not a machine.** Write plainly and directly, as the
+  editor does on Messy Progress: contractions where they are natural ("can't",
+  "isn't"), a concession said once as "Yes, X. But Y." rather than hedged
+  throughout, and a conclusion that opens with "So". No dashes as punctuation,
+  few semicolons, and none of the filler that marks machine prose:
+  "crucially", "notably", "moreover", "ultimately", "not just X but Y", "it's
+  worth noting", "This isn't about X. It's about Y." Don't open every card the
+  same way: mark a belief as the case's own ("This case holds …") where a
+  claim needs marking, and nowhere else.
 
 **Every sentence must earn its place in the argument.** Short is not enough;
 each sentence should carry something the argument needs, and say it in as few
@@ -1765,8 +1779,8 @@ into a certainty, a correlation into a cause, or one subgroup into everyone.
 For legal claims, distinguish an obligation to hear a claim from an obligation
 to grant protection; everyday wording must preserve the actual scope of the law.
 
-Aim for four to six sections: a heading of up to about fifteen words and a
-line of about 40 to 80, and never over 120, so a viewpoint runs to about
+Aim for four to six sections: a heading of up to about fifteen words and
+text of about 40 to 120 words, and never over 120, so a viewpoint runs to about
 300–600 words. Keep the text short so the visual stays the focus. These are editing defaults, not
 quotas. Use fewer words when they suffice. Six sections
 is the target, not a hard limit. Past it, headings tend to read as a list of
@@ -1774,9 +1788,10 @@ points rather than an argument, so first merge the claims that make the same
 step. But never cut or merge away a step the argument needs to reach the
 target: a seventh section is better than a missing link, such as a case that
 says what is happening and not why it is bad. Use `###` headings only,
-never bold mini-headings or nested levels. The summary should give the central
-reason and direction in one or two natural sentences, rather than compressing
-the evidence inventory.
+never bold mini-headings or nested levels (a bold summary opening a bullet is
+not a heading). The summary should give the central
+reason and direction in one or two natural sentences, at most 60 words, rather
+than compressing the evidence inventory.
 
 ### Make it read as one argument
 
@@ -2418,7 +2433,7 @@ them.
 | Series and comparison prose (advisory): a figure in a series' or comparison's title, description, notes or labels is quoted like a component figure's | `scripts/check-figures.ts`, `lib/content/figure-text.ts` (`chartProse`) |
 | Chart values (advisory): a qualified value by its `asPublished`, both ends of a range, against any of the item's sources | `scripts/check-figures.ts`, `lib/content/figure-text.ts` |
 | A viewpoint shows each graph, or each set of quotes, on one card only (M4) | `lib/content/walkthrough.ts` (`repeatedCardVisualErrors`), run by `pnpm check:integrity` |
-| A card made with a graph or quotes is one paragraph (M5) | `lib/content/walkthrough.ts` (`cardParagraphErrors`), run by `pnpm check:integrity` |
+| No paragraph or bullet of a viewpoint, its summary included, is over 60 words (M5) | `lib/content/walkthrough.ts` (`longParagraphErrors`), run by `pnpm check:integrity` |
 | Card length (advisory): a card made with a graph or quotes is at most 120 words | `lib/content/walkthrough.ts` (`longCardWarnings`), run by `pnpm check:integrity` |
 | A card's `visual` in the links file resolves to a graph or quotes, and its `kind` and `title` are that chart's | `lib/content/walkthrough.ts` (`cardVisualErrors`), run by `pnpm check:integrity` |
 | A viewpoint's cards and its links-file entries match one to one by heading, no heading used twice; every cited phrase is in the text, and every passage is verified as it now reads | `lib/content/viewpoint-links.ts` (`joinViewpoint`), run by `pnpm check:integrity` |
@@ -2504,8 +2519,9 @@ Run this before opening a pull request.
 - [ ] A one-sentence summary, then usually four to six `###` sections, and more
       only where each is a step the argument needs; the headings alone add up
       to the summary, and the last states the conclusion.
-- [ ] Each section is two or three short sentences, not a bullet list, and
-      advances the argument for its heading.
+- [ ] Each section is short paragraphs, with bullets only for parallel
+      points, no paragraph or bullet over 60 words, and advances the argument
+      for its heading.
 - [ ] Read on the topic page, every step's chart shows that step's claim, and
       its first chart-backed citation is the one that picks it.
 - [ ] No definition of a term the step's chart draws: its legend has a
