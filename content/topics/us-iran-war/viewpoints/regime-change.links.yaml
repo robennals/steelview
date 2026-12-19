@@ -45,9 +45,10 @@ cards:
             highlight: "Protesters killed: 6,488"
     verification:
       status: verified
-      textHash: eb4622ae0f30
-      checkedAt: 2026-12-10
+      textHash: ea9a57f1655d
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - HRANA's 7,007 is a floor, with 11,744 cases under review. The government's 3,117 was announced on 21 January and includes security forces. The text now says the count includes the security forces.
   - heading: Voting has not changed who rules, and executions rose under every recent president
     visual:
@@ -91,9 +92,10 @@ cards:
               - drug-related executions rising from an average of 26 per year between 2018-2020 to at least 795 in 2025.
     verification:
       status: verified
-      textHash: 17184747d93f
-      checkedAt: 2026-12-10
+      textHash: 0ed0d1b19f75
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Monthly rates are IHRNGO's (Rouhani 44, Pezeshkian 135). IHRNGO links the 2025 surge to the June war and says executions rise when the authorities fear unrest; the text concedes the timing and rests on the rise before any war. Drug offences are 795 of IHRNGO's 1,639 (49%); the text now ties the share to that one group's count, not to Amnesty's 2,159.
         - The sentence on the Supreme Leader's succession was cut. The Assembly of Experts is itself elected, and no quote in the topic shows how its candidates are vetted.
         - Freedom House adds that enforcement of the hijab mandate went on, with arrests in December 2025; the text answers the paused law with the execution record instead.
@@ -121,9 +123,10 @@ cards:
               - The IRGC offered AMIROV $500,000 for Ms. Alinejad's murder
     verification:
       status: verified
-      textHash: e53135665494
-      checkedAt: 2026-12-10
+      textHash: 0b5a09c0d22a
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): made the three plots a bulleted list under the opening line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - MI5's count is unaudited. The plots-in-Europe counts are one author's, at a think tank that generally favours a hard line; the text now says "by one researcher's count". "In the United States" rests on the case being tried before a US District Judge.
   - heading: Iranians are turning away from their government
     visual:
@@ -161,9 +164,10 @@ cards:
               - About 40% viewed the U.S. and Israeli military operation as a form of 'humanitarian intervention' (R2P), while about 48% disagreed
     verification:
       status: verified
-      textHash: 617aeae57f6e
-      checkedAt: 2026-12-10
+      textHash: 1c001ed41432
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Psiphon is a free tool for getting round internet censorship; the survey does not say so itself. That users of such a tool may lean against the government is the chart's own caveat, now stated in the text and answered with turnout. "Glad" is GAMAAN's "felt satisfaction". About 38% backed intervention both before and after the war, and about 27% opposed it both times.
         - Turnout rose to 49.8% in the 2024 run-off; the text claims only the first rounds' record lows.
   - heading: Iranians must win this themselves, and America should not try to do it for them
@@ -205,9 +209,10 @@ cards:
               - Since the beginning of the hostilities on 28 February, national authorities reported 3375 deaths and 33 806 injuries in the Islamic Republic of Iran
     verification:
       status: verified
-      textHash: 63be7a567200
-      checkedAt: 2026-12-10
+      textHash: 0185e51da64c
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Data run 1900–2006. The heading says America "should not try", since the card concedes that backing armed rebels raises their odds. The covert-action finding is O'Rourke's, on Cold War operations, as Boston College reports it. WHO's figures are estimates as of 21 July 2026; the deaths are the Iranian authorities' count, which the text says.
         - The sentence on governments imposed from outside was replaced by the covert-action finding, which answers the case for arming rebels.
   - heading: So America should refuse to pay Iran's rulers, and stand with Iranians until they are free
@@ -262,9 +267,10 @@ cards:
             highlight: Receiving foreign direct assistance may also contribute to a delegitimization of the local nonviolent movement.
     verification:
       status: verified
-      textHash: 4916fe6cd4f6
-      checkedAt: 2026-12-10
+      textHash: b3a1531b8652
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the three long paragraphs into eight short ones. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: "The reason to refuse is not that ... It is that America should not pay the government that shoots its own protesters" became "The reason to refuse isn''t that ... America just shouldn''t pay the government that shoots its own protesters"; "While a deal might get inspectors back to Iran''s uranium, Iran refused them" became "A deal might get inspectors back to Iran''s uranium. But Iran refused them"); no figure or source changed, and the cited phrases are intact.'
         - The growth series do not separate sanctions from oil prices, and nothing in the topic shows sanctions relief reaching the security forces, so the text no longer claims it would strengthen them; refusing is defended as a value. IHRNGO's series is 972 (2015), 530 (2016), 517 (2017), then 273, 280 and 267 (2018–20), rising from 2021 as the 2017 drug-law change was reversed in practice. GAMAAN's "the agreement" is read as the June 2026 memorandum (signed 17 June; fieldwork 20–27 June), and the text now says so.
         - The 2025 judgment on the Supreme Leader's role was about the late Ali Khamenei; the text now calls him the late Supreme Leader for that reason. What America does about the current strikes and blockade is not stated, and is listed for the editor.
         - "\"Put down three waves of protest\" is drawn from the three crackdowns in the first card. That America should not pay the government, and that the unwatched uranium is a price worth paying, are the viewpoint's values."

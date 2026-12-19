@@ -40,9 +40,10 @@ cards:
             highlight: before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months
     verification:
       status: verified
-      textHash: 174f15713044
-      checkedAt: 2026-12-11
+      textHash: bc633d430d69
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and two short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - From 182.3 kg on 26 October 2024 to 440.9 kg on 13 June 2025, an IAEA estimate; that is under eight months. The heading is dated to before the June 2025 strikes; what changed by February 2026 is in the next card. The Institute's "first non-missile deliverable nuclear weapon" is now stated in the text as a bomb that could not go on a missile. The sentence on lost inspector visits moved to the next card, about whether inspectors could vouch for the programme.
   - heading: Iran had hidden weapons work before, and inspectors could not vouch for it
     visual:
@@ -78,9 +79,10 @@ cards:
             highlight: Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.
     verification:
       status: verified
-      textHash: f93c9febb69d
-      checkedAt: 2026-12-11
+      textHash: db7db3889bb5
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (one rewording: "While US intelligence judged in 2025 that Iran was not building a bomb, it warned" became "US intelligence judged in 2025 that Iran was not building a bomb. But it warned"); no figure or source changed, and the cited phrases are intact.'
         - "\"Hid the evidence\" is the IAEA's \"sanitised locations\". The chart's no-assurance-peaceful observation marks the row titled with the \"no credible indications\" phrase; the assurance finding itself is in that observation's text and in the quote cited here."
         - The card now gives the state of things when the 2026 war began, not only before the June 2025 strikes. "Rebuild its nuclear sites" is the 2026 assessment's "recover from the devastation of its nuclear infrastructure"; that assessment does not address whether Iran had decided to build a weapon. That complementary access "could catch hidden work" is the plain purpose of visits to any site the IAEA needs to see; the quotes show it had them in 2018 and lost them in 2021. The Pentagon's July 2025 estimate was cut, so the text no longer sets it beside later estimates that measure something else.
   - heading: Iran already plots attacks on its enemies, and a bomb could shield it from all-out retaliation
@@ -117,9 +119,10 @@ cards:
             highlight: if Iran developed a nuclear bomb, we will follow suit as soon as possible
     verification:
       status: verified
-      textHash: 161b51919152
-      checkedAt: 2026-12-11
+      textHash: e0159aaf519c
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The heading now says what Kapur shows, a shield against all-out retaliation, not against any reply; the text adds that India still hit back. The crown prince's words stand as his stated intent; the inference that one bomb "could start a race" was cut, since past predictions of a rush to the bomb mostly failed (extra-quotes/potter-mukhatzhanova-2008-predictions-failed). The card's premise, that a bomb would shield Iran and let it act more freely, rests on two sources. Obama's 2012 AIPAC speech is an official US judgment about Iran specifically ("it would embolden Iran's proxies"). Kapur's study is evidence from a real case, Pakistan after 1998. Kapur names a second cause too (international attention to Kashmir) and his reading is disputed by other scholars, hence "one study finds". The earlier unsourced clause "might one day use the bomb" was cut.
         - Iran denies the Buenos Aires bombings and no one has been tried in person. The US cases are plots; none led to a killing. MI5's count is its own and unaudited. The militia attacks on US forces were not added, because no quote on this card ties them to Iran and the card's chart does not show them.
   - heading: The strikes have set Iran back, but only for now
@@ -160,9 +163,10 @@ cards:
             highlight: There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
     verification:
       status: verified
-      textHash: d5c798d6df2f
-      checkedAt: 2026-12-11
+      textHash: fd2df553e09e
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two short paragraphs and a closing line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The card now separates the two rounds of strikes. The Institute's May 2026 report says the 2026 war did no significant further damage to enrichment (so the "no route" finding is the 2025 strikes' work) but hit four to seven weaponization sites, at least one with capability rebuilt after June 2025, and "further set back" Iran. Four of those sites are the IDF's identifications and three the Institute's own. The Institute names the reports that US intelligence found no setback and disputes them; FDD's report of a 9-to-12-month US estimate (May 2026, via Reuters, not read) is cited as one such report. FDD itself calls that a low-end estimate. No inspector has checked any of it, as the text says.
         - The 2015 deal and the sanctions record moved out of this card. The sanctions record is in the card on past programmes; the deal's 15-year cap is in the conclusion, set against the remedy's open-ended inspections.
   - heading: No inspector can say where Iran's 60% uranium is
@@ -203,9 +207,10 @@ cards:
             highlight: the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
     verification:
       status: verified
-      textHash: 016b21999472
-      checkedAt: 2026-12-11
+      textHash: 8240a8c6a16f
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - 440.9 kg is the IAEA's estimate for 13 June 2025, of which it had verified 432.9 kg. The card now says inspectors first left for their safety, then gives Iran's own steps; "by February 2026 they had seen none of the bombed sites" is the chart's February 2026 row.
         - The missile-rebuilding sentence was cut, because the remedy is about the uranium and the text never tied missiles to it. Grossi's estimate shows that "buried at Isfahan" may not cover all of the stock, which answers the US claim to be watching it; the Institute's May 2026 report says the tunnels "were sealed by Iran before the war and have yet to be opened".
   - heading: The first blockade pushed Iran to sign a pledge, but not to let inspectors in
@@ -252,9 +257,10 @@ cards:
             highlight: Regional sources said that the summit made no progress on any issue.
     verification:
       status: verified
-      textHash: 241809d736c5
-      checkedAt: 2026-12-11
+      textHash: ee28ca966ba8
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Export figures are Vortexa's, for May, under the first blockade; there is none for the blockade resumed in July. ISW/CTP's judgment is about the spring blockade. The memorandum was signed on 17 June; Iran attacked a ship on 25 June and ISW/CTP judged the ceasefire over on 13 July, so the text says "within a month". The memorandum "reaffirms" an earlier pledge; its other terms are unpublished. The heading now says what ISW/CTP judged ("critical to securing the MoU") and what the agreement did not do; Iran was already in talks in February, so "brought Iran to the table" was cut.
   - heading: Pressure, then inspection, has ended nuclear programmes before, but it can take years
     visual:
@@ -292,9 +298,10 @@ cards:
             highlight: Of our 53 cases of air power coercion, 19 (36 percent) were successes and 34 (64 percent) were failures,
     verification:
       status: verified
-      textHash: da153918ab40
-      checkedAt: 2026-12-11
+      textHash: 6a6b7985b181
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs and a closing line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Three of 22 is for programmes already under way; the same reviewer notes sanctions deterred others from starting, hence "sanctions alone". "Patience" is the card's own reading of Libya's 20-plus years; the conclusion concedes the blockade has not yet won access to the uranium or the enrichment plants. The air-power count covers 1917–1999. Osirak's effect is disputed (the chart's own observation), hence "one study finds". The card argues for a way out; the conclusion's remedy names none beyond the blockade's end, which is listed for the editor.
   - heading: So the US was right to go to war in 2026, and should lift the blockade only once inspectors can account for the uranium
     citations:
@@ -399,9 +406,10 @@ cards:
             highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
     verification:
       status: verified
-      textHash: dc6d4a6779a7
-      checkedAt: 2026-12-11
+      textHash: 9e38fecc3941
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the three long paragraphs into thirteen short ones. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: "recover it; inspectors can check that" became "recover it. Inspectors can check that"; "taken years before; the case rests on a bet" became "taken years before. This case rests on a bet"); no figure or source changed, and the cited phrases are intact.'
         - The heading now names the 2026 war, and the case for it rests on what was true in February 2026 (inspectors out, a plan to rebuild, the uranium unseen), not on May 2025's "under a week". The text says so plainly ("That risk, as it stood then, justified the war"); the further setback, from the Institute's May 2026 report, is named as a gain, not as the justification. That talks would have failed is not claimed; the text says waiting meant trusting them.
         - The phrase "about half the sites that were not bombed" is the IAEA's 7 of 13 (February 2026). "The war has not got inspectors back to the uranium or to any enrichment plant" leaves room for the one inspection at Bushehr, a power plant, in June 2026. Petrol rose from $2.94 (23 February) to $4.35 (5 October), about 48%. The 23 attacks on ships were recorded by shipping and maritime security officials (via Bloomberg, as ISW/CTP reports). The Institute says Iran's new rulers are "widely perceived" as keener on a bomb; the text says "widely seen" and does not claim the war caused it.
         - The sentence "the case rests on a bet" is the viewpoint's own statement of what its remedy depends on; it is not a sourced fact. "Should cost Iran little" was cut, as it was the viewpoint's inference; the text now says only that inspectors can check the foreign minister's claim. "Lifting the blockade sooner might ease that cost" is hedged because no source in the topic measures what lifting it would do to prices.

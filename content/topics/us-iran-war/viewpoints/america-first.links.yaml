@@ -62,9 +62,10 @@ cards:
             highlight: "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
     verification:
       status: verified
-      textHash: 1d1030fe918b
-      checkedAt: 2026-12-10
+      textHash: b62df03efda7
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs (the President''s words, polls, votes in Congress, the concession). Re-read against the previous text: every claim, qualifier and concession is unchanged (one rewording: "may not bind the President, but they show" became two sentences); no figure or source changed, and the cited phrases are intact.'
         - Quinnipiac (registered voters, 6–8 March) and Gallup (adults, 1–15 June) ask different questions. Gallup's independents disapprove 68% to 26%.
         - The Senate list is the latest available to the topic (to 24 September 2026).
   - heading: Only Congress can take the country to war, and it has not approved this one
@@ -121,9 +122,10 @@ cards:
               - Following another Iranian attack against a neutral-flagged commercial vessel on June 27, 2026, United States Armed Forces responded at my direction on June 28, 2026, with precision strikes
     verification:
       status: verified
-      textHash: 63846a07c53c
-      checkedAt: 2026-12-10
+      textHash: 732377c6d630
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - "\"The War Powers law is Congress's answer\" is the viewpoint's reading of the law's purpose, set against the record of presidents using force without a declaration."
         - The letters for June 9, June 26, June 28 and July 7 each describe the strikes as a response to an Iranian attack. Later letters are not cited.
   - heading: US intelligence judged Iran was not building a bomb, and talks on inspections were under way
@@ -168,9 +170,10 @@ cards:
               - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
     verification:
       status: verified
-      textHash: d0b746b6598c
-      checkedAt: 2026-12-10
+      textHash: 1a4c6a653c46
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The not-building judgment is from March 2025, before the June 2025 strikes, and the text and heading now date and attribute it; the chart shows it and the 2026 assessment, which says Iran meant to recover and does not judge a weapons decision. Both are in the text.
         - The CRS report is dated 13 October 2026 and speaks in the present tense, so the text dates the claim to October 2026 rather than to February. No pre-war public statement on whether Iran had restarted enrichment is in the topic.
   - heading: Iran's attacks on Americans did not need a war
@@ -181,7 +184,7 @@ cards:
     citations:
       - phrase: Groups allied with Iran attacked US troops in Iraq and Syria more than 200 times from October 2023
         href: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-on-us-forces-before-the-war"
-      - phrase: men hired to kill a journalist on Iran's behalf are in prison
+      - phrase: Men hired to kill a journalist on Iran's behalf are in prison
         quotes:
           - id: doj-2025-iran-hired-mob-to-kill-alinejad
             highlight: were each sentenced yesterday to 25 years' in prison for their participation in a murder-for-hire plot targeting Masih Alinejad, a journalist, author, and human rights activist, on behalf of the Government of Iran
@@ -196,9 +199,10 @@ cards:
               - Shakeri remains at large and is believed to reside in Iran.
     verification:
       status: verified
-      textHash: 22e5c396daef
-      checkedAt: 2026-12-10
+      textHash: 921be4289a92
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and two bullets with bold prefixes ("Attacks on troops.", "Plots in the US."); the prefix "Plots in the US." replaces the words "In the US," so the cited phrase now starts "Men hired" with a capital, and the links file phrase was changed to match. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The tracker runs from October 2023 to 3 December 2024. "Four in five … in the first four months" and "far fewer … in the rest of 2024" are read off the chart, which shows 180 of 223 attacks from October 2023 to January 2024 and a smaller rise from August to November 2024. No count for 2025 to February 2026 is in the topic, and the text says the count ends.
         - The Shakeri plot is a charge, and the text says so. The Justice Department's "remains at large and is believed to reside in Iran" is from November 2024, so the text dates it and keeps the hedge.
   - heading: The war is costing Americans billions, and the bill keeps growing
@@ -229,9 +233,10 @@ cards:
             highlight: This past June, the Administration requested $87.6 billion in supplemental appropriations, of which $67.1 billion was for DoD to pay for the conflict.
     verification:
       status: verified
-      textHash: 6dbf2f9c87ef
-      checkedAt: 2026-12-10
+      textHash: 2a8fdb4cf97b
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: "While that is far less than the war in Iraq cost, the bill is not closed" became "That''s far less than the war in Iraq cost. But the bill isn''t closed"); no figure or source changed, and the cited phrases are intact.'
         - The Pentagon figures are running totals at two dates, not forecasts. CBO's monthly figure is a projection that depends on how intense the fighting is. Most of the Pentagon's September figure is replacing munitions.
         - The topic does not say whether Congress has passed the June request.
   - heading: Families are paying for the war at the pump
@@ -244,9 +249,10 @@ cards:
         href: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
     verification:
       status: verified
-      textHash: bf8b858ec94e
-      checkedAt: 2026-12-10
+      textHash: 4ad5cd03c080
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewording: "While petrol is still below its 2022 record, that is little comfort" became "Petrol is still below its 2022 record. But that''s little comfort"); no figure or source changed, and the cited phrase is intact.'
         - $2.94 before the war, $4.50 at the May peak and $4.27 in the latest week, so "more than a dollar a gallon more" holds; the chart shows the 2022 record above today's price.
   - heading: Americans have died in a war they did not need
     visual:
@@ -276,9 +282,10 @@ cards:
               - Total Deaths 4,418
     verification:
       status: verified
-      textHash: 4f582c750383
-      checkedAt: 2026-12-10
+      textHash: b2822fc1c2a0
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewording: "While that is a small fraction ..., each of those lives" became "That''s a small fraction .... But each of those lives"); no figure or source changed, and the cited phrases are intact.'
         - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths. Eleven in enemy attacks is total deaths less non-hostile deaths (15 − 8 + 7 − 3)."
   - heading: So Congress should end the war, and the US should bring its troops home
     citations:
@@ -314,9 +321,10 @@ cards:
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
     verification:
       status: verified
-      textHash: ed4e44fe851c
-      checkedAt: 2026-12-10
+      textHash: 077c60a1c8ec
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into five short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: "While lifting the blockade ... gives up pressure ..., the war has not got them back either" became "Lifting the blockade ... gives up pressure .... But the war hasn''t got them back either"); no figure or source changed, and the cited phrases are intact.'
         - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched. Whether the withdrawal is part of the Hormuz deal is left to the editor.
         - Kriner's research, as his publisher summarises it, finds that Congress shapes how long wars last. The text no longer claims that a failed vote matters.
         - That giving up the blockade costs leverage over the uranium is conceded in the text; that the search "is not worth more American lives" is the viewpoint's value judgment.
