@@ -401,7 +401,7 @@ const SLIDES_VIEWPOINT = '#viewpoint-refuge';
 test('a source\'s quote picks out the passage the claim rests on', async ({ page }) => {
   await page.goto(ASYLUM);
   const viewpoint = await openViewpoint(page, 'bar-and-remove');
-  await viewpoint.locator('.sv-deck__card').nth(2).locator('.sv-deck__reasoning a.sv-source-marker').first().click();
+  await viewpoint.locator('.sv-deck__card').nth(2).locator('.sv-deck__details a.sv-source-marker').first().click();
   const popup = page.locator('dialog[open]');
   await expect(popup.locator('blockquote mark').filter({ hasText: 'more small boats leaving from Belgium' })).toBeVisible();
   // The highlight ends at its words, not the space after them.
@@ -412,7 +412,7 @@ test('a source\'s quote picks out the passage the claim rests on', async ({ page
 test('a claim\'s footnote shows only the quotes it cites, and "See all quotes" opens the whole list over the page', async ({ page }) => {
   await page.goto(ASYLUM);
   const viewpoint = await openViewpoint(page, 'bar-and-remove');
-  await viewpoint.locator('.sv-deck__card').nth(2).locator('.sv-deck__reasoning a.sv-source-marker').first().click();
+  await viewpoint.locator('.sv-deck__card').nth(2).locator('.sv-deck__details a.sv-source-marker').first().click();
   const popup = page.locator('dialog[open]');
   // "The boats set off from France and Belgium" cites two Migration Observatory quotes.
   await expect(popup.locator('figure.sv-source')).toHaveCount(2);
@@ -428,18 +428,18 @@ test('a claim\'s footnote shows only the quotes it cites, and "See all quotes" o
 test.describe('a slideshow viewpoint on a phone', () => {
   test.use({ viewport: { width: 390, height: 844 } });
 
-  test('each card makes its point, completes it in one line with nothing behind it, and shows the graph that line cites', async ({ page }) => {
+  test('each card makes its point, completes it in text above its graph with nothing behind it, and shows the graph the text cites', async ({ page }) => {
     await page.goto(SLIDES_TOPIC);
     await page.locator(`${SLIDES_VIEWPOINT} .sv-row__toggle`).click(headCorner);
     const deck = page.locator(`${SLIDES_VIEWPOINT} .sv-deck`);
     await expect(deck.locator('.sv-deck__outline')).toBeHidden();
     const card = deck.locator('.sv-deck__card').first();
     await expect(card.locator('.sv-deck__heading')).toContainText('in real danger');
-    await expect(card.locator('.sv-deck__reasoning')).toContainText('would face danger if sent back');
+    await expect(card.locator('.sv-deck__details')).toContainText('would face danger if sent back');
     // One graph a card: a phone has room for no more.
     await expect(card.locator('.sv-chart')).toHaveCount(1);
     await expect(card.locator('.sv-chart__caption')).toContainText('Initial decisions on small-boat arrivals');
-    // The line is the card's only text: nothing opens under it.
+    // The text above the graph is all there is: nothing opens under it.
     await expect(card.locator(':scope > details, .sv-deck__prose')).toHaveCount(0);
 
     await deck.getByRole('button', { name: /Next/ }).click();
@@ -492,10 +492,10 @@ test.describe('a slideshow viewpoint on a phone', () => {
   test('a claim\'s footnote marker opens the quotes from its sources', async ({ page }) => {
     await page.goto(SLIDES_TOPIC);
     await page.locator(`${SLIDES_VIEWPOINT} .sv-row__toggle`).click(headCorner);
-    const line = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).first().locator('.sv-deck__reasoning');
-    await expect(line.locator('a.sv-cite')).toHaveCount(0);
+    const text = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).first().locator('.sv-deck__details');
+    await expect(text.locator('a.sv-cite')).toHaveCount(0);
     // A claim citing quotes; one about data a card's chart draws opens that chart instead (below).
-    const marker = line.locator('a.sv-source-marker[data-sources]').first();
+    const marker = text.locator('a.sv-source-marker[data-sources]').first();
     await expect(marker).toHaveText(/^\d+$/);
     await marker.click();
     const popup = page.locator('dialog[open]');
@@ -562,7 +562,7 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
   const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(7);
   await expect(card).toBeInViewport();
   await expect(card.locator('.sv-chart')).toHaveCount(0);
-  await expect(card.locator('.sv-deck__reasoning')).toContainText('set resettlement numbers');
+  await expect(card.locator('.sv-deck__details')).toContainText('set resettlement numbers');
   await expect(card.locator('.sv-deck__prose')).toContainText('would still bar');
 });
 
