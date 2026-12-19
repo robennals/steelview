@@ -42,9 +42,10 @@ cards:
               - for both 2016 and 2018, mail voting comprised approximately one-quarter of voter turnout.
     verification:
       status: verified
-      textHash: "002030185588"
-      checkedAt: 2026-12-10
+      textHash: "f9ac5c9eca63"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: "cannot reach" became "can''t reach". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - '"Most states" is 37 of 50 expected in November 2026 (no-excuse or all-mail), up from 30 in 2016. The nine places include DC. From 2029 Utah will mail ballots only to voters who ask, though a request lasts for years.'
   - heading: The secret ballot was brought in to stop bribes and bullying
     visual:
@@ -68,9 +69,10 @@ cards:
               - Before the reforms, localities with more pervasive patron-client relationships tended to exhibit a much stronger support for the right-wing parties, traditionally associated with the landed oligarchy. After the reform, however, this difference across localities completely disappeared.
     verification:
       status: verified
-      textHash: "01a382b0d4db"
-      checkedAt: 2026-12-10
+      textHash: "06bb45bd38b5"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: "cannot check" became "can''t check". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - "\"A buyer who cannot check a vote has no reason to pay for it\" restates the reformers' argument the Supreme Court records (\"removing the knowledge of whether it had been successful\"). The Chile finding comes from the paper's abstract, which gives no figures. No study read measures vote buying among mail voters."
   - heading: Nearly a quarter of mail voters surveyed filled in their ballot with someone else in the room
     visual:
@@ -104,9 +106,10 @@ cards:
               - 22 percent said there was no curtain or privacy screen around their voting space
     verification:
       status: verified
-      textHash: "f46b18141d57"
-      checkedAt: 2026-12-10
+      textHash: "5ae1be85f096"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into five short paragraphs. Rewording: "are not perfectly private" became "aren''t perfectly private". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - Someone being present is not pressure; the 2010 survey did not ask about pressure. The Oregon "1%, or fewer" figures are second-hand, from surveys after 1998. The Washington County pilot was preliminary, and "marked their ballots" does not say whether the voter was helped or pressed; its author suspected the real number was higher. The in-person figures are from the same 2010 survey.
   - heading: Most elections voided in a sample of proven cases involved mail ballots
     visual:
@@ -138,9 +141,10 @@ cards:
             highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
     verification:
       status: verified
-      textHash: "12e5f2a0fbbc"
-      checkedAt: 2026-12-10
+      textHash: "c167bce4f4fa"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - 'The 21 are this topic''s hand count of 32 elections in Heritage''s sample (16 mainly absentee, 5 absentee plus other illegal votes); the 32 include 11 voided for other reasons. The chart''s note lists the cases: Texas (Weslaco, Kaufman County, Mission, Harris County), Alabama (Guntersville, Brighton, Wetumpka), Mississippi, Indiana, Missouri, West Virginia, Louisiana and Connecticut among them. No quote here gives each state''s mail rule in the year of its case, so the text says only that Texas now has an excuse rule, and draws no conclusion from it about limits. The last sentence is a count-based inference, not a measured effect: no source here shows fraud rising with the number of mail ballots. The commission reported in 2005.'
   - heading: Few rich democracies let everyone vote by post, and Germany's top court ranks the polling station higher
     visual:
@@ -172,9 +176,10 @@ cards:
             highlight: In 1975, France introduced personal voting and abolished postal voting because of the incidence of fraud
     verification:
       status: verified
-      textHash: "a52ef884fda5"
-      checkedAt: 2026-12-10
+      textHash: "847d5921db17"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening and two bullets (Germany, France), bolding their own opening words; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - '"Rich democracies" stands for OECD members, 27% of which allow postal voting for all voters (International IDEA, 2023); the map counts 11 such countries among all 204 IDEA codes, including the US, Britain, Germany, Switzerland and Canada. The German court (2013) upheld postal voting without a stated reason, finding its limits on public oversight justified by turnout; the quote is in German. France widened proxy voting when it ended postal voting.'
   - heading: Britain found fraud when it let everyone vote by post
     visual:
@@ -224,9 +229,10 @@ cards:
             highlight: The ability to prove undue influence within households is hampered by the reluctance of individuals to report it.
     verification:
       status: verified
-      textHash: "56f01a40c7ba"
-      checkedAt: 2026-12-10
+      textHash: "b613e20887c8"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: "While Britain has since banned ... 2019 to 2023, its government''s own review" became "Yes, Britain has since banned ... 2019 to 2023. But its government''s own review". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The court's word is "personation". The 2006 law made applications carry a signature and date of birth, which officials check against the returned postal vote; no quote here states the checking, so the text says only that the law required them. Britain banned campaigners from handling postal votes in 2022 (Elections Act). The watchdog's 2019–2023 finding covers detected fraud of every kind, 11 convictions from 1,462 allegations, and most of that period comes before the 2022 ban. The household finding is from Sir Eric Pickles' 2016 review for the government.
   - heading: Mailing everyone a ballot raises turnout by about two in every hundred eligible adults
     visual:
@@ -250,9 +256,10 @@ cards:
               - Le taux moyen des abstentions municipales generales etait de 23,1 p 100 avant l'intervention de la loi du 31 decembre 1975 ; il est de 21,4 p 100 pour les elections municipales generales qui ont eu lieu depuis lors. Pour les elections presidentielles, les taux homologues sont de 18,4 p 100 et de 16,6 p 100 ; pour les elections cantonales generales, de 39 p 100 et de 33,6 p 100 ; pour les elections legislatives generales, de 21,5 p 100 et de 25,7 p 100.
     verification:
       status: verified
-      textHash: "aee823a2ca94"
-      checkedAt: 2026-12-10
+      textHash: "72c6a66c405a"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - '"Two points" is of the citizen voting-age population (California, Utah and Washington counties, 1996–2018, before the parties split over mail voting). The French figures are the Interior Ministry''s own period averages, given in 1988 when it refused to restore postal voting; abstention rose at legislative elections, which the ministry put down to low turnout in June 1988. They are not a test of cause, and the text claims none. France offers a proxy vote, which most US states do not.'
   - heading: Both parties' voters trust the in-person count, and far fewer trust the mail count
     visual:
@@ -266,9 +273,10 @@ cards:
         href: "#chart-pew-count-by-mode/mail-confidence-by-party"
     verification:
       status: verified
-      textHash: "3d830832c189"
-      checkedAt: 2026-12-10
+      textHash: "bee6a1dbfd57"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - '"Republican" and "Democratic" voters are Pew''s supporters of each party''s candidates. Republicans'' low confidence in the mail count may follow what their leaders have said about it, and voters trust results less under rules they oppose (Clinton, 2026); whether limiting mail would raise trust overall is the crux on confidence, so the card claims only which method most voters of both parties trust now. People who vote by mail trust the mail count most.'
   - heading: So polling booths should be the default, with mail for anyone who needs it
     citations:
@@ -291,7 +299,8 @@ cards:
             highlight: 35.2% voting in person before Election Day
     verification:
       status: verified
-      textHash: "49381db6bc04"
-      checkedAt: 2026-12-10
+      textHash: "c0249bf41453"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The Census row for voters 65 and over is 36.8% by mail, against 25–26% in each younger group. The disability figures (5% against 18% reporting difficulty, 2020) compare voters who chose each method. The remedy keeps today's excuse categories in outline; it does not say who would judge need, or whether states or Congress would impose it (see the report's decisions for the editor).
