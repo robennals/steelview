@@ -297,14 +297,14 @@ export function cardVisualErrors(topic: Topic): string[] {
 /** The most words in one paragraph or bullet of a viewpoint: about four lines at reading width. */
 export const PARAGRAPH_WORD_LIMIT = 60;
 
-/** A passage's words, counting a link's text but not its target. */
+/** A passage's words, counting a link's text but not its target, nor a bullet's marker. */
 function wordCount(markdown: string): number {
-  return markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').split(/\s+/).filter(Boolean).length;
+  return markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/^\s*(?:[-*]|\d+\.)\s+/gm, '').split(/\s+/).filter(Boolean).length;
 }
 
-/** A passage's paragraphs and bullets, each as its own block of text, a bullet without its marker. */
+/** A passage's paragraphs and bullets, each as its own block of text. */
 function textBlocks(markdown: string): string[] {
-  return markdown.split(/\n\s*\n/).flatMap(block => block.split(/\n(?=\s*(?:[-*]|\d+\.)\s)/)).map(block => block.trim().replace(/^(?:[-*]|\d+\.)\s+/, '')).filter(Boolean);
+  return markdown.split(/\n\s*\n/).flatMap(block => block.split(/\n(?=\s*(?:[-*]|\d+\.)\s)/)).map(block => block.trim()).filter(Boolean);
 }
 
 /**

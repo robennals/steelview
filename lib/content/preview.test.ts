@@ -304,6 +304,7 @@ test('a card made with a graph is warned past the word limit, counting link text
   const over = warnings(`Lead.\n\n### With a graph\n\n${card(CARD_WORD_LIMIT + 1)}\n`);
   assert.equal(over.length, 1);
   assert.match(over[0], new RegExp(`"With a graph" runs to ${CARD_WORD_LIMIT + 1} words`));
+  assert.deepEqual(warnings(`Lead.\n\n### With a graph\n\n- ${card(CARD_WORD_LIMIT / 2)}\n- ${card(CARD_WORD_LIMIT / 2)}\n`), [], 'a bullet\'s marker is not a word');
   assert.deepEqual(warnings(`Lead.\n\n### With a graph\n\n${card(10)}\n\n### Of text\n\n${'word '.repeat(200)}\n`), []);
 });
 
