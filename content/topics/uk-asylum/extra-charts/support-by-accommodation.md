@@ -24,6 +24,7 @@ series:
         Home Office: "A new Asylum Support casework system (Atlas) was introduced from 12 March 2018. As part of the transition to the new system, work to ensure the data meet the standards required of National Statistics is ongoing. Data for 2018 onwards should be considered provisional until this transitional work has been completed."
     - period: 2022-12
       label: Hotels counted separately
+      lines: ['Initial and contingency accommodation, including hotels and large sites', Dispersal accommodation]
       note: >-
         From 31 December 2022 the dataset splits initial and contingency accommodation into hotels, other contingency accommodation, initial accommodation and other accommodation. Before then they were one Section 98 group. The Home Office also notes that "All Section 4 recipients prior to 31 March 2023 are shown in the tables as within ‘Dispersal accommodation’. However, since March 2020, where dispersal accommodation was not available some individuals in receipt of Section 4 support have been housed in contingency hotels to prevent destitution."
   source: home-office-2026-asylum-support-dataset

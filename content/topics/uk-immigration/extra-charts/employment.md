@@ -17,6 +17,7 @@ series:
   breaks:
     - period: '2012'
       label: New ethnicity question
+      lines: [White British, White other, Indian, Pakistani and Bangladeshi, Asian other, Black, Mixed, Other]
       note: >-
         DWP: "The Annual Population Survey updated its ethnicity questions in 2011. Estimates from before and after 2011 may not be consistent, and data for individual ethnic groups in 2011 is not available."
   source: dwp-2023-employment-by-ethnicity-table

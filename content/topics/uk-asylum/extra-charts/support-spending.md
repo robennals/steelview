@@ -7,32 +7,34 @@ sources:
   - nao-2024-support-spend-739m-to-3-6bn
   - nao-2025-hotels-2-1-billion-2024-25
   - home-office-2026-support-spend-peaked-2023-24
-comparison:
+series:
   title: 'Spending on asylum support'
-  subtitle: 'Home Office, by financial year, 2019-20 to 2024-25, in cash'
+  subtitle: '£ billions, Home Office, by financial year, 2019-20 to 2024-25, in cash'
   description: >-
     Home Office direct spending on asylum support (accommodation, cash support, grants to local authorities and related costs), for each year the National Audit Office has reported. 2020-21 and 2021-22 are not reported on this basis.
-  unit: pounds
-  valueLabel: Spending in the year (cash, not adjusted for inflation)
-  sources:
-    - 4
-    - 1
-  items:
-    - label: 2019-20
-      value: 739000000
-    - label: 2022-23
-      value: 3600000000
-    - label: 2023-24
-      value: 4700000000
-    - label: 2024-25
-      value: 4000000000
-  note: >-
-    All four values are as the National Audit Office reports them: 2019-20 and 2022-23 from its March 2024 investigation, 2023-24 and 2024-25 from its December 2025 analysis (the March 2024 report had a forecast of £4.7 billion for 2023-24, which the later report confirms). The NAO has not published 2020-21 or 2021-22 on the same basis, so they are left out rather than estimated; this is why the chart is bars, not a line. The Home Office's own accounts use a wider budget line that includes resettlement (next chart), so their totals are higher and should not be mixed with these.
+  periodLabel: Financial year ending March
+  coverage:
+    from: '2020'
+    to: '2025'
+    note: >-
+      The NAO has not published 2020-21 or 2021-22 on the same basis, so those years are not plotted; dots mark the years that are.
+  source: nao-2024-support-spend-739m-to-3-6bn
+  readings:
+    - id: support-spending-cash
+      label: '£ billions, cash'
+      unit: count
+      valueLabel: Spending in the year, £ billions (cash, not adjusted for inflation)
+      source: nao-2025-asylum-support-4-billion
+      note: >-
+        All four values are as the National Audit Office reports them: 2019-20 and 2022-23 from its March 2024 investigation, 2023-24 and 2024-25 from its December 2025 analysis (the March 2024 report had a forecast of £4.7 billion for 2023-24, which the later report confirms). The NAO has not published 2020-21 or 2021-22 on the same basis, so they are left out rather than estimated: those years are not plotted, and dots mark the years that are. The Home Office's own accounts use a wider budget line that includes resettlement (next chart), so their totals are higher and should not be mixed with these.
+      lines:
+        - name: Asylum support spending
+          points: [{period: '2020', value: 0.74}, {period: '2023', value: 3.6}, {period: '2024', value: 4.7}, {period: '2025', value: 4.0}]
 observationMarks:
-  support-costs-about-4bn-a-year: {rows: ["2024-25"]}
-  hotels-drove-the-rise-and-fall: {rows: ["2022-23", "2023-24", "2024-25"]}
+  support-costs-about-4bn-a-year: {lines: ["Asylum support spending"], at: "2025"}
+  hotels-drove-the-rise-and-fall: {lines: ["Asylum support spending"], from: "2023", to: "2025"}
 ---
-## Observations {#support-spending--observations-support-spending}
+## Observations {#support-spending--observations-support-spending-cash}
 
 ### Asylum support costs around £4.0 billion a year {#support-spending--support-costs-about-4bn-a-year}
 

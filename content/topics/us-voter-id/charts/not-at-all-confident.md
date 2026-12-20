@@ -3,24 +3,29 @@ formerly: opinion-and-confidence-in-elections/not-at-all-confident
 sources:
   # 8
   - gallup-2024-57-percent-confident-record-gap
-figure:
-  kind: barChart
+series:
   title: Not at all confident in the vote
   subtitle: 'US adults, votes accurately cast and counted (Gallup), 2004 and 2024'
   description: 'Share of US adults "not at all confident" in the vote, in the two years Gallup gives in its 2024 report.'
-  valueLabel: '% not at all confident'
-  categoryLabel: Year
-  format: {unit: percent}
-  domainMax: 100
-  sort: none
-  sources: [1]
-  items:
-    - {label: '2004', value: 6}
-    - {label: '2024', value: 19}
+  periodLabel: 'Year'
+  coverage:
+    from: '2004'
+    to: '2024'
+    note: >-
+      Gallup's 2024 report gives only the first and latest years, and says the share "has steadily climbed" between them; the years in between are not plotted.
+  source: gallup-2024-57-percent-confident-record-gap
+  readings:
+    - id: not-at-all-confident-share
+      label: '% not at all confident'
+      unit: percent
+      valueLabel: '% not at all confident'
+      lines:
+        - name: US adults
+          points: [{period: '2004', value: 6}, {period: '2024', value: 19}]
 observationMarks:
-  no-confidence-tripled: {rows: ["2004", "2024"]}
+  no-confidence-tripled: {lines: ["US adults"], from: "2004", to: "2024"}
 ---
-## Observations {#not-at-all-confident--observations-not-at-all-confident}
+## Observations {#not-at-all-confident--observations-not-at-all-confident-share}
 
 ### The share not at all confident has roughly tripled, from 6% in 2004 to 19% in 2024 {#not-at-all-confident--no-confidence-tripled}
 

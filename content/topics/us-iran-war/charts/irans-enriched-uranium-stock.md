@@ -32,6 +32,7 @@ series:
   breaks:
     - period: '2021-05-22'
       label: 'IAEA estimates replace verified totals'
+      lines: [Enriched stock (IAEA)]
       note: >-
         GOV/2021/28: "For this reporting period, the Agency has not been able to verify Iran's total enriched uranium stockpile", because it had lost access to its monitoring data on 23 February 2021. From this report on, each total is an IAEA estimate built from Iran's declarations and partial verification.
   events:

@@ -12,10 +12,10 @@ sources:
   - ihrngo-2026-executions-by-year-2008-2025
   - al-jazeera-2024-pezeshkian-wins-run-off
 series:
-  title: "Turnout in Iran's presidential elections"
-  subtitle: 'First or only round, 1980–2024'
+  title: "Turnout in Iran's elections"
+  subtitle: 'Presidential (first or only round), 1980–2024, and parliamentary, 2016–2024'
   description: >-
-    Votes cast as a share of eligible voters in each presidential election's first (or only) round. The source changes in 2017, marked as a break.
+    Votes cast as a share of eligible voters in each presidential election's first (or only) round, and in the three parliamentary (Majlis) elections from 2016. The presidential source changes in 2017, marked as a measurement change.
   periodLabel: 'Election month'
   coverage:
     from: '1980-01'
@@ -25,6 +25,7 @@ series:
   breaks:
     - period: '2017-05'
       label: 'Source changes to news reports'
+      lines: [Presidential]
       note: >-
         The Iran Data Portal workbook ends in 2013. Later points are Interior Ministry turnout figures as quoted by Al Jazeera. The sources disagree for 2013: the workbook gives 76.25, IFES ElectionGuide 72.71.
   events:
@@ -52,10 +53,18 @@ series:
       unit: percent
       valueLabel: '% of eligible voters'
       lines:
-        - name: Turnout
+        - name: Presidential
           points: [{period: '1980-01', value: 67.42}, {period: '1981-07', value: 64.24}, {period: '1981-10', value: 74.26}, {period: '1985-08', value: 54.78}, {period: '1989-07', value: 54.59}, {period: '1993-06', value: 50.66}, {period: '1997-05', value: 79.92}, {period: '2001-06', value: 66.77}, {period: '2005-06', value: 62.84}, {period: '2009-06', value: 85.22}, {period: '2013-06', value: 76.25}, {period: '2017-05', value: 73}, {period: '2021-06', value: 48.8}, {period: '2024-06', value: 40}]
+        - name: Parliamentary
+          coverage:
+            from: '2016-02'
+            to: '2024-03'
+            note: 'Interior Ministry figures as reported by Al Jazeera. Only these three elections were read; 2016 is "about 62 percent".'
+          source: al-jazeera-2024-majlis-turnout-lowest-since-1979
+          points: [{period: '2016-02', value: 62}, {period: '2020-02', value: 42}, {period: '2024-03', value: 41}]
 observationMarks:
-  turnout-record-lows: {lines: ["Turnout"], from: "2021-06", to: "2024-06"}
+  turnout-record-lows: {lines: ["Presidential"], from: "2021-06", to: "2024-06"}
+  majlis-turnout-low: {lines: ["Parliamentary"], from: "2020-02", to: "2024-03", at: "2024-03"}
 ---
 ## Observations {#turnout-in-irans-presidential-elections--observations-presidential-turnout}
 
@@ -63,7 +72,11 @@ observationMarks:
 
 Turnout fell to 48.8 percent in 2021 and to 40 percent in the 2024 first round, each a record low since 1979 (chart). [6](#source-turnout-in-irans-presidential-elections-6)
 
-Parliamentary turnout fell the same way, to the lowest since the revolution in 2024 (chart below). [7](#source-turnout-in-irans-presidential-elections-7) Earlier swings were large: turnout was highest in 1997 and 2009 (chart). [10](#source-turnout-in-irans-presidential-elections-10)
+Earlier swings were large: turnout was highest in 1997 and 2009 (chart). [10](#source-turnout-in-irans-presidential-elections-10)
+
+### Parliamentary turnout also hit a record low in 2024 {#turnout-in-irans-presidential-elections--majlis-turnout-low}
+
+The March 2024 parliamentary election drew 41 percent, "the lowest participation since Iran's 1979 Islamic Revolution", just below 2020's pandemic-year 42 percent. [7](#source-turnout-in-irans-presidential-elections-7)
 
 ## More {#turnout-in-irans-presidential-elections--more-presidential-turnout}
 

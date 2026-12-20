@@ -14,6 +14,8 @@ figure:
   format: {unit: percent}
   sort: none
   sources: [1]
+  notATimeSeries: >-
+    The court gives the 1921–1944 share only as a ceiling over 23 years ("never exceeded one percent"), which is neither a value at one date nor an average, so it cannot be a point on a line, and joining 1898 to 1944 with a line would invent a gradual fall the court does not describe.
   note: >-
     The court gives these points, not a yearly count, so they are bars rather than a line. The 1921–1944 bar is a ceiling: the share "never exceeded one percent" in those years. The 1944 figure is where the court's "next dozen years" to March 1956 began. These are shares of registered voters, not registration rates like those in the charts that follow.
   items:

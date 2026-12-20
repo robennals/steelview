@@ -32,6 +32,7 @@ series:
   breaks:
     - period: 2023-03
       label: Home Office moves to a new casework system
+      lines: [People awaiting an initial decision]
       note: >-
         Home Office Asy_D03 note: "For data snapshots up to (and including) December 2022, the data extracted includes any claims (still under consideration) which were lodged since 1 April 2006. Due to immigration data being extracted from a new case working system, for data snapshots from (and including) March 2023 onwards, the data extracted includes any claims (still under consideration) which were lodged since 5 March 2007."
   source: home-office-2026-claims-awaiting-decision-dataset

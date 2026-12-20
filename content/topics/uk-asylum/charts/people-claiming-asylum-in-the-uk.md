@@ -23,6 +23,7 @@ series:
   breaks:
     - period: '2002'
       label: Dependants enter the count
+      lines: [All claimants]
       note: >-
         Home Office: "Data for 2001 relates to main applicants only and does not include dependants. Quarterly data for dependants begins in 2002."
     - period: '2009'

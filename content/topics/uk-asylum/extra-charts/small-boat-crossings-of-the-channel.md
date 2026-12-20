@@ -25,12 +25,7 @@ series:
     from: '2018'
     to: '2026'
     note: >-
-      The daily series starts on 1 January 2018 and the latest file (23 October 2026) runs to 22 October 2026; the Home Office's last-seven-days page records no arrivals from 22 to 28 October. Annual totals are sums of the daily figures. These operational counts differ slightly from the quarterly official statistics (for example 45,755 against 45,774 for 2022), which is why the nationality and route charts below, which use the official dataset, can show slightly different totals. People per boat is arrivals divided by boats detected in the same period.
-  breaks:
-    - period: '2026'
-      label: 2026 is a part year and provisional
-      note: >-
-        Arrivals to 22 October 2026 only. Home Office: "1. These statistics are taken from provisional operational data and are subject to change. They may differ from figures published in the final official statistics on Illegal entry routes to the UK, which will have undergone a more thorough quality assurance process."
+      The daily series starts on 1 January 2018 and the latest file (23 October 2026) runs to 22 October 2026; the Home Office's last-seven-days page records no arrivals from 22 to 28 October. Annual totals are sums of the daily figures. These operational counts differ slightly from the quarterly official statistics (for example 45,755 against 45,774 for 2022), which is why the nationality and route charts below, which use the official dataset, can show slightly different totals. People per boat is arrivals divided by boats detected in the same period. 2026 is a part year, drawn dotted as provisional: Arrivals to 22 October 2026 only. Home Office: "1. These statistics are taken from provisional operational data and are subject to change. They may differ from figures published in the final official statistics on Illegal entry routes to the UK, which will have undergone a more thorough quality assurance process."
   source: home-office-2026-weekly-data-provisional
   readings:
     - id: arrivals
@@ -58,6 +53,7 @@ series:
               value: 41472
             - period: '2026'
               value: 20935
+              status: provisional
         - name: 1 January to 22 October
           points:
             - period: '2018'
@@ -78,6 +74,7 @@ series:
               value: 36954
             - period: '2026'
               value: 20935
+              status: provisional
     - id: boats
       label: Boats
       unit: count
@@ -103,6 +100,7 @@ series:
               value: 672
             - period: '2026'
               value: 305
+              status: provisional
         - name: 1 January to 22 October
           points:
             - period: '2018'
@@ -123,6 +121,7 @@ series:
               value: 603
             - period: '2026'
               value: 305
+              status: provisional
     - id: people-per-boat
       label: People per boat
       unit: count
@@ -149,6 +148,7 @@ series:
               value: 61.7
             - period: '2026'
               value: 68.6
+              status: provisional
         - name: 1 January to 22 October
           points:
             - period: '2018'
@@ -169,6 +169,7 @@ series:
               value: 61.3
             - period: '2026'
               value: 68.6
+              status: provisional
 observationMarks:
   crossings-since-2018: {lines: ["Whole year (2026: to 22 October)"], from: "2018", to: "2026"}
   arrivals-fell-sharply-in-2026: {lines: ["1 January to 22 October"], from: "2025", to: "2026"}

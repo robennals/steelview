@@ -30,6 +30,7 @@ series:
         Home Office: "Data prior to 2010 is not directly comparable with data from 2010 onwards. From 2010 onwards, 'other returns from detention' are included within 'enforced' returns."
     - period: '2016'
       label: One-off data matching of voluntary returns
+      lines: [Voluntary returns]
       note: >-
         Home Office: "For the financial year 2016/17 (from 1st April 2016 to 31st March 2017), 'other verified returns' include non-visa nationals matched against records with no valid leave in the UK to establish as a proxy those leaving the UK without informing the immigration authorities. These returns have been included as part of a one-off data matching exercise."
   source: home-office-2026-returns-by-type-table
