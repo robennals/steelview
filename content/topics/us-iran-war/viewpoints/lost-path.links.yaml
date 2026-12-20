@@ -31,9 +31,10 @@ cards:
             highlight: has been enriching UF6 up to 60% U-235 since 17 April 2021
     verification:
       status: verified
-      textHash: 308b47cb584c
-      checkedAt: 2026-12-10
+      textHash: 64a813d9b1d6
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two short paragraphs and a closing line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Reports from February 2017 to May 2019. Iran said in May 2019 it would no longer be bound by the limits. The 15-year cap from January 2016 runs to January 2031; the centrifuge limits ran to January 2026, a month before the war, which the text now says.
   - heading: US intelligence judged Iran was not building a bomb, and the 2025 strikes pushed it further back
     visual:
@@ -73,9 +74,10 @@ cards:
             highlight: In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years
     verification:
       status: verified
-      textHash: 532d26c5cb33
-      checkedAt: 2026-12-10
+      textHash: 7f6257a2c1a8
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - '"Organised programme" is the IAEA''s "structured programme". "Had not ordered one" is "has not reauthorized" the programme halted in 2003. "That is its latest public judgment on a bomb" follows from the chart: the 2026 assessment says Iran meant to recover and, as CRS notes, does not address weapons activities.'
         - The Pentagon estimate is reported by FDD, hence "reported". FDD's sentence says the strikes "pushed Iran back to roughly two years"; the topic's breakout table reads it as a two-year setback. "Two years is time to bargain" is the viewpoint's judgment.
   - heading: Talks were under way when the bombs fell
@@ -120,9 +122,10 @@ cards:
               - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
     verification:
       status: verified
-      textHash: '82e31794ea93'
-      checkedAt: 2026-12-10
+      textHash: 'd733cf60450b'
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The 2025 suspension rests on Wikipedia, a tertiary source, hence "reportedly". No source in the topic says what was on the table at Geneva, or how close the sides were, so the text claims only that inspections were being discussed.
         - The memorandum "reaffirms" an earlier pledge, and its other terms are unpublished. The IAEA's September 2026 report, after the memorandum, records no access to any enrichment plant.
   - heading: The war has killed thousands of Iranians, more than a thousand of them civilians
@@ -150,9 +153,10 @@ cards:
               - All numbers are estimates
     verification:
       status: verified
-      textHash: dfa39d962b91
-      checkedAt: 2026-12-10
+      textHash: 345c185f813f
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line, two short paragraphs and a closing line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The two counts that stop at the ceasefire are HRANA's (to 7 April) and Hengaw's (to 8 April), as the chart shows; Airwars kept tracking incidents after June, and is cited only for the strikes resuming. Hengaw counts 1,030 civilians of 7,650 dead; HRANA counts 1,701 civilians, 1,221 military and 714 unclassified, and its 1,701 includes at least 254 children. WHO's report is dated 22 July, with data as of 21 July, and gives no figure for people who have returned.
   - heading: The strikes set Iran back, but without a deal its best uranium is out of sight
     visual:
@@ -198,9 +202,10 @@ cards:
               - no breakout estimate to WGU is included in the Institute’s analysis of the IAEA report, since to do so would require unsubstantiated speculation
     verification:
       status: verified
-      textHash: 29252c1a8ecb
-      checkedAt: 2026-12-10
+      textHash: d1d339f1dd7c
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The card says who kept inspectors out between the two rounds of strikes, and that it happened with no bombing. Inspectors left for their safety in June 2025, then Iran's law, its refusal of access (US intelligence's account) and its ending of the Cairo agreement kept them out. Whether a deal would bring them back is the crux on force and a deal.
         - The 2018 access is the IAEA's own statement under the 2015 deal. Inspectors had checked the 60% stock in 2025 with no deal in force; the text now dates the loss of access to June 2025. The Institute declines to give a breakout estimate, which the text now says.
   - heading: So the US should rule out new strikes and bargain for inspectors
@@ -234,8 +239,9 @@ cards:
             highlight: Throughout the reporting period, Iran’s total enriched uranium stockpile has not exceeded 300 kg of UF6 enriched up to 3.67% U-235
     verification:
       status: verified
-      textHash: 6047630995fe
-      checkedAt: 2026-12-10
+      textHash: 8379b4fe45ae
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the long first paragraph into four short ones. Re-read against the previous text: every claim, qualifier and concession is unchanged (one rewording in the last paragraph: "While easing sanctions would give Iran''s government more money, the same government ..." became "Easing sanctions would give Iran''s government more money. But the same government ..."); no figure or source changed, and the cited phrases are intact.'
         - The growth series do not separate sanctions from oil prices, hence "plausibly". 2018 straddles the US exit in May, so the text calls it the year the US left. No source in the topic shows Iran offering or accepting inspections since June 2025; the text says the foreign minister's words are not that.
         - The remedy still rules out strikes "for good" while the Mehta study it cites keeps force in the background, and it says nothing of the blockade. Both are listed for the editor. AP (29 October) reports no US strike since early September, hence "rule out new strikes" rather than "stop bombing".

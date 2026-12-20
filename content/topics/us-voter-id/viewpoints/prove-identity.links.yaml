@@ -45,9 +45,10 @@ cards:
         href: "#chart-registrants-found/found-on-rolls"
     verification:
       status: verified
-      textHash: "33d1d6772e79"
-      checkedAt: 2026-12-11
+      textHash: "a9820451fb55"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("close races, but they" became "close races. But they"); no figure or source changed, and the cited phrases are intact.'
         - '"Mistakes by officials or confused applicants" is the court''s "errors on the part of State employees, and/or confusion on the part of applicants". The rule guarding against confused applicants is argument: an applicant who misunderstands the rule cannot produce a document. It guards against officials'' mistakes "only where the document is really seen", because cards 2 and 5 show licence offices that marked people as citizens without seeing proof, or did not keep the papers brought.'
         - '"No review estimates the rest" is the registrants-found chart''s note ("These are found cases; none of these reviews estimates undetected ones"); the how-much-goes-undetected crux holds the disagreement.'
   - heading: Licence-office records have let non-citizens through
@@ -78,9 +79,10 @@ cards:
               - "fewer than 400 of the people registered that way went on to cast ballots."
     verification:
       status: verified
-      textHash: "410f4d47a1f8"
-      checkedAt: 2026-12-11
+      textHash: "748bc47fc002"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into five short paragraphs (Arizona''s rule, its pre-1996 gap, New Jersey, the closing line). Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The eight Maricopa non-citizens are shown by the card's chart; all held licences issued before October 1996 (its note). The card now says plainly that Arizona was already a documents state and that its licence route failed; the conclusion answers by accepting only a licence that states citizenship, from an office that kept a copy of the document, so the mark can be checked. No source shows how accurately such records are kept; that is evidence still needed.
         - The heading says licence-office records, not documents, because New Jersey's failure was software that ignored a record saying "non-citizen", not an unchecked document. "Recorded as citizens with no proof on file" is Votebeat's wording; not all 218,000 registered on that record, since §16-166(G) deems anyone registered before 2004 to have given proof. The two non-citizens are Votebeat's count when it reported, on 3 October 2024.
         - New Jersey's fewer than 400 is the governor's preliminary analysis. The New Jersey case shows licence-office systems cannot be taken on trust, which is why the conclusion asks for a record that can be checked against the document.
@@ -109,9 +111,10 @@ cards:
         href: "#chart-flags-reversed/flag-lists-shrink"
     verification:
       status: verified
-      textHash: "201ef8ce78e4"
-      checkedAt: 2026-12-11
+      textHash: "4ee0700b960f"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - '"Between about a sixth and nearly all" is read off the chart: Denton County 16.7%, North Carolina 97.6%. "Fall on many new citizens" is the chart''s observation that licence records keep showing people as non-citizens after they naturalise, with Georgia''s pending new citizens.'
         - The card concedes the scale (Texas flagged about 0.015% of its list; about 9% of adult citizens lack ready proof). "One rule, asked of every new registrant, treats everyone alike" is the viewpoint's value, and the papers-or-records and which-error-is-worse cruxes hold the disagreement.
   - heading: About one citizen in ten has no proof to hand, so the rule must bring papers within reach
@@ -140,9 +143,10 @@ cards:
             highlight: "the cards display the same gold star insignia for a citizen as for a lawfully present noncitizen."
     verification:
       status: verified
-      textHash: "986ecf9e86c1"
-      checkedAt: 2026-12-11
+      textHash: "b207aab920ae"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the three features of a fair rule became bullets under "A fair rule asks as few of them as it can, and helps the rest:". Re-read against the previous text: every claim, qualifier and concession is unchanged (only a full stop became a colon); no figure or source changed, and the cited phrases are intact.'
         - The survey was commissioned by voting-access groups (chart's who-ran-the-survey observation). No source says how many of the 21 million are already registered or hold a licence that states citizenship, so the card claims only that the rule asks as few as it can, not how far the 21 million would shrink. That count is evidence still needed.
         - In Arizona, "somewhere new" is another county; under a federal rule it would be another state. Movers are asked again each time. The free birth certificate is this viewpoint's proposal; no source says what it would cost.
   - heading: Kansas shows what a careless rule costs, not that every rule must fail
@@ -181,9 +185,10 @@ cards:
               - "these applicants were not well enough informed about the DPOC requirement to locate their DPOC and provide it to the county election office in order to become registered"
     verification:
       status: verified
-      textHash: "6b96e205a389"
-      checkedAt: 2026-12-11
+      textHash: "30b812fc9c91"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The court gives two counts that differ. Of the stipulated 31,089 denied, 16,802 (about 54%) applied at the licence office; of the expert's 30,732 suspended or cancelled as of 31 March 2016, about 75% did. "Most" is true on either count. "Even the rest far outnumbered the non-citizens stopped" is arithmetic on the court's figures (between about 7,700 and 14,300 on the two counts, against 28).
         - The court also inferred that others lacked quick access to documents, or could not or would not take the steps, and found no evidence of how many lacked papers. The card's answer (notice at once, time to supply papers) meets the uninformed, not those who will not act; whether citizens could comply under a better rule is the could-blocked-applicants-have-complied crux. Evidence that would settle it is Arizona's count of applicants rejected or registered federal-only for lack of proof since 2004.
   - heading: "ID at the polls guards the other gap: voting in someone else's name"
@@ -238,9 +243,10 @@ cards:
             highlight: "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
     verification:
       status: verified
-      textHash: "41dee6b4032b"
-      checkedAt: 2026-12-11
+      textHash: "3d9c9b86aa39"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("in two states; a national study" became "in two states. But a national study"); no figure or source changed, and the cited phrases are intact.'
         - A tendered ballot is the one issued to a voter who arrives after someone else has voted in their name (Representation of the People Act 1983, rule 40). The 94% fall is measured from 1983, before the 1985 plain-ID rule, so it spans plain ID, photo ID (2003) and the 2002 register change; the card names all three and the Commission's caveat. No tendered-ballot counts for 1987–2001 have been found; they would show what plain ID alone did.
         - The national study (2008–2018) cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; the card sets the two side by side.
   - heading: So new registrants should prove citizenship with a document, and voters should show photo ID
@@ -277,9 +283,10 @@ cards:
             highlight: "Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted."
     verification:
       status: verified
-      textHash: "24dc5f45f4f3"
-      checkedAt: 2026-12-11
+      textHash: "12b3a831bd51"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the four requirements of the papers rule became bullets, and the photo-ID paragraph was split in two. Re-read against the previous text: every claim, qualifier and concession is unchanged ("Ask it only of new registrations. Give a free birth certificate ..." now share one bullet; no other wording changed); no figure or source changed, and the cited phrases are intact.'
         - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar. The remedy now agrees with the bill that a licence must state citizenship to count at registration, and adds that the issuing office must keep a copy of the document; it departs from the bill at the polls, where any current government photo ID should do. The free birth certificate and a paper-only review are this viewpoint's proposals; no source measures their cost or how well such a review works.
         - Arizona's grace period applies to proof of citizenship because §16-121.01(C) sends an application without it to the §16-134(B) notice, whose deadline covers information required by §16-121.01(C). In practice Arizona also registers applicants on the federal form without proof for federal races only; this viewpoint rejects that fallback.
         - '"As most of those found were" reads off the registrants-found chart: every review it shows found non-citizens already on the lists, and Kansas''s 39 registered before its rule. The records check proposed for those already registered is the safeguard card 3 describes, with notice and time to answer; it is the smallest addition that reaches them.'

@@ -459,14 +459,14 @@ visual before writing its text. Each viewpoint is a one-sentence summary, then
 one `###` section per outline argument. Each section is a card:
 
 - **the heading**, the argument's point in one sentence;
-- **the line**, the section's only paragraph: usually two to four sentences,
-  about 40 to 80 words, that complete the step, give the data it rests on and
-  make any concession it needs;
+- **the text**: short paragraphs, with bullets for parallel points, about 40
+  to 120 words that complete the step, give the data it rests on and make any
+  concession it needs, no paragraph or bullet over 60 words;
 - **one visual**: a graph, named by the observation that shows the point, or
   the quotes the point rests on.
 
 Keep the text short so the visual is the focus, not a wall of text: aim for
-40 to 80 words, and no more than 120, which `check:integrity` warns on. A card
+40 to 120 words; `check:integrity` warns past 120. A card
 of text with no visual, usually the conclusion, may run longer, in two or
 three short paragraphs. The headings and lines,
 read card after card, make the whole argument, and each card shows the data it

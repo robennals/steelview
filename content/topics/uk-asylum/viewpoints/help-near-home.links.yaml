@@ -48,9 +48,10 @@ cards:
             highlight: On 4 September 2025, the Refugee Family Reunion route was paused
     verification:
       status: verified
-      textHash: 7b0f2df1c393
-      checkedAt: 2026-12-10
+      textHash: "fbaade17f235"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 3 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - '"The people best able to make that journey" rests on the share of adult men, not on cost; the price of a crossing has fallen.'
         - '"Help should reach her first" is the holder''s value, stated as one.'
         - Under this viewpoint's remedy the families of people who cross would lose the family-reunion route for good. Whether resettlement should take in such families is for the editor.
@@ -82,9 +83,10 @@ cards:
             highlight: A total of 162 people died in the Channel between 2018 and 2025.
     verification:
       status: verified
-      textHash: 1afde31d0cad
-      checkedAt: 2026-12-10
+      textHash: "89b71c90ba27"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 2 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The network sentence is cut. It argued a different point, read an association as a cause, and would count against resettlement too.
         - That France and Belgium hear claims rests on EU-wide decision data; no quote gives either country's own grant rates.
   - heading: Help near home supports many more people for each pound
@@ -103,9 +105,10 @@ cards:
             highlight: In 2026, the Regional Refugee Response Plan calls for USD 1.6 billion to support 5.9 million refugees and their host communities across the Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, and Uganda.
     verification:
       status: verified
-      textHash: 4efd98654782
-      checkedAt: 2026-12-10
+      textHash: "c97b2dac82fa"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 3 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - '"Less than a dollar a day for each person" is USD 1.6 billion over 5.9 million people for a year (about USD 0.74 a day). Even the cheapest housing here, at £27 a day, costs dozens of times more.'
         - The UN figure is an appeal to donors that counts host communities, not the full cost of keeping a refugee; the text says only that the help there is more basic.
         - A card of text; the topic's table of these costs (cost-here-and-near) is a table, which cannot be a card's visual.
@@ -135,9 +138,10 @@ cards:
             highlight: The ODA:GNI ratio temporarily increased to 0.51 and 0.58 per cent in 2022 and 2023 respectively as a result of additional ODA made available to respond to increased levels of in-donor refugee costs.
     verification:
       status: verified
-      textHash: 4630632a272c
-      checkedAt: 2026-12-10
+      textHash: "9d5edd9dac43"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 2 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The aid counts the first 12 months of support for everyone here, including Ukrainians and others on routes Britain chose. The topic has no split by scheme, so the conclusion moves only the aid that paid for people who cross, as fewer cross.
         - Britain is not unusual here; it ranks seventh among donors for aid spent on refugees at home.
         - The share fell from more than a quarter in 2022 and 2023 to 18.4% in 2025.
@@ -170,9 +174,10 @@ cards:
               - that equivalent national figure falls to 16% for asylum seekers following the correct legal process
     verification:
       status: verified
-      textHash: 4c3851cbff45
-      checkedAt: 2026-12-10
+      textHash: "3f3b9a269ce4"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 3 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The poll asked whom people would require to leave, not whom they back, and its category was "asylum seekers following the correct legal process". The heading and closing line now say what it measured.
         - Hong Kongers are no longer cited; BN(O) is a route for holders of a British passport, not a refugee route. Hosts are a self-selected group.
         - The visa figures are grants; not everyone granted a visa came.
@@ -210,9 +215,10 @@ cards:
               - 2025 | Australia | 18806
     verification:
       status: verified
-      textHash: 0746b4862d19
-      checkedAt: 2026-12-10
+      textHash: "9ce749d60094"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 2 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - Resettlement ran from 9,386 (2015) to 18,806 (2025) in every year from 2014 to 2025 except 2020 (3,687) and 2021 (3,343). Boats brought 17,204 people in 2012 and 20,587 in 2013, so fewer people in all reached Australia after the boats stopped, as the text concedes.
         - Boat arrivals counts people who arrived, not all of whom were found to be refugees.
         - How Australia stopped the boats, and that its no-settlement rule did not do it alone, is now in the conclusion.
@@ -254,9 +260,10 @@ cards:
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
     verification:
       status: verified
-      textHash: 076f5847bc9f
-      checkedAt: 2026-12-10
+      textHash: "02cedeb902f4"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 3 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The heading says far fewer claimed asylum, not that none did, and not that fewer came; Albanian claims fell to about their 2012 level, and the chart cannot show Albanians who come without claiming.
         - Albania shows return to a home country. No case in the topic shows that returning people to a safe third country, without turning boats back, stops crossings; the conclusion says so.
         - '"Most people who cross are granted protection" rests on the 60% grant rate on decided small-boat cases since 2018, and on Sudanese and Eritrean grant rates, the two largest boat nationalities.'
@@ -306,9 +313,10 @@ cards:
             highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first, but this will grow into the low thousands as levels of illegal migration fall.
     verification:
       status: verified
-      textHash: 5da0bf8ff8a2
-      checkedAt: 2026-12-10
+      textHash: "5522fbdc4261"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into 10 short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The remedy now moves only the aid that paid for the first year of people who cross, and only as fewer cross; resettled refugees' first-year costs, which count as aid too, are not moved.
         - '"Nor has any country shown that return to a third country stops the boats on its own" states the gap no case in the topic fills; it is the crux "What would stop the Channel crossings".'
         - The £56,000 is the Home Secretary's average cost per return under the France pilot, reported by Euronews. An enforced return of any kind cost £48,800 in 2024/25.

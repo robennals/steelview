@@ -61,9 +61,10 @@ cards:
               - This ruling means that the Final Rule will not take effect for the November 2026 midterm elections.
     verification:
       status: verified
-      textHash: "0ef55bd28a42"
-      checkedAt: 2026-12-10
+      textHash: "d5cbe9f90262"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: "to arrive; a federal court ruled" became "to arrive, but a federal court ruled". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The final rule (Federal Register, 26 August 2026) leaves states in control of whom they enrol and who may vote by mail; the card no longer says it would decide who can vote by mail. Its reach is a federal precondition on how a state's ballot mail is sent. The Supreme Court said the Government was unlikely to succeed on the merits but did not say on which ground; Justice Kavanaugh thought the rule may be lawful but too late for 2026. The deadline ruling is a district court's and is under appeal, and it covers the plaintiff states.
   - heading: The Constitution gives election rules to state lawmakers and Congress
     visual:
@@ -103,9 +104,10 @@ cards:
             highlight: Following the issuance of the Order, the Postal Service engaged in an interagency review process through the Office of Management and Budget (``OMB''), and subsequently issued a proposed rule
     verification:
       status: verified
-      textHash: "c4b3aa874b84"
-      checkedAt: 2026-12-10
+      textHash: "a4a661cda230"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: "While two dissenting justices said ... within its powers, that rule was written" became "Yes, two dissenting justices said ... within its powers. But that rule was written". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - 'The Elections Clause covers congressional elections; for presidential elections Article II lets each state appoint electors as its legislature directs, which is not quoted here. State courts can review a legislature''s election rules (Moore v. Harper), and Oregon''s system came by citizen initiative, so "state lawmakers" is shorthand for each state''s constitutional system. "No federal deadline for the President to enforce" follows from Watson''s holding; the first order came before that ruling, but the ruling reads the statutes as they stood. The delegation answer is the dissent''s (Alito and Thomas), and the text attributes it so; the Postal Service cites 39 U.S.C. 401, a general statute, not a law about elections. The Court''s majority found the Government unlikely to succeed without saying on which ground.'
   - heading: Each state has chosen its own mail system, and changed it when it chose
     visual:
@@ -146,9 +148,10 @@ cards:
               - Utah HB 300 (2025) required ballots to be received by the election officer by 8 p.m. on Election Day. Previously ballots could be returned by noon on the day of the canvass if postmarked by the day before Election Day.
     verification:
       status: verified
-      textHash: "fe89b38ec0a6"
-      checkedAt: 2026-12-10
+      textHash: "a724fbbfd353"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening, four bullets (the national count, Oregon, Utah, the three states of 2025) and a closing sentence; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - 'The 2020 peak of 38 and the fall to 35 in 2022 are on the chart; the ten temporary COVID-19 excuses are counted apart from the no-excuse states, so the 2020 rise from 32 to 38 was six other states, and the text does not tie it to the COVID-19 excuses. NCSL expects 37 for November 2026; CRS gives 37 as of June 2026. Kansas legislated an end to its grace period too, but a court has blocked it. Many 2020 changes came by emergency order or court ruling; no source here counts how many.'
   - heading: Voters in different states want different mail rules
     visual:
@@ -160,9 +163,10 @@ cards:
         href: "#chart-support-by-state-rule/support-higher-where-used"
     verification:
       status: verified
-      textHash: "94a49bc9f206"
-      checkedAt: 2026-12-10
+      textHash: "aa06017d1d83"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - 'Pew, August 2025. The figures are averages over each group of states, not majorities in any one state; in states where any voter may ask for a mail ballot, 58% favour it, with no party split published. Pew asked only about letting any voter vote by mail, not about mailing every voter a ballot, and gives no figure for those opposed, so the text claims only what a national rule on that question would meet: support below half in excuse states, or a rule 73% favour in states that mail every voter a ballot. The figures are for adults, not voters. The survey cannot say whether using mail voting builds support or supportive states adopt it, and the text says so.'
   - heading: Congress may set national rules, but has mostly left mail voting to the states
     visual:
@@ -206,9 +210,10 @@ cards:
             highlight: That process is how Republicans hope to pass the SAVE America Act without Democrats getting the chance to block it with the filibuster.
     verification:
       status: verified
-      textHash: "c02a4272c94c"
-      checkedAt: 2026-12-10
+      textHash: "cf7d42f01c20"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - "The 2022 Democratic bill (Freedom to Vote: John R. Lewis Act) would have required no-excuse absentee voting in every state. The chart also shows a 2026 photo-ID bill (S. 5271) that won 52 votes but not 60; it is not about mail. The House-passed SAVE America Act (July 2026) would also require voter ID and proof of citizenship; the sources read show no Senate vote on it by August 2026. The Help America Vote Act sets ID rules for some first-time voters who register by mail, which is why the text says Congress has used its power to say who may vote by mail only for voters away from home. The 1970 rule covers presidential elections only."
   - heading: So each state's voters, through their lawmakers or at the ballot box, should set their mail rules
     citations:
@@ -230,7 +235,8 @@ cards:
               - Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
     verification:
       status: verified
-      textHash: "24df21dd6c50"
-      checkedAt: 2026-12-10
+      textHash: "765c1b6c9d3c"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - '"Rules its own voters can change" and "only for voters who are away from home" are value judgments; the line now covers both of Congress''s mail laws. No source here says which of the 13 excuse states let citizens propose laws by initiative, so a voter there may have only their lawmakers to press. Federal elections decide offices every American lives under; the crux on national rules carries that disagreement.'

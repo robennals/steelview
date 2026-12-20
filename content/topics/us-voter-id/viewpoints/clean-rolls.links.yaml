@@ -36,9 +36,10 @@ cards:
             highlight: "On the day of the general election, Hicks distributed ballot applications, along with the names of registered voters who had moved away or died, to the election judges, including the appellant. The election judges completed the ballot applications with the names of the phantom voters. Then, using the fraudulent ballot applications, the election judges cast votes according to Hicks’ instructions."
     verification:
       status: verified
-      textHash: "4d7dc4e5db52"
-      checkedAt: 2026-12-10
+      textHash: "8e7b52cdbf74"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three bullets (the 2011 estimate, ERIC''s movers, the federal two-election rule) and a closing paragraph with the concession. Re-read against the previous text: every claim, qualifier and concession is unchanged (only the paragraph breaks changed); no figure or source changed, and the cited phrases are intact.'
         - The 2011 estimate predates ERIC; ERIC's figures are leads on voters who appear to have moved, not confirmed stale records. Registering in two states, often after a move, is not itself illegal.
   - heading: A clean list takes stale names away from ghost voting, whoever runs the polls
     visual:
@@ -60,9 +61,10 @@ cards:
             highlight: "about 150 names furnished by Luteran were written into the poll book and a like number of ballots put in the box."
     verification:
       status: verified
-      textHash: "68909ab947a5"
-      checkedAt: 2026-12-10
+      textHash: "71e097c63805"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: ", and they would also have run" became ". They would also have run"; "cannot" became "can''t"); no figure or source changed, and the cited phrases are intact.'
         - The 20 are notable documented cases from 1878 to 2020, not a sample of all US fraud. The card grants that honest judges running an ID check would stop someone voting in another's name, as in Washington's one confirmed 2004 case, and claims for a clean list only that it removes the stale names.
   - heading: Non-citizens are found in government records, not at the door
     visual:
@@ -84,9 +86,10 @@ cards:
             highlight: "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election"
     verification:
       status: verified
-      textHash: "b22f1f9847cf"
-      checkedAt: 2026-12-10
+      textHash: "3269c597da11"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (a colon and a semicolon became full stops; ", and those in Texas" became ". Those in Texas"); no figure or source changed, and the cited phrases are intact.'
         - '"An ID check at the polls asks who a voter is": some licences issued to non-citizens are marked as limited-term, so the card speaks of the check, not the card.'
         - '"Registered under their own names" is shown for Georgia and some Texas cases only; the other reviews on the chart do not describe how their cases registered.'
   - heading: Matching must be careful, because it also flags eligible voters
@@ -111,9 +114,10 @@ cards:
               - "Fifty-five people in Denton County besides Nel have also had their registration canceled after not responding to the notice, including five people whose notices came back as undeliverable, according to Phillips."
     verification:
       status: verified
-      textHash: "64ac344e5782"
-      checkedAt: 2026-12-10
+      textHash: "9fa2d8f14716"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs and two bullets for the Travis and Denton County cases. Re-read against the previous text: every claim, qualifier and concession is unchanged (", so a fuller check" became ". So a fuller check"); no figure or source changed, and the cited phrases are intact.'
         - Denton County's "a sixth" is the share who proved citizenship; not every one of the 56 cancelled is known to be a citizen, which is why the card says "at least a sixth".
   - heading: Finding voters who moved needs states to share records, and eight states that left are still out
     visual:
@@ -147,9 +151,10 @@ cards:
             highlight: "Iowa Secretary of State Paul Pate's office explained the decision was based on multiple states leaving ERIC resulted in reduced data making it less effective and Iowa no longer agreed with ERIC rules requiring all member states to abide with its bylaws. One of the main complaints was how ERIC requires member states to perform outreach to unregistered voters to encourage them to register."
     verification:
       status: verified
-      textHash: "83e58bb9b2cc"
-      checkedAt: 2026-12-10
+      textHash: "cc0f8dabf016"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("lists, and a move" became "lists. A move"; ", so ERIC cannot" became ". So ERIC can''t"); no figure or source changed, and the cited phrases are intact.'
         - Of the nine that left, only Virginia is on ERIC's current member list, after its governor ordered it to rejoin in March 2026; Hawaii joined in 2024. "Without a plan to replace it" is NPR's account in 2023.
         - The text says only that ERIC cannot match a move with a departed state. No source measures whether the departed states' lists got worse, or whether they now share records another way.
   - heading: So states should clean their lists early, carefully, and together
@@ -178,7 +183,8 @@ cards:
             highlight: "There's little evidence that this has led to widespread voter fraud"
     verification:
       status: verified
-      textHash: "9c6be5dc7e1a"
-      checkedAt: 2026-12-10
+      textHash: "7b4df15db9fb"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the recommendations became four bullets under "States should:", and the closing became two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: "Matching should be done statewide ... not left to the precinct" became "Match statewide ... not leave it to the precinct"; "A state that wants clean lists should rejoin ERIC" became "Rejoin ERIC, if they want clean lists"; "do not" became "don''t"; the last sentence now opens "So if" and is split in two); no figure or source changed, and the cited phrases are intact.'
         - Who acts on a match after it is made is left to the states; nothing in the topic shows whether states track ERIC leads to an outcome. That is listed for the editor.

@@ -72,9 +72,10 @@ cards:
               - it is hard to know how much restrictive measures contributed to reducing them in 2026
     verification:
       status: verified
-      textHash: b172de4efb11
-      checkedAt: 2026-12-10
+      textHash: "68464dba5b36"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("Per head, Britain now gets about as many claims as the EU, but a shared cost is still a cost: supporting" became three sentences, "... as the EU. But a shared cost is still a cost. Supporting ..."); no figure or source changed, and the cited phrases are intact.'
         - 2024 (about 105,000) is the highest calendar year since records began in 1979. The year to September 2025 (109,662) is the highest rolling-year figure; the 2025 calendar total (about 101,000) is just under 2002's peak, so the heading names 2024.
         - '"Recent claimants" is the year to June 2026: 52% came by illegal routes and 41% had held a visa. The remedy bars only the first group; what happens to visa holders who claim is not part of it.'
         - The per-head comparison sets the UK's 15 applicants per 10,000 residents in 2025 against the EU's 1.5 first-time applicants per 1,000. The UK figure counts all applicants, so if anything it overstates the UK.
@@ -109,9 +110,10 @@ cards:
               - However, the data do not show whether the people of these nationalities who were convicted of crimes had previously claimed asylum, had a different immigration status, or no status at all.
     verification:
       status: verified
-      textHash: 57bbfacc8b95
-      checkedAt: 2026-12-10
+      textHash: "5d94cfaeccf2"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening paragraph, two bullets (the sex-offence rate and the all-offence rates) and a closing paragraph, with the bold prefix "Sex offences." added and "Across all offences" bolded. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The all-offences multiples are per head in 2021, not adjusted for age or sex, and count cautions as well as convictions. Syrians were at 1.4 times the British rate. Naturalised citizens count as British. Eritreans and Sudanese, the two largest groups now crossing, are not in the data.
         - The closing sentence is the holder's inference. The missing status data mean the risk cannot be tied to asylum seekers at all; nothing in the topic shows that people who came by boat offend more than people of the same nationality who came another way. The card argues only that Britain cannot choose who comes by boat.
   - heading: Everyone on a small boat has already reached a safe country
@@ -126,7 +128,7 @@ cards:
             highlight: most small boat migrants travel through the EU before reaching beaches in Northern France
           - id: migration-observatory-2026-shift-to-belgium-departures
             highlight: In the first half of 2026, there was a shift towards more small boats leaving from Belgium
-      - phrase: across the EU, 73% of Afghans who got a first decision in 2025 were granted protection
+      - phrase: Across the EU, 73% of Afghans who got a first decision in 2025 were granted protection
         quotes:
           - id: eurostat-2026-recognition-rates-by-citizenship
             highlight: Among the 5 citizenships with the highest number of first instance decisions in 2025, Venezuelans (92%), Afghans (73%) and Turks (13%) had the highest recognition rates.
@@ -156,9 +158,10 @@ cards:
             highlight: This approach was described by UNHCR as a “fundamental misapplication of Article 31(1)”.
     verification:
       status: verified
-      textHash: b69d9cd23241
-      checkedAt: 2026-12-10
+      textHash: "bf797aae5649"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the colon before "across the EU, 73% ..." became a full stop, so that cited phrase now starts "Across", same words; "While the UN refugee agency calls that rule a misapplication, the core duty is to keep refugees out of danger" became "Yes, the UN refugee agency calls that rule a misapplication. But the core duty is keeping refugees out of danger"); no figure or source changed, and the cited phrases are intact.'
         - The 73% is the EU-wide first-instance recognition rate for Afghans in 2025. No quote in the topic gives France's or Belgium's own rates; the EU figure shows that claims made there are heard and often granted.
         - The 2022 rule governs the defence against penalties for illegal entry; it is not a general duty to claim elsewhere, and the text says only what it does.
         - '"The core duty is to keep refugees out of danger, which is met wherever they are safe" is the holder''s reading of the Convention, set against UNHCR''s. In 1999 an English court also held that "some element of choice is indeed open to refugees".'
@@ -186,9 +189,10 @@ cards:
             highlight: A report from the National Audit Office showed that 52% of enforced return attempts were cancelled in 2019, up from 11% in 2013 – a rise the authors say is “mostly explained” by last-minute asylum claims and legal challenges.
     verification:
       status: verified
-      textHash: 2daf34ab44ce
-      checkedAt: 2026-12-10
+      textHash: "a47bbd400e2e"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The shares are returns counted for each year's claims, set against that year's refusals; they are not a matched rate, since a return can follow a withdrawal. Claims from 2023 on are still working through appeals, so their shares (22%, 14%, 10%) will rise and are left out.
         - '"Mostly due to" is the National Audit Office''s reading ("mostly explained") of the rise from 11% to 52%, not of every cancellation.'
         - The last sentence is what the remedy would do, not a measured effect. People barred from asylum could still raise other legal challenges.
@@ -232,9 +236,10 @@ cards:
             highlight: any legislation that sought to provide meaningful mitigations or solutions to these problems would face significant and potentially debilitating litigation (including in the UK) and would likely be held incompatible with the ECHR
     verification:
       status: verified
-      textHash: 9919bd9d2d49
-      checkedAt: 2026-12-10
+      textHash: "b2f03355046c"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the colon before the lawyer''s judgment became a full stop); no figure or source changed, and the cited phrases are intact.'
         - '"Blocks removals the Refugee Convention would allow" names what leaving gains: family-life cases, which the Refugee Convention does not cover, and offenders kept here on Article 3 grounds. The text cites both; the topic has no total of either.'
         - The 86% is of people who raised "rights-based applications" in January to September 2022. The caveat that release need not follow from the claim comes from the Home Office's 2021 report on 2019 data.
         - '"Crippling" renders the source''s "potentially debilitating". A ruling of incompatibility does not strike down an Act of Parliament, so the heading and text say only that fixing it from inside would face heavy legal challenge and would likely be ruled incompatible, not that it cannot be done.'
@@ -286,15 +291,16 @@ cards:
             highlight: Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR.
     verification:
       status: verified
-      textHash: e9cc46d47a71
-      checkedAt: 2026-12-10
+      textHash: "44cad7b7c8be"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("While the first fall in crossings came before the deal, the deal is plausibly" became "Yes, the first fall in crossings came before the deal. But the deal is plausibly"); no figure or source changed, and the cited phrases are intact.'
         - Albanian claims are counted by every route, and the source's "major driver" is about Albanian boat arrivals, so between them the card covers both measures. Neither counts Albanians who come without claiming and are not detected.
         - The card concedes that Albania's returns happened inside the ECHR, and says why that does not carry over to people who cannot be sent home.
         - The Supreme Court stopped the Rwanda plan because of the risk that Rwanda would send people on to danger. The card says only which laws it relied on; whether a third-country scheme outside those laws would deter crossings is the crux "What would stop the Channel crossings".
   - heading: So Britain should bar these claims, remove those who come, and leave the ECHR
     citations:
-      - phrase: under a 2023 law, many claims were simply put on hold
+      - phrase: Under a 2023 law, many claims were simply put on hold
         quotes:
           - id: home-office-2026-ima-put-claims-on-hold
             highlight: Initial decisions could not be made for many asylum claims made on or after 7 March 2023 because they were put on hold under the terms of the Illegal Migration Act.
@@ -364,9 +370,10 @@ cards:
             highlight: no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
     verification:
       status: verified
-      textHash: 23df671a5e06
-      checkedAt: 2026-12-10
+      textHash: "50518e647ad0"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the three paragraphs into ten short ones. Re-read against the previous text: every claim, qualifier and concession is unchanged ("A bar alone removes no one: under a 2023 law" became two sentences, so that cited phrase now starts "Under", same words; "So the case rests on a prediction: once removal is certain" became two sentences); no figure or source changed, and the cited phrases are intact.'
         - '"Most people crossing cannot be sent home" rests on the 60% grant rate on decided small-boat claims from people who arrived in 2018–2025 (79,589 of 132,894 people). With withdrawals counted, 44.5% of everyone who claimed was granted; the overall first-decision grant rate fell to 42% in 2025.'
         - The 2023 Illegal Migration Act put many claims on hold until July 2024; the text does not say why, only that a bar alone removed no one.
         - '"No country has yet shown that removal to a third country stops the boats on its own" states the gap no case in the topic fills. The prediction that certain removal would stop crossings is the crux "What would stop the Channel crossings".'
