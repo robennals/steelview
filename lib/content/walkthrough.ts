@@ -294,16 +294,33 @@ export function cardVisualErrors(topic: Topic): string[] {
   }));
 }
 
+/** The most words in one paragraph or bullet of a viewpoint: about four lines at reading width. */
+export const PARAGRAPH_WORD_LIMIT = 60;
+
+/** A passage's words, counting a link's text but not its target, nor a bullet's marker. */
+function wordCount(markdown: string): number {
+  return markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/^\s*(?:[-*]|\d+\.)\s+/gm, '').split(/\s+/).filter(Boolean).length;
+}
+
+/** A passage's paragraphs and bullets, each as its own block of text. */
+function textBlocks(markdown: string): string[] {
+  return markdown.split(/\n\s*\n/).flatMap(block => block.split(/\n(?=\s*(?:[-*]|\d+\.)\s)/)).map(block => block.trim()).filter(Boolean);
+}
+
 /**
- * M5 — a card made with a graph or quotes is its heading, one paragraph and
- * that visual: the argument is what the reader sees, with nothing behind a
- * "More". Whatever else the step needs goes into the paragraph or goes.
+ * M5 — no paragraph or bullet of a viewpoint, its summary included, runs past
+ * about four lines. A wall of text loses the reader: split a long paragraph,
+ * or turn a run of parallel points into bullets.
  */
-export function cardParagraphErrors(topic: Topic): string[] {
-  return topic.viewpoints.flatMap(viewpoint => viewpointWalkthrough(topic, viewpoint).steps.flatMap(({ heading, markdown, cardVisual }) => {
-    if (!cardVisual || !splitFirstParagraph(markdown)[1].trim()) return [];
-    return [`viewpoint ${viewpoint.id}: "${heading}" is made with a graph or quotes, so its point is one paragraph — fold what the reader needs into it and drop the rest`];
-  }));
+export function longParagraphErrors(topic: Topic): string[] {
+  return topic.viewpoints.flatMap(viewpoint => {
+    const passages = [{ where: 'the summary', markdown: viewpoint.summary }, ...viewpointWalkthrough(topic, viewpoint).steps.map(({ heading, markdown }) => ({ where: `"${heading}"`, markdown }))];
+    return passages.flatMap(({ where, markdown }) => textBlocks(markdown).flatMap(block => {
+      const words = wordCount(block);
+      if (words <= PARAGRAPH_WORD_LIMIT) return [];
+      return [`viewpoint ${viewpoint.id}: ${where} has a paragraph of ${words} words, over ${PARAGRAPH_WORD_LIMIT} ("${block.slice(0, 50)}…") — split it, or make its parallel points bullets`];
+    }));
+  });
 }
 
 /** The most words a card made with a graph or quotes should carry. */
@@ -317,7 +334,7 @@ export const CARD_WORD_LIMIT = 120;
  */
 export function longCardWarnings(topic: Topic): string[] {
   return topic.viewpoints.flatMap(viewpoint => viewpointWalkthrough(topic, viewpoint).steps.flatMap(({ heading, markdown, cardVisual }) => {
-    const words = markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').split(/\s+/).filter(Boolean).length;
+    const words = wordCount(markdown);
     if (!cardVisual || words <= CARD_WORD_LIMIT) return [];
     return [`viewpoint ${viewpoint.id}: "${heading}" runs to ${words} words, over ${CARD_WORD_LIMIT} — split it, or cut what its visual already shows`];
   }));
@@ -381,6 +398,8 @@ export type RenderedStep = {
   reasoningHtml: string;
   /** The rest of the section, the evidence, rendered. */
   evidenceHtml: string;
+  /** The whole section, rendered: what a card made with a graph or quotes shows above it. */
+  html: string;
 };
 
 export type RenderedWalkthrough = { steps: RenderedStep[] };
@@ -416,6 +435,7 @@ export async function renderWalkthroughs(topic: Topic): Promise<Map<string, Rend
           // Inline, for a card's subtitle line.
           reasoningHtml: (await render(reasoning)).replace(/^<p>|<\/p>\s*$/g, ''),
           evidenceHtml: await render(evidence),
+          html: await render(markdown),
         };
       })),
     });

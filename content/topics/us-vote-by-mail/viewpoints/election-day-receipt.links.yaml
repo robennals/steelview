@@ -48,9 +48,10 @@ cards:
             highlight: "Held: The federal election-day statutes do not prevent Mississippi from counting absentee ballots postmarked by election day but received up to five days thereafter; nothing in the federal election-day statutes requires ballots to be received by election day."
     verification:
       status: verified
-      textHash: "71336b369d6d"
-      checkedAt: 2026-12-10
+      textHash: "2a4a77f1fbd2"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening, two bullets with bold prefixes (Pennsylvania, Mississippi) and a closing sentence. Rewordings: "cannot be settled" became "can''t be settled", and the closing sentence now opens with "So". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - Washington's window runs to the day before certification, 21 days after a general election, so 20 days late. "Fifteen" is NCSL's count for ordinary domestic mail ballots; counting military and overseas ballots, about 30 states accept some late ballots, which is the Supreme Court's figure in Watson. Pennsylvania's 2020 window was set by its court weeks before the vote; Mississippi's was in state law, and the Republican National Committee challenged it in federal court. The text concedes that Pennsylvania's late ballots were far fewer than the margin; no source here shows late ballots deciding a race, so the closing sentence claims only that outstanding late ballots keep a close race open, which follows from the window itself. Kansas's new Election Day deadline has itself been blocked in court, so deadlines are litigated too.
   - heading: Slow counts make people trust the result less
     visual:
@@ -64,9 +65,10 @@ cards:
         href: "#chart-delay-trust-experiment/explaining-the-delay-limits-the-drop"
     verification:
       status: verified
-      textHash: "8ad4712595e8"
-      checkedAt: 2026-12-10
+      textHash: "9abc24133a25"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Rewording: "did not remove it: among people" became "didn''t remove it. Among people". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - "Five points is 69.1% (video, not told of a delay) less 64.1% (video, then told), against a 6.5-point drop without the video. The experiment tells respondents of a delay rather than watching voters after a real one. The Republican drop was 9.6 points, against 3.6 for Democrats. Against people who saw no video and heard of no delay, the gap after the video was under three points. The six-day count it describes was Arizona's, a state that already requires ballots by Election Day; the card claims only that slow counts cost trust, and card 6 says what a deadline does and does not do for speed."
   - heading: A ballot should be in by the time the polls close
     visual:
@@ -96,9 +98,10 @@ cards:
             highlight: an election-day deadline avoids the appearance of fraud from late-arriving ballots
     verification:
       status: verified
-      textHash: "f7aaf1b0ba67"
-      checkedAt: 2026-12-10
+      textHash: "287cc2d859f9"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The Court did not decide whether an Election Day deadline is a good idea, only that legislatures may choose it. The Court described the appearance-of-fraud reason as a view legislatures may have shared, not its own finding; the text attributes it so. The postmark finding is from press reporting; the Postal Service says more than 95% of mail ballots arrived on time in recent elections. A later postmark cannot let a ballot posted after Election Day slip in; its harm is to on-time voters, which is why the card offers it as a reason to measure the deadline by receipt, not as a fraud argument. "Clearest" is a value judgment.
   - heading: Most states require ballots by Election Day, and three went back to it in 2025
     visual:
@@ -127,9 +130,10 @@ cards:
               - Texas | | ✓ | Must be received by 5 p.m. on the day after the election if postmarked on or before Election Day.
     verification:
       status: verified
-      textHash: "74b2a21b28a8"
-      checkedAt: 2026-12-10
+      textHash: "9189b5eaf615"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - Kansas legislated the same change, but a court has blocked it, so NCSL's 15 includes Kansas. The 15 is NCSL's expected count for November 2026, still above 2016's 13. The three 2025 changes were made by Republican-led legislatures. Counting military and overseas ballots, about 30 states accept some late ballots.
   - heading: Some voters would have to post earlier, so states owe them time and other ways to return a ballot
     visual:
@@ -167,9 +171,10 @@ cards:
         href: "#chart-deadlines-for-mail-ballots-to-arrive/back-to-2016-level"
     verification:
       status: verified
-      textHash: "3a70ae2a3905"
-      checkedAt: 2026-12-10
+      textHash: "296849c5ec1c"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Rewording: the last sentence now opens with "So". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - Shares are of rejected ballots; rejections were 1.2% of returned mail ballots in 2024. The Nevada 2% counts only Clark and Washoe's late ballots, so the statewide share is at least that large. Wisconsin, another Election Day state, saw late rejections rise from about 2,300 (47% of rejections) in spring 2023 to about 5,000 (78%) in its 2026 spring primary. The last sentence is what the viewpoint holds states owe; no source here measures whether early mailing or drop boxes cut late ballots.
   - heading: Big states show most of the vote can be counted within hours
     visual:
@@ -204,9 +209,10 @@ cards:
               - Arizona | 73 | 147 | 2.01
     verification:
       status: verified
-      textHash: "e37007467389"
-      checkedAt: 2026-12-10
+      textHash: "3499bf362c3b"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Rewordings: "is not enough: Arizona" became "isn''t enough. Arizona"; "What a deadline does fix is the end of the count: no state" became "But a deadline does fix the end of the count. No state". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - These are unofficial reporting times, not the official canvass. MIT says the hours may be overstated by up to half an hour. MIT's finding on causes comes from 2020 and names late arrival alongside mail volume and bans on early processing; it does not say which mattered most, so the card does not claim that a deadline speeds a count. "No state can finish before its last ballot may arrive" follows from the windows themselves (up to 20 days in Washington). Arizona took 147 hours in 2024. Texas, a fast counter, has a one-day window. Pennsylvania's drop from 49 to 8 hours is left out, since fewer mail ballots after the pandemic may explain it.
   - heading: So each state should require ballots by poll close, and count fast
     citations:
@@ -218,7 +224,8 @@ cards:
               - First, pre-processing make a difference, although it makes the biggest difference in the early hours of counting.
     verification:
       status: verified
-      textHash: "cc32b7d2688a"
-      checkedAt: 2026-12-10
+      textHash: "ba516f11f07c"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: ", and early processing puts" became ". And early processing puts". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - By 24 hours after polls closed the early-processing gap between states "had essentially disappeared", so the card credits early processing with a faster election night, and the deadline only with letting the count end once the ballots in hand are counted. "Each state's lawmakers" leaves the choice with states, as Watson does; the viewpoint asks nothing of Congress. Staffing, which the earlier draft named, is dropped as unsourced.

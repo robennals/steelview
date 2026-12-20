@@ -44,9 +44,10 @@ cards:
             highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
     verification:
       status: verified
-      textHash: b6baff0dda67
-      checkedAt: 2026-12-10
+      textHash: 42273b166de7
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs (the damage, the concession that setbacks wear off, the timelines). Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The three time estimates are all of time to a first weapon, so they are compared like with like. The Institute's "within months" is for a weapon that could not yet go on a missile. The May 2026 estimate is FDD's report of a Reuters story, hence "reportedly"; FDD itself argues the real figure is at least two and a half years. The Pentagon's July 2025 estimate of about two years measured the June 2025 strikes alone, so it is not set beside these.
         - The Institute's analysis is dated 9 June 2026, after the 2026 war began, so "now" means after both rounds of strikes. Its "before the strikes" is a judgment made looking back in 2026, and the text now says so rather than dating it to before June 2025.
   - heading: The blockade is what the US has to trade
@@ -85,9 +86,10 @@ cards:
               - those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
     verification:
       status: verified
-      textHash: 090fc4e124df
-      checkedAt: 2026-12-10
+      textHash: 0fc4c4d37148
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Export figures are Vortexa's, for May, under the first blockade; there is no export figure for the blockade resumed in July. ISW/CTP's judgment is about the first blockade. The memorandum's other terms are unpublished. The IAEA's report of 1 September 2026, after the memorandum, still records no access to any enrichment plant.
         - No source in the topic shows Iran offering inspections or enrichment limits for the blockade's end. "Limits that inspectors can check should be part of the price" is the viewpoint's policy; whether Iran will pay it is the crux on force and a deal.
   - heading: Only inspectors can account for the uranium, and Iran must let them in
@@ -134,9 +136,10 @@ cards:
             highlight: On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
     verification:
       status: verified
-      textHash: 24166db1d96b
-      checkedAt: 2026-12-10
+      textHash: 8b4a01059583
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - "\"Inspectors saw none of the bombed sites\" between the two rounds is read off the chart's February 2026 row (7 of 13 unaffected facilities inspected, none of the 8 struck). Inspectors first left in June 2025 for their safety, as the IAEA says; the card does not say Iran expelled them."
         - The Defense Secretary's claim was made in April 2026; the IAEA's report is from September 2026.
   - heading: Deals with inspectors have held programmes back before
@@ -163,9 +166,10 @@ cards:
               - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards that help them withstand domestic political opposition. Underlying these negotiations is the shadow of military force.
     verification:
       status: verified
-      textHash: beec5edccc8a
-      checkedAt: 2026-12-10
+      textHash: e905b063c9d1
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Mehta's summary gives no figures, so the text says "most likely", as the source does. "Lifting the blockade can be that reward" is the viewpoint's policy. The 2015 deal's caps were for 10 to 15 years; the remedy does not say whether a new deal's limits would end.
         - The Turquzabad finding is from the IAEA's May 2025 report; "inspectors did not find everything" is the plain reading of material kept at an undeclared site through the deal years.
   - heading: Every month of standoff risks a wider war
@@ -211,9 +215,10 @@ cards:
               - President Donald Trump has not made a final decision on whether to carry out new strikes against Iran
     verification:
       status: verified
-      textHash: 9d30ed709042
-      checkedAt: 2026-12-10
+      textHash: e4ed971b7b69
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - Brent was $71.32 on 27 February and $123.10 on 27 October, 73% higher. The shut-ins are EIA's estimate; it does not split them by country, and they fell from 10.9 to 4.8 million barrels a day between May and September, which the text says. AP's account (29 October) is of a warning before the midterms; whether the strikes took place is not in the topic's sources.
         - The remedy trades the blockade for nuclear steps only, so it does not by itself end the oil shortage or the attacks on ships this card counts. The heading and opening now rest the card on the risk of a wider war, and the text says a nuclear deal alone would not fix the oil price. Whether to add safe passage through Hormuz to the price is listed for the editor.
   - heading: So the US should trade its blockade for limits inspectors can check, now
@@ -240,8 +245,9 @@ cards:
             highlight: Iran has continuously made efforts to reconstitute its ballistic missile and drone programs since the ceasefire on April 8.
     verification:
       status: verified
-      textHash: '10b6830c89a9'
-      checkedAt: 2026-12-10
+      textHash: 'e45b3616887c'
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the two long paragraphs into five short ones. Re-read against the previous text: every claim, qualifier and concession is unchanged (one rewording: "While lifting the blockade would let Iran''s rulers sell oil again, a government ..." became "Lifting the blockade would let Iran''s rulers sell oil again. But a government ..."); no figure or source changed, and the cited phrases are intact.'
         - The remedy does not ask Iran to reopen the strait or limit missiles, and "stopped enriching" does not say whether for good or while the uranium is accounted for; these are listed for the editor.
         - "That lifting the blockade lets Iran's rulers sell oil again is the plain reading of the export collapse. That a missile without a bomb is the smaller danger, and that a government with inspectors at every site is the smaller danger, are the viewpoint's judgments."

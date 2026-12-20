@@ -22,7 +22,7 @@ cards:
         quotes:
           - id: migration-observatory-2026-naba-may-cut-grant-rates
             highlight: The decline in overall grant rates may be linked to changes introduced by the Nationality and Borders Act 2022 (NABA), which raised the standard of proof in asylum claims.
-      - phrase: the share of all claims granted at first decision fell from 76% in 2022 to 42% in 2025
+      - phrase: The share of all claims granted at first decision fell from 76% in 2022 to 42% in 2025
         quotes:
           - id: migration-observatory-2026-grant-rate-record-76pc-2022
             highlight: In 2022, the share of asylum applications (main applicants) receiving a grant at the initial decision rose to a record high of 76%
@@ -50,9 +50,10 @@ cards:
             highlight: the fall of the Assad regime in December 2024
     verification:
       status: verified
-      textHash: 81a72f17b96b
-      checkedAt: 2026-12-10
+      textHash: "08eee7f2c215"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the colon before "the share of all claims granted ..." became a full stop, so that cited phrase now starts "The", same words); no figure or source changed, and the cited phrases are intact.'
         - Six in ten is of decided claims from 2018–2025 arrivals (79,589 granted, 53,305 refused); with withdrawals counted, 44.5% of everyone who claimed was granted. For people who arrived in 2023 and 2024, refusals slightly outnumbered grants at first decision; the text now gives the fall in grants and the higher bar of proof.
         - '"When a law raised the bar of proof" gives the timing; the source says the fall "may be linked" to it. Changed conditions, as in Syria, also cut grants.'
         - The 20-point rise is the average for claims made in 2007–2022, from first decision to latest decision. Whether appeals will lift recent claims by as much is not known.
@@ -81,9 +82,10 @@ cards:
             highlight: bringing the total grants to 290,044 visas since the schemes opened in March 2022
     verification:
       status: verified
-      textHash: 0f73b0797b0f
-      checkedAt: 2026-12-10
+      textHash: "855fe8824bde"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The UK had about 15 applicants per 10,000 residents in 2025, the EU 1.5 first-time applicants per 1,000. Britain was fifth among European countries by total number, and twelfth per head by the Migration Observatory's ranking.
         - '"Would carry everyone else''s share" is the holder''s reading of what a first-safe-country rule would mean.'
         - '"Safe route" counts visas and resettlement granted, not arrivals. Ukraine grants in 2022 (209,706) were most of the 273,413 out-of-country grants. In the year to June 2026 the ratio was about 1.1 to 1 (38,267 grants, 33,374 boat arrivals).'
@@ -107,7 +109,7 @@ cards:
             highlight: Of the 12,658 Albanians detected in 2022
           - id: home-office-2026-29000-46000-boat-arrivals-a-year
             highlight: with the highest number of arrivals in the YE December 2022 (45,774)
-      - phrase: by 2024 Britain granted 3% of Albanian claims
+      - phrase: By 2024 Britain granted 3% of Albanian claims
         quotes:
           - id: migration-observatory-2025-albanian-grants-fell-to-3pc
             highlight: In 2021 and 2022, almost half of the UK’s initial decisions on Albanian asylum applications were positive. However, this fell to just 3% in 2024
@@ -137,9 +139,10 @@ cards:
             highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first
     verification:
       status: verified
-      textHash: 021b1fe94654
-      checkedAt: 2026-12-10
+      textHash: "a950210bd807"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the semicolon before "by 2024 Britain granted 3% ..." became a full stop, so that cited phrase now starts "By", same words); no figure or source changed, and the cited phrases are intact.'
         - The researchers' finding is about all asylum claims, of which about two in five came from people who had held a visa; the heading says "many people in the boats", not most.
         - Albanians were 12,658 of 45,774 small-boat arrivals in 2022, about 28%. The 3% grant rate is for decisions made in 2024; almost half of Albanian decisions in 2021 and 2022 were grants.
         - Eritreans flee indefinite conscription as well as conflict; the heading says "war and unrest".
@@ -166,9 +169,10 @@ cards:
             highlight: A total of 162 people died in the Channel between 2018 and 2025.
     verification:
       status: verified
-      textHash: '914389177e36'
-      checkedAt: 2026-12-10
+      textHash: "318a9fe311b4"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the colon after "not shown to stop the boats on its own" became a full stop); no figure or source changed, and the cited phrases are intact.'
         - The card now claims only what a route does for the people it takes. No source in the topic tests whether opening a route draws others off the boats; the conclusion says routes will not end the crossings.
         - 'Homes for Ukraine and BN(O) had no cap; only resettlement is capped. Ukrainians could also reach the EU without a visa, so the side-by-side count is not a test of cause.'
         - Not everyone given a Ukraine visa used it; the text counts visas, not arrivals.
@@ -192,9 +196,10 @@ cards:
             highlight: This report does not conclude on value for money, given that this would rest on whether the partnership deters individuals from making illegal journeys to claim asylum in the UK.
     verification:
       status: verified
-      textHash: 07801356f773
-      checkedAt: 2026-12-10
+      textHash: "42c122281074"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The £715 million covers the Rwanda partnership and the Illegal Migration Act to June 2024. Legal challenges, then the 2024 government's decision to end it, are why no one was sent; the card claims only that it was never tested.
         - The heading is about the one third-country scheme Britain tried, not deterrence in general; returning Albanians home, a deterrent the conclusion credits, is not covered here.
   - heading: Australia's boats stopped only once it turned them back, which Britain can rarely do safely
@@ -238,9 +243,10 @@ cards:
             highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
     verification:
       status: verified
-      textHash: 54f46a88090a
-      checkedAt: 2026-12-10
+      textHash: "320fe21e8f29"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - Split from the Rwanda card, so this card shows Australia's own chart.
         - The 16 days test only whether the no-settlement rule stopped the boats at once; the rule, the start of Operation Sovereign Borders and the first turnback all came in 2013, and annual data cannot separate them. "Plausibly" matches the Kaldor Centre, which opposes offshore processing; the government called offshore processing part of a "broad chain of measures", and the text says so.
         - The 18 deaths include people who died in Australia after medical evacuation.
@@ -288,9 +294,10 @@ cards:
             highlight: Our findings also suggest that employment bans are not a strong deterrence for asylum seekers given their modest association to asylum flows.
     verification:
       status: verified
-      textHash: c776e98c6cd2
-      checkedAt: 2026-12-10
+      textHash: "dc872d143d8e"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("Ministers say work rights would draw people, but a study" became "... draw people. But a study"); no figure or source changed, and the cited phrases are intact.'
         - Asylum support covers people waiting for a first decision, for an appeal, and some who have been refused. The heading's "most" is the £4.0 billion of support within £4.9 billion of Home Office and Ministry of Justice spending.
         - '"The cheap one" rests on most people on support now waiting for an appeal or having been refused; appeals themselves cost about £102 million. The topic has no figure for what letting people work would save in support costs.'
         - Work permission is limited to the Immigration Salary List for applications made up to 26 March 2026, and to degree-level jobs (RQF level 6 or above) for applications made after; "a government list" covers both.
@@ -347,9 +354,10 @@ cards:
             highlight: However, if this Part is terminated on account of the United Kingdom or a Member State having denounced the European Convention on Human Rights or Protocols 1, 6 or 13 thereto, this Part shall cease to be in force as of the date that such denunciation becomes effective
     verification:
       status: verified
-      textHash: ad75ac563745
-      checkedAt: 2026-12-10
+      textHash: "3c09f69872d7"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the five paragraphs into seven. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The Syrian schemes averaged about 3,000 people a year. The text gives them as an example of a selective route, not as a target; the scale this viewpoint proposes is the editor's decision.
         - Refusals ending in return are shown for Albania only, a low-grant country with a long record of taking people back; "plausibly helps" matches the source's "could be a major driver".
         - '"Routes will not end the crossings while most people who need protection cannot get a place on one" states plainly what the safe-route card concedes. Whether a route large enough to divert crossings is possible is the crux "What would stop the Channel crossings".'

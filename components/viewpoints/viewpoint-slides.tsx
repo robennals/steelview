@@ -19,9 +19,9 @@ type StepCardProps = { step: RenderedStep; index: number };
 /**
  * One step of the argument, as one card. Its heading makes the point, and the
  * line under it completes the step: read card after card, the two make the
- * whole argument. A card made with a graph or quotes is just those three, the
- * line its section's only paragraph (`cardParagraphErrors`); a card without
- * one gives the rest of its section under the line.
+ * whole argument. A card made with a graph or quotes gives its section's
+ * text, in short paragraphs and bullets (`longParagraphErrors`), above it; a
+ * card without one gives the rest of its section under the line.
  */
 function StepCard({ step, index }: StepCardProps) {
   const visual = step.cardVisual;
@@ -31,8 +31,10 @@ function StepCard({ step, index }: StepCardProps) {
       <h3 className="sv-deck__heading">{step.heading}</h3>
       {visual ? (
         <>
-          <p className="sv-deck__details">{reasoning}</p>
+          <Prose html={step.html} className="sv-deck__details" />
           <ExplorableChart>
+            {/* A label over the graph, as a newspaper sets one over an exhibit. The graph's own title says what it is. */}
+            <p className="sv-deck__exhibit" aria-hidden="true">Evidence</p>
             <div className="sv-slide"><LazyChart index={index} /></div>
             <ExploreLink {...visual.panel} href={`#${visual.panel.observation}`} />
           </ExplorableChart>

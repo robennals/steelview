@@ -12,7 +12,7 @@ import {
   topicFrontmatterSchema,
 } from './schema';
 import { evidenceErrors, validateTopic } from './validate';
-import { cardParagraphErrors, cardVisualErrors, repeatedCardVisualErrors } from './walkthrough';
+import { longParagraphErrors, cardVisualErrors, repeatedCardVisualErrors } from './walkthrough';
 import { joinViewpoint, viewpointLinksSchema, type ViewpointLinks } from './viewpoint-links';
 import type { Topic, Item, Fact, Source, TopicQuote, Viewpoint } from './types';
 import { quotesChart } from './quotes';
@@ -274,7 +274,7 @@ export async function loadTopic(
   }
 
   if (options.validateIntegrity) {
-    const errors = [...validateTopic(topic), ...evidenceErrors(topic), ...repeatedCardVisualErrors(topic), ...cardParagraphErrors(topic), ...cardVisualErrors(topic), ...viewpointLinkErrors(topic)];
+    const errors = [...validateTopic(topic), ...evidenceErrors(topic), ...repeatedCardVisualErrors(topic), ...longParagraphErrors(topic), ...cardVisualErrors(topic), ...viewpointLinkErrors(topic)];
     if (errors.length > 0) {
       throw new ContentError(`Topic "${slug}" has ${errors.length} problem(s):\n  - ${errors.join('\n  - ')}`);
     }

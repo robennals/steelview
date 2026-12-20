@@ -44,9 +44,10 @@ cards:
               - it is hard to know how much restrictive measures contributed to reducing them in 2026.
     verification:
       status: verified
-      textHash: ce30d6f88d7c
-      checkedAt: 2026-12-10
+      textHash: "17f2ee319edb"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The share is of refused or withdrawn claims, and the text says "refused or withdrawn". Against refusals alone it was 34–55% for 2015–22 claims; the heading's "whose claims fail" covers both. Not being recorded leaving is an upper bound on staying.
         - '"A fall whose causes are unclear may not last" is the holder''s inference. EU first-time claims fell 27% in 2025, so part of the fall may not be Britain''s doing.'
         - Calendar 2025 (about 101,900) was just under 2002 (about 103,100); the record is 2024 and the year to September 2025, as the text says.
@@ -86,9 +87,10 @@ cards:
             highlight: "The ability to remove Albanian citizens was not new, however: Albania had long been one of the countries that accepted substantial numbers of removals and deportations from the UK."
     verification:
       status: verified
-      textHash: 6599177971b2
-      checkedAt: 2026-12-10
+      textHash: "e0c2418e803f"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - Claims are counted by every route and the source's "major driver" is about boat arrivals, so between them the card covers both. Neither counts Albanians who come without claiming and are not detected.
         - '"Counting every route" is the chart''s single line, the total of all routes; it does not show each route separately.'
         - '"Britain finds that most of its claimants are not in danger" is Britain''s own finding: almost half of Albanian decisions were grants in 2021 and 2022, 3% in 2024.'
@@ -136,9 +138,10 @@ cards:
             highlight: The decline in overall grant rates may be linked to changes introduced by the Nationality and Borders Act 2022 (NABA), which raised the standard of proof in asylum claims.
     verification:
       status: verified
-      textHash: 4d3fff9a88a1
-      checkedAt: 2026-12-10
+      textHash: "0fd9553be3cb"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - 76% was a record; the grant rate was 33% in 2018, so 42% in 2025 is above the 2018 level. Most of the fall came within nationalities, notably Afghans, Syrians, Turks and Vietnamese; the text names changed conditions and the higher bar of proof, and a changed mix of cases may also play a part.
         - In the year to June 2026, 79% of the 16,265 withdrawals were implicit, usually for missing an interview or other step; those people are not known to have left.
         - The heading's "refuses far more claims at first decision" leaves room for appeals, which the next card says succeed about two times in five.
@@ -186,9 +189,10 @@ cards:
             highlight: However, between June 2024 and June 2025, 58,000 people had their asylum claim refused. In the same period, less than 11,000 people were removed from the country.
     verification:
       status: verified
-      textHash: bd2a936cb775
-      checkedAt: 2026-12-10
+      textHash: "9a9f191095d9"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - A card of text, because it rests on a Bill. The 39% counts only appeals a judge decided, not those withdrawn or struck out.
         - The Bill's adjudicators would not have to be legally qualified, and their chair would be appointed by the Home Secretary. The text backs the Bill to cut delays and also says decisions must be right; whether the new body gets them right is the crux "Whether the new Bill will speed up removals".
         - The last sentence's two counts are from the same year, but the people removed are not only those refused that year, so they are not a removal rate; they show removals have not kept pace with refusals. The 12,568 returns are for a later year.
@@ -225,7 +229,7 @@ cards:
         quotes:
           - id: home-office-2021-more-detainees-referred-modern-slavery
             highlight: referred as a potential victim of modern slavery (from 3% to 16%)
-      - phrase: by 2022, more than 2 in 5 people held for removal were referred
+      - phrase: By 2022, more than 2 in 5 people held for removal were referred
         quotes:
           - id: home-office-2025-2-in-5-detainees-slavery-referrals
             highlight: More than 2 in 5 people detained for removal between January 2022 and September 2022, were referred as potential victims of modern slavery.
@@ -235,9 +239,10 @@ cards:
             highlight: I consider it would be prudent to consider withdrawal from ECAT and, at least, significantly amend the Modern Slavery Act 2015
     verification:
       status: verified
-      textHash: 04f367b81b2c
-      checkedAt: 2026-12-10
+      textHash: "0b6cb7cd3f2a"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the semicolon before "by 2022, more than 2 in 5 ..." became a full stop, so that cited phrase now starts "By", same words); no figure or source changed, and the cited phrases are intact.'
         - The chart counts issues raised, not what caused a release; the Home Office says it cannot say anyone was released because of an issue. The 2019 data cover people detained after immigration offences, not foreign offenders, who raise different issues.
         - An asylum claim can carry an Article 3 risk, so the 5% rights-based row is a floor, not a full count, of ECHR-based issues. The text no longer says the other rows rest on British law; slavery referrals rest on a Council of Europe trafficking treaty as well as British law.
         - The 2019 slavery share is of detentions of people held after immigration offences, and the 2022 share is of everyone detained for removal, so the text gives them as two figures, not one series.
@@ -289,9 +294,10 @@ cards:
             highlight: "The conclusion is clear: withdrawal from the ECHR would breach the B/GFA"
     verification:
       status: verified
-      textHash: 1d7bd6ae42c3
-      checkedAt: 2026-12-10
+      textHash: "54bd299cf065"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("..., and whether leaving would break the Good Friday Agreement is disputed" became a sentence of its own, "And whether leaving ..."); no figure or source changed, and the cited phrases are intact.'
         - The 3% is foreign offenders only (2015/16 to 2020/21), and the text now says so and that no one counts everyone the ECHR alone keeps here. The 70% is of foreign offenders' human-rights appeals allowed from April 2016 to November 2021. The text limits "most such wins" to foreign offenders, whom the 70% covers. The Bill's impact assessment expects 11,700 more family-life refusals, so family-life cases reach well beyond offenders.
         - The card now concedes that leaving and changing the Acts behind the Refugee Convention could free third-country removals, the largest gain the rival plan seeks, and answers only that no one knows whether such removals would stop crossings. That is the crux "What would stop the Channel crossings".
         - Either side can end the police cooperation part on twelve months' notice for any reason; leaving the ECHR gives the EU a stated ground. Wolfson judges the consequences "more likely to be political than legal".
@@ -327,9 +333,10 @@ cards:
             highlight: the fall of the Assad regime in December 2024
     verification:
       status: verified
-      textHash: 6ed312aba306
-      checkedAt: 2026-12-10
+      textHash: "e649002957ea"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split the two paragraphs into four. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
         - The conclusion now says the plan has no proven way to raise returns to countries that will not take their people back; 49% of UK returns in 2025 were to countries without a formal deal.
         - The Syrian grant rate is for new decisions; it says nothing about holders of protection leaving after a review, and the text says the review depends on returns.
         - The topic has no figure for the share of claims from nationalities that are both mostly refused and returnable; Sudanese and Eritreans together were about 30% of boat arrivals in the year to June 2026.

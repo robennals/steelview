@@ -38,9 +38,10 @@ cards:
         href: "#chart-case-methods/id-would-not-reach"
     verification:
       status: verified
-      textHash: "f73e3ac772e7"
-      checkedAt: 2026-12-10
+      textHash: "4c2d24028fc8"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the three findings of rare impersonation became bullets between the opening line and the closing sentence on the 20 cases. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The Supreme Court upheld Indiana's law anyway, citing cases elsewhere and public confidence. Every count here is of detected cases; whether undetected impersonation is large is the how-much-goes-undetected crux. One later working paper finds strict ID raises confidence; whether it does is the does-id-raise-confidence crux.
   - heading: Non-citizen votes found are far too few to justify demanding papers from every citizen
     visual:
@@ -70,9 +71,10 @@ cards:
             highlight: "The Office of the Texas Secretary of State today referred 117 cases to the Office of the Attorney General for investigation of potential noncitizen voting."
     verification:
       status: verified
-      textHash: "7d7dca02798a"
-      checkedAt: 2026-12-10
+      textHash: "393e33b308bd"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("Even when Texas checked" became "But even when Texas checked"); no figure or source changed, and the cited phrases are intact.'
         - The federal database can flag only people some federal record shows as non-citizens, so the Texas check shares the blind spot of every count; the card says "only the cases records show" and uses the 0.015% as a ceiling on what records show, not as a count of all non-citizens. No confirmed count of the 117 referrals has been published.
   - heading: In Kansas, demanding papers blocked far more citizens than non-citizens
     visual:
@@ -106,9 +108,10 @@ cards:
             highlight: "Obtaining a document from another person constitutes an additional step in the voter registration process, which increases the costs of voting."
     verification:
       status: verified
-      textHash: "d5919a9e9b59"
-      checkedAt: 2026-12-10
+      textHash: "300ebf638189"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The 39 non-citizens are those confirmed on the rolls from 1999 to 2013, before the rule. About half the 31,089 applied at motor-vehicle offices, which may mean some held papers that were never passed on; the court found no evidence on how many lacked a document, which is the could-blocked-applicants-have-complied crux.
   - heading: Texas's ID-number rule for mail ballots cost thousands of voters their vote
     visual:
@@ -149,9 +152,10 @@ cards:
             highlight: "1.5% of returned mail ballots rejected"
     verification:
       status: verified
-      textHash: "f8acf72e2f88"
-      checkedAt: 2026-12-10
+      textHash: "d2d3b5ff357a"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("found, but how the rule" became "found. But how the rule"; "While Georgia''s switch ... did not raise its rejections, Texas shows" became "Georgia''s switch ... did not raise its rejections. But Texas shows"); no figure or source changed, and the cited phrases are intact.'
         - The 90% covers one primary; Texas mail voting is limited to groups such as over-65s. Texas's later rejection figures are not split by reason, so the card states the November rate without blaming all of it on the rule. Texas's 2024 rate was 3.5%.
         - Georgia's 3.1% in 2018 and 1.5% in 2022 do not show the ID-number switch caused the fall; a plurality of Georgia officials said the new check did not reduce rejections. The card claims only that rejections did not rise.
   - heading: The burden falls hardest on young and non-white citizens
@@ -182,9 +186,10 @@ cards:
               - "In Kansas, the reduction in turnout for people registered to vote within 1 year prior to Election Day 2008 was 5.2 percentage points larger in size than for people registered to vote for 20 years or longer prior to Election Day 2008."
     verification:
       status: verified
-      textHash: "8754d667c5bf"
-      checkedAt: 2026-12-10
+      textHash: "633f2c62dba8"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into an opening line and two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The survey of documents was commissioned by voting-access groups. The card does not claim a racial turnout drop; its race gap rests on documents. "Young" rests on the Kansas and Tennessee turnout study.
   - heading: Records checks flag many citizens, so a flag must start a question, not end a registration
     visual:
@@ -215,9 +220,10 @@ cards:
             highlight: "Of those, citizenship was proven for 506 because passport information was added to SAVE after the state’s initial run."
     verification:
       status: verified
-      textHash: "966b28495246"
-      checkedAt: 2026-12-10
+      textHash: "665067c9520b"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs and two bullets for the Denton County and statewide Texas figures. Re-read against the previous text: every claim, qualifier and concession is unchanged ("papers, but many" became "papers. But many"); no figure or source changed, and the cited phrases are intact.'
         - Denton County also found 14 of the 84 had said on their forms they were not citizens. Not every one of the 56 cancelled is known to be a citizen; they were cancelled for silence, not shown to be non-citizens. Some non-citizens are missed by records too, as in Maricopa County, where licence records wrongly listed eight as citizens.
   - heading: So keep the sworn statement of citizenship, and back it with records checks that give notice
     citations:
@@ -243,8 +249,9 @@ cards:
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
     verification:
       status: verified
-      textHash: "f1a66255a8a0"
-      checkedAt: 2026-12-10
+      textHash: "97d3bb24d1ae"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into five short paragraphs, one per recommendation. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The Texas figure is about mail voters asked to vote again in person, not voters without ID at the polls, so the text says "plausibly". Louisiana ended its polling-place affidavit option in 2026.
         - Texas already sent notices before cancelling; the remedy differs by checking fuller records, such as passports, before any notice. Whether silence alone should ever end a registration is listed for the editor.

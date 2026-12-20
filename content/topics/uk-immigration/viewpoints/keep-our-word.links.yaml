@@ -5,9 +5,10 @@
 summary:
   verification:
     status: verified
-    textHash: ec8569912eab
-    checkedAt: 2026-12-10
+    textHash: "c3d6af690456"
+    checkedAt: 2026-12-18
     notes:
+      - 'Readability pass (2026-12-18): the semicolon became a full stop, making two sentences. Nothing was cut; every claim is unchanged.'
       - The cards cite what the summary claims; May 2025 is when the Immigration White Paper announced the longer wait, the cut-off the government itself uses for care workers.
 cards:
   - heading: About 2.2 million people were on a path to settlement the state set out
@@ -76,9 +77,10 @@ cards:
             highlight: a partner who arrives with the principal applicant will continue to be able to settle at the same time, provided they meet the relevant requirements
     verification:
       status: verified
-      textHash: dcce24019616
-      checkedAt: 2026-12-10
+      textHash: "e627478677bc"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into two paragraphs (the decision and the government''s reason; who keeps five years and who waits ten). Re-read against the previous text: the wording is unchanged apart from the break, so every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The government response (CP 1707, 2 November 2026) replaced the November 2025 proposal. It dropped the proposed fifteen-year wait for jobs below degree level. The Skilled Worker settlement rules in HC 791 take effect on 27 January 2027.
         - '"So will the partners": the response lets a partner who arrives with the worker settle at the same time as the worker, so on the ten-year path, ten years.'
         - '"Some NHS and school staff": the permanent five-year route covers public-sector health and education jobs at degree level; the response also gives a one-off five-year route to staff below degree level on national pay scales who came before May 2025. Refugees and partners of British citizens are left out of the list; their terms are set elsewhere in the response.'
@@ -116,9 +118,10 @@ cards:
               - SW 25.1. If the decision maker is satisfied all the suitability and eligibility requirements for settlement as a Skilled Worker are met, the applicant will be granted settlement, otherwise the application will be refused.
     verification:
       status: verified
-      textHash: "f46be5530449"
-      checkedAt: 2026-12-10
+      textHash: "3e64c5366689"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (the 2006 change; the 2008 ruling and how today''s change differs; whether today''s rules were a promise). Re-read against the previous text: the wording is unchanged apart from the breaks, so every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The court weighed the unfairness against the public interest and found none that outweighed it; the text now says so, and grants that the 2006 change could leave people unable to stay at all, which is harsher than a longer wait.
         - 'The rules are quoted from Appendix Skilled Worker as it stood before the May 2025 White Paper (GOV.UK page updated 12 March 2025, archived 28 March 2025): "Skilled Worker is a route to settlement", five years'' continuous residence, and "will be granted settlement" once the requirements are met. That is the Immigration Rules'' own wording, stronger than the GOV.UK guidance, which says a worker "may be able to apply"; both are on the card.'
         - '"No court has yet said whether that is a promise too" states the open legal question. The 2008 ruling turned on a "clear representation" the court read in that scheme''s papers, that the terms on joining would last; the text says so, and today''s rules contain no such statement. The government''s own response notes that, without transitional provisions, applications are ordinarily decided under the rules in force at the time.'
@@ -159,9 +162,10 @@ cards:
             highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: "e14fb2cb926a"
-      checkedAt: 2026-12-10
+      textHash: "851129658f40"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): split into three paragraphs (skilled workers; care workers and their pay; the government''s own words and the fiscal concession), with the semicolon before "pay has risen since" made a full stop. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - '"Half of care workers on the visa earned under £23,100" is read off the card''s chart: the 2023/24 median of care workers and home carers on the Health and Care visa with payroll earnings, part-time work included, which the text now says. Pay has risen since, with the legal minimum wage, so the share under £25,000 today is likely lower; no source gives it. The heading no longer says "many" care workers, only that the wait includes care workers below the threshold.'
         - The UK full-time median was £37,430 in April 2024, so the £50,271 line is about a third above it.
         - '"Paid under £50,271" is the general rule; workers in the public-service and transitional groups named on card 2 keep five years whatever they earn above their own threshold.'
@@ -192,9 +196,10 @@ cards:
             highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
     verification:
       status: verified
-      textHash: 99c8ae7fe6a0
-      checkedAt: 2026-12-10
+      textHash: "215391230ab1"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the paragraph became four bullets, one per cost (tied to the employer; child poverty; fees; benefits). Re-read against the previous text: the wording is unchanged apart from the breaks, so every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The fee figures are the Migration Observatory's, for a single applicant on a three-year Skilled Worker visa, excluding the employer's Immigration Skills Charge.
         - The card now leads with the harms a holder fears most. The Migration Observatory says permanent residents have more bargaining power than workers tied to their employers; the same passage finds the evidence on whether a longer wait helps or hinders integration mixed. The Home Affairs Committee found the plan likely to mean more child poverty "no matter how the policy is applied".
         - Cut, because each was unsourced or did not earn its place - "A longer wait does not force anyone to leave", which has no source for every route, and the point that the health charge is set at an average payer's use, which did not say why it mattered.
@@ -233,9 +238,10 @@ cards:
             highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
     verification:
       status: verified
-      textHash: "9e2599da3555"
-      checkedAt: 2026-12-10
+      textHash: "a20487978315"
+      checkedAt: 2026-12-18
       notes:
+        - 'Readability pass (2026-12-18): the first and third paragraphs were each split (the remedy, then what rules must mean; the MPs'' finding on protection, then their judgment on pre-2021 arrivals and its concession, then the cost of the remedy). In the last paragraph, "; raising it afterwards is not a saving but a broken deal" became ". Raising it afterwards is a broken deal, not a saving", the same claim. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
         - The remedy's cut-off is May 2025, when the White Paper announced the change. The text no longer says the government "already accepts this for some", since it says its protections for named groups "do not create a wider exemption"; it rests the point on the government's own reason for the May 2025 date, that later arrivals would have been aware of the change, which applies to everyone who came before it.
         - The Home Affairs Committee drew its line at people who arrived before 2021, and accepted that some later arrivals must wait longer. The text now says both, quotes the "precedent" half of the "common" finding, and answers with the viewpoint's value judgement. It grants the cost of the remedy, more settlements in the next few years than the government wants; no source gives how many of the 2.2 million the new rules move to ten years.
         - The last paragraph answers the rival's fiscal case for a longer wait as a value, not a fact. "Rules must mean what they say, in the sense people reasonably took them" is the editor's wording and a value statement; no source shows how migrants understood the rules.
