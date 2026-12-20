@@ -22,29 +22,33 @@ export function MarkerShape({
   cy,
   r,
   className,
+  status,
 }: {
   shape: MarkerShapeName;
   cx: number;
   cy: number;
   r: number;
   className?: string;
+  /** A line chart's point status (`estimate`, `forecast`…), for styling the marker. */
+  status?: string;
 }) {
   const round = (n: number) => Math.round(n * 100) / 100;
-  if (shape === 'circle') return <circle className={className} cx={cx} cy={cy} r={r} />;
+  const shared = { className, 'data-status': status };
+  if (shape === 'circle') return <circle {...shared} cx={cx} cy={cy} r={r} />;
   if (shape === 'square') {
     const half = (r * SQRT_PI) / 2;
-    return <rect className={className} x={round(cx - half)} y={round(cy - half)} width={round(half * 2)} height={round(half * 2)} />;
+    return <rect {...shared} x={round(cx - half)} y={round(cy - half)} width={round(half * 2)} height={round(half * 2)} />;
   }
   if (shape === 'diamond') {
     const d = (r * SQRT_PI) / Math.SQRT2;
-    return <polygon className={className} points={[[cx, cy - d], [cx + d, cy], [cx, cy + d], [cx - d, cy]].map(p => p.map(round).join(',')).join(' ')} />;
+    return <polygon {...shared} points={[[cx, cy - d], [cx + d, cy], [cx, cy + d], [cx - d, cy]].map(p => p.map(round).join(',')).join(' ')} />;
   }
   // Equilateral triangle of the same area, its centroid on the point.
   const side = r * Math.sqrt((4 * Math.PI) / Math.sqrt(3));
   const height = (side * Math.sqrt(3)) / 2;
   return (
     <polygon
-      className={className}
+      {...shared}
       points={[[cx, cy - (2 * height) / 3], [cx + side / 2, cy + height / 3], [cx - side / 2, cy + height / 3]].map(p => p.map(round).join(',')).join(' ')}
     />
   );

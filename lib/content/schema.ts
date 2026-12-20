@@ -266,6 +266,12 @@ export const seriesBreakSchema = z.object({
   label: z.string().min(1),
   /** What actually changed, in the source's own terms. */
   note: z.string().min(1),
+  /**
+   * The lines whose measurement changed, by name. Absent means every line on
+   * the chart. Only these lines are drawn dashed across the change, so a line
+   * from another source that did not change keeps its solid stroke.
+   */
+  lines: z.array(z.string().min(1)).min(1).optional(),
 });
 
 /**
@@ -359,6 +365,12 @@ export const comparisonChartSchema = z.object({
   domainMax: z.number().positive().optional(),
   sources: z.array(z.number().int().positive()).min(1),
   note: z.string().optional(),
+  /**
+   * Why rows that are all dates are not drawn as a line. Dated rows are change
+   * over time, which a `series` draws (validate.ts rejects them here without
+   * this); set it only when the dates are not points on one timeline.
+   */
+  notATimeSeries: z.string().min(1).optional(),
   /**
    * The published table the values are read from, when no quote can hold
    * them all: "EAVS 2024 Overview Table 1, column C4a". Lets `check:figures`
@@ -785,6 +797,12 @@ export const barChartFigureSchema = z
     sort: z.enum(['value', 'none']).optional(),
     domainMax: z.number().positive().optional(),
     /**
+     * Why rows that are all dates are not drawn as a line. Dated rows are change
+     * over time, which a `series` draws (validate.ts rejects them here without
+     * this); set it only when the dates are not points on one timeline.
+     */
+    notATimeSeries: z.string().min(1).optional(),
+    /**
      * Two or more measures per row, in the same unit: each row then gives
      * `values` (series key → number) instead of `value`. Drawn side by side,
      * never stacked, so no measure is read as a part of another.
@@ -828,6 +846,12 @@ export const barChartFigureSchema = z
 export const compositionBarFigureSchema = z.object({
   kind: z.literal('compositionBar'),
   ...figureBase,
+  /**
+   * Why rows that are all dates are not drawn as a line. Dated rows are change
+   * over time, which a `series` draws (validate.ts rejects them here without
+   * this); set it only when the dates are not points on one timeline.
+   */
+  notATimeSeries: z.string().min(1).optional(),
   categories: z.array(z.object({ key: slugId, label: z.string().min(1) })).min(2),
   rows: z
     .array(

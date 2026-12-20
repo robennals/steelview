@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { ChartAbout, MarkerCards, MarkerKey, MarkerLane, SourceLine, formatDate, groupMarkers, numberMarkers, type MarkerEvent, type NumberedMarker, type PlacedGroup, type SourceCredit } from '@/components/report';
+import { MarkerShape, shapeForSlot } from '@/components/report/marker-shape';
 import { ChartViewToggle } from './chart-view-toggle';
 import { GlossaryTerm } from './glossary-term';
 import type { ChartPreview } from './comparison-chart';
@@ -31,8 +32,9 @@ import {
   plotReadingId,
   plottedReadings,
   readingRows,
+  bridgeMarkerAt,
+  crossesBreak,
   seriesSlots,
-  seriesStrokeDash,
   tickLabelWidth,
   unmeasuredSpan,
   PREVIEW_VARIANTS,
@@ -109,6 +111,10 @@ function Plot({
   const forecastLabel = layout.forecastX !== null ? zoneLabelPlacement(layout.forecastX, right, FORECAST_LABEL, g.fontSize) : null;
   const bottom = g.top + g.plotHeight;
   const placed = markers?.groups;
+  // A measurement change's number, by its date, for the marker that ends each bridge across it.
+  const breakSize = g.markerRadius * 2.6;
+  const drawnBreaks: Array<{ period: string; x: number; y: number }> = [];
+  const breakNumbers = new Map((placed ?? []).flatMap(group => group.members).filter(m => m.event.kind === 'method').map(m => [m.event.date, m.number]));
   const secondAxis = layout.secondAxis;
   const ownAxisLine = partner ? soleLine(layout.lines, 'left') : undefined;
   const secondAxisLine = partner ? soleLine(layout.lines, 'right') : undefined;
@@ -230,7 +236,7 @@ function Plot({
           {/* A bridge is the step across a break: same colour, dashed and
               faded, so the eye reads "these two ends are not the same
               measurement" instead of one continuous trend. */}
-          {line.bridges.map(([from, to], i) => (
+          {line.bridges.map(({ from, to }, i) => (
             <line
               key={`bridge-${i}`}
               className="sv-chart__bridge"
@@ -241,16 +247,14 @@ function Plot({
               vectorEffect="non-scaling-stroke"
             />
           ))}
-          {/* Estimates and forecasts are dotted. A line whose slot is already
-              dashed keeps its dash, faded, and its hollow markers carry the cue. */}
+          {/* Estimates and forecasts are dotted; only a bridge is dashed. */}
           {line.runs.map((run, i) => (
             <g key={`run-${i}`}>
               <path
                 className="sv-chart__line"
                 data-kind={run.kind === 'measured' ? undefined : run.kind}
                 d={pathFor(run.points)}
-                strokeDasharray={seriesStrokeDash(line.slot) ?? (run.kind === 'measured' ? undefined : '1 3')}
-                opacity={run.kind !== 'measured' && seriesStrokeDash(line.slot) ? 0.6 : undefined}
+                strokeDasharray={run.kind === 'measured' ? undefined : '1 3'}
                 vectorEffect="non-scaling-stroke"
               />
               <path
@@ -260,26 +264,42 @@ function Plot({
               />
             </g>
           ))}
-          {line.hollow.filter(p => p !== line.last).map(p => (
-            <circle
-              key={`hollow-${p.point.period}`}
-              className="sv-chart__hollow"
-              cx={p.x}
-              cy={p.y}
-              r={g.markerRadius - 1}
-              vectorEffect="non-scaling-stroke"
-            />
+          {/* A line's markers take its slot's shape, its cue beside colour; a
+              dash never tells lines apart, as it means a measurement change. */}
+          {/* A sparse line has a dot on every measured value, so the reader
+              sees where the data is and that the line between is only drawn. */}
+          {line.dots.filter(p => p !== line.last).map(p => (
+            <MarkerShape key={`dot-${p.point.period}`} className="sv-chart__dot" shape={shapeForSlot(line.slot)} cx={p.x} cy={p.y} r={g.markerRadius - 0.5} />
           ))}
-          <circle
+          {line.hollow.filter(p => p !== line.last).map(p => (
+            <MarkerShape key={`hollow-${p.point.period}`} className="sv-chart__hollow" shape={shapeForSlot(line.slot)} cx={p.x} cy={p.y} r={g.markerRadius - 1} />
+          ))}
+          <MarkerShape
             className="sv-chart__end"
-            data-status={line.last.point.status}
+            status={line.last.point.status}
+            shape={shapeForSlot(line.slot)}
             cx={line.last.x}
             cy={line.last.y}
             r={g.markerRadius}
-            vectorEffect="non-scaling-stroke"
           />
         </g>
       ))}
+
+      {/* Every dash ends in its measurement change's marker, numbered as in
+          the row under the chart, so no dashed stretch goes unexplained. */}
+      {layout.lines.flatMap(line => line.bridges.map(bridge => {
+        const number = breakNumbers.get(bridge.period);
+        const { x, y } = bridgeMarkerAt(bridge, g.markerRadius + breakSize / 2 + 1);
+        // Lines that meet where they cross the same change share one square.
+        if (drawnBreaks.some(other => other.period === bridge.period && Math.hypot(other.x - x, other.y - y) < breakSize)) return [];
+        drawnBreaks.push({ period: bridge.period, x, y });
+        return (
+          <g key={`break-${line.name}-${bridge.period}`} className="sv-chart__break-marker" aria-hidden="true">
+            <rect x={x - breakSize / 2} y={y - breakSize / 2} width={breakSize} height={breakSize} rx={1.5} />
+            {number !== undefined && <text x={x} y={y} fontSize={breakSize * 0.72} textAnchor="middle" dominantBaseline="central">{number}</text>}
+          </g>
+        );
+      }))}
 
       {/* Each observation's part of the plot, of which only the shown one is drawn. */}
       {marks.map(({ id, mark }) => {
@@ -558,6 +578,7 @@ function Reading({
   const firstForecast = forecasts.map(point => point.period).sort(comparePeriods)[0];
   const unmeasured = unmeasuredSpan(series);
   const window = focusWindow(series);
+  const bridged = drawn.filter(({ line }) => crossesBreak(series, line));
   const statusSentence = [
     estimates > 0 ? `${estimates} value${estimates === 1 ? ' is an estimate or provisional' : 's are estimates or provisional'}` : null,
     forecasts.length > 0 ? `${forecasts.length} ${forecasts.length === 1 ? 'is a forecast' : 'are forecasts'} from ${formatDate(firstForecast)}` : null,
@@ -572,8 +593,8 @@ function Reading({
     hasOwnSpans(series)
       ? `Each line runs its own source's published range: ${drawn.map(({ line }) => `${line.name}, ${spanText(lineSpan(series, line))}`).join('; ')}.`
       : null,
-    series.breaks.length > 0
-      ? `Dashed segments cross ${series.breaks.length} definitional break${series.breaks.length === 1 ? '' : 's'} in the source.`
+    bridged.length > 0
+      ? `A dashed stretch of ${bridged.length === drawn.length ? 'the line' : bridged.map(({ line }) => line.name).join(', ')} crosses a measurement change, so its two ends were not measured the same way.`
       : null,
     markers.length > 0 && !preview
       ? `${markers.length} dated ${markers.length === 1 ? 'event or measurement change is' : 'events and measurement changes are'} numbered under the graph, and each number opens its details.`
@@ -647,8 +668,8 @@ function Reading({
                 style={{ color: `var(--sv-series-${slots.get(line.name) ?? 1})` }}
               >
                 <svg className="sv-chart__swatch" viewBox="0 0 20 8" aria-hidden="true" focusable="false">
-                  <line x1="1" y1="4" x2="19" y2="4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeDasharray={seriesStrokeDash(slots.get(line.name) ?? 1)} />
-                  <circle cx="10" cy="4" r="3" fill="currentColor" />
+                  <line x1="1" y1="4" x2="19" y2="4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+                  <MarkerShape shape={shapeForSlot(slots.get(line.name) ?? 1)} cx={10} cy={4} r={3} className="sv-chart__swatch-mark" />
                 </svg>
                 <span className="sv-chart__key-name">{line.glossary ? <GlossaryTerm term={line.glossary}>{line.name}</GlossaryTerm> : line.name}{spanSuffix(series, line)}{axis === 'right' && reading.alongsideAxis !== 'left' && ' (right axis)'}</span>
               </li>
@@ -673,7 +694,8 @@ function Reading({
           )}
         </>)}
 
-      {!preview && <MarkerKey markers={markers} />}
+      {/* Each line style used is named in a key, so a dash or a dot never has to be guessed at. */}
+      {!preview && <MarkerKey markers={markers} dashed={bridged.length > 0} />}
       {!preview && (estimates > 0 || forecasts.length > 0) && (
         <p className="sv-chart__annotation-key">
           {estimates > 0 && 'Dotted: estimates or provisional values. '}

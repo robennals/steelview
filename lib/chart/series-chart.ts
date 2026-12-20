@@ -1,6 +1,6 @@
 import { comparePeriods, normalizePeriod, periodToYear, periodYear } from '@/lib/content/period';
 import type { ObservationMark } from '@/lib/content/types';
-import type { Series, SeriesLine, SeriesPoint, SeriesReading } from '@/lib/content/types';
+import type { Series, SeriesBreak, SeriesLine, SeriesPoint, SeriesReading } from '@/lib/content/types';
 
 /**
  * Everything about a series chart that is arithmetic rather than markup:
@@ -351,9 +351,9 @@ export function seriesSlots(series: Series): Map<string, number> {
   return slots;
 }
 
-/** A second, non-colour cue once a chart has more than three lines. */
-export function seriesStrokeDash(slot: number): string | undefined {
-  return [undefined, undefined, undefined, undefined, '8 3', '4 2', '10 3 2 3', '2 3'][slot];
+/** The breaks a line crosses: those naming it, and those naming no line, which apply to every line. */
+export function breaksFor(breaks: SeriesBreak[], lineName: string): SeriesBreak[] {
+  return breaks.filter(gap => !gap.lines || gap.lines.includes(lineName));
 }
 
 /* ------------------------------------------------------------------ layout */
@@ -368,6 +368,9 @@ export type RunKind = 'measured' | 'estimate' | 'forecast';
 
 export type PlottedRun = { kind: RunKind; points: PlottedPoint[] };
 
+/** The dashed step between the last point before a break and the first after it. */
+export type Bridge = { from: PlottedPoint; to: PlottedPoint; period: string };
+
 export type PlottedLine = {
   name: string;
   slot: number;
@@ -375,10 +378,12 @@ export type PlottedLine = {
   axis: 'left' | 'right';
   /** Contiguous stretches of the line, split at breaks and wherever the drawing changes kind. */
   runs: PlottedRun[];
-  /** The segments that step across a break — drawn dashed, never as smooth line. */
-  bridges: Array<[PlottedPoint, PlottedPoint]>;
-  /** Estimate and provisional points, drawn as hollow circles when the reading is sparse enough to mark points. */
+  /** The segments that step across a break — drawn dashed, never as smooth line, each ending in its break's marker. */
+  bridges: Bridge[];
+  /** Estimate and provisional points, drawn as hollow markers when the reading is sparse enough to mark points. */
   hollow: PlottedPoint[];
+  /** Measured points, each drawn as a dot when the line is sparse enough for dots to stay apart (`DOT_LIMIT`). */
+  dots: PlottedPoint[];
   last: PlottedPoint;
   /** In a stacked reading, the band the line fills: its own points along the top, and the total of the lines below along the floor. */
   band?: { top: PlottedPoint[]; floor: PlottedPoint[] };
@@ -446,6 +451,13 @@ export function drawnLines(series: Pick<Series, 'readings'>, reading: SeriesRead
 /** Hollow markers are drawn only when a reading is sparse enough that points read as points. */
 export const HOLLOW_MARKER_LIMIT = 120;
 
+/**
+ * A line with at most this many points in view has a dot on every measured
+ * point, so a reader can see which periods were measured and that the line
+ * between them is drawn, not data. Thirty stay apart on a phone's plot.
+ */
+export const DOT_LIMIT = 30;
+
 export function runKind(point: SeriesPoint): RunKind {
   if (point.status === 'forecast') return 'forecast';
   return point.status ? 'estimate' : 'measured';
@@ -471,9 +483,9 @@ const KIND_RANK: Record<RunKind, number> = { measured: 0, estimate: 1, forecast:
 export function splitRuns(
   points: PlottedPoint[],
   breakPeriods: string[]
-): { runs: PlottedRun[]; bridges: Array<[PlottedPoint, PlottedPoint]> } {
+): { runs: PlottedRun[]; bridges: Bridge[] } {
   const runs: PlottedRun[] = [];
-  const bridges: Array<[PlottedPoint, PlottedPoint]> = [];
+  const bridges: Bridge[] = [];
   let run: PlottedRun | null = null;
 
   for (const plotted of points) {
@@ -482,13 +494,13 @@ export function splitRuns(
       continue;
     }
     const previous: PlottedPoint = run.points[run.points.length - 1];
-    const crossed = breakPeriods.some(
+    const crossed = breakPeriods.find(
       (period) =>
         comparePeriods(previous.point.period, period) < 0 &&
         comparePeriods(period, plotted.point.period) <= 0
     );
-    if (crossed) {
-      bridges.push([previous, plotted]);
+    if (crossed !== undefined) {
+      bridges.push({ from: previous, to: plotted, period: crossed });
       runs.push(run);
       run = { kind: runKind(plotted.point), points: [plotted] };
       continue;
@@ -700,20 +712,20 @@ export function layoutReading(
   const y = scale(ticks);
   const y2 = scale(secondTicks);
 
-  const breakPeriods = series.breaks.map((b) => b.period);
   const markPoints = shown.reduce((n, points) => n + points.length, 0) <= HOLLOW_MARKER_LIMIT;
 
   const lines: PlottedLine[] = drawn.map(({ line, axis }, index) => {
     const yOf = axis === 'right' ? y2 : y;
     const plotted = shown[index].map((point, j) => ({ x: x(point.period), y: yOf(point.value + floorOf(index, j)), point }));
-    const { runs, bridges } = splitRuns(plotted, breakPeriods);
+    const { runs, bridges } = splitRuns(plotted, breaksFor(series.breaks, line.name).map((b) => b.period));
     return {
       name: line.name,
       slot: slots.get(line.name) ?? 1,
       axis,
       runs,
       bridges,
-      hollow: markPoints ? plotted.filter((p) => runKind(p.point) === 'estimate') : [],
+      hollow: markPoints || plotted.length <= DOT_LIMIT ? plotted.filter((p) => runKind(p.point) === 'estimate') : [],
+      dots: plotted.length <= DOT_LIMIT ? plotted.filter((p) => runKind(p.point) !== 'estimate') : [],
       last: plotted[plotted.length - 1],
       ...(floors ? { band: { top: plotted, floor: shown[index].map((point, j) => ({ x: x(point.period), y: yOf(floorOf(index, j)), point })) } } : {}),
     };
@@ -951,4 +963,27 @@ export function seriesTable(series: Series): { columns: TableColumn[]; rows: Tab
     .map(([period, cells]) => ({ period, cells }));
 
   return { columns, rows };
+}
+
+/**
+ * Whether a line is drawn dashed anywhere: it crosses a break that applies to
+ * it, with a point on each side. Then the chart's key says what a dash means.
+ */
+export function crossesBreak(series: Pick<Series, 'breaks'>, line: SeriesLine): boolean {
+  return breaksFor(series.breaks, line.name).some(gap =>
+    line.points.some(p => comparePeriods(p.period, gap.period) < 0) &&
+    line.points.some(p => comparePeriods(p.period, gap.period) >= 0));
+}
+
+/**
+ * Where a bridge's break marker sits on it: just short of the bridge's end,
+ * clear of the dot there, so the dash visibly ends in the marker; or at its
+ * middle when the bridge is too short for that.
+ */
+export function bridgeMarkerAt(bridge: Bridge, clearance: number): { x: number; y: number } {
+  const dx = bridge.to.x - bridge.from.x;
+  const dy = bridge.to.y - bridge.from.y;
+  const length = Math.hypot(dx, dy);
+  const t = length > 3 * clearance ? 1 - clearance / length : 0.5;
+  return { x: bridge.from.x + dx * t, y: bridge.from.y + dy * t };
 }
