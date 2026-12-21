@@ -213,13 +213,25 @@ export function MarkerCards({ markers, groups, cardsId }: { markers: NumberedMar
 }
 
 /** Says what the two kinds of marker are, naming only the kinds this chart has. */
-export function MarkerKey({ markers }: { markers: NumberedMarker[] }) {
+/**
+ * `dashed`: a line on the chart is dashed across a measurement change, ending
+ * in its numbered square, so the key says what the dash means.
+ */
+export function MarkerKey({ markers, dashed = false }: { markers: NumberedMarker[]; dashed?: boolean }) {
   const has = (kind: MarkerKind) => markers.some(m => kindOf(m) === kind);
   if (markers.length === 0) return null;
   return (
     <p className="sv-marker-key">
       {has('event') && <span className="sv-marker-key__item"><i className="sv-marker-key__swatch" data-kind="event" aria-hidden="true" />Events</span>}
-      {has('method') && <span className="sv-marker-key__item"><i className="sv-marker-key__swatch" data-kind="method" aria-hidden="true" />Measurement changes</span>}
+      {has('method') && (dashed
+        ? <span className="sv-marker-key__item">
+          <svg className="sv-marker-key__dash" viewBox="0 0 30 10" aria-hidden="true" focusable="false">
+            <line x1="1" y1="5" x2="20" y2="5" />
+            <rect x="21" y="1" width="8" height="8" rx="1" />
+          </svg>
+          Measurement changes: a line is dashed across one
+        </span>
+        : <span className="sv-marker-key__item"><i className="sv-marker-key__swatch" data-kind="method" aria-hidden="true" />Measurement changes</span>)}
       <span>Choose a number to read about it.</span>
     </p>
   );

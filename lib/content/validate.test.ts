@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { compositionSumError, evidenceErrors, normaliseQuote, validateTopic } from './validate';
+import { compositionSumError, datedRowsErrors, DATED_LABEL, evidenceErrors, normaliseQuote, validateTopic } from './validate';
 import type { Topic, Fact, Viewpoint, Crux, Series, FigureKind, FigureOf, TopicQuote } from './types';
 import { figureExamplesFact, figureExamplesTopic } from './__fixtures__/figure-examples';
 import { factSources } from './sources';
@@ -1418,4 +1418,25 @@ test('a chart held in reserve is checked as one in use is', () => {
   assert.ok(validateTopic(t).includes('chart delta: unknown source reference delta-9'), validateTopic(t).join('\n'));
   t.extraCharts = [fact({ id: 'alpha' })];
   assert.ok(validateTopic(t).includes('chart alpha: is in both charts/ and extra-charts/'));
+});
+
+test('a bar chart whose rows are all dates must be a line chart, unless it says why not', () => {
+  const dated = ['2024', 'March 2026', 'April 2026 (blockade from 13 April)', '2022-23', '2026-27 (plan)', 'Year to June 2025', 'April 2007 to March 2009', 'FY2024', '1898, new constitution adopted'];
+  for (const label of dated) assert.ok(DATED_LABEL.test(label), label);
+  const undated = ['Texas statewide, March 2022', 'Arrived before 1971', 'Bush 2006–08: approvers', 'United Kingdom', '18 to 24', '2,000 or more'];
+  for (const label of undated) assert.ok(!DATED_LABEL.test(label), label);
+  const rows = [{ label: '2023' }, { label: '2024' }];
+  assert.equal(datedRowsErrors(rows, undefined, 'chart x:').length, 1);
+  assert.match(datedRowsErrors(rows, undefined, 'chart x:')[0], /^chart x: every row is a date/);
+  assert.deepEqual(datedRowsErrors(rows, 'Each date is a separate court case.', 'chart x:'), []);
+  assert.deepEqual(datedRowsErrors([{ label: '2024' }], undefined, 'chart x:'), []);
+  assert.deepEqual(datedRowsErrors([{ label: '2024' }, { label: 'Germany' }], undefined, 'chart x:'), []);
+});
+
+test('a break naming a line no reading draws is reported', () => {
+  const t = topicWithSeries({
+    breaks: [{ period: '1992', label: 'method change', note: 'the source changed basis', lines: ['No such line'] }],
+  });
+  const errors = validateTopic(t);
+  assert.ok(errors.some((e) => e.includes('names line "No such line"')), errors.join('\n'));
 });

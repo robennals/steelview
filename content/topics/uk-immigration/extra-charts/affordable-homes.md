@@ -19,6 +19,7 @@ series:
   breaks:
     - period: '2012'
       label: Affordable rent introduced
+      lines: [All affordable homes]
       note: >-
         MHCLG: "Up to 2011-12, social rent was the most common affordable housing tenure for new supply, but affordable rent has become the most common since 2023-14, following its introduction in 2011-12."
   source: mhclg-2026-affordable-homes-by-tenure-table-2

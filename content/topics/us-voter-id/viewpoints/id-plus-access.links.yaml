@@ -13,7 +13,7 @@ cards:
   - heading: Many Americans doubt the count, and the doubt does not simply follow who won
     visual:
       cite: "#chart-not-at-all-confident/no-confidence-tripled"
-      kind: barChart
+      kind: series
       title: Not at all confident in the vote
     citations:
       - phrase: The share with no confidence at all in the vote has roughly tripled in 20 years, to about one in five

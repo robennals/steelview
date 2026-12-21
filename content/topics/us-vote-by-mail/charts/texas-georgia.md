@@ -26,6 +26,7 @@ series:
   breaks:
     - period: '2020'
       label: Georgia's 2020 rejections incomplete
+      lines: [Georgia]
       note: >-
         The EAC notes that Georgia's 2020 rejection count includes only ballots counties had entered into the state registration system by February 2021, "which does not necessarily include all ballots rejected by counties", so Georgia's 2020 rate is a floor.
     - period: '2024'

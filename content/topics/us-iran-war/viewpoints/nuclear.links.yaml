@@ -216,7 +216,7 @@ cards:
   - heading: The first blockade pushed Iran to sign a pledge, but not to let inspectors in
     visual:
       cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed"
-      kind: comparison
+      kind: series
       title: Iran's oil exports
     citations:
       - phrase: Iran's oil exports collapsed after the US blockade began in April, to the lowest level since early 2020

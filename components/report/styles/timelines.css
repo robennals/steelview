@@ -901,3 +901,19 @@
     color: var(--ink);
   }
 }
+
+@layer components {
+  /* The key's sample of a line dashed across a measurement change, ending in its square. */
+  .sv-marker-key__dash {
+    width: 1.6rem;
+    height: 0.55rem;
+    flex: none;
+  }
+
+  .sv-marker-key__dash line {
+    stroke: var(--ink-3);
+    stroke-width: 2;
+    stroke-dasharray: 3 4;
+    stroke-linecap: round;
+  }
+}

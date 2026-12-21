@@ -53,7 +53,7 @@ cards:
   - heading: The blockade is what the US has to trade
     visual:
       cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed"
-      kind: comparison
+      kind: series
       title: Iran's oil exports
     citations:
       - phrase: Iran's oil exports collapsed after the first US blockade began in April, to the lowest level since early 2020

@@ -302,6 +302,10 @@ Each chart in the plan:
 
 - has a neutral title that says what it covers and where
   ([Charts](AUTHORING.md#charts));
+- names its **form, chosen by its job**
+  ([Pick the form by the chart's job](AUTHORING.md#pick-the-form)): change
+  over time is a line chart (`series`) even with two or three dates, parts of
+  a whole over time a stacked one, a ranking at one date horizontal bars;
 - says the direction it slices the data, lists its observations, and says
   **which viewpoint's card would show it and which claims its quotes back**;
 - belongs to a set **broad enough to hold the slices that best justify every
@@ -353,6 +357,13 @@ inputs and arithmetic of a derived one, and makes sure the chart's quote or
 note names the table the values come from. In the first trial topic this
 caught a published figure entered wrongly and a chart built from levels the
 source never published.
+
+**Each chart's form is reviewed before the gate.** Run the
+`chart-form-review` skill over the area's charts: it checks each one's form
+against its data and the line-style rules
+([Pick the form by the chart's job](AUTHORING.md#pick-the-form),
+[What a line's stroke means](AUTHORING.md#line-styles)), and reports what to
+change. Fix what it finds; the build itself only catches bar charts of dates.
 
 **Readability is checked before the gate**, against
 [Readability](AUTHORING.md#readability): no observation paragraph longer than
@@ -620,6 +631,11 @@ What each stage-5 agent is told, beyond its area's entry in 3c:
   lists, including the findings against each, worded neutrally.
 - **Readable at a glance:** paragraphs of four lines at most; numbers in charts, not recited in prose; laws and
   policy changes as `events` on the series they bear on.
+- **The form fits the job**
+  ([Pick the form by the chart's job](AUTHORING.md#pick-the-form)): anything
+  over time is a `series`, however few its dates; a break names the `lines:`
+  it changed when not all of them; a part year is a `provisional` point, not
+  a break. Run the `chart-form-review` skill over your charts before replying.
 - **Context and gaps:** the longer run, comparators, denominators, the rest
   of the record and the mechanism, as the plan asks; material gaps go in
   `data-still-needed.yaml`, and only gaps that would change which viewpoint has the

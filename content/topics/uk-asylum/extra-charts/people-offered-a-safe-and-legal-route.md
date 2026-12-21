@@ -39,6 +39,7 @@ series:
   breaks:
     - period: '2023'
       label: Family reunion count widens to Article 8 cases
+      lines: [Refugee family reunion, Total out-of-country]
       note: >-
         Home Office: "The data on Refugee Family Reunion visa grants includes cases granted for exceptional circumstances which would render a refusal a breach of Article 8 (family and private life) of the European Convention on Human Rights. Prior to 12 April 2023, such cases may have been considered under Leave Outside the Rules and therefore not included in the data published here."
   source: home-office-2026-safe-routes-table

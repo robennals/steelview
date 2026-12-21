@@ -110,6 +110,7 @@ function chartErrors(f: Fact, topic: Topic): string[] {
     if (chartIds.has(chart.id)) errors.push(`chart ${f.id}: duplicate comparison chart id ${chart.id}`);
     chartIds.add(chart.id);
     errors.push(...rowLabelErrors(chart.items, `chart ${f.id}: comparison ${chart.id}`));
+    errors.push(...datedRowsErrors(chart.items, chart.notATimeSeries, `chart ${f.id}: comparison ${chart.id}`));
     if (chart.domainMax !== undefined && chart.items.some(item => item.value > chart.domainMax!)) {
       errors.push(`chart ${f.id}: comparison domainMax must be at least every item value`);
     }
@@ -360,6 +361,10 @@ function seriesErrors(factId: string, series: Series, lastUpdated: string, sourc
       errors.push(
         `${where} annotates a break at "${gap.period}", which is outside the declared coverage ${series.coverage.from}–${series.coverage.to}`
       );
+    }
+    const names = new Set(series.readings.flatMap(reading => reading.lines.map(line => line.name)));
+    for (const name of gap.lines ?? []) {
+      if (!names.has(name)) errors.push(`${where} break "${gap.label}" names line "${name}", which no reading draws`);
     }
   }
 
@@ -735,6 +740,7 @@ function kindErrors(figure: ComponentFigure, where: string, f: Fact, topic: Topi
     case 'barChart': {
       const { domainMax, series } = figure;
       errors.push(...rowLabelErrors(figure.items, where));
+      errors.push(...datedRowsErrors(figure.items, figure.notATimeSeries, where));
       const drawn = figure.items.flatMap(item => [item.value, ...Object.values(item.values ?? {})].filter((v): v is FigureNumber => v !== undefined && v !== null));
       if (domainMax !== undefined && drawn.some(value => extentValues(value).some(v => v > domainMax))) errors.push(`${where} domainMax must be at least every value, a range's high end included`);
       if (series) errors.push(...pairedBarErrors(figure, series, where));
@@ -749,6 +755,7 @@ function kindErrors(figure: ComponentFigure, where: string, f: Fact, topic: Topi
     case 'compositionBar': {
       const keys = figure.categories.map(c => c.key);
       if (new Set(keys).size !== keys.length) errors.push(`${where} category keys must be unique`);
+      errors.push(...datedRowsErrors(figure.rows, figure.notATimeSeries, where));
       for (const row of figure.rows) {
         for (const key of Object.keys(row.values)) if (!keys.includes(key)) errors.push(`${where} row "${row.label}" has unknown category "${key}"`);
         const parts = Object.values(row.values);
@@ -824,6 +831,25 @@ function chartTitleErrors(f: Fact): string[] {
 }
 
 /** A chart row is one short title; what else it has to say goes behind the row (`detail`, or an estimate's `note`). */
+const MONTH = '(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)';
+const YEAR = `(?:${MONTH} )?(?:1[89]|20)\\d\\d`;
+/**
+ * A row label that is a date or a period, with at most a short qualifier
+ * after it: "2024", "March 2026", "2022-23", "FY2024", "Year to June 2025",
+ * "April 2007 to March 2009", "2026-27 (plan)", "1898, new constitution".
+ */
+export const DATED_LABEL = new RegExp(`^(?:(?:Year (?:to|ending) )|FY ?)?${YEAR}(?:(?:[-–/]\\d\\d(?!\\d))|(?:(?:[-–/]| to )${YEAR}))?(?:$|[,( ])`);
+
+/**
+ * Rows that are all dates are one measure changing over time, which a line
+ * chart draws (AUTHORING.md, "Pick the form by the chart's job"): as bars,
+ * the gaps between the dates vanish and the time order reads as a ranking.
+ */
+export function datedRowsErrors(rows: Array<{ label: string }>, notATimeSeries: string | undefined, where: string): string[] {
+  if (notATimeSeries || rows.length < 2 || !rows.every(row => DATED_LABEL.test(row.label))) return [];
+  return [`${where.replace(/:$/, '')}: every row is a date (${rows.map(row => `"${row.label}"`).join(', ')}), so it is change over time: draw it as a \`series\` line chart, or say in \`notATimeSeries\` why these dates are not points on one timeline`];
+}
+
 function rowLabelErrors(rows: Array<{ label: string }>, where: string): string[] {
   return rows.filter(row => row.label.length > MAX_ROW_LABEL).map(row => `${where} row label "${row.label}" is over ${MAX_ROW_LABEL} characters: give the row a short title and put the rest in \`detail\` (\`note\` on an estimate)`);
 }

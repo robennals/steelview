@@ -19,6 +19,7 @@ series:
   breaks:
     - period: '2022'
       label: Administrative migration data, still being revised
+      lines: [Net migration and other, Total change]
       note: >-
         ONS: "Population estimates for mid-2022 onwards for the UK are subject to regular revision as the methods and data used to estimate international and internal migration continue to be developed." Mid-2022 to mid-2024 were revised in October 2026.
   source: ons-2026-population-change-components

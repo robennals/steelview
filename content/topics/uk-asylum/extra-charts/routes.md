@@ -23,10 +23,12 @@ series:
   breaks:
     - period: '2022'
       label: 2022 Q3 small-boat total from caseworking systems
+      lines: [Small boats]
       note: >-
         Home Office: "The 2022 Q3 (July to September) total small boat arrivals figure is sourced from case working systems rather than manual records due to more detailed reporting."
     - period: '2025'
       label: Enhanced record matching from 2025
+      lines: [Small boats, Detected inside the UK (often lorries or ferries), Detected at UK ports]
       note: >-
         Home Office: "Data for January 2025 onwards for small boat arrivals, October 2025 onwards for recorded detections in the UK and at UK ports, and 2023 onwards for IER_D02 to IER_D05 have been produced using enhanced data processing and matching methods at the individual record level."
   source: home-office-2026-detections-not-full-picture

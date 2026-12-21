@@ -717,6 +717,33 @@
     stroke-width: 1.5;
   }
 
+  /* A sparse line's measured values: the line's colour, ringed in paper
+     like the end marker so a crossing line does not swallow them. */
+  .sv-chart__dot,
+  .sv-chart__swatch-mark {
+    fill: currentColor;
+  }
+
+  .sv-chart__dot {
+    stroke: var(--paper);
+    stroke-width: 1.5;
+  }
+
+  /* The marker every dashed bridge ends in: the measurement-change marker of
+     the row under the chart, small, with the same number. */
+  .sv-chart__break-marker rect,
+  .sv-marker-key__dash rect {
+    fill: var(--sv-method-change);
+    stroke: var(--paper);
+    stroke-width: 1.5;
+  }
+
+  .sv-chart__break-marker text {
+    fill: var(--paper);
+    font-family: var(--font-sans);
+    font-weight: 600;
+  }
+
   .sv-chart__forecast-zone {
     fill: var(--paper-sunk);
   }

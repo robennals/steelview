@@ -13,12 +13,7 @@ series:
     from: '2009'
     to: '2026'
     note: >-
-      Frontex's monthly file runs from January 2009 to August 2026 (file dated 5 October 2026). Annual totals are sums over every route and nationality in the file. Figures count crossings, not people; the same person may be counted more than once. The 2026 point covers January to August only.
-  breaks:
-    - period: '2026'
-      label: 2026 is January to August only
-      note: >-
-        Frontex's file ends in August 2026; its figures are preliminary for recent months.
+      Frontex's monthly file runs from January 2009 to August 2026 (file dated 5 October 2026). Annual totals are sums over every route and nationality in the file. Figures count crossings, not people; the same person may be counted more than once. The 2026 point covers January to August only. 2026 is a part year, drawn dotted as provisional: Frontex's file ends in August 2026; its figures are preliminary for recent months.
   source: frontex-2026-detections-not-persons
   readings:
     - id: europe-crossings
@@ -64,6 +59,7 @@ series:
               value: 179921
             - period: '2026'
               value: 76778
+              status: provisional
         - name: January to August
           points:
             - period: '2009'
@@ -102,6 +98,7 @@ series:
               value: 114661
             - period: '2026'
               value: 76778
+              status: provisional
 observationMarks:
   crossings-into-the-eu-have-also-fallen: {lines: ["January to August"], from: "2024", to: "2026"}
 ---

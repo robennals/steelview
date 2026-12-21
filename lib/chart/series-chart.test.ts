@@ -17,7 +17,9 @@ import {
   pathFor,
   readingRows,
   seriesSlots,
-  seriesStrokeDash,
+  bridgeMarkerAt,
+  crossesBreak,
+  DOT_LIMIT,
   seriesTable,
   splitRuns,
   yearTicks,
@@ -176,11 +178,39 @@ test('a substantive four-way breakdown receives a fourth stable colour slot', ()
   assert.equal(seriesSlots(s).get('Fourth group'), 4);
 });
 
-test('later series slots add a distinct non-colour cue', () => {
-  assert.equal(seriesStrokeDash(1), undefined);
-  assert.equal(seriesStrokeDash(3), undefined);
-  assert.equal(seriesStrokeDash(4), '8 3');
-  assert.equal(seriesStrokeDash(7), '2 3');
+test('a break naming some lines dashes only those lines', () => {
+  const s = series();
+  s.breaks = [{ period: '1992', label: 'method change', note: 'n', lines: ['Net migration'] }];
+  const layout = layoutReading(s, s.readings[0], 'wide');
+  assert.deepEqual(layout.lines.map(line => line.bridges.length), [0, 1]);
+  assert.deepEqual(layout.lines.map(line => line.runs.length), [1, 2]);
+  assert.equal(crossesBreak(s, s.readings[0].lines[0]), false);
+  assert.equal(crossesBreak(s, s.readings[0].lines[1]), true);
+  // A break naming no line applies to every line.
+  assert.equal(crossesBreak(series(), series().readings[0].lines[0]), true);
+});
+
+test('each bridge records the break it crosses, and its marker sits just short of its end', () => {
+  const s = series();
+  const bridge = layoutReading(s, s.readings[0], 'wide').lines[0].bridges[0];
+  assert.equal(bridge.period, '1992');
+  const at = bridgeMarkerAt(bridge, 10);
+  const length = Math.hypot(bridge.to.x - bridge.from.x, bridge.to.y - bridge.from.y);
+  assert.ok(Math.abs(Math.hypot(bridge.to.x - at.x, bridge.to.y - at.y) - 10) < 1e-6);
+  // Too short to clear the end: the middle.
+  const short = { ...bridge, to: { ...bridge.to, x: bridge.from.x + 5, y: bridge.from.y } };
+  assert.deepEqual(bridgeMarkerAt(short, 10), { x: bridge.from.x + 2.5, y: bridge.from.y });
+  assert.ok(length > 30);
+});
+
+test('a sparse line has a dot on every measured value; a dense one has none', () => {
+  const s = series();
+  assert.deepEqual(layoutReading(s, s.readings[0], 'wide').lines[0].dots.map(p => p.point.period), ['1990', '1991', '1992', '1993']);
+  const dense = series();
+  dense.breaks = [];
+  dense.coverage = { from: '1900', to: '1950' };
+  dense.readings = [{ ...dense.readings[0], lines: [{ name: 'Long', points: Array.from({ length: DOT_LIMIT + 21 }, (_, i) => ({ period: String(1900 + i), value: i })) }] }];
+  assert.equal(layoutReading(dense, dense.readings[0], 'wide').lines[0].dots.length, 0);
 });
 
 test('splitRuns cuts the line at a break and bridges the gap', () => {
@@ -199,8 +229,8 @@ test('splitRuns cuts the line at a break and bridges the gap', () => {
   );
   assert.equal(bridges.length, 1);
   assert.deepEqual(
-    bridges[0].map((p) => p.point.period),
-    ['1991', '1992']
+    [bridges[0].from.point.period, bridges[0].to.point.period, bridges[0].period],
+    ['1991', '1992', '1992']
   );
 });
 

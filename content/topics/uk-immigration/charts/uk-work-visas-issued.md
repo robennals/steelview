@@ -26,6 +26,7 @@ series:
   breaks:
     - period: '2008'
       label: Points-based system tiers begin
+      lines: [Other sponsored work, Temporary work, 'Talent, innovator and entrepreneur', Other work routes]
       note: >-
         Home Office: "Prior to the Q3 2019 publication, each PBS visa type (Tier 1, Tier 2, Tier 4 and Tier 5) included 'pre-PBS equivalent' visa types, which relate to non-PBS visas that were in place before the PBS was introduced. From Q3 2019, the non-PBS equivalent visas have been recategorised, and in the latest published data all Work non-PBS visas are included in the 'Other work visas and exemptions' visa type". Before the points-based tiers, every work visa therefore sits in "Other work routes".
     - period: '2021'

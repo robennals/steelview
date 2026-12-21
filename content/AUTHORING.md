@@ -587,6 +587,65 @@ arrivals from certain countries relabelled. The absence is itself context.
 
 ## Charts
 
+<a id="pick-the-form"></a>
+### Pick the form by the chart's job
+
+Decide what the chart is for before anything else, then draw it in the form
+that job calls for. The `chart-form-review` skill
+(`.claude/skills/chart-form-review/`) checks a set of charts against this
+table and the line styles below.
+
+| The chart's job | Draw it as | Not as |
+| --- | --- | --- |
+| **One measure changing over time**, at any cadence, even with only two or three dates | `series`: time runs left to right and the gaps between dates are real gaps | bars, one per date: the gaps vanish and the time order reads as a ranking |
+| **Parts of a whole changing over time** (outcomes of each year's claims) | `series` with a `stacked: true` reading, in counts | one `compositionBar` row per year |
+| **A few related measures over time** (two counters, two kinds of election) | lines on one `series` plot; merge the charts ([merge charts](#merge-charts)) | separate charts, or paired bars by year |
+| **More than about four lines** | `smallMultiples`, or readings behind "Show as" | one plot of crossing lines |
+| **Change between two dates across many items** (each country, 2019 and 2025) | `barChart` with `series` and `style: dumbbell` | a line per item |
+| **Comparing or ranking items at one time** | horizontal bars (`barChart` or `comparison`), ranked by value; items with an order of their own (age bands, arrival decades, income levels) keep it, `sort: none` | a line, which implies the items lie on a continuum |
+| **Two measures for each item** | paired bars in one unit; `scatterPlot` when the question is whether the two go together | two charts the reader must line up by eye |
+| **Parts of a whole at one time, or across groups** | `compositionBar` | a pie |
+| **Estimates with uncertainty, or counters that disagree** | `estimateRange` | bars of the central figures |
+| **Where something happens**, when the geography itself matters | `map`; otherwise ranked bars | a map that only decorates a ranking |
+| **One to six headline numbers** with no comparison to draw | `keyFigures` | a chart with one bar |
+| **Dated events with no values** | `timeline`, or `periodTimeline` for spans | prose, or a bar per event |
+| **Texts, rulings or qualities** | `dataTable` | a chart |
+| **A breakdown readers should explore** | `sliceExplorer` | many near-identical bar charts |
+
+**Rows that are all dates are a time series.** The build rejects a
+`comparison`, `barChart` or `compositionBar` whose every row label is a date
+or a period ("2024", "March 2026", "2022-23", "Year to June 2025"). Draw it as
+a `series`. Only when the dates are not points on one timeline, set
+`notATimeSeries:` on the figure with the reason.
+
+<a id="line-styles"></a>
+### What a line's stroke means
+
+A line chart uses each stroke for one thing only, and the chart says what each
+one it uses means, in its key:
+
+- **Solid** is a measured value.
+- **Dotted** is a value nobody has measured yet: an estimate, a provisional
+  figure (`status: estimate` or `provisional`), or a forecast (`forecast`,
+  which also shades its zone). A year not yet over is `provisional`.
+- **Dashed** means only that the line crosses a measurement change: the
+  source, or how it measures, changed between the two points. Every dash ends
+  in the change's numbered square, the same number as its marker under the
+  chart. A dash never tells lines apart; lines differ by colour and by the
+  shape of their markers.
+- **A dot on every value** is drawn by the chart when a line has few enough
+  points (30 or fewer in view) to show them apart. It shows which periods
+  were measured, so a reader does not take the line between two dots for
+  data. Do not fill in missing years to make a line look complete.
+
+**A measurement change belongs to the lines it changed.** A series `breaks`
+entry applies to every line unless it names some in `lines:`. Name them
+whenever a line comes from another source, or another part of the source, that
+did not change: a presidential-turnout series that changes source in 2017
+does not dash the parliamentary line beside it. A break is a change in how
+something is measured; a part year or a provisional figure is not one, and is
+a point `status` instead.
+
 Time series use `series`. Snapshot bars use `comparison`, with a `title`, `description`, `unit` (`count`, `percent`, `pounds`), `valueLabel`,
 numbered `sources`, and `items` containing `label` and `value`. Optional `highlight`
 marks the subject country; `detail` holds what a short label leaves out (see
@@ -2399,7 +2458,8 @@ them.
 | Topic has ≥1 chart and ≥2 viewpoints | `lib/content/validate.ts`, `validateTopic` |
 | Series lines span the declared coverage (or the line's own `coverage`) exactly, end to end; the series coverage is the union of its lines' | `lib/content/validate.ts`, `seriesErrors` |
 | Series points strictly ascending, no repeats | `lib/content/validate.ts`, `seriesErrors` |
-| Series breaks fall inside the declared coverage | `lib/content/validate.ts`, `seriesErrors` |
+| Series breaks fall inside the declared coverage, and a break's `lines` name lines the chart draws | `lib/content/validate.ts`, `seriesErrors` |
+| A `comparison`, `barChart` or `compositionBar` whose rows are all dates is a `series` instead, unless it says why in `notATimeSeries` | `lib/content/validate.ts`, `datedRowsErrors` |
 | Forecast points are each line's tail, and need a `coverage.note` | `lib/content/validate.ts`, `seriesErrors` |
 | A series `focus` lies inside the coverage, runs forwards and holds two points of some line | `lib/content/validate.ts`, `seriesErrors` |
 | A `notMeasuredSince` band ends after the last point and not after `lastUpdated`, and cites a real source | `lib/content/validate.ts`, `seriesErrors` |
@@ -2460,6 +2520,12 @@ Run this before opening a pull request.
 
 **Every chart**
 
+- [ ] Its form fits its job ([Pick the form by the chart's job](#pick-the-form)):
+      change over time is a line; the `chart-form-review` skill has been run
+      over the topic's charts.
+- [ ] On a line chart, a dash is only a measurement change, ending in its
+      numbered square, and each break names the `lines:` it applies to when
+      not all of them ([What a line's stroke means](#line-styles)).
 - [ ] It is in `charts/` if a card or a preview shows it, and in
       `extra-charts/` otherwise.
 - [ ] Each observation states a claim narrowed until it clears the 90% test;
@@ -2708,7 +2774,9 @@ Keep Observations focused on patterns in the data and explanations of real-world
 events. Changes in measurement, definitions or coverage go in the series'
 `breaks`, which draws each as a marker of its own colour and shape with a card
 giving its date, label and note, citing the series source. A reader finds them
-where the line changes, not in a list elsewhere.
+where the line changes, not in a list elsewhere: each line the change applies
+to is dashed across it, ending in the marker's number
+([What a line's stroke means](#line-styles)).
 
 Do not repeat these under About this data; reserve that expando for general
 collation, calculations and coverage notes. A "not measured since" band spans a

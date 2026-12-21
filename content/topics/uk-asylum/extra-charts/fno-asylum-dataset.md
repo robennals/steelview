@@ -19,6 +19,7 @@ series:
   breaks:
     - period: '2020'
       label: Asylum-related returns recorded differently from October 2020
+      lines: [Asylum-related returns (enforced and voluntary)]
       note: >-
         Home Office: "The way asylum-related returns are recorded has changed meaning data for asylum-related returns is not comparable before and after October 2020."
   source: home-office-2026-fno-returns-table

@@ -5,30 +5,33 @@ sources:
   - ap-2024-ohio-refers-597-noncitizens
   - ap-2021-ohio-117-noncitizens-13-voted
   - highland-county-press-2024-ohio-turnout-71-percent
-comparison:
+series:
   title: Ohio's non-citizen referrals
   subtitle: 'Apparent non-citizens referred for prosecution, by year announced'
   description: >-
     Apparent non-citizens Ohio's Secretary of State referred for possible prosecution, as AP compared them in August 2024. More than 8 million people are registered in Ohio.
-  unit: count
-  valueLabel: Apparent non-citizens referred
-  sources: [2, 3, 1]
-  note: >-
-    The years are when referrals were announced, not when the elections took place, and each batch covers different elections. Of the 2024 referrals, 138 had cast ballots; of the 2021 referrals (for 2020), 13; of the 277 referred after the 2018 election, 77. No 2020 or 2023 batch appears in AP's comparison. In October 2025 the office forwarded 1,084 cases going back to 2018, which prosecutors had not acted on, to the Justice Department; that overlaps the earlier batches and is not a new year's count.
-  items:
-    - label: '2019'
-      value: 354
-    - label: '2021'
-      value: 117
-    - label: '2022'
-      value: 148
-    - label: '2024'
-      value: 597
+  periodLabel: Year announced
+  coverage:
+    from: '2019'
+    to: '2024'
+    note: >-
+      No 2020 or 2023 batch appears in AP's comparison, so those years are not plotted; dots mark the years that are.
+  source: ap-2024-ohio-refers-597-noncitizens
+  readings:
+    - id: ohio-referrals-count
+      label: Apparent non-citizens referred
+      unit: count
+      valueLabel: Apparent non-citizens referred
+      note: >-
+        The years are when referrals were announced, not when the elections took place, and each batch covers different elections. Of the 2024 referrals, 138 had cast ballots; of the 2021 referrals (for 2020), 13; of the 277 referred after the 2018 election, 77. No 2020 or 2023 batch appears in AP's comparison, so those years are not plotted. In October 2025 the office forwarded 1,084 cases going back to 2018, which prosecutors had not acted on, to the Justice Department; that overlaps the earlier batches and is not a new year's count.
+      lines:
+        - name: Ohio referrals
+          points: [{period: '2019', value: 354}, {period: '2021', value: 117}, {period: '2022', value: 148}, {period: '2024', value: 597}]
 observationMarks:
-  ohio-recurs: {rows: ["2019", "2021", "2022", "2024"]}
-  ohio-scale: {rows: ["2024"]}
+  ohio-recurs: {lines: ["Ohio referrals"], from: "2019", to: "2024"}
+  ohio-scale: {lines: ["Ohio referrals"], at: "2024"}
 ---
-## Observations {#ohio-referrals--observations-ohio-referrals}
+## Observations {#ohio-referrals--observations-ohio-referrals-count}
 
 ### Ohio referred apparent non-citizens in 2019, 2021, 2022 and 2024 {#ohio-referrals--ohio-recurs}
 
