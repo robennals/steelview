@@ -65,17 +65,16 @@ cards:
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: though pressure has probably built on him to do so
-      - phrase: US intelligence still didn't say that Iran had decided to build a bomb
-        href: "#chart-official-statements-on-weapons-work/ata-2026-silent"
       - phrase: 'it meant to rebuild, and it kept inspectors out of key sites'
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.'
     verification:
       status: verified
-      textHash: "82298bf49f5f"
+      textHash: "bf4d93c6008c"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the 2026 US assessment does not address whether Iran was working on a weapon. The visual shows that, and the text no longer leans on it.'
         - 'Argue the point (2026-12-22): the card opened with the case against its own heading, and most of it conceded. It now argues the point first and concedes once. Cut: the "less than a week" figure (now "close to a bomb"), that the IAEA could not vouch for the program, and the one rebuilt weapons-related site. All three are argued in "No Iranian bomb".'
         - 'Hostile review (2026-12-21): the card gave only the longest US estimate; it now gives the range, 9 months to two years.'
         - '"Organised programme" is the IAEA''s "structured programme". "Had not ordered one" is "has not reauthorized" the programme halted in 2003. "That is its latest public judgment on a bomb" follows from the chart: the 2026 assessment says Iran meant to recover and, as CRS notes, does not address weapons activities.'
@@ -98,7 +97,7 @@ cards:
         quotes:
           - id: wikipedia-2026-talks-suspended-after-strikes
             highlight: Following the attack, the sixth round of US-Iran talks, scheduled in Oman on June 15, were indefinitely suspended
-      - phrase: An agreement signed in June 2026, during the war, broke down within a month
+      - phrase: An agreement signed in June 2026, after the war began, broke down within a month
         quotes:
           - id: white-house-2026-war-powers-letter-june-26-28
             highlight:
@@ -108,7 +107,7 @@ cards:
             highlight: The US-Iran ceasefire has effectively ended
     verification:
       status: verified
-      textHash: "f2ffe3cf4bf9"
+      textHash: "848e59807df8"
       checkedAt: 2026-12-21
       notes:
         - 'Argue the point (2026-12-22): the card ended on the failure of the June agreement. It now concedes that briefly and ends on its own point. Cut: the terms of the June agreement and that it brought no inspections.'

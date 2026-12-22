@@ -138,7 +138,7 @@ cards:
       kind: comparison
       title: Preferred political system in Iran
     citations:
-      - phrase: 'About 38% backed military intervention both before and after the war, and about 27% opposed it both times'
+      - phrase: 'about 38% backed military intervention both before and after the war, and about 27% opposed it both times'
         quotes:
           - id: gamaan-2026-iranians-split-on-the-war
             highlight:

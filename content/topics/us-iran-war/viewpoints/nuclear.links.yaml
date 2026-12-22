@@ -130,7 +130,7 @@ cards:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight:
               - 'Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War'
-      - phrase: 'The 2026 war hit that rebuilt site and at least three others like it'
+      - phrase: 'The 2026 war hit four to seven sites linked to weapons work, including that one'
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight:
@@ -145,7 +145,7 @@ cards:
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: There was no significant additional damage to the facilities directly associated with uranium enrichment, they have remained destroyed and no reconstruction efforts have been detected.
-      - phrase: it had already rebuilt work at one site that the experts link to the weapon itself
+      - phrase: it had already rebuilt work on at least one site that the experts link to the weapon itself
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight:
@@ -169,7 +169,7 @@ cards:
             highlight: 'While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today'
     verification:
       status: verified
-      textHash: "f1a0b105ea26"
+      textHash: "e505635184dc"
       checkedAt: 2026-12-21
       notes:
         - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now spends most of its words on why Iran could rebuild. Cut: that Iran has no known way to make bomb-grade uranium in its known plants, which the visual shows.'

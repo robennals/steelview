@@ -18,7 +18,7 @@ In March 2025, US intelligence judged that Iran wasn't building a nuclear weapon
 
 The June 2025 strikes then set Iran back. US estimates since then have reportedly put it between nine months and two years from a bomb.
 
-Yes, Iran had enough enriched uranium to get close to a bomb, and pressure on its leader to build one had probably grown. After the strikes it meant to rebuild, and it kept inspectors out of key sites. But in March 2026, US intelligence still didn't say that Iran had decided to build a bomb. We think there was time to negotiate.
+Yes, Iran had enough enriched uranium to get close to a bomb, and pressure on its leader to build one had probably grown. After the strikes it meant to rebuild, and it kept inspectors out of key sites. But being close to a bomb isn't the same as building one, and we think there was still time to negotiate.
 
 ### The US was still in talks when it went to war
 
@@ -26,7 +26,7 @@ Two days before the war began, US and Iranian negotiators held indirect talks in
 
 It wasn't the first time that an attack cut talks short. A round planned for June 2025 was reportedly called off after Israel attacked.
 
-Yes, talks can fail, and nobody knows whether these would have worked. An agreement signed in June 2026, during the war, broke down within a month. But the 2015 deal had held Iran back, so we think these talks deserved the chance to do it again.
+Yes, talks can fail, and nobody knows whether these would have worked. An agreement signed in June 2026, after the war began, broke down within a month. But the 2015 deal had held Iran back, so we think these talks deserved the chance to do it again.
 
 ### The war has killed more than a thousand Iranian civilians
 

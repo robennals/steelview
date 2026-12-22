@@ -32,9 +32,9 @@ Other countries might want a bomb too. In 2018, Saudi Arabia's crown prince said
 
 The June 2025 strikes destroyed Iran's main enrichment plants. The same nuclear experts judge that a first bomb would now take Iran more than a year, up from months.
 
-But past strikes on nuclear sites have delayed programs only modestly. Before the 2026 war, US intelligence judged that Iran meant to rebuild, and it had already rebuilt work at one site that the experts link to the weapon itself. Inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025.
+But past strikes on nuclear sites have delayed programs only modestly. Before the 2026 war, US intelligence judged that Iran meant to rebuild, and it had already rebuilt work on at least one site that the experts link to the weapon itself. Inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025.
 
-The 2026 war hit that rebuilt site and at least three others like it. US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
+The 2026 war hit four to seven sites linked to weapons work, including that one. US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
 
 ### Inspectors don't know where Iran's 60% uranium is
 
