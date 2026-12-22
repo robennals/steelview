@@ -31,10 +31,13 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2018-10', value: 76}, {period: '2021-04', value: 76}, {period: '2023-07', value: 76}, {period: '2024-01', value: 81}, {period: '2025-08', value: 83}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2018-10', value: 91}, {period: '2021-04', value: 93}, {period: '2024-01', value: 95}, {period: '2025-08', value: 95}]
         - name: Dem/lean Dem
+          color: blue
           points: [{period: '2018-10', value: 63}, {period: '2021-04', value: 61}, {period: '2023-07', value: 61}, {period: '2024-01', value: 69}, {period: '2025-08', value: 71}]
     - id: pew-auto-registration
       label: 'Favor automatically registering all eligible citizens'
@@ -42,10 +45,13 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2018-10', value: 65}, {period: '2020-04', value: 69}, {period: '2021-04', value: 61}, {period: '2023-07', value: 62}, {period: '2024-01', value: 57}, {period: '2025-08', value: 59}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2018-10', value: 49}, {period: '2021-04', value: 38}, {period: '2024-01', value: 38}, {period: '2025-08', value: 42}]
         - name: Dem/lean Dem
+          color: blue
           points: [{period: '2018-10', value: 78}, {period: '2021-04', value: 82}, {period: '2024-01', value: 79}, {period: '2025-08', value: 77}]
 observationMarks:
   photo-id-majorities: {lines: ["Rep/lean Rep", "Dem/lean Dem"], at: "2025-08"}

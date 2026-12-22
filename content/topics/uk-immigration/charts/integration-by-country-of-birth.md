@@ -6,6 +6,7 @@ sources:
   - ons-census-2021-country-of-birth-by-religion
 figure:
   kind: barChart
+  style: dumbbell
   title: 'Integration by country of birth'
   subtitle: 'England and Wales, Census 2021, every country of birth the census groups by'
   description: "For each country of birth in the census's 60-category grouping: the share of residents who came before 1991 who have good English, and the share of women aged 16 to 64 who were in work."

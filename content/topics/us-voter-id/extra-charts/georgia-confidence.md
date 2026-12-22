@@ -26,8 +26,10 @@ series:
       valueLabel: '% confident'
       lines:
         - name: Democrats
+          color: blue
           points: [{period: '2020', value: 94}, {period: '2021', value: 97}, {period: '2022', value: 85}]
         - name: Republicans
+          color: red
           points: [{period: '2020', value: 26}, {period: '2021', value: 28}, {period: '2022', value: 70}]
 observationMarks:
   georgia-rebound: {lines: ["Republicans", "Democrats"], from: "2020", to: "2022"}

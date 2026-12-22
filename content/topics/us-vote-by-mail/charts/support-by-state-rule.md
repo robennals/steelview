@@ -5,6 +5,7 @@ sources:
   - pew-2025-support-for-mail-voting-by-party
 figure:
   kind: barChart
+  style: dumbbell
   title: 'Support for mail voting, by state rule'
   subtitle: 'Favor letting any voter vote by mail, Pew, August 2025'
   description: >-
@@ -17,9 +18,9 @@ figure:
   note: >-
     Pew groups states by NCSL's classification. Pew publishes party figures for the states that mail every voter a ballot and for the excuse states but not for the no-excuse group, so that row has all adults only.
   series:
-    - {key: all, label: All adults}
-    - {key: dem, label: Democrats}
-    - {key: rep, label: Republicans}
+    - {key: all, label: All adults, color: grey}
+    - {key: dem, label: Democrats, color: blue}
+    - {key: rep, label: Republicans, color: red}
   items:
     - {label: 'States that mail every voter a ballot', values: {all: 73, dem: 91, rep: 46}}
     - {label: 'States where any voter may ask for one', values: {all: 58, dem: null, rep: null}}

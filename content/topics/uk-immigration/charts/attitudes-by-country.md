@@ -8,6 +8,7 @@ sources:
   - pew-2020-survey-method-34-countries
 figure:
   kind: barChart
+  style: dumbbell
   title: 'Attitudes to homosexuality and to women working, by country'
   subtitle: 'Adults in 34 countries, Pew Research Center survey, 2019'
   description: "For every country in Pew Research Center's 2019 survey: the share who said homosexuality should be accepted by society, and the share who agreed that when jobs are scarce, men should have more right to a job than women."

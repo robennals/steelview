@@ -23,12 +23,15 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2016-08', value: 80}, {period: '2022-07', value: 79}, {period: '2024-10', value: 84}]
         - name: Republicans
+          color: red
           points: [{period: '2016-08', value: 95}, {period: '2022-07', value: 97}, {period: '2024-10', value: 98}]
         - name: Independents
           points: [{period: '2016-08', value: 83}, {period: '2022-07', value: 84}, {period: '2024-10', value: 84}]
         - name: Democrats
+          color: blue
           points: [{period: '2016-08', value: 63}, {period: '2022-07', value: 53}, {period: '2024-10', value: 67}]
     - id: gallup-early-voting
       label: 'Favor early voting'
@@ -36,12 +39,15 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2016-08', value: 80}, {period: '2022-07', value: 78}, {period: '2024-10', value: 76}]
         - name: Republicans
+          color: red
           points: [{period: '2016-08', value: 74}, {period: '2022-07', value: 60}, {period: '2024-10', value: 57}]
         - name: Independents
           points: [{period: '2016-08', value: 80}, {period: '2022-07', value: 79}, {period: '2024-10', value: 76}]
         - name: Democrats
+          color: blue
           points: [{period: '2016-08', value: 85}, {period: '2022-07', value: 95}, {period: '2024-10', value: 95}]
     - id: gallup-auto-registration
       label: 'Favor automatic voter registration'
@@ -49,12 +55,15 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2016-08', value: 63}, {period: '2022-07', value: 65}, {period: '2024-10', value: 60}]
         - name: Republicans
+          color: red
           points: [{period: '2016-08', value: 51}, {period: '2022-07', value: 47}, {period: '2024-10', value: 43}]
         - name: Independents
           points: [{period: '2016-08', value: 58}, {period: '2022-07', value: 65}, {period: '2024-10', value: 60}]
         - name: Democrats
+          color: blue
           points: [{period: '2016-08', value: 80}, {period: '2022-07', value: 81}, {period: '2024-10', value: 79}]
 observationMarks:
   gallup-policy-trend: {lines: ["Republicans", "Democrats"]}

@@ -29,10 +29,13 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2020-04', value: 70}, {period: '2024-01', value: 57}, {period: '2025-08', value: 58}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2020-04', value: 49}, {period: '2024-01', value: 28}, {period: '2025-08', value: 32}]
         - name: Dem/lean Dem
+          color: blue
           points: [{period: '2020-04', value: 87}, {period: '2024-01', value: 84}, {period: '2025-08', value: 83}]
 observationMarks:
   republican-support-fell: {lines: ["Rep/lean Rep", "Dem/lean Dem"]}

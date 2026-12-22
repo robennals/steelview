@@ -6,6 +6,7 @@ sources:
   - electoral-integrity-project-2025-us-count-rated-strong
 figure:
   kind: barChart
+  style: dumbbell
   title: 'How long the count took'
   subtitle: 'Hours to count 95% of the presidential vote, seven swing states, 2020 and 2024'
   description: 'Hours after polls closed until 95% of the two-party presidential vote had been reported (MIT Election Lab, from Edison Research data).'

@@ -30,10 +30,13 @@ series:
       valueLabel: '% confident'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2020-04', value: 59}, {period: '2022-08', value: 64}, {period: '2024-07', value: 61}, {period: '2026-07', value: 55}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2020-04', value: 75}, {period: '2022-08', value: 46}, {period: '2024-07', value: 47}, {period: '2026-07', value: 55}]
         - name: Dem/lean Dem
+          color: blue
           points: [{period: '2020-04', value: 46}, {period: '2022-08', value: 81}, {period: '2024-07', value: 77}, {period: '2026-07', value: 58}]
 observationMarks:
   no-gap-2026: {lines: ["Rep/lean Rep", "Dem/lean Dem"], from: "2024-07", to: "2026-07"}

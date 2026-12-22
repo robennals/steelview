@@ -21,10 +21,13 @@ series:
       valueLabel: '% confident'
       lines:
         - name: All voters
+          color: grey
           points: [{period: '2020-10', value: 91}, {period: '2022-10', value: 84}, {period: '2024-10', value: 85}, {period: '2026-10', value: 79}]
         - name: Republican candidate supporters
+          color: red
           points: [{period: '2020-10', value: 92}, {period: '2022-10', value: 79}, {period: '2024-10', value: 77}, {period: '2026-10', value: 84}]
         - name: Democratic candidate supporters
+          color: blue
           points: [{period: '2020-10', value: 90}, {period: '2022-10', value: 95}, {period: '2024-10', value: 93}, {period: '2026-10', value: 81}]
     - id: pew-count-by-mail
       label: 'Votes cast by absentee or mail-in ballot'
@@ -32,10 +35,13 @@ series:
       valueLabel: '% confident'
       lines:
         - name: All voters
+          color: grey
           points: [{period: '2020-10', value: 59}, {period: '2022-10', value: 62}, {period: '2024-10', value: 61}, {period: '2026-10', value: 53}]
         - name: Republican candidate supporters
+          color: red
           points: [{period: '2020-10', value: 36}, {period: '2022-10', value: 37}, {period: '2024-10', value: 38}, {period: '2026-10', value: 42}]
         - name: Democratic candidate supporters
+          color: blue
           points: [{period: '2020-10', value: 77}, {period: '2022-10', value: 88}, {period: '2024-10', value: 85}, {period: '2026-10', value: 64}]
 observationMarks:
   mail-versus-in-person: {lines: ["Republican candidate supporters", "Democratic candidate supporters"], from: "2024-10", to: "2026-10"}

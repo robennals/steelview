@@ -26,6 +26,7 @@ series:
       source: eurostat-2026-population-dataset
       lines:
         - name: United Kingdom
+          color: blue
           points:
             - period: '2014'
               value: 0.5
@@ -78,6 +79,7 @@ series:
             - period: '2025'
               value: 1.49
         - name: Germany
+          color: grey
           points:
             - period: '2014'
               value: 2.14
@@ -104,6 +106,7 @@ series:
             - period: '2025'
               value: 1.35
         - name: France
+          color: grey
           points:
             - period: '2014'
               value: 0.89
@@ -130,6 +133,7 @@ series:
             - period: '2025'
               value: 1.69
         - name: Spain
+          color: grey
           points:
             - period: '2014'
               value: 0.12
@@ -156,6 +160,7 @@ series:
             - period: '2025'
               value: 2.87
         - name: Italy
+          color: grey
           points:
             - period: '2014'
               value: 1.05

@@ -24,7 +24,7 @@ test('a chart\'s sources row links to the source itself', async ({ page }) => {
 // in every state, DC and the national figure.
 test('a comparison shows every one of its rows, with details collapsed', async ({ page }) => {
   const chart = await openChart(page, 'state-mail-share', 'state-mail-share', '/topics/us-vote-by-mail');
-  await expect(chart.locator('.sv-comparison__rows > li')).toHaveCount(53);
+  await expect(chart.locator('.sv-bars__rows > li')).toHaveCount(53);
   await expect(chart).toContainText('California');
   await expect(chart.locator('.sv-row-detail[open]')).toHaveCount(0);
 });
@@ -33,17 +33,17 @@ test('a comparison shows every one of its rows, with details collapsed', async (
 // controls pick one answer or all three stacked.
 test('a comparison\'s controls change its bars, and "All" shows every component', async ({ page }) => {
   const chart = await openChart(page, 'sb202-effect-on-confidence', 'sb202-effect-on-confidence', '/topics/us-voter-id');
-  const democrats = chart.locator('.sv-comparison__rows > li').filter({ hasText: 'Democrats' });
+  const democrats = chart.locator('.sv-bars__rows > li').filter({ hasText: 'Democrats' });
   await expect(chart.getByRole('button', { name: 'All answers', exact: true })).toHaveAttribute('aria-pressed', 'true');
-  await expect(democrats.locator('.sv-comparison__bar')).toHaveCount(3);
+  await expect(democrats.locator('.sv-bars__bar')).toHaveCount(3);
   await chart.getByRole('button', { name: 'Decreased confidence', exact: true }).click();
   await expect(chart.getByRole('button', { name: 'Decreased confidence', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(democrats).toContainText('46.8%');
-  await expect(democrats.locator('.sv-comparison__bar')).toHaveCount(1);
+  await expect(democrats.locator('.sv-bars__bar')).toHaveCount(1);
   await chart.getByRole('button', { name: 'Don\'t know', exact: true }).click();
   await expect(democrats).toContainText('24.1%');
   await chart.getByRole('button', { name: 'All answers', exact: true }).click();
-  await expect(democrats.locator('.sv-comparison__bar')).toHaveCount(3);
+  await expect(democrats.locator('.sv-bars__bar')).toHaveCount(3);
 });
 
 // A definition opened inside a chart's sheet closes on its own, leaving the sheet open.

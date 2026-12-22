@@ -41,12 +41,15 @@ series:
       valueLabel: '% confident'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2004', value: 72}, {period: '2006', value: 75}, {period: '2008', value: 59}, {period: '2016', value: 66}, {period: '2018', value: 70}, {period: '2020', value: 59}, {period: '2022', value: 63}, {period: '2024', value: 57}]
         - name: Republicans
+          color: red
           points: [{period: '2004', value: 87}, {period: '2006', value: 92}, {period: '2008', value: 57}, {period: '2016', value: 55}, {period: '2018', value: 77}, {period: '2020', value: 44}, {period: '2022', value: 40}, {period: '2024', value: 28}]
         - name: Independents
           points: [{period: '2004', value: 69}, {period: '2006', value: 70}, {period: '2008', value: 63}, {period: '2016', value: 59}, {period: '2018', value: 64}, {period: '2020', value: 57}, {period: '2022', value: 67}, {period: '2024', value: 58}]
         - name: Democrats
+          color: blue
           points: [{period: '2004', value: 59}, {period: '2006', value: 66}, {period: '2008', value: 57}, {period: '2016', value: 85}, {period: '2018', value: 69}, {period: '2020', value: 76}, {period: '2022', value: 85}, {period: '2024', value: 84}]
 observationMarks:
   confidence-follows-power: {lines: ["Republicans", "Democrats"], from: "2004", to: "2024"}

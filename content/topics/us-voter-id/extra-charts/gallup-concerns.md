@@ -23,10 +23,12 @@ series:
       note: 'Values are from the article''s table "Party Groups'' Concerns About Ineligible People Voting".'
       lines:
         - name: Republicans
+          color: red
           points: [{period: '2008', value: 55}, {period: '2016', value: 69}, {period: '2020', value: 67}, {period: '2024', value: 74}]
         - name: Independents
           points: [{period: '2008', value: 47}, {period: '2016', value: 37}, {period: '2020', value: 42}, {period: '2024', value: 43}]
         - name: Democrats
+          color: blue
           points: [{period: '2008', value: 27}, {period: '2016', value: 22}, {period: '2020', value: 24}, {period: '2024', value: 14}]
     - id: gallup-eligible-blocked
       label: 'Eligible voters not being allowed to cast a vote'
@@ -35,10 +37,12 @@ series:
       note: 'Values are from the article''s table "Party Groups'' Concerns About Eligible Voters Being Blocked From Voting".'
       lines:
         - name: Republicans
+          color: red
           points: [{period: '2008', value: 28}, {period: '2016', value: 35}, {period: '2020', value: 32}, {period: '2024', value: 34}]
         - name: Independents
           points: [{period: '2008', value: 30}, {period: '2016', value: 31}, {period: '2020', value: 47}, {period: '2024', value: 32}]
         - name: Democrats
+          color: blue
           points: [{period: '2008', value: 38}, {period: '2016', value: 36}, {period: '2020', value: 62}, {period: '2024', value: 37}]
 observationMarks:
   different-fears: {lines: ["Republicans"], from: "2008", to: "2024"}

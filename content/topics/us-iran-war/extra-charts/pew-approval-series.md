@@ -98,10 +98,13 @@ series:
       valueLabel: '% who approve'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2026-03', value: 37}, {period: '2026-10', value: 33}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2026-03', value: 69}, {period: '2026-10', value: 63}]
         - name: Dem/lean Dem
+          color: blue
           points: [{period: '2026-03', value: 9}, {period: '2026-10', value: 9}]
     - id: pew-right-decision
       label: 'Say using force was the right decision'
@@ -110,8 +113,10 @@ series:
       note: 'October total is Pew''s 34%, "down 4 percentage points from March" (38%).'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2026-03', value: 38}, {period: '2026-10', value: 34}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2026-03', value: 71}, {period: '2026-10', value: 65}]
 observationMarks:
   majority-disapproves: {lines: ["All adults"], from: "2026-03", to: "2026-10", at: "2026-10"}

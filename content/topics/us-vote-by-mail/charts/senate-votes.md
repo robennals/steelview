@@ -14,6 +14,7 @@ comparison:
   unit: count
   valueLabel: Senators voting yes
   domainMax: 100
+  reference: {value: 60, label: '60 needed to end debate'}
   sources: [2, 3]
   note: >-
     Yes votes only; the recorded results were 49–51 and 52–46. The 2022 vote was on the Freedom to Vote: John R. Lewis Act vehicle (H.R. 5746), which included national no-excuse absentee voting. The 2026 vote was on S. 5271, a separate Republican photo-ID bill. The SAVE America Act itself has had no Senate vote in the sources read.
@@ -25,11 +26,8 @@ comparison:
       subtitle: Photo ID only
       detail: "Republican, 8 Aug 2026"
       value: 52
-    - label: Needed to end debate
-      value: 60
-      highlight: true
 observationMarks:
-  national-bills-stalled: {rows: ["Freedom to Vote: John R. Lewis Act", "S. 5271", "Needed to end debate"]}
+  national-bills-stalled: {rows: ["Freedom to Vote: John R. Lewis Act", "S. 5271"]}
 ---
 ## Observations {#senate-votes--observations-senate-votes}
 
