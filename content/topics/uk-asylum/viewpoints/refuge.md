@@ -24,13 +24,13 @@ Much of the rise in asylum claims came from danger abroad. Oxford researchers ci
 
 Refugees usually can't ask Britain for asylum from abroad. For Eritreans, Sudanese and Iranians, the main safe route was only for the husband, wife or child of someone already granted refuge here, and Britain paused even that in September 2025.
 
-Britain also resettles some refugees from abroad, but the government expects that scheme and three new routes to bring only hundreds of people at first.
+Britain also resettles some refugees from abroad, but the government expects that scheme and three new routes to bring only hundreds of people at first, rising to the low thousands if crossings fall.
 
 ### Safe routes let Britain choose who comes, without a dangerous crossing
 
 Britain has done this before. It gave visas to hundreds of thousands of Ukrainians and Hong Kongers, and almost none of them came by boat. In 2022, when war came to Ukraine, Britain gave a safe route to six times as many people as came by boat.
 
-Britain can decide who comes and how many. Its resettlement scheme, for example, has a yearly cap. On a boat, whoever can pay a smuggler comes, and 162 people died in the Channel from 2018 to 2025.
+Britain can decide who comes by these routes, and how many. Its resettlement scheme has a yearly cap. On a boat, whoever can pay a smuggler comes, and 162 people died in the Channel from 2018 to 2025.
 
 Safe routes may not stop the boats on their own. Afghans had the largest resettlement route and still crossed. But the people who get a place don't have to risk their lives at sea.
 
@@ -38,35 +38,43 @@ Safe routes may not stop the boats on their own. Afghans had the largest resettl
 
 Britain planned to send asylum seekers to Rwanda. It spent £715 million on the scheme and a law to support it, and no asylum seekers were ever sent.
 
-The point was to put people off crossing. The National Audit Office said the scheme's value depended on whether it did that. Since nobody was sent, we never found out.
+The point was to put people off crossing. The National Audit Office said the scheme's value depended on whether it did that. The Supreme Court blocked the plan in 2023, and it was later ended. So Britain paid all that without finding out whether it worked.
 
 ### Britain can't safely stop the boats the way Australia did
 
-Australia's offshore camps didn't stop its boats on their own. When it said that nobody who came by boat would ever settle there, more than 1,500 people still came in the first 16 days.
+Australia's offshore camps didn't stop its boats on their own. In the first eleven months after they reopened in 2012, more than 24,000 people still came by boat.
 
-Arrivals fell to almost none once Australia also turned boats back at sea. That was probably the main reason they stopped, though the government says the camps were part of it. Britain planned to do the same, but dropped the policy because a small boat can rarely be turned around safely in the Channel.
+Arrivals fell to almost none once Australia also turned boats back at sea. That was probably the main reason they stopped, though Australia's government says the camps were part of it. Britain planned to do the same, but dropped the policy because a small boat can rarely be turned around safely in the Channel.
 
 The camps have also cost more than 13 billion Australian dollars, and 18 people sent to them had died by 2021.
 
-### Britain pays for asylum seekers to wait, and stops most of them from working
+### Britain stops most asylum seekers from working, then pays to support them
 
 Britain spent about £4.9 billion on asylum in 2024-25. About £4 billion of that went on supporting asylum seekers.
 
-Asylum seekers can't work for their first year, and after that they can only do jobs on a government list. This does lasting harm. Refugees who were banned from working are less likely to have a job for years afterwards.
+Asylum seekers can't work for their first year, and after that they can only do jobs on a government list. This does lasting harm. Refugees who were banned from working are less likely to have a job for years afterwards. If more of them could work, fewer would need that support.
 
 Ministers say that letting people work would encourage more to come. But a study across the EU found that work bans aren't a strong deterrent.
 
-Better decisions would probably save money too. Most people on support are now waiting for an appeal or have been refused. When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time.
+### Quicker and better decisions would probably save money too
+
+Most people on asylum support are now waiting for an appeal or have been refused. An asylum appeal takes over a year on average.
+
+When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time. If more decisions were right first time, fewer people would need to appeal, and Britain would pay to support them for less time.
 
 ### So Britain should open safe routes, decide claims fairly, and let people work
 
-Britain should open more safe routes, with enough places to match the need. It has done this before, for Ukrainians and Hong Kongers. It also ran a smaller scheme that resettled 22,157 people from 2014 to 2021, most of them Syrians. And it should let refugees bring their husbands, wives and children again.
+Britain should open more safe routes, with many more places than the hundreds the government now expects at first. It has done this before, for Ukrainians and Hong Kongers. It also ran a smaller scheme that resettled 22,157 people from 2014 to 2021, most of them Syrians. And it should let refugees bring their husbands, wives and children again.
 
-It should let people work while they wait, and spend what it takes to get decisions right first time.
+It should let people work while they wait, and spend what it takes to get decisions right first time, and quickly.
 
-People who are refused after a fair hearing should be sent home. That probably helps where claims are weak. Once Britain refused nearly all Albanian claims and sent people home, the number of Albanians crossing stayed low, though it had begun to fall before that.
+People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now, and that's hard to change when a country won't take its people back. But returns probably help where claims are weak.
 
-But most Sudanese and Eritrean claims are strong, and those people need protection. Leaving the European Convention on Human Rights wouldn't change that, because the Refugee Convention would still bar sending them back to danger. Leaving could also cost Britain its police cooperation with the EU.
+Once Britain refused nearly all Albanian claims and sent people home, the number of Albanians crossing stayed low. It had already fallen sharply before that, so returns weren't the only cause.
+
+But most Sudanese and Eritrean claims are strong, and those people need protection. Leaving the European Convention on Human Rights wouldn't change that, because the Refugee Convention would still bar sending them back to danger.
+
+Leaving, and rewriting other laws too, might make it easier to send them to another country. But that country has to agree to take them. France took back only about 4% of the people who crossed, under a deal that has since ended. And leaving could cost Britain its police cooperation with the EU.
 
 Safe routes won't end the crossings while most people who need protection can't get a place on one. People who cross and turn out to be refugees are still owed protection.
 

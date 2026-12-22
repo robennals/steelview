@@ -74,12 +74,12 @@ test('a glossary popup fits a narrow screen and closes on a tap outside it', asy
   await expect(chart).toBeVisible();
 });
 
-// Depends on authored us-vote-by-mail content: estimates of mail-voting
-// rules' effects, each row naming the study it comes from.
+// Depends on authored us-vote-by-mail content: estimates of what
+// mailing every voter a ballot does to turnout, each row naming the study it comes from.
 test('a chart row opens to its detail by keyboard, and its source links work from there', async ({ page }) => {
-  const chart = await openChart(page, 'effect-estimates', 'effect-estimates', '/topics/us-vote-by-mail');
+  const chart = await openChart(page, 'all-mail-turnout-studies', 'all-mail-turnout-studies', '/topics/us-vote-by-mail');
   await expect(chart.getByText('Select a row for its details')).toHaveCount(1);
-  const row = chart.locator('.sv-row-detail').first();
+  const row = chart.locator('.sv-row-detail').filter({ hasText: 'California, Utah and Washington' });
   const source = row.getByRole('link', { name: /Proceedings of the National Academy of Sciences/ });
   await expect(source).toBeHidden();
   await row.locator('summary').focus();

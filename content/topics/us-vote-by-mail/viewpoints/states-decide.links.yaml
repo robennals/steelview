@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "20989b07ce07"
+    textHash: "c79a224631ba"
     checkedAt: 2026-12-21
 cards:
   - heading: The President has tried to set the rules for mail ballots by order
@@ -72,6 +72,11 @@ cards:
       kind: quotes
       title: Who does the Constitution let set the rules for federal elections?
     citations:
+      - phrase: 'the government was unlikely to win its case for the Postal Service''s rule'
+        quotes:
+          - id: supreme-court-2026-postal-rule-stay-denied
+            highlight:
+              - 'The Government is unlikely to succeed on the merits of its challenge to the District Court’s preliminary injunction.'
       - phrase: 'tells each state''s legislature to set the "times, places and manner" of elections for Congress, and lets Congress "make or alter such regulations"'
         quotes:
           - id: us-constitution-1788-elections-clause
@@ -94,19 +99,12 @@ cards:
             highlight:
               - JUSTICE KAVANAUGH, concurring.
               - there is at least a fair prospect that the final rule falls within the Postal Service’s statutory authority.
-      - phrase: the Postal Service wrote the rule because the President ordered it to, on his terms
-        quotes:
-          - id: federal-register-2026-postal-ballot-rule-order
-            highlight:
-              - the Postmaster General is hereby directed to initiate a proposed rulemaking pursuant to 39 U.S.C. 401 and other applicable authority within 60 days of the date of this order. The notice of proposed rulemaking shall include, at minimum, the following
-              - Any final rule pursuant to this section shall be issued no later than 120 days from the date of this order.
-          - id: usps-2026-ballot-mail-final-rule
-            highlight: Following the issuance of the Order, the Postal Service engaged in an interagency review process through the Office of Management and Budget (``OMB''), and subsequently issued a proposed rule
     verification:
       status: verified
-      textHash: "5410ee653b70"
+      textHash: "87eda7f4d6a8"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): now says what the Court itself said about the Postal Service rule, and answers the three justices with a reason rather than with who prompted the rule. Cut that Congress has set no receipt deadline; the Watson sentence makes the point.'
         - 'Voice pass (2026-12-21): no facts cut.'
         - 'The Elections Clause covers congressional elections; for presidential elections Article II lets each state appoint electors as its legislature directs, which is not quoted here. State courts can review a legislature''s election rules (Moore v. Harper), and Oregon''s system came by citizen initiative, so "state lawmakers" is shorthand for each state''s constitutional system. "Congress hasn''t set an Election Day deadline" follows from Watson''s holding; the first order came before that ruling, but the ruling reads the statutes as they stood. The delegation answer is the dissent''s (Alito and Thomas), and the text attributes it so; the Postal Service cites 39 U.S.C. 401, a general statute, not a law about elections. The Court''s majority found the Government unlikely to succeed without saying on which ground.'
   - heading: States have made their own choices about mail voting, and changed them
@@ -159,13 +157,19 @@ cards:
       kind: barChart
       title: Support for mail voting, by state rule
     citations:
+      - phrase: '58% of adults nationally favor letting anyone vote by mail'
+        quotes:
+          - id: pew-2025-support-for-mail-voting-by-party
+            highlight:
+              - 'Now, 58% of Americans support allowing voters to cast ballots by mail'
       - phrase: 'In states that mail every voter a ballot, 73% of adults favor letting any voter vote by mail. In states that require an excuse, only 45% do. The gap is there within each party too: 46% of Republicans against 22%, and 91% of Democrats against 71%'
         href: "#chart-support-by-state-rule/support-higher-where-used"
     verification:
       status: verified
-      textHash: "e25abe73f255"
+      textHash: "fcc2d3c19777"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): added that most Americans favor letting anyone vote by mail, the strongest point against this card, and answered it.'
         - 'Voice pass (2026-12-21): cut a sentence on how the gap arose to one line. No facts cut.'
         - 'Pew, August 2025. The figures are averages over each group of states, not majorities in any one state; in states where any voter may ask for a mail ballot, 58% favor it, with no party split published. Pew asked only about letting any voter vote by mail, not about mailing every voter a ballot, and gives no figure for those opposed, so the text claims only what a national rule on that question would meet: support below half in excuse states, or a rule 73% favor in states that mail every voter a ballot. The figures are for adults, not voters. The survey cannot say whether using mail voting builds support or supportive states adopt it, and the text says so.'
   - heading: Congress has mostly left mail voting to the states
@@ -174,13 +178,25 @@ cards:
       kind: comparison
       title: Senate votes on national voting rules
     citations:
+      - phrase: 'So did a 2026 bill on photo ID'
+        href: "#chart-senate-votes/national-bills-stalled"
+      - phrase: 'Others would stop states from mailing ballots to voters who haven''t asked for one'
+        quotes:
+          - id: crs-2026-executive-orders-and-mail-bills
+            highlight:
+              - 'The Make Elections Great Again (MEGA) Act, the Mail Ballot Integrity Act, a proposed amendment to the Secure America Act, and a proposed amendment to the House-passed Safeguard American Voter Eligibility (SAVE America) Act would prohibit states from sending voters ballots for federal elections except on request'
+      - phrase: 'Some would make every state let anyone vote by mail'
+        quotes:
+          - id: crs-2026-executive-orders-and-mail-bills
+            highlight:
+              - 'the Voter Empowerment Act, the Universal Right to Vote by Mail Act, and the Vote at Home Act would require states to offer early and no-excuse mail voting, no-excuse mail voting, and all-mail elections, respectively, for federal races.'
       - phrase: Congress has strong power over federal elections
         quotes:
           - id: supreme-court-2013-congress-power-paramount
             highlight: The power of Congress over the “Times, Places and Manner” of congressional elections “is paramount, and may be exercised at any time, and to any extent which it deems expedient
           - id: supreme-court-2013-congress-regulates-how-elections-held
             highlight: Arizona is correct that the Elections Clause empowers Congress to regulate how federal elections are held, but not who may vote in them.
-      - phrase: on who may vote by mail, it has only made rules for voters who are away from home
+      - phrase: on mail voting, it has only made rules for voters who are away from home
         quotes:
           - id: crs-2026-states-mail-voting-rules-overview
             highlight:
@@ -200,33 +216,22 @@ cards:
             highlight: require states to offer early voting and no-excuse absentee voting;
           - id: senate-2022-voting-rights-cloture-failed
             highlight: "Not agreed to, 49-51: Motion to invoke cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 5746 (Legislative vehicle for the Freedom to Vote: John R. Lewis Act). Required 60-affirmative votes."
-      - phrase: In 2026 the House passed a bill that would stop eight states and DC from mailing every voter a ballot
-        quotes:
-          - id: american-democracy-minute-2026-save-act-would-end-all-mail
-            highlight: July 22nd the House passed the bill, which would end universal mail voting in eight states and DC
-      - phrase: Republicans have looked for a way around the filibuster to pass it
-        quotes:
-          - id: fox-news-2026-save-act-budget-route-delayed
-            highlight: That process is how Republicans hope to pass the SAVE America Act without Democrats getting the chance to block it with the filibuster.
     verification:
       status: verified
-      textHash: "125fd07ada34"
+      textHash: "8e0e35f59ce0"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the claim that the House passed a bill ending universal mail voting is gone (see mail-works, card 1), replaced by the bills the Congressional Research Service names on each side, and the card now ends with a reason.'
         - 'Voice pass (2026-12-21): no facts cut.'
         - "The 2022 Democratic bill (Freedom to Vote: John R. Lewis Act) would have required no-excuse absentee voting in every state. The chart also shows a 2026 photo-ID bill (S. 5271) that won 52 votes but not 60; it is not about mail. The House-passed SAVE America Act (July 2026) would also require voter ID and proof of citizenship; the sources read show no Senate vote on it by August 2026. The Help America Vote Act sets ID rules for some first-time voters who register by mail, which is why the text says Congress has used its power to say who may vote by mail only for voters away from home. The 1970 rule covers presidential elections only."
   - heading: So each state should set its own rules for voting by mail
     citations:
-      - phrase: It has already done that for service members, Americans abroad, and people who are away from their district when they vote for President
+      - phrase: It has already done that for service members, Americans abroad, and people who are away when they vote for President
         quotes:
           - id: doj-2024-uocava-military-overseas-voting
             highlight: UOCAVA requires that states and territories allow members of the uniformed services serving away from home, their family members, and U.S. citizens who are residing outside the country to register and vote absentee in federal elections.
           - id: us-code-2024-states-must-allow-absentee-for-president
             highlight: by all duly qualified residents of such State who may be absent from their election district or unit in such State on the day such election is held
-      - phrase: every state lets some voters vote by mail
-        quotes:
-          - id: crs-2026-states-mail-voting-rules-overview
-            highlight: all states and the District of Columbia (DC) allowed at least some voters to receive their ballots by mail
       - phrase: 'as Oregon''s voters did with a ballot initiative'
         quotes:
           - id: ncsl-2026-all-mail-states-year-adopted
@@ -235,7 +240,7 @@ cards:
               - Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
     verification:
       status: verified
-      textHash: "1bb53defd56a"
+      textHash: "fb91e831749b"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): no facts cut.'

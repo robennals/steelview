@@ -12,11 +12,11 @@ This wasn't the first time. The government also used lethal force to put down wa
 
 A UN fact-finding mission found that the government's abuses of women, minorities and people it sees as opponents amount to crimes against humanity.
 
-### Executions have risen under every recent president, even a moderate one
+### Electing a moderate didn't stop the executions
 
 Iranians can't vote this government out. The Guardian Council decides who can run, and in 2024 it approved only six of the more than 80 people who registered to run for president.
 
-Voters did elect a moderate that year, and his government paused a harsher hijab law. But executions had been rising under each recent president, from an average of 35 a month under Ahmadinejad to 51 under Raisi. They more than doubled under the moderate, with a new surge after the June 2025 war.
+Voters did elect a moderate that year, and his government paused a harsher hijab law. But executions more than doubled under him, from an average of 51 a month under the president before him to 135. There was a new surge after the June 2025 war.
 
 In 2025, Iran carried out four in five of the world's recorded executions, not counting China. One rights group found that nearly half of those it counted in Iran were for drug offenses.
 
@@ -40,18 +40,18 @@ That doesn't mean Iranians want America to step in. They are split on the strike
 
 Peaceful uprisings have won about twice as often as armed ones, though that count leaves out campaigns that were crushed early. They have won far more often when the security forces turned against the rulers.
 
-America can't do much to decide the outcome. One study found that neither outside backing nor sanctions made a difference to whether peaceful uprisings won. Backing armed rebels does raise their odds. But most covert US attempts to change governments during the Cold War failed, and they left civil war more likely.
+America can't do much to decide the outcome. One study found that neither outside backing nor sanctions made a difference to whether peaceful uprisings won. Backing armed rebels does raise their odds. But most covert US attempts to change governments during the Cold War failed, and the countries targeted were more likely to have a civil war afterward.
 
 Open war has a terrible price too. This one has already killed thousands of Iranians, by Iran's own count, and driven millions from their homes.
 
 ### So America should refuse to pay Iran's rulers, and stand with Iranians
 
-A deal that lifts sanctions would help a government that shoots its own protesters. Iran's economy grew in the first year of the last deal. And in one survey, most Iranians said this June's agreement with the US didn't serve them.
+A deal that lifts sanctions would help a government that shoots its own protesters. Iran's economy grew in the first year of the last deal. That probably helped ordinary Iranians too, and refusing a deal means they go without. We think that's a terrible cost. But the same deal would also help the people who shoot them.
 
 Refusing a deal probably won't bring down the government or stop the killing. Executions fell after 2015, during the last deal, and fell further after a 2017 change to the drug law. They then stayed low for three years after sanctions returned. The worst killing of protesters came under sanctions.
 
 We just don't think America should pay a government that does this.
 
-There is a real cost. A deal might get inspectors back to Iran's uranium, and without one it stays unwatched. But Iran refused them access to key sites even before this war, and the June agreement didn't get them into any enrichment plant. We think refusing is worth that price.
+There is a real cost. A deal might get inspectors back to Iran's uranium, as the 2015 deal got them in, and without one it stays unwatched. But Iran refused them access to key sites even before this war, and the June agreement didn't get them into any enrichment plant. We think refusing is worth that price.
 
 America should protect the government's critics abroad, and help Iranians get online and talk to each other. That probably won't decide whether they win, and outside help can make a movement look less legitimate at home. But America should be on the side of people who are risking their lives for their freedom.

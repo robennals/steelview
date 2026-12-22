@@ -86,11 +86,12 @@ cards:
             highlight: "As of the latest updates from the AP, Miller-Meeks won with unofficial results showing her at 206,955 votes to Bohannan’s 206,157 — a 798-vote margin"
     verification:
       status: verified
-      textHash: "b1ee339643a7"
+      textHash: "1cb3d6192c08"
       checkedAt: 2026-12-21
       notes:
-        - The concession covers the effect of a loose rule on a shared result. The effect of a strict rule on turnout is taken up in the card on ID at the polls.
+        - The concession covers the effect of a loose rule on a shared result. The card now says a strict rule could cost more votes; the scale is taken up in the cards on Kansas and on ID at the polls.
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): the concession now covers strict rules as well as loose ones."
   - heading: Each party's national bill would force its rules on every state
     visual:
       cite: "#chart-senate-votes/national-bills-stalled"
@@ -119,12 +120,13 @@ cards:
         href: "#chart-senate-votes/national-bills-stalled"
     verification:
       status: verified
-      textHash: "d605d518f6d0"
+      textHash: "fecc02aa995c"
       checkedAt: 2026-12-21
       notes:
         - The SAVE America Act itself, with proof of citizenship, has had no Senate cloture vote. The 21 million is a national survey commissioned by voting-access groups; "cannot readily get" includes people who hold papers but could not reach them quickly.
         - '"ID to vote", not "photo ID": the SAVE America Act requires ID when voting.'
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): the only harm shown is from citizenship papers, so the text now says photo ID asks less and rests on the value of state choice. Whether states may demand papers is for the editor."
   - heading: Congress was right to step in where states shut voters out
     visual:
       cite: "#chart-pre-vra-registration/pre-vra-stagnation"
@@ -185,13 +187,30 @@ cards:
               - "| 1965 White | 1965 Black | 1965 Gap | 2004 White | 2004 Black | 2004 Gap"
               - "Mississippi | 69.9 | 6.7 | 63.2 | 72.3 | 76.1 | -3.8"
               - "Virginia | 61.1 | 38.3 | 22.8 | 68.2 | 57.4 | 10.8"
+      - phrase: "The true effect could be a fall or a rise of up to 3 points"
+        quotes:
+          - id: nber-2021-strict-id-no-turnout-effect
+            highlight:
+              - "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
+              - "(with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
+      - phrase: "a government study did find falls of 2 to 3 points in Kansas and Tennessee"
+        quotes:
+          - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
+            highlight:
+              - "by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
+      - phrase: "the Voting Rights Act bans ID laws that discriminate by race, in every state"
+        quotes:
+          - id: doj-2024-vra-section-2-nationwide
+            highlight:
+              - "Section 2 of the VRA is a nationwide prohibition against voting practices and procedures"
     verification:
       status: verified
-      textHash: "deef44d38353"
+      textHash: "e5d1e9236769"
       checkedAt: 2026-12-21
       notes:
         - The national study covers ID at the polls, not proof of citizenship at registration, which the conclusion takes up with Kansas. GAO's turnout gaps and the 1965 registration gaps are different measures, both of how far Black voters fell behind white voters; the comparison is of scale. GAO says its estimates do not carry to other states or years, and the two states disputed its comparison.
         - "Voice pass (2026-12-21): the text now says registration and turnout are different measures."
+        - "Hostile review (2026-12-21): 1965 is not the bar for federal action, so the card now ends on the protection that applies today. Every viewpoint gives the same turnout range."
   - heading: So Congress should protect the right to vote, and leave ID to states
     citations:
       - phrase: The Supreme Court calls its power over congressional elections "paramount"
@@ -218,11 +237,27 @@ cards:
             highlight:
               - "presents to the appropriate State or local election official a current and valid photo identification; or"
               - "presents to the appropriate State or local election official a copy of a current utility bill, bank statement, government check, paycheck, or other government document that shows the name and address of the voter"
+      - phrase: "In 2013 the Supreme Court struck down the formula for deciding which places needed approval before changing their voting rules"
+        quotes:
+          - id: doj-2024-vra-section-2-nationwide
+            highlight:
+              - "the Supreme Court held that it is unconstitutional to use the coverage formula in Section 4(b) of the VRA to determine which jurisdictions are subject to the preclearance requirement of Section 5 of the VRA."
+      - phrase: "the Act's ban on racial discrimination covers every state"
+        quotes:
+          - id: doj-2024-vra-section-2-nationwide
+            highlight:
+              - "Section 2 of the VRA is a nationwide prohibition against voting practices and procedures"
+      - phrase: "It also held that the rule broke a federal registration law"
+        quotes:
+          - id: tenth-circuit-2020-kansas-dpoc-unconstitutional
+            highlight:
+              - "we AFFIRM the district court’s injunction because section 5 of the NVRA preempts the DPOC requirement."
     verification:
       status: verified
-      textHash: "1037d994fda8"
+      textHash: "186135fffae3"
       checkedAt: 2026-12-21
       notes:
-        - The same appeals court also held, in Fish, that the 1993 voter registration law (NVRA) pre-empted Kansas's rule for applicants at motor-vehicle offices. The text rests Kansas on the constitutional holding, a limit on every government, not on a rule Congress chose. The viewpoint does not say whether the NVRA's limit on what a state may ask of federal-form applicants should stay; that is listed for the editor.
+        - The same appeals court also held, in Fish, that the 1993 voter registration law (NVRA) pre-empted Kansas's rule for applicants at motor-vehicle offices. The text now gives both holdings. The viewpoint does not say whether the NVRA's limit on what a state may ask of federal-form applicants should stay; that is listed for the editor.
         - HAVA also requires a licence number or the last four digits of a Social Security number on a registration form; that is a registration detail, not ID shown to vote.
         - "Voice pass (2026-12-21): cut the closing point about a president sending states information, which card 2 covers."
+        - "Hostile review (2026-12-21): the reply about whichever party controls Congress was cut, because card 4 shows control was not enough. The Justice Department page on Section 2 dates from August 2024, so any later ruling needs checking."

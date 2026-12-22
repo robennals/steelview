@@ -20,7 +20,7 @@ cards:
       kind: quotes
       title: What the sources say
     citations:
-      - phrase: "a mix of ancestral histories goes with higher income"
+      - phrase: "countries with a mix of origins tend to be richer"
         quotes:
           - id: putterman-weil-2010-mix-of-origins-predicts-higher-income
             highlight: However, high within-country variance of early development also predicts higher income per capita, holding constant the average level of early development.
@@ -28,7 +28,7 @@ cards:
         href: "#needed"
     verification:
       status: verified
-      textHash: "8d2616647518"
+      textHash: "4647d294af59"
       checkedAt: 2026-12-21
       notes:
         - 'A card of quotes, so its claims are read off the three quotes it shows and carry no pills. (1) Tabellini (JEEA 2010): culture measured by trust, respect for others and confidence in self-determination; instrumented by 19th-century literacy and past political institutions; "strongly correlated with current regional economic development, after controlling for ... national effects"; the abstract opens "Does culture have a causal effect on economic development? The data on European regions suggest that it does." The text says "the study concludes culture is a cause" and "even within one country" (national effects controlled). The abstract is the RePEc copy, which RePEc says it took from another version of the paper; Oxford Academic''s page (read through a fetch tool; it blocks direct download) gives the same opening sentences and the same content. (2) Putterman and Weil: early-development indicators "have much better predictive power for current GDP when one looks at the ancestors of the people who currently live in a country than when one considers the history on that country''s territory"; quoted from the NBER working paper as revised October 2009, the last version before the QJE article (2010), whose full text is paywalled; RePEc''s summary of the published abstract says the same. The concession "the authors cannot say whether people carried culture, skills, institutions or something else" is their own: "we can only speculate", listing "human capital, cultures, genes, institutions, and languages". (3) Algan and Cahuc (AER 2010): "The differences in income per capita in developed countries, relative to Sweden, are overwhelmingly explained by differences in inherited trust"; the text says "most of the income gaps between rich countries and Sweden". Quoted from the authors'' own copy (it thanks four referees; the AER abstract on aeaweb.org matches it word for word); its PDF prints ligatures as symbols ("di¤erences"), restored in the quote.'
@@ -36,6 +36,7 @@ cards:
         - 'Henrich (The Secret of Our Success, 2015; The WEIRDest People in the World, 2020) is not quoted: neither book''s text could be read from here, and the related Science paper (Schulz, Bahrami-Rad, Beauchamp and Henrich, 2019), which reports a test on second-generation immigrants in Europe, was blocked at science.org and at Harvard''s servers. Quoting the books from memory or from reviews would break the rule that a quote is checked against its source.'
         - 'The traits (daring, fond of eccentrics, humble, tolerant, willing to try things) are what the case values, stated as such ("This case values"); no source ties them to outcomes. "Made Britain prosperous, safe and free" and "is why people want to come" are the case''s belief ("It holds"). The second stays #needed: no survey of why migrants choose Britain that names its culture was found. The ONS reasons for migration (47% of non-EU arrivals in 2025 came to study, 23% to work) were considered and not used: they show what people come to do, not that culture draws them.'
         - "Voice pass (2026-12-21): cut the finding that inherited trust explains most income gaps between rich countries and Sweden (its quote left the visual). 'This case holds' became 'probably' in the heading, since the studies point one way without settling it, and 'we think' for the belief about Britain, which no source tests."
+        - "Hostile review (2026-12-21): the study that measures culture now comes first, and the inference that mixing is 'no argument against immigration' is gone, since its authors warn against drawing policy from it. Its finding that people from East and South Asia also raised incomes is on the card's quote, not in the text."
   - heading: "Part of a culture lasts for generations after people move"
     visual:
       cite: "#quote-fernandez-fogli-2009-second-generation-work-and-fertility,algan-cahuc-2010-trust-inherited-by-country-of-origin,alesina-giuliano-nunn-2013-children-of-immigrants-gender-roles"
@@ -50,13 +51,14 @@ cards:
               - the relative magnitudes suggest that internal norms (identified in the immigrant regressions) account for approximately a quarter to a third of the overall impact of the plough on gender roles.
     verification:
       status: verified
-      textHash: "2d90be957d7b"
+      textHash: "6b40a62b1da5"
       checkedAt: 2026-12-21
       notes:
         - 'The bridge from "home-country cultures differ" to "the people who come from there differ": a card of quotes, each a study of immigrants'' children who grew up under the same laws and markets as everyone else. (1) Fernández and Fogli (AEJ: Macroeconomics 2009, abstract from aeaweb.org): second-generation American women''s work and fertility are explained by their country of ancestry''s past female labour-force participation and fertility, "even after controlling for education and spousal characteristics". The text: "how much immigrants'' daughters worked, and how many children they had, followed their parents'' home countries". (2) Giuliano (JEEA 2007, abstract via RePEc): second-generation immigrants'' living arrangements in the US in 1970 and 2000 duplicate "the European pattern"; the paper is about young adults living with their parents. (3) Algan and Cahuc (AER 2010): inherited trust "is significantly influenced by the country of origin", and trust in the source country in 2000 correlates with the trust of "fourth generation immigrants" (their Table III; "even four generations on"). (4) Alesina, Giuliano and Nunn (QJE 2013, abstract via RePEc): children of immigrants in Europe and the US with "a heritage of traditional plough use exhibit less equal beliefs about gender roles".'
         - 'Concessions, in the text: cultures change. Alesina, Giuliano and Nunn find the plough''s effect on second-generation women''s work "much smaller" than across countries, internal norms being "approximately a quarter to a third" of the whole (quoted from their 2011 NBER paper; the QJE text is paywalled). Algan and Cahuc say such beliefs are not "completely invariant". The Dutch study (Kalmijn and Kraaykamp 2018) finds friends and neighbours from the majority make migrants'' children more liberal. "But the change takes generations" is the case''s reading of these: the effect is reduced, not gone, in the second generation, and trust still tracks the homeland in the fourth.'
         - 'Every study here is American or Dutch; none measures migrants in Britain. That movers may differ from those who stay is conceded in card 4, beside the polls it bears on.'
         - "Voice pass (2026-12-21): cut the finding on whether immigrants' daughters lived with their parents (its quote left the visual)."
+        - "Hostile review (2026-12-21): the source splits the plough's effect into parts; it does not track a gap closing over time, so the last sentence no longer says so."
   - heading: "Since 2021, record numbers of people have moved to Britain"
     visual:
       cite: "#chart-uk-migration/record-immigration-2021-to-2024"
@@ -91,7 +93,7 @@ cards:
             highlight:
               - Immigration dropped compared with our updated estimate for YE December 2024, when it was 1,012,000, continuing a downward trend from the peak of 1,469,000 in March 2023.
               - Net migration in YE December 2025 was 171,000.
-      - phrase: "that figure includes British and EU citizens leaving. Counting only people from outside the EU, it was still 350,000"
+      - phrase: "that figure includes British and EU citizens leaving. Counting only people from outside the EU, it was still 350,000, down from 511,000 the year before"
         quotes:
           - id: ons-2026-non-eu-net-migration-350000
             highlight:
@@ -100,7 +102,7 @@ cards:
               - Net migration for EU+ nationals in YE December 2025 was negative 42,000, it has been negative since YE June 2022.
     verification:
       status: verified
-      textHash: "7a7391ab70d2"
+      textHash: "8ba85208063d"
       checkedAt: 2026-12-21
       notes:
         - 'Round 7 (review 5, B7, W1): the 2025 fall was answered with gross arrivals (813,000), though the case is about who stays. It is now answered with net migration of non-EU+ nationals, 350,000 in 2025 (British nationals -136,000, EU+ -42,000; together about the 171,000 total). Net migration is the same measure on both sides of the sentence. Not claimed: that 350,000 is high by history (no pre-2021 non-EU series is in the text), or why the total fell (non-EU net migration also fell, from 511,000). "Five commonest nationalities" now says "from outside it", as the ONS quote does (W1).'
@@ -108,6 +110,7 @@ cards:
         - 'Where people come from, the shift the brief asks for: of 813,000 long-term arrivals in 2025, 627,000 were non-EU+ nationals (EU+ is the EU plus Iceland, Liechtenstein, Norway and Switzerland, so "outside the EU" in the text means outside the EU and those four); the ONS names Indian, Pakistani, Chinese and Nigerian as regularly among the top five non-EU+ nationalities, and EU+ net migration has been negative since mid-2022. "Outside the EU" is the claim, not "outside Europe": non-EU+ includes Ukrainians and Albanians. The ONS does not publish a ranking of nationalities across the whole 2021–24 wave in text; its yearly figures by nationality are in its Figure 6 downloads, not used here.'
         - 'The foreign-born share (16.8% in 2021, 4.3% in 1951; 16.8/4.3 = 3.9, "roughly four times") comes from two ONS quotes; its chart is now in extra-charts, since no card shows it.'
         - "Voice pass (2026-12-21): cut 'more EU citizens have left than arrived since 2022'."
+        - "Hostile review (2026-12-21): added the previous year's non-EU figure, so the fall is shown."
   - heading: "Many come from countries with very different views on women and gay people"
     visual:
       cite: "#chart-attitudes-by-country/outlook-differs-by-country"
@@ -173,13 +176,14 @@ cards:
         href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
     verification:
       status: verified
-      textHash: "0e72d07a4ad0"
+      textHash: "ea31b41f9986"
       checkedAt: 2026-12-21
       notes:
         - 'Restored in round 7 at the editor''s decision (there is no card limit). It was merged into the integration card in round 6 to keep eight cards, which cut segregation and partners by group and the answer to the GCSE point. Behaviour, measured directly: where people live (segregation index across wards, 2011: Pakistani 70, Bangladeshi 67, the highest), whom they live with as a couple (partners of another ethnic group, 2011: Bangladeshi 7%, Pakistani 9%, the lowest minorities; White British 4%, which the ONS puts partly down to the group''s size), and women''s work (the commission: 75% of Pakistani and Bangladeshi men in work in 2022, 46% of women, for "cultural religious reasons"). The heading says "seldom have partners from other groups", not "marry out", since the census counts cohabiting couples too.'
         - 'Ethnic group stands in for origin (the chart''s ethnic-group-stands-for-origin observation): more than half of each group were born in the UK and most of the rest in Pakistan or Bangladesh. The census does not record parents'' country of birth. "The latest year with figures by group": the 2021 values by group exist only as a chart image; the integration card concedes that every group became more evenly spread to 2021.'
         - 'Why living apart matters, and the answer to the GCSE point (review 5, B8c): the one longitudinal study of second-generation values found (Kalmijn and Kraaykamp 2018, 1,250 second-generation Moroccan and Turkish people in the Netherlands) finds majority friends and neighbours foster more liberal values, "not fully explained by reverse causality", while "hardly any significant effects are found from integration in the socioeconomic domain". So Pakistani and Bangladeshi pupils scoring above White British pupils at GCSE (Attainment 8, 2022/23) "need not mean their outlook has changed". The study is Dutch, about Moroccan and Turkish families; no British study of second-generation values by origin was found.'
         - "Voice pass (2026-12-21): cut the gap between men and women in work and the commission's reasons for it (card 8 still gives women's employment), so the card makes one point."
+        - "Hostile review (2026-12-21): 'changes' became 'may change', as it rests on one Dutch study."
   - heading: "Grooming gangs may show how long harmful attitudes can last"
     visual:
       cite: "#quote-alexis-jay-2014-rotherham-pakistani-population-3-percent,crowther-2022-names-unreliable-guide-to-ethnicity,casey-2025-british-pakistani-men-convicted,casey-2025-greater-manchester-suspects-twice-as-asian"
@@ -203,7 +207,7 @@ cards:
               - Some – but far less - research touches lightly on potential cultural drivers, for example regressive and misogynistic attitudes towards women, but only speculatively
     verification:
       status: verified
-      textHash: "5f9a47ca9335"
+      textHash: "05750dd30107"
       checkedAt: 2026-12-21
       notes:
         - 'Round 7 (review 5, B6, W6). (a) The answer to the caveats is now the strongest sourced figure: Greater Manchester Police recorded ethnicity for every suspect, and 52% to 54% of child sexual exploitation suspects were Asian against 20.9% of residents in the 2021 Census ("just over half", "a fifth"); the quote moved from extra-quotes and replaces, in the visual, the audit''s weaker "three areas ... at least warrant further examination". (b) The all-abuse figure is conceded in the text: across all child sex abuse offences in Greater Manchester the suspects'' ethnicity profile is "much closer to that of the local population" (16% Asian, 44% White, 32% unknown). The claim is therefore about group-based exploitation in these places, which is what the Greater Manchester figure measures. (c) The remedy gap: these offenders'' families mostly came when net migration was low, so the card supports limits by country, not by pace; the text now says so ("That is why limits should go by country, not only by number"), as the editor decided. (W6) The heading says "Pakistani or other South Asian heritage" (Telford''s source says "southern Asian"), drops "British" (Jay does not say it), and says "the cultures people bring last", which holds whether or not the men were raised here (no source says where they were born).'
@@ -212,6 +216,7 @@ cards:
         - '"British" is what the sources say; none records where the offenders were born or raised, so the text says "British men", not "born here". The heading''s "a sign that cultures last", and "attitudes to women and girls brought from a very different culture lasted in these British men", are the case''s reading, stated as such ("This case holds"). The sources concede, and the text says: the audit finds research on cultural drivers, such as "regressive and misogynistic attitudes towards women", few and "only speculatively"; ethnicity is unrecorded for two-thirds of perpetrators nationally; and the Rotherham inquiry said the greatest numbers of perpetrators across the UK are white men. The quoted part of Jay''s sentence continues "there is no simple link between race and child sexual exploitation". The audit''s note that "a significant proportion" of a dozen live cases involve non-UK nationals or asylum claimants is not used, since asylum is another topic.'
         - 'Operation Stovewood''s "nearly two-thirds" Pakistani is not in the text this round (its quote is back in extra-quotes); Rotherham is carried by the Jay inquiry.'
         - "Voice pass (2026-12-21): cut the Derbyshire and Huddersfield convictions from the text (their quote is still in the visual). The heading's 'a sign that the cultures people bring last' became 'may show', since the audit finds research on cultural drivers thin."
+        - "Hostile review (2026-12-21): the last sentence is now conditional on the belief before it."
   - heading: "Some nationalities are cautioned or convicted for sex offences far more often than Britons"
     visual:
       cite: "#chart-conviction-rates-by-origin/afghan-sex-offence-rate"
@@ -224,7 +229,7 @@ cards:
             highlight:
               - The analysis by The Economist focused on the three years from 2020 to 2022, the most recent for which data were available. After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed.
               - It was based on Ministry of Justice (MoJ) data for cautions and convictions in England and Wales, split by offenders' nationality
-      - phrase: "people from the Middle East and north Africa it was about three times, and for sub-Saharan Africans about twice"
+      - phrase: "people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice"
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight: Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons, and sub-Saharan Africans were two times more likely, according to the analysis.
@@ -242,7 +247,7 @@ cards:
         href: "#chart-conviction-rates-by-origin/nationality-not-heritage-or-status"
     verification:
       status: verified
-      textHash: "d7d91bcf4220"
+      textHash: "e86e8cfdd922"
       checkedAt: 2026-12-21
       notes:
         - 'Round 7 (review 5, B5, W2, W3). (1) "Different outlooks on women can show in how some men treat them" is now stated as the case''s belief ("This case holds"): no source links home-country outlooks to offending. (2) The Pakistani-nationals sentence is cut, as the reviewer proposed and the round-6 brief allowed ("or not at all"): it explained who the figures leave out, not why Pakistani citizens, recent arrivals, are convicted of all offences at 0.81 times the British rate, unadjusted for age. An age-adjusted sex-offence rate for Pakistani nationals would settle it (the Ministry of Justice data the Information Commissioner ordered released; the chart''s detailed-figures-withheld subtlety). (3) The narrowing of the gap while foreign nationals'' share of adults grew by about half is conceded in the text without a reply; sex-offence rates by nationality for 2023–25 would show which groups it came from. (W2) "Across all offences" now qualifies Indians and Chinese. (W3) "The analysts call the Afghan figure uncertain", as The Economist said of "the number".'
@@ -251,6 +256,7 @@ cards:
         - 'Cut this round: "How offenders came, perhaps as refugees, is not recorded and may explain part" (the editor: asylum is another topic), and, for length, "Across all offences, foreign nationals are convicted at about the British rate, or less once their younger ages are allowed for". The second was a concession; the chart''s offence-types-differ observation still shows it on the card''s chart. "Different outlooks on women can show in how some men treat them" was the case''s premise linking card 4 to this card, stated as a possibility; in round 7 it is stated as the case''s belief.'
         - "Voice pass (2026-12-21): no fact cut. 'This case holds' became 'we think': no source links home-country outlooks to offending. The reason the analysts give for their uncertainty is now in the text."
         - "Editor's decision (2026-12-21): Pakistani citizens are named among those convicted less often, reversing the round 6 and 7 cuts above, because the same source sentence lists them. The next sentence says the figures go by citizenship, so it is not read against the grooming card, whose sources record heritage."
+        - "Hostile review (2026-12-21): 'at least' fits both The Telegraph's rounded three and two times and the 3.5 and 2.5 read off The Economist's chart. The narrowing average now has its answer."
   - heading: "Integration takes decades, so the pace of arrivals matters"
     visual:
       cite: "#chart-integration-by-country-of-birth/women-work-by-country,english-lags-by-country"
@@ -261,21 +267,22 @@ cards:
         quotes:
           - id: dwp-2023-pakistani-bangladeshi-employment-rose-most
             highlight: from 2004 to 2022, the biggest increases in employment rates were in the combined Pakistani and Bangladeshi ethnic group (from 44% to 61%)
-      - phrase: "every ethnic group became more evenly spread across neighbourhoods between 1991 and 2021"
+      - phrase: "women born in Nigeria work about as much as women born here"
+        href: "#chart-integration-by-country-of-birth/women-work-by-country"
+      - phrase: "About four in five adults say people from different backgrounds get on well where they live"
         quotes:
-          - id: catney-2023-segregation-declined-for-all-groups
-            highlight:
-              - "Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority."
-              - The largest proportional decline in residential segregation between 1991 and 2021 was for the Black African group
+          - id: dcms-2026-81-percent-say-backgrounds-get-along
+            highlight: "81% of adults agreed that their local area is a place where people from different backgrounds get along well together"
     verification:
       status: verified
-      textHash: "633d2ffcd2ee"
+      textHash: "9fcb4dfca9ed"
       checkedAt: 2026-12-21
       notes:
         - 'Round 7 (review 5, B8, W4, W5). (b) The card now leads with women''s work, which follows the outlook card 4 measures, and keeps English second and only for Bangladesh and Pakistan (Census 2021, arrivals before 1991: Bangladesh 24.6%, Pakistan 22.8% cannot speak English well or at all, "about one in four"); English also follows the home country''s language (Iraq, Iran and Nigeria are low on the chart), so it is not offered as a measure of outlook. The commission''s cultural and religious reasons are now in the behaviour card. (W4) "whenever they came" says the women''s figure covers every arrival period. (W5) "Segregation fell" became "every group became more evenly spread across neighbourhoods", which is what the index of dissimilarity measures. (a) The harm is now stated, as the case''s belief: "the more people are part-way through, the less of a common way of life neighbours share". No data link trust or cohesion to the pace of change in an area (the cohesion chart, in extra-charts); this is the crux does-speed-of-arrival-matter, whose cultural-cost position now names it. The residents-at-any-time step follows from the premises: if integration takes decades, faster arrival means more people part-way through.'
         - 'Round 6: merged from the old cards 4 (behaviour) and 6 (integration takes decades), to keep eight cards once the bridge and grooming cards came in. The card''s chart shows both points it names: English among arrivals before 1991 (Census 2021: China 34.8%, Bangladesh and Turkey 24.6%, Pakistan 22.8% cannot speak English well or at all) and women''s work (Census 2021: Bangladesh 28.5%, Pakistan 30.9%, born in the UK 68.5%). Both are read off the chart and carry no pill.'
         - 'Conceded and answered: gaps do close (Pakistani and Bangladeshi employment from 44% to 61%, 2004–2022; segregation down for every group across four censuses, 1991–2021), "but that took decades", which is the card''s point. "The more residents at any time have not yet learned English, found work or mixed with other Britons" follows from the premises: if integration takes decades, faster arrival means more people part-way through it. That speed itself slows integration is not claimed; it is the crux does-speed-of-arrival-matter.'
         - "Voice pass (2026-12-21): no fact cut; the progress now comes before the gaps."
+        - "Hostile review (2026-12-21): two points a rival would raise are now answered in the text: women born in Nigeria (68.1% in work, against 68.5% of UK-born women), and the four in five who say people get on."
   - heading: "So limit immigration from very different cultures to a pace Britain can integrate"
     citations:
       - phrase: "it lets ministers, and people they authorise, treat people differently by nationality or by ethnic or national origin in immigration"

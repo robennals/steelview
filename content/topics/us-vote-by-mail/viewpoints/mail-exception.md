@@ -22,11 +22,11 @@ It worked in Chile. Before 1958, places where landlords held sway voted far more
 
 When you vote at home, nobody makes sure that you're alone. In a 2010 national survey, over 23% of mail voters had someone else in the room, and more than 6% showed their ballot to someone.
 
-Mail voters were more likely to say their choices weren't kept secret. That matters, because people who doubt that their vote is secret seem to be influenced more by others.
+People who doubt that their vote is secret seem to be influenced more by others. And mail voters are more likely to doubt it.
 
-Having someone there doesn't always mean pressure, and few Oregon voters said they felt pressured. But in one Oregon county, about 5% said someone else had marked their ballot.
+Few Oregon voters said they felt pressured. But in one Oregon county, about 5% said someone else had marked their ballot. We don't know if that was help or pressure.
 
-Polling places aren't perfect either. There, 22% of in-person voters had no privacy screen, but only 3% were asked who they were voting for.
+Polling places aren't perfect either. There, 22% of in-person voters had no privacy screen, and over 20% said someone walking by could see their vote. But only 3% were asked who they were voting for.
 
 ### Most elections thrown out in one sample of fraud cases involved mail ballots
 
@@ -34,13 +34,15 @@ The Heritage Foundation keeps a sample of proven election fraud cases. In that s
 
 In 2005, a bipartisan commission called absentee ballots "the largest source of potential voter fraud". It saw little evidence of fraud in Oregon, which votes entirely by mail. But it warned that vote buying is "far more difficult to detect" by mail.
 
-That makes sense. When someone fills in a ballot at home, no official is there to see whether they are being paid or pressured.
+None of the 32 was in Oregon, Washington, Colorado or Utah, which have voted mostly by mail for years. But these are only the cases that were caught.
+
+When someone fills in a ballot at home, no official is there to see whether they are being paid or pressured.
 
 ### Few rich democracies let everyone vote by mail
 
 Only about a quarter of rich democracies let every voter vote by mail.
 
-- **Germany is one of them.** But its Constitutional Court has said that a mail vote is cast with less public oversight, and that its integrity isn't as well assured as at a polling station. The court allowed mail voting in order to raise turnout, but still called voting at the ballot box the constitution's model.
+- **Germany is one of them.** But its Constitutional Court has said that the integrity of a mail vote isn't as well assured as at a polling station. The court still let everyone vote by mail without giving a reason, to raise turnout. But it called voting at the ballot box the constitution's model.
 - **France went the other way.** It ended mail voting in 1975, after every party in parliament condemned the serious fraud it had brought.
 
 ### Britain let everyone vote by mail, and found serious fraud
@@ -49,15 +51,15 @@ Britain has let anyone vote by mail since 2001. Four years later, a judge found 
 
 In 2006, Britain began requiring mail voters' signatures and dates of birth. Courts still threw out elections over fraud involving mail votes in Woking in 2013 and Tower Hamlets in 2015. The Tower Hamlets court said that mail voting for all, with lax registration rules, had made voting in another person's name "once again viable".
 
-Yes, Britain has since banned campaigners from handling mail votes, and its watchdog found no evidence of large-scale fraud of any kind from 2019 to 2023. But a government review found in 2016 that people are reluctant to report pressure at home.
+Yes, Britain still lets anyone vote by mail. It has since banned campaigners from handling mail votes, and its watchdog found no evidence of large-scale fraud of any kind from 2019 to 2023. But a government review found in 2016 that people are reluctant to report pressure at home.
 
-### Mailing everyone a ballot raises turnout by only about two points
+### Mailing everyone a ballot raises turnout, but probably not by much
 
-When counties in three Western states began mailing every voter a ballot between 1996 and 2018, turnout rose by about two in every hundred eligible adults.
+Since 2020, seven studies have looked at places that began mailing every voter a ballot. All seven found that turnout rose, by about 2 to 8 points, but six of them put the rise below 5 points. Older studies disagree more, from a fall of about 7 points to a rise of about 11.
 
-Just letting voters ask for a mail ballot did even less. Texans can get one without an excuse once they turn 65. More of them then voted by mail, but they were hardly more likely to vote at all.
+Just letting voters ask for a mail ballot may do even less. In 2020, Texans could get one without an excuse from age 65. More of them then voted by mail, but they were hardly more likely to vote at all.
 
-Those studies look at giving voters mail ballots, not at taking them away. France did take them away. When it ended mail voting in 1975, it also made voting by proxy easier. By the government's own figures, abstention then fell at three of its four kinds of election, and rose at the other.
+Those studies look at giving voters mail ballots, not at taking them away.
 
 ### Voters in both parties trust the in-person count more than the mail count
 
@@ -69,8 +71,10 @@ So voting in person is the one method that most voters in both parties trust.
 
 ### So most people should vote in person, and mail should be the exception
 
-Some people really do need to vote by mail. Voters with disabilities who vote by mail report far less difficulty than those who go to a polling place. Voters 65 and over use mail more than any other age group. Both groups should keep it, and so should anyone who is sick, away from home or serving abroad.
+Some people really do need to vote by mail. Voters with disabilities who vote by mail report far less difficulty than those who go to a polling place. They should keep it, and so should anyone who is too frail or sick to get to the polls, away from home or serving abroad.
+
+Campaigners should be banned from handling their ballots, as they are in Britain.
 
 Everyone else should vote in a booth. They don't all have to do it on one day. Early voting in person is already popular, and over a third of voters used it in 2024.
 
-This would be less convenient for many people, and turnout may fall slightly. We think a secret vote is worth that.
+This would be less convenient for many people, and turnout may fall by a few points, perhaps more among young voters. We think a secret vote is worth that.

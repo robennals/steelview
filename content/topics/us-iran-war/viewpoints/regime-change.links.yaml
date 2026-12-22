@@ -50,7 +50,7 @@ cards:
       notes:
         - HRANA's 7,007 is a floor, with 11,744 cases under review. The government's 3,117 was announced on 21 January and includes security forces. The text now says the count includes the security forces.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
-  - heading: Executions have risen under every recent president, even a moderate one
+  - heading: Electing a moderate didn't stop the executions
     visual:
       cite: "#chart-executions-per-president/execution-rate-by-president"
       kind: comparison
@@ -68,10 +68,6 @@ cards:
         quotes:
           - id: freedom-house-2026-iran-not-free-10-of-100
             highlight: In 2023, the parliament approved a bill that would impose heavier penalties, including steeper fines and longer prison terms, on women who do not wear the hijab. Implementation was scheduled to begin in December 2024, but it was paused by the Pezeshkian administration and remained pending during 2025.
-      - phrase: executions had been rising under each recent president, from an average of 35 a month under Ahmadinejad to 51 under Raisi
-        href: "#chart-executions-per-president/execution-rate-by-president"
-      - phrase: They more than doubled under the moderate
-        href: "#chart-executions-per-president/execution-rate-by-president"
       - phrase: a new surge after the June 2025 war
         quotes:
           - id: ihrngo-2026-executions-by-year-2008-2025
@@ -90,16 +86,19 @@ cards:
             highlight:
               - At least 1,639 people were executed, marking the highest number of recorded executions since 1989
               - drug-related executions rising from an average of 26 per year between 2018-2020 to at least 795 in 2025.
+      - phrase: executions more than doubled under him, from an average of 51 a month under the president before him to 135
+        href: "#chart-executions-per-president/execution-rate-by-president"
     verification:
       status: verified
-      textHash: "ffb3b3ba2e01"
+      textHash: "7bd80c65044c"
       checkedAt: 2026-12-21
       notes:
-        - Monthly rates are IHRNGO's (Rouhani 44, Pezeshkian 135). IHRNGO links the 2025 surge to the June war and says executions rise when the authorities fear unrest; the text concedes the timing and rests on the rise before any war. Drug offences are 795 of IHRNGO's 1,639 (49%); the text now ties the share to that one group's count, not to Amnesty's 2,159.
+        - Monthly rates are IHRNGO's (Rouhani 44, Pezeshkian 135). IHRNGO links the 2025 surge to the June war and says executions rise when the authorities fear unrest; the text gives the timing. Drug offences are 795 of IHRNGO's 1,639 (49%); the text now ties the share to that one group's count, not to Amnesty's 2,159.
         - The sentence on the Supreme Leader's succession was cut. The Assembly of Experts is itself elected, and no quote in the topic shows how its candidates are vetted.
         - Freedom House adds that enforcement of the hijab mandate went on, with arrests in December 2025; the text answers the paused law with the execution record instead.
         - HRANA's monthly series shows executions falling sharply in the first months of the 2026 war; the card's claims stop at 2025.
         - 'Voice pass (2026-12-21): cut the 20,000 arrests after the June 2025 war, which are not about executions or voting.'
+        - 'Hostile review (2026-12-21): the old heading was wrong: executions fell by about two-thirds during Rouhani''s term (2013 to 2021), and only the average for each term rose. The card now rests on the jump under Pezeshkian.'
   - heading: Iran's rulers also threaten people in other countries
     visual:
       cite: "#chart-mi5/mi5-uk-plots-and-arrests"
@@ -196,7 +195,7 @@ cards:
         quotes:
           - id: belfer-2008-nonviolent-campaigns-succeed-more
             highlight: For violent campaigns, however, it nearly triples their chances of success.
-      - phrase: most covert US attempts to change governments during the Cold War failed, and they left civil war more likely
+      - phrase: most covert US attempts to change governments during the Cold War failed, and the countries targeted were more likely to have a civil war afterward
         quotes:
           - id: boston-college-2019-covert-operations-mostly-failed
             highlight: U.S. covert operations during the Cold War were unsuccessful more than 60 percent of the time and most failed to remain covert, often resulting in unforeseen, and disastrous, consequences, according to O’Rourke, who found that states targeted for regime change were more likely to experience civil war in the 10 years following intervention.
@@ -209,12 +208,13 @@ cards:
               - Since the beginning of the hostilities on 28 February, national authorities reported 3375 deaths and 33 806 injuries in the Islamic Republic of Iran
     verification:
       status: verified
-      textHash: "e90c18b412b3"
+      textHash: "955b01bedd17"
       checkedAt: 2026-12-21
       notes:
         - Data run 1900–2006. The heading says America "should not try", since the card concedes that backing armed rebels raises their odds. The covert-action finding is O'Rourke's, on Cold War operations, as Boston College reports it. WHO's figures are estimates as of 21 July 2026; the deaths are the Iranian authorities' count, which the text says.
         - The sentence on governments imposed from outside was replaced by the covert-action finding, which answers the case for arming rebels.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
+        - 'Hostile review (2026-12-21): the covert-action study reports that targeted countries were more likely to have civil wars, not that the operations caused them. Its other sentence, that backed campaigns are over three times likelier to win against a repressive opponent, covers armed and peaceful ones together; the card gives the separate findings for each.'
   - heading: So America should refuse to pay Iran's rulers, and stand with Iranians
     citations:
       - phrase: Iran's economy grew in the first year of the last deal
@@ -225,10 +225,6 @@ cards:
               - Iran, Islamic Rep. | 2016 | 8.8150866425182
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight: January 16, 2016, Implementation Day
-      - phrase: in one survey, most Iranians said this June's agreement with the US didn't serve them
-        quotes:
-          - id: gamaan-2026-iranians-split-on-the-war
-            highlight: about 68% of society believes that the agreement did not serve the interests of the Iranian people
       - phrase: Executions fell after 2015, during the last deal, and fell further after a 2017 change to the drug law
         quotes:
           - id: ihrngo-2026-executions-by-year-2008-2025
@@ -253,11 +249,16 @@ cards:
         quotes:
           - id: belfer-2008-nonviolent-campaigns-succeed-more
             highlight: Receiving foreign direct assistance may also contribute to a delegitimization of the local nonviolent movement.
+      - phrase: 'as the 2015 deal got them in'
+        quotes:
+          - id: iaea-2018-within-jcpoa-limits
+            highlight: 'has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.'
     verification:
       status: verified
-      textHash: "a9ae493fddf2"
+      textHash: "03179d8f6ed4"
       checkedAt: 2026-12-21
       notes:
-        - The growth series do not separate sanctions from oil prices, and nothing in the topic shows sanctions relief reaching the security forces, so the text no longer claims it would strengthen them; refusing is defended as a value. IHRNGO's series is 972 (2015), 530 (2016), 517 (2017), then 273, 280 and 267 (2018–20), rising from 2021 as the 2017 drug-law change was reversed in practice. GAMAAN's "the agreement" is read as the June 2026 memorandum (signed 17 June; fieldwork 20–27 June), and the text now says so.
+        - The growth series do not separate sanctions from oil prices, and nothing in the topic shows sanctions relief reaching the security forces, so the text no longer claims it would strengthen them; refusing is defended as a value. IHRNGO's series is 972 (2015), 530 (2016), 517 (2017), then 273, 280 and 267 (2018–20), rising from 2021 as the 2017 drug-law change was reversed in practice.
         - "\"Put down three waves of protest\" is drawn from the three crackdowns in the first card. That America should not pay the government, and that the unwatched uranium is a price worth paying, are the viewpoint's values."
         - 'Voice pass (2026-12-21): cut the late Supreme Leader''s role in ordering a bomb, and the points on sanctions and outside backing already made on the card before. "Probably won''t bring down the government or stop the killing" rests on that card''s study and on the execution series.'
+        - 'Hostile review (2026-12-21): the text now says that ordinary Iranians would bear a cost, and that the 2015 deal did get inspectors in. That growth "probably" helped them is an inference; no source here divides the gains between state and public. Cut the survey on the June agreement, which gives no reason for the answer. For the editor: the text does not say whether the blockade stays.'

@@ -22,24 +22,24 @@ The administration didn't ask Congress for approval before the 60 days ran out. 
 
 ### The nuclear danger was real, but it didn't need a war
 
-In May 2025, US intelligence judged that Iran was probably less than a week from having enough bomb-grade uranium for one bomb. But that March it had judged that Iran wasn't building a nuclear weapon, though pressure on its leader to build one had probably grown.
+In May 2025, US intelligence judged that Iran was probably less than a week from having enough bomb-grade uranium for one bomb. But that March it had judged that Iran wasn't building one, though pressure on its leader to do so had probably grown.
 
-The June 2025 strikes then devastated Iran's nuclear sites. Iran refused to let inspectors into key sites afterward, and US intelligence judged that it meant to rebuild. But as of October 2026, neither US officials nor the UN nuclear agency had described evidence that Iran was secretly making bomb fuel.
+The June 2025 strikes then devastated Iran's nuclear sites. Iran kept inspectors out of key sites afterward, and US intelligence judged that it meant to rebuild. But the Pentagon had reportedly estimated that Iran was now about two years from a bomb, so we think there was still time to talk.
 
-Two days before the war began, the US was still holding talks with Iran, with the head of the UN agency advising on inspections.
+Two days before the war began, the US was still holding talks with Iran, with the head of the UN nuclear agency advising on inspections. Nobody knows whether those talks would have worked, but we think they deserved the chance.
 
 ### Iran's attacks on Americans didn't need a war either
 
 Iran has threatened Americans in other ways, but we don't think any of those threats needed a war.
 
-- **Attacks on troops.** Groups allied with Iran attacked US troops in Iraq and Syria more than 200 times from October 2023. But four in five of those attacks came in the first four months. Far fewer followed in the rest of 2024, when the count ends.
-- **Plots in the US.** Men hired to kill a journalist on Iran's behalf are now in prison. Another man was charged in 2024 with plotting, for Iran, to kill the President-elect. He was believed to be in Iran at the time, and the war hasn't brought him to trial.
+- **Attacks on troops.** Groups allied with Iran attacked US troops in Iraq and Syria more than 200 times from October 2023. Four in five came in the first four months. Far fewer followed in the rest of 2024. This war hasn't stopped the militias. In July 2026, the President reported new attacks by them, directed by Iran.
+- **Plots in the US.** Men hired to kill a journalist on Iran's behalf are now in prison. Another man was charged in 2024 with plotting, for Iran, to kill the President-elect. He was believed to be in Iran at the time. We don't think a war is the way to catch him.
 
 ### The war is costing taxpayers billions, and the bill is still growing
 
 By the Pentagon's latest count, the war has cost $47 billion. That's nearly twice the figure it gave in April. Congress's budget office estimates that each further month of fighting would add $2–3 billion.
 
-Yes, that's far less than the Iraq war cost. But the spending isn't over. In June, the administration asked Congress for $87.6 billion more, including $67.1 billion to pay the Pentagon for this war.
+Yes, that's far less than the Iraq war cost. But the bill is still growing. In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war.
 
 ### Families are paying for the war at the gas pump
 
@@ -51,14 +51,14 @@ Gas cost even more at its peak in 2022. But families are now paying over a dolla
 
 The heaviest cost falls on soldiers and their families. Twenty-two US service members have died in the war, eleven of them in enemy attacks, and 865 have been wounded.
 
-Far more Americans died in Iraq. But these Americans didn't have to die, because Iran wasn't a danger that needed a war.
+Far more Americans died in Iraq. But we don't think these Americans had to die. The President told Congress that the US was also defending its allies in the region, including Israel. We don't think American soldiers should die in other countries' wars.
 
 ### So Congress should end the war and bring the troops home
 
 War should be a last resort, for when Americans are in danger and nothing else will work.
 
-The US should stop new strikes, and end the blockade in a deal that reopens the Strait of Hormuz. It should also bring home troops from bases near Iran. In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel.
+The US should stop new strikes and bring home troops from bases near Iran, without waiting for a deal. In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel. The blockade should end in a deal that reopens the Strait of Hormuz.
 
-Congress should vote to make that binding. That will be hard, because two-thirds of each chamber would have to override a veto. But research finds that Congress, as well as the President, shapes how long America's wars last.
+Congress should vote to make the withdrawal binding. That will be hard, because the President can veto it, and it takes two-thirds of each chamber to override a veto.
 
 This does mean giving up pressure that might help get inspectors back to Iran's most enriched uranium. No inspector has seen it since June 2025. But the war hasn't gotten them back either, and we don't think that search is worth more American lives.

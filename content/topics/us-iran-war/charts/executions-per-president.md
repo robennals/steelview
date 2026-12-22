@@ -28,6 +28,6 @@ observationMarks:
 ---
 ## Observations {#executions-per-president--observations-executions-per-president}
 
-### The execution rate rose under every recent president, and fastest under the moderate Pezeshkian {#executions-per-president--execution-rate-by-president}
+### Each recent president has had a higher average execution rate than the one before, and the moderate Pezeshkian the highest {#executions-per-president--execution-rate-by-president}
 
 By IHRNGO's count, the average monthly rate rose from Ahmadinejad to Rouhani to Raisi, then more than doubled under Pezeshkian (chart). [2](#source-executions-per-president-2)

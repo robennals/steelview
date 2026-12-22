@@ -5,11 +5,12 @@
 summary:
   verification:
     status: verified
-    textHash: "514ac8a34c82"
+    textHash: "acc59974a46e"
     checkedAt: 2026-12-21
     notes:
       - The cards cite what the summary claims; May 2025 is when the Immigration White Paper announced the longer wait, the cut-off the government itself uses for care workers.
       - "Voice pass (2026-12-21): 'lawfully' became 'legally'; nothing else changed."
+      - "Hostile review (2026-12-21): 'came' became 'joined that path', to cover people who were here on another visa."
 cards:
   - heading: "About 2.2 million people were on a five-year path to settlement"
     visual:
@@ -78,36 +79,39 @@ cards:
             highlight: a partner who arrives with the principal applicant will continue to be able to settle at the same time, provided they meet the relevant requirements
     verification:
       status: verified
-      textHash: "a4d2785f5119"
+      textHash: "c0fe11b8a3d8"
       checkedAt: 2026-12-21
       notes:
         - The government response (CP 1707, 2 November 2026) replaced the November 2025 proposal. It dropped the proposed fifteen-year wait for jobs below degree level. The Skilled Worker settlement rules in HC 791 take effect on 27 January 2027.
         - '"So will the partners": the response lets a partner who arrives with the worker settle at the same time as the worker, so on the ten-year path, ten years.'
         - '"Some NHS and school staff": the permanent five-year route covers public-sector health and education jobs at degree level; the response also gives a one-off five-year route to staff below degree level on national pay scales who came before May 2025. Refugees and partners of British citizens are left out of the list; their terms are set elsewhere in the response.'
         - "Voice pass (2026-12-21): no fact cut."
+        - "Hostile review (2026-12-21): the list no longer reads as complete; refugees and partners of British citizens have their own terms."
   - heading: "In 2008 a court ruled a similar change an abuse of power"
     visual:
       cite: "#quote-high-court-2008-change-applied-to-migrants-already-here,high-court-2008-no-expectation-rules-stay-fixed,high-court-2008-hsmp-made-clear-representation,high-court-2008-no-public-interest-outweighs-unfairness,home-office-2025-skilled-worker-will-be-granted-settlement,ukvi-2026-skilled-worker-may-settle-after-5-years"
       kind: quotes
       title: What were people on a path to settlement told, and what did a court make of it?
     citations:
-      - phrase: "In 2006 ministers changed the tests for staying and settling on one work scheme, for migrants already on it too"
+      - phrase: "In 2006 ministers changed the tests for settling on one work scheme, even for migrants already on it"
         quotes:
           - id: high-court-2008-change-applied-to-migrants-already-here
             highlight: the new scheme changed the criteria for extensions and settlement and made them applicable to new entrants as well as migrants already in the UK under the old scheme
-      - phrase: "as the government does now, that people couldn't expect the rules they arrived under to last"
+      - phrase: "The government says the same now, and that courts normally go by the rules in force when a case is decided"
         quotes:
           - id: high-court-2008-no-expectation-rules-stay-fixed
             highlight: I do not accept that those who receive a grant of leave in a category have a legitimate expectation that the rules for further grants of leave within that category which existed at the time of their first grant of leave will apply to them for the rest of the time that they spend in the UK.
           - id: home-office-2026-no-right-to-rules-on-arrival
-            highlight: Being in the UK does not give someone an automatic right to settle under the rules that existed when they first arrived.
-      - phrase: "In 2008 the High Court ruled that applying the change to them was \"conspicuous unfairness and an abuse of power\", and found no public interest that outweighed it"
+            highlight:
+              - Being in the UK does not give someone an automatic right to settle under the rules that existed when they first arrived.
+              - unless transitional provisions are made, applications are ordinarily considered under the Immigration Rules in force at the date of settlement decision
+      - phrase: "In 2008 the High Court ruled that applying the change to them was \"conspicuous unfairness and an abuse of power\""
         quotes:
           - id: high-court-2008-no-public-interest-outweighs-unfairness
             highlight:
               - I am unable to see a sufficient public interest which outweighs the unfairness, which I am satisfied the changes visit upon those already admitted under the programme.
               - Not to restrain the impact of the changes would, in my judgment, give rise to conspicuous unfairness and an abuse of power.
-      - phrase: "The court read that scheme's papers as promising its terms would last"
+      - phrase: "the court read that scheme's papers as promising its terms would last"
         quotes:
           - id: high-court-2008-hsmp-made-clear-representation
             highlight: contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined
@@ -119,7 +123,7 @@ cards:
               - SW 25.1. If the decision maker is satisfied all the suitability and eligibility requirements for settlement as a Skilled Worker are met, the applicant will be granted settlement, otherwise the application will be refused.
     verification:
       status: verified
-      textHash: "95ba97fe4488"
+      textHash: "c79028592cbf"
       checkedAt: 2026-12-21
       notes:
         - The court weighed the unfairness against the public interest and found none that outweighed it; the text now says so, and grants that the 2006 change could leave people unable to stay at all, which is harsher than a longer wait.
@@ -127,7 +131,8 @@ cards:
         - '"No court has yet said whether that is a promise too" states the open legal question. The 2008 ruling turned on a "clear representation" the court read in that scheme''s papers, that the terms on joining would last; the text says so, and today''s rules contain no such statement. The government''s own response notes that, without transitional provisions, applications are ordinarily decided under the rules in force at the time.'
         - The court's finding that the migrants were not "guaranteed" settlement, since they had to meet the conditions, is in the card's quotes; the card no longer quotes it in the text.
         - "Voice pass (2026-12-21): no fact cut. The heading says 'similar', and the text says how the two changes differ."
-  - heading: "The longer wait falls on lower-paid workers, including care workers"
+        - "Hostile review (2026-12-21): added the courts' usual rule, which the government relies on, and the value the whole case rests on."
+  - heading: "The longer wait hits care workers and people paid more than a typical worker"
     visual:
       cite: "#chart-earnings-by-route/health-and-care-earnings"
       kind: comparison
@@ -163,7 +168,7 @@ cards:
             highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: "da3a8f4a6415"
+      textHash: "240ccdc9f013"
       checkedAt: 2026-12-21
       notes:
         - '"Half of care workers on the visa earned under £23,100" is read off the card''s chart: the 2023/24 median of care workers and home carers on the Health and Care visa with payroll earnings, part-time work included, which the text now says. Pay has risen since, with the legal minimum wage, so the share under £25,000 today is likely lower; no source gives it. The heading no longer says "many" care workers, only that the wait includes care workers below the threshold.'
@@ -171,7 +176,8 @@ cards:
         - '"Paid under £50,271" is the general rule; workers in the public-service and transitional groups named on card 2 keep five years whatever they earn above their own threshold.'
         - The care workers' lifetime figure is −£36,000 at a 3% discount rate; Health and Care dependants fall short of their own age-matched comparator, so the comparison is made for care workers only.
         - "Voice pass (2026-12-21): no fact cut."
-  - heading: "A longer wait would cost these families more"
+        - "Hostile review (2026-12-21): the old heading said 'lower-paid', but £50,271 is well above the full-time median, as the card says."
+  - heading: "A longer wait would cost people money and security"
     visual:
       cite: "#quote-migration-observatory-2026-settlement-incentive-evidence-mixed,home-affairs-committee-2026-likely-more-child-poverty,migration-observatory-2026-skilled-worker-fees-9900,home-affairs-committee-2026-ilr-opens-most-benefits"
       kind: quotes
@@ -197,13 +203,14 @@ cards:
             highlight: it appears likely that no matter how the policy is applied it will lead to more child poverty
     verification:
       status: verified
-      textHash: "240ba5ad3ad7"
+      textHash: "275a24c8f8ea"
       checkedAt: 2026-12-21
       notes:
         - The fee figures are the Migration Observatory's, for a single applicant on a three-year Skilled Worker visa, excluding the employer's Immigration Skills Charge.
         - The card now leads with the harms a holder fears most. The Migration Observatory says permanent residents have more bargaining power than workers tied to their employers; the same passage finds the evidence on whether a longer wait helps or hinders integration mixed. The Home Affairs Committee found the plan likely to mean more child poverty "no matter how the policy is applied".
         - "Voice pass (2026-12-21): no fact cut; 'likely' became 'probably', the committee's 'it appears likely'."
-  - heading: "So keep five years for everyone who came before the change was announced"
+        - "Hostile review (2026-12-21): 'these families' pointed at care workers, but the fee figure is for a single worker on the Skilled Worker visa. No source here says whether care workers pay the health charge."
+  - heading: "So keep five years for everyone already on the path in May 2025"
     citations:
       - phrase: "before May 2025, when the government announced the longer wait"
         quotes:
@@ -211,7 +218,7 @@ cards:
             highlight: The White Paper publicly announced the Government's intention to move the standard pathway to settlement from five to 10 years.
           - id: home-office-2026-care-workers-keep-five-years
             highlight: before publication of the Immigration White Paper in May 2025
-      - phrase: "It chose May 2025 as its cut-off for care workers because only people who came later \"would have been aware of the intended change\""
+      - phrase: "it chose May 2025 as the cut-off because people who applied later \"would have been aware of the intended change\""
         quotes:
           - id: home-office-2026-care-workers-keep-five-years
             highlight: Care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025 will retain the existing five-year qualifying period for settlement
@@ -235,9 +242,13 @@ cards:
             highlight: If the same person instead waited for ten years, fees would increase to a total of £16,900, mostly because the Immigration Health Surcharge is paid for every year of residence.
           - id: home-affairs-committee-2026-ilr-opens-most-benefits
             highlight: Immigrants with temporary permission to be in the UK are usually subject to the No Recourse to Public Funds (NRPF) condition, which means they are not eligible for most benefits.
+      - phrase: "The government protects only some groups"
+        quotes:
+          - id: home-office-2026-transitional-cohorts-only
+            highlight: "These arrangements apply to clearly defined cohorts who were already in the UK before publication of the Immigration White Paper in May 2025. They do not create a wider exemption for everyone already living in the UK."
     verification:
       status: verified
-      textHash: "6f3117e55df4"
+      textHash: "687f01bc9a7d"
       checkedAt: 2026-12-21
       notes:
         - The remedy's cut-off is May 2025, when the White Paper announced the change. The text no longer says the government "already accepts this for some", since it says its protections for named groups "do not create a wider exemption"; it rests the point on the government's own reason for the May 2025 date, that later arrivals would have been aware of the change, which applies to everyone who came before it.
@@ -245,3 +256,4 @@ cards:
         - The last paragraph answers the rival's fiscal case for a longer wait as a value, not a fact. "Rules must mean what they say, in the sense people reasonably took them" is the editor's wording and a value statement; no source shows how migrants understood the rules.
         - The polling card was dropped. It asked about taking settlement from people who already hold it, which no one now proposes, and no poll has asked about people still on the path.
         - "Voice pass (2026-12-21): no fact cut; repeated statements of the principle were removed."
+        - "Hostile review (2026-12-21): the text no longer says the government's reasoning supports this remedy, since it rejected a wider exemption; its reason for the date is used, and the extension to everyone is marked as this view's."

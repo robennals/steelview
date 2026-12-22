@@ -1,0 +1,14 @@
+quote: |-
+  They report a 10 percentage point increase in participation among Oregon voters based on three VBM elections in 1995 and 1996. …
+
+  We are unable to reproduce earlier findings, either via replication or extending the time series to include 2010 electoral data. We find evidence for a novelty effect when all elections between 1960 and 2010 are included in our analysis, and a consistent impact of voting by mail on turnout only in special elections. …
+
+  Table 1. Original Findings and Replications
+
+  Variable | Original findings | 1960-1996, OLS | 1960-1996, Prais–Winsten | 1960-2010, OLS | 1960-2010, Prais–Winsten
+  Voting-by-mail | 10.17** (4.9) | 8.63* (5.01) | 2.53 (5.45) | 2.8 (2.51) | 2.33 (2.71)
+stance: complicates
+title: "Voting by Mail and Turnout in Oregon: Revisiting Southwell and Burchett (Gronke and Miller)"
+url: https://web.mit.edu/supportthevoter/www/files/2013/08/Voting-by-Mail-and-Turnout-in-Oregon-Revisiting-Southwell-and-Burchett.pdf
+publisher: "American Politics Research 40(6):976–997"
+date: 2012-10-28

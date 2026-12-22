@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "3b1707f24ec8"
+    textHash: "072064edb18b"
     checkedAt: 2026-12-21
     notes:
       - The summary states the policy, barring asylum for people who cross from safe countries, and names the resettlement the conclusion depends on. "Supports" rather than "helps" or "protects", since the help near home is more basic.
@@ -103,12 +103,13 @@ cards:
             highlight: In 2026, the Regional Refugee Response Plan calls for USD 1.6 billion to support 5.9 million refugees and their host communities across the Central African Republic, Chad, Egypt, Ethiopia, Libya, South Sudan, and Uganda.
     verification:
       status: verified
-      textHash: "bca1eb12113c"
+      textHash: "a5b41e58b03f"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): the text now says that the UN figure is an appeal, not the full cost."
         - 'Voice pass (2026-12-21): no fact cut.'
         - '"Less than a dollar a day for each person" is USD 1.6 billion over 5.9 million people for a year (about USD 0.74 a day). Even the cheapest housing here, at £27 a day, costs dozens of times more.'
-        - The UN figure is an appeal to donors that counts host communities, not the full cost of keeping a refugee; the text says only that the help there is more basic.
+        - The UN figure is an appeal to donors that counts host communities, not the full cost of keeping a refugee; the text now says so, and that the help there is more basic.
         - A card of text; the topic's table of these costs (cost-here-and-near) is a table, which cannot be a card's visual.
   - heading: Nearly a fifth of Britain's aid is spent inside Britain
     visual:
@@ -144,7 +145,7 @@ cards:
         - Britain is not unusual here; it ranks seventh among donors for aid spent on refugees at home.
         - The share fell from more than a quarter in 2022 and 2023 to 18.4% in 2025.
         - '"A pound not spent abroad" follows from aid being a fixed share of national income; it does not say where that pound would go. Spending it near the wars is the conclusion''s proposal.'
-  - heading: Far fewer people want to remove asylum seekers who come legally
+  - heading: Far fewer people want to remove asylum seekers who follow the legal process
     visual:
       cite: "#chart-removal-by-group/removal-differs-by-route"
       kind: barChart
@@ -164,7 +165,7 @@ cards:
         quotes:
           - id: ons-2023-60pc-sponsors-would-host-again
             highlight: Most sponsors (60%) said they would consider hosting people from other countries if there was a future refugee crisis.
-      - phrase: 38% of adults wanted recent small-boat arrivals made to leave. Only 16% said the same of asylum seekers who came through the legal process
+      - phrase: 38% of adults wanted recent small-boat arrivals made to leave. Only 16% said the same of asylum seekers following the legal process
         quotes:
           - id: yougov-2025-deportation-support-whole-population
             highlight:
@@ -172,9 +173,10 @@ cards:
               - that equivalent national figure falls to 16% for asylum seekers following the correct legal process
     verification:
       status: verified
-      textHash: "9367b8f9083d"
+      textHash: "06f8dbd8c67b"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): the poll asked about people \"following the correct legal process\", not how they arrived, so the heading and text now say that."
         - 'Voice pass (2026-12-21): the poll now comes first. It asked whom people would require to leave, not whom they back, and its category was "asylum seekers following the correct legal process". That help should be a kind Britain''s people will keep supporting is the holder''s value. Cut the closing restatement of the poll.'
         - Hong Kongers are no longer cited; BN(O) is a route for holders of a British passport, not a refugee route. Hosts are a self-selected group.
         - The visa figures are grants; not everyone granted a visa came.
@@ -210,15 +212,24 @@ cards:
               - 2020 | Australia | 3687
               - 2021 | Australia | 3343
               - 2025 | Australia | 18806
+      - phrase: "after it began turning boats back at sea"
+        quotes:
+          - id: kaldor-centre-2021-arrivals-fell-after-interceptions
+            highlight: "the number of boat arrivals dropped dramatically after Australia began maritime interceptions"
+      - phrase: "Britain can rarely do that safely in the Channel"
+        quotes:
+          - id: home-office-2022-boat-turnaround-policy-withdrawn
+            highlight: "there are limited circumstances in which small boats can be turned around safely in the English Channel"
     verification:
       status: verified
-      textHash: "4a1731046c16"
+      textHash: "0bea9b40a913"
       checkedAt: 2026-12-21
       notes:
-        - 'Voice pass (2026-12-21): no fact cut. The heading says that Australia stopped the boats, not how; the conclusion says its no-settlement rule did not do it alone.'
+        - "Hostile review (2026-12-21): the card now says that Australia turned boats back, and that Britain would need another way."
+        - 'Voice pass (2026-12-21): no fact cut. The conclusion says its no-settlement rule did not do it alone.'
         - Resettlement ran from 9,386 (2015) to 18,806 (2025) in every year from 2014 to 2025 except 2020 (3,687) and 2021 (3,343). Boats brought 17,204 people in 2012 and 20,587 in 2013, so fewer people in all reached Australia after the boats stopped, as the text concedes.
         - Boat arrivals counts people who arrived, not all of whom were found to be refugees.
-  - heading: Far fewer Albanians claimed asylum once Britain started sending them home
+  - heading: Refusing and returning Albanians probably helped keep their numbers low
     visual:
       cite: "#chart-albania-claims/albanian-claims-fell-by-every-route"
       kind: series
@@ -240,11 +251,11 @@ cards:
               - overall returns to the country increased sharply following the signing of a returns agreement the same year
       - phrase: Albanian asylum claims, by every route, fell from their 2022 peak, and by 2026 they were the lowest since 2012
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
-      - phrase: the number of Albanians crossing had already fallen sharply before the deal
+      - phrase: had both already fallen sharply before the deal
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: available data suggest that such arrivals had already fallen sharply prior to the December 2022 announcement of the agreement
-      - phrase: the deal probably helped keep it low
+      - phrase: it probably helped keep them low
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: Although the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
@@ -254,11 +265,14 @@ cards:
             highlight: granted refugee status or other leave (grant rate) | 79,589 | 72,236(60%)
           - id: home-office-2026-sudan-eritrea-highest-grant-rates
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
+      - phrase: "claims and crossings"
+        href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
     verification:
       status: verified
-      textHash: "63a2a23bed9a"
+      textHash: "2d516a3ea792"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): the heading no longer credits the returns with the fall, most of which came before the deal. The text now says what the example shows for this plan, as an inference."
         - 'Voice pass (2026-12-21): "plausibly a major reason" became "probably helped": the source says the deal could be a major driver, so the text says only that it helped, which the timing of refusals, returns and low claims also points to.'
         - The heading says far fewer claimed asylum, not that none did, and not that fewer came; Albanian claims fell to about their 2012 level, and the chart cannot show Albanians who come without claiming.
         - Albania shows return to a home country. No case in the topic shows that returning people to a safe third country, without turning boats back, stops crossings; the conclusion says so.
@@ -269,10 +283,6 @@ cards:
         quotes:
           - id: united-nations-2026-most-refugees-in-neighbouring-countries
             highlight: Nearly two-thirds live in countries neighbouring their own.
-      - phrase: Rwanda took no asylum seekers
-        quotes:
-          - id: home-office-2024-only-four-volunteers-sent-rwanda
-            highlight: only four volunteers and no asylum seekers were sent to Rwanda
       - phrase: France took back only about 4% of the people who crossed from September 2025 to June 2026
         quotes:
           - id: migration-observatory-2026-1100-returned-to-france-4pc
@@ -307,11 +317,26 @@ cards:
         quotes:
           - id: home-office-2026-resettlement-hundreds-at-first
             highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first, but this will grow into the low thousands as levels of illegal migration fall.
+      - phrase: "Rwanda agreed, but the Supreme Court blocked the plan and no asylum seekers were sent"
+        quotes:
+          - id: home-office-2024-only-four-volunteers-sent-rwanda
+            highlight: "During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda."
+          - id: uk-supreme-court-2023-refoulement-barred-by-statute
+            highlight: "Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR."
+      - phrase: "Britain is also cutting its aid budget"
+        quotes:
+          - id: fcdo-2026-aid-cut-from-0-7pc
+            highlight: "In February 2025, the UK government took the decision to reduce ODA spending to 0.3 per cent of GNI by 2027 to fund an increase in defence spending"
+      - phrase: "the first year of support for refugees it resettles counts as aid too"
+        quotes:
+          - id: fcdo-2026-in-donor-refugee-costs-defined
+            highlight: "costs incurred in donor countries for providing basic assistance to asylum seekers and refugees from developing countries during the first 12 months of their stay"
     verification:
       status: verified
-      textHash: "e1ecfebc1cb1"
+      textHash: "30238e4930d6"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): Rwanda had agreed to take people, so the text now says that the Supreme Court blocked the plan. For the editor: that the bar should start only once a country has agreed to take people, and that money saved here should be kept for refugees abroad, are positions added to answer the review."
         - 'Voice pass (2026-12-21): the closing slogan ("a polite way of saying no") became "We don''t think that''s enough", with what the holder wants instead; how many places is the editor''s decision. No fact cut. That no country has shown third-country return works alone is the crux "What would stop the Channel crossings".'
         - The remedy now moves only the aid that paid for the first year of people who cross, and only as fewer cross; resettled refugees' first-year costs, which count as aid too, are not moved.
         - The £56,000 is the Home Secretary's average cost per return under the France pilot, reported by Euronews. An enforced return of any kind cost £48,800 in 2024/25.

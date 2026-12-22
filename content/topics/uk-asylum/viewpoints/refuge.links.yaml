@@ -114,17 +114,18 @@ cards:
         quotes:
           - id: home-office-2026-family-reunion-paused-sept-2025
             highlight: On 4 September 2025, the Refugee Family Reunion route was paused
-      - phrase: the government expects that scheme and three new routes to bring only hundreds of people at first
+      - phrase: "the government expects that scheme and three new routes to bring only hundreds of people at first, rising to the low thousands if crossings fall"
         quotes:
           - id: home-office-2026-ukrs-reopens-for-referrals
-            highlight: The Home Secretary has announced the reopening of the UK Resettlement Scheme (UKRS) for new referrals
+            highlight: "The Home Secretary has announced the reopening of the UK Resettlement Scheme (UKRS) for new referrals"
           - id: home-office-2026-resettlement-hundreds-at-first
-            highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first
+            highlight: "to number in the hundreds at first, but this will grow into the low thousands as levels of illegal migration fall"
     verification:
       status: verified
-      textHash: "d0e4641b9d2a"
+      textHash: "380a4f344058"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): the text now gives the later low thousands as well as the first hundreds."
         - 'Voice pass (2026-12-21): cut that the UK Resettlement Scheme took no new referrals in 2025/26, since it has reopened.'
         - The researchers' finding is about all asylum claims, of which about two in five came from people who had held a visa; the heading says "many people in the boats", not most.
         - Albanians were 12,658 of 45,774 small-boat arrivals in 2022, about 28%. The 3% grant rate is for decisions made in 2024; almost half of Albanian decisions in 2021 and 2022 were grants.
@@ -138,7 +139,7 @@ cards:
     citations:
       - phrase: It gave visas to hundreds of thousands of Ukrainians and Hong Kongers, and almost none of them came by boat
         href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
-      - phrase: Its resettlement scheme, for example, has a yearly cap
+      - phrase: Its resettlement scheme has a yearly cap
         quotes:
           - id: home-office-2026-ukrs-reopens-for-referrals
             highlight: The Home Secretary has announced the reopening of the UK Resettlement Scheme (UKRS) for new referrals
@@ -162,9 +163,10 @@ cards:
             highlight: bringing the total grants to 290,044 visas since the schemes opened in March 2022
     verification:
       status: verified
-      textHash: "8ea83316db8a"
+      textHash: "d9def1c1c2e5"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): control is now claimed only for people who come by these routes."
         - 'Voice pass (2026-12-21): gained the Ukraine comparison from the per-head card. "Not shown to stop the boats on its own" became "may not stop the boats on their own"; no source in the topic tests whether a route draws others off the boats. "Safe route" there counts visas and resettlement granted, not arrivals; Ukraine grants (209,706) were most of the 273,413 in 2022, and in the year to June 2026 the ratio was about 1.1 to 1.'
         - 'Homes for Ukraine and BN(O) had no cap; only resettlement is capped. Ukrainians could also reach the EU without a visa, so the side-by-side count is not a test of cause.'
         - Not everyone given a Ukraine visa used it; the text counts visas, not arrivals.
@@ -186,11 +188,20 @@ cards:
         quotes:
           - id: nao-2024-rwanda-value-rests-on-deterrence
             highlight: This report does not conclude on value for money, given that this would rest on whether the partnership deters individuals from making illegal journeys to claim asylum in the UK.
+      - phrase: "The Supreme Court blocked the plan in 2023"
+        quotes:
+          - id: uk-supreme-court-2023-refoulement-barred-by-statute
+            highlight: "Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR."
+      - phrase: "it was later ended"
+        quotes:
+          - id: home-office-2024-rwanda-220-million-not-paid
+            highlight: "due to the partnership ending"
     verification:
       status: verified
-      textHash: "72d979667e5f"
+      textHash: "fe66e8692cc0"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): the text now says why the plan was never tested."
         - 'Voice pass (2026-12-21): no fact cut.'
         - The £715 million covers the Rwanda partnership and the Illegal Migration Act to June 2024. Legal challenges, then the 2024 government's decision to end it, are why no one was sent; the card claims only that it was never tested.
         - The heading is about the one third-country scheme Britain tried, not deterrence in general; returning Albanians home, a deterrent the conclusion credits, is not covered here.
@@ -200,12 +211,6 @@ cards:
       kind: series
       title: "Australia: asylum-seeker boat arrivals"
     citations:
-      - phrase: more than 1,500 people still came in the first 16 days
-        quotes:
-          - id: kaldor-centre-2021-boats-kept-arriving-after-rudd
-            highlight:
-              - boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia.
-              - More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
       - phrase: have also cost more than 13 billion Australian dollars
         quotes:
           - id: refugee-council-of-australia-2026-offshore-13-billion
@@ -227,25 +232,26 @@ cards:
             highlight: it is better attributed to changes in Australia’s engagement with vessels at sea (turnbacks and takebacks) under OSB.
           - id: kaldor-centre-2021-turnbacks-primary-deterrent
             highlight: intercepting and turning back boats became the primary mechanism for deterring irregular maritime migration
-      - phrase: though the government says the camps were part of it
+      - phrase: though Australia's government says the camps were part of it
         href: "#chart-australia-asylum-seeker-boat-arrivals/australia-cause"
       - phrase: dropped the policy because a small boat can rarely be turned around safely in the Channel
         quotes:
           - id: home-office-2022-boat-turnaround-policy-withdrawn
             highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
+      - phrase: "In the first eleven months after they reopened in 2012, more than 24,000 people still came by boat"
+        quotes:
+          - id: kaldor-centre-2021-first-phase-offshore-processing
+            highlight: "During the first phase (13 August 2012–18 July 2013), when offshore processing was implemented with the possibility of (deferred) settlement in Australia for people found to be refugees, more than 24,000 asylum seekers arrived in Australia by boat."
     verification:
       status: verified
-      textHash: "8148a0c61ae0"
+      textHash: "9c6c5da1daef"
       checkedAt: 2026-12-21
       notes:
-        - 'Voice pass (2026-12-21): "plausibly" became "probably": the Kaldor Centre, which opposes offshore processing, judges turnbacks the main cause, and the text gives the government''s different view. The 16 days test only whether the no-settlement rule stopped the boats at once; annual data cannot separate that rule from the turnbacks, which both came in 2013.'
+        - "Hostile review (2026-12-21): eleven months of arrivals replaced a count from 16 days, which was too short a test. In those months people sent to the camps could still settle in Australia later."
+        - 'Voice pass (2026-12-21): "plausibly" became "probably": the Kaldor Centre, which opposes offshore processing, judges turnbacks the main cause, and the text gives the government''s different view. Annual data cannot separate Australia''s 2013 rule that nobody who came by boat would settle there from the turnbacks, which began the same year.'
         - Split from the Rwanda card, so this card shows Australia's own chart.
         - The 18 deaths include people who died in Australia after medical evacuation.
-  - heading: Britain pays for asylum seekers to wait, and stops most of them from working
-    visual:
-      cite: "#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals"
-      kind: series
-      title: Waiting for an asylum decision or appeal
+  - heading: Britain stops most asylum seekers from working, then pays to support them
     citations:
       - phrase: Britain spent about £4.9 billion on asylum in 2024-25. About £4 billion of that went on supporting asylum seekers
         quotes:
@@ -253,14 +259,6 @@ cards:
             highlight: The largest contributing element of the costs is direct spending on asylum support, on which the Home Office spent around £4.0 billion in 2024-25 (£4.7 billion in 2023-24).
           - id: nao-2025-asylum-costs-4-9-billion
             highlight: we estimate that the total Home Office and MoJ spending on asylum is around £4.9 billion for 2024-25
-      - phrase: Most people on support are now waiting for an appeal or have been refused
-        quotes:
-          - id: home-office-2026-93293-on-support
-            highlight: This indicates that most people receiving asylum support are in other parts of the asylum system, such as awaiting the outcome of appeals or failed asylum seekers.
-      - phrase: When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time
-        quotes:
-          - id: ministry-of-justice-2026-38pc-appeals-allowed
-            highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
       - phrase: Asylum seekers can't work for their first year, and after that they can only do jobs on a government list
         quotes:
           - id: migration-observatory-2026-work-permission-after-12-months
@@ -285,12 +283,37 @@ cards:
             highlight: Our findings also suggest that employment bans are not a strong deterrence for asylum seekers given their modest association to asylum flows.
     verification:
       status: verified
-      textHash: "75e1d00f39b0"
+      textHash: "f91ee57d2660"
       checkedAt: 2026-12-21
       notes:
-        - 'Voice pass (2026-12-21): the editor''s approved example. "The cheap one" became "would probably save money too": it rests on most people on support waiting for an appeal or having been refused, and the topic has no figure for the saving. Asylum support covers people waiting for a first decision or an appeal, and some who have been refused.'
+        - 'Hostile review (2026-12-21): split in two, because the card made two points. "If more of them could work, fewer would need that support" is an inference; the topic has no figure for the saving.'
         - Work permission is limited to the Immigration Salary List for applications made up to 26 March 2026, and to degree-level jobs (RQF level 6 or above) for applications made after; "a government list" covers both.
         - The European study is a working paper on EU countries, not the UK; it finds shorter bans go with somewhat more applications, an association about a quarter the size of that with earlier applications from the same country.
+  - heading: Quicker and better decisions would probably save money too
+    visual:
+      cite: "#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals"
+      kind: series
+      title: Waiting for an asylum decision or appeal
+    citations:
+      - phrase: Most people on asylum support are now waiting for an appeal or have been refused
+        quotes:
+          - id: home-office-2026-93293-on-support
+            highlight: This indicates that most people receiving asylum support are in other parts of the asylum system, such as awaiting the outcome of appeals or failed asylum seekers.
+      - phrase: An asylum appeal takes over a year on average
+        quotes:
+          - id: ministry-of-justice-2026-appeals-take-65-weeks
+            highlight: The mean time for Asylum/Protection was 72 weeks
+      - phrase: When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time
+        quotes:
+          - id: ministry-of-justice-2026-38pc-appeals-allowed
+            highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
+    verification:
+      status: verified
+      textHash: "3c5c41539e37"
+      checkedAt: 2026-12-21
+      notes:
+        - 'Hostile review (2026-12-21): split from the work card, and gained the time an appeal takes, which is the evidence for the summary''s "fast". "Probably" marks an inference: the topic has no figure for the saving.'
+        - Asylum support covers people waiting for a first decision or an appeal, and some who have been refused. The 39% counts only appeals a judge decided, not those withdrawn or struck out.
   - heading: So Britain should open safe routes, decide claims fairly, and let people work
     citations:
       - phrase: It has done this before, for Ukrainians and Hong Kongers
@@ -311,7 +334,7 @@ cards:
             highlight:
               - most returns of small boat arrivals have been to Albania – 76% of the total
               - overall returns to the country increased sharply following the signing of a returns agreement the same year
-      - phrase: the number of Albanians crossing stayed low, though it had begun to fall before that
+      - phrase: the number of Albanians crossing stayed low. It had already fallen sharply before that
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight:
@@ -333,7 +356,7 @@ cards:
             highlight: In 2026, the Regional Refugee Response Plan calls for USD 1.6 billion to support 5.9 million refugees and their host communities
           - id: migration-observatory-2026-hotel-170-vs-27-a-day
             highlight: In 2024/25, the average daily cost of housing an asylum seeker in a hotel can be estimated at £170 per person, compared to £27 for other types of accommodation
-      - phrase: Leaving could also cost Britain its police cooperation with the EU
+      - phrase: leaving could cost Britain its police cooperation with the EU
         quotes:
           - id: caj-2025-eu-could-terminate-tca-part-on-withdrawal
             highlight: the UK’s withdrawal from the ECHR would have serious consequences for the EU-UK post-Brexit policing and criminal justice cooperation arrangements.
@@ -341,11 +364,27 @@ cards:
             highlight: withdrawal from the ECHR would provide the EU with a ground to terminate Part 3 of the TCA.
           - id: fcdo-2021-tca-part-three-ends-on-echr-denunciation
             highlight: However, if this Part is terminated on account of the United Kingdom or a Member State having denounced the European Convention on Human Rights or Protocols 1, 6 or 13 thereto, this Part shall cease to be in force as of the date that such denunciation becomes effective
+      - phrase: "the hundreds the government now expects at first"
+        quotes:
+          - id: home-office-2026-resettlement-hundreds-at-first
+            highlight: "to number in the hundreds at first"
+      - phrase: "Most aren't recorded as leaving now"
+        href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
+      - phrase: "Leaving, and rewriting other laws too, might make it easier to send them to another country"
+        quotes:
+          - id: lord-wolfson-2025-stringent-regime-outside-echr
+            highlight: "a stringent regime could be pursued outside of the ECHR, while remaining within the Refugee Convention"
+      - phrase: "France took back only about 4% of the people who crossed, under a deal that has since ended"
+        quotes:
+          - id: migration-observatory-2026-1100-returned-to-france-4pc
+            highlight: "Around 1,100 people were returned to France between September 2025 and June 2026, equivalent to 4% of those who arrived by small boat during this period."
+          - id: euronews-2026-france-pilot-no-new-cases
+            highlight: "is no longer processing new cases"
     verification:
       status: verified
-      textHash: "c9bf0be853ee"
+      textHash: "494922d196dc"
       checkedAt: 2026-12-21
       notes:
+        - "Hostile review (2026-12-21): the text now answers removal to a safe third country, says that most refused people are not recorded as leaving, and says that Albanian crossings had fallen sharply, not begun to fall. \"Many more places than the hundreds\" replaced \"enough places to match the need\", which conflicted with a yearly cap. How many places is for the editor."
         - 'Voice pass (2026-12-21): "plausibly helps" became "probably helps"; the evidence is Albania alone, a low-grant country with a long record of taking people back, and the text says the fall began earlier. That safe routes won''t end the crossings is still conceded. "Each pound can reach more people" rests on the UN appeal for Sudan (under a dollar a day for each person, host communities included) against £27 a day for the cheapest housing here. That help abroad can''t replace a hearing is the holder''s value.'
         - The Syrian schemes averaged about 3,000 people a year. The text gives them as an example of a selective route, not as a target; the scale this viewpoint proposes is the editor's decision.
-        - Leaving the ECHR together with rewriting the Acts that give effect to the Refugee Convention could free removals to a safe third country; the text answers only for return to danger, which the Refugee Convention itself forbids.

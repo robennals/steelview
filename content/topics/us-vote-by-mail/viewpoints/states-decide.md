@@ -2,7 +2,7 @@
 name: States decide
 draft: ai
 ---
-Each state should set its own rules for voting by mail. Congress should step in only for voters who are away from home, and no President should set the rules by order.
+Each state should set its own rules for voting by mail, because its own voters can change them. Congress should step in only for voters who are away from home, and no President should set the rules by order.
 
 ### The President has tried to set the rules for mail ballots by order
 
@@ -16,9 +16,11 @@ The Supreme Court let the order itself stand, as an instruction inside the gover
 
 The Constitution tells each state's legislature to set the "times, places and manner" of elections for Congress, and lets Congress "make or alter such regulations". The President's part is to sign or return the bills that Congress passes.
 
-Congress hasn't set an Election Day deadline for ballots to arrive. In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive later.
+In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive later.
 
-Some justices take a different view of the Postal Service's rule. Two said Congress can let an agency write election rules, and a third thought this rule may be within the Postal Service's powers. But the Postal Service wrote the rule because the President ordered it to, on his terms.
+The Court also said the government was unlikely to win its case for the Postal Service's rule. Some justices disagreed. Two said Congress can let an agency write election rules, and a third thought this rule may be within the Postal Service's powers.
+
+Even if they're right, we think rules like these should come from a vote in Congress, not from one person's order.
 
 ### States have made their own choices about mail voting, and changed them
 
@@ -35,22 +37,26 @@ In states that mail every voter a ballot, 73% of adults favor letting any voter 
 
 People may come to like voting by mail once they've used it, or states that already liked it may have been the ones to adopt it. Either way, voters in different states now want different things.
 
-So any national rule would go against many people's wishes. Letting everyone vote by mail has the support of fewer than half of adults in the excuse states. Banning that would undo a rule 73% favor in states that mail everyone a ballot.
+Yes, 58% of adults nationally favor letting anyone vote by mail. But in the excuse states, fewer than half do. We think a state's rules should follow what its own people want.
 
 ### Congress has mostly left mail voting to the states
 
-Congress has strong power over federal elections. But on who may vote by mail, it has only made rules for voters who are away from home.
+Congress has strong power over federal elections. But on mail voting, it has only made rules for voters who are away from home.
 
 Every state must let voters who will be away on Election Day vote absentee for President. Since 1986, states must also let service members and Americans abroad vote by mail.
 
-Attempts to go further haven't become law. In 2022, a bill to let any voter in any state vote by mail fell short of the 60 votes it needed in the Senate.
+In 2022, a bill to let any voter in any state vote by mail fell short of the 60 votes it needed in the Senate. So did a 2026 bill on photo ID.
 
-In 2026 the House passed a bill that would stop eight states and DC from mailing every voter a ballot. Republicans have looked for a way around the filibuster to pass it.
+Bills now in Congress pull in opposite directions. Some would make every state let anyone vote by mail. Others would stop states from mailing ballots to voters who haven't asked for one.
+
+We think Congress should leave this to the states, so that the rules don't swing for everyone when its majority changes.
 
 ### So each state should set its own rules for voting by mail
 
-When a state sets the rules, its own voters can change them, through their lawmakers or at the ballot box. Congress should step in only for voters who are away from home on Election Day. It has already done that for service members, Americans abroad, and people who are away from their district when they vote for President.
+When a state sets the rules, its own voters can change them, through their lawmakers or at the ballot box.
 
-Yes, this means that your options depend on where you live. But every state lets some voters vote by mail, and voters who want more can push their own state to change, as Oregon's voters did with a ballot initiative.
+Congress should step in only for voters who are away from home on Election Day. They can't vote in person where they're registered, so we think Congress is right to protect them. It has already done that for service members, Americans abroad, and people who are away when they vote for President.
+
+Yes, this means that your options depend on where you live. But voters who want a different rule can push their own state to change, as Oregon's voters did with a ballot initiative.
 
 And the President should leave election rules to the lawmakers the Constitution gives them to.

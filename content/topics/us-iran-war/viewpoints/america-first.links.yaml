@@ -135,11 +135,11 @@ cards:
             highlight:
               - enough weapons-grade HEU for one nuclear weapon
               - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
-      - phrase: that March it had judged that Iran wasn't building a nuclear weapon
+      - phrase: that March it had judged that Iran wasn't building one
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: We continue to assess Iran is not building a nuclear weapon
-      - phrase: though pressure on its leader to build one had probably grown
+      - phrase: though pressure on its leader to do so had probably grown
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: though pressure has probably built on him to do so
@@ -149,28 +149,28 @@ cards:
             highlight: the devastation of its nuclear infrastructure sustained during the 12-Day War
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: These attacks took place between 13–24 June 2025.
-      - phrase: Iran refused to let inspectors into key sites afterward, and US intelligence judged that it meant to rebuild
+      - phrase: Iran kept inspectors out of key sites afterward, and US intelligence judged that it meant to rebuild
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.
-      - phrase: as of October 2026, neither US officials nor the UN nuclear agency had described evidence that Iran was secretly making bomb fuel
-        quotes:
-          - id: crs-2026-status-of-nuclear-programme-unclear
-            highlight: Neither the U.S. government nor the IAEA have publicly described evidence that Iran is conducting covert fissile material production nuclear activities.
-      - phrase: the US was still holding talks with Iran, with the head of the UN agency advising on inspections
+      - phrase: the US was still holding talks with Iran, with the head of the UN nuclear agency advising on inspections
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight:
               - The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva, in which he provided advice on issues relevant to the verification of Iran’s nuclear programme.
               - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
+      - phrase: 'the Pentagon had reportedly estimated that Iran was now about two years from a bomb'
+        quotes:
+          - id: fdd-2026-iran-9-12-months-from-weapon
+            highlight: 'In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years'
     verification:
       status: verified
-      textHash: "252ae456a417"
+      textHash: "0abd3af47adc"
       checkedAt: 2026-12-21
       notes:
         - The not-building judgment is from March 2025, before the June 2025 strikes, and the text and heading now date and attribute it; the chart shows it and the 2026 assessment, which says Iran meant to recover and does not judge a weapons decision. Both are in the text.
-        - The CRS report is dated 13 October 2026 and speaks in the present tense, so the text dates the claim to October 2026 rather than to February. No pre-war public statement on whether Iran had restarted enrichment is in the topic.
         - 'Voice pass (2026-12-21): the heading now states the point of the card; its two facts are in the text. No facts cut.'
+        - 'Hostile review (2026-12-21): two gaps closed. The card now says why the US had time (the Pentagon''s July 2025 estimate, as FDD reports it; US intelligence later put it at 9 to 12 months, in May 2026) and marks the chance for talks as a belief. Cut: the October 2026 finding of no evidence of covert enrichment, which says little while inspectors are shut out and came after the war began.'
   - heading: Iran's attacks on Americans didn't need a war either
     visual:
       cite: "#chart-attacks-on-us-forces-in-iraq-and-syria/attacks-came-in-a-burst"
@@ -192,14 +192,19 @@ cards:
               - Shakeri Was Tasked by Iranian Regime with Surveilling and Plotting to Assassinate President-Elect Donald J. Trump
               - were charged today in a criminal complaint
               - Shakeri remains at large and is believed to reside in Iran.
+      - phrase: 'In July 2026, the President reported new attacks by them, directed by Iran'
+        quotes:
+          - id: white-house-2026-war-powers-letter-iraq-july-27
+            highlight: 'military action commenced on July 27, 2026, against targets in the Republic of Iraq following Islamic Revolutionary Guard Corps-directed attacks by Iranian aligned militia groups (IAMGs).'
     verification:
       status: verified
-      textHash: "874b2ac2f3ea"
+      textHash: "3c68296459d4"
       checkedAt: 2026-12-21
       notes:
         - The tracker runs from October 2023 to 3 December 2024. "Four in five … in the first four months" and "far fewer … in the rest of 2024" are read off the chart, which shows 180 of 223 attacks from October 2023 to January 2024 and a smaller rise from August to November 2024. No count for 2025 to February 2026 is in the topic, and the text says the count ends.
         - The Shakeri plot is a charge, and the text says so. The Justice Department's "remains at large and is believed to reside in Iran" is from November 2024, so the text dates it and keeps the hedge.
         - 'Voice pass (2026-12-21): reworded only. That none of these threats needed a war is marked as the viewpoint''s judgment ("we think").'
+        - 'Hostile review (2026-12-21): added the militia attacks of July 2026, which the count (to December 2024) leaves out; the letter does not say what they hit. The plotter''s whereabouts since 2024 are not known here, so the text no longer says the war failed to bring him to trial.'
   - heading: The war is costing taxpayers billions, and the bill is still growing
     visual:
       cite: "#chart-cost-estimates/cost-38-to-47-billion,monthly-cost-going-forward"
@@ -222,18 +227,19 @@ cards:
             highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
           - id: crs-2014-war-on-terror-cost-1-6-trillion
             highlight: $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
-      - phrase: In June, the administration asked Congress for $87.6 billion more, including $67.1 billion to pay the Pentagon for this war
+      - phrase: In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war
         quotes:
           - id: cbo-2026-war-cost-dod-38-billion
             highlight: This past June, the Administration requested $87.6 billion in supplemental appropriations, of which $67.1 billion was for DoD to pay for the conflict.
     verification:
       status: verified
-      textHash: "17514020ba86"
+      textHash: "4e47e00d5afe"
       checkedAt: 2026-12-21
       notes:
         - The Pentagon figures are running totals at two dates, not forecasts. CBO's monthly figure is a projection that depends on how intense the fighting is. Most of the Pentagon's September figure is replacing munitions.
         - The topic does not say whether Congress has passed the June request.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
+        - 'Hostile review (2026-12-21): the June request is no longer called "more" than the $47 billion, since it may cover costs already counted. Cut the $87.6 billion total, part of which is not for the war.'
   - heading: Families are paying for the war at the gas pump
     visual:
       cite: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
@@ -275,16 +281,21 @@ cards:
             highlight:
               - "Table 12. Operation Iraqi Freedom: Casualty Summary by Casualty Category (as of July 16, 2020)"
               - Total Deaths 4,418
+      - phrase: 'The President told Congress that the US was also defending its allies in the region, including Israel'
+        quotes:
+          - id: white-house-2026-war-powers-letter-march
+            highlight: 'in collective self-defense of our regional allies, including Israel.'
     verification:
       status: verified
-      textHash: "488b2550ecea"
+      textHash: "bf67eedeb7f8"
       checkedAt: 2026-12-21
       notes:
         - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths. Eleven in enemy attacks is total deaths less non-hostile deaths (15 − 8 + 7 − 3)."
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
+        - 'Hostile review (2026-12-21): the last line repeated the heading. It now gives the holders'' own reason, that the US was fighting partly for its allies, from the President''s letter to Congress. That American soldiers should not die in other countries'' wars is the viewpoint''s value.'
   - heading: So Congress should end the war and bring the troops home
     citations:
-      - phrase: end the blockade in a deal that reopens the Strait of Hormuz
+      - phrase: The blockade should end in a deal that reopens the Strait of Hormuz
         quotes:
           - id: isw-2026-mecca-pact-seeks-new-ceasefire
             highlight: those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
@@ -292,18 +303,12 @@ cards:
         quotes:
           - id: isw-2026-dni-iran-targeting-us-personnel
             highlight: Director of National Intelligence Jay Clayton warned in a memo on October 23 that Iran has “substantially increased” its efforts to target US personnel.
-      - phrase: two-thirds of each chamber would have to override a veto
+      - phrase: the President can veto it, and it takes two-thirds of each chamber to override a veto
         quotes:
           - id: lawfare-2026-trump-says-60-day-limit-met
             highlight: And while joint resolutions avoid Chadha concerns, they only do so because they are subject to a presidential veto.
           - id: constitution-1787-veto-override-two-thirds
             highlight: If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House, by which it shall likewise be reconsidered, and if approved by two thirds of that House, it shall become a Law.
-      - phrase: research finds that Congress, as well as the President, shapes how long America's wars last
-        quotes:
-          - id: chicago-press-2010-congress-shapes-wars
-            highlight:
-              - Congress materially shapes the initiation, scope, and duration of major military actions
-              - the balance of party power in the legislature trumps conventional strategic variables in explaining the duration of U.S. military conflicts
       - phrase: No inspector has seen it since June 2025
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
@@ -312,10 +317,10 @@ cards:
             highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
     verification:
       status: verified
-      textHash: "29fd0f8a9fe8"
+      textHash: "59965b9b38b0"
       checkedAt: 2026-12-21
       notes:
-        - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched. Whether the withdrawal is part of the Hormuz deal is left to the editor.
-        - Kriner's research, as his publisher summarises it, finds that Congress shapes how long wars last. The text no longer claims that a failed vote matters.
+        - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched.
         - That giving up the blockade costs leverage over the uranium is conceded in the text; that the search "is not worth more American lives" is the viewpoint's value judgment.
         - 'Voice pass (2026-12-21): cut the September report of no access to the enrichment plants; that the uranium has not been seen since June 2025 makes the point.'
+        - 'Hostile review (2026-12-21): the withdrawal no longer waits for Iran to agree to a deal, and it is the withdrawal that Congress would make binding. For the editor: the text does not say what happens to the blockade if no deal comes. Cut the study of how Congress shapes wars, known here only from its publisher''s summary.'

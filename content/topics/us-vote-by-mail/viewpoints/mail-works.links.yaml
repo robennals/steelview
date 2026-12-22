@@ -10,12 +10,17 @@ summary:
     notes:
       - '"Brings more people to vote" rests on the turnout studies (cards 3 and 4); "more of them from groups that vote less" on the Colorado study (card 4), one state, whose authors call the larger gains among lower-propensity groups significant. "That gain is worth its risks" is a weighing of values, which the conclusion makes cost by cost; the secrecy-or-access and more-voters-or-agreed-rules cruxes carry it.'
 cards:
-  - heading: The President and the House are trying to cut back mail voting
+  - heading: The President and some in Congress are trying to cut back mail voting
     visual:
       cite: "#chart-federal-actions/two-orders"
       kind: timeline
       title: Federal moves on mail voting
     citations:
+      - phrase: 'Bills in Congress would also stop states from mailing ballots to voters who haven''t asked for one'
+        quotes:
+          - id: crs-2026-executive-orders-and-mail-bills
+            highlight:
+              - 'The Make Elections Great Again (MEGA) Act, the Mail Ballot Integrity Act, a proposed amendment to the Secure America Act, and a proposed amendment to the House-passed Safeguard American Voter Eligibility (SAVE America) Act would prohibit states from sending voters ballots for federal elections except on request'
       - phrase: The President has signed two orders on mail ballots
         href: "#chart-federal-actions/two-orders"
       - phrase: tried to set an Election Day deadline for ballots to arrive. A federal court has permanently blocked that part, though the government has appealed
@@ -48,20 +53,15 @@ cards:
               - JUSTICE KAVANAUGH, concurring.
               - there is at least a fair prospect that the final rule falls within the Postal Service’s statutory authority.
               - But applying the rule in the 2026 elections would be arbitrary and capricious in violation of the Administrative Procedure Act because state and local election officials do not have sufficient time to reasonably implement the rule before the elections.
-      - phrase: In 2026 the House also passed a bill that would stop eight states and DC from mailing every voter a ballot
-        quotes:
-          - id: american-democracy-minute-2026-save-act-would-end-all-mail
-            highlight: July 22nd the House passed the bill, which would end universal mail voting in eight states and DC
-          - id: crs-2026-executive-orders-and-mail-bills
-            highlight: would prohibit states from sending voters ballots for federal elections except on request
     verification:
       status: verified
-      textHash: "25a36ad8964e"
+      textHash: "5750cadbeb66"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the claim that the House passed a bill ending universal mail voting is gone. It rested on one short radio script (American Democracy Minute); Votebeat, FactCheck and NBC say the SAVE America Act does not ban mail ballots. The bills cited are the ones the Congressional Research Service names, none passed.'
         - 'Voice pass (2026-12-21): reworded in order; no facts cut.'
         - The final rule (Federal Register, 26 August 2026) leaves states in control of whom they enroll; what it adds is a federal precondition, with special envelopes and enrollment in a Postal Service portal, without which the Postal Service will not accept a state's outbound ballot mail. The House-passed SAVE America Act has not passed the Senate; Republicans have sought a budget route past the filibuster (Fox News, August 2026). CRS also lists bills that would require no-excuse or all-mail voting. The legal record was read up to 23 October 2026.
-  - heading: Oregon has mailed every voter a ballot since 2000, with little sign of fraud
+  - heading: Oregon has mailed every voter a ballot since 2000
     visual:
       cite: "#chart-state-mail-share/all-mail-states-lead"
       kind: comparison
@@ -95,44 +95,41 @@ cards:
             highlight: While there is little evidence of fraud in Oregon, where the entire state votes by mail, absentee balloting in other states has been one of the major sources of fraud.
     verification:
       status: verified
-      textHash: "e29b3e40fe97"
+      textHash: "f5bc9d0d86eb"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): "with little sign of fraud" left the heading, because its only evidence is a 2005 remark, which the text quotes with its date.'
         - 'Voice pass (2026-12-21): "urged better safeguards even in Oregon" now says which: precautions against ballots being intercepted, the commission''s own words. No facts cut.'
         - The commission remarked on Oregon in 2005, before Washington and Colorado mailed every voter a ballot; it did not investigate Oregon, and the same passage says vote buying is "far more difficult to detect" by mail and that vote by mail is "not a panacea for declining participation" (a 2005 remark; the turnout studies in cards 3 and 4 measure the effect since). Hawaii and Utah began in 2019–2020. No source here gives Utah's legislature's reason for the 2029 change, or how many Utah voters hold standing requests. No source here gives a rate of detected fraud per mail ballot by state.
   - heading: Mailing everyone a ballot gets more people to vote
     visual:
-      cite: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
+      cite: "#chart-all-mail-turnout-studies/recent-studies-all-find-a-rise"
       kind: estimateRange
-      title: Effects of mail-voting rules
+      title: "Mailing every voter a ballot: effect on turnout"
     citations:
-      - phrase: Turnout rose by about two in every hundred eligible adults
-        href: "#chart-effect-estimates/universal-mail-raised-turnout-modestly"
-      - phrase: These counties also replaced their polling places with fewer places to vote in person
+      - phrase: 'Others found that it fell: in very small California precincts, in one Colorado town, and at some kinds of election in Oregon'
+        href: "#chart-all-mail-turnout-studies/some-studies-find-a-fall"
+      - phrase: All seven found that turnout rose, by about 2 to 8 points
+        href: "#chart-all-mail-turnout-studies/recent-studies-all-find-a-rise"
+      - phrase: Some found that Oregon's turnout rose by about 10 points, though one of those findings couldn't be reproduced
+        href: "#chart-all-mail-turnout-studies/oregon-ten-points-not-reproduced"
+      - phrase: Several states cut back their polling places at the same time
         quotes:
+          - id: alvarez-li-2024-table-of-all-mail-studies
+            highlight: The elimination of polling places that accompanied universal voting by mail as cost-saving measures in several states’ election reforms may reduce turnout
           - id: pnas-2020-universal-mail-raises-turnout-two-points
-            highlight:
-              - in all three states we study, every registered voter is sent a ballot, and in-person voting options decrease dramatically.
-              - each of these states’ reforms also replaces traditional polling places with some form of in-person voting, although these options vary considerably by state.
-      - phrase: In Texas and Indiana, voters could get one without an excuse once they turned 65. In 2020, 65-year-olds there voted at nearly the same rate as 64-year-olds
+            highlight: each of these states’ reforms also replaces traditional polling places with some form of in-person voting, although these options vary considerably by state.
+      - phrase: In Texas and Indiana, voters could ask without an excuse from age 65. In 2020, 65-year-olds there voted at nearly the same rate as 64-year-olds
         quotes:
           - id: stanford-dpl-2021-no-excuse-absentee-no-turnout-gain
             highlight: Focusing on natural experiments in Texas and Indiana, we find that 65-year-olds turned out at nearly the same rate as 64-year-olds, despite the fact that only 65-year-olds could vote absentee without an excuse.
-      - phrase: The Democratic share of turnout barely moved, though that was before 2020, when the parties split over mail voting
-        quotes:
-          - id: pnas-2020-universal-mail-democratic-share-tiny
-            highlight:
-              - In this specification, we estimate that the Democratic turnout share increases by 0.7% as a result of VBM.
-              - The inclusion of these trends attenuates the estimates dramatically, to only 0.1%, while also shrinking the standard errors.
-          - id: mit-election-lab-2025-mail-use-by-party
-            highlight: Thirty-seven percent of Democrats reported voting by mail, compared to 24% of Republicans.
     verification:
       status: verified
-      textHash: "5d2563c009e9"
+      textHash: "46fb0ebbee21"
       checkedAt: 2026-12-21
       notes:
-        - 'Voice pass (2026-12-21): "likely" became "probably", the same strength. No facts cut.'
-        - The turnout and party-share estimates come from California, Utah and Washington counties, 1996–2018. In each state the reform also replaced polling places with in-person voting centers, so no study here separates the mailed ballot from the centers; the text says the gain is the package's, and the conclusion proposes the same package. The Texas and Indiana study covers voters becoming free to vote by mail without an excuse at 65 in the 2020 election, a high-turnout group in a pandemic year; "probably" marks the inference from the two studies together. No study here measures the party-share effect after 2020.
+        - 'All-studies pass (2026-12-21): the card now gives the range from every study found, as mail-exception does, in place of one study of three Western states. Cut for length: the party-share finding from that study (the Democratic share of turnout barely moved, before 2020); the next card says both parties gained about equally in Colorado.'
+        - 'The studies use different denominators (registered voters, eligible voters, all of voting age), and the chart note says so. "About 2" is 1.8 points at the lowest and "about 8" is 8.1 at the highest. Two more Oregon studies found a fall in one kind of election and a rise in another; the chart shows them. The Texas and Indiana study covers one election, in a pandemic year.'
   - heading: In Colorado, turnout rose most among groups that vote less
     visual:
       cite: "#chart-colorado-all-mail-turnout/largest-among-least-likely-voters"
@@ -145,7 +142,7 @@ cards:
         quotes:
           - id: electoral-studies-2021-colorado-all-mail-raised-turnout
             highlight: Effects are significantly larger among lower-propensity voting groups, such as young people, blue-collar workers, voters with less educational attainment, and voters of color.
-      - phrase: about 10 points for young voters and Asian American voters, against about 6 for voters with a graduate degree
+      - phrase: about 10 points for young voters, against about 6 for voters with a graduate degree
         href: "#chart-colorado-all-mail-turnout/largest-among-least-likely-voters"
       - phrase: Republicans gained about as much as Democrats
         href: "#chart-colorado-all-mail-turnout/similar-for-both-parties"
@@ -161,7 +158,7 @@ cards:
             highlight: The Voter Access and Modernized Elections Act of 2013 mandated that mail ballots be sent to every registered voter for most elections; eliminated assigned polling places while establishing voter service and polling centers where any voter in a county can cast a ballot—either early or on Election Day
     verification:
       status: verified
-      textHash: "4232a75fc949"
+      textHash: "1261b2c8eaae"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): "the rise is for ballots and centers together" became "which may explain part of the rise": the study does not separate them. No facts cut.'
@@ -190,13 +187,13 @@ cards:
         quotes:
           - id: la-times-2000-oregon-pilot-others-marked-ballots
             highlight: About 5% of 818 respondents said other people marked their ballots, and 2.4% said other people signed their ballot envelopes. Rose suspects the real number is higher, because people are reluctant to admit being party to a crime.
-      - phrase: a researcher found no evidence by 2020 that bribes or threats had been a problem there
+      - phrase: a researcher wrote in 2020 that there was no evidence of bribes or threats being a problem there
         quotes:
           - id: conversation-2020-no-undue-influence-in-oregon
             highlight: there has been no evidence that undue influence on voters – like bribes or threats – has been a problem in Oregon elections conducted by mail.
     verification:
       status: verified
-      textHash: "71c6431fe7ed"
+      textHash: "2e24c45f60b9"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): the card now takes a position ("We think the extra votes are worth that risk") where it handed the judgment to the reader. No facts cut; that the reluctance to report comes from a British review is now in the footnote only.'
@@ -207,12 +204,19 @@ cards:
       kind: map
       title: How states check mail ballots
     citations:
-      - phrase: 'Every state checks the envelope before it counts the ballot inside. Nine states and DC check that the envelope is signed, but don''t compare the signature with the one on file'
+      - phrase: 'Every state checks the envelope before it counts the ballot inside. Thirty-two states compare the signature with the one on file. The others check in different ways, such as looking for a signature or requiring a witness'
         quotes:
           - id: ncsl-2026-how-states-verify-mail-ballots
             highlight:
-              - Thirty-two states and Puerto Rico conduct signature verification on returned absentee/mail ballots
-              - Nine states, the Virgin Islands and Washington, D.C., verify that an absentee/mail ballot envelope has been signed but do not conduct signature verification
+              - 'Thirty-two states and Puerto Rico conduct signature verification on returned absentee/mail ballots'
+              - 'Nine states, the Virgin Islands and Washington, D.C., verify that an absentee/mail ballot envelope has been signed but do not conduct signature verification'
+              - 'Eight states require the signature of a witness in addition to the voter’s signature'
+              - 'Three states require the absentee/mail ballot envelope to be notarized'
+      - phrase: 'banning campaign workers from handling ballots'
+        quotes:
+          - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
+            highlight:
+              - 'The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.'
       - phrase: about two-thirds of the elections that were thrown out involved mail or absentee ballots
         href: "#chart-voided-elections/most-voidings-absentee"
       - phrase: Each was for a local or state office, apart from one seat in Congress
@@ -221,15 +225,12 @@ cards:
             highlight: because of allegations of absentee ballot box stuffing during a Democratic primary
           - id: nc-board-of-elections-2019-cd9-absentee-fraud
             highlight: the 2018 General Election for North Carolina’s 9th Congressional District was corrupted by fraud, improprieties, and irregularities so pervasive that its results are tainted
-      - phrase: over 47 million mail ballots were counted in 2024 alone
-        quotes:
-          - id: eac-2025-mail-rejection-rate-2024
-            highlight: Of the mail ballots that were returned by voters, 47,629,437 were reported as being counted
     verification:
       status: verified
-      textHash: "a6549e81eacd"
+      textHash: "4eac83a88448"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the 47 million mail ballots counted in 2024 were cut, since scale does not answer how much fraud goes unseen; the card now points to the rules the conclusion proposes.'
         - 'Voice pass (2026-12-21): cut "each was found and the result thrown out, and several were rerun" (it only restates what a voided election is) and Paterson''s all-mail 2020 election, one more local case whose fraud charges were later dropped.'
         - '"These checks don''t stop every scheme" concedes that these schemes got past the envelope checks and were exposed later, by an investigation, an election challenge or a paper trail. The voided-elections chart is this report''s hand count of Heritage''s file, a sample: 21 of 32 voided elections involved absentee or mail ballots, 1992–2023, all local or state-legislative races and one congressional seat (North Carolina''s 9th, 2018). The 2024 count is scale, not a rate set against the cases. Paterson''s fraud charges were later dropped.'
   - heading: Few mail ballots are rejected, and most flagged ones get fixed
@@ -238,6 +239,12 @@ cards:
       kind: comparison
       title: Mail ballots set aside for curing
     citations:
+      - phrase: 'In Washington, which votes by mail, young voters and Black voters have more of their ballots rejected. But even among the youngest, fewer than 3 in 100 were rejected in 2020'
+        quotes:
+          - id: washington-auditor-2022-rejections-by-age-and-race
+            highlight:
+              - 'the youngest group of voters had a rejection rate of 2.68 percent, while the oldest voters had a rejection rate of just 0.17 percent.'
+              - 'Even when controlling for other variables, we estimated Black voters were twice as likely to have ballots rejected than white voters.'
       - phrase: In 2024, 1.2% of returned mail ballots were rejected, or about one in eighty
         quotes:
           - id: eac-2025-mail-rejection-rate-2024
@@ -246,10 +253,6 @@ cards:
         quotes:
           - id: eac-2025-signature-mismatch-top-rejection-reason
             highlight: Ballot envelope had a non-matching or incomplete signature | 40.7%
-      - phrase: In Florida, their ballots were rejected at nearly three times the rate of experienced mail voters
-        quotes:
-          - id: dartmouth-2020-inexperienced-mail-voters-rejected-more
-            highlight: inexperienced mail voters were three and 2.75 times more likely, respectively, in the 2016 and 2018 General Elections to have their ballots rejected than experienced mail voters
       - phrase: states that mail every voter a ballot rejected about the same share in 2024 as other states
         quotes:
           - id: eac-2025-all-mail-states-rejection-no-different
@@ -262,17 +265,23 @@ cards:
             highlight: Thirty-five states and Washington, D.C., have ballot curing processes statewide requiring election officials to notify voters when there is a missing signature or a signature discrepancy—and requiring that voters must be given an opportunity to correct it.
     verification:
       status: verified
-      textHash: "f9ff3ef24532"
+      textHash: "fea8072353b1"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): Washington, an all-mail state, replaces the Florida finding, because the groups said to gain most from mail ballots are also the ones whose ballots are rejected more there.'
         - 'Voice pass (2026-12-21): "First-time mail voters" became "people who are new to voting by mail", the Florida study''s "inexperienced". No facts cut.'
         - 1.2% of 47,957,093 returned is about one in 83, given as "about one in eighty". The Florida figures are 3 (2016) and 2.75 (2018) times; Washington's auditor found first-time voters rejected more too (signature-discretion takes it up). The all-mail comparison is the EAC's significance test at state level; it does not say how first-time voters fare in those states. The cure figures cover only states that reported curing data in 2024 (twelve curing states, including Georgia, Oregon and Pennsylvania, could not); the chart says so. The national cure rate was 54.3%. A rejected ballot is not proven genuine, and the cured share does not show how many forgeries were stopped; that is the strict-and-fair crux.
-  - heading: Mail ballots can slow the count, but most votes are counted within hours
+  - heading: Mail ballots can slow the count, but the extra votes are worth the wait
     visual:
       cite: "#chart-hours-to-count/most-votes-counted-within-hours"
       kind: barChart
       title: How long the count took
     citations:
+      - phrase: 'California counted about a third of its votes over the following month'
+        quotes:
+          - id: mit-election-lab-2024-hours-to-count-vote
+            highlight:
+              - 'most large jumps due to California incrementally reporting about a third of its votes over the course of the month after Election Day.'
       - phrase: In 2024 it took about two hours to count a majority of the national vote
         quotes:
           - id: mit-election-lab-2024-hours-to-count-vote
@@ -293,16 +302,6 @@ cards:
         quotes:
           - id: election-updates-2024-preprocessing-speeds-early-count
             highlight: Within four hours of the polls closing, the average state with no pre-processing had reported 63% of its votes, compared to 78% that didn’t restrict pre-processing.
-      - phrase: Arizona took about six days to count 95% of its vote, even though it starts preparing mail ballots early
-        quotes:
-          - id: ncsl-2026-states-allowing-early-processing
-            highlight:
-              - State | When Absentee/Mail Ballot Processing Can Begin (includes common processes like examination and sorting) | When Processed Absentee/Mail Ballots Can Be Scanned (but results not released until after close of polls)
-              - Arizona | Upon receipt. | Scanning can begin immediately after processing.
-          - id: mit-election-lab-2024-hours-to-count-vote
-            highlight:
-              - Arizona | 73 | 147 | 2.01
-              - "Table 1: The number of hours to count 95% of the two-party presidential vote in seven battleground states from 2020 and 2024."
       - phrase: it delivered 99.88% of ballots within a week in 2024
         quotes:
           - id: usps-2024-ballots-delivered-within-days
@@ -313,9 +312,10 @@ cards:
             highlight: Ballot was not received on time/missed the deadline | 17.8%
     verification:
       status: verified
-      textHash: "bd64ac8b939e"
+      textHash: "acae7d3db60a"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): California, which mails every voter a ballot, replaces Arizona, which does not, and the heading no longer answers a slow count in all-mail states with a national figure.'
         - 'Voice pass (2026-12-21): cut the rise in late rejections in 2026 primaries (the election-day-receipt viewpoint makes that point; the 17.8% carries the concession here). The delivery figure is now attributed in the text to the Postal Service.'
         - MIT names Washington, Utah and Colorado (all mailing every voter a ballot) among the western states with the most left to count after 24 hours; it gives hours-to-95% only for seven swing states, so no exact figure for the all-mail states is quoted. Arizona's 147 hours is about six days; MIT says its hours may be overstated by up to half an hour plus media reporting time. The early-processing gap had largely closed within a day. The trust experiment told respondents of a delay rather than observing a real count, and measured delay "longer than expected". The Postal Service figure is its own report, not an audit. Late arrival also reflects voters posting late and states' deadlines, not only the post; since 2024 regional postmarking has affected postmark states.
   - heading: So every state should mail every voter a ballot
@@ -362,13 +362,9 @@ cards:
         quotes:
           - id: ncsl-2026-all-mail-states-year-adopted
             highlight: Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
-      - phrase: as the House voted to do in 2026
-        quotes:
-          - id: american-democracy-minute-2026-save-act-would-end-all-mail
-            highlight: July 22nd the House passed the bill, which would end universal mail voting in eight states and DC
     verification:
       status: verified
-      textHash: "cdf8123081e1"
+      textHash: "ebd549fb8915"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): cut from about 330 words to 250: the repeat of the voided-elections count, that support is highest where every voter is mailed a ballot, and that most states already offer tracking and cure. "Worth those costs" and "worth that too" became one "We think".'

@@ -14,13 +14,13 @@ cards:
       kind: comparison
       title: News21's alleged fraud cases by type
     citations:
-      - phrase: One count looked at 2,068 alleged fraud cases since 2000. Only 10 were of this kind
+      - phrase: A 2012 count looked at 2,068 alleged fraud cases since 2000. Only 10 were of this kind
         quotes:
           - id: news21-2012-10-impersonation-cases-found
             highlight:
               - "A News21 analysis of 2,068 alleged election-fraud cases since 2000"
               - "Analysis of the resulting comprehensive News21 election fraud database turned up 10 cases of voter impersonation."
-      - phrase: Another found about 31 incidents since 2000, out of more than 1 billion ballots
+      - phrase: Another found about 31 incidents between 2000 and 2014, out of more than 1 billion ballots
         quotes:
           - id: levitt-2014-31-impersonation-incidents
             highlight:
@@ -30,14 +30,15 @@ cards:
         quotes:
           - id: nber-2019-strict-id-no-turnout-effect
             highlight: "Finally, strict ID requirements have no effect on fraud – actual or perceived."
-      - phrase: In 14 of 20 since 1878, the fraud was done by officials or by mail, or by buying votes
+      - phrase: Of 20 notable cases since 1878, it wouldn't have stopped 14. In those, officials changed ballots, ballots went by mail, or real voters sold their votes
         href: "#chart-case-methods/id-would-not-reach"
     verification:
       status: verified
-      textHash: "9817b7bd7940"
+      textHash: "2445bf207d64"
       checkedAt: 2026-12-21
       notes:
         - "Voice pass (2026-12-21): cut Indiana, one state's record. Every count here is of detected cases; whether undetected impersonation is large is the how-much-goes-undetected crux."
+        - "Hostile review (2026-12-21): dated both counts, and \"best documented\" became \"notable\", because the 20 cases are this report's own list. The 14 are the ones an ID check would not reach; two more cases by officials are \"partly\"."
   - heading: Too few non-citizen votes are found to justify demanding everyone's papers
     visual:
       cite: "#chart-votes-found/state-records-checks"
@@ -66,11 +67,12 @@ cards:
             highlight: "The Office of the Texas Secretary of State today referred 117 cases to the Office of the Attorney General for investigation of potential noncitizen voting."
     verification:
       status: verified
-      textHash: "7f2aa678408f"
+      textHash: "88979d258c30"
       checkedAt: 2026-12-21
       notes:
         - The federal database can flag only people some federal record shows as non-citizens, so the Texas check shares the blind spot of every count; the card says "only the cases records show" and uses the 0.015% as a ceiling on what records show, not as a count of all non-citizens. No confirmed count of the 117 referrals has been published.
         - "Voice pass (2026-12-21): the heading says \"are found\", because the counts cover only detected votes."
+        - "Hostile review (2026-12-21): the Texas check shares the blind spot of every count, so the text now says nobody knows how many are missed."
   - heading: In Kansas, demanding papers blocked far more citizens than non-citizens
     visual:
       cite: "#chart-kansas-dpoc/kansas-blocked-vs-noncitizens"
@@ -93,23 +95,29 @@ cards:
             highlight: "As of March 28, 2016, before the preliminary injunction was issued requiring Defendant to register to vote applicants suspended or canceled for failure to provide DPOC, there were 14,770 applicants on the suspense list."
           - id: kansas-district-court-2018-67-noncitizens-found
             highlight: "the corollary to Dr. Richman’s estimate that 0.7% of people on the Suspense List are noncitizens, is that more than 99% of the individuals on the suspense list are United States citizens."
-      - phrase: The court gave three possible reasons. They couldn't get hold of them quickly, they didn't know enough about the rule, or they couldn't or wouldn't go through the steps
+      - phrase: "Many had applied at the license office, which for a time didn't always accept the papers people offered. But thousands who applied in other ways were blocked too"
         quotes:
-          - id: kansas-district-court-2018-little-evidence-on-dpoc
-            highlight: "the Court can reasonably infer from the suspense and cancelation numbers that either (1) these applicants lack immediate access to such documents because they were repeatedly notified of the need to produce DPOC in order to register, yet they did not complete the registration process; or (2) these applicants were not well enough informed about the DPOC requirement to locate their DPOC and provide it to the county election office in order to become registered; or (3) these applicants were otherwise unable or unwilling to go through the steps to produce DPOC."
+          - id: kansas-district-court-2018-31089-denied-registration
+            highlight:
+              - "31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
+          - id: kansas-district-court-2018-most-blocked-at-licence-office
+            highlight:
+              - "approximately 75% were motor-voter applicants."
+              - "at least for some period the DOV did not accept DPOC offered by applicants"
     verification:
       status: verified
-      textHash: "494a2956909c"
+      textHash: "c7e387906734"
       checkedAt: 2026-12-21
       notes:
-        - "Voice pass (2026-12-21): cut the 39 non-citizens confirmed before the rule and the court's remark on the cost of fetching papers. \"Probably\" covers all 31,089, since the 99% is the expert's figure for the 14,770. About half the 31,089 applied at motor-vehicle offices, so some may have held papers that were never passed on; the could-blocked-applicants-have-complied crux covers it."
+        - "Voice pass (2026-12-21): cut the 39 non-citizens confirmed before the rule and the court's remark on the cost of fetching papers. \"Probably\" covers all 31,089, since the 99% is the expert's figure for the 14,770. The could-blocked-applicants-have-complied crux covers it."
+        - "Hostile review (2026-12-21): the court's three reasons were swapped for the license office's part in it, which rivals raise. \"Thousands\" is 31,089 less 16,802, or 25% of 30,732 on the court's other count (about 7,700 to 14,300)."
   - heading: Texas's ID-number rule for mail ballots cost thousands of voters their vote
     visual:
       cite: "#chart-texas-march-2022/texas-march-2022-spike"
       kind: barChart
       title: Texas primary mail ballots rejected
     citations:
-      - phrase: One count of alleged fraud found more cases involving absentee ballots than any other kind
+      - phrase: One count found 491 alleged cases of absentee ballot fraud since 2000. That is more than any other kind
         quotes:
           - id: news21-2012-10-impersonation-cases-found
             highlight:
@@ -130,25 +138,15 @@ cards:
               - "attributes the decrease in the mail ballot rejection rate to updates to the return ballot in some Texas counties, as well as additional voter information included in mail ballots by local officials. He says various voter education campaigns following the March primary have also helped."
           - id: eac-2019-mail-ballots-2018-by-state
             highlight: "Texas | 7,976,548 | 621,386 | 533,566 | 85.87 | 527,787 | 98.92 | 9,377 | 1.76 | -3,598 | -0.67 | 5,452,510 | 68.36"
-      - phrase: Georgia also switched to ID numbers, and its rejections didn't go up
-        quotes:
-          - id: mit-election-lab-2024-sb202-officials-views
-            highlight: "SB 202 altered verification for absentee applications and ballots from signature verification to use of a driver’s license or state ID number."
-          - id: eac-2019-mail-ballots-2018-by-state
-            highlight:
-              - "State | Total Voter Turnout | Total By-Mail Ballots Transmitted | By-Mail Ballots Returned by Voters, Total | By-Mail Ballots Returned by Voters, Pct. of Transmitted | Counted, Total | Counted, Pct. of Returned | Rejected, Total | Rejected, Pct. of Returned | Other, Total | Other, Pct. of Returned | In-Person Early Voters, Total | In-Person Early Voters, Pct. of Total Ballots Cast"
-              - "Georgia | 3,951,876 | 281,490 | 242,661 | 86.21 | 218,858 | 90.19 | 7,512 | 3.10 | 16,291 | 6.71 | 1,893,368 | 47.91"
-          - id: eac-2023-georgia-2022-mail-ballots
-            highlight: "1.5% of returned mail ballots rejected"
     verification:
       status: verified
-      textHash: "e3613fdf3b06"
+      textHash: "e0a16681b7ae"
       checkedAt: 2026-12-21
       notes:
         - The 90% covers one primary; Texas mail voting is limited to groups such as over-65s. Texas's later rejection figures are not split by reason, so the card states the November rate without blaming all of it on the rule. Texas's 2024 rate was 3.5%.
-        - Georgia's 3.1% in 2018 and 1.5% in 2022 do not show the ID-number switch caused the fall; a plurality of Georgia officials said the new check did not reduce rejections. The card claims only that rejections did not rise.
         - "Voice pass (2026-12-21): 12.38% rounded. \"Badly designed\" is the viewpoint's judgment, from the missed field and the fall after envelopes were redesigned."
-  - heading: These rules fall hardest on young and non-white citizens
+        - "Hostile review (2026-12-21): cut Georgia. Its rate was lower after the switch than in 2016 and 2018, but higher than its incomplete 2020 count, so \"didn't go up\" was not shown."
+  - heading: These rules fall harder on some citizens than others
     visual:
       cite: "#chart-dpoc-by-group/dpoc-by-race"
       kind: comparison
@@ -162,36 +160,38 @@ cards:
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight: "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
-      - phrase: it can't rule out an overall fall of up to about 3 points
+      - phrase: the true overall effect could be a fall or a rise of up to 3 points
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight: "we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
-      - phrase: In Kansas, the fall was largest among young and newly registered voters
+      - phrase: In Kansas, turnout fell more among young and newly registered voters, and more among Black voters than white ones
         quotes:
           - id: gao-2014-turnout-drop-by-age
             highlight:
               - "In Kansas, the turnout effect among registrants who were 18 years old in 2008 was 7.1 percentage points larger in size than the turnout effect among registrants between the ages of 44 and 53."
+              - "turnout was reduced among African-American registrants by 3.7 percentage points more than among Whites in Kansas"
               - "In Kansas, the reduction in turnout for people registered to vote within 1 year prior to Election Day 2008 was 5.2 percentage points larger in size than for people registered to vote for 20 years or longer prior to Election Day 2008."
-      - phrase: That is about the size of the fall a government study found in Kansas and Tennessee
+      - phrase: A government study found falls of 2 to 3 points in Kansas and Tennessee
         quotes:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
     verification:
       status: verified
-      textHash: "a782d983c561"
+      textHash: "b17e86e829c8"
       checkedAt: 2026-12-21
       notes:
-        - The survey of documents was commissioned by voting-access groups. The card does not claim a racial turnout drop; its race gap rests on documents. "Young" rests on the Kansas and Tennessee turnout study.
+        - The survey of documents was commissioned by voting-access groups. GAO found no such extra fall among Hispanic or Asian American registrants. "Young" rests on the Kansas and Tennessee turnout study.
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): the old heading joined two rules whose burdens fall on different groups; the card now gives the gap for Black voters in Kansas, and the same turnout range as the other viewpoints."
   - heading: States shouldn't cancel a registration just because a record flags it
     visual:
       cite: "#chart-flags-reversed/texas-save-reversals"
       kind: comparison
       title: Flagged voters later shown to be citizens
     citations:
-      - phrase: Where reviews give a reason, non-citizens got onto the lists through mistakes by clerks or by the non-citizens themselves. Some clerks registered people who had checked "not a citizen" on the form
+      - phrase: Where reviews give a reason, non-citizens got onto the lists through mistakes by clerks or by the non-citizens themselves
         quotes:
           - id: texas-tribune-2026-nelson-warns-save-errors
             highlight: "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
@@ -201,24 +201,39 @@ cards:
             highlight: "A number of non-citizens said they were not aware that they were prohibited from voting."
           - id: kansas-district-court-2018-31089-denied-registration
             highlight: "while there is evidence of a small number of noncitizen registrations in Kansas, it is largely explained by administrative error, confusion, or mistake."
-      - phrase: In Denton County, Texas, 84 people were flagged. Of those, 14 proved they were citizens, and 56 were canceled because they didn't answer a notice. Five of those notices had come back undeliverable
+      - phrase: In Denton County, Texas, 84 people were flagged. Of those, 14 proved they were citizens, and another 14 had said on their forms that they weren't. The other 56 were canceled because they didn't answer a notice
         quotes:
           - id: npr-2025-texas-flags-citizens-cancelled
             highlight:
               - "out of the 84 flagged registered voters he sent notices to, 14 have proven their citizenship."
+              - "another 14 people were registered in error because they had indicated on registration forms they were not citizens."
               - "Denton County confirmed to NPR that Nel’s voter registration was canceled because he has not yet proven his citizenship."
               - "Fifty-five people in Denton County besides Nel have also had their registration canceled after not responding to the notice, including five people whose notices came back as undeliverable, according to Phillips."
       - phrase: 506 of them because passport records reached the database only after the first check
         quotes:
           - id: texas-sos-2026-refers-117-cases
             highlight: "Of those, citizenship was proven for 506 because passport information was added to SAVE after the state’s initial run."
+      - phrase: "578 of the 2,724 people flagged later proved they were citizens"
+        quotes:
+          - id: texas-sos-2025-save-flags-2724
+            highlight:
+              - "the SOS has identified 2,724 potential noncitizens who are registered to vote in Texas."
+          - id: texas-sos-2026-refers-117-cases
+            highlight:
+              - "The additional review showed that 578 voters demonstrated citizenship."
+      - phrase: "There's no official count of how many of the 56 were citizens"
+        quotes:
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight:
+              - "There is not yet any official data on how many eligible Texas voters like Nel were flagged by SAVE"
     verification:
       status: verified
-      textHash: "2bfcbbc07f50"
+      textHash: "a8be4efb7885"
       checkedAt: 2026-12-21
       notes:
-        - Denton County also found 14 of the 84 had said on their forms they were not citizens. Not every one of the 56 cancelled is known to be a citizen; they were cancelled for silence, not shown to be non-citizens. Some non-citizens are missed by records too, as in Maricopa County, where licence records wrongly listed eight as citizens.
+        - Not every one of the 56 cancelled is known to be a citizen; they were cancelled for silence, not shown to be non-citizens. Some non-citizens are missed by records too, as in Maricopa County, where licence records wrongly listed eight as citizens.
         - "Voice pass (2026-12-21): \"We think\" now marks the preference for records checks over papers, which no source measures."
+        - "Hostile review (2026-12-21): accounts for all 84 people flagged."
   - heading: So keep the sworn statement, and check records fairly
     citations:
       - phrase: the federal form's sworn statement of citizenship, which people sign under penalty of perjury
@@ -229,10 +244,6 @@ cards:
         quotes:
           - id: ncsl-2026-georgia-free-voter-id
             highlight: "\"a voter who is indigent and unable to obtain proof of identification without payment of a fee or who has a religious objection to being photographed shall be required to execute an affidavit of identity on a form provided by the county election commission and then shall be allowed to vote.\" (Tenn. Code Ann. §2-7-112(f))"
-      - phrase: Of more than 18,000 Texans whose mail ballots were rejected, only 344 voted in person
-        quotes:
-          - id: votebeat-2025-texas-mail-rejections-cut-voting
-            highlight: "Out of the more than 18,000 voters whose mail ballots were rejected, only 344 voted in person."
       - phrase: which would require proof of citizenship to register
         quotes:
           - id: just-the-news-2026-house-passes-save-america
@@ -243,8 +254,9 @@ cards:
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
     verification:
       status: verified
-      textHash: "439278ccd375"
+      textHash: "f4557c3667ef"
       checkedAt: 2026-12-21
       notes:
         - Texas already sent notices before cancelling; the remedy differs by checking fuller records, such as passports, before any notice. Whether silence alone should ever end a registration is listed for the editor.
-        - "Voice pass (2026-12-21): \"plausibly costs votes\" became \"may cost votes\": the Texas figure is about mail voters asked to vote again in person, not voters without ID at the polls. Louisiana ended its polling-place affidavit option in 2026."
+        - "Louisiana ended its polling-place affidavit option in 2026."
+        - "Hostile review (2026-12-21): the check now covers people already registered, as card 6 describes. The mail-ballot remedy follows from card 4, where voters missed the field and numbers did not match; Texas already lets voters fix errors. The 344 Texans were cut, because mail voters there are a poor guide to voters at the polls."

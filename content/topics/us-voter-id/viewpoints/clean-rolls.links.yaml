@@ -55,17 +55,23 @@ cards:
             highlight: "These ghost voters answer the call of precinct captains, who vote their proxies on election day or find some reliable party member to do so. Cooperative election judges refrain from challenging multiple votes by the same person under different names."
           - id: eighth-circuit-1937-luteran-150-names-added
             highlight: "Over the protest of some of the officials, but with the assistance of others, about 150 names furnished by Luteran were written into the poll book and a like number of ballots put in the box."
-      - phrase: write extra names into the poll book or stuff the ballot box, as they did in Kansas City in 1936
+      - phrase: write extra names into the poll book or stuff the ballot box
         quotes:
           - id: eighth-circuit-1937-luteran-150-names-added
             highlight: "about 150 names furnished by Luteran were written into the poll book and a like number of ballots put in the box."
+      - phrase: "register falsely"
+        quotes:
+          - id: seventh-circuit-1985-howard-false-registrations
+            highlight:
+              - "falsely registered to vote by claiming to reside at addresses within the precinct when they actually resided elsewhere."
     verification:
       status: verified
-      textHash: "732d2e7833fd"
+      textHash: "9d14ca5ce7f1"
       checkedAt: 2026-12-21
       notes:
         - The 20 are notable documented cases from 1878 to 2020, not a sample of all US fraud. The card grants that honest judges running an ID check would stop someone voting in another's name, as in Washington's one confirmed 2004 case, and claims for a clean list only that it removes the stale names.
         - "Voice pass (2026-12-21): reordered to lead with what a clean list does; no fact cut."
+        - "Hostile review (2026-12-21): the text now says that someone could also register falsely, as the Chicago defendants did."
   - heading: Non-citizens are found by checking records, not ID
     visual:
       cite: "#chart-registrants-found/found-on-rolls"
@@ -84,14 +90,26 @@ cards:
         quotes:
           - id: ap-2025-iowa-35-noncitizens-voted
             highlight: "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters who cast ballots in the 2024 general election"
+      - phrase: "Georgia's 20 had sworn they weren't citizens to get out of jury duty"
+        quotes:
+          - id: ap-2024-georgia-audit-finds-20-noncitizens
+            highlight:
+              - "had filled out a sworn statement saying they were not citizens to get out of jury duty."
+      - phrase: "a federal check flagged 14 people who had said so on their registration forms"
+        quotes:
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight:
+              - "out of the 84 flagged registered voters he sent notices to, 14 have proven their citizenship."
+              - "another 14 people were registered in error because they had indicated on registration forms they were not citizens."
     verification:
       status: verified
-      textHash: "ee27a4f2293b"
+      textHash: "a584b2372ebd"
       checkedAt: 2026-12-21
       notes:
         - '"An ID check at the polls asks who a voter is": some licences issued to non-citizens are marked as limited-term, so the card speaks of the check, not the card.'
         - '"Registered under their own names" is shown for Georgia and some Texas cases only; the other reviews on the chart do not describe how their cases registered.'
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): Texas had the forms and missed them; the federal check led to them, so the text now says so."
   - heading: Records checks must be careful, because they flag citizens too
     visual:
       cite: "#chart-flags-reversed/flag-lists-shrink"
@@ -106,36 +124,36 @@ cards:
         quotes:
           - id: votebeat-2025-travis-flagged-voters-were-citizens
             highlight: "Texas officials have now determined that 11 registered voters in Travis County flagged as potential noncitizens actually provided proof of citizenship while obtaining a driver’s license or state ID at the Texas Department of Public Safety"
-      - phrase: In Denton County, 56 flagged voters were canceled for not answering a notice. Five of those notices came back undeliverable
+      - phrase: In Denton County, 56 flagged voters were canceled for not answering a notice
         quotes:
           - id: npr-2025-texas-flags-citizens-cancelled
             highlight:
               - "Denton County confirmed to NPR that Nel’s voter registration was canceled because he has not yet proven his citizenship."
               - "Fifty-five people in Denton County besides Nel have also had their registration canceled after not responding to the notice, including five people whose notices came back as undeliverable, according to Phillips."
+      - phrase: "There's no official count of how many of the 56 were citizens"
+        quotes:
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight:
+              - "There is not yet any official data on how many eligible Texas voters like Nel were flagged by SAVE"
     verification:
       status: verified
-      textHash: "78cc2fdb75d1"
+      textHash: "e5c35c435fb8"
       checkedAt: 2026-12-21
       notes:
         - Denton County's "a sixth" is the share who proved citizenship; not every one of the 56 cancelled is known to be a citizen, which is why the card says "at least a sixth".
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): added that nobody knows how many of the 56 were citizens; reworded the opening, which read as if no past check had helped."
   - heading: States need to share records to find voters who have moved
     visual:
       cite: "#chart-eric-reports/eric-cross-state-movers"
       kind: series
       title: Out-of-date records flagged by ERIC
     citations:
-      - phrase: Moving is one of the main reasons people come off voter lists
-        quotes:
-          - id: eac-2026-removal-reasons-2024
-            highlight:
-              - "Three Removal Reasons Accounted for the Majority of the Voter Registration Removals"
-              - "Moved Out of Jurisdiction 30.8%"
       - phrase: ERIC does this by matching its members' records
         quotes:
           - id: eric-2026-report-types-explained
             highlight: "Identifies voters who appear to have moved from one ERIC member to another using voter registration data and MVD Data. This report is generated by comparing the requesting state’s voter registration data to all other members’ voter registration and MVD Data."
-      - phrase: Nine states had left by October 2023, without a plan to replace it, and eight of them are still out
+      - phrase: Nine states had left by October 2023, and eight of them are still out
         quotes:
           - id: npr-2023-nine-states-left-eric
             highlight: "Nine states — all Republican-led — have now withdrawn from ERIC. They all left without a plan to replace it."
@@ -145,18 +163,25 @@ cards:
             highlight:
               - "Which States Are Members Of ERIC?"
               - "Virginia"
-      - phrase: Iowa objected to ERIC's rule that members contact people who aren't registered. But it also said that other states leaving meant it got less data
+      - phrase: "In 2013, Virginia used a faulty database to remove nearly 39,000 voters, with error rates of up to 17% in some counties"
         quotes:
-          - id: wikipedia-2026-iowa-left-eric
-            highlight: "Iowa Secretary of State Paul Pate's office explained the decision was based on multiple states leaving ERIC resulted in reduced data making it less effective and Iowa no longer agreed with ERIC rules requiring all member states to abide with its bylaws. One of the main complaints was how ERIC requires member states to perform outreach to unregistered voters to encourage them to register."
+          - id: brennan-center-2018-purges-removed-eligible-voters
+            highlight:
+              - "in Virginia in 2013, nearly 39,000 voters were removed from the rolls when the state relied on a faulty database to delete voters who allegedly had moved out of the commonwealth. Error rates in some counties ran as high as 17 percent."
+      - phrase: "ERIC compares driver's license records as well as voter lists"
+        quotes:
+          - id: eric-2026-report-types-explained
+            highlight:
+              - "comparing the requesting state’s voter registration data to all other members’ voter registration and MVD Data."
     verification:
       status: verified
-      textHash: "cd4a6ce80b3e"
+      textHash: "f0c8105bed9c"
       checkedAt: 2026-12-21
       notes:
-        - Of the nine that left, only Virginia is on ERIC's current member list, after its governor ordered it to rejoin in March 2026; Hawaii joined in 2024. "Without a plan to replace it" is NPR's account in 2023.
+        - Of the nine that left, only Virginia is on ERIC's current member list, after its governor ordered it to rejoin in March 2026; Hawaii joined in 2024. NPR said in 2023 that they left without a plan to replace it.
         - The text says only that ERIC cannot match a move with a departed state. No source measures whether the departed states' lists got worse, or whether they now share records another way.
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): added Virginia's bad matches and that no one has measured the effect of leaving; cut Iowa's reasons for leaving to make room."
   - heading: So states should clean their lists early, carefully and together
     citations:
       - phrase: In Chicago, the men later convicted helped run the precinct's own check of its list. It found people who had died or moved, and left them on
@@ -167,20 +192,31 @@ cards:
         quotes:
           - id: lii-2026-nvra-list-maintenance-rules
             highlight: "A State shall complete, not later than 90 days prior to the date of a primary or general election for Federal office, any program the purpose of which is to systematically remove the names of ineligible voters from the official lists of eligible voters."
-      - phrase: courts have stopped late ones
+      - phrase: courts have stopped some late ones
         quotes:
           - id: eleventh-circuit-2014-florida-purge-broke-90-day-rule
             highlight: "Because we conclude that Florida’s program was an attempt to systematically remove names from the voter rolls in violation of the 90 Day Provision, we reverse and remand."
           - id: denver-gazette-2024-alabama-purge-blew-deadline
             highlight: "Allen “blew the deadline when he announced a purge program to begin eighty-four days before the 2024 General Election,” Manasco wrote."
-      - phrase: a voter who moved can stay listed for up to two federal elections
+      - phrase: a voter who moved can stay listed through two federal general elections
         quotes:
           - id: lii-2026-nvra-list-maintenance-rules
             highlight: "(B)(i) has failed to respond to a notice described in paragraph (2); and (ii) has not voted or appeared to vote … during the period beginning on the date of the notice and ending on the day after the date of the second general election for Federal office that occurs after the date of the notice."
+      - phrase: "Records will miss some non-citizens too"
+        quotes:
+          - id: votebeat-2024-arizona-mvd-pre-1996-licences
+            highlight:
+              - "the MVD has historically categorized anyone with a pre-1996 license as a U.S. citizen, even though the agency has not obtained their proof of citizenship"
+      - phrase: "few non-citizen votes have been found"
+        quotes:
+          - id: ap-2025-iowa-35-noncitizens-voted
+            highlight:
+              - "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters"
     verification:
       status: verified
-      textHash: "533a34ac9308"
+      textHash: "6bf79a4e11bf"
       checkedAt: 2026-12-21
       notes:
         - Who acts on a match after it is made is left to the states; nothing in the topic shows whether states track ERIC leads to an outcome. That is listed for the editor.
         - "Voice pass (2026-12-21): cut the repeated point that stale names carry little known fraud; card 1 makes it."
+        - "Hostile review (2026-12-21): the text now concedes that records miss some non-citizens, and says where an ID check fits. \"Some late ones\", because the Supreme Court let Virginia's 2024 removals go ahead. Whether states should also require ID is for the editor."

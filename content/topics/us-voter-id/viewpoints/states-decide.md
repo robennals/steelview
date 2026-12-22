@@ -22,11 +22,13 @@ States have different ID rules. Some require a photo and some don't, and they tr
 
 Yes, each state's rules also help decide who sits in Congress, and Congress governs everyone. But the number of non-citizen votes found can be far smaller than the margin, even in a close race. Iowa found 35 among more than 1.6 million ballots in 2024, when one of its House races was won by 798 votes.
 
+A rule that shuts citizens out could cost more votes than that. Stopping those rules is the job we'd leave to Congress and the courts.
+
 ### Each party's national bill would force its rules on every state
 
 Both parties have tried to set the rules for everyone. The Republican bill would require proof of citizenship to register and ID to vote. The Democratic one would have required early voting, and made states that ask for ID accept alternatives.
 
-If Congress makes a mistake, it reaches every state at once. Kansas tried demanding citizenship papers, as the Republican bill would, and it held up one in eight new registrations. About 21 million citizens can't easily get such papers.
+If Congress makes a mistake, it reaches every state at once. Kansas tried demanding citizenship papers, as the Republican bill would, and it held up one in eight new registrations. About 21 million citizens can't easily get such papers. Photo ID is a much smaller demand, but we think that choice should be each state's too.
 
 The Democratic bill fell short of the 60 votes needed to end debate in the Senate, and so did a photo-ID-only version of the Republican one.
 
@@ -40,18 +42,20 @@ By 2004, the gap between Black and white registration had closed or nearly close
 
 A national study of voter records from 2008 to 2018 found that strict ID laws had no clear effect on registration or turnout.
 
-It can't rule out a fall of a few points, and a government study did find falls of 2 to 3 points in Kansas and Tennessee. In Kansas, turnout fell 3.7 points more for Black registrants than for white ones.
+The true effect could be a fall or a rise of up to 3 points, and a government study did find falls of 2 to 3 points in Kansas and Tennessee. In Kansas, turnout fell 3.7 points more for Black registrants than for white ones.
 
-But in 1965, the gaps between Black and white registration in the states the Voting Rights Act first covered ran from 23 to 63 points. Registration and turnout aren't the same thing, but the difference in scale is clear.
+But in 1965, the gaps between Black and white registration in the states the Voting Rights Act first covered ran from 23 to 63 points. Registration and turnout aren't the same thing, but the difference in scale is clear. And the Voting Rights Act bans ID laws that discriminate by race, in every state.
 
 ### So Congress should protect the right to vote, and leave ID to states
 
 Congress probably could set a national ID rule. The Supreme Court calls its power over congressional elections "paramount". But that doesn't mean it should.
 
-We think Congress should stick to rules that protect the right to vote, as the Voting Rights Act does nationwide. Where a state's rule does shut voters out, the Constitution already gives them some protection. Kansas's demand for citizenship papers held up 31,089 applicants, and a federal appeals court held that it unconstitutionally burdened the right to vote.
+We think Congress should stick to rules that protect the right to vote, as the Voting Rights Act does nationwide. In 2013 the Supreme Court struck down the formula for deciding which places needed approval before changing their voting rules. But the Act's ban on racial discrimination covers every state.
+
+Where a state's rule does shut voters out, the Constitution and federal law already give them some protection. Kansas's demand for citizenship papers held up 31,089 applicants, and a federal appeals court held that it unconstitutionally burdened the right to vote. It also held that the rule broke a federal registration law.
 
 A national ID rule might not shut many voters out. Our reason for leaving it to the states is that each state should be able to choose, and one state's mistake shouldn't become everyone's.
 
-Yes, that means voters in the same federal election face different rules. But a single rule would put the choice in the hands of whichever party controls Congress.
+Yes, that means voters in the same federal election face different rules. But a single rule would take that choice away from every state's voters, even if both parties agreed to it.
 
 Today, no national law makes every voter show ID. The Help America Vote Act asks only some first-time voters who registered by mail. Congress should keep it that way, and no president should try to change it by order.

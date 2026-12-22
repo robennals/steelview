@@ -5,7 +5,9 @@
     - measure: National shares of votes by method from the Census survey for 2004–2016, as published numbers
       why: The Congressional Research Service charts the survey back to 2004, but only as an image; Census's own method-of-voting table starts in 2018. The longer run would show how far mail had grown before the pandemic.
     - measure: Effects of universal or no-excuse mail voting on turnout and party share in 2022 and 2024
-      why: Both studies here end in 2018 or 2020, before mail voting split sharply by party. A partisan effect could look different now that Democrats use mail far more than Republicans.
+      why: The studies here end in 2018 or 2020, before or just as mail voting split sharply by party. A partisan effect could look different now that Democrats use mail far more than Republicans.
+    - measure: Ballots mailed to people who have moved or died in states that mail every voter a ballot, how many come back undeliverable, and how many are misused
+      why: It is an obvious objection to mailing everyone a ballot, and nothing read for this topic measures it, so the mail-works case cannot answer it.
     - measure: Election costs per vote before and after mailing every voter a ballot, in states other than Colorado and for the reform's mail part alone
       why: The only cost figure here is Pew's 2016 Colorado brief, which covers 46 counties and a package that also replaced polling places with voting centers. Whether mailing every voter a ballot saves money elsewhere is unmeasured.
     - measure: Studies testing whether ballot tracking, cure notices or watched drop boxes raise confidence in mail ballots or reduce fraud

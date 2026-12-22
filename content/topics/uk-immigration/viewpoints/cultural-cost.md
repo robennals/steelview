@@ -6,11 +6,11 @@ A country's success probably depends more on its culture than its land. Record n
 
 ### A country's success probably depends more on its culture than its land
 
-If you want to predict how rich a country is, the early history of its people's ancestors tells you far more than the early history of its land. The study that found this can't say whether people brought culture, skills or institutions with them.
+European regions whose history left people with more trust and respect for others are richer today, even within the same country.
 
-It also found that a mix of ancestral histories goes with higher income, so this isn't an argument against all immigration.
+Across the world, the early history of a people's ancestors tells you far more about how rich their country is than the early history of its land. The study that found this can't say whether they brought culture, skills or institutions.
 
-Another study points more directly to culture. European regions whose history left people with more trust and respect for others are richer today, even within the same country.
+It also found that countries with a mix of origins tend to be richer, and we don't want to end immigration.
 
 British culture is daring, humble and tolerant. It is fond of eccentrics and willing to try new things. We think that is a big part of why Britain became prosperous, safe and free, and why people want to come here.
 
@@ -21,7 +21,7 @@ People don't leave their culture behind when they move. Studies of immigrants' f
 - **Work and family.** How much immigrants' daughters worked, and how many children they had, followed the pattern in their parents' home countries.
 - **Trust.** How much immigrants' descendants trust other people still tracks the country their families came from, even four generations on.
 
-Cultures do change. People whose ancestors farmed with the plough tend to have less equal views of women's roles. But among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries. So much of the gap closes in a generation, but part of it lasts.
+Cultures do change. People whose ancestors farmed with the plough tend to have less equal views of women's roles. But among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries. So part of the difference travels with families, but most of it doesn't.
 
 ### Since 2021, record numbers of people have moved to Britain
 
@@ -29,7 +29,7 @@ More people moved to Britain in each year from 2021 to 2024 than in any year fro
 
 Most people who come now are from outside the EU. Indians, Pakistanis, Chinese and Nigerians are regularly among their top five nationalities. In 2021, one in six people living in England and Wales was born abroad, roughly four times the share in 1951.
 
-Net migration fell to 171,000 in 2025. But that figure includes British and EU citizens leaving. Counting only people from outside the EU, it was still 350,000.
+Net migration fell to 171,000 in 2025. But that figure includes British and EU citizens leaving. Counting only people from outside the EU, it was still 350,000, down from 511,000 the year before.
 
 ### Many come from countries with very different views on women and gay people
 
@@ -45,7 +45,7 @@ These differences aren't only in polls. In 2011, the latest year with figures by
 
 This isn't only about new arrivals. More than half of each group were born here, and most of the rest in Pakistan or Bangladesh.
 
-Living apart matters, because mixing changes how people think. In the Netherlands, the children of Moroccan and Turkish migrants became more liberal through Dutch friends and neighbours, but hardly at all through economic success. Pakistani and Bangladeshi pupils do better than White British pupils at GCSE, but that doesn't necessarily mean their outlook has changed.
+Living apart matters, because mixing may change how people think. In the Netherlands, the children of Moroccan and Turkish migrants became more liberal through Dutch friends and neighbours, but hardly at all through economic success. Pakistani and Bangladeshi pupils do better than White British pupils at GCSE, but that doesn't necessarily mean their outlook has changed.
 
 ### Grooming gangs may show how long harmful attitudes can last
 
@@ -53,25 +53,27 @@ Inquiries have looked at men who groomed and sexually exploited children. In Rot
 
 Nationally, ethnicity isn't recorded for two-thirds of perpetrators. But Greater Manchester recorded it for every suspect. Just over half of its child sexual exploitation suspects were Asian, against a fifth of residents. Across all child sexual abuse there, suspects were much closer to the local mix.
 
-There has been little research on whether culture plays a part. We think attitudes to women and girls from a very different culture lasted in these men. That's why limits should depend on country as well as numbers.
+There has been little research on whether culture plays a part. We think attitudes to women and girls from a very different culture lasted in these men. If we're right, limits should depend on country as well as numbers.
 
 ### Some nationalities are cautioned or convicted for sex offences far more often than Britons
 
 We think different attitudes to women show up in how some men treat them.
 
-One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was about three times, and for sub-Saharan Africans about twice.
+One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice.
 
 The analysts call the Afghan figure uncertain, because a few serial offenders could skew it.
 
-For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons. These figures go by citizenship, not heritage.
+For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. But an average can hide large differences between countries. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons. These figures go by citizenship, not heritage.
 
 ### Integration takes decades, so the pace of arrivals matters
 
-Integration does happen. Pakistani and Bangladeshi employment rose from 44% to 61% between 2004 and 2022, and every ethnic group became more evenly spread across neighbourhoods between 1991 and 2021.
+Integration does happen. Pakistani and Bangladeshi employment rose from 44% to 61% between 2004 and 2022.
 
-But it's slow, and big gaps remain. In 2021, fewer than a third of working-age women born in Bangladesh or Pakistan were in work, against seven in ten born in the UK. About one in four people who came from those countries before 1991 still couldn't speak English well.
+But it's slow. In 2021, fewer than a third of working-age women born in Bangladesh or Pakistan were in work, against seven in ten born in the UK. About one in four people who came from those countries before 1991 still couldn't speak English well.
 
-So the faster people arrive from very different cultures, the more people there are at any time who are still settling in. We think that leaves neighbours with less of a shared way of life.
+Other groups do better: women born in Nigeria work about as much as women born here. But a job doesn't show whether someone shares Britain's outlook.
+
+So the faster people arrive from very different cultures, the more are still settling in at any time. About four in five adults say people from different backgrounds get on well where they live. But we think getting on isn't the same as sharing a way of life.
 
 ### So limit immigration from very different cultures to a pace Britain can integrate
 
