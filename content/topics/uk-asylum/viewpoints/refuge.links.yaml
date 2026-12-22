@@ -184,7 +184,7 @@ cards:
         quotes:
           - id: home-office-2024-only-four-volunteers-sent-rwanda
             highlight: During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda.
-      - phrase: The point was to put people off crossing. The National Audit Office said the scheme's value depended on whether it did that
+      - phrase: The National Audit Office said the scheme's value depended on whether it put people off crossing
         quotes:
           - id: nao-2024-rwanda-value-rests-on-deterrence
             highlight: This report does not conclude on value for money, given that this would rest on whether the partnership deters individuals from making illegal journeys to claim asylum in the UK.
@@ -192,15 +192,18 @@ cards:
         quotes:
           - id: uk-supreme-court-2023-refoulement-barred-by-statute
             highlight: "Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR."
-      - phrase: "it was later ended"
+      - phrase: "a new government dropped it in 2024"
         quotes:
+          - id: full-fact-2026-rwanda-partnership-ended
+            highlight: informed the Rwandan Government that we will be ending the migration and economic development partnership
           - id: home-office-2024-rwanda-220-million-not-paid
             highlight: "due to the partnership ending"
     verification:
       status: verified
-      textHash: "fe66e8692cc0"
+      textHash: "2fdf9e2c9114"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): Yvette Cooper told Parliament on 22 July 2024 that the partnership was ending; the treaty itself ended in March 2026.'
         - "Hostile review (2026-12-21): the text now says why the plan was never tested."
         - 'Voice pass (2026-12-21): no fact cut.'
         - The £715 million covers the Rwanda partnership and the Illegal Migration Act to June 2024. Legal challenges, then the 2024 government's decision to end it, are why no one was sent; the card claims only that it was never tested.

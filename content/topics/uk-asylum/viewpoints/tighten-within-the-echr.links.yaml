@@ -169,13 +169,13 @@ cards:
         quotes:
           - id: home-office-2026-55pc-denied-article-8-may-stay
             highlight: It has been estimated that 55 per cent of those who are denied Article 8 claims may not leave the UK, based on those refused a Family and Private life visa in 2022.
-      - phrase: 12,568 asylum-related returns in the year to June 2026, the most on record
+      - phrase: Asylum-related returns rose to 12,568 the next year, the most on record
         quotes:
           - id: home-office-2026-12568-asylum-related-returns
             highlight:
               - In the YE June 2026, there were 12,568 asylum-related returns, 14% more than in YE June 2025.
               - Asylum-related returns in the YE June 2026 are the highest volume in this statistical series (starting YE December 2010).
-      - phrase: in the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed
+      - phrase: In the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed
         quotes:
           - id: home-office-2025-58000-refused-11000-removed
             highlight: However, between June 2024 and June 2025, 58,000 people had their asylum claim refused. In the same period, less than 11,000 people were removed from the country.
@@ -189,9 +189,10 @@ cards:
             highlight: "in 2024-25, 68% of people who received a refusal at initial decision went on to lodge an appeal"
     verification:
       status: verified
-      textHash: "d86db8abb445"
+      textHash: "24a8efead5cb"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the years now run in order, and the card says returns are still too few.'
         - "Hostile review (2026-12-21): the text now says that an earlier reform was held up in court, and that many refused people were appealing. That a court defeat needn't end a reform is an inference from that one policy."
         - 'Voice pass (2026-12-21): cut the mention of Albania, which has its own card. "Would probably be ruled incompatible" is the lawyer''s "would likely".'
         - A card of text, because it rests on a Bill. The 39% counts only appeals a judge decided, not those withdrawn or struck out.

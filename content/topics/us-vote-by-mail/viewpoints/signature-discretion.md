@@ -40,14 +40,14 @@ Letting voters fix mistakes doesn't make the checks equal, though. Washington do
 
 ### Checking an ID number doesn't depend on an official's opinion
 
-Some states check an ID number, either instead of a signature or as well as one. A number either matches the record or it doesn't, so no official has to judge it.
+Some states check an ID number, either instead of a signature or as well as one. A number either matches the record or it doesn't.
 
 This doesn't always mean fewer rejections.
 
 - **Georgia** replaced signature matching with an ID number in 2021. Its rejection rate has since been lower than in 2016 and 2018, but higher than its incomplete figure for 2020.
 - **Texas** added an ID number on top of signatures. At first, many voters missed the new field on the envelope. In 2024 its rate was still about twice what it was in 2018.
 
-Nobody has measured which check catches more forged ballots. We think the fairer one is the one that treats every voter alike.
+Nobody has measured which check catches more forged ballots. We think the fairer one is the one whose answer can't depend on who checks it.
 
 ### So states should let voters fix problems, and move away from judging signatures
 

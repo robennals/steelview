@@ -26,7 +26,7 @@ But the office marked everyone licensed before 1996 as a citizen without checkin
 
 States could check records instead of asking everyone for papers. But records can be wrong the other way too. In every program with a published follow-up, somewhere between about a sixth and nearly all of the people flagged turned out to be citizens.
 
-This can happen to new citizens. License records can show their old status, and Georgia's system can leave their registrations pending until they send in a passport or certificate. So they need papers anyway.
+This can happen to new citizens. License records can show their old status, and Georgia's system can leave their registrations pending until they send in a passport or certificate. So some need papers anyway.
 
 Yes, a records check asks far fewer people for papers. But it picks them by the mistakes in the records, and many of those mistakes fall on new citizens. We think it's fairer to ask every new registrant for the same thing.
 
@@ -67,9 +67,9 @@ Congress should require every new registrant to prove citizenship with a documen
 - **Accept several kinds of proof**: a passport, a birth certificate, naturalization papers, tribal ID, or a license that states citizenship, from an office that saw the proof and kept a copy.
 - **Only ask new registrants**, and give them free copies of the papers they need.
 - **Give people time.** Tell them at once what is missing, and let them supply it until polls close on election day, as Arizona does.
-- **Have a fallback.** If a citizen can't get any document, let an official weigh other evidence, as the SAVE America Act provides, without making them attend a hearing.
+- **Have a fallback.** If a citizen can't get any document, let an official weigh other evidence, as the SAVE America Act provides.
 
-A federal appeals court struck down Kansas's rule because of the burden it put on citizens. We think a rule with free papers, more time and an easier fallback would be a much lighter one.
+A federal appeals court struck down Kansas's rule because of the burden it put on citizens. We think a rule with free papers and more time would be a much lighter one.
 
 This won't reach non-citizens who are already on the lists. For them, states should keep checking records. They should ask for a document only from people who are flagged, and give them notice and time to answer.
 

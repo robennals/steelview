@@ -75,6 +75,6 @@ Some people really do need to vote by mail. Voters with disabilities who vote by
 
 Campaigners should be banned from handling their ballots, as they are in Britain.
 
-Everyone else should vote in a booth. They don't all have to do it on one day. Early voting in person is already popular, and over a third of voters used it in 2024.
+Everyone else should vote in person, behind a privacy screen. They don't all have to do it on one day. Over a third of voters used early in-person voting in 2024.
 
 This would be less convenient for many people, and turnout may fall by a few points, perhaps more among young voters. We think a secret vote is worth that.

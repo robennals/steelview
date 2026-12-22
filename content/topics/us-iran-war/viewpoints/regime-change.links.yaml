@@ -245,7 +245,7 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
-      - phrase: outside help can make a movement look less legitimate at home
+      - phrase: outside help can make a movement look less legitimate
         quotes:
           - id: belfer-2008-nonviolent-campaigns-succeed-more
             highlight: Receiving foreign direct assistance may also contribute to a delegitimization of the local nonviolent movement.
@@ -255,9 +255,10 @@ cards:
             highlight: 'has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.'
     verification:
       status: verified
-      textHash: "03179d8f6ed4"
+      textHash: "6a139d02f3b2"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the conclusion never said what to do about the strikes. It now says to stop them, as the card before implies. The editor should confirm this position.'
         - The growth series do not separate sanctions from oil prices, and nothing in the topic shows sanctions relief reaching the security forces, so the text no longer claims it would strengthen them; refusing is defended as a value. IHRNGO's series is 972 (2015), 530 (2016), 517 (2017), then 273, 280 and 267 (2018–20), rising from 2021 as the 2017 drug-law change was reversed in practice.
         - "\"Put down three waves of protest\" is drawn from the three crackdowns in the first card. That America should not pay the government, and that the unwatched uranium is a price worth paying, are the viewpoint's values."
         - 'Voice pass (2026-12-21): cut the late Supreme Leader''s role in ordering a bomb, and the points on sanctions and outside backing already made on the card before. "Probably won''t bring down the government or stop the killing" rests on that card''s study and on the execution series.'

@@ -112,7 +112,7 @@ cards:
         quotes:
           - id: kansas-district-court-2018-14770-on-suspense-list
             highlight: "Canceled or suspended applicants represented 12.4% of new voter registrations between January 1, 2013 and December 11, 2015."
-      - phrase: About 21 million citizens can't easily get such papers
+      - phrase: About 21 million citizens don't have such papers in easy reach
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed."
@@ -120,7 +120,7 @@ cards:
         href: "#chart-senate-votes/national-bills-stalled"
     verification:
       status: verified
-      textHash: "fecc02aa995c"
+      textHash: "f25f944b9caa"
       checkedAt: 2026-12-21
       notes:
         - The SAVE America Act itself, with proof of citizenship, has had no Senate cloture vote. The 21 million is a national survey commissioned by voting-access groups; "cannot readily get" includes people who hold papers but could not reach them quickly.
@@ -171,6 +171,11 @@ cards:
       kind: estimateRange
       title: Effect of strict ID laws on turnout
     citations:
+      - phrase: 'a 2021 Supreme Court ruling made them harder to challenge'
+        quotes:
+          - id: brennan-center-2021-brnovich-harder-to-challenge
+            highlight:
+              - 'made it more difficult to challenge discriminatory voting laws in court'
       - phrase: A national study of voter records from 2008 to 2018 found that strict ID laws had no clear effect on registration or turnout
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
@@ -198,16 +203,17 @@ cards:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight:
               - "by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
-      - phrase: "the Voting Rights Act bans ID laws that discriminate by race, in every state"
+      - phrase: "The Voting Rights Act bans ID laws that discriminate by race, in every state"
         quotes:
           - id: doj-2024-vra-section-2-nationwide
             highlight:
               - "Section 2 of the VRA is a nationwide prohibition against voting practices and procedures"
     verification:
       status: verified
-      textHash: "e5d1e9236769"
+      textHash: "eaaab72ce7fe"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): added the 2021 Brnovich ruling. The April 2026 Callais ruling also weakened this Act, but on voting maps; we found no source on what it means for ID laws.'
         - The national study covers ID at the polls, not proof of citizenship at registration, which the conclusion takes up with Kansas. GAO's turnout gaps and the 1965 registration gaps are different measures, both of how far Black voters fell behind white voters; the comparison is of scale. GAO says its estimates do not carry to other states or years, and the two states disputed its comparison.
         - "Voice pass (2026-12-21): the text now says registration and turnout are different measures."
         - "Hostile review (2026-12-21): 1965 is not the bar for federal action, so the card now ends on the protection that applies today. Every viewpoint gives the same turnout range."

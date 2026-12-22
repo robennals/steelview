@@ -42,13 +42,13 @@ Texas shows what can go wrong:
 
 ### States need to share records to find voters who have moved
 
-When someone moves to another state, it's the new state's records that show it. So states have to compare records.
+Postal change-of-address records show some moves to another state. The new state's license and voter records can show others, but only if states share them.
 
 ERIC does this by matching its members' records. Since 2013, it has sent them 14.6 million leads on voters who appear to have moved between states.
 
 But both states have to be members. Nine states had left by October 2023, and eight of them are still out. Nobody has measured whether their lists got worse. But ERIC can't match a voter who moves to or from a state that isn't a member.
 
-The matching has to be done well. In 2013, Virginia used a faulty database to remove nearly 39,000 voters, with error rates of up to 17% in some counties. ERIC compares driver's license records as well as voter lists.
+The matching has to be done well. In 2013, Virginia used a faulty database to remove nearly 39,000 voters, with error rates of up to 17% locally. We think ERIC does better, because it also compares driver's license records.
 
 ### So states should clean their lists early, carefully and together
 
@@ -61,6 +61,6 @@ States should do four things:
 
 The lists still won't be perfect. Federal law means a voter who moved can stay listed through two federal general elections. But that wait starts with a notice, so finding the move sooner gets the name off sooner.
 
-Records will miss some non-citizens too. But few non-citizen votes have been found, and we think that's better than making every citizen find papers.
+Records will miss some non-citizens too. But few non-citizen votes have been found, and we think that's better than making every new voter find papers.
 
 An ID check at the polls can help, but only if the list it checks against is right. If states clean their lists well, they should find old names faster, and catch the non-citizens that their records show.

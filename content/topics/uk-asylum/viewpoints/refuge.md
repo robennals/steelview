@@ -38,7 +38,7 @@ Safe routes may not stop the boats on their own. Afghans had the largest resettl
 
 Britain planned to send asylum seekers to Rwanda. It spent £715 million on the scheme and a law to support it, and no asylum seekers were ever sent.
 
-The point was to put people off crossing. The National Audit Office said the scheme's value depended on whether it did that. The Supreme Court blocked the plan in 2023, and it was later ended. So Britain paid all that without finding out whether it worked.
+The National Audit Office said the scheme's value depended on whether it put people off crossing. The Supreme Court blocked the plan in 2023, and a new government dropped it in 2024. So Britain paid all that without finding out whether it worked.
 
 ### Britain can't safely stop the boats the way Australia did
 

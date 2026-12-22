@@ -22,7 +22,7 @@ cards:
             highlight: E.O. 14248 addresses deadlines for returning mail ballots
           - id: clearinghouse-2026-deadline-order-permanently-enjoined
             highlight: Election Day ballot receipt deadlines
-      - phrase: A federal court ruled that this part of the order went beyond his power, and the government has appealed
+      - phrase: A federal court ruled that this went beyond his power, and the government has appealed
         quotes:
           - id: clearinghouse-2026-deadline-order-exceeded-authority
             highlight: the court concluded that the challenged EO sections exceeded the President's constitutional authority, violated the separation of powers, and conflicted with federal statutes such as the NVRA, the UOCAVA, and the HAVA.
@@ -45,7 +45,7 @@ cards:
               - the Postal Service will review mailings identified as Outbound Federal Ballot Mail prior to acceptance to evaluate whether the mailing meets the standards in 24.3.1 and is being sent to individuals who have been enrolled with the Postal Service for inclusion on the state's Mail-In and Absentee Participation List
               - Mailings that do not comply with 24.5.1 and 24.5.2 will not be accepted and will be returned to the authorized ballot mailer.
               - States retain full control over who within their jurisdictions is (or is not) eligible to vote by mail in federal elections; they would, moreover, determine who is enrolled in their respective Mail-In and Absentee Participation Lists.
-      - phrase: The Supreme Court let the order itself stand, as an instruction inside the government
+      - phrase: The Supreme Court let the order proceed, without deciding whether acting on it is lawful
         quotes:
           - id: supreme-court-2026-order-is-internal-directive
             highlight: The Order is an internal directive from the President to his subordinates mandating that certain agencies pursue certain policies. It neither requires nor forbids anything of anyone outside the Executive Branch.
@@ -61,9 +61,10 @@ cards:
               - This ruling means that the Final Rule will not take effect for the November 2026 midterm elections.
     verification:
       status: verified
-      textHash: "6d19c0eb5551"
+      textHash: "136f57945f91"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the Court did not uphold the order, so the card no longer says it let the order stand.'
         - 'Voice pass (2026-12-21): no facts cut.'
         - The final rule (Federal Register, 26 August 2026) leaves states in control of whom they enroll and who may vote by mail; the card no longer says it would decide who can vote by mail. Its reach is a federal precondition on how a state's ballot mail is sent. The Supreme Court said the Government was unlikely to succeed on the merits but did not say on which ground; Justice Kavanaugh thought the rule may be lawful but too late for 2026. The deadline ruling is a district court's and is under appeal, and it covers the plaintiff states.
   - heading: The Constitution gives this power to state lawmakers and Congress
@@ -85,7 +86,7 @@ cards:
         quotes:
           - id: us-constitution-1788-presentment-clause
             highlight: Every bill which shall have passed the House of Representatives and the Senate, shall, before it become a law, be presented to the President of the United States; if he approve he shall sign it, but if not he shall return it
-      - phrase: In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive later
+      - phrase: In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive after Election Day
         quotes:
           - id: supreme-court-2026-watson-holding-late-ballots-allowed
             highlight: "Held: The federal election-day statutes do not prevent Mississippi from counting absentee ballots postmarked by election day but received up to five days thereafter; nothing in the federal election-day statutes requires ballots to be received by election day."
@@ -101,7 +102,7 @@ cards:
               - there is at least a fair prospect that the final rule falls within the Postal Service’s statutory authority.
     verification:
       status: verified
-      textHash: "87eda7f4d6a8"
+      textHash: "5bbdf050653b"
       checkedAt: 2026-12-21
       notes:
         - 'Hostile review (2026-12-21): now says what the Court itself said about the Postal Service rule, and answers the three justices with a reason rather than with who prompted the rule. Cut that Congress has set no receipt deadline; the Watson sentence makes the point.'
@@ -196,7 +197,7 @@ cards:
             highlight: The power of Congress over the “Times, Places and Manner” of congressional elections “is paramount, and may be exercised at any time, and to any extent which it deems expedient
           - id: supreme-court-2013-congress-regulates-how-elections-held
             highlight: Arizona is correct that the Elections Clause empowers Congress to regulate how federal elections are held, but not who may vote in them.
-      - phrase: on mail voting, it has only made rules for voters who are away from home
+      - phrase: its only rules on who may vote by mail are for voters away from home
         quotes:
           - id: crs-2026-states-mail-voting-rules-overview
             highlight:
@@ -218,7 +219,7 @@ cards:
             highlight: "Not agreed to, 49-51: Motion to invoke cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 5746 (Legislative vehicle for the Freedom to Vote: John R. Lewis Act). Required 60-affirmative votes."
     verification:
       status: verified
-      textHash: "8e0e35f59ce0"
+      textHash: "5428ae2e5e9a"
       checkedAt: 2026-12-21
       notes:
         - 'Hostile review (2026-12-21): the claim that the House passed a bill ending universal mail voting is gone (see mail-works, card 1), replaced by the bills the Congressional Research Service names on each side, and the card now ends with a reason.'

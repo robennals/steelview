@@ -14,9 +14,9 @@ Claims did fall by a fifth in the year to June 2026, and crossings fell sharply 
 
 ### Some nationalities that claim asylum are convicted far more often than Britons
 
-In 2021, Iraqi, Afghan and Iranian citizens were cautioned or convicted at between four and six and a half times the British rate, though Syrians were close to it. There are no figures for Eritreans or Sudanese, the two largest groups now crossing.
+In 2021, Iraqi, Afghan and Iranian citizens were cautioned or convicted at between four and six and a half times the British rate, though Syrians were close to it. These figures leave out Eritreans and Sudanese, the two largest groups now crossing.
 
-Those figures don't allow for age or sex. The Economist did, and found Afghans were convicted of sex offences at seven times the British rate, but calls that figure uncertain.
+They also don't allow for age or sex. The Economist did, and found Afghans were convicted of sex offences at seven times the British rate, but calls that figure uncertain.
 
 No statistics record who had claimed asylum, so we can't say how often asylum seekers themselves offend. But Britain should be able to choose who comes, and small boats take that choice away.
 
@@ -30,7 +30,7 @@ The UN refugee agency says that misapplies the treaty. But what matters most is 
 
 ### Many people who are refused asylum don't leave
 
-For claims made from 2015 to 2022, the number of recorded returns was between a third and just over half the number of refusals. That's down from over two-thirds for claims made from 2007 to 2013. Some people leave without being recorded, so the real figure is higher.
+For claims made from 2015 to 2022, the number of recorded returns was between a third and just over half the number of refusals. That's down from over two-thirds for claims made from 2007 to 2013. Some people also leave without being recorded.
 
 An asylum appeal takes over a year on average. In 2019, half of all attempts to enforce a return were cancelled, up from a tenth in 2013. That rise was mostly due to last-minute asylum claims and legal challenges.
 
@@ -52,7 +52,7 @@ Claims and crossings had both already fallen sharply before the deal, but it pro
 
 Britain did this inside the ECHR, because Albanians could be sent home. Most people crossing now can't be, because they are granted protection. They would need a safe third country instead.
 
-The Supreme Court stopped that when it blocked the Rwanda plan. It relied on human rights law and British Acts that stop refugees being sent back to danger.
+The Supreme Court blocked the Rwanda plan because Rwanda might have sent refugees back to danger. It relied on human rights law and British Acts.
 
 ### So Britain should bar these claims, remove those who come, and leave the ECHR
 

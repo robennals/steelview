@@ -292,13 +292,13 @@ cards:
         quotes:
           - id: eac-2021-disabled-voters-mail-use-and-difficulty
             highlight: 5% of people with disabilities experienced difficulties voting by mail, compared to 18% of those who voted at a polling place.
-      - phrase: Early voting in person is already popular, and over a third of voters used it in 2024
+      - phrase: Over a third of voters used early in-person voting in 2024
         quotes:
           - id: eac-2025-mail-share-above-pre-pandemic
             highlight: 35.2% voting in person before Election Day
     verification:
       status: verified
-      textHash: "3e3b2981129a"
+      textHash: "8ea81ec0731d"
       checkedAt: 2026-12-21
       notes:
         - 'Hostile review (2026-12-21): everyone over 65 no longer keeps a mail ballot by age alone (using mail more is not needing it), and the ban on campaigners handling ballots is new. Both are positions for the editor to check.'

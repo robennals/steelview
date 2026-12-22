@@ -28,7 +28,7 @@ A rule that shuts citizens out could cost more votes than that. Stopping those r
 
 Both parties have tried to set the rules for everyone. The Republican bill would require proof of citizenship to register and ID to vote. The Democratic one would have required early voting, and made states that ask for ID accept alternatives.
 
-If Congress makes a mistake, it reaches every state at once. Kansas tried demanding citizenship papers, as the Republican bill would, and it held up one in eight new registrations. About 21 million citizens can't easily get such papers. Photo ID is a much smaller demand, but we think that choice should be each state's too.
+If Congress makes a mistake, it reaches every state at once. Kansas tried demanding citizenship papers, as the Republican bill would, and it held up one in eight new registrations. About 21 million citizens don't have such papers in easy reach. Photo ID is a much smaller demand, but we think that choice should be each state's too.
 
 The Democratic bill fell short of the 60 votes needed to end debate in the Senate, and so did a photo-ID-only version of the Republican one.
 
@@ -44,7 +44,9 @@ A national study of voter records from 2008 to 2018 found that strict ID laws ha
 
 The true effect could be a fall or a rise of up to 3 points, and a government study did find falls of 2 to 3 points in Kansas and Tennessee. In Kansas, turnout fell 3.7 points more for Black registrants than for white ones.
 
-But in 1965, the gaps between Black and white registration in the states the Voting Rights Act first covered ran from 23 to 63 points. Registration and turnout aren't the same thing, but the difference in scale is clear. And the Voting Rights Act bans ID laws that discriminate by race, in every state.
+But in 1965, the gaps between Black and white registration in the states the Voting Rights Act first covered ran from 23 to 63 points. Registration and turnout aren't the same thing, but the difference in scale is clear.
+
+The Voting Rights Act bans ID laws that discriminate by race, in every state, though a 2021 Supreme Court ruling made them harder to challenge.
 
 ### So Congress should protect the right to vote, and leave ID to states
 

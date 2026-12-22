@@ -83,10 +83,10 @@ Every state should mail every registered voter a ballot, and keep places to vote
 - keep drop boxes fixed down, sealed, watched by camera and emptied by teams from both parties
 - ban campaign workers from handling ballots
 
-No study shows that these rules raise trust. But they let each voter see that their ballot arrived and was accepted, and they help catch cheating. In Bridgeport, Connecticut, a judge threw out a 2023 primary over mishandled ballots put into drop boxes, and the boxes' cameras helped expose it.
+We found no study showing that these rules raise trust. But they let each voter see that their ballot arrived and was accepted, and they help catch cheating. In Bridgeport, Connecticut, a judge threw out a 2023 primary over mishandled ballots put into drop boxes, and the boxes' cameras helped expose it.
 
 Some costs remain. A count with many mail ballots is slower, and someone who is pressured at home may not get to a polling place.
 
 Many voters, especially Republicans, also don't trust the mail count. In states that require an excuse, only 22% of Republicans even want to let any voter vote by mail. Voters trust results less when they oppose the rules, so this may lower some people's trust. We think the extra votes are worth these costs.
 
-Each state should decide this for itself, through its lawmakers or its voters, as Oregon did. Congress shouldn't impose it or ban it. If Congress imposed this on every state, a later Congress could take it away from every state. And the Postal Service should carry every ballot a state mails.
+Each state should decide this for itself, through its lawmakers or its voters, as Oregon did. Congress shouldn't impose it or ban it, because the rules would then swing for every state whenever its majority changed. And the Postal Service should carry every ballot a state mails.

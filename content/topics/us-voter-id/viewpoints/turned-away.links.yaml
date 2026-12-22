@@ -39,7 +39,7 @@ cards:
       notes:
         - "Voice pass (2026-12-21): cut Indiana, one state's record. Every count here is of detected cases; whether undetected impersonation is large is the how-much-goes-undetected crux."
         - "Hostile review (2026-12-21): dated both counts, and \"best documented\" became \"notable\", because the 20 cases are this report's own list. The 14 are the ones an ID check would not reach; two more cases by officials are \"partly\"."
-  - heading: Too few non-citizen votes are found to justify demanding everyone's papers
+  - heading: Too few non-citizen votes are found to justify demanding new voters' papers
     visual:
       cite: "#chart-votes-found/state-records-checks"
       kind: comparison
@@ -67,7 +67,7 @@ cards:
             highlight: "The Office of the Texas Secretary of State today referred 117 cases to the Office of the Attorney General for investigation of potential noncitizen voting."
     verification:
       status: verified
-      textHash: "88979d258c30"
+      textHash: "a2e4698eecb5"
       checkedAt: 2026-12-21
       notes:
         - The federal database can flag only people some federal record shows as non-citizens, so the Texas check shares the blind spot of every count; the card says "only the cases records show" and uses the 0.015% as a ceiling on what records show, not as a count of all non-citizens. No confirmed count of the 117 referrals has been published.
@@ -140,7 +140,7 @@ cards:
             highlight: "Texas | 7,976,548 | 621,386 | 533,566 | 85.87 | 527,787 | 98.92 | 9,377 | 1.76 | -3,598 | -0.67 | 5,452,510 | 68.36"
     verification:
       status: verified
-      textHash: "e0a16681b7ae"
+      textHash: "6899e5a7776c"
       checkedAt: 2026-12-21
       notes:
         - The 90% covers one primary; Texas mail voting is limited to groups such as over-65s. Texas's later rejection figures are not split by reason, so the card states the November rate without blaming all of it on the rule. Texas's 2024 rate was 3.5%.
@@ -228,7 +228,7 @@ cards:
               - "There is not yet any official data on how many eligible Texas voters like Nel were flagged by SAVE"
     verification:
       status: verified
-      textHash: "a8be4efb7885"
+      textHash: "430a873c1fdf"
       checkedAt: 2026-12-21
       notes:
         - Not every one of the 56 cancelled is known to be a citizen; they were cancelled for silence, not shown to be non-citizens. Some non-citizens are missed by records too, as in Maricopa County, where licence records wrongly listed eight as citizens.
@@ -254,9 +254,10 @@ cards:
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
     verification:
       status: verified
-      textHash: "f4557c3667ef"
+      textHash: "f3fabf1f23e2"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): Texas already let voters fix errors and mailed notices, so these two remedies now ask for more than Texas did. The editor should confirm that silence should not end a registration.'
         - Texas already sent notices before cancelling; the remedy differs by checking fuller records, such as passports, before any notice. Whether silence alone should ever end a registration is listed for the editor.
         - "Louisiana ended its polling-place affidavit option in 2026."
         - "Hostile review (2026-12-21): the check now covers people already registered, as card 6 describes. The mail-ballot remedy follows from card 4, where voters missed the field and numbers did not match; Texas already lets voters fix errors. The 344 Texans were cut, because mail voters there are a poor guide to voters at the polls."

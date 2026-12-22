@@ -184,6 +184,21 @@ cards:
       kind: series
       title: Net additional dwellings
     citations:
+      - phrase: 'The ONS''s main projection has net migration settling at about 307,000 a year'
+        quotes:
+          - id: ons-2025-low-migration-variant-108500
+            highlight:
+              - 'compared with 306,600 in the migration category variant projection'
+      - phrase: 'England would form about 242,000 new households a year from 2022 to 2032'
+        quotes:
+          - id: ons-2025-242000-extra-households-a-year
+            highlight:
+              - 'an average of 242,000 additional households per year'
+      - phrase: 'With no net migration, it would form less than half as many'
+        quotes:
+          - id: ons-2025-household-projections-zero-migration-england-series
+            highlight:
+              - 'E92000001 | ENGLAND | 23540824 | 24670656 | 25329297'
       - phrase: "About two-thirds of Britain's population growth since 2005 came from net migration"
         quotes:
           - id: migration-observatory-2026-migration-share-of-population-growth
@@ -198,27 +213,12 @@ cards:
             highlight: the literature generally suggests positive but relatively small effects
       - phrase: "building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16"
         href: "#chart-net-additional-dwellings/building-peaked-before-migration"
-      - phrase: "With no net migration"
-        quotes:
-          - id: ons-2025-household-projection-migration-variants
-            highlight: E92000001 | ENGLAND | 25958408 | 26233056 | 26233056 | 26645597 | 25744716 | 25559547 | 24670656 | 274648 | 274648 | 687189 | -213691 | -398861 | -1287752
-          - id: ons-2025-household-projections-ageing
-            highlight: from 23.5 million in 2022 to 25.9 million in 2032
-      - phrase: "even on the ONS's low-migration projection"
-        quotes:
-          - id: ons-2025-household-projection-migration-variants
-            highlight: E92000001 | ENGLAND | 25958408 | 26233056 | 26233056 | 26645597 | 25744716 | 25559547 | 24670656 | 274648 | 274648 | 687189 | -213691 | -398861 | -1287752
-          - id: mhclg-2025-208600-net-additional-dwellings
-            highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
-      - phrase: "where net migration falls to about 108,500 a year by 2030"
-        quotes:
-          - id: ons-2025-low-migration-variant-108500
-            highlight: This has a lower long-term net migration total of 108,500 per year from the year ending mid-2030 onwards, compared with 306,600 in the migration category variant projection.
     verification:
       status: verified
-      textHash: "588984a71cad"
+      textHash: "0d5e2c3bc192"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the low-migration figure was a ten-year average that included the record arrivals of 2022 to 2024, so it did not show what England needs once migration is low. Less than half: about 113,000 a year, the rise from 23,540,824 to 24,670,656 households over ten years.'
         - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.
         - Building peaked at 248,590 net additional homes in 2019-20. The 208,600 of 2024-25 is the lowest since 2015-16 (195,530). The card no longer says building fell "every year" from 2021-22, since the 2022-23 fall was 170 homes, nor ties the fall to the migration peak, since most of it came after net migration began to fall.
         - 'The household figures are the ONS''s 2022-based variants against the 2022 base of 23,540,824 households, calculated here: zero net migration gives 24,670,656 in 2032 (about 1.13 million more, 113,000 a year); low international migration gives 25,744,716 (about 2.20 million more, 220,000 a year). The low variant assumes net migration to England of 108,500 a year from mid-2030; the years before that are a transition, so the 220,000 is an average over a period in which net migration starts higher. The card grants in the text that with no net migration today''s building would outpace household growth.'
@@ -227,6 +227,11 @@ cards:
         - "Hostile review (2026-12-21): the heading claimed a past failure, but England's homes grew faster than its households from 2001 to 2022 (Live Table 104 and ONS household estimates), so it now claims only that building falls short of projected growth. The 220,000 is an average over a period in which net migration is still falling."
   - heading: "So train doctors, pay carers, and build homes"
     citations:
+      - phrase: 'even with no net migration, England would form more than a million new households by 2032'
+        quotes:
+          - id: ons-2025-household-projections-zero-migration-england-series
+            highlight:
+              - 'E92000001 | ENGLAND | 23540824 | 24670656 | 25329297'
       - phrase: "train more of its own doctors, as the NHS plan for England proposes"
         quotes:
           - id: nhs-england-2023-ltwp-international-reliance
@@ -259,17 +264,9 @@ cards:
         quotes:
           - id: skills-for-care-2026-overseas-recruits-cut-vacancies
             highlight: Between 2024/25 and 2025/26, the number of filled posts increased by around 22,000 and the number of vacant posts decreased by around 11,500. During the same period, 30,000 staff arrived from outside the UK to work in the sector.
-      - phrase: "even on the ONS's low-migration projection, England would need to build more than it does now"
-        quotes:
-          - id: ons-2025-household-projection-migration-variants
-            highlight: E92000001 | ENGLAND | 25958408 | 26233056 | 26233056 | 26645597 | 25744716 | 25559547 | 24670656 | 274648 | 274648 | 687189 | -213691 | -398861 | -1287752
-          - id: ons-2025-low-migration-variant-108500
-            highlight: This has a lower long-term net migration total of 108,500 per year from the year ending mid-2030 onwards, compared with 306,600 in the migration category variant projection.
-          - id: mhclg-2025-208600-net-additional-dwellings
-            highlight: Annual housing supply in England amounted to 208,600 net additional dwellings in 2024-25
     verification:
       status: verified
-      textHash: "5b8d1acf3900"
+      textHash: "1d7f09e9f4d5"
       checkedAt: 2026-12-21
       notes:
         - The NHS plan covers England. The pay remedy is what the Migration Advisory Committee recommended, a fully funded minimum rate for care workers above the legal minimum where care is publicly funded.

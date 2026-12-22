@@ -10,7 +10,7 @@ An election only works if the losing side accepts the result. But many Americans
 
 Confidence usually swings to whichever side wins. Before the 2024 vote, the gap between the parties hit a record 56 points, and it narrowed after Republicans won.
 
-But winning doesn't explain everything. In 2026, Republicans again trusted the honesty of elections less than Democrats did, even though their party held the White House and Congress. Another 2026 survey found the parties nearly level, because Republicans' trust had risen since 2024 and Democrats' had fallen further. Only 55% of Americans were confident.
+But winning doesn't explain everything. In 2026, Republicans held the White House and Congress. Yet one survey found they trusted the honesty of elections less than Democrats did, and another found the parties nearly level. Only 55% of Americans were confident in that second survey.
 
 ### Republicans and Democrats worry about different things
 
@@ -44,7 +44,7 @@ So states should check their voter lists and each new registrant against those r
 
 Records do miss some people. Arizona's showed everyone licensed before 1996 as a citizen without proof, and eight such non-citizens voted in Maricopa County.
 
-Asking everyone for papers could catch some of them. But 21 million citizens can't easily produce papers. When Kansas demanded them, it held up 31,089 applicants and stopped 28 non-citizens. So we think records should come first.
+Asking new voters for papers could catch some of them. But 21 million citizens can't easily produce papers. When Kansas demanded them, it held up 31,089 applicants and stopped 28 non-citizens. So we think records should come first.
 
 ### Nobody should be blocked without a chance to answer
 
@@ -74,7 +74,7 @@ This isn't a new idea. A commission led by Democrat Jimmy Carter and Republican 
 
 The deal has costs. Getting a free ID card still means proving who you are and where you live. Records will miss some non-citizens. Most Americans back proof of citizenship from every new registrant, which would catch more.
 
-But that would fall on some of the 21 million citizens who can't easily get papers, and we think that is too high a price.
+But that would fall on some of the 21 million citizens without papers in easy reach, and we think that is too high a price.
 
 It may not work. Studies disagree on whether ID rules raise trust. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020.
 

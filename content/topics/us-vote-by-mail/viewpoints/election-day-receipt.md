@@ -18,7 +18,7 @@ In a survey experiment, some people were told that Arizona's 2022 governor's rac
 
 Explaining the count in advance helps, but it doesn't fix the problem. Some people first watched a short video on how votes are counted. Hearing about the delay still cut their trust by five points.
 
-So it's worth explaining a slow count, but it would be better to finish the count sooner.
+So we should explain slow counts, and not add days to them by waiting for the mail.
 
 ### The simplest rule is that ballots must arrive before the polls close
 
@@ -48,7 +48,7 @@ Texas and Florida each counted more than ten million votes in about a day. Texas
 
 Counts were slower in states that had more mail ballots, didn't let officials prepare them early, or let ballots arrive after Election Day.
 
-A deadline isn't enough. Arizona requires ballots by Election Day and prepares them early, but it still took about six days to count 95% of its vote. What a deadline does do is let the count of ordinary ballots end. No state can finish that while they may still be in the mail.
+A deadline isn't enough. Arizona requires ballots by Election Day and prepares them early, but it still took about six days to count 95% of its vote. What a deadline does do is let officials finish without waiting for the mail, apart from ballots from troops and citizens abroad.
 
 ### So every state should require ballots to arrive by the time polls close
 

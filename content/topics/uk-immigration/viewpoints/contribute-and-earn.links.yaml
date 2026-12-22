@@ -18,6 +18,14 @@ cards:
       kind: comparison
       title: Lifetime fiscal contribution by visa route
     citations:
+      - phrase: 'Both cost about the same as a typical UK resident of the same age'
+        quotes:
+          - id: migration-advisory-committee-2025-care-dependants-minus-67000
+            highlight:
+              - 'There average lifetime contributions are +£3,000 and -£67,000 respectively.'
+              - '+£84,000 (median of -£71,000)'
+          - id: migration-advisory-committee-2025-care-workers-minus-36000
+            highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
       - phrase: "will add, on average, hundreds of thousands of pounds over their lives"
         quotes:
           - id: migration-advisory-committee-2025-skilled-workers-plus-689000
@@ -32,15 +40,12 @@ cards:
         quotes:
           - id: migration-advisory-committee-2025-top-tenth-give-39-percent
             highlight: We estimate that the top 10% of earners in the SW (excl. H&C) cohort … account for 39% of the total contribution of this cohort
-      - phrase: "A care worker costs about the same as a typical UK resident of the same age"
-        quotes:
-          - id: migration-advisory-committee-2025-care-workers-minus-36000
-            highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: "9892d0ed4986"
+      textHash: "e139e07400a6"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): family members also cost about the same as a typical resident, so the card says so for both groups.'
         - Skilled workers outside health and care average +£689,000; care workers −£36,000; Health and Care adult dependants −£67,000 (2022/23 cohort, present values at a 3% discount rate). The chart marks all three rows.
         - The watchdog's debt figure is from its September 2024 long-run scenarios, to 2073-74. Debt still rises in the long run in that scenario, so the text says higher earnings leave it "lower than it would otherwise be", not that they cut it. Its five-year scenarios, in which lower migration raises borrowing, are a different horizon.
         - The heading no longer ranks "who comes" above "how many", which the card does not compare; it says only that the gain depends on earnings, which the routes and the top-tenth figure show.
@@ -183,9 +188,10 @@ cards:
             highlight: "there were substantially more people recruited internationally compared to 2021/22 or earlier, which has played a part in the increase in filled posts and the reduction in vacant posts seen over the period"
     verification:
       status: verified
-      textHash: "fdd39efc523b"
+      textHash: "4a853373575a"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the card now says what follows, as the crux on care recruitment does.'
         - The lifetime cost of a care worker (−£36,000) is about the same as the median UK resident of the same age; the first card says so, and this card does not repeat the figure.
         - The 107,000 is local authority and independent employers, 2021/22 to 2025/26. It is given as the reason the outcome is uncertain, not as a cost of recruiting abroad; no source says overseas recruitment caused it.
         - "Voice pass (2026-12-21): cut the comparison of the 22,000 rise in filled posts with the 30,000 arrivals; the fall of 107,000 posts filled by British workers makes the same concession."
@@ -290,7 +296,7 @@ cards:
             highlight: "Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens."
     verification:
       status: verified
-      textHash: "8af900b41ff0"
+      textHash: "f2024872828a"
       checkedAt: 2026-12-21
       notes:
         - The source says a temporary stay beats a permanent one for lower-earning skilled workers; a longer wait before settling is a partial step towards that, not what the source tests. Left as the editor wrote it, narrowed to lower-paid skilled workers, pending the editor's decision (B8).

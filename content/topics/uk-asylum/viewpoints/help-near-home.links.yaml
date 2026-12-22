@@ -295,10 +295,10 @@ cards:
         quotes:
           - id: home-office-2026-ima-put-claims-on-hold
             highlight: Initial decisions could not be made for many asylum claims made on or after 7 March 2023 because they were put on hold under the terms of the Illegal Migration Act.
-      - phrase: Australia's rule that boat arrivals would never settle there didn't, until it also turned boats back
+      - phrase: Australia's offshore camps didn't, until it also turned boats back
         quotes:
-          - id: kaldor-centre-2021-boats-kept-arriving-after-rudd
-            highlight: boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia. More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
+          - id: kaldor-centre-2021-first-phase-offshore-processing
+            highlight: During the first phase (13 August 2012–18 July 2013), when offshore processing was implemented with the possibility of (deferred) settlement in Australia for people found to be refugees, more than 24,000 asylum seekers arrived in Australia by boat.
           - id: kaldor-centre-2021-arrivals-fell-after-interceptions
             highlight: the number of boat arrivals dropped dramatically after Australia began maritime interceptions
       - phrase: Britain has dropped that idea because it's rarely safe in the Channel
@@ -333,9 +333,10 @@ cards:
             highlight: "costs incurred in donor countries for providing basic assistance to asylum seekers and refugees from developing countries during the first 12 months of their stay"
     verification:
       status: verified
-      textHash: "30238e4930d6"
+      textHash: "d6d5ea0cde78"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the settlement ban had run only 16 days in the count we cite, so the card uses the year of offshore camps instead.'
         - "Hostile review (2026-12-21): Rwanda had agreed to take people, so the text now says that the Supreme Court blocked the plan. For the editor: that the bar should start only once a country has agreed to take people, and that money saved here should be kept for refugees abroad, are positions added to answer the review."
         - 'Voice pass (2026-12-21): the closing slogan ("a polite way of saying no") became "We don''t think that''s enough", with what the holder wants instead; how many places is the editor''s decision. No fact cut. That no country has shown third-country return works alone is the crux "What would stop the Channel crossings".'
         - The remedy now moves only the aid that paid for the first year of people who cross, and only as fewer cross; resettled refugees' first-year costs, which count as aid too, are not moved.

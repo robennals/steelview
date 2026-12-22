@@ -46,7 +46,7 @@ The school results are the record of families who came earlier. No British data 
 
 ### So welcome workers, and spend the gains on homes and services
 
-We think people who want to come and work here should be free to, and Britain gains overall when they do. So Britain should welcome people who come to work, and set terms on the few routes that cost more than they pay in.
+We think people who want to come and work here should be free to, and Britain gains overall when they do. So Britain should welcome people who come to work, and set terms for groups that cost more than they pay in.
 
 More people do need more homes and services, and England is adding fewer homes than the number of new households it expects. Migration accounts for about half of those new households. But Britain can build for them, and that's no reason to turn workers away.
 

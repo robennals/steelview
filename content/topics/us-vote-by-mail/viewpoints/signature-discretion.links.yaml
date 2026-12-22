@@ -178,7 +178,7 @@ cards:
               - In many cases, voters completely missed the field on the ballot return envelope that requires either a partial Social Security number or driver's license number.
     verification:
       status: verified
-      textHash: "9caa6eb9537b"
+      textHash: "2d61ac23e33e"
       checkedAt: 2026-12-21
       notes:
         - 'Hostile review (2026-12-21): gives the whole range for Georgia and the latest Texas rate, and says plainly that nobody has measured which check stops more forgeries. Cut the Georgia spouse case, one honest mistake from an audit that praised signature checks.'

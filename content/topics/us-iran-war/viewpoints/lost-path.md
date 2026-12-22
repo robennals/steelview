@@ -20,7 +20,7 @@ But US intelligence judged that Iran wasn't building a bomb, and that its leader
 
 In March 2026, US intelligence said Iran had meant to rebuild and had refused inspectors access to key sites. It didn't say whether Iran had decided to build a bomb.
 
-The Pentagon reportedly estimated that the June 2025 strikes had left Iran about two years from a bomb. Iran had rebuilt work at one weapons-related site, but we think there was still time to negotiate.
+US estimates since the June 2025 strikes have reportedly put Iran between nine months and two years from a bomb. Iran had rebuilt work at one weapons-related site, but we think there was still time to negotiate.
 
 ### The US was still in talks when it went to war
 

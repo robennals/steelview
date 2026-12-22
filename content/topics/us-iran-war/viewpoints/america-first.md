@@ -24,7 +24,7 @@ The administration didn't ask Congress for approval before the 60 days ran out. 
 
 In May 2025, US intelligence judged that Iran was probably less than a week from having enough bomb-grade uranium for one bomb. But that March it had judged that Iran wasn't building one, though pressure on its leader to do so had probably grown.
 
-The June 2025 strikes then devastated Iran's nuclear sites. Iran kept inspectors out of key sites afterward, and US intelligence judged that it meant to rebuild. But the Pentagon had reportedly estimated that Iran was now about two years from a bomb, so we think there was still time to talk.
+The June 2025 strikes then devastated Iran's nuclear sites. Iran kept inspectors out of key sites afterward, and US intelligence judged that it meant to rebuild. But US estimates since then have reportedly put Iran between nine months and two years from a bomb, so we think there was still time to talk.
 
 Two days before the war began, the US was still holding talks with Iran, with the head of the UN nuclear agency advising on inspections. Nobody knows whether those talks would have worked, but we think they deserved the chance.
 
@@ -57,7 +57,7 @@ Far more Americans died in Iraq. But we don't think these Americans had to die. 
 
 War should be a last resort, for when Americans are in danger and nothing else will work.
 
-The US should stop new strikes and bring home troops from bases near Iran, without waiting for a deal. In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel. The blockade should end in a deal that reopens the Strait of Hormuz.
+The US should stop new strikes and bring home troops from bases near Iran, without waiting for a deal. In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel. It should lift the blockade too, and press Iran to reopen the Strait of Hormuz.
 
 Congress should vote to make the withdrawal binding. That will be hard, because the President can veto it, and it takes two-thirds of each chamber to override a veto.
 

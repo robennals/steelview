@@ -43,6 +43,12 @@ cards:
       kind: timeline
       title: Official statements on weapons work
     citations:
+      - phrase: 'US estimates since the June 2025 strikes have reportedly put Iran between nine months and two years from a bomb'
+        quotes:
+          - id: fdd-2026-iran-9-12-months-from-weapon
+            highlight:
+              - 'U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon'
+              - 'In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years'
       - phrase: Iran was probably less than a week from having enough bomb-grade uranium for one bomb
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
@@ -65,10 +71,6 @@ cards:
             highlight: though pressure has probably built on him to do so
       - phrase: It didn't say whether Iran had decided to build a bomb
         href: "#chart-official-statements-on-weapons-work/ata-2026-silent"
-      - phrase: The Pentagon reportedly estimated that the June 2025 strikes had left Iran about two years from a bomb
-        quotes:
-          - id: fdd-2026-iran-9-12-months-from-weapon
-            highlight: In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years
       - phrase: 'US intelligence said Iran had meant to rebuild and had refused inspectors access to key sites'
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
@@ -79,9 +81,10 @@ cards:
             highlight: 'At least one site held a post-June reconstituted capability'
     verification:
       status: verified
-      textHash: "d53801b2cec1"
+      textHash: "072f917f3688"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the card gave only the longest US estimate; it now gives the range, 9 months to two years.'
         - '"Organised programme" is the IAEA''s "structured programme". "Had not ordered one" is "has not reauthorized" the programme halted in 2003. "That is its latest public judgment on a bomb" follows from the chart: the 2026 assessment says Iran meant to recover and, as CRS notes, does not address weapons activities.'
         - The Pentagon estimate is reported by FDD, hence "reported". FDD's sentence says the strikes "pushed Iran back to roughly two years"; the topic's breakout table reads it as a two-year setback. "Two years is time to bargain" is the viewpoint's judgment.
         - 'Voice pass (2026-12-21): the heading keeps one point. "Two years is time to bargain" became "enough time to negotiate", still the viewpoint''s judgment. No facts cut.'

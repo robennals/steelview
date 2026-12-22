@@ -14,11 +14,11 @@ Checking ID at the polls stops one kind of fraud: voting in someone else's name.
 
 An ID check also misses most other kinds of fraud. Of 20 notable cases since 1878, it wouldn't have stopped 14. In those, officials changed ballots, ballots went by mail, or real voters sold their votes.
 
-### Too few non-citizen votes are found to justify demanding everyone's papers
+### Too few non-citizen votes are found to justify demanding new voters' papers
 
 Non-citizens do sometimes vote, but that is rarely found either. When states have checked their records, they have found between about 2 and 22 non-citizen votes per million ballots. In 2024, Iowa found 35 among more than 1.6 million ballots. One of its congressional races that year was won by 798 votes.
 
-These are only the cases that records show, and nobody knows how many they miss. But a much bigger check still found few. When Texas checked all 18 million people on its list against federal records, it flagged about 0.015% of them, and some of those were later shown to be citizens. It referred 117 cases for possible non-citizen voting.
+These are only the cases that records show, and nobody knows how many they miss. A much bigger check also found few. When Texas checked all 18 million people on its list against federal records, it flagged about 0.015% of them, and some of those were later shown to be citizens. It referred 117 cases for possible non-citizen voting.
 
 ### In Kansas, demanding papers blocked far more citizens than non-citizens
 
@@ -30,7 +30,7 @@ Some of this was bad administration. Many had applied at the license office, whi
 
 ### Texas's ID-number rule for mail ballots cost thousands of voters their vote
 
-One count found 491 alleged cases of absentee ballot fraud since 2000. That is more than any other kind, but still few over about 12 years. Texas now asks for an ID number on them, but its rule was badly designed.
+One count found 491 alleged cases of absentee ballot fraud since 2000. That is more than any other kind, but still few over about 12 years. Texas now asks for an ID number on mail ballots, but its rule was badly designed.
 
 In the first primary under the new rule, Texas rejected about 12% of mail ballots, mostly because the ID number was missing or didn't match. Many voters missed a field under the envelope flap. About 90% of the 30,000 people whose application or ballot was rejected didn't vote another way.
 
@@ -46,7 +46,7 @@ A government study found falls of 2 to 3 points in Kansas and Tennessee. In Kans
 
 ### States shouldn't cancel a registration just because a record flags it
 
-Where reviews give a reason, non-citizens got onto the lists through mistakes by clerks or by the non-citizens themselves. We think checking records is a better way to catch those mistakes than demanding everyone's papers.
+Where reviews give a reason, non-citizens got onto the lists through mistakes by clerks or by the non-citizens themselves. We think checking records is a better way to catch those mistakes than demanding new voters' papers.
 
 But many of the people flagged by records checks are citizens. In Texas, 578 of the 2,724 people flagged later proved they were citizens, 506 of them because passport records reached the database only after the first check.
 
@@ -56,10 +56,10 @@ In Denton County, Texas, 84 people were flagged. Of those, 14 proved they were c
 
 States should keep the federal form's sworn statement of citizenship, which people sign under penalty of perjury.
 
-They should also check registrations, new and old, against government records, including passport records, before writing to anyone. If someone is still flagged after that, the state should ask them about it, and give them time to answer before anything changes.
+They should also check registrations, new and old, against government records, including passport records, before writing to anyone. If someone is still flagged after that, the state should ask them about it, and not cancel them just for failing to answer.
 
 Where states ask for ID at the polls, voters without it should be able to sign a sworn statement instead. Tennessee already allows this for voters who are too poor to pay for ID.
 
-Where states ask for an ID number on a mail ballot, the space for it should be easy to see, and any of the voter's ID numbers should count. Voters should also be able to fix a missing or mismatched number before the ballot is rejected.
+Where states ask for an ID number on a mail ballot, the space for it should be easy to see, and any of the voter's ID numbers should count. Officials should contact voters about a missing or mismatched number while there's time to fix it.
 
 And Congress should not pass the SAVE America Act, which would require proof of citizenship to register. About 21 million citizens can't easily produce it.

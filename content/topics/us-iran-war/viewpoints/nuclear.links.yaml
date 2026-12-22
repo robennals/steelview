@@ -141,7 +141,7 @@ cards:
               - for a total of four to seven sites
               - At least one site held a post-June reconstituted capability that Israel somehow discovered.
               - Attacks in phase two have further set back Iran’s ability to make nuclear weapons.
-      - phrase: US intelligence reportedly found that this war didn't set Iran back any further, but they say that doesn't fit the damage they can see
+      - phrase: US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: Recent media reports of the U.S. intelligence community finding that the second phase of the war did not set back timelines for Iran to build nuclear weapons do not accord with the visible damage of nuclear weaponization facilities
@@ -157,7 +157,7 @@ cards:
             highlight: 'While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today'
     verification:
       status: verified
-      textHash: "77fd0eb05826"
+      textHash: "79d425b7fc99"
       checkedAt: 2026-12-21
       notes:
         - The card now separates the two rounds of strikes. The Institute's May 2026 report says the 2026 war did no significant further damage to enrichment (so the "no route" finding is the 2025 strikes' work) but hit four to seven weaponization sites, at least one with capability rebuilt after June 2025, and "further set back" Iran. Four of those sites are the IDF's identifications and three the Institute's own. The Institute names the reports that US intelligence found no setback and disputes them; FDD's report of a 9-to-12-month US estimate (May 2026, via Reuters, not read) is cited as one such report. FDD itself calls that a low-end estimate. No inspector has checked any of it, as the text says.
@@ -384,9 +384,10 @@ cards:
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "33e1f350e91d"
+      textHash: "63d18913113a"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): talks that covered inspections did not mean trusting Iran, so the case now rests on the time that waiting gave it.'
         - The phrase "about half the sites that were not bombed" is the IAEA's 7 of 13 (February 2026). "The war has not got inspectors back to the uranium or to any enrichment plant" leaves room for the one inspection at Bushehr, a power plant, in June 2026. Petrol rose from $2.94 (23 February) to $4.35 (5 October), about 48%. The 23 attacks on ships were recorded by shipping and maritime security officials (via Bloomberg, as ISW/CTP reports). The Institute says Iran's new rulers are "widely perceived" as keener on a bomb; the text says "widely seen" and does not claim the war caused it.
         - The condition for ending the blockade is the viewpoint's policy. It is now the part still unmet - the 440.9 kg the IAEA cannot account for, and the access to every needed site that the IAEA had in 2018 and has lacked since February 2021. "Stops enriching" was dropped as a condition because US and Iranian officials say enrichment has not resumed; the text says the visits would check that claim, which the IAEA says it cannot. The reward, lifting the blockade, is named; it answers the card on past programmes, which calls for a way out. No source in the topic shows Iran accepting these terms. Hengaw's 7,650 is to 8 April; most of its dead are military.
         - 'Voice pass (2026-12-21): about half the length. Cut: the warning to allies of new strikes, the count of 23 attacks on ships, the foreign minister''s "under the rubble" claim, that visits would also check enrichment, and that the war set Iran back further (already on an earlier card). The case for war still rests on what was true in February 2026; the text does not claim that talks would have failed. "We are betting" is the viewpoint''s own statement of what its remedy depends on.'

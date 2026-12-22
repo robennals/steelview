@@ -10,7 +10,7 @@ Some migrants add far more to the public purse than others. The government's mig
 
 The best paid add the most. Among those skilled workers, the top tenth of earners provide almost two-fifths of the total.
 
-A care worker costs about the same as a typical UK resident of the same age. But Britain can choose who it recruits for work, and it doesn't have to choose people who cost more than they pay in.
+Both cost about the same as a typical UK resident of the same age. But Britain can choose who it recruits for work, and it doesn't have to choose people who cost more than they pay in.
 
 ### When Britain loosened the rules, visas for lower-paid work surged
 
@@ -32,7 +32,7 @@ Care workers from abroad cost the public purse more than they pay in, and low pa
 
 Recruitment from abroad has since fallen, from 105,000 people in 2023/24 to 30,000 in 2025/26. Yet the vacancy rate is at its lowest in ten years. The people already recruited from abroad helped fill the gaps, and fewer vacancies in other jobs may have helped too.
 
-This isn't because British workers took the jobs. They fill about 107,000 fewer care posts than in 2021/22, because fewer British people start in care. The route closed to new recruits only in July 2025, so it's too early to know whether care can find the staff it needs at home.
+This isn't because British workers took the jobs. They fill about 107,000 fewer care posts than in 2021/22, because fewer British people start in care. The route closed to new recruits only in July 2025. We think care should have time to recruit at home before anyone reopens it.
 
 ### Most students who went straight onto a work visa took non-graduate jobs
 
@@ -59,4 +59,4 @@ It should keep the skill bar high enough that a worker's family pays its way too
 
 We think the routes for the most talented should grow. They are only a small slice of work visas.
 
-Settling means the right to stay for good, and it opens the door to most benefits. We think people should earn that by working and paying in. So lower-paid skilled workers can be asked to wait longer for it.
+Settling means the right to stay for good, and it opens the door to most benefits. We think people should earn that by working and paying in. So people who pay in less can be asked to wait longer.

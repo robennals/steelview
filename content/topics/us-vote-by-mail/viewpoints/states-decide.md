@@ -6,17 +6,17 @@ Each state should set its own rules for voting by mail, because its own voters c
 
 ### The President has tried to set the rules for mail ballots by order
 
-The President has signed two orders on mail ballots. One tried to set an Election Day deadline for ballots to arrive. A federal court ruled that this part of the order went beyond his power, and the government has appealed.
+The President has signed two orders on mail ballots. One tried to set an Election Day deadline for ballots to arrive. A federal court ruled that this went beyond his power, and the government has appealed.
 
 The other told the Postal Service to write a rule on terms he set. Under that rule, it would refuse to carry the ballots a state mails out unless the state enrolled each voter with it and used envelopes that met its standards. States would still choose whom to enroll.
 
-The Supreme Court let the order itself stand, as an instruction inside the government. But it kept the rule blocked for November 2026.
+The Supreme Court let the order proceed, without deciding whether acting on it is lawful. But it kept the rule blocked for November 2026.
 
 ### The Constitution gives this power to state lawmakers and Congress
 
 The Constitution tells each state's legislature to set the "times, places and manner" of elections for Congress, and lets Congress "make or alter such regulations". The President's part is to sign or return the bills that Congress passes.
 
-In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive later.
+In 2026 the Supreme Court ruled that federal law lets states count ballots that arrive after Election Day.
 
 The Court also said the government was unlikely to win its case for the Postal Service's rule. Some justices disagreed. Two said Congress can let an agency write election rules, and a third thought this rule may be within the Postal Service's powers.
 
@@ -41,7 +41,7 @@ Yes, 58% of adults nationally favor letting anyone vote by mail. But in the excu
 
 ### Congress has mostly left mail voting to the states
 
-Congress has strong power over federal elections. But on mail voting, it has only made rules for voters who are away from home.
+Congress has strong power over federal elections. But its only rules on who may vote by mail are for voters away from home.
 
 Every state must let voters who will be away on Election Day vote absentee for President. Since 1986, states must also let service members and Americans abroad vote by mail.
 

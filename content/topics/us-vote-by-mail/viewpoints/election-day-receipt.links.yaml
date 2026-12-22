@@ -62,7 +62,7 @@ cards:
         href: "#chart-delay-trust-experiment/explaining-the-delay-limits-the-drop"
     verification:
       status: verified
-      textHash: "5bd292582d54"
+      textHash: "7d5bc3f9cf89"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): no facts cut.'
@@ -214,7 +214,7 @@ cards:
               - Arizona | 73 | 147 | 2.01
     verification:
       status: verified
-      textHash: "5966b121901d"
+      textHash: "d31780e9c49a"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): no facts cut.'

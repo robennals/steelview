@@ -18,7 +18,7 @@ Iran wants to sell its oil again. After the US began its blockade in April, Iran
 
 That pressure has already had an effect. A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement, in which it reaffirmed its promise never to make nuclear weapons. But that agreement didn't get inspectors into any of Iran's enrichment plants.
 
-The blockade resumed in July. In late October, Qatar was pushing a plan in which Iran would reopen the Strait of Hormuz and the US would lift its blockade. The US should also ask for nuclear limits that inspectors can check.
+It soon broke down, and the US reimposed the blockade in July. In late October, Qatar was pushing a plan in which Iran would reopen the Strait of Hormuz and the US would lift its blockade. The US should also ask for nuclear limits inspectors can check.
 
 ### Only inspectors can find out what has happened to the uranium
 

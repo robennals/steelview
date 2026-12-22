@@ -61,6 +61,11 @@ cards:
       kind: series
       title: Iran's oil exports
     citations:
+      - phrase: 'It soon broke down'
+        quotes:
+          - id: isw-2026-ceasefire-effectively-ended
+            highlight:
+              - 'The US-Iran ceasefire has effectively ended'
       - phrase: After the US began its blockade in April, Iran's oil exports collapsed to their lowest level since early 2020
         quotes:
           - id: reuters-2026-blockade-cuts-iran-oil-exports
@@ -79,7 +84,7 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
-      - phrase: The blockade resumed in July
+      - phrase: the US reimposed the blockade in July
         quotes:
           - id: centcom-2026-blockade-135-ships-turned-back
             highlight: CENTCOM forces resumed America’s blockade against all ships entering or departing Iranian ports on July 14.
@@ -91,7 +96,7 @@ cards:
               - those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
     verification:
       status: verified
-      textHash: "f904b18142b4"
+      textHash: "5e417d7aaaeb"
       checkedAt: 2026-12-21
       notes:
         - Export figures are Vortexa's, for May, under the first blockade; there is no export figure for the blockade resumed in July. ISW/CTP's judgment is about the first blockade. The memorandum's other terms are unpublished. The IAEA's report of 1 September 2026, after the memorandum, still records no access to any enrichment plant.

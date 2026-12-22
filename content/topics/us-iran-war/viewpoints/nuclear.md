@@ -32,7 +32,7 @@ Other countries might want a bomb too. In 2018, Saudi Arabia's crown prince said
 
 The June 2025 strikes destroyed Iran's enrichment plants. The same nuclear experts judge that, for the first time in 20 years, Iran has no known way to make bomb-grade uranium in them. A first bomb would now take it more than a year, up from months.
 
-They found that the 2026 war hit four to seven more sites that they link to work on the weapon itself. At least one held work that Iran had rebuilt since 2025. US intelligence reportedly found that this war didn't set Iran back any further, but they say that doesn't fit the damage they can see.
+They found that the 2026 war hit four to seven more sites that they link to work on the weapon itself. At least one held work that Iran had rebuilt since 2025. US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
 
 No inspector has checked any of this. And past strikes on nuclear sites have delayed programs only modestly.
 
@@ -64,7 +64,7 @@ Another study found that countries are most likely to give up a program when the
 
 In February 2026, Iran and the US were holding talks, with the head of the UN nuclear agency advising. But Iran had ended its inspection agreement in November. Inspectors had been back to about half the sites that weren't bombed, and to none of the ones that were.
 
-Waiting meant trusting a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. We think that risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
+Waiting gave more time to a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. We think that risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
 
 The war has had real costs. It has killed thousands of Iranians and 22 Americans, and the average US price of gas rose by about half after it began. Ships are still being attacked near the Strait of Hormuz. Iran's new rulers are widely seen as keener on a bomb, though far less able to build one.
 

@@ -40,7 +40,7 @@ A lawyer who advises leaving the ECHR thinks limits like these would probably be
 
 This Bill hasn't been tested yet. But in 2017 the Supreme Court ruled against deporting people before their appeals, and that policy restarted only in 2023, for countries with suitable video links. So a court can hold up a reform like this, though it needn't end it.
 
-Returns have to rise as well. There were 12,568 asylum-related returns in the year to June 2026, the most on record. But in the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed. About two-thirds of people refused in 2024-25 went on to appeal.
+Returns have to rise as well. In the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed. Asylum-related returns rose to 12,568 the next year, the most on record, but that's still far too few. About two-thirds of people refused in 2024-25 went on to appeal.
 
 The Bill's own assessment expects that 55% of people refused on family-life grounds may still not leave.
 

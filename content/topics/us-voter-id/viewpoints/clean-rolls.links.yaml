@@ -149,6 +149,11 @@ cards:
       kind: series
       title: Out-of-date records flagged by ERIC
     citations:
+      - phrase: 'Postal change-of-address records show some moves'
+        quotes:
+          - id: lii-2026-nvra-list-maintenance-rules
+            highlight:
+              - 'change-of-address information supplied by the Postal Service through its licensees is used to identify registrants'
       - phrase: ERIC does this by matching its members' records
         quotes:
           - id: eric-2026-report-types-explained
@@ -163,21 +168,22 @@ cards:
             highlight:
               - "Which States Are Members Of ERIC?"
               - "Virginia"
-      - phrase: "In 2013, Virginia used a faulty database to remove nearly 39,000 voters, with error rates of up to 17% in some counties"
+      - phrase: "In 2013, Virginia used a faulty database to remove nearly 39,000 voters, with error rates of up to 17% locally"
         quotes:
           - id: brennan-center-2018-purges-removed-eligible-voters
             highlight:
               - "in Virginia in 2013, nearly 39,000 voters were removed from the rolls when the state relied on a faulty database to delete voters who allegedly had moved out of the commonwealth. Error rates in some counties ran as high as 17 percent."
-      - phrase: "ERIC compares driver's license records as well as voter lists"
+      - phrase: "it also compares driver's license records"
         quotes:
           - id: eric-2026-report-types-explained
             highlight:
               - "comparing the requesting state’s voter registration data to all other members’ voter registration and MVD Data."
     verification:
       status: verified
-      textHash: "f0c8105bed9c"
+      textHash: "bd4ef2e75562"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): postal records also show moves between states, so shared records are no longer called the only way.'
         - Of the nine that left, only Virginia is on ERIC's current member list, after its governor ordered it to rejoin in March 2026; Hawaii joined in 2024. NPR said in 2023 that they left without a plan to replace it.
         - The text says only that ERIC cannot match a move with a departed state. No source measures whether the departed states' lists got worse, or whether they now share records another way.
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
@@ -214,7 +220,7 @@ cards:
               - "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters"
     verification:
       status: verified
-      textHash: "6bf79a4e11bf"
+      textHash: "c1e65ece4dc7"
       checkedAt: 2026-12-21
       notes:
         - Who acts on a match after it is made is left to the states; nothing in the topic shows whether states track ERIC leads to an outcome. That is listed for the editor.

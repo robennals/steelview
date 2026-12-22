@@ -125,13 +125,13 @@ cards:
         href: "#chart-attitudes-by-country/people-in-countries-not-migrants"
       - phrase: "Indian pupils at school"
         href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
-      - phrase: "only 28% of British Muslims said outlawing homosexuality would be undesirable, against 62% of the public"
+      - phrase: "only 28% of British Muslims were against outlawing homosexuality, compared with 62% of the public"
         quotes:
           - id: henry-jackson-society-2024-28-percent-oppose-outlawing-homosexuality
             highlight: Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)
     verification:
       status: verified
-      textHash: "4549568d8f1e"
+      textHash: "a6b4d746792d"
       checkedAt: 2026-12-21
       notes:
         - 'Round 7 (review 5, B3, B4), the editor''s decision: the outlook itself is the concern. The text now says the case values Britain''s equal treatment of women and gay people "in itself, not just for its effects on crime or work", so a group that does well on crime, school or work but holds a very different outlook is still within the case''s concern, and that is a value (crux favour-similar-cultures), not a factual claim. Conceded briefly in the text: some such groups do well here, "Indians at school" (Indian pupils'' average Attainment 8 was 59.4 in 2022/23, second only to Chinese, against 44.9 for White British; gcse-by-ethnicity) and "Filipino women in work" (about four in five women born in the Philippines were in work in 2021, against about seven in ten born in the UK, though 75% in the Philippines agreed men have more right to scarce jobs). Indian citizens'' low conviction rate is in the sex-offence card. The examples kept (India, Nigeria) are claimed to differ in outlook only, which the chart shows; no harm is claimed for them.'
@@ -149,7 +149,12 @@ cards:
       kind: barChart
       title: Integration by ethnic group
     citations:
-      - phrase: "Pakistani and Bangladeshi people were the most residentially segregated ethnic groups"
+      - phrase: 'segregation has fallen for every group since 1991'
+        quotes:
+          - id: catney-2023-segregation-declined-for-all-groups
+            highlight:
+              - 'Looking across all four time points, we see steady declines in segregation for all ethnic groups: White and minority.'
+      - phrase: "Pakistani and Bangladeshi people were the most segregated ethnic groups by neighbourhood"
         quotes:
           - id: casey-2016-segregation-highest-pakistani-bangladeshi
             highlight: levels of residential segregation are highest for Pakistani and Bangladeshi ethnic populations relative to other ethnic groups;
@@ -176,9 +181,10 @@ cards:
         href: "#chart-gcse-by-ethnicity/minority-pupils-outperform"
     verification:
       status: verified
-      textHash: "ea31b41f9986"
+      textHash: "6009cff2ee91"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): the card now gives the fall in segregation since 1991.'
         - 'Restored in round 7 at the editor''s decision (there is no card limit). It was merged into the integration card in round 6 to keep eight cards, which cut segregation and partners by group and the answer to the GCSE point. Behaviour, measured directly: where people live (segregation index across wards, 2011: Pakistani 70, Bangladeshi 67, the highest), whom they live with as a couple (partners of another ethnic group, 2011: Bangladeshi 7%, Pakistani 9%, the lowest minorities; White British 4%, which the ONS puts partly down to the group''s size), and women''s work (the commission: 75% of Pakistani and Bangladeshi men in work in 2022, 46% of women, for "cultural religious reasons"). The heading says "seldom have partners from other groups", not "marry out", since the census counts cohabiting couples too.'
         - 'Ethnic group stands in for origin (the chart''s ethnic-group-stands-for-origin observation): more than half of each group were born in the UK and most of the rest in Pakistan or Bangladesh. The census does not record parents'' country of birth. "The latest year with figures by group": the 2021 values by group exist only as a chart image; the integration card concedes that every group became more evenly spread to 2021.'
         - 'Why living apart matters, and the answer to the GCSE point (review 5, B8c): the one longitudinal study of second-generation values found (Kalmijn and Kraaykamp 2018, 1,250 second-generation Moroccan and Turkish people in the Netherlands) finds majority friends and neighbours foster more liberal values, "not fully explained by reverse causality", while "hardly any significant effects are found from integration in the socioeconomic domain". So Pakistani and Bangladeshi pupils scoring above White British pupils at GCSE (Attainment 8, 2022/23) "need not mean their outlook has changed". The study is Dutch, about Moroccan and Turkish families; no British study of second-generation values by origin was found.'
@@ -207,9 +213,10 @@ cards:
               - Some – but far less - research touches lightly on potential cultural drivers, for example regressive and misogynistic attitudes towards women, but only speculatively
     verification:
       status: verified
-      textHash: "05750dd30107"
+      textHash: "c6c2248f204e"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-21): recording was complete only for child sexual exploitation; across all child sexual abuse, 32% of suspects had no ethnicity recorded.'
         - 'Round 7 (review 5, B6, W6). (a) The answer to the caveats is now the strongest sourced figure: Greater Manchester Police recorded ethnicity for every suspect, and 52% to 54% of child sexual exploitation suspects were Asian against 20.9% of residents in the 2021 Census ("just over half", "a fifth"); the quote moved from extra-quotes and replaces, in the visual, the audit''s weaker "three areas ... at least warrant further examination". (b) The all-abuse figure is conceded in the text: across all child sex abuse offences in Greater Manchester the suspects'' ethnicity profile is "much closer to that of the local population" (16% Asian, 44% White, 32% unknown). The claim is therefore about group-based exploitation in these places, which is what the Greater Manchester figure measures. (c) The remedy gap: these offenders'' families mostly came when net migration was low, so the card supports limits by country, not by pace; the text now says so ("That is why limits should go by country, not only by number"), as the editor decided. (W6) The heading says "Pakistani or other South Asian heritage" (Telford''s source says "southern Asian"), drops "British" (Jay does not say it), and says "the cultures people bring last", which holds whether or not the men were raised here (no source says where they were born).'
         - 'Cut in round 7, for length: Jay''s "across the UK the greatest numbers of perpetrators of CSE are white men" (its quote moved to extra-quotes). The all-abuse figure for Greater Manchester makes the same concession, measured with ethnicity recorded for every suspect.'
         - 'Restored in round 6 at the editor''s request, as evidence that cultures last among people who are British. A card of quotes; the first four sentences are read off them. Rotherham (Jay 2014): "the majority of known perpetrators were of Pakistani heritage", in a borough 3.1% Pakistani or Kashmiri (2011). Telford (Crowther 2022): "the majority of CSE suspects ... were men of southern Asian heritage". Derbyshire (Operation Retriever, 2010) and Huddersfield (Operation Tendersea, 2018), from the National Audit''s timeline: convicted men "predominantly of British Pakistani ethnicity" and "all of British Asian and predominantly Pakistani ethnicity" ("mostly British Pakistanis"); the timeline''s colour-key labels, "[(Perpetrator ethnicity)", are left out of the quote. The National Audit (Casey 2025): "disproportionate numbers of men from Asian ethnic backgrounds amongst suspects" in three police force areas, enough "to at least warrant further examination".'

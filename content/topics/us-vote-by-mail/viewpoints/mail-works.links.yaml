@@ -364,7 +364,7 @@ cards:
             highlight: Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
     verification:
       status: verified
-      textHash: "ebd549fb8915"
+      textHash: "171d0f7756a0"
       checkedAt: 2026-12-21
       notes:
         - 'Voice pass (2026-12-21): cut from about 330 words to 250: the repeat of the voided-elections count, that support is highest where every voter is mailed a ballot, and that most states already offer tracking and cure. "Worth those costs" and "worth that too" became one "We think".'

@@ -42,16 +42,16 @@ About two-thirds of Britain's population growth since 2005 came from net migrati
 
 That doesn't have to mean dearer homes, if a country builds for them, and immigration has pushed housing costs up only a little. But in England building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16.
 
-With no net migration, England would form fewer new households than that each year to 2032. But even on the ONS's low-migration projection, where net migration falls to about 108,500 a year by 2030, it would form about 220,000 a year on average. That's more than it now builds.
+The ONS's main projection has net migration settling at about 307,000 a year. On that path, England would form about 242,000 new households a year from 2022 to 2032, more than the homes it now adds. With no net migration, it would form less than half as many.
 
 ### So train doctors, pay carers, and build homes
 
-Britain should train more of its own doctors, as the NHS plan for England proposes. It should set a funded minimum wage for care workers in England above the legal minimum, as the government's migration advisers recommended. And it should build homes faster than its population grows.
+Britain should train more of its own doctors, as the NHS plan for England proposes. It should set a funded minimum wage for care workers in England above the legal minimum, as the government's migration advisers recommended. And it should build enough homes for its new households.
 
 Better pay for carers needs new money. Allowing for an ageing population, public spending on adult social care in England was lower in 2023/24 than in 2009/10.
 
 Cutting migration hasn't yet brought British workers into care. Care has coped as recruitment abroad slowed, and fewer vacancies in other jobs may have helped. But in 2025/26 the number of posts filled by British workers fell by 40,000, while 30,000 people still came from abroad to work in care.
 
-Cutting migration would ease the shortage of homes. But even on the ONS's low-migration projection, England would need to build more than it does now.
+Cutting migration would ease the shortage of homes. But even with no net migration, England would form more than a million new households by 2032, so it must keep building.
 
 It's unfair to blame migrants for choices that Britain made. And blaming them won't give Britain the doctors, care workers and homes it lacks.

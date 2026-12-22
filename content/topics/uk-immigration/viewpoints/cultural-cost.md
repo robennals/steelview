@@ -37,11 +37,11 @@ Being tolerant means treating women and gay people as equals. We value that for 
 
 In 2019, 86% of people in Britain said homosexuality should be accepted, against 37% in India and 7% in Nigeria. In Britain, 14% said men have more right to scarce jobs, against seven in ten or more in India and Nigeria.
 
-Views change, and people who move may differ from those who stay. Some groups do very well here, such as Indian pupils at school. But a gap shows up here too. In a 2024 poll for the Henry Jackson Society, only 28% of British Muslims said outlawing homosexuality would be undesirable, against 62% of the public.
+Views change, and people who move may differ from those who stay. Some groups do very well here, such as Indian pupils at school. But a gap shows up here too. In a 2024 poll for the Henry Jackson Society, only 28% of British Muslims were against outlawing homosexuality, compared with 62% of the public.
 
 ### Some groups mix less with the rest of Britain
 
-These differences aren't only in polls. In 2011, the latest year with figures by group, Pakistani and Bangladeshi people were the most residentially segregated ethnic groups. They were also the minorities least likely to have a partner from another group.
+In 2011, Pakistani and Bangladeshi people were the most segregated ethnic groups by neighbourhood, though segregation has fallen for every group since 1991. They were also the minorities least likely to have a partner from another group.
 
 This isn't only about new arrivals. More than half of each group were born here, and most of the rest in Pakistan or Bangladesh.
 
@@ -51,7 +51,7 @@ Living apart matters, because mixing may change how people think. In the Netherl
 
 Inquiries have looked at men who groomed and sexually exploited children. In Rotherham, a town that was 3% Pakistani, most known abusers were of Pakistani heritage. In Telford, most suspects were men of southern Asian heritage.
 
-Nationally, ethnicity isn't recorded for two-thirds of perpetrators. But Greater Manchester recorded it for every suspect. Just over half of its child sexual exploitation suspects were Asian, against a fifth of residents. Across all child sexual abuse there, suspects were much closer to the local mix.
+Nationally, ethnicity isn't recorded for two-thirds of perpetrators. But Greater Manchester recorded it for every child sexual exploitation suspect. Just over half were Asian, against a fifth of residents. Across all child sexual abuse there, suspects were much closer to the local mix.
 
 There has been little research on whether culture plays a part. We think attitudes to women and girls from a very different culture lasted in these men. If we're right, limits should depend on country as well as numbers.
 
