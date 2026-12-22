@@ -73,6 +73,8 @@ So voting in person is the one method that most voters in both parties trust.
 
 Some people really do need to vote by mail. Voters with disabilities who vote by mail report far less difficulty than those who go to a polling place. They should keep it, and so should anyone who is too frail or sick to get to the polls, away from home or serving abroad.
 
+States could let everyone over 65 keep it too, as Texas does.
+
 Campaigners should be banned from handling their ballots, as they are in Britain.
 
 Everyone else should vote in person, behind a privacy screen. They don't all have to do it on one day. Over a third of voters used early in-person voting in 2024.

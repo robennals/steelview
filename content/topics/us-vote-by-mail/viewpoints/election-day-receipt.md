@@ -52,6 +52,6 @@ A deadline isn't enough. Arizona requires ballots by Election Day and prepares t
 
 ### So every state should require ballots to arrive by the time polls close
 
-State lawmakers should require mail ballots to arrive by the time polls close, and they should tell voters clearly when to mail them. They should also let officials prepare mail ballots before Election Day, which speeds up the first few hours of the count. Ballots from troops and citizens abroad could still have extra time, as they do in Ohio.
+State lawmakers should require mail ballots to arrive by the time polls close, and they should tell voters clearly when to mail them. They should also let officials prepare mail ballots before Election Day, which speeds up the first few hours of the count. Ballots from troops and citizens abroad should still have extra time, as they do in Ohio.
 
 Some people who now mail their ballot on Election Day would have to mail it earlier or use a drop box. We think that's a fair thing to ask. In return, officials could count all the ordinary ballots without waiting days for the mail.
