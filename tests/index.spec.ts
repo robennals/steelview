@@ -36,10 +36,13 @@ test('a short bar chart preview spreads its rows a little, and a wrapped label k
   await page.goto('/');
   const row = rows(page).filter({ hasText: 'Voter ID and citizenship checks' });
   await row.locator('.sv-row__toggle').click({ position: { x: 400, y: 12 } });
-  // Five rows at 2.5rem each, against 108px at their own spacing.
+  // Five rows, each two lines (a name and its subtitle): given the room they need, not stretched over the slide.
   const short = row.locator('.sv-comparison').filter({ hasText: 'Non-citizens found on voter rolls' }).locator('.sv-bars__rows');
   await expect(short.locator('> li')).toHaveCount(5);
-  await expect.poll(() => short.evaluate(list => list.clientHeight)).toBe(200);
+  await expect.poll(() => short.evaluate(list => list.clientHeight)).toBeGreaterThanOrEqual(200);
+  const spread = await short.evaluate(list => ({ height: list.clientHeight, content: list.scrollHeight }));
+  expect(spread.height).toBeLessThan(230);
+  expect(spread.content).toBeLessThanOrEqual(spread.height);
 
   // On a phone the slide is as tall as its chart, so nothing spreads the rows,
   // but labels wrapped onto two or three lines are never cut off.
