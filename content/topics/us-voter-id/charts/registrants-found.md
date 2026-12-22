@@ -66,7 +66,7 @@ The bars span two orders of magnitude partly because the states count different 
 
 Texas ran its entire roll, more than 18 million voters, through [SAVE](#glossary-save) in 2025 and flagged about 0.015% of it. [1](#source-registrants-found-1) [2](#source-registrants-found-2) Ohio's office says it now identifies non-citizens "at the time of registration". [4](#source-registrants-found-4)
 
-Before SAVE was opened to bulk checks in 2025, states such as Georgia and North Carolina relied on licence, jury and individual immigration-record checks. [11](#source-registrants-found-11) [8](#source-registrants-found-8) [9](#source-registrants-found-9)
+Before SAVE was opened to bulk checks in 2025, states such as Georgia and North Carolina relied on license, jury and individual immigration-record checks. [11](#source-registrants-found-11) [8](#source-registrants-found-8) [9](#source-registrants-found-9)
 
 ### Kansas: dozens of non-citizens over 19 years, against 31,089 applicants blocked {#registrants-found--kansas-court-findings}
 
@@ -76,7 +76,7 @@ Kansas's [proof-of-citizenship](#glossary-documentary-proof-of-citizenship) law,
 
 ## More {#registrants-found--more-registrants-found}
 
-These reviews compare a state's voter list against records that say someone is not a citizen: driver's licence files, jury-duty excusals, immigration records and, since 2025, the federal SAVE database.
+These reviews compare a state's voter list against records that say someone is not a citizen: driver's license files, jury-duty excusals, immigration records and, since 2025, the federal SAVE database.
 
 They count three different things that are often run together, each much smaller than the one before:
 

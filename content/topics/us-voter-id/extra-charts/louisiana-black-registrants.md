@@ -39,4 +39,4 @@ After 1956 a legislative committee and the Citizens Councils challenged Black vo
 
 After 1956, as the Black share of voters rose, the state tried "new devices to keep the white citizens in control". The courts found that the interpretation test gave registrars "a virtually uncontrolled discretion as to who should vote and who should not", and that registrars in 21 parishes used it against Black applicants. [1](#source-louisiana-black-registrants-1)
 
-The other main tool, the poll tax, was a charge for voting; the Supreme Court struck it down for state elections in 1966. [2](#source-louisiana-black-registrants-2) Whether a uniform, free photo ID resembles these tools is a judgement the sources do not settle.
+The other main tool, the poll tax, was a charge for voting; the Supreme Court struck it down for state elections in 1966. [2](#source-louisiana-black-registrants-2) Whether a uniform, free photo ID resembles these tools is a judgment the sources do not settle.

@@ -4,14 +4,14 @@ sources:
   # 6
   - umd-cdce-2024-licence-gaps-by-age
 comparison:
-  title: Licence problems by age and income
-  subtitle: 'No licence showing current name and address, 2023'
-  description: Share of adult citizens in each group without a driver's licence showing their current name and address (includes those with no licence).
+  title: License problems by age and income
+  subtitle: 'No license showing current name and address, 2023'
+  description: Share of adult citizens in each group without a driver's license showing their current name and address (includes those with no license).
   unit: percent
   valueLabel: Share of adult citizens in group (%)
   domainMax: 50
   sources: [1]
-  note: The source does not split these totals into "no licence" and "outdated licence" except for incomes under $30,000, where 23% have no licence at all.
+  note: The source does not split these totals into "no license" and "outdated license" except for incomes under $30,000, where 23% have no license at all.
   items:
     - label: Age 18–24
       value: 41
@@ -36,6 +36,6 @@ observationMarks:
 ---
 ## Observations {#licence-by-age-income--observations-licence-by-age-income}
 
-### The young and the poor are most likely to lack a licence with current details {#licence-by-age-income--licence-by-age-income}
+### The young and the poor are most likely to lack a license with current details {#licence-by-age-income--licence-by-age-income}
 
-The share falls steadily with age and with income. [1](#source-licence-by-age-income-1) For the young the gap is mostly addresses: people who have recently moved. For those earning under $30,000, most of it is having no licence at all. [1](#source-licence-by-age-income-1)
+The share falls steadily with age and with income. [1](#source-licence-by-age-income-1) For the young the gap is mostly addresses: people who have recently moved. For those earning under $30,000, most of it is having no license at all. [1](#source-licence-by-age-income-1)

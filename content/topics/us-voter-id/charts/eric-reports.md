@@ -36,7 +36,7 @@ series:
       unit: count
       valueLabel: Records identified in ERIC reports
       note: >-
-        Cross-state movers appear to have registered or got a licence in another member state; in-state updates have a newer address in the motor-vehicle record; duplicates are two registrations for one person in the same state; deceased records match the Social Security death file. Each value is a row of the report-type table on ERIC's Statistics page ("Year States Cross-State Movers In-State Updates In-State Duplicates Deceased"), as of 30 September 2026.
+        Cross-state movers appear to have registered or got a license in another member state; in-state updates have a newer address in the motor-vehicle record; duplicates are two registrations for one person in the same state; deceased records match the Social Security death file. Each value is a row of the report-type table on ERIC's Statistics page ("Year States Cross-State Movers In-State Updates In-State Duplicates Deceased"), as of 30 September 2026.
       lines:
         - name: In-state updates
           points:

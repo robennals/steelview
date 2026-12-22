@@ -2,83 +2,81 @@
 name: Prove citizenship, show ID
 draft: ai
 ---
-Anyone registering to vote should prove they are a citizen with a document, and every voter should show photo ID, with free birth certificates and time to get them, so that citizens can meet the rule.
+Everyone registering to vote should prove with a document that they are a citizen, and every voter should show photo ID. States should make that easy, with free birth certificates and enough time to get them.
 
-### Non-citizens have got onto voter lists past a sworn statement
+### A sworn statement hasn't kept non-citizens off voter lists
 
-Only citizens may vote, and each vote a non-citizen casts cancels a citizen's. Yet Georgia, Iowa, Louisiana, Ohio and Kansas each found or suspected non-citizens on their voter lists.
+Only citizens may vote. Each vote a non-citizen casts cancels out a citizen's vote.
 
-The federal form asks only that an applicant swear they are a citizen. In Kansas, 39 non-citizens registered despite the sworn statement, and the court traced most cases to mistakes by officials or confused applicants.
+The federal registration form only asks people to swear that they are citizens. Georgia, Iowa, Louisiana, Ohio and Kansas each found or suspected non-citizens on their voter lists. In Kansas, 39 non-citizens registered despite the sworn statement. The court traced most cases to mistakes by officials or confused applicants.
 
-A rule that registers no one without a citizenship document on file guards against confused applicants, and against officials' mistakes only where the document is really seen.
+If people had to show a document, a confused non-citizen couldn't register by accident. It would also catch officials' mistakes, if someone really looks at the document.
 
-The votes found are far fewer than the margins in recent close races. But they are only the cases records happened to show, and no review estimates the rest.
+The votes found are far fewer than the margins in recent close races. But these are only the cases that records happened to show. Nobody knows how many were missed.
 
-### Licence-office records have let non-citizens through
+### Driver's license records aren't reliable proof of citizenship
 
-Checking records works only as well as the records.
+Some states use driver's license records to check whether a voter is a citizen. Those records can be badly wrong.
 
-Arizona has required proof of citizenship since 2004, and accepts a licence whose record shows the office saw proof.
+Arizona has required proof of citizenship since 2004. It accepts a driver's license if the license office's records say it saw that proof.
 
-But its licence office marked everyone licensed before 1996 as a citizen without seeing any, so at least 218,000 voters were recorded as citizens with no proof on file; by October 2024, two had been found to be non-citizens. In Maricopa County, eight non-citizens from that group had voted.
+But the office marked everyone licensed before 1996 as a citizen without checking. At least 218,000 voters ended up recorded as citizens with no proof on file. By October 2024, two of them had been found to be non-citizens. In Maricopa County, eight non-citizens from the same group had voted.
 
-In New Jersey, licence-office software registered about 6,600 people who had told it they were not citizens; fewer than 400 voted.
+In New Jersey, a software error registered about 6,600 people who had told the license office they weren't citizens. Fewer than 400 of them voted.
 
-A licence record is only as good as the office behind it.
+### Checking records also flags people who are citizens
 
-### Records checks also flag citizens, who must then find papers anyway
+States could check records instead of asking everyone for papers. But records can be wrong the other way too. In every program with a published follow-up, somewhere between about a sixth and nearly all of the people flagged turned out to be citizens.
 
-Records go wrong the other way too. In every program with a published follow-up, between about a sixth and nearly all of those flagged turned out to be citizens.
+This can happen to new citizens. License records can show their old status, and Georgia's system can leave their registrations pending until they send in a passport or certificate. So they need papers anyway.
 
-Licence records can show a citizen's old status, and Georgia's system can leave new citizens' registrations pending until they send a passport or certificate.
+Yes, a records check asks far fewer people for papers. But it picks them by the mistakes in the records, and many of those mistakes fall on new citizens. We think it's fairer to ask every new registrant for the same thing.
 
-A records check asks far fewer people for papers than a documents rule does. But it chooses whom to ask by the records' errors, which fall on many new citizens. One rule, asked of every new registrant, treats everyone alike.
+### States must help citizens get the papers they need
 
-### About one citizen in ten has no proof to hand, so the rule must bring papers within reach
+About 21 million adult citizens can't easily get to a birth certificate, passport or naturalization papers, and 3.8 million don't have any of these at all.
 
-The cost of asking is real. About 21 million adult citizens cannot readily get to a birth certificate, passport or naturalisation papers, and 3.8 million have none at all.
+So a fair rule should ask as few of them as it can, and help the rest:
 
-A fair rule asks as few of them as it can, and helps the rest:
+- Only ask people who are newly registering. Arizona does this, so voters already on the list only have to prove citizenship if they register somewhere new.
+- Give a free birth certificate to anyone who needs one.
+- Accept tribal ID, and driver's licenses that state citizenship, as a handful of states' licenses do.
 
-- It applies only to new registrations, as Arizona's does, so a voter already on the list proves citizenship only on registering somewhere new.
-- It gives a free birth certificate to anyone who needs one.
-- It accepts tribal ID, and a licence that states citizenship, as a handful of states' licences do.
+A REAL ID license isn't enough on its own, because it has the same gold star for a lawfully present non-citizen.
 
-A REAL ID licence alone is not enough: it carries the same gold star for a lawfully present non-citizen.
+### Kansas's rule failed partly because the state ran it badly
 
-### Kansas shows what a careless rule costs, not that every rule must fail
+In about three years, Kansas's rule held up 31,089 applicants and stopped 28 non-citizens. A federal appeals court held that it unconstitutionally burdened the right to vote.
 
-Kansas's papers rule held up 31,089 applicants in about three years while stopping 28 non-citizens, and a federal appeals court held that it unconstitutionally burdened the right to vote.
+Part of this was the state's own fault. Most of the people held up had applied at the license office, which for a time didn't always accept the citizenship papers people offered.
 
-Part of the failure was the state's own. Most of those held up had applied at the licence office, which for a time did not keep the citizenship papers people brought. Its hearing for people without papers added to the burden.
+Even leaving those people out, the applicants held up far outnumbered the non-citizens stopped. One reason the court gave is that they may not have known enough about the rule.
 
-Even the rest far outnumbered the non-citizens stopped, and the court inferred that some were not well enough informed of the rule.
+So a better rule would take people's papers once, at the counter. It would tell them right away what is missing, and give them time to supply it.
 
-So a rule must take papers once, at the counter, say at once what is missing, and allow time to supply it.
+### Photo ID stops people from voting in someone else's name
 
-### ID at the polls guards the other gap: voting in someone else's name
+An ID check confirms the person voting is the one on the list.
 
-ID checks that the person voting is the person listed.
+In Northern Ireland in the early 1980s, voting in other people's names was organized. Voters then had to show ID, and later photo ID, and the voter list was cleaned up.
 
-In Northern Ireland, where such voting was organised, police suspected it under a plain ID rule, though no one could prove how much.
+By 2005, the number of ballots given to people whose vote had already been cast was down 94% from 1983, with no evidence of lower turnout. Nobody can say which change did what.
 
-By 2005, after plain ID, photo ID and a cleaner register, ballots issued to people whose vote had already been cast were 94% fewer than in 1983, with no evidence of lower turnout. The official review cannot say which measure did how much.
+Few cases are found in the US now, and just over 1% of adult citizens have no photo ID. A government study found that turnout fell 2 to 3 points in two states with ID laws. A national study found no clear effect.
 
-US counts now find very few such cases, and just over 1% of adult citizens have no photo ID. A government study found turnout falls of 2 to 3 points in two states. But a national study found no clear effect.
+### So new voters should prove citizenship, and every voter should show photo ID
 
-### So new registrants should prove citizenship with a document, and voters should show photo ID
+Congress should require every new registrant to prove citizenship with a document, as the SAVE America Act would. But it has to be a rule that citizens can meet:
 
-Congress should require every new registrant to prove citizenship with a document, as the SAVE America Act would, but built so that citizens can meet it:
+- **Accept several kinds of proof**: a passport, a birth certificate, naturalization papers, tribal ID, or a license that states citizenship, from an office that saw the proof and kept a copy.
+- **Only ask new registrants**, and give a free birth certificate to anyone who needs one.
+- **Give people time.** Tell them at once what is missing, and let them supply it until polls close on election day, as Arizona does.
+- **Have a fallback.** If a citizen can't get any document, let an official weigh other evidence, as the SAVE America Act provides, without making them attend a hearing.
 
-- Accept a passport, a birth certificate, naturalisation papers, tribal ID, or a licence that states citizenship, issued by an office that saw and kept a copy of the document, so the record can be checked.
-- Ask it only of new registrations. Give a free birth certificate to anyone who needs one to register.
-- Tell an applicant at once what is missing, and let them supply it until polls close on election day, counting the registration from the day they applied, as Arizona's law does.
-- For a citizen who cannot get any document, even with a free birth certificate, let an official weigh other evidence, as the SAVE America Act provides, decided on papers sent in, with no hearing to attend.
+This won't reach non-citizens who are already on the lists, as most of those found were. For them, states should keep checking records. They should ask for a document only from people who are flagged, and give them notice and time to answer.
 
-This rule does not reach non-citizens already on the lists, as most of those found were. For them, states should keep checking records, and ask a document only of those flagged, after telling them and giving them time to answer.
+The SAVE America Act needs fixing before it can work like this. At the polls, it requires an ID that shows citizenship, which most licenses don't. It also gives states no money and no time to prepare.
 
-The SAVE America Act as written falls short of this. At the polls it requires an ID that shows citizenship, which most licences do not, and it gives states no money and no time to prepare. Those are reasons to fix the bill, not to drop the rule.
+Any current government photo ID should be enough at the polls, and it should be free for anyone who doesn't have one. A voter without ID should be able to cast a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow.
 
-At the polls, voters should show any current government photo ID, free to anyone without it. A voter without ID on the day should cast a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow.
-
-This asks something of every new voter, but the same of each. And it stops, before they vote rather than after, new registrants whom both a sworn statement and the records would miss.
+This asks something of every new voter, but it asks the same of all of them. And it would stop some non-citizens that a sworn statement and a records check would both miss, before they vote.

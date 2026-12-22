@@ -8,23 +8,23 @@ sources:
   - brennan-center-2006-millions-lack-id-documents
 comparison:
   title: 'Gaps in adult citizens'' ID'
-  subtitle: 'US, 2023: from no photo ID at all to an old address on a licence'
+  subtitle: 'US, 2023: from no photo ID at all to an old address on a license'
   description: >-
-    Estimated US citizens aged 18 or over, national survey fielded September–October 2023. "No photo ID at all" and "Licence shows an old name or address" are separate groups; the proof-of-citizenship bars are a separate question.
+    Estimated US citizens aged 18 or over, national survey fielded September–October 2023. "No photo ID at all" and "License shows an old name or address" are separate groups; the proof-of-citizenship bars are a separate question.
   unit: count
   valueLabel: Adult citizens (estimated)
   sources: [1, 2, 3]
   note: >-
-    Survey sponsored by VoteRiders, Public Wise, the University of Maryland's Center for Democracy and Civic Engagement and the Brennan Center, run by SSRS with 2,386 respondents; counts are the authors' projections onto Census population figures. "No current driver's licence" includes people who hold other photo ID such as a passport or state ID card, which is why it is far larger than "No photo ID at all". "Proof of citizenship not to hand" includes those with none at all. The bars are not additive.
+    Survey sponsored by VoteRiders, Public Wise, the University of Maryland's Center for Democracy and Civic Engagement and the Brennan Center, run by SSRS with 2,386 respondents; counts are the authors' projections onto Census population figures. "No current driver's license" includes people who hold other photo ID such as a passport or state ID card, which is why it is far larger than "No photo ID at all". "Proof of citizenship not to hand" includes those with none at all. The bars are not additive.
   items:
     - label: "No photo ID at all"
       detail: "Just over 1% of adult citizens"
       value: 2600000
       highlight: true
-    - label: "No current driver's licence"
+    - label: "No current driver's license"
       value: 20760000
-    - label: "Licence shows an old name or address"
-      detail: "Unexpired licence; ninety-six percent of these lack the current address"
+    - label: "License shows an old name or address"
+      detail: "Unexpired license; ninety-six percent of these lack the current address"
       value: 28600000
     - label: "No proof of citizenship at all"
       value: 3800000
@@ -33,16 +33,16 @@ comparison:
       detail: "Includes none; over 9% of adult citizens"
       value: 21300000
 observationMarks:
-  no-id-versus-outdated-id: {rows: ["No photo ID at all", "Licence shows an old name or address"]}
+  no-id-versus-outdated-id: {rows: ["No photo ID at all", "License shows an old name or address"]}
   dpoc-not-readily-available: {rows: ["Proof of citizenship not to hand", "No proof of citizenship at all"]}
   who-ran-the-survey: {whole: true}
   2006-survey-not-comparable: {rows: ["No photo ID at all", "Proof of citizenship not to hand"]}
 ---
 ## Observations {#documents-held--observations-documents-held}
 
-### Few citizens have no photo ID at all; many more hold an outdated licence {#documents-held--no-id-versus-outdated-id}
+### Few citizens have no photo ID at all; many more hold an outdated license {#documents-held--no-id-versus-outdated-id}
 
-The bar for no photo ID of any kind, just over 1% of adult citizens, is a fraction of the bar for a licence without current name or address, nearly always an old address. [1](#source-documents-held-1) Whether that group is burdened depends on the rule: a law accepting any current photo ID does not touch them; one requiring a matching address would.
+The bar for no photo ID of any kind, just over 1% of adult citizens, is a fraction of the bar for a license without current name or address, nearly always an old address. [1](#source-documents-held-1) Whether that group is burdened depends on the rule: a law accepting any current photo ID does not touch them; one requiring a matching address would.
 
 ### About one citizen in ten cannot readily produce proof of citizenship {#documents-held--dpoc-not-readily-available}
 

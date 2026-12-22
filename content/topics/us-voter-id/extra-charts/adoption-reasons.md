@@ -42,7 +42,7 @@ observationMarks:
 ---
 ## Observations {#adoption-reasons--observations-adoption-reasons}
 
-### Northern Ireland adopted ID after organised personation {#adoption-reasons--northern-ireland-after-personation}
+### Northern Ireland adopted ID after organized personation {#adoption-reasons--northern-ireland-after-personation}
 
 Northern Ireland's Chief Electoral Officer reported personation "on a planned and well organised basis" in the early 1980s, and 149 people were arrested for personation at the June 1983 general election. ID followed in 1985 and photo ID in 2003. [4](#source-adoption-reasons-4) [1](#source-adoption-reasons-1)
 

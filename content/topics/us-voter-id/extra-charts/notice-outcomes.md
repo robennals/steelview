@@ -17,7 +17,7 @@ comparison:
     - label: "Unreturned"
       detail: "No reply and not returned undeliverable"
       value: 68.9
-    - label: Not categorised by the state
+    - label: Not categorized by the state
       value: 11.3
     - label: Other
       value: 10.6

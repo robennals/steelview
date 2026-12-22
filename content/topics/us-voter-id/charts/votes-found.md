@@ -47,7 +47,7 @@ Each review charted found some non-citizen voters; the chart shows the rate for 
 
 Iowa's 2024 rate is the highest in the chart, and North Carolina's 2016 rate is less than half of it. [1](#source-votes-found-1) [5](#source-votes-found-5)
 
-The lowest bar, the Brennan Center's 2016 survey, comes from interviews with officials in 42 jurisdictions with large non-citizen populations, not a records check; New York City declined to take part. [6](#source-votes-found-6) The Brennan Center is an advocacy organisation.
+The lowest bar, the Brennan Center's 2016 survey, comes from interviews with officials in 42 jurisdictions with large non-citizen populations, not a records check; New York City declined to take part. [6](#source-votes-found-6) The Brennan Center is an advocacy organization.
 
 ### State records checks found between about 2 and 22 per million ballots {#votes-found--state-records-checks}
 

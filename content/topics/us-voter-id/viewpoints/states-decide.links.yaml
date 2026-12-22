@@ -5,16 +5,16 @@
 summary:
   verification:
     status: verified
-    textHash: "2062306823f7"
-    checkedAt: 2026-12-10
+    textHash: "c54653e6acfe"
+    checkedAt: 2026-12-21
 cards:
-  - heading: The Constitution gives election rules to the states and Congress, not the President
+  - heading: The Constitution gives election rules to states and Congress, not the President
     visual:
       cite: "#quote-lii-1788-elections-clause,lii-1788-presentment-clause,scotus-2013-itca-congress-cannot-set-who-votes,scotus-2013-itca-congress-power-paramount"
       kind: quotes
       title: Who does the Constitution let set the rules for federal elections?
     citations:
-      - phrase: Each state's legislature decides when, where and how congressional elections are run, and Congress may change those rules
+      - phrase: Each state's legislature decides when, where and how those elections are run, and Congress may change those rules
         quotes:
           - id: lii-1788-elections-clause
             highlight: "The times, places and manner of holding elections for Senators and Representatives, shall be prescribed in each state by the legislature thereof; but the Congress may at any time by law make or alter such regulations"
@@ -24,18 +24,18 @@ cards:
             highlight: "Arizona is correct that the Elections Clause empowers Congress to regulate how federal elections are held, but not who may vote in them."
     verification:
       status: verified
-      textHash: "d31ba7958e5d"
-      checkedAt: 2026-12-18
+      textHash: "441bbfd334c4"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("write them; he signs" became "write them. He signs"); no figure or source changed, and the cited phrases are intact.'
         - That a rule on what ID voters show is about "how" elections are held is the viewpoint's reading; no court has ruled on a national ID-at-the-polls law.
-  - heading: Courts have stopped a president setting voting rules by order
+        - "Voice pass (2026-12-21): \"most likely\" became \"probably\", and \"could set one by law\" became \"could probably\", to match."
+  - heading: Courts have stopped a president from setting voting rules by order
     visual:
       cite: "#quote-dc-district-court-2025-eo-form-change-enjoined,clearinghouse-2026-eo-exceeded-president-authority,scotus-2026-trump-v-california-internal-directive,scotus-2026-trump-v-california-states-not-harmed"
       kind: quotes
       title: What have the courts said about the President's orders on election rules?
     citations:
-      - phrase: Two federal trial courts have permanently blocked the 2025 order's proof-of-citizenship rule, and one held that it went beyond a president's power
+      - phrase: In 2025, the President ordered that the federal registration form ask for proof of citizenship. Two federal trial courts have permanently blocked that rule, and one held that it went beyond a president's power
         quotes:
           - id: dc-district-court-2025-eo-form-change-enjoined
             highlight: "are PERMANENTLY ENJOINED from taking any action to implement or give effect to Section 2(a) of Executive Order No. 14,248, including taking any action based on the Executive Order to modify the content of the federal voter registration application form described in 52 U.S.C. § 20508(a)(2) to require documentary proof of United States citizenship."
@@ -47,13 +47,13 @@ cards:
         quotes:
           - id: clearinghouse-2026-eo-dpoc-permanently-enjoined
             highlight: "On September 9, 2026, the defendants appealed this judgment to the United States Court of Appeals for the First Circuit (Case No. 26-2038)."
-      - phrase: The Supreme Court let the 2026 order's citizenship lists go ahead
+      - phrase: The Supreme Court did let a 2026 order go ahead. It tells federal agencies to send each state a list of citizens
         quotes:
           - id: federal-register-2026-eo-citizen-lists-to-states
             highlight: "compile and transmit to the chief election official of each State a list of individuals confirmed to be United States citizens"
           - id: scotus-2026-trump-v-california-states-not-harmed
             highlight: "the Order itself does not harm the States, so the District Court lacked jurisdiction to bar the Government from trying to implement it."
-      - phrase: that order requires nothing of anyone outside the executive branch
+      - phrase: it doesn't require anything of anyone outside the executive branch
         quotes:
           - id: scotus-2026-trump-v-california-internal-directive
             highlight: "The Order is an internal directive from the President to his subordinates mandating that certain agencies pursue certain policies. It neither requires nor forbids anything of anyone outside the Executive Branch."
@@ -63,18 +63,18 @@ cards:
             highlight: "The Court’s disposition of this application does not mean that any measure taken by the Government to implement the Order will necessarily be lawful. On that score, time will tell."
     verification:
       status: verified
-      textHash: "961bcedf3bdd"
-      checkedAt: 2026-12-18
+      textHash: "453a14218071"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - Both rulings are from federal district courts, the trial level; the Massachusetts ruling is quoted from a law-school case summary. The Supreme Court's stay did not reach the merits.
-  - heading: A bad state rule mostly burdens that state's voters
+        - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+  - heading: A bad state rule mostly hurts that state's own voters
     visual:
       cite: "#chart-us-rules-2026/rules-vary-widely"
       kind: map
       title: Voter ID rules by state
     citations:
-      - phrase: States differ on whether ID must have a photo, and on what happens to a voter without it
+      - phrase: Some require a photo and some don't, and they treat voters without ID differently
         href: "#chart-us-rules-2026/rules-vary-widely"
       - phrase: Iowa found 35 among more than 1.6 million ballots in 2024
         quotes:
@@ -86,12 +86,12 @@ cards:
             highlight: "As of the latest updates from the AP, Miller-Meeks won with unofficial results showing her at 206,955 votes to Bohannan’s 206,157 — a 798-vote margin"
     verification:
       status: verified
-      textHash: "0571665dbd8d"
-      checkedAt: 2026-12-18
+      textHash: "b1ee339643a7"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("While a state''s rules also help elect a Congress that governs everyone, the non-citizen votes" became "A state''s rules also help elect a Congress that governs everyone. But the non-citizen votes"); no figure or source changed, and the cited phrases are intact.'
         - The concession covers the effect of a loose rule on a shared result. The effect of a strict rule on turnout is taken up in the card on ID at the polls.
-  - heading: Each party's national bill would force its own rules on every state
+        - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+  - heading: Each party's national bill would force its rules on every state
     visual:
       cite: "#chart-senate-votes/national-bills-stalled"
       kind: comparison
@@ -101,17 +101,17 @@ cards:
         quotes:
           - id: just-the-news-2026-house-passes-save-america
             highlight: "which requires individuals to present proof of citizenship to register to vote and requires Americans to show ID when voting."
-      - phrase: The Democratic one would have required early voting and made ID states accept alternatives
+      - phrase: The Democratic one would have required early voting, and made states that ask for ID accept alternatives
         quotes:
           - id: crs-2021-freedom-to-vote-act-provisions
             highlight:
               - "require states to offer early voting and no-excuse absentee voting;"
               - "require jurisdictions with voter identification requirements to accept specified information or documentation to satisfy ID requirements;"
-      - phrase: where it held up one in eight new registrations
+      - phrase: it held up one in eight new registrations
         quotes:
           - id: kansas-district-court-2018-14770-on-suspense-list
             highlight: "Canceled or suspended applicants represented 12.4% of new voter registrations between January 1, 2013 and December 11, 2015."
-      - phrase: about 21 million citizens cannot readily get such papers
+      - phrase: About 21 million citizens can't easily get such papers
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed."
@@ -119,21 +119,21 @@ cards:
         href: "#chart-senate-votes/national-bills-stalled"
     verification:
       status: verified
-      textHash: "953059732d78"
-      checkedAt: 2026-12-18
+      textHash: "d605d518f6d0"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): the two bills became bullets, followed by two short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (only a full stop became a colon before the bullets); no figure or source changed, and the cited phrases are intact.'
         - The SAVE America Act itself, with proof of citizenship, has had no Senate cloture vote. The 21 million is a national survey commissioned by voting-access groups; "cannot readily get" includes people who hold papers but could not reach them quickly.
         - '"ID to vote", not "photo ID": the SAVE America Act requires ID when voting.'
+        - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
   - heading: Congress was right to step in where states shut voters out
     visual:
       cite: "#chart-pre-vra-registration/pre-vra-stagnation"
       kind: barChart
       title: Black voter registration before 1965
     citations:
-      - phrase: In the years before the Voting Rights Act, Black registration in three Deep South states rose about five points or less
+      - phrase: In the years before the Act, Black registration in three Deep South states rose by about five points or less
         href: "#chart-pre-vra-registration/pre-vra-stagnation"
-      - phrase: By 2004 the gaps had closed or nearly closed in five of the six states the Act first covered, which the Supreme Court said was in large part because of the Act
+      - phrase: By 2004, the gap between Black and white registration had closed or nearly closed in five of those six states. The Supreme Court said that was in large part because of the Act
         quotes:
           - id: scotus-2013-shelby-registration-1965-vs-2004
             highlight:
@@ -144,28 +144,40 @@ cards:
               - "Mississippi | 69.9 | 6.7 | 63.2 | 72.3 | 76.1 | -3.8"
               - "South Carolina | 75.7 | 37.3 | 38.4 | 74.4 | 71.1 | 3.3"
               - "There is no doubt that these improvements are in large part because of the Voting Rights Act."
+      - phrase: In 1965, fewer than half of Black adults were registered to vote in each of the six states the Voting Rights Act first covered
+        quotes:
+          - id: scotus-2013-shelby-registration-1965-vs-2004
+            highlight:
+              - "compares voter registration numbers from 1965 to those from 2004 in the six originally covered States."
+              - "| 1965 White | 1965 Black | 1965 Gap | 2004 White | 2004 Black | 2004 Gap"
+              - "Alabama | 69.2 | 19.3 | 49.9 | 73.8 | 72.9 | 0.9"
+              - "Georgia | 62.[6] | 27.4 | 35.2 | 63.5 | 64.2 | -0.7"
+              - "Louisiana | 80.5 | 31.6 | 48.9 | 75.1 | 71.1 | 4.0"
+              - "Mississippi | 69.9 | 6.7 | 63.2 | 72.3 | 76.1 | -3.8"
+              - "South Carolina | 75.7 | 37.3 | 38.4 | 74.4 | 71.1 | 3.3"
+              - "Virginia | 61.1 | 38.3 | 22.8 | 68.2 | 57.4 | 10.8"
     verification:
       status: verified
-      textHash: "336285fb90c3"
-      checkedAt: 2026-12-18
+      textHash: "6cbc8f392bbc"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): the two sentences became two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The 2004 table's largest remaining gap is Virginia's, 10.8 points, which is why the card says five of the six.
-  - heading: ID at the polls has not shut voters out on that scale
+        - "Voice pass (2026-12-21): added the 1965 registration level, from the table the card already quoted, so a reader knows what the Act was for; no fact cut."
+  - heading: ID laws haven't shut voters out on that scale
     visual:
       cite: "#chart-turnout-overall/burden-without-turnout-effect"
       kind: estimateRange
       title: Effect of strict ID laws on turnout
     citations:
-      - phrase: A national study of voter records from 2008 to 2018 found strict ID laws had no clear effect on registration or turnout
+      - phrase: A national study of voter records from 2008 to 2018 found that strict ID laws had no clear effect on registration or turnout
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight: "Using a difference-in-differences design on a 1.6-billion-observations panel dataset, 2008–2018, we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
-      - phrase: the biggest racial difference GAO found was that turnout fell 3.7 points more for Black than for white registrants in Kansas
+      - phrase: In Kansas, turnout fell 3.7 points more for Black registrants than for white ones
         quotes:
           - id: gao-2014-turnout-drop-by-age
             highlight: "We estimate that turnout was reduced among African-American registrants by 3.7 percentage points more than among Whites in Kansas and 1.5 percentage points more than among Whites in Tennessee."
-      - phrase: In 1965 the gaps between Black and white registration in the states the Voting Rights Act first covered ran from 23 to 63 points
+      - phrase: in 1965, the gaps between Black and white registration in the states the Voting Rights Act first covered ran from 23 to 63 points
         quotes:
           - id: scotus-2013-shelby-registration-1965-vs-2004
             highlight:
@@ -175,14 +187,14 @@ cards:
               - "Virginia | 61.1 | 38.3 | 22.8 | 68.2 | 57.4 | 10.8"
     verification:
       status: verified
-      textHash: "7821c2fe11df"
-      checkedAt: 2026-12-18
+      textHash: "deef44d38353"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("in two states, and the biggest" became "in two states. And the biggest"); no figure or source changed, and the cited phrases are intact.'
         - The national study covers ID at the polls, not proof of citizenship at registration, which the conclusion takes up with Kansas. GAO's turnout gaps and the 1965 registration gaps are different measures, both of how far Black voters fell behind white voters; the comparison is of scale. GAO says its estimates do not carry to other states or years, and the two states disputed its comparison.
-  - heading: So Congress should protect the right to vote, and leave ID to each state
+        - "Voice pass (2026-12-21): the text now says registration and turnout are different measures."
+  - heading: So Congress should protect the right to vote, and leave ID to states
     citations:
-      - phrase: The Supreme Court calls Congress's power over elections "paramount"
+      - phrase: The Supreme Court calls its power over congressional elections "paramount"
         quotes:
           - id: scotus-2013-itca-congress-power-paramount
             highlight: "The power of Congress over the “Times, Places and Manner” of congressional elections “is paramount"
@@ -198,7 +210,7 @@ cards:
         quotes:
           - id: tenth-circuit-2020-kansas-dpoc-unconstitutional
             highlight: "In Bednasek, No. 18-3134, we conclude the DPOC requirement unconstitutionally burdens the right to vote and thus AFFIRM the district court’s … injunction."
-      - phrase: No national law makes every voter show ID; the Help America Vote Act asks only some first-time voters who registered by mail
+      - phrase: no national law makes every voter show ID. The Help America Vote Act asks only some first-time voters who registered by mail
         quotes:
           - id: doj-2024-hava-sets-minimum-standards
             highlight: "first time voters who register to vote by mail"
@@ -208,9 +220,9 @@ cards:
               - "presents to the appropriate State or local election official a copy of a current utility bill, bank statement, government check, paycheck, or other government document that shows the name and address of the voter"
     verification:
       status: verified
-      textHash: "361f98c4b912"
-      checkedAt: 2026-12-18
+      textHash: "1037d994fda8"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into six short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("While that means voters ... face different rules, a single rule" became "That means voters ... face different rules. But a single rule"; "Congress should leave the choice of ID" became "So Congress should leave the choice of ID"); no figure or source changed, and the cited phrases are intact.'
         - The same appeals court also held, in Fish, that the 1993 voter registration law (NVRA) pre-empted Kansas's rule for applicants at motor-vehicle offices. The text rests Kansas on the constitutional holding, a limit on every government, not on a rule Congress chose. The viewpoint does not say whether the NVRA's limit on what a state may ask of federal-form applicants should stay; that is listed for the editor.
         - HAVA also requires a licence number or the last four digits of a Social Security number on a registration form; that is a registration detail, not ID shown to vote.
+        - "Voice pass (2026-12-21): cut the closing point about a president sending states information, which card 2 covers."

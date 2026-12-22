@@ -9,7 +9,7 @@ series:
   title: 'Support for two weeks of early voting'
   subtitle: 'In-person early voting, by party (Pew), 2021–2025'
   description: >-
-    Share of US adults who favour making early in-person voting available for at least two weeks before Election Day. Leaners are counted with each party.
+    Share of US adults who favor making early in-person voting available for at least two weeks before Election Day. Leaners are counted with each party.
   periodLabel: 'Survey fieldwork month'
   coverage:
     from: '2021-04'
@@ -45,6 +45,6 @@ In Pew's series, Republican support for two weeks of early in-person voting was 
 
 Gallup's differently worded item runs the other way over a longer period: Republican support fell between 2016 and 2024 while Democrats' stayed high (Gallup chart below). [3](#source-pew-early-voting-series-3) [4](#source-pew-early-voting-series-4) Read together, the two series show Republican support falling after 2016 and partly recovering by 2025.
 
-### 80% of adults favoured two weeks of early voting in August 2025; how many back both this and photo ID is not published {#pew-early-voting-series--overlap-not-published}
+### 80% of adults favored two weeks of early voting in August 2025; how many back both this and photo ID is not published {#pew-early-voting-series--overlap-not-published}
 
-Photo ID (83%) and two weeks of early voting (80%) were asked of the same half-sample in August 2025. [1](#source-pew-early-voting-series-1) [2](#source-pew-early-voting-series-2) Pew does not publish how many respondents favoured both. The two shares alone guarantee that a large majority backed both, but not the exact size of that group; see What we don't know yet.
+Photo ID (83%) and two weeks of early voting (80%) were asked of the same half-sample in August 2025. [1](#source-pew-early-voting-series-1) [2](#source-pew-early-voting-series-2) Pew does not publish how many respondents favored both. The two shares alone guarantee that a large majority backed both, but not the exact size of that group; see What we don't know yet.

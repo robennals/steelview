@@ -44,4 +44,4 @@ The Supreme Court majority wrote that "there is no doubt that these improvements
 
 In October 2018 more than 53,000 registrations were on hold under Georgia's "exact match" rule, nearly 70 percent of them from Black applicants by the Associated Press's analysis. [2](#source-black-registration-2004-2)
 
-Those voters could still vote by showing a driver's licence or state photo ID at the polls. [2](#source-black-registration-2004-2)
+Those voters could still vote by showing a driver's license or state photo ID at the polls. [2](#source-black-registration-2004-2)

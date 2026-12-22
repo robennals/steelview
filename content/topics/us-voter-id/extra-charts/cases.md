@@ -82,7 +82,7 @@ figure:
       reach: 'No'
       outcome: 'Convictions affirmed by the Supreme Court, 1974'
     - case: 'St. Louis, 1980'
-      how: {value: 'Ward organisation opened absentee ballots and re-punched them', sources: [22]}
+      how: {value: 'Ward organization opened absentee ballots and re-punched them', sources: [22]}
       reach: 'No'
       outcome: 'Affirmed in part, reversed in part, 1988'
     - case: 'Luzerne County, Pennsylvania, 1981'
@@ -147,7 +147,7 @@ Kansas City's 1936 fraud led to hundreds of convictions and Chicago's 1982 fraud
 
 In one Kansas City precinct, the Republican congressional candidate received 120 votes and was credited with 46. [8](#source-cases-8)
 
-### Kansas City's organisers chose not to send impersonators {#cases--kansas-city-no-repeaters}
+### Kansas City's organizers chose not to send impersonators {#cases--kansas-city-no-repeaters}
 
 A precinct captain testified that he put about 150 "ghosts and sleepers" on the roll. His ward bosses were "not sending repeaters" because "it would be easier to write in the votes", so he stuffed the box himself. [8](#source-cases-8)
 
@@ -169,7 +169,7 @@ Kennedy carried Illinois by about 9,000 votes. Edmund Kallina's study of the rec
 
 On his reading, Adamowski would have won and Nixon would still have lost. How the votes were stolen is not described in the account read here. [20](#source-cases-20)
 
-### Chicago 1982's fraud favoured the candidate who lost the governor's race {#cases--chicago-1982-margin}
+### Chicago 1982's fraud favored the candidate who lost the governor's race {#cases--chicago-1982-margin}
 
 The 1982 governor's race was decided by 5,074 votes statewide. [6](#source-cases-6) The two Chicago schemes described on appeal cast straight Democratic tickets, the party of the losing candidate, Adlai Stevenson. [3](#source-cases-3) [4](#source-cases-4) The Heritage Foundation attributes an estimate of at least 100,000 fraudulent votes citywide to US Attorney Dan Webb, citing press reports from 1983. [30](#source-cases-30) No primary source read gives a citywide count.
 

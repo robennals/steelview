@@ -11,13 +11,13 @@ series:
   title: Why voter records were removed
   subtitle: 'By reason, per two-year cycle, US, 2006–2024'
   description: >-
-    Removals in each two-year cycle by the three largest reasons states reported, with every other reason and the uncategorised balance combined, so the four lines add up to the total removed.
+    Removals in each two-year cycle by the three largest reasons states reported, with every other reason and the uncategorized balance combined, so the four lines add up to the total removed.
   periodLabel: Two-year period ending in the general-election year
   coverage:
     from: '2006'
     to: '2024'
     note: >-
-      The 2002–04 report did not count moves separately (they were folded into "other reasons"), so the breakdown starts in 2004–06. States that did not report a reason are absorbed in the residual, which is why it is large in 2006 and 2008 and was negative for the uncategorised balance in 2010. Counts are from each report's national table, with the 2016, 2022 and 2024 errata applied.
+      The 2002–04 report did not count moves separately (they were folded into "other reasons"), so the breakdown starts in 2004–06. States that did not report a reason are absorbed in the residual, which is why it is large in 2006 and 2008 and was negative for the uncategorized balance in 2010. Counts are from each report's national table, with the 2016, 2022 and 2024 errata applied.
   breaks:
     - period: '2024'
       label: Duplicate records become their own reason
@@ -30,7 +30,7 @@ series:
       unit: count
       valueLabel: Records removed in the two-year cycle
       note: >-
-        "No notice reply, missed two federal elections" is the NVRA non-response route: a forwardable notice went unanswered and the registrant did not vote through the next two federal general elections. The residual equals the total minus the three named reasons; it includes voter requests, felony convictions, mental incompetence, duplicates, "other" and uncategorised removals.
+        "No notice reply, missed two federal elections" is the NVRA non-response route: a forwardable notice went unanswered and the registrant did not vote through the next two federal general elections. The residual equals the total minus the three named reasons; it includes voter requests, felony convictions, mental incompetence, duplicates, "other" and uncategorized removals.
       lines:
         - name: No notice reply, missed two federal elections
           points:
@@ -68,7 +68,7 @@ series:
             - {period: '2020', value: 4020596}
             - {period: '2022', value: 4898625}
             - {period: '2024', value: 4576275}
-        - name: All other reasons and uncategorised
+        - name: All other reasons and uncategorized
           points:
             - {period: '2006', value: 4447559}
             - {period: '2008', value: 3640700}

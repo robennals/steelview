@@ -33,6 +33,6 @@ observationMarks:
 ---
 ## Observations {#photo-id-by-race--observations-photo-id-by-race}
 
-### At least seven in ten adults in every racial group Pew reports favour photo ID {#photo-id-by-race--photo-id-across-races}
+### At least seven in ten adults in every racial group Pew reports favor photo ID {#photo-id-by-race--photo-id-across-races}
 
-Pew finds at least seven in ten adults in each racial and ethnic group it reports favour photo ID requirements (2025). [1](#source-photo-id-by-race-1) Among Democrats in 2021, White Democrats were the least supportive.
+Pew finds at least seven in ten adults in each racial and ethnic group it reports favor photo ID requirements (2025). [1](#source-photo-id-by-race-1) Among Democrats in 2021, White Democrats were the least supportive.

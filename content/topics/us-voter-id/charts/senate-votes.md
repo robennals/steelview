@@ -46,7 +46,7 @@ Both bills in the chart failed to end debate: the Democrats' in January 2022 and
 
 ### The House has passed the SAVE Act or SAVE America Act three times {#senate-votes--house-passed-save-america-act}
 
-- **10 April 2025:** the SAVE Act ([proof of citizenship](#glossary-documentary-proof-of-citizenship) to register) passed 220–208, with four Democrats in favour. [3](#source-senate-votes-3)
+- **10 April 2025:** the SAVE Act ([proof of citizenship](#glossary-documentary-proof-of-citizenship) to register) passed 220–208, with four Democrats in favor. [3](#source-senate-votes-3)
 - **11 February 2026:** the SAVE America Act, which combined it with a photo-ID requirement, passed 218–213. [4](#source-senate-votes-4)
 - **22 July 2026:** the House passed it again, packaged with the National Defense Authorization Act to make it harder to vote down in the Senate. [5](#source-senate-votes-5)
 

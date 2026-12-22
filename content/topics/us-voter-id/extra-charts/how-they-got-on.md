@@ -29,7 +29,7 @@ figure:
       route: {value: 'Clerical error: people "mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens"', sources: [5]}
       record: {value: 'SAVE, the federal citizenship database', sources: [1]}
     - review: 'Arizona, 2024'
-      route: {value: 'Wrong licence records: the motor vehicle agency "categorized anyone with a pre-1996 license as a U.S. citizen" without proof of citizenship; 218,000 voters were affected, and two had been identified as non-citizens', sources: [10]}
+      route: {value: 'Wrong license records: the motor vehicle agency "categorized anyone with a pre-1996 license as a U.S. citizen" without proof of citizenship; 218,000 voters were affected, and two had been identified as non-citizens', sources: [10]}
       record: {value: 'Motor vehicle records', sources: [10]}
     - review: 'North Carolina, 2016'
       route: {value: 'Confusion: "A number of non-citizens said they were not aware that they were prohibited from voting"', sources: [8]}
@@ -48,7 +48,7 @@ figure:
       record: {value: 'SAVE, the federal citizenship database', sources: [11]}
     - review: 'Travis County, Texas'
       route: {value: 'Flagged by mistake: 11 flagged voters "actually provided proof of citizenship while obtaining a driver’s license or state ID"', sources: [4]}
-      record: {value: 'State licence records already held the proof', sources: [4]}
+      record: {value: 'State license records already held the proof', sources: [4]}
 observationMarks:
   how-noncitizens-reach-rolls: {rows: ["Texas, 2025–26", "Arizona, 2024", "North Carolina, 2016", "Kansas, 1999–2013"]}
   georgia-2022-held-at-registration: {rows: ["Georgia, 2022 audit"]}
@@ -64,7 +64,7 @@ observationMarks:
 The reviews describe the same few routes:
 
 - **Clerical error:** Texas found people registered by county staff even though they had marked themselves non-citizens on the application. [5](#source-how-they-got-on-5) [2](#source-how-they-got-on-2)
-- **Licence-record coding:** Arizona's motor vehicle agency coded everyone licensed before 1996 as a citizen, so 218,000 registrants had no proof of citizenship on file. All had sworn they were citizens, and by October 2024 two had been identified as non-citizens. [10](#source-how-they-got-on-10)
+- **License-record coding:** Arizona's motor vehicle agency coded everyone licensed before 1996 as a citizen, so 218,000 registrants had no proof of citizenship on file. All had sworn they were citizens, and by October 2024 two had been identified as non-citizens. [10](#source-how-they-got-on-10)
 - **Misunderstanding:** some North Carolina voters said they did not know they could not vote. [8](#source-how-they-got-on-8)
 - **Administrative anomalies:** the Kansas court attributed most of its 39 cases to error and confusion. [9](#source-how-they-got-on-9)
 
@@ -84,12 +84,12 @@ Georgia's first citizenship audit, announced in March 2022, counted applicants h
 
 - **2,258** applications held in "pending citizenship" status; none was added to the rolls and none had voted.
 - **1,634** of them could not be verified by SAVE; the office called them non-citizens.
-- **624** could not be run through SAVE for lack of information, and were held because licence records listed them as non-citizens.
+- **624** could not be run through SAVE for lack of information, and were held because license records listed them as non-citizens.
 
 Because none reached the rolls, they are not in the chart of registrants. "Not verified" by SAVE is not the same as confirmed: SAVE can miss citizens whose status is absent from federal records. [3](#source-how-they-got-on-3)
 
-### Eleven voters flagged in Travis County had already given the licence agency proof of citizenship {#how-they-got-on--state-records-would-have-cleared}
+### Eleven voters flagged in Travis County had already given the license agency proof of citizenship {#how-they-got-on--state-records-would-have-cleared}
 
-Texas did not check its SAVE list against its own licence records before sending it to counties. In Travis County, 11 of 97 flagged voters had already given the licence agency proof of citizenship. [4](#source-how-they-got-on-4)
+Texas did not check its SAVE list against its own license records before sending it to counties. In Travis County, 11 of 97 flagged voters had already given the license agency proof of citizenship. [4](#source-how-they-got-on-4)
 
-Across the counties that answered Votebeat, at least 33 citizens had been identified by December 2025. [4](#source-how-they-got-on-4) The Texas Secretary of State wrote to USCIS that state licence records sometimes "inaccurately reflect a person's current citizenship status". [5](#source-how-they-got-on-5)
+Across the counties that answered Votebeat, at least 33 citizens had been identified by December 2025. [4](#source-how-they-got-on-4) The Texas Secretary of State wrote to USCIS that state license records sometimes "inaccurately reflect a person's current citizenship status". [5](#source-how-they-got-on-5)
