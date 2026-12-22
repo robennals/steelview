@@ -161,9 +161,11 @@ test('timeline thumbnails draw their preview: every event on the axis, its cards
   assert.equal(periods.match(/<rect /g)?.length, 5);
 });
 
-test('a kind with no silhouette of its own draws plain rows, and an unknown chart draws nothing', () => {
-  assert.equal(thumb('audit-recheck').match(/class="sv-thumb__column"/g)?.length, 4);
-  assert.equal(thumb('federal-laws').match(/class="sv-thumb__column"/g)?.length, 4);
+test('a kind set as type draws lines of text, quotes under a quotation mark, and an unknown chart draws nothing', () => {
+  assert.equal(thumb('audit-recheck').match(/class="sv-thumb__text"/g)?.length, 4);
+  assert.equal(thumb('federal-laws').match(/class="sv-thumb__text"/g)?.length, 4);
+  assert.equal(thumb('postal-secrecy').match(/class="sv-thumb__quote"/g)?.length, 2);
+  assert.doesNotMatch(thumb('postal-secrecy'), /sv-thumb__column/, 'words are not drawn as data');
   assert.equal(renderToStaticMarkup(createElement(ChartThumb, { fact, chart: 'no-such-chart' })), '');
 });
 
