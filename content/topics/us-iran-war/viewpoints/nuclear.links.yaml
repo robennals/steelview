@@ -359,6 +359,12 @@ cards:
 
   - heading: So the blockade should stay until Iran can't build a bomb
     citations:
+      - phrase: 'if there''s credible evidence that Iran is enriching again or building a bomb, the US should strike before it can finish'
+        quotes:
+          - id: graham-2025-strike-again-if-iran-enriches
+            highlight:
+              - 'If there’s credible evidence that Iran is going back into the enrichment business at other sites'
+              - 'that we hit them before they can do that'
       - phrase: 'The war stopped the inspections that had resumed'
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
@@ -399,9 +405,10 @@ cards:
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "fa788b61f8f4"
+      textHash: "395fdc7a3795"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the editor agreed that it should say the US would strike again. Lindsey Graham says so (December 2025), and Mark Dubowitz says the military campaign can be resumed if Iran refuses real terms (May 2026).'
         - 'Hostile review (2026-12-22): the war itself stopped inspections in February 2026 (IAEA), and the text now says so. It also says why the US can wait. For the editor: whether the US should strike again if Iran moves to build a bomb.'
         - 'Holder check (2026-12-22): the editor agreed that the blockade should stay until Iran gives up its 60% uranium and enrichment, which is what holders ask for. Lindsey Graham, 21 April 2026: "Doing whatever it takes to get the highly enriched uranium out of Iran" and "Ensuring the regime can never enrich uranium again". This replaces the older note that dropped enrichment as a condition. Michael Singh (Washington Institute) differs and would trade the blockade for the strait.'
         - 'Hostile review (2026-12-21): talks that covered inspections did not mean trusting Iran, so the case now rests on the time that waiting gave it.'

@@ -80,6 +80,8 @@ The war stopped the inspections that had resumed, and no inspector has seen the 
 
 That deal did hold Iran back until the US left it, but its cap on enrichment was set to end after 15 years. These terms should have no end date, because enriching uranium is how Iran got so close to a bomb.
 
-Once that happens, the US should lift the blockade and let ships carry Iran's oil again. If Iran shuts inspectors out, the blockade should come back. The US shouldn't try to overthrow Iran's government. When outsiders impose a new government, the risk of civil war more than doubles.
+Once that happens, the US should lift the blockade and let ships carry Iran's oil again. If Iran shuts inspectors out, the blockade should come back. And if there's credible evidence that Iran is enriching again or building a bomb, the US should strike before it can finish.
+
+The US shouldn't try to overthrow Iran's government. When outsiders impose a new government, the risk of civil war more than doubles.
 
 This might not work. Pressure has taken years before. We are betting that Iran will give up its uranium and enrichment to sell its oil again, before Americans tire of the cost. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.

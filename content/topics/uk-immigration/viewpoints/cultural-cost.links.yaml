@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "2e80cfeb90dc"
+    textHash: "d9752bbee07f"
     checkedAt: 2026-12-21
     notes:
       - 'Round 7 (review 5, S1 and S2): "People from very different cultures have arrived faster than ever" became "more people have arrived than ever, most from outside the EU and many from countries whose outlooks differ sharply from Britain''s", which is what cards 3 and 4 show: the record is of all arrivals, and no card counts arrivals by outlook (net migration by nationality for 2021–24, in the ONS Figure 6 downloads, would). "Britain''s culture is why people want to come here" is now framed as the case''s belief ("this case holds"), as card 1 frames it. "Comes from its culture, not its land" became "comes more from its people''s culture than from its land" (B1): the sources compare ancestry with territory and find culture a cause among rich countries and European regions, not that land plays no part. "Cultures travel with people and last" became "part of them lasting for generations" (B2).'
@@ -14,23 +14,37 @@ summary:
 researchNeeded:
   - "why people want to come here"
 cards:
-  - heading: "A country's success probably depends more on its culture than its land"
+  - heading: "A country's success comes mainly from its culture and institutions"
     visual:
-      cite: "#quote-tabellini-2010-culture-causes-regional-development,putterman-weil-2010-ancestry-predicts-income"
+      cite: "#quote-acemoglu-johnson-robinson-2005-institutions-fundamental-cause,tabellini-2010-culture-causes-regional-development"
       kind: quotes
       title: What the sources say
     citations:
-      - phrase: "countries with a mix of origins tend to be richer"
-        quotes:
-          - id: putterman-weil-2010-mix-of-origins-predicts-higher-income
-            highlight: However, high within-country variance of early development also predicts higher income per capita, holding constant the average level of early development.
       - phrase: "why people want to come here"
         href: "#needed"
+      - phrase: 'differences in economic institutions are "the fundamental cause of differences in economic development"'
+        quotes:
+          - id: acemoglu-johnson-robinson-2005-institutions-fundamental-cause
+            highlight:
+              - 'differences in economic institutions are the fundamental cause of differences in economic development'
+      - phrase: 'European regions whose history left people with more trust and respect for others are richer today, even within the same country'
+        quotes:
+          - id: tabellini-2010-culture-causes-regional-development
+            highlight:
+              - 'Culture is measured by indicators of individual values and beliefs, such as trust and respect for others'
+              - 'The exogenous component of culture due to history is strongly correlated with current regional economic development'
+      - phrase: 'Korea was split in two with very different institutions'
+        quotes:
+          - id: acemoglu-johnson-robinson-2005-institutions-fundamental-cause
+            highlight:
+              - 'the division of Korea into two parts with very different economic institutions'
     verification:
       status: verified
-      textHash: "4647d294af59"
+      textHash: "4167acdcb16c"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): trimmed. The finding that countries with a mix of origins tend to be richer moved to the conclusion.'
+        - 'Argue the point (2026-12-22): the editor decided that this is the main point and is stated without probably, with institutions added and land left out. No source tests culture and institutions together as the main cause. Acemoglu, Johnson and Robinson explain institutions by political power, not culture, and Korea is the clearest case against culture, so the text concedes it. The Putterman and Weil ancestry finding is no longer in the text.'
         - 'A card of quotes, so its claims are read off the three quotes it shows and carry no pills. (1) Tabellini (JEEA 2010): culture measured by trust, respect for others and confidence in self-determination; instrumented by 19th-century literacy and past political institutions; "strongly correlated with current regional economic development, after controlling for ... national effects"; the abstract opens "Does culture have a causal effect on economic development? The data on European regions suggest that it does." The text says "the study concludes culture is a cause" and "even within one country" (national effects controlled). The abstract is the RePEc copy, which RePEc says it took from another version of the paper; Oxford Academic''s page (read through a fetch tool; it blocks direct download) gives the same opening sentences and the same content. (2) Putterman and Weil: early-development indicators "have much better predictive power for current GDP when one looks at the ancestors of the people who currently live in a country than when one considers the history on that country''s territory"; quoted from the NBER working paper as revised October 2009, the last version before the QJE article (2010), whose full text is paywalled; RePEc''s summary of the published abstract says the same. The concession "the authors cannot say whether people carried culture, skills, institutions or something else" is their own: "we can only speculate", listing "human capital, cultures, genes, institutions, and languages". (3) Algan and Cahuc (AER 2010): "The differences in income per capita in developed countries, relative to Sweden, are overwhelmingly explained by differences in inherited trust"; the text says "most of the income gaps between rich countries and Sweden". Quoted from the authors'' own copy (it thanks four referees; the AER abstract on aeaweb.org matches it word for word); its PDF prints ligatures as symbols ("di¤erences"), restored in the quote.'
         - 'Round 7: Putterman and Weil''s mixing finding is now conceded in the text ("a mix of ancestral histories predicts higher income"), cited to a new quote from the same working paper. The authors read it as possible "spillovers of growth-promoting traits among national origin groups", and warn that "it seems best not to infer from it" that adding populations with shorter histories of states would speed growth; that warning is in the quote but not in the text, for length.'
         - 'Henrich (The Secret of Our Success, 2015; The WEIRDest People in the World, 2020) is not quoted: neither book''s text could be read from here, and the related Science paper (Schulz, Bahrami-Rad, Beauchamp and Henrich, 2019), which reports a test on second-generation immigrants in Europe, was blocked at science.org and at Harvard''s servers. Quoting the books from memory or from reviews would break the rule that a quote is checked against its source.'
@@ -296,6 +310,11 @@ cards:
         - "Hostile review (2026-12-21): two points a rival would raise are now answered in the text: women born in Nigeria (68.1% in work, against 68.5% of UK-born women), and the four in five who say people get on."
   - heading: "So limit immigration from very different cultures to a pace Britain can integrate"
     citations:
+      - phrase: 'countries with a mix of origins tend to be richer'
+        quotes:
+          - id: putterman-weil-2010-mix-of-origins-predicts-higher-income
+            highlight:
+              - 'high within-country variance of early development also predicts higher income per capita'
       - phrase: "it lets ministers, and people they authorise, treat people differently by nationality or by ethnic or national origin in immigration"
         quotes:
           - id: legislation-2010-immigration-may-distinguish-by-nationality
@@ -324,7 +343,7 @@ cards:
             highlight: But in Nigeria, for example, acceptance of homosexuality is low among Christians and Muslims alike (6% and 8%, respectively).
     verification:
       status: verified
-      textHash: "1e74962f6b97"
+      textHash: "ca782bb7b6f3"
       checkedAt: 2026-12-21
       notes:
         - 'Argue the point (2026-12-22): a blind reader found the list of costs longer than the case, so it is shorter.'

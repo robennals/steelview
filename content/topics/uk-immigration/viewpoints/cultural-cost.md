@@ -2,17 +2,17 @@
 name: Protect shared culture
 draft: ai
 ---
-A country's success probably depends more on its culture than its land. Record numbers of people have come to Britain, many from countries with very different outlooks, and part of a culture lasts for generations. So Britain should limit immigration from those countries to a pace it can integrate, while still welcoming people with exceptional talent.
+A country succeeds mainly because of its culture and institutions, which are deeply interwoven. Record numbers of people have come to Britain, many from countries with very different outlooks, and part of a culture lasts for generations. So Britain should limit immigration from those countries to a pace it can integrate, while still welcoming people with exceptional talent.
 
-### A country's success probably depends more on its culture than its land
+### A country's success comes mainly from its culture and institutions
 
-European regions whose history left people with more trust and respect for others are richer today, even within the same country.
+A country succeeds mainly because of its culture and institutions. The two are deeply interwoven, because institutions only work when people believe in them.
 
-Across the world, the early history of a people's ancestors tells you far more about how rich their country is than the early history of its land. The study that found this can't say whether they brought culture, skills or institutions.
+Leading economists argue that differences in economic institutions are "the fundamental cause of differences in economic development". Culture matters too. European regions whose history left people with more trust and respect for others are richer today, even within the same country.
 
-It also found that countries with a mix of origins tend to be richer, and we don't want to end immigration.
+Yes, Korea was split in two with very different institutions, and only the South became rich, though both began with one culture. But we think good institutions only last where the culture supports them.
 
-British culture is daring, humble and tolerant. It is fond of eccentrics and willing to try new things. We think that is a big part of why Britain became prosperous, safe and free, and why people want to come here.
+British culture is daring, humble and tolerant, fond of eccentrics and willing to try new things. We think that culture, and the institutions it built, made Britain prosperous, safe and free, and are why people want to come here.
 
 ### Part of a culture lasts for generations after people move
 
@@ -81,7 +81,7 @@ A people should be able to keep its culture and choose who joins it. So Britain 
 
 The Equality Act allows for this: it lets ministers, and people they authorise, treat people differently by nationality or by ethnic or national origin in immigration.
 
-Britain would still have immigration. People with exceptional talent, such as leading scientists, doctors and founders of businesses, could come from anywhere. People from countries with cultures close to Britain's wouldn't face these limits.
+Britain would still have immigration, and countries with a mix of origins tend to be richer. People with exceptional talent, such as leading scientists, doctors and founders of businesses, could come from anywhere. People from countries with cultures close to Britain's wouldn't face these limits.
 
 The limits would have costs.
 

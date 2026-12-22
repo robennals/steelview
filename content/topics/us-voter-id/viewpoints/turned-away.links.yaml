@@ -251,6 +251,11 @@ cards:
         - "Hostile review (2026-12-21): accounts for all 84 people flagged."
   - heading: So keep the sworn statement, and check records fairly
     citations:
+      - phrase: 'leave them registered until it can prove they aren''t a citizen'
+        quotes:
+          - id: votebeat-2026-groups-want-flagged-voters-restored
+            highlight:
+              - 'placed back on the voter roll until “it can be conclusively proved that such voters are not currently U.S. citizens”'
       - phrase: the federal form's sworn statement of citizenship, which people sign under penalty of perjury
         quotes:
           - id: scotus-2013-itca-federal-form-attestation-only
@@ -265,9 +270,10 @@ cards:
             highlight: "Safeguard American Voter Eligibility (SAVE) America Act, which requires individuals to present proof of citizenship to register to vote"
     verification:
       status: verified
-      textHash: "b5d77f992045"
+      textHash: "b2c8561d9d07"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the editor asked what supporters want when someone does not answer. The groups suing Texas (LULAC and Common Cause, for whom the Campaign Legal Center acts) want more investigation by the state, and voters kept or put back until it is proved that they are not citizens.'
         - 'Argue the point (2026-12-22): ends on the evidence in the Kansas card.'
         - 'Holder check (2026-12-22): voting-rights groups accept removing confirmed non-citizens; they object to treating silence as proof (joint comment on North Carolina rules, January 2026; Campaign Legal Center and others, letter to Texas, August 2024). Michigan, under a Democratic secretary of state, does cancel people who do not answer, after its own review of their records.'
         - 'Hostile review (2026-12-21): Texas already let voters fix errors and mailed notices, so these two remedies now ask for more than Texas did. The editor should confirm that silence should not end a registration.'
