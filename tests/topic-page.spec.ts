@@ -652,9 +652,9 @@ test('a closed slideshow viewpoint previews its graphs, and a graph opens the ro
   // A graph on each of its first seven cards; its conclusion is a card of text.
   const thumbs = row.locator('.sv-walk__thumb');
   await expect(thumbs).toHaveCount(7);
-  await expect(thumbs.nth(3)).toContainText('4. A safe route lets Britain choose who comes');
+  await expect(thumbs.nth(3)).toContainText('4. Safe routes let Britain choose who comes');
   await thumbs.nth(3).click();
-  await expect(row.locator('.sv-deck__outline-item[aria-current]')).toContainText('A safe route lets Britain choose who comes');
+  await expect(row.locator('.sv-deck__outline-item[aria-current]')).toContainText('Safe routes let Britain choose who comes');
   await expect(row.locator('.sv-deck__card').nth(3)).toBeInViewport();
 });
 
