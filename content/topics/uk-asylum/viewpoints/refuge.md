@@ -68,14 +68,14 @@ Britain should open more safe routes, with many more places than the hundreds th
 
 It should let people work while they wait, and spend what it takes to get decisions right first time, and quickly.
 
-People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now, and that's hard to change when a country won't take its people back. But returns probably help where claims are weak.
+People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now. But returns probably help where claims are weak. Once Britain refused nearly all Albanian claims and sent people home, the number of Albanians crossing stayed low. It had already fallen sharply before that.
 
-Once Britain refused nearly all Albanian claims and sent people home, the number of Albanians crossing stayed low. It had already fallen sharply before that, so returns weren't the only cause.
+Most Sudanese and Eritrean claims are strong, and those people need protection.
 
-But most Sudanese and Eritrean claims are strong, and those people need protection. Leaving the European Convention on Human Rights wouldn't change that, because the Refugee Convention would still bar sending them back to danger.
+Leaving the European Convention on Human Rights wouldn't change that, because the Refugee Convention would still bar sending them back to danger. It could also cost Britain its police cooperation with the EU.
 
-Leaving, and rewriting other laws too, might make it easier to send them to another country. But that country has to agree to take them. France took back only about 4% of the people who crossed, under a deal that has since ended. And leaving could cost Britain its police cooperation with the EU.
+Sending them to another country only works if one agrees. France took back only about 4% of the people who crossed, under a deal that has since ended.
 
-Safe routes won't end the crossings while most people who need protection can't get a place on one. People who cross and turn out to be refugees are still owed protection.
+Yes, safe routes won't end the crossings while most people who need protection can't get a place on one. But people who cross and turn out to be refugees are still owed protection.
 
 Britain should also help refugees near the wars they fled, where each pound can reach more people. But that can't replace a fair hearing for people who are already here. Britain has promised not to send refugees back to danger, and it can't keep that promise without finding out who is a refugee.

@@ -51,9 +51,10 @@ cards:
               - the relative magnitudes suggest that internal norms (identified in the immigrant regressions) account for approximately a quarter to a third of the overall impact of the plough on gender roles.
     verification:
       status: verified
-      textHash: "6b40a62b1da5"
+      textHash: "06c58f0343eb"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended by saying that most of the difference does not last. It now concedes that and ends on the part that does. No facts cut.'
         - 'The bridge from "home-country cultures differ" to "the people who come from there differ": a card of quotes, each a study of immigrants'' children who grew up under the same laws and markets as everyone else. (1) Fernández and Fogli (AEJ: Macroeconomics 2009, abstract from aeaweb.org): second-generation American women''s work and fertility are explained by their country of ancestry''s past female labour-force participation and fertility, "even after controlling for education and spousal characteristics". The text: "how much immigrants'' daughters worked, and how many children they had, followed their parents'' home countries". (2) Giuliano (JEEA 2007, abstract via RePEc): second-generation immigrants'' living arrangements in the US in 1970 and 2000 duplicate "the European pattern"; the paper is about young adults living with their parents. (3) Algan and Cahuc (AER 2010): inherited trust "is significantly influenced by the country of origin", and trust in the source country in 2000 correlates with the trust of "fourth generation immigrants" (their Table III; "even four generations on"). (4) Alesina, Giuliano and Nunn (QJE 2013, abstract via RePEc): children of immigrants in Europe and the US with "a heritage of traditional plough use exhibit less equal beliefs about gender roles".'
         - 'Concessions, in the text: cultures change. Alesina, Giuliano and Nunn find the plough''s effect on second-generation women''s work "much smaller" than across countries, internal norms being "approximately a quarter to a third" of the whole (quoted from their 2011 NBER paper; the QJE text is paywalled). Algan and Cahuc say such beliefs are not "completely invariant". The Dutch study (Kalmijn and Kraaykamp 2018) finds friends and neighbours from the majority make migrants'' children more liberal. "But the change takes generations" is the case''s reading of these: the effect is reduced, not gone, in the second generation, and trust still tracks the homeland in the fourth.'
         - 'Every study here is American or Dutch; none measures migrants in Britain. That movers may differ from those who stay is conceded in card 4, beside the polls it bears on.'
@@ -240,7 +241,7 @@ cards:
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight: Middle Eastern and North African foreign nationals were three times more likely to be convicted of sex crimes than Britons, and sub-Saharan Africans were two times more likely, according to the analysis.
-      - phrase: "The analysts call the Afghan figure uncertain, because a few serial offenders could skew it"
+      - phrase: 'the Afghan figure is uncertain, because a few serial offenders could skew it'
         quotes:
           - id: telegraph-2026-economist-says-rate-uncertain
             highlight: 'However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."'
@@ -254,9 +255,10 @@ cards:
         href: "#chart-conviction-rates-by-origin/nationality-not-heritage-or-status"
     verification:
       status: verified
-      textHash: "e86e8cfdd922"
+      textHash: "ce3a41ae510c"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the caveats are now one passage, and the card ends on why they support limits by country. No facts cut.'
         - 'Round 7 (review 5, B5, W2, W3). (1) "Different outlooks on women can show in how some men treat them" is now stated as the case''s belief ("This case holds"): no source links home-country outlooks to offending. (2) The Pakistani-nationals sentence is cut, as the reviewer proposed and the round-6 brief allowed ("or not at all"): it explained who the figures leave out, not why Pakistani citizens, recent arrivals, are convicted of all offences at 0.81 times the British rate, unadjusted for age. An age-adjusted sex-offence rate for Pakistani nationals would settle it (the Ministry of Justice data the Information Commissioner ordered released; the chart''s detailed-figures-withheld subtlety). (3) The narrowing of the gap while foreign nationals'' share of adults grew by about half is conceded in the text without a reply; sex-offence rates by nationality for 2023–25 would show which groups it came from. (W2) "Across all offences" now qualifies Indians and Chinese. (W3) "The analysts call the Afghan figure uncertain", as The Economist said of "the number".'
         - 'Offending as one sign that some cultures differ in ways that harm Britain: the sex-offence rates by nationality (The Economist''s analysis of Ministry of Justice data, age- and sex-standardised, 2020–22), with the sources'' own concessions in the text: the analysts call the figure "still uncertain", and foreign nationals'' sex-offence rate fell from 1.8 to 2.0 times the British rate in 2012–15 ("about twice") to 1.2 times in 2024.'
         - 'Round 6, now cut from the text (see above): the Pakistan figures, resolved in the text as the editor asked: Pakistani nationals are under-represented in convictions (Migration Observatory), but the figures go by citizenship, so naturalised and British-born people of Pakistani heritage count as British (the chart''s nationality-not-heritage-or-status observation, which says Pakistani citizens'' rate "says nothing about the offenders of Pakistani heritage described in the inquiries"). "Like many grooming offenders" points to card 5, whose sources call them British Pakistani. The low rate is therefore not presented as counter-evidence. Indians and Chinese, also under-represented, are kept as the plain concession.'

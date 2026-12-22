@@ -6,11 +6,11 @@ Skilled workers from abroad pay in far more than they take out, and immigration 
 
 ### Immigration has probably made rich countries more productive
 
-Across rich countries, migrants raise income per person over the long term, mostly by making workers more productive. A later IMF study warned that estimates like this may be too high, but still found a positive effect.
+Across rich countries, migrants raise income per person over the long term, mostly by making workers more productive.
 
 One reason may be the ideas and companies that migrants create. In the United States, immigrants are 16% of inventors but wrote 23% of patents. In Britain, 42% of the founders of the 100 fastest-growing firms were born abroad, against about 16% of the population.
 
-In Britain, the budget watchdog finds that more migration makes the economy bigger, but has only a small effect on income per person, up or down. So the gain for Britain isn't certain, but there's little sign that immigration makes people here poorer on average.
+Yes, the gain may be smaller than that. A later IMF study warned that estimates like it may be too high, and Britain's budget watchdog finds only a small effect on income per person, up or down. But the IMF study still found a positive effect, and the watchdog finds that more migration makes the whole economy bigger.
 
 ### Skilled workers outside health and care pay far more in than they take out
 

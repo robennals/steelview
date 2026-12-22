@@ -30,19 +30,15 @@ Britain is refusing more claims too. The share granted at first decision fell fr
 
 But the number on asylum support has fallen by only a quarter, because most are now waiting for an appeal or have been refused.
 
-### Faster decisions only help if appeals and returns keep up
+### Appeals and returns are the next things to fix
 
-The wait has now moved to appeals. About two in five asylum appeals decided by a judge succeed, so decisions have to be right as well as fast.
+The wait has now moved to appeals. About two-thirds of people refused in 2024-25 went on to appeal, and about two in five asylum appeals decided by a judge succeed. So decisions have to be right as well as fast.
 
 A Bill now before Parliament would replace the appeals tribunal with a new body. The government says that would make it easier to recruit more decision-makers and cut delays. The Bill would also change how judges weigh family life, without leaving the ECHR.
 
-A lawyer who advises leaving the ECHR thinks limits like these would probably be ruled incompatible with it.
+Returns have to rise as well. In the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed. Asylum-related returns rose to 12,568 the next year, the most on record. That's progress, but it's still far too few.
 
-This Bill hasn't been tested yet. But in 2017 the Supreme Court ruled against deporting people before their appeals, and that policy restarted only in 2023, for countries with suitable video links. So a court can hold up a reform like this, though it needn't end it.
-
-Returns have to rise as well. In the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed. Asylum-related returns rose to 12,568 the next year, the most on record, but that's still far too few. About two-thirds of people refused in 2024-25 went on to appeal.
-
-The Bill's own assessment expects that 55% of people refused on family-life grounds may still not leave.
+Yes, the Bill hasn't been tested. A lawyer who advises leaving the ECHR thinks limits like these would probably be ruled incompatible with it. But a court can hold up a reform without ending it. The Supreme Court ruled in 2017 against deporting people before their appeals, and that policy restarted in 2023, for countries with suitable video links.
 
 ### Most late claims aren't made on human rights grounds alone
 
@@ -68,8 +64,8 @@ The risks are clearer. Leaving would give the EU a ready reason to end police an
 
 Britain should finish what it has started. It should decide claims fast, refuse the weak ones and return the people it refuses. It should finish changing its own laws on appeals and family life, and tighten its law on slavery referrals. And it should stay in the ECHR while it does.
 
-This plan has limits. The deal with Albania probably helped because most Albanian claims failed and people could be sent home. Where a country won't take its people back, this plan has no proven way to make it. Studies in the EU found that formal returns deals did little to raise returns.
+Protection should last only as long as the danger does. Britain now gives most new refugees only 30 months' protection, renewed only if it's still unsafe to go home, and it should keep that rule. After Syria's government fell, the share of Syrians granted protection dropped from 98% to 10% in a year.
 
-It also won't stop Sudanese and Eritreans, the two largest groups now crossing, most of whom are granted protection. Britain has a duty to protect people in danger. But it now gives most new refugees only 30 months' protection, renewed only if it's still unsafe to go home, and it should keep that rule.
+Yes, this plan has limits. Some countries won't take their people back, and studies in the EU found that formal returns deals did little to raise returns. It also won't stop Sudanese and Eritreans, the two largest groups now crossing, most of whom are granted protection.
 
-Danger can pass. After Syria's government fell, the share of Syrians granted protection dropped from 98% to 10% in a year. But a review only helps if people who are no longer at risk then go home, so this also depends on getting returns working.
+But Britain has a duty to protect people in danger, and leaving the ECHR wouldn't let it send them back either. What it can do is return far more of the people who have no right to stay, without the risks of leaving.

@@ -133,7 +133,7 @@ cards:
       notes:
         - 'Voice pass (2026-12-21): "Neither party owns the late-ballot rule" became "aren''t simply a blue-state rule", which is what the list of states shows. No facts cut.'
         - Kansas legislated the same change, but a court has blocked it, so NCSL's 15 includes Kansas. The 15 is NCSL's expected count for November 2026, still above 2016's 13. The three 2025 changes were made by Republican-led legislatures. Counting military and overseas ballots, about 30 states accept some late ballots.
-  - heading: States would need to help voters get their ballots in on time
+  - heading: States can help voters get their ballots in on time
     visual:
       cite: "#chart-late-share-series/late-share-of-rejections"
       kind: series
@@ -158,7 +158,7 @@ cards:
         quotes:
           - id: inquirer-2026-late-mail-rejections-rising
             highlight: In Michigan’s primary earlier this month, more than 10,000 mail ballots were rejected for arriving after the state’s deadline of 8 p.m. on Election Day. That is nearly double the number of ballots rejected in 2024.
-      - phrase: Late ballots also rose in Washington, even though it gives them extra time
+      - phrase: 'late ballots also rose in Washington, even though it gives them extra time'
         quotes:
           - id: inquirer-2026-late-mail-rejections-rising
             highlight:
@@ -170,9 +170,10 @@ cards:
               - Washington | | ✓ | Must be received no later than the day before certification, which is 21 days after a general election and 14 days after a primary if postmarked on or before Election Day.
     verification:
       status: verified
-      textHash: "e11aa8778279"
+      textHash: "53d5205a0a2c"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card was mostly the cost of its own rule. It now argues that states can keep that cost small, concedes once, and answers with Washington. No facts cut. That voters would adapt is the assumption of the viewpoint, marked as a belief.'
         - 'Voice pass (2026-12-21): cut that late ballots were their smallest share of rejections in 2020, when most states had grace periods: it cuts against this case, but the text already said much else changed that year. The direct costs (12.1% to 26.9%, Nevada, Michigan) stay. "would add" became "would probably add".'
         - Shares are of rejected ballots; rejections were 1.2% of returned mail ballots in 2024. The Nevada 2% counts only Clark and Washoe's late ballots, so the statewide share is at least that large. Wisconsin, another Election Day state, saw late rejections rise from about 2,300 (47% of rejections) in spring 2023 to about 5,000 (78%) in its 2026 spring primary. The last sentence is what the viewpoint holds states owe; no source here measures whether early mailing or drop boxes cut late ballots.
   - heading: Big states can count most of their votes within a day

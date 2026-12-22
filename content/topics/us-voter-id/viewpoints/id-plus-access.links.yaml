@@ -129,22 +129,23 @@ cards:
             highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
           - id: electoral-commission-2003-ni-register-drop-reasons
             highlight: "the removal of the practice of carrying names forward from the previous register for a period of one year"
-      - phrase: A national study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points
+      - phrase: a national study found no clear effect, within about 3 points either way
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
               - "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
               - "we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
-      - phrase: "A government study found falls of 2 to 3 points in two states"
+      - phrase: "a government study found falls of 2 to 3 points in turnout in two states"
         quotes:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight:
               - "by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
     verification:
       status: verified
-      textHash: "8999b2cf5378"
+      textHash: "18c7d17bb70d"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card opened with how rare the fraud is and ended on turnout falls. It now opens with how few people lack ID, and concedes once. No facts cut.'
         - '"Just over 1%" and the outdated-licence group are shown by the card''s chart. The card now concedes in its text how rarely impersonation is found in the US (Levitt), and the Chicago example was cut: the court''s own words say the election judges took part, so it does not show what an ID check would have stopped.'
         - The Northern Ireland fall is measured from 1983, before even the 1985 plain-ID rule, and the Electoral Commission says the measures' impact cannot be assessed accurately; the card says only that it fell once photo ID and a cleaner register followed plain ID, not which measure did it. The 3-point bound is the study's 95% interval for turnout; GAO found falls of 1.9 to 3.2 points in Kansas and Tennessee.
         - "Voice pass (2026-12-21): cut the police suspicion under the plain-ID rule. The text now says \"ID rules\", since the Northern Ireland fall is measured from before the 1985 plain-ID rule."
@@ -292,18 +293,6 @@ cards:
         quotes:
           - id: scotus-2008-crawford-free-id-no-impersonation
             highlight: "the State offers free photo identification to qualified voters able to establish their residence and identity."
-      - phrase: Most Americans back proof of citizenship from every new registrant
-        quotes:
-          - id: gallup-2024-84-percent-favor-photo-id
-            highlight: "providing proof of citizenship when registering to vote for the first time (83%)"
-      - phrase: The federal records check already runs in 26 states
-        quotes:
-          - id: npr-2026-sauer-says-order-hinders-checks
-            highlight: "In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states, and has flagged 28,635 as potential noncitizens."
-      - phrase: fewer than half of Republican backers were confident in 2026 that non-citizens would be stopped
-        href: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
-      - phrase: even photo ID on its own fell short in the Senate in 2026
-        href: "#chart-senate-votes/national-bills-stalled"
       - phrase: some of the 21 million citizens without papers in easy reach
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
@@ -340,9 +329,10 @@ cards:
               - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
     verification:
       status: verified
-      textHash: "a529537dc992"
+      textHash: "963ebc59ad29"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): two passages of costs, each answered, replace five paragraphs. Cut: that most Americans back proof of citizenship (an earlier card says so), that the federal records check already runs in 26 states without reassuring most Republican backers, and that photo ID alone fell short in the Senate in 2026.'
         - The bargain "answers each side's main doubt", not the safeguard each side asked for - most Republican voters asked for papers (card 7), and the bargain gives a records check instead. The costs paragraph rests its case on the 21 million alone; the finding that voters trust results less under rules they oppose is card 3's, and here it would cut both ways, since most voters back papers.
         - The 2026 Senate vote was on S. 5271, a photo-ID-only bill, which got 52 votes against the 60 needed to end debate. The bargain covers ID at the polls only; whether mail voters should give ID is for the editor.
         - "Voice pass (2026-12-21): conclusion cut from 509 words. Cut: Carter–Baker's \"best efforts\" on proof of citizenship, the 89% of Democrats who back early voting, the eight of 10 strict-ID states that offer it, and provisional ballots for flagged registrants. That one party's rules look unfair to the other, and that a joint deal has a better chance, are marked \"we think\"; no source tests them. HAVA passed the House 356-48 and the Senate 92-2, and asked ID only of some first-time voters who registered by mail (52 U.S.C. §21083(b)). Fewer than half of Republican backers is 45%, up from 35% in 2024. The dissent was by Tom Daschle, joined by Spencer Overton and Raul Yzaguirre."

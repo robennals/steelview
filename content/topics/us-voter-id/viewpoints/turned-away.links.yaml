@@ -156,11 +156,11 @@ cards:
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed. Just under 2% of voting-age American citizens, or over 3.8 million people, lack ANY form of DPOC."
-      - phrase: A national study found no fall for any group
+      - phrase: 'a national study found no fall for any group'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight: "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
-      - phrase: the true overall effect could be a fall or a rise of up to 3 points
+      - phrase: no clear effect overall, within about 3 points either way
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight: "we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
@@ -173,15 +173,16 @@ cards:
               - "In Kansas, the turnout effect among registrants who were 18 years old in 2008 was 7.1 percentage points larger in size than the turnout effect among registrants between the ages of 44 and 53."
               - "turnout was reduced among African-American registrants by 3.7 percentage points more than among Whites in Kansas"
               - "In Kansas, the reduction in turnout for people registered to vote within 1 year prior to Election Day 2008 was 5.2 percentage points larger in size than for people registered to vote for 20 years or longer prior to Election Day 2008."
-      - phrase: A government study found falls of 2 to 3 points in Kansas and Tennessee
+      - phrase: 'a government study found falls of 2 to 3 points in Kansas and Tennessee'
         quotes:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
     verification:
       status: verified
-      textHash: "b17e86e829c8"
+      textHash: "cc90c3a9fdab"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the evidence against now comes once, after the evidence for, and is answered. No facts cut.'
         - The survey of documents was commissioned by voting-access groups. GAO found no such extra fall among Hispanic or Asian American registrants. "Young" rests on the Kansas and Tennessee turnout study.
         - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
         - "Hostile review (2026-12-21): the old heading joined two rules whose burdens fall on different groups; the card now gives the gap for Black voters in Kansas, and the same turnout range as the other viewpoints."

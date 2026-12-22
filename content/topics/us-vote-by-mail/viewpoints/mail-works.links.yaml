@@ -219,17 +219,14 @@ cards:
               - 'The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.'
       - phrase: about two-thirds of the elections that were thrown out involved mail or absentee ballots
         href: "#chart-voided-elections/most-voidings-absentee"
-      - phrase: Each was for a local or state office, apart from one seat in Congress
-        quotes:
-          - id: cbs-2024-ganim-wins-bridgeport-rerun
-            highlight: because of allegations of absentee ballot box stuffing during a Democratic primary
-          - id: nc-board-of-elections-2019-cd9-absentee-fraud
-            highlight: the 2018 General Election for North Carolina’s 9th Congressional District was corrupted by fraud, improprieties, and irregularities so pervasive that its results are tainted
+      - phrase: 'none of them was in Oregon, Washington, Colorado or Utah'
+        href: "#chart-voided-elections/most-voidings-absentee"
     verification:
       status: verified
-      textHash: "4eac83a88448"
+      textHash: "090171498298"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): most of the card was about fraud that the checks miss. It now concedes that once, and answers it with the states that vote by mail. Cut: that all but one of those elections were for local or state office.'
         - 'Hostile review (2026-12-21): the 47 million mail ballots counted in 2024 were cut, since scale does not answer how much fraud goes unseen; the card now points to the rules the conclusion proposes.'
         - 'Voice pass (2026-12-21): cut "each was found and the result thrown out, and several were rerun" (it only restates what a voided election is) and Paterson''s all-mail 2020 election, one more local case whose fraud charges were later dropped.'
         - '"These checks don''t stop every scheme" concedes that these schemes got past the envelope checks and were exposed later, by an investigation, an election challenge or a paper trail. The voided-elections chart is this report''s hand count of Heritage''s file, a sample: 21 of 32 voided elections involved absentee or mail ballots, 1992–2023, all local or state-legislative races and one congressional seat (North Carolina''s 9th, 2018). The 2024 count is scale, not a rate set against the cases. Paterson''s fraud charges were later dropped.'
@@ -328,14 +325,8 @@ cards:
         quotes:
           - id: pew-trusts-2016-colorado-costs-fell-voters-satisfied
             highlight: establishing voter service and polling centers where any voter in a county can cast a ballot—either early or on Election Day
-      - phrase: 'Many voters, especially Republicans, also don''t trust the mail count'
+      - phrase: 'Many voters, especially Republicans, don''t trust the mail count'
         href: "#chart-pew-count-by-mode/mail-confidence-by-party"
-      - phrase: In states that require an excuse, only 22% of Republicans even want to let any voter vote by mail
-        href: "#chart-support-by-state-rule/support-higher-where-used"
-      - phrase: Voters trust results less when they oppose the rules
-        quotes:
-          - id: election-law-blog-2026-rule-agreement-shapes-confidence
-            highlight: Observational and experimental analyses consistently reveal that voters are less likely to express confidence in election results conducted using procedures they oppose.
       - phrase: let voters track their ballot online
         quotes:
           - id: npr-2024-ballot-tracking-and-drop-box-security
@@ -348,7 +339,7 @@ cards:
         quotes:
           - id: carter-baker-2005-absentee-ballots-largest-fraud-risk
             highlight: The practice in some states of allowing candidates or party workers to pick up and deliver absentee ballots should be eliminated.
-      - phrase: they let each voter see that their ballot arrived and was accepted
+      - phrase: 'These rules let each voter see that their ballot arrived and was accepted'
         quotes:
           - id: npr-2024-ballot-tracking-and-drop-box-security
             highlight: getting notifications when their ballot has arrived back at the elections office, and whether it's been accepted.
@@ -364,8 +355,9 @@ cards:
             highlight: Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
     verification:
       status: verified
-      textHash: "171d0f7756a0"
+      textHash: "938cef9d0341"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the costs are now one passage with an answer. Cut: that only 22% of Republicans in excuse states back mail voting for all, and that voters trust results less when they oppose the rules. "States decide" gives the first.'
         - 'Voice pass (2026-12-21): cut from about 330 words to 250: the repeat of the voided-elections count, that support is highest where every voter is mailed a ballot, and that most states already offer tracking and cure. "Worth those costs" and "worth that too" became one "We think".'
         - The weighing ("We think the extra votes are worth these costs") is a value, stated as one; the secrecy-or-access and more-voters-or-agreed-rules cruxes carry it. The 22% is Pew's August 2025 figure for Republicans in states requiring an excuse; Clinton's study (APSR, 2026) finds the rule effect largest for voter ID and among Republicans and independents. The rules named are the ones a source here describes; none is shown by a study to raise trust or cut fraud, which the text concedes. Drop boxes were also attacked in 2024 (incendiary devices in Portland and Vancouver, Washington, damaged hundreds of ballots; same NPR page). "A Congress that may impose it may as readily end it" is the reason for state adoption, a reading of Congress's power, not an empirical claim; it replaces round 3's reason (voters trust results less under rules they oppose), which cut against mailing every voter a ballot where most voters oppose it.

@@ -24,7 +24,7 @@ cards:
             highlight:
               - migrants do significantly increase income per capita in advanced economies, mostly by raising labor productivity
               - over the long term
-      - phrase: "A later IMF study warned that estimates like this may be too high, but still found a positive effect"
+      - phrase: 'A later IMF study warned that estimates like it may be too high'
         quotes:
           - id: imf-2020-migration-gains-may-be-overstated
             highlight:
@@ -40,17 +40,28 @@ cards:
             highlight: Among the 219 founders and co-founders behind this year’s companies, 91 – or 42% – were born overseas.
           - id: entrepreneurs-network-2025-foreign-born-16-percent-of-population
             highlight: the foreign-born population of the United Kingdom stood at around 16% in 2023
-      - phrase: "the budget watchdog finds that more migration makes the economy bigger, but has only a small effect on income per person, up or down"
+      - phrase: 'Britain''s budget watchdog finds only a small effect on income per person, up or down'
         quotes:
           - id: obr-2024-high-scenario-net-migration-515000
             highlight: GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged
           - id: obr-2026-gdp-per-person-effect-uncertain
             highlight: Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction
+      - phrase: 'the IMF study still found a positive effect'
+        quotes:
+          - id: imf-2020-migration-gains-may-be-overstated
+            highlight:
+              - 'estimated positive effects of immigration'
+      - phrase: 'more migration makes the whole economy bigger'
+        quotes:
+          - id: obr-2024-high-scenario-net-migration-515000
+            highlight:
+              - 'GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged'
     verification:
       status: verified
-      textHash: "97d5f6a54be5"
+      textHash: "73d6a0bf2403"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended on doubt. The doubts are now in one passage, with the answer after them. No facts cut.'
         - The IMF result is Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010. The card no longer gives their "up to 2%", which is the top of their range; it states only the direction, which the article states without qualification.
         - The 147-country cross-section (Ortega and Peri) is cut, since its size was judged implausible and it covers mostly poorer countries.
         - The OBR's 2024 figure is its high-migration scenario (200,000 more a year) with migrants as productive and as likely to work as residents; total GDP is also higher in its other two cases (1% and 2.2%).

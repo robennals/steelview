@@ -14,11 +14,13 @@ Claims did fall by a fifth in the year to June 2026, and crossings fell sharply 
 
 ### Some nationalities that claim asylum are convicted far more often than Britons
 
-In 2021, Iraqi, Afghan and Iranian citizens were cautioned or convicted at between four and six and a half times the British rate, though Syrians were close to it. These figures leave out Eritreans and Sudanese, the two largest groups now crossing.
+In 2021, Iraqi, Afghan and Iranian citizens were cautioned or convicted at between four and six and a half times the British rate.
 
-They also don't allow for age or sex. The Economist did, and found Afghans were convicted of sex offences at seven times the British rate, but calls that figure uncertain.
+For sex offences, age doesn't explain the gap. The Economist allowed for age and sex, and still found Afghans were convicted of sex offences at seven times the British rate, though it calls that figure uncertain.
 
-No statistics record who had claimed asylum, so we can't say how often asylum seekers themselves offend. But Britain should be able to choose who comes, and small boats take that choice away.
+Yes, this isn't true of every group. Syrians were close to the British rate, and the figures leave out Eritreans and Sudanese, the two largest groups now crossing. No statistics record who had claimed asylum, so we can't say how often asylum seekers themselves offend.
+
+But Britain should be able to choose who comes, and small boats take that choice away.
 
 ### People on small boats have already reached a safe country
 
@@ -48,11 +50,9 @@ Tighter rules inside the ECHR could get stuck in court. A lawyer advising the Co
 
 In December 2022, Britain signed a returns deal with Albania. It then began refusing nearly all Albanian claims and sending people home. Albanian asylum claims, by every route, fell from their 2022 peak, and by 2026 they were the lowest since 2012.
 
-Claims and crossings had both already fallen sharply before the deal, but it probably helped keep them low.
+Albanians could be sent home. Most people crossing now can't be, because they are granted protection, so Britain needs a safe third country to send them to.
 
-Britain did this inside the ECHR, because Albanians could be sent home. Most people crossing now can't be, because they are granted protection. They would need a safe third country instead.
-
-The Supreme Court blocked the Rwanda plan because Rwanda might have sent refugees back to danger. It relied on human rights law and British Acts.
+Yes, claims and crossings had both already fallen sharply before the deal. But it probably helped keep them low. We think fewer people come when they expect to be sent back.
 
 ### So Britain should bar these claims, remove those who come, and leave the ECHR
 
@@ -60,14 +60,15 @@ We think a government's first duty is to its own people, and that includes decid
 
 If crossing always ended in removal, we think people would stop crossing, and few would ever need to be removed. That matters, because an enforced return cost about £48,800 in 2024/25.
 
-This is a prediction. No country has yet shown that removal to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back at sea. Britain has dropped that idea because it's rarely safe in the Channel.
+Two things have to change to make that possible.
 
-A bar isn't enough by itself either. Under a 2023 law, many claims were simply put on hold, and Rwanda took no asylum seekers. Most people crossing can't be sent home, because six in ten small-boat arrivals since 2018 who got a decision were granted protection.
+- **A safe country must agree to take people in large numbers.** Most people crossing can't be sent home, because six in ten small-boat arrivals since 2018 who got a decision were granted protection.
+- **Britain must leave the ECHR,** so that its laws can't be challenged in court for breaching it. Britain can lawfully do that while staying in the Refugee Convention. It must also rewrite the Acts that put the Refugee Convention into British law, because the Supreme Court relied on those too when it stopped the Rwanda plan.
 
-So the plan only works if a safe country agrees to take people in large numbers. France took back only about 4% of the people who crossed between September 2025 and June 2026, under a deal that has since ended.
+Parliament would then decide which countries are safe, instead of judges. Britain would still be bound by the Refugee Convention's ban on sending refugees back to danger.
 
-It also needs laws that can't be challenged in court for breaching the ECHR. That means leaving it, which Britain can lawfully do while staying in the Refugee Convention. It also means rewriting the Acts that put the Refugee Convention into British law, because the Supreme Court relied on those too when it stopped the Rwanda plan.
+Yes, no country has shown that removal to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back at sea, which is rarely safe in the Channel. France took back only about 4% of the people who crossed between September 2025 and June 2026, under a deal that has since ended.
 
-Parliament would then decide which countries are safe, instead of judges. Britain would still be bound by the Refugee Convention's ban on sending refugees back to danger, and it would be up to Parliament to keep to it.
+But Britain has never tried removing everyone who crosses. Rwanda took no asylum seekers, so that plan was never tested.
 
 Leaving has a price. The EU could end police cooperation with Britain, and people disagree about whether leaving would breach the Good Friday Agreement. We think it's worth it, so that a Parliament voters can dismiss decides who stays.

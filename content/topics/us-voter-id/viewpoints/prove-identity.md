@@ -56,9 +56,9 @@ A better rule would take people's papers once, at the counter, and help them get
 
 In Northern Ireland in the early 1980s, voting in other people's names was organized. Once voters had to show ID and the voter list was cleaned up, it declined sharply, with no evidence of lower turnout. Nobody can say which change did what.
 
-Few cases are found in the US now, and a national study found that strict ID laws had no effect on fraud. But someone who votes in another person's name may never be noticed. We think it's worth checking, because just over 1% of adult citizens have no photo ID.
+Showing ID asks little of most people. In the US, just over 1% of adult citizens have no photo ID. A national study found no clear effect on turnout from strict ID laws, within about 3 points either way.
 
-The same study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points. A government study found falls of 2 to 3 points in two states.
+Yes, few cases are found in the US now. The same study found that strict ID laws had no effect on fraud, and a government study found falls of 2 to 3 points in turnout in two states. But someone who votes in another person's name may never be noticed. We think that makes it worth checking.
 
 ### So new voters should prove citizenship, and voters at the polls should show photo ID
 

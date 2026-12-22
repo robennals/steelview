@@ -40,9 +40,9 @@ By that November, after counties redesigned envelopes and explained the rule to 
 
 About 21 million adult citizens can't easily get to a birth certificate, passport or citizenship certificate, and 3.8 million don't have any of these at all. People of color are more likely to be in this position (11%) than white citizens (8%).
 
-It's less clear how much strict photo ID laws reduce turnout. A national study found no fall for any group, though the true overall effect could be a fall or a rise of up to 3 points.
+Photo ID laws can fall unevenly too. On turnout, a government study found falls of 2 to 3 points in Kansas and Tennessee. In Kansas, turnout fell more among young and newly registered voters, and more among Black voters than white ones.
 
-A government study found falls of 2 to 3 points in Kansas and Tennessee. In Kansas, turnout fell more among young and newly registered voters, and more among Black voters than white ones.
+Yes, a national study found no fall for any group, and no clear effect overall, within about 3 points either way. But an average can hide what happens in one state, and we don't think a rule is fair if it keeps some eligible citizens from voting.
 
 ### States shouldn't cancel a registration just because a record flags it
 

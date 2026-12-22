@@ -343,7 +343,7 @@ cards:
             highlight:
               - Although the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
               - available data suggest that such arrivals had already fallen sharply prior to the December 2022 announcement of the agreement
-      - phrase: most Sudanese and Eritrean claims are strong
+      - phrase: 'Most Sudanese and Eritrean claims are strong'
         quotes:
           - id: home-office-2026-sudan-eritrea-highest-grant-rates
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
@@ -359,7 +359,7 @@ cards:
             highlight: In 2026, the Regional Refugee Response Plan calls for USD 1.6 billion to support 5.9 million refugees and their host communities
           - id: migration-observatory-2026-hotel-170-vs-27-a-day
             highlight: In 2024/25, the average daily cost of housing an asylum seeker in a hotel can be estimated at £170 per person, compared to £27 for other types of accommodation
-      - phrase: leaving could cost Britain its police cooperation with the EU
+      - phrase: 'It could also cost Britain its police cooperation with the EU'
         quotes:
           - id: caj-2025-eu-could-terminate-tca-part-on-withdrawal
             highlight: the UK’s withdrawal from the ECHR would have serious consequences for the EU-UK post-Brexit policing and criminal justice cooperation arrangements.
@@ -373,10 +373,6 @@ cards:
             highlight: "to number in the hundreds at first"
       - phrase: "Most aren't recorded as leaving now"
         href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
-      - phrase: "Leaving, and rewriting other laws too, might make it easier to send them to another country"
-        quotes:
-          - id: lord-wolfson-2025-stringent-regime-outside-echr
-            highlight: "a stringent regime could be pursued outside of the ECHR, while remaining within the Refugee Convention"
       - phrase: "France took back only about 4% of the people who crossed, under a deal that has since ended"
         quotes:
           - id: migration-observatory-2026-1100-returned-to-france-4pc
@@ -385,9 +381,10 @@ cards:
             highlight: "is no longer processing new cases"
     verification:
       status: verified
-      textHash: "494922d196dc"
+      textHash: "0fdc75a1487e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): shorter, with the doubt about the crossings answered in one place. Cut: that leaving the ECHR and rewriting other laws might make removal to another country easier, which "Bar and remove" argues.'
         - "Hostile review (2026-12-21): the text now answers removal to a safe third country, says that most refused people are not recorded as leaving, and says that Albanian crossings had fallen sharply, not begun to fall. \"Many more places than the hundreds\" replaced \"enough places to match the need\", which conflicted with a yearly cap. How many places is for the editor."
         - 'Voice pass (2026-12-21): "plausibly helps" became "probably helps"; the evidence is Albania alone, a low-grant country with a long record of taking people back, and the text says the fall began earlier. That safe routes won''t end the crossings is still conceded. "Each pound can reach more people" rests on the UN appeal for Sudan (under a dollar a day for each person, host communities included) against £27 a day for the cheapest housing here. That help abroad can''t replace a hearing is the holder''s value.'
         - The Syrian schemes averaged about 3,000 people a year. The text gives them as an example of a selective route, not as a target; the scale this viewpoint proposes is the editor's decision.

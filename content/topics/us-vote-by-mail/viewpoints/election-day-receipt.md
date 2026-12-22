@@ -34,13 +34,15 @@ This is already the normal rule. In 2020, 21 states counted late ballots. Now 15
 
 Late ballots aren't simply a blue-state rule. The states that still count them include Texas, Alaska and Mississippi as well as California and New York.
 
-### States would need to help voters get their ballots in on time
+### States can help voters get their ballots in on time
 
-An earlier deadline has a real cost. In 2024, 1.2% of returned mail ballots were rejected, and about 18% of those had arrived too late. An earlier deadline would probably add to them. In Nevada in 2024, about 2% of mail ballots reached its two biggest counties in the four days after Election Day.
+Few mail ballots are lost to lateness. In 2024, 1.2% of returned mail ballots were rejected, and about 18% of those had arrived too late.
 
-Slower mail makes this worse. In 2026 primaries, late rejections nearly doubled in Michigan, which has an Election Day deadline. Late ballots also rose in Washington, even though it gives them extra time.
+States can keep that number small. They should send ballots out early, provide drop boxes, and tell voters clearly when to mail their ballots.
 
-So states with this deadline should send ballots out early, provide drop boxes, and tell voters clearly when to mail their ballots.
+Yes, an earlier deadline would probably add some late ballots. In Nevada in 2024, about 2% of mail ballots reached its two biggest counties in the four days after Election Day. In 2026 primaries, late rejections nearly doubled in Michigan, which has an Election Day deadline.
+
+But late ballots also rose in Washington, even though it gives them extra time. We think the answer to slow mail is to send ballots sooner, not to wait longer for them.
 
 ### Big states can count most of their votes within a day
 

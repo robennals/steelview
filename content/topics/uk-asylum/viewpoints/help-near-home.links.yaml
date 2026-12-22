@@ -269,9 +269,10 @@ cards:
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
     verification:
       status: verified
-      textHash: "2d516a3ea792"
+      textHash: "3f00bc3ea98f"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): reordered, so the card ends on its own point. Cut: that the safe country would have to agree, which the conclusion says.'
         - "Hostile review (2026-12-21): the heading no longer credits the returns with the fall, most of which came before the deal. The text now says what the example shows for this plan, as an inference."
         - 'Voice pass (2026-12-21): "plausibly a major reason" became "probably helped": the source says the deal could be a major driver, so the text says only that it helped, which the timing of refusals, returns and low claims also points to.'
         - The heading says far fewer claimed asylum, not that none did, and not that fewer came; Albanian claims fell to about their 2012 level, and the chart cannot show Albanians who come without claiming.
@@ -291,25 +292,21 @@ cards:
         quotes:
           - id: euronews-2026-france-pilot-no-new-cases
             highlight: "\"The government's pilot with France to remove asylum seekers in exchange for an equal number of legal migrants is no longer processing new cases,\" the Home Office said"
-      - phrase: under a 2023 law that barred claims, many were simply put on hold
-        quotes:
-          - id: home-office-2026-ima-put-claims-on-hold
-            highlight: Initial decisions could not be made for many asylum claims made on or after 7 March 2023 because they were put on hold under the terms of the Illegal Migration Act.
       - phrase: Australia's offshore camps didn't, until it also turned boats back
         quotes:
           - id: kaldor-centre-2021-first-phase-offshore-processing
             highlight: During the first phase (13 August 2012–18 July 2013), when offshore processing was implemented with the possibility of (deferred) settlement in Australia for people found to be refugees, more than 24,000 asylum seekers arrived in Australia by boat.
           - id: kaldor-centre-2021-arrivals-fell-after-interceptions
             highlight: the number of boat arrivals dropped dramatically after Australia began maritime interceptions
-      - phrase: Britain has dropped that idea because it's rarely safe in the Channel
+      - phrase: 'which is rarely safe in the Channel'
         quotes:
           - id: home-office-2022-boat-turnaround-policy-withdrawn
             highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
-      - phrase: Britain spent £715 million on the Rwanda scheme and that 2023 law
+      - phrase: 'Britain spent £715 million on the Rwanda scheme and a 2023 law that barred claims'
         quotes:
           - id: home-office-2024-rwanda-and-ima-715-million
             highlight: The table below shows the total Home Office spend to date on the Migration and Economic Development Partnership (MEDP) and the IMA up until June 2024 - £715 million.
-      - phrase: the Home Secretary put the cost of each return to France at about £56,000
+      - phrase: 'each return to France cost about £56,000'
         quotes:
           - id: euronews-2026-return-costs-56000-each
             highlight: Home Secretary Shabana Mahmood told MPs on 15 September that it cost the UK taxpayer an average of about £56,000 (€65,500) per migrant to return them.
@@ -323,19 +320,16 @@ cards:
             highlight: "During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda."
           - id: uk-supreme-court-2023-refoulement-barred-by-statute
             highlight: "Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR."
-      - phrase: "Britain is also cutting its aid budget"
+      - phrase: 'Britain cuts its aid budget'
         quotes:
           - id: fcdo-2026-aid-cut-from-0-7pc
             highlight: "In February 2025, the UK government took the decision to reduce ODA spending to 0.3 per cent of GNI by 2027 to fund an increase in defence spending"
-      - phrase: "the first year of support for refugees it resettles counts as aid too"
-        quotes:
-          - id: fcdo-2026-in-donor-refugee-costs-defined
-            highlight: "costs incurred in donor countries for providing basic assistance to asylum seekers and refugees from developing countries during the first 12 months of their stay"
     verification:
       status: verified
-      textHash: "afeae82beeed"
+      textHash: "6db25593fef6"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): half the card was a list of what makes the plan hard. It now says what the plan needs, and concedes once. Cut: that the 2023 law left many claims on hold, and that the first year of support for resettled refugees also counts as aid.'
         - 'Holder check (2026-12-22): no holder was found who would delay the bar until a country agrees, so that condition is gone. Whether one would agree is now a crux.'
         - 'Hostile review (2026-12-21): the settlement ban had run only 16 days in the count we cite, so the card uses the year of offshore camps instead.'
         - "Hostile review (2026-12-21): Rwanda had agreed to take people, so the text now says that the Supreme Court blocked the plan. For the editor: that the bar should start only once a country has agreed to take people, and that money saved here should be kept for refugees abroad, are positions added to answer the review."

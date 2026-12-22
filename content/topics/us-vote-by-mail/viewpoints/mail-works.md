@@ -54,9 +54,9 @@ The real number is probably higher, because people often don't report pressure a
 
 Every state checks the envelope before it counts the ballot inside. Thirty-two states compare the signature with the one on file. The others check in different ways, such as looking for a signature or requiring a witness.
 
-These checks don't stop every scheme. In one collection of proven fraud cases, about two-thirds of the elections that were thrown out involved mail or absentee ballots. Each was for a local or state office, apart from one seat in Congress.
+States can make cheating harder still, by banning campaign workers from handling ballots.
 
-Nobody knows how many schemes are never found. That's why states also need stronger rules, such as banning campaign workers from handling ballots.
+Yes, these checks don't stop every scheme, and nobody knows how many are never found. In one collection of proven fraud cases, about two-thirds of the elections that were thrown out involved mail or absentee ballots. But none of them was in Oregon, Washington, Colorado or Utah, which have voted mostly by mail for years.
 
 ### Few mail ballots are rejected, and most flagged ones get fixed
 
@@ -83,10 +83,8 @@ Every state should mail every registered voter a ballot, and keep places to vote
 - keep drop boxes fixed down, sealed, watched by camera and emptied by teams from both parties
 - ban campaign workers from handling ballots
 
-We found no study showing that these rules raise trust. But they let each voter see that their ballot arrived and was accepted, and they help catch cheating. In Bridgeport, Connecticut, a judge threw out a 2023 primary over mishandled ballots put into drop boxes, and the boxes' cameras helped expose it.
+These rules let each voter see that their ballot arrived and was accepted, and they help catch cheating. In Bridgeport, Connecticut, a judge threw out a 2023 primary over mishandled ballots put into drop boxes, and the boxes' cameras helped expose it.
 
-Some costs remain. A count with many mail ballots is slower, and someone who is pressured at home may not get to a polling place.
-
-Many voters, especially Republicans, also don't trust the mail count. In states that require an excuse, only 22% of Republicans even want to let any voter vote by mail. Voters trust results less when they oppose the rules, so this may lower some people's trust. We think the extra votes are worth these costs.
+Yes, some costs remain. A count with many mail ballots is slower, and someone who is pressured at home may not get to a polling place. Many voters, especially Republicans, don't trust the mail count, and we found no study showing that these rules raise trust. But we think the extra votes are worth these costs.
 
 Each state should decide this for itself, through its lawmakers or its voters, as Oregon did. Congress shouldn't impose it or ban it, because the rules would then swing for every state whenever its majority changed. And the Postal Service should carry every ballot a state mails.

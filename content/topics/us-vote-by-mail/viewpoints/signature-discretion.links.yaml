@@ -164,13 +164,13 @@ cards:
           - id: npr-2022-texas-mail-rejections-spiked
             highlight:
               - 'The surge in the rejection rate in March followed a voting law passed by Republicans in the state legislature in 2021 that created new ID requirements for mail ballots.'
-      - phrase: replaced signature matching with an ID number in 2021
+      - phrase: 'replaced signature matching with an ID number in 2021'
         quotes:
           - id: mit-election-lab-2024-georgia-sb202-id-number-check
             highlight:
               - the Republican-controlled General Assembly passed an omnibus reform bill known as the Election Integrity Act of 2021 (hereafter referred to as SB 202).
               - SB 202 altered verification for absentee applications and ballots from signature verification to use of a driver’s license or state ID number.
-      - phrase: At first, many voters missed the new field on the envelope
+      - phrase: 'at first many voters missed the new field on the envelope'
         quotes:
           - id: npr-2022-texas-mail-rejections-spiked
             highlight:
@@ -178,9 +178,10 @@ cards:
               - In many cases, voters completely missed the field on the ballot return envelope that requires either a partial Social Security number or driver's license number.
     verification:
       status: verified
-      textHash: "2d61ac23e33e"
+      textHash: "237d6d8c5eb4"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card spent most of its words on ID numbers not reducing rejections. It now opens and ends on its own point. No facts cut.'
         - 'Hostile review (2026-12-21): gives the whole range for Georgia and the latest Texas rate, and says plainly that nobody has measured which check stops more forgeries. Cut the Georgia spouse case, one honest mistake from an audit that praised signature checks.'
         - 'Voice pass (2026-12-21): cut the survey of Georgia county officials (their opinion; the rejection rates show the same thing). The spouse case now says the signature was a mistake, as its quote does.'
         - Georgia's 2022 rate (1.5%) equalled the national rate and its 2024 rate (1.7%) was above it (1.2%); its 2020 rate (0.4%) is a floor, as its count was incomplete, and its 2016 and 2018 rates under signature matching were higher. Texas's 3.4% in November 2022 came after envelope redesigns; the first election under the rule was the March 2022 primary (12.38%). In Cobb County the spouse signed by mistake and the voter filled in the ballot herself, so the case shows a check that missed a signature not the voter's, not a fraud. No source here measures how many forgeries either kind of check catches; the crux on strict and fair checks carries that. "No official has to judge it" follows from the check itself; no chart here shows county spread under an ID-number check.

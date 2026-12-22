@@ -28,13 +28,13 @@ So even a sensible rule can lower trust if one party forces it on the other.
 
 ### Photo ID asks little of most voters
 
-Photo ID stops people from voting in someone else's name. That is rarely found in the US. One count found about 31 cases between 2000 and 2014, out of more than a billion ballots.
-
-But it can happen. In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout.
-
 Just over 1% of adult citizens have no photo ID. Many more have a license with an old address, but that doesn't matter if any current photo ID is accepted.
 
-A national study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points. A government study found falls of 2 to 3 points in two states.
+In return, photo ID stops people from voting in someone else's name. In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout.
+
+Yes, that is rarely found in the US. One count found about 31 cases between 2000 and 2014, out of more than a billion ballots. And a government study found falls of 2 to 3 points in turnout in two states, though a national study found no clear effect, within about 3 points either way.
+
+But free ID would make it easier still for the few who don't have one.
 
 ### A records check can catch non-citizens that photo ID misses
 
@@ -72,12 +72,8 @@ We think voting rules passed by one party will often look unfair to the other. A
 
 This isn't a new idea. A commission led by Democrat Jimmy Carter and Republican James Baker also paired photo ID with free cards, though some of its members dissented.
 
-The deal has costs. Getting a free ID card still means proving who you are and where you live. Records will miss some non-citizens. Most Americans back proof of citizenship from every new registrant, which would catch more.
+Yes, the deal has costs. Getting a free ID card still means proving who you are and where you live, and records will miss some non-citizens. But asking every new registrant for papers would fall on some of the 21 million citizens without papers in easy reach, and we think that is too high a price.
 
-But that would fall on some of the 21 million citizens without papers in easy reach, and we think that is too high a price.
+Nor is trust guaranteed. Studies disagree on whether ID rules raise trust. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020. The deal will only work if the losing side's leaders stand by rules their own party voted for.
 
-It may not work. Studies disagree on whether ID rules raise trust. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020.
-
-The federal records check already runs in 26 states, yet fewer than half of Republican backers were confident in 2026 that non-citizens would be stopped. And even photo ID on its own fell short in the Senate in 2026.
-
-We think the deal will only build trust if the losing side's leaders stand by rules their own party voted for. But it answers what each side is most worried about, and we think that makes it worth trying.
+But it answers what each side is most worried about, and we think that gives it the best chance of being trusted.

@@ -21,7 +21,7 @@ People don't leave their culture behind when they move. Studies of immigrants' f
 - **Work and family.** How much immigrants' daughters worked, and how many children they had, followed the pattern in their parents' home countries.
 - **Trust.** How much immigrants' descendants trust other people still tracks the country their families came from, even four generations on.
 
-Cultures do change. People whose ancestors farmed with the plough tend to have less equal views of women's roles. But among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries. So part of the difference travels with families, but most of it doesn't.
+Yes, cultures change too. People whose ancestors farmed with the plough tend to have less equal views of women's roles, and among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries. But even that share survived the move to a new country.
 
 ### Since 2021, record numbers of people have moved to Britain
 
@@ -59,11 +59,11 @@ There has been little research on whether culture plays a part. We think attitud
 
 We think different attitudes to women show up in how some men treat them.
 
-One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice.
+One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice. These figures go by citizenship, not heritage.
 
-The analysts call the Afghan figure uncertain, because a few serial offenders could skew it.
+Yes, the Afghan figure is uncertain, because a few serial offenders could skew it. For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons.
 
-For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. But an average can hide large differences between countries. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons. These figures go by citizenship, not heritage.
+But an average hides large differences between countries. That's why limits should depend on where people come from.
 
 ### Integration takes decades, so the pace of arrivals matters
 

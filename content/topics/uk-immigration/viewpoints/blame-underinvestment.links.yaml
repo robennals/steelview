@@ -99,9 +99,10 @@ cards:
             highlight: The growth in these routes caused work visas to peak in the YE December 2023 at 613,627.
     verification:
       status: verified
-      textHash: "a1a783161f9d"
+      textHash: "9ee17abdaff7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended on a fact against it. It now says what the doctors show. No facts cut.'
         - Doctors per 1,000 people are OECD figures for 2024; Canada (2.7) is named, since it has fewer than Britain (3.49). Italy is no longer named, since its jump between 2019 and 2023 may reflect a change of measure.
         - Medical graduates per 100,000 people were 7.5 in Britain and 11.2 in Germany in 2000. In 2022 Britain trained 13.5, against 14.1 in the Netherlands, 13.9 in Sweden, 13.2 in Spain, 12.5 in Germany and 11.9 in France, so "about as many as its neighbours". "Has not made up the doctors it lacked" reads the 2024 stock, 3.49 per 1,000 against Germany's 4.75.
         - The share trained abroad does not track training alone. Canada trains about half as many per person as Britain and relies less on doctors from abroad (24.6%), and every English-speaking country on the chart (Ireland 43.4%, New Zealand 42.4%, the UK 38.3%, Australia 31.4%, the US 25.0%, Canada 24.6%) is above the OECD average of 19.6%. The card now concedes this in the text, and rests the step on the NHS plan's own figures and aim.

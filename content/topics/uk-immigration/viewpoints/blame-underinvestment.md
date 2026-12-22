@@ -16,7 +16,7 @@ Britain has fewer doctors per person than Germany, France, Spain or Sweden, thou
 
 Nearly two in five doctors in England and Wales trained abroad. That's twice the average for rich countries, though every English-speaking country is above average too. In 2023 the NHS said that the number of UK-trained doctors joining it had risen by 2% since 2017, and the number trained abroad by 121%.
 
-But doctors were a small part of the 2023 surge in work visas.
+Yes, doctors were a small part of the 2023 surge in work visas. But they show the same choice: Britain didn't train enough people, so it hired them from abroad.
 
 ### Care workers' pay in Britain is low by rich-country standards
 

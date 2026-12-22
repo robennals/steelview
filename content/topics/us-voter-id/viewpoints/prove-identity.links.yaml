@@ -207,7 +207,7 @@ cards:
         quotes:
           - id: electoral-commission-2003-ni-personation-unquantified
             highlight: "the precise extent of electoral fraud in Northern Ireland has never been quantified and therefore it is not possible to assess accurately the impact of the measures put in place to prevent it."
-      - phrase: Few cases are found in the US now
+      - phrase: 'few cases are found in the US now'
         quotes:
           - id: levitt-2014-31-impersonation-incidents
             highlight: "So far, I’ve found about 31 different incidents (some of which involve multiple ballots) since 2000, anywhere in the country."
@@ -215,11 +215,11 @@ cards:
         quotes:
           - id: umd-cdce-2024-21-million-lack-licence
             highlight: "just over 1% of adult U.S. citizens do not have any form of government-issued photo identification, which amounts to nearly 2.6 million people."
-      - phrase: A government study found falls of 2 to 3 points in two states
+      - phrase: 'a government study found falls of 2 to 3 points in turnout in two states'
         quotes:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
-      - phrase: The same study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points
+      - phrase: 'A national study found no clear effect on turnout from strict ID laws, within about 3 points either way'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
@@ -231,16 +231,17 @@ cards:
             highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
           - id: electoral-commission-2003-ni-register-drop-reasons
             highlight: "the removal of the practice of carrying names forward from the previous register for a period of one year"
-      - phrase: "a national study found that strict ID laws had no effect on fraud"
+      - phrase: 'The same study found that strict ID laws had no effect on fraud'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
               - "Finally, strict ID requirements have no effect on fraud – actual or perceived."
     verification:
       status: verified
-      textHash: "03fa231bbe6f"
+      textHash: "7e19f116f39e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended on turnout falls. The points against it are now one passage, and the card ends on why ID is worth checking. No facts cut.'
         - A tendered ballot is the one issued to a voter who arrives after someone else has voted in their name (Representation of the People Act 1983, rule 40). The Commons Library gives a 94% fall by 2005, measured from 1983, before the 1985 plain-ID rule, so it spans plain ID, photo ID (2003) and the 2002 register change; the card names all three and the Commission's caveat. No tendered-ballot counts for 1987–2001 have been found; they would show what plain ID alone did.
         - The national study (2008–2018) cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; the card sets the two side by side.
         - "Voice pass (2026-12-21): cut the police suspicion under the plain-ID rule. \"Stop\" in the heading is what an ID check does at the polls, not a measured effect."

@@ -50,9 +50,9 @@ Fewer people did reach Australia in all than in its peak boat years. But it coul
 
 In December 2022, Britain signed a returns deal with Albania. It then began refusing nearly all Albanian claims and sending people home. Albanian asylum claims, by every route, fell from their 2022 peak, and by 2026 they were the lowest since 2012.
 
-Yes, claims and crossings had both already fallen sharply before the deal. But it probably helped keep them low, so expecting to be sent back probably puts some people off.
+Albanians could be sent home because few of them faced danger there. Most people who cross are granted protection, so they would have to go to a safe country instead, such as France.
 
-Albanians could be sent home because few of them faced danger there. Most people who cross are granted protection, so they would have to go back to a safe country, such as France, and that country would have to agree to take them.
+Yes, claims and crossings had both already fallen sharply before the deal. But it probably helped keep them low, so expecting to be sent back probably puts some people off.
 
 ### So Britain should stop granting asylum to people who cross, and help refugees near home
 
@@ -62,16 +62,12 @@ As fewer people cross, Britain should move the aid that paid for their first yea
 
 It should also bring in a set number of refugees each year, chosen with the United Nations from those countries. They should be the people who need it most: the sick, children on their own and women at risk.
 
-Three things make this hard.
+For this to work, Britain needs three things.
 
-First, a safe country has to agree to take people, and British courts have to accept that it's safe. Rwanda agreed, but the Supreme Court blocked the plan and no asylum seekers were sent. France took back only about 4% of the people who crossed from September 2025 to June 2026, in a pilot that has since ended.
+- **A safe country that will take people.** Rwanda agreed, but the Supreme Court blocked the plan and no asylum seekers were sent. France took back only about 4% of the people who crossed from September 2025 to June 2026, in a pilot that has since ended. Britain needs an agreement that takes far more, and that its courts accept.
+- **Money that follows refugees.** Britain spent £715 million on the Rwanda scheme and a 2023 law that barred claims, and each return to France cost about £56,000. Money is only saved once people stop crossing. Whatever is saved should go to refugees abroad, and not be lost as Britain cuts its aid budget.
+- **Many more resettled refugees.** The government expects only hundreds of arrivals at first, across resettlement and three new sponsorship routes, rising to the low thousands as crossings fall. If Britain turns away the people who cross, it should bring in many more than that.
 
-Without a country that will take them, people just wait: under a 2023 law that barred claims, many were simply put on hold. So Britain also has to find a country that will take them.
+Yes, some people might still cross. No country has shown that sending people to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back, which is rarely safe in the Channel.
 
-Even then, we can't be sure the boats would stop. No country has shown that sending people to a third country does that on its own. Australia's offshore camps didn't, until it also turned boats back. Britain has dropped that idea because it's rarely safe in the Channel.
-
-Second, it costs money. Britain spent £715 million on the Rwanda scheme and that 2023 law, and the Home Secretary put the cost of each return to France at about £56,000. The plan only saves money if people stop crossing once they know they'll be sent back.
-
-Britain is also cutting its aid budget, and the first year of support for refugees it resettles counts as aid too. We think any money saved here should go to refugees abroad, and not be lost to those cuts.
-
-Third, Britain has to resettle enough people. The government expects only hundreds of arrivals at first, across resettlement and three new sponsorship routes, rising to the low thousands as crossings fall. We don't think that's enough. If Britain turns away the people who cross, it should bring in many more refugees from abroad than that.
+But we think Britain's places should still go to the refugees who need them most, and not to those who could pay a smuggler.

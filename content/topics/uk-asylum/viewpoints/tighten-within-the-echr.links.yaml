@@ -141,11 +141,11 @@ cards:
         - 'Voice pass (2026-12-21): "plausibly" became "may", matching the source''s "may be linked". No fact cut.'
         - 76% was a record; the grant rate was 33% in 2018, so 42% in 2025 is above the 2018 level. Most of the fall came within nationalities, notably Afghans, Syrians, Turks and Vietnamese; the text names changed conditions and the higher bar of proof, and a changed mix of cases may also play a part.
         - In the year to June 2026, 79% of the 16,265 withdrawals were implicit, usually for missing an interview or other step; those people are not known to have left.
-  - heading: Faster decisions only help if appeals and returns keep up
+  - heading: Appeals and returns are the next things to fix
     citations:
       - phrase: The wait has now moved to appeals
         href: "#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals"
-      - phrase: About two in five asylum appeals decided by a judge succeed
+      - phrase: 'about two in five asylum appeals decided by a judge succeed'
         quotes:
           - id: ministry-of-justice-2026-38pc-appeals-allowed
             highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
@@ -165,10 +165,6 @@ cards:
             highlight: any legislation that sought to provide meaningful mitigations or solutions to these problems would face significant and potentially debilitating litigation (including in the UK) and would likely be held incompatible with the ECHR
           - id: lord-wolfson-2025-uk-can-leave-echr-legally
             highlight: the simple answer is to leave the ECHR, which the UK could do legally pursuant to Article 58.
-      - phrase: The Bill's own assessment expects that 55% of people refused on family-life grounds may still not leave
-        quotes:
-          - id: home-office-2026-55pc-denied-article-8-may-stay
-            highlight: It has been estimated that 55 per cent of those who are denied Article 8 claims may not leave the UK, based on those refused a Family and Private life visa in 2022.
       - phrase: Asylum-related returns rose to 12,568 the next year, the most on record
         quotes:
           - id: home-office-2026-12568-asylum-related-returns
@@ -179,19 +175,20 @@ cards:
         quotes:
           - id: home-office-2025-58000-refused-11000-removed
             highlight: However, between June 2024 and June 2025, 58,000 people had their asylum claim refused. In the same period, less than 11,000 people were removed from the country.
-      - phrase: "in 2017 the Supreme Court ruled against deporting people before their appeals, and that policy restarted only in 2023, for countries with suitable video links"
+      - phrase: 'The Supreme Court ruled in 2017 against deporting people before their appeals, and that policy restarted in 2023, for countries with suitable video links'
         quotes:
           - id: house-of-commons-library-2024-out-of-country-appeals-unfair
             highlight: "As a result of the judgment, the Home Office paused the ‘deport first, appeal later’ policy. Six years later, in June 2023, Home Secretary Suella Braverman restarted it for people being deported to countries where appropriate video link facilities are available."
-      - phrase: "About two-thirds of people refused in 2024-25 went on to appeal"
+      - phrase: 'About two-thirds of people refused in 2024-25 went on to appeal'
         quotes:
           - id: nao-2025-68pc-of-refused-appeal
             highlight: "in 2024-25, 68% of people who received a refusal at initial decision went on to lodge an appeal"
     verification:
       status: verified
-      textHash: "24a8efead5cb"
+      textHash: "d00d4155ccc8"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the heading and most of the card said why the plan might fail. It now argues for fixing appeals and returns, and concedes once. Cut: the estimate that 55% of people refused on family-life grounds may still not leave.'
         - 'Hostile review (2026-12-21): the years now run in order, and the card says returns are still too few.'
         - "Hostile review (2026-12-21): the text now says that an earlier reform was held up in court, and that many refused people were appealing. That a court defeat needn't end a reform is an inference from that one policy."
         - 'Voice pass (2026-12-21): cut the mention of Albania, which has its own card. "Would probably be ruled incompatible" is the lawyer''s "would likely".'
@@ -302,11 +299,7 @@ cards:
         - Either side can end the police cooperation part on twelve months' notice for any reason; leaving the ECHR gives the EU a stated ground. Wolfson judges the consequences "more likely to be political than legal".
   - heading: So Britain should refuse weak claims fast, rewrite appeals, and stay in the ECHR
     citations:
-      - phrase: The deal with Albania probably helped
-        quotes:
-          - id: migration-observatory-2025-albania-fall-not-just-deal
-            highlight: the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
-      - phrase: Studies in the EU found that formal returns deals did little to raise returns
+      - phrase: 'studies in the EU found that formal returns deals did little to raise returns'
         quotes:
           - id: migration-observatory-2026-return-deals-little-effect
             highlight: A formal deal, however, is neither sufficient nor necessary to ensure a high number of returns. Several studies have found they had little to no effect on overall return rates in the EU.
@@ -320,7 +313,7 @@ cards:
         quotes:
           - id: home-office-2026-sudan-eritrea-highest-grant-rates
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
-      - phrase: "it now gives most new refugees only 30 months' protection, renewed only if it's still unsafe to go home"
+      - phrase: 'Britain now gives most new refugees only 30 months'' protection, renewed only if it''s still unsafe to go home'
         quotes:
           - id: home-secretary-2026-30-month-protection
             highlight: Under these changes, adults and accompanied children claiming asylum from today will receive a 30-month period of protection, if granted. At a 30-month review, refugees with a continuing need of sanctuary will have their protection renewed, while those whose countries are now deemed safe will be expected to return home.
@@ -330,11 +323,17 @@ cards:
             highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
           - id: migration-observatory-2026-syrian-arrivals-down-67pc
             highlight: the fall of the Assad regime in December 2024
+      - phrase: 'leaving the ECHR wouldn''t let it send them back either'
+        quotes:
+          - id: lord-wolfson-2025-refugee-convention-non-refoulement
+            highlight:
+              - 'no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened'
     verification:
       status: verified
-      textHash: "0bda74fe32d1"
+      textHash: "46f98843c11d"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the limits took up most of the card. They are now one passage with an answer. Cut: why the Albania deal worked, which its own card covers.'
         - "Hostile review (2026-12-21): the plan now covers slavery referrals, which the text calls more common than human rights claims. For the editor: tightening that law is a position added here; whether to leave the trafficking treaty is still open. The 30-month rule is now described as current policy."
         - 'Voice pass (2026-12-21): "plausibly" became "probably helped" (see the Albania card). No fact cut.'
         - The conclusion now says the plan has no proven way to raise returns to countries that will not take their people back; 49% of UK returns in 2025 were to countries without a formal deal.
