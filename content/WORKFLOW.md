@@ -511,6 +511,13 @@ holder of that view would find it better argued than their own version
   evidence, facts too weak to keep. Reread each changed sentence against its
   quotes, because simpler wording often claims slightly more. When restyling
   several viewpoints, show the editor a few before-and-after cards first.
+- **Check that each step argues its own point.** Read each step without its
+  heading and mark every sentence as for or against the point. If the step
+  opens with the other side, ends on a doubt, or spends more words against the
+  point than for it, rewrite it
+  ([Concessions](AUTHORING.md#concessions-and-an-independent-voice)). Do the
+  same for the conclusion. Repeat this after every round of review fixes,
+  because each fix tends to add a caveat.
 - **Review each card's visual.** Step through each viewpoint on the topic page.
   A visual that does not show its card's point means choosing another
   observation or chart, or going back to stage 5 for the graph it needs. No two
@@ -539,7 +546,7 @@ holder of that view would find it better argued than their own version
   the [Brief for a hostile reader](#brief-for-a-hostile-reader). A fresh agent
   has not seen why the draft says what it says, so it reads the text as a
   doubter would. Check each finding yourself before passing it on: drop any
-  the text or its evidence already answers, or that fails the brief's four
+  the text or its evidence already answers, or that fails the brief's five
   tests. Rewrite the viewpoint from the rest, keeping the viewpoint's stance:
   a finding that only disputes its values or assumptions goes to the cruxes. **No fix makes a
   card longer:** cut something weaker to make room, or split the card if it
@@ -683,7 +690,7 @@ be.
 - **Your role.** You hold the strongest rival view on this topic, and you are
   reading this viewpoint looking for holes that a fair reader would agree are
   holes.
-- **Report a finding only if it meets one of four tests,** or the viewpoint
+- **Report a finding only if it meets one of five tests,** or the viewpoint
   misses what its own holders care about (below):
   - **Untrue:** a sentence says something its evidence does not, or two
     sentences contradict each other.
@@ -694,6 +701,10 @@ be.
     before, or the remedy does not meet the problem the viewpoint set out.
   - **Hard to read:** most readers would misread a sentence or need to read it
     twice, or the card has become a list of caveats.
+  - **Argues against itself:** the card opens with the other side's case, ends
+    on a doubt, or spends more words against its point than for it. The
+    conclusion can fail this too. The fix is to say which concession to keep,
+    in a sentence or two, and which to cut.
 
   A sentence that meets none of these stays, even if you would phrase it
   differently.
@@ -723,14 +734,16 @@ be.
   viewpoint's `<id>.md` and `<id>.links.yaml`, the charts and quotes its
   links name, and the topic's other viewpoints, whose best points are the
   attacks this one must withstand.
-- **Look for faults in these places,** then put each one to the four tests:
+- **Look for faults in these places,** then put each one to the five tests:
   - each rule in [Survive a hostile reader](AUTHORING.md#survive-a-hostile-reader);
   - weasel words, and a certainty word that does not match its evidence
     ("probably" needs evidence that points that way, and a claim resting on one
     disputed study needs "could" or "may");
   - a slogan, or a sentence so squeezed that a reader has to unpack it
     ([The voice](AUTHORING.md#the-voice));
-  - evidence against the card's point that the text leaves out;
+  - evidence against the card's point that the text leaves out. If the card
+    already concedes something, say which is the stronger concession, and swap
+    them rather than adding a second;
   - events and causes in the order they happened;
   - each step answering the question the last one raised, including "why is
     that bad?";

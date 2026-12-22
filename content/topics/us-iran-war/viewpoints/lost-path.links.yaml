@@ -43,47 +43,39 @@ cards:
       kind: timeline
       title: Official statements on weapons work
     citations:
-      - phrase: 'US estimates since the June 2025 strikes have reportedly put Iran between nine months and two years from a bomb'
+      - phrase: 'Iran had enough enriched uranium to get close to a bomb'
+        quotes:
+          - id: crs-2026-status-of-nuclear-programme-unclear
+            highlight:
+              - 'enough weapons-grade HEU for one nuclear weapon'
+              - 'The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.'
+      - phrase: 'US estimates since then have reportedly put it between nine months and two years from a bomb'
         quotes:
           - id: fdd-2026-iran-9-12-months-from-weapon
             highlight:
               - 'U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon'
               - 'In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years'
-      - phrase: Iran was probably less than a week from having enough bomb-grade uranium for one bomb
-        quotes:
-          - id: crs-2026-status-of-nuclear-programme-unclear
-            highlight:
-              - enough weapons-grade HEU for one nuclear weapon
-              - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
       - phrase: UN inspectors found no credible sign that an organized weapons program was still running
         href: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025"
-      - phrase: they couldn't vouch that Iran's program was peaceful
-        quotes:
-          - id: iaea-2025-undeclared-programme-until-2000s
-            highlight: the Agency will not be in a position to provide assurance that Iran’s nuclear programme is exclusively peaceful.
-      - phrase: US intelligence judged that Iran wasn't building a bomb, and that its leader hadn't ordered one
+      - phrase: US intelligence judged that Iran wasn't building a nuclear weapon, and that its leader hadn't restarted the weapons program he halted in 2003
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: We continue to assess Iran is not building a nuclear weapon and that Khamenei has not reauthorized the nuclear weapons program he suspended in 2003
-      - phrase: though pressure on him had probably grown
+      - phrase: pressure on its leader to build one had probably grown
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: though pressure has probably built on him to do so
-      - phrase: It didn't say whether Iran had decided to build a bomb
-        href: "#chart-official-statements-on-weapons-work/ata-2026-silent"
-      - phrase: 'US intelligence said Iran had meant to rebuild and had refused inspectors access to key sites'
+      - phrase: 'it meant to rebuild, and it kept inspectors out of key sites'
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.'
-      - phrase: 'Iran had rebuilt work at one weapons-related site'
-        quotes:
-          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
-            highlight: 'At least one site held a post-June reconstituted capability'
     verification:
       status: verified
-      textHash: "072f917f3688"
+      textHash: "bf4d93c6008c"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the 2026 US assessment does not address whether Iran was working on a weapon. The visual shows that, and the text no longer leans on it.'
+        - 'Argue the point (2026-12-22): the card opened with the case against its own heading, and most of it conceded. It now argues the point first and concedes once. Cut: the "less than a week" figure (now "close to a bomb"), that the IAEA could not vouch for the program, and the one rebuilt weapons-related site. All three are argued in "No Iranian bomb".'
         - 'Hostile review (2026-12-21): the card gave only the longest US estimate; it now gives the range, 9 months to two years.'
         - '"Organised programme" is the IAEA''s "structured programme". "Had not ordered one" is "has not reauthorized" the programme halted in 2003. "That is its latest public judgment on a bomb" follows from the chart: the 2026 assessment says Iran meant to recover and, as CRS notes, does not address weapons activities.'
         - The Pentagon estimate is reported by FDD, hence "reported". FDD's sentence says the strikes "pushed Iran back to roughly two years"; the topic's breakout table reads it as a two-year setback. "Two years is time to bargain" is the viewpoint's judgment.
@@ -105,13 +97,7 @@ cards:
         quotes:
           - id: wikipedia-2026-talks-suspended-after-strikes
             highlight: Following the attack, the sixth round of US-Iran talks, scheduled in Oman on June 15, were indefinitely suspended
-      - phrase: In June 2026, under a blockade, Iran reaffirmed that it would never make nuclear weapons
-        quotes:
-          - id: crs-2026-mou-iran-shall-not-develop-weapons
-            highlight: A June 2026 memorandum of understanding (MOU) between the United States and Iran states that 'Iran reaffirms that it shall not procure or develop nuclear weapons.'
-          - id: isw-2026-blockade-resumes-helped-secure-mou
-            highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-      - phrase: that agreement broke down within a month, after attacks on ships that the US blamed on Iran, and US strikes in response
+      - phrase: An agreement signed in June 2026, after the war began, broke down within a month
         quotes:
           - id: white-house-2026-war-powers-letter-june-26-28
             highlight:
@@ -119,15 +105,12 @@ cards:
               - Despite this commitment, Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
           - id: isw-2026-ceasefire-effectively-ended
             highlight: The US-Iran ceasefire has effectively ended
-      - phrase: It didn't get inspectors into any of Iran's enrichment plants
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
     verification:
       status: verified
-      textHash: "dc402aa0dc15"
+      textHash: "848e59807df8"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended on the failure of the June agreement. It now concedes that briefly and ends on its own point. Cut: the terms of the June agreement and that it brought no inspections.'
         - The 2025 suspension rests on Wikipedia, a tertiary source, hence "reportedly". No source in the topic says what was on the table at Geneva, or how close the sides were, so the text claims only that inspections were being discussed.
         - The memorandum "reaffirms" an earlier pledge, and its other terms are unpublished. The IAEA's September 2026 report, after the memorandum, records no access to any enrichment plant.
         - 'Voice pass (2026-12-21): reworded; the text now says that nobody knows whether the February talks would have succeeded.'

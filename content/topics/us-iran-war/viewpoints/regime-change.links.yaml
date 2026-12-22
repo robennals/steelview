@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "89901740b0ad"
+    textHash: "0f13cb910832"
     checkedAt: 2026-12-21
 cards:
   - heading: Iran's government kills people who protest
@@ -56,6 +56,16 @@ cards:
       kind: comparison
       title: Executions per month, by Iran's president
     citations:
+      - phrase: 'Another group''s monthly count fell sharply once the 2026 war began'
+        quotes:
+          - id: hrana-2026-executions-by-month
+            highlight:
+              - '[Monthly chart labels, October 2025 to October 2026:] 200 324 404 334 282 10 30 73 114 73 85 69 5'
+      - phrase: '35 people were executed over the January protests'
+        quotes:
+          - id: hrana-2026-executions-by-month
+            highlight:
+              - '35 people (51% of all political and security-related executions) were executed in connection with the January 2026 (Dey 1404) protests.'
       - phrase: The Guardian Council decides who can run, and in 2024 it approved only six of the more than 80 people who registered to run for president
         quotes:
           - id: iran-international-2024-six-of-80-candidates-approved
@@ -68,12 +78,6 @@ cards:
         quotes:
           - id: freedom-house-2026-iran-not-free-10-of-100
             highlight: In 2023, the parliament approved a bill that would impose heavier penalties, including steeper fines and longer prison terms, on women who do not wear the hijab. Implementation was scheduled to begin in December 2024, but it was paused by the Pezeshkian administration and remained pending during 2025.
-      - phrase: a new surge after the June 2025 war
-        quotes:
-          - id: ihrngo-2026-executions-by-year-2008-2025
-            highlight: A new surge in executions began in the months after the 12-day war between Iran and Israel in June
-          - id: amnesty-2025-20000-arrested-after-june-war
-            highlight: Since 13 June, Iranian authorities have arrested over 20,000 people
       - phrase: In 2025, Iran carried out four in five of the world's recorded executions, not counting China
         quotes:
           - id: amnesty-2026-executions-highest-since-1981
@@ -90,9 +94,10 @@ cards:
         href: "#chart-executions-per-president/execution-rate-by-president"
     verification:
       status: verified
-      textHash: "7bd80c65044c"
+      textHash: "2ba20b8f286b"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-22): the text now says that executions fell once the 2026 war began, which a critic would raise, and cites the count of HRANA. Cut: the surge after the June 2025 war.'
         - Monthly rates are IHRNGO's (Rouhani 44, Pezeshkian 135). IHRNGO links the 2025 surge to the June war and says executions rise when the authorities fear unrest; the text gives the timing. Drug offences are 795 of IHRNGO's 1,639 (49%); the text now ties the share to that one group's count, not to Amnesty's 2,159.
         - The sentence on the Supreme Leader's succession was cut. The Assembly of Experts is itself elected, and no quote in the topic shows how its candidates are vetted.
         - Freedom House adds that enforcement of the hijab mandate went on, with arrests in December 2025; the text answers the paused law with the execution record instead.
@@ -133,6 +138,16 @@ cards:
       kind: comparison
       title: Preferred political system in Iran
     citations:
+      - phrase: 'about 38% backed military intervention both before and after the war, and about 27% opposed it both times'
+        quotes:
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight:
+              - 'about 38% of society reported that they had supported military intervention both before and after the 39-day war. By contrast, about 27% said they had opposed military intervention both before and after the war.'
+      - phrase: 'About two in five called the strikes aggression'
+        quotes:
+          - id: gamaan-2026-iranians-split-on-the-war
+            highlight:
+              - '42% considered the U.S. and Israeli military action to be ''military aggression against Iran,'''
       - phrase: only about one in eight people chose the Islamic Republic as the system they prefer
         href: "#chart-gamaan-preferred-system/few-prefer-islamic-republic"
       - phrase: down about seven points in a year
@@ -155,17 +170,13 @@ cards:
             highlight:
               - Only 40 percent of more than 61 million eligible Iranians voted, the Ministry of Interior said on Saturday, a new low in presidential elections since the country’s 1979 revolution.
               - The lowest presidential turnout in the more than four-decade history of the Islamic republic was the one that got Raisi into office, with 48.8 percent.
-      - phrase: About two in five called them aggression, and about as many called them humanitarian intervention
-        quotes:
-          - id: gamaan-2026-iranians-split-on-the-war
-            highlight:
-              - 42% considered the U.S. and Israeli military action to be 'military aggression against Iran,'
-              - About 40% viewed the U.S. and Israeli military operation as a form of 'humanitarian intervention' (R2P), while about 48% disagreed
     verification:
       status: verified
-      textHash: "14560b27a117"
+      textHash: "482adba33582"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the elections now come last, so the card ends on its own point.'
+        - 'Hostile review (2026-12-22): the survey found more steady support for intervention than steady opposition, and the text now gives both. Cut: the share calling the strikes humanitarian intervention.'
         - Psiphon is a free tool for getting round internet censorship; the survey does not say so itself. That users of such a tool may lean against the government is the chart's own caveat, now stated in the text and answered with turnout. "Glad" is GAMAAN's "felt satisfaction". About 38% backed intervention both before and after the war, and about 27% opposed it both times.
         - Turnout rose to 49.8% in the 2024 run-off; the text claims only the first rounds' record lows.
         - 'Voice pass (2026-12-21): "are turning away" became "probably want": the survey points one way but its sample may lean against the government. No facts cut.'
@@ -185,7 +196,7 @@ cards:
         quotes:
           - id: belfer-2008-nonviolent-campaigns-succeed-more
             highlight: the security force defections make nonviolent campaigns forty-six times more likely to succeed than nonviolent campaigns where defections do not occur.
-      - phrase: neither outside backing nor sanctions made a difference to whether peaceful uprisings won
+      - phrase: neither outside backing nor sanctions made a difference to whether they won
         quotes:
           - id: belfer-2008-nonviolent-campaigns-succeed-more
             highlight:
@@ -208,15 +219,21 @@ cards:
               - Since the beginning of the hostilities on 28 February, national authorities reported 3375 deaths and 33 806 injuries in the Islamic Republic of Iran
     verification:
       status: verified
-      textHash: "955b01bedd17"
+      textHash: "c30e9b49cb68"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-22): narrowed to peaceful uprisings, which is what the study covers.'
         - Data run 1900–2006. The heading says America "should not try", since the card concedes that backing armed rebels raises their odds. The covert-action finding is O'Rourke's, on Cold War operations, as Boston College reports it. WHO's figures are estimates as of 21 July 2026; the deaths are the Iranian authorities' count, which the text says.
         - The sentence on governments imposed from outside was replaced by the covert-action finding, which answers the case for arming rebels.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
         - 'Hostile review (2026-12-21): the covert-action study reports that targeted countries were more likely to have civil wars, not that the operations caused them. Its other sentence, that backed campaigns are over three times likelier to win against a repressive opponent, covers armed and peaceful ones together; the card gives the separate findings for each.'
-  - heading: So America should refuse to pay Iran's rulers, and stand with Iranians
+  - heading: So America should lift sanctions only in return for human rights
     citations:
+      - phrase: 'guarantees that it won''t shut down the internet nationwide again'
+        quotes:
+          - id: freedom-house-2026-relief-conditional-on-five-things
+            highlight:
+              - 'a binding guarantee against another nationwide internet shutdown'
       - phrase: Iran's economy grew in the first year of the last deal
         quotes:
           - id: world-bank-2026-iran-grew-2016-shrank-2018-19
@@ -225,19 +242,7 @@ cards:
               - Iran, Islamic Rep. | 2016 | 8.8150866425182
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight: January 16, 2016, Implementation Day
-      - phrase: Executions fell after 2015, during the last deal, and fell further after a 2017 change to the drug law
-        quotes:
-          - id: ihrngo-2026-executions-by-year-2008-2025
-            highlight:
-              - "EXECUTION TRENDS IN THE LAST 18 YEARS (2008-2025) [bar labels, 2008 to 2025 in order:] 350 402 546 676 580 687 753 972 530 517 273 280 267 333 582 834 975 1639"
-              - The 2017 Amendment created hope that it would eventually lead to a complete halt in drug-related executions, and while it did lead to a decline in executions of men and a complete drop in executions of women until 2021
-      - phrase: They then stayed low for three years after sanctions returned
-        quotes:
-          - id: ihrngo-2026-executions-by-year-2008-2025
-            highlight: "EXECUTION TRENDS IN THE LAST 18 YEARS (2008-2025) [bar labels, 2008 to 2025 in order:] 350 402 546 676 580 687 753 972 530 517 273 280 267 333 582 834 975 1639"
-          - id: aca-2023-iran-meeting-nuclear-obligations
-            highlight: "May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA"
-      - phrase: Iran refused them access to key sites even before this war
+      - phrase: Iran refused inspectors access to key sites even before this war
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.
@@ -245,19 +250,14 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
-      - phrase: outside help can make a movement look less legitimate
-        quotes:
-          - id: belfer-2008-nonviolent-campaigns-succeed-more
-            highlight: Receiving foreign direct assistance may also contribute to a delegitimization of the local nonviolent movement.
-      - phrase: 'as the 2015 deal got them in'
-        quotes:
-          - id: iaea-2018-within-jcpoa-limits
-            highlight: 'has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.'
     verification:
       status: verified
-      textHash: "2ea54f47cdc3"
+      textHash: "36d951bd8803"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): three paragraphs of costs became one, followed by the answer. Cut: that executions fell during the last deal and stayed low for three years after sanctions returned.'
+        - 'Hostile review (2026-12-22): the heading and summary now promise no more than the three terms listed. Cut: the 2017 drug law, that sanctions will not bring the government down, and that outside help can look illegitimate. US officials say they watch the uranium, so the text says inspectors may not see it. No holder we found takes a position on the blockade, so the text does not give one.'
+        - 'Holder check (2026-12-22): the editor agreed to replace refusing any deal with human-rights conditions, which are three of those Freedom House set out in June 2026. Its others concern Americans held in Iran. Holders are split: Freedom House takes no position on the strikes, and Iranians abroad who oppose both the government and the war mostly want sanctions ended or say they hurt ordinary people. None that we found takes a position on the blockade.'
         - 'Hostile review (2026-12-21): the conclusion never said what to do about the strikes. It now says to stop them, as the card before implies. The editor should confirm this position.'
         - The growth series do not separate sanctions from oil prices, and nothing in the topic shows sanctions relief reaching the security forces, so the text no longer claims it would strengthen them; refusing is defended as a value. IHRNGO's series is 972 (2015), 530 (2016), 517 (2017), then 273, 280 and 267 (2018–20), rising from 2021 as the 2017 drug-law change was reversed in practice.
         - "\"Put down three waves of protest\" is drawn from the three crackdowns in the first card. That America should not pay the government, and that the unwatched uranium is a price worth paying, are the viewpoint's values."
