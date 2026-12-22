@@ -43,9 +43,10 @@ function inBounds({ lon, lat }: MapMarker, b: Bounds) {
 }
 
 /**
- * One SVG pattern per category slot: the slot's 30% tint as ground, with the
- * same overlay the tiles draw in CSS (maps.css) — none, dots, horizontal,
- * vertical, grid, diagonal — in the slot's series colour. The tint and the
+ * One SVG pattern per category slot, for print and high-contrast themes, where
+ * a flat tint may be lost: the slot's tint as ground, with the same overlay the
+ * tiles draw in CSS (maps.css) — none, dots, horizontal, vertical, grid,
+ * diagonal — in the slot's series colour. The tint and the
  * colour come from the `--sv-cat-fill-N` and `--sv-series-N` tokens, so the
  * map and its legend change theme together.
  */
@@ -147,7 +148,8 @@ export function GeoDrawing({ regions, contextRegions, extent, projection: projec
   const hatchId = `${baseId}-hatch`;
   const stippleId = `${baseId}-stipple`;
   const clipId = `${baseId}-clip`;
-  const fillOf = (look: AreaLook) => (look.slot ? `url(#${baseId}-cat-${look.slot})` : look.color ?? `url(#${hatchId})`);
+  // A category's flat tint is maps.css's to set, by slot, so that print and high-contrast themes can swap in its pattern.
+  const fillOf = (look: AreaLook) => (look.slot ? { '--sv-cat-pattern': `url(#${baseId}-cat-${look.slot})` } : { fill: look.color ?? `url(#${hatchId})` });
 
   const resolvedInsets = insets
     .map(inset => ({ ...inset, regions: regions.filter(r => inset.regionIds.includes(r.id)) }))
@@ -227,7 +229,7 @@ export function GeoDrawing({ regions, contextRegions, extent, projection: projec
             className="sv-geo-map__region"
             d={d}
             fillRule="evenodd"
-            style={{ fill: fillOf(look) }}
+            data-slot={look.slot} style={fillOf(look)}
             {...areaAttributes}
             vectorEffect="non-scaling-stroke"
             {...(dot ? { 'aria-hidden': true } : focusable)}
@@ -241,7 +243,7 @@ export function GeoDrawing({ regions, contextRegions, extent, projection: projec
           {dot && (
             <g className="sv-geo-map__dot" {...areaAttributes} {...focusable}>
               <circle className="sv-geo-map__dot-hit" cx={dot[0]} cy={dot[1]} r={DOT_HIT_RADIUS} />
-              <circle className="sv-geo-map__dot-mark" cx={dot[0]} cy={dot[1]} r={DOT_RADIUS} style={{ fill: fillOf(look) }} vectorEffect="non-scaling-stroke" />
+              <circle className="sv-geo-map__dot-mark" cx={dot[0]} cy={dot[1]} r={DOT_RADIUS} data-slot={look.slot} style={fillOf(look)} vectorEffect="non-scaling-stroke" />
               {look.stippled && <circle className="sv-geo-map__stipple" cx={dot[0]} cy={dot[1]} r={DOT_RADIUS} style={{ fill: `url(#${stippleId})` }} />}
             </g>
           )}

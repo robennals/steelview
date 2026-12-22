@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { barScale, orderBars, qualifiedSpan } from './bar-layout';
-import { BarQualificationKey, BarRows } from './bar-rows';
+import { BarQualificationKey, BarRows, type BarReference } from './bar-rows';
 import { ReportFigure } from './figure';
 import { formatValue } from './format';
 import { extentValues, pointValue, qualificationOf, qualificationsIn, qualifiedLabel, qualifiedText, type FigureNumber } from './qualified';
@@ -12,7 +12,7 @@ export type BarChartItem = {
   label: string;
   /** A bound ends in an arrowhead, an approximation in a dotted end, a range (`{ low, high }`) in a whisker. */
   value: FigureNumber;
-  /** Drawn in the accent and set in bold — for the one row the text is about (usually the UK). */
+  /** Drawn strong against pale neighbours and set in bold — for the one row the text is about (usually the UK). */
   highlight?: boolean;
   /** What the one-line label leaves out: shown when the row is opened, and in the table. */
   detail?: string;
@@ -29,6 +29,8 @@ export type BarChartProps = {
   sort?: 'value' | 'none';
   /** Extend the axis to at least this value, e.g. 100 for shares, so two charts side by side share a scale. */
   domainMax?: number;
+  /** A level every row is read against, drawn as a named line down the rows. */
+  reference?: BarReference;
   id?: string;
   title?: string;
   /** A short line under the title: the period, cases or source (see ReportFigure). */
@@ -63,6 +65,7 @@ export function BarChart({
   categoryLabel = 'Category',
   sort = 'value',
   domainMax,
+  reference,
   id,
   title,
   subtitle,
@@ -74,7 +77,7 @@ export function BarChart({
   preview,
 }: BarChartProps) {
   const ordered = orderBars(items, sort);
-  const scale = barScale(ordered.flatMap(item => extentValues(item.value)), domainMax);
+  const scale = barScale(ordered.flatMap(item => extentValues(item.value)), domainMax, reference);
   const hasDetail = items.some(item => item.detail);
   const rows = ordered.map((item, i) => ({
     key: `${item.label}-${i}`,
@@ -88,9 +91,9 @@ export function BarChart({
   if (preview) {
     // A column is a bare height, with no end mark: only a chart of exact values may become ranked columns.
     const columns = items.every(item => qualificationOf(item.value) === 'exact') ? items.map(item => ({ ...item, value: pointValue(item.value) })) : [];
-    const graph = fitsRankedColumns(columns)
+    const graph = !reference && fitsRankedColumns(columns)
       ? <RankedColumns items={columns} max={scale.domain[1]} format={value => formatValue(value, format)} />
-      : <BarRows rows={rows} scale={scale} format={format} label={valueLabel} preview />;
+      : <BarRows rows={rows} scale={scale} format={format} label={valueLabel} reference={reference} preview />;
     return <ReportFigure id={id} title={title} subtitle={subtitle} preview={preview} className="sv-bar-chart">{items.length > 0 && graph}</ReportFigure>;
   }
 
@@ -104,7 +107,7 @@ export function BarChart({
           graph={
             <>
               <BarQualificationKey qualifications={qualificationsIn(items.map(item => item.value))} />
-              <BarRows rows={rows} scale={scale} format={format} label={valueLabel} />
+              <BarRows rows={rows} scale={scale} format={format} label={valueLabel} reference={reference} />
             </>
           }
           table={

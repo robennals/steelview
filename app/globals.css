@@ -46,19 +46,32 @@
   --accent: #b3350a;
   --accent-wash: #fdf2ec;
 
-  /* Chart series, in fixed slot order. Charts can carry several meaningful
-     groups, so the shared palette provides eight durable hues rather than
-     silently falling back to the page ink after the third line. */
+  /* Chart series, in fixed slot order. Neighbouring slots stay apart in both
+     themes, in full colour and to a reader who cannot tell red from green
+     (OKLab ΔE 15 and 8 at least). None is the accent, which marks links, or
+     the red below, which marks a party or a side. */
   --sv-series-1: #1f5c9e;
-  --sv-series-2: #b3350a;
-  --sv-series-3: #007551;
-  --sv-series-4: #6941a5;
-  --sv-series-5: #a32f6b;
-  --sv-series-6: #006d7c;
-  --sv-series-7: #8a5a00;
-  --sv-series-8: #5d6b31;
-  /* A measurement change, not an event: an amber no chart line reaches first. */
-  --sv-method-change: var(--sv-series-7);
+  --sv-series-2: #007d5c;
+  --sv-series-3: #7b4fc0;
+  --sv-series-4: #b56400;
+  --sv-series-5: #c2407f;
+  --sv-series-6: #8f6a00;
+  --sv-series-7: #0079a3;
+  --sv-series-8: #5a7a00;
+  /* Colours an author names, for a series whose colour means something of its
+     own: US Democrats blue and Republicans red, a context line grey. */
+  --sv-blue: #1f5c9e;
+  --sv-red: #b5282f;
+  --sv-grey: #8f8a82;
+  /* One measure's bars: the row that matters, the rows behind it, and every
+     row of a chart that picks none out. */
+  --sv-bar-strong: #1f5c9e;
+  --sv-bar-quiet: #b4cbe5;
+  --sv-bar-plain: #6c9ace;
+  /* The low end of a diverging scale, against the blue high end. */
+  --sv-diverging-low: #8a5a00;
+  /* A measurement change, not an event. */
+  --sv-method-change: #8a5a00;
 
   --measure: 34rem;
   --wrap: 44rem;
@@ -87,14 +100,22 @@
     --accent-wash: #241812;
 
     /* The shared series palette, re-stepped for the dark paper. */
-    --sv-series-1: #3987e5;
-    --sv-series-2: #d95926;
-    --sv-series-3: #199e70;
-    --sv-series-4: #b889dd;
-    --sv-series-5: #e06f9b;
-    --sv-series-6: #55b9c8;
-    --sv-series-7: #d9a13d;
-    --sv-series-8: #a9ba62;
+    --sv-series-1: #4a90e8;
+    --sv-series-2: #1ba285;
+    --sv-series-3: #a07ce6;
+    --sv-series-4: #d98a1a;
+    --sv-series-5: #e0609a;
+    --sv-series-6: #b88a1c;
+    --sv-series-7: #1ea5c6;
+    --sv-series-8: #76a32e;
+    --sv-blue: #4a90e8;
+    --sv-red: #e05a5a;
+    --sv-grey: #7d786f;
+    --sv-bar-strong: #5ba0f5;
+    --sv-bar-quiet: #2c4a6e;
+    --sv-bar-plain: #3f76b8;
+    --sv-diverging-low: #d9a13d;
+    --sv-method-change: #d9a13d;
 
     --grain-opacity: 0.04;
   }
@@ -671,6 +692,52 @@
     stroke-linejoin: round;
     stroke-linecap: round;
     transition: stroke-width 140ms ease;
+  }
+
+  /* A line there only for context: thinner, so the lines the chart is about
+     stand in front of it. */
+  .sv-chart__svg [data-context] .sv-chart__line {
+    stroke-width: 1.5;
+  }
+
+  /* A line's name at its end. The stroke that joins them carries the colour;
+     the name stays in ink. */
+  .sv-chart__name line {
+    stroke: currentColor;
+    stroke-width: 1.5;
+  }
+
+  .sv-chart__name text {
+    fill: var(--ink);
+    font-family: var(--font-sans);
+    font-weight: 600;
+  }
+
+  .sv-chart__name[data-context] text {
+    fill: var(--ink-3);
+    font-weight: 400;
+  }
+
+  /* A legend the drawing at this width does without, its lines named at their ends. */
+  @media (max-width: 40rem) {
+    .sv-chart__legend[data-only="roomy"] { display: none; }
+  }
+  @media (width > 40rem) {
+    .sv-chart__legend[data-only="phone"] { display: none; }
+  }
+
+  .sv-chart__reference line {
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
+
+  .sv-chart__reference text {
+    fill: var(--ink);
+    stroke: var(--paper);
+    stroke-width: 3px;
+    paint-order: stroke;
+    font-family: var(--font-sans);
+    font-weight: 600;
   }
 
   /* A stacked line's band: its colour, light enough that the gridlines and
@@ -1790,8 +1857,9 @@
   .sv-walk__chart-loading { flex: 1; border-radius: 8px; background: var(--paper-sunk); }
 
   /* A chart or table cut off by its box fades out at the edge with more beyond
-     it, as most scrollbars stay hidden until used. Each fade follows how far the
-     box has scrolled, so it goes at the end, and a box that fits never has one. */
+     it, as most scrollbars stay hidden until used. A fade is only as deep as what
+     is still hidden, up to 3rem: it runs out over the last 3rem of scrolling, so
+     a box that overflows by a pixel does not lose its last row to one. */
   @property --sv-fade-bottom { syntax: "<length>"; inherits: false; initial-value: 0px; }
   @property --sv-fade-right { syntax: "<length>"; inherits: false; initial-value: 0px; }
   @keyframes sv-fade-bottom { from { --sv-fade-bottom: 3rem; } to { --sv-fade-bottom: 0px; } }
@@ -1804,6 +1872,7 @@
     mask-composite: intersect;
     animation: sv-fade-bottom linear both, sv-fade-right linear both;
     animation-timeline: scroll(self block), scroll(self inline);
+    animation-range: calc(100% - 3rem) 100%;
   }
 
   /* A mask would cut off the box's focus outline. */
@@ -1863,7 +1932,7 @@
     .sv-walk__step:not([data-chart]) { grid-template-rows: auto; }
     /* A table or a list of bars takes the height it needs, so a short one leaves
        no gap, and a long one scrolls in a box smaller than the screen. */
-    .sv-walk__step:has(.sv-slide__figure, .sv-comparison__rows) { grid-template-rows: auto auto; }
+    .sv-walk__step:has(.sv-slide__figure, .sv-comparison .sv-bars__rows) { grid-template-rows: auto auto; }
     .sv-walk:not([data-layout="strip"]) .sv-walk__chart .sv-slide { max-height: min(32rem, 80vh); }
     .sv-walk__text { overflow: visible; }
     .sv-walk[data-layout="strip"] .sv-walk__step[data-chart] { height: 50rem; }
@@ -2380,37 +2449,7 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-observation__body > * { margin-block: 0 1em; }
 .sv-observation__body > :last-child { margin-bottom: 0; }
 
-.sv-comparison__rows { --sv-row-room: 3.75rem; list-style: none; padding: 0; margin: 1rem 0 .4rem; }
-.sv-row-detail__hint + .sv-comparison__rows { margin-top: 0; }
-/* Each row's label sits left of its bar and its value right, as in a preview;
-   the scale under the rows lines up with the bars' column. */
-.sv-comparison { --sv-label-col: 35%; --sv-value-col: 4.5rem; --sv-row-gap: .75rem; }
-.sv-comparison__row { display: grid; grid-template-columns: var(--sv-label-col) minmax(0, 1fr) var(--sv-value-col); align-items: center; gap: var(--sv-row-gap); margin-bottom: .75rem; }
-.sv-comparison__label { display: contents; font-family: var(--font-sans); font-size: .8125rem; line-height: 1.4; }
-.sv-comparison__label > span { font-family: var(--font-sans); font-size: .8125rem; line-height: 1.35; }
-.sv-comparison__label > :last-child { grid-column: 3; text-align: right; font-variant-numeric: tabular-nums; }
-.sv-comparison__track { grid-column: 2; grid-row: 1; }
-@media (max-width: 40rem) {
-  .sv-comparison { --sv-label-col: 40%; --sv-value-col: 3.5rem; --sv-row-gap: .5rem; }
-}
-.sv-comparison__name { display: block; font-weight: 600; }
 .sv-chart__subtitle { margin: .2rem 0 0; font-family: var(--font-sans); font-size: .875rem; line-height: 1.35; color: var(--ink-3); }
-.sv-comparison__subtitle { display: block; color: var(--ink-3); }
-/* A preview has a fixed height, so a row's subtitle keeps to one line there; the full chart shows it whole. */
-.sv-chart[data-preview] .sv-comparison__subtitle { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.sv-comparison__track { position: relative; display: block; height: .9rem; background: var(--paper-sunk); }
-.sv-comparison__bar { position: absolute; height: 100%; background: var(--sv-series-1); }
-.sv-comparison__bar[data-highlight] { background: var(--accent); }
-.sv-comparison__zero { position: absolute; top: -.15rem; bottom: -.15rem; width: 1px; background: var(--ink-3); z-index: 1; }
-.sv-comparison__scale { display: flex; justify-content: space-between; margin-left: calc(var(--sv-label-col) + var(--sv-row-gap)); margin-right: calc(var(--sv-value-col) + var(--sv-row-gap)); font-family: var(--font-sans); font-size: .7rem; color: var(--ink-3); }
-.sv-comparison__rows[data-dense] { --sv-row-room: 2.5rem; }
-.sv-comparison:has(.sv-comparison__rows[data-dense]) { --sv-label-col: 7.5rem; --sv-value-col: 4rem; --sv-row-gap: .5rem; }
-.sv-comparison__rows[data-dense] .sv-comparison__row { margin-bottom: .45rem; }
-.sv-comparison__rows[data-dense] .sv-comparison__label > span { font-size: .75rem; line-height: 1.3; }
-@media (max-width: 40rem) {
-  .sv-comparison:has(.sv-comparison__rows[data-dense]) { --sv-label-col: 5.5rem; --sv-value-col: 3.5rem; --sv-row-gap: .4rem; }
-}
-
 /* Definitions are a small second layer above the fact sheet. */
 .prose-body .sv-glossary__term {
   font: inherit;
@@ -2474,26 +2513,12 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
   font: 600 15px/1.5 var(--font-sans);
   padding: 12px 0;
 }
-.sv-chart__annotation-key { margin: 6px 0; font: 13px/1.5 var(--font-sans); color: #666; }
+.sv-chart__annotation-key { margin: 6px 0; font: 13px/1.5 var(--font-sans); color: var(--ink-3); }
 
-.sv-comparison {
-  --sv-group-0: #1767a4;
-  --sv-group-1: #b64a22;
-  --sv-group-2: #07815f;
-  --sv-group-3: #8c8c8c;
-}
-.sv-comparison-controls { border: 0; padding: 0; margin: 18px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.sv-comparison-controls { border: 0; padding: 0; margin: .25rem 0 .9rem; display: flex; flex-wrap: wrap; gap: 6px; }
 .sv-comparison-controls legend { font: 600 13px var(--font-sans); margin-bottom: 8px; }
-.sv-comparison-controls button { font: 13px/1.4 var(--font-sans); padding: 7px 10px; border: 1px solid #ccc; border-radius: 5px; cursor: pointer; }
-.sv-comparison-controls button[aria-pressed="true"] { background: #222; color: white; border-color: #222; }
-.sv-comparison-legend { display: flex; flex-wrap: wrap; gap: 10px; font: 12px var(--font-sans); }
-.sv-comparison-legend i { display: inline-block; width: 10px; height: 10px; margin-right: 4px; }
-.sv-breakdown-table { overflow-x: auto; }
-.sv-breakdown-table table { width: 100%; font: 12px/1.5 var(--font-sans); border-collapse: collapse; }
-.sv-breakdown-table th, .sv-breakdown-table td { padding: 6px; border-bottom: 1px solid #ddd; text-align: right; }
-.sv-breakdown-table th:first-child { text-align: left; }
-.sv-breakdown-table caption { caption-side: top; text-align: left; padding: 6px 0; color: var(--ink-3); }
-
+.sv-comparison-controls button { font: 13px/1.4 var(--font-sans); padding: 7px 10px; border: 1px solid var(--rule-strong); border-radius: 5px; cursor: pointer; }
+.sv-comparison-controls button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 /* Compact chart previews (home page): one reading of a series, every item of a
    comparison, and the credit. The full chart, one click away, has the rest. */
 /* A preview's plot fills whatever height its container gives it, so every slide
@@ -2589,11 +2614,6 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 }
 .sv-chart[data-panel-chart] .sv-chart__frame > .sv-chart__svg { height: auto; }
 .sv-chart[data-panel-chart] .sv-chart__variant[data-variant="preview-wide"] { display: block; }
-/* Rows of bars spread into spare height, each up to --sv-row-room from the next,
-   and any height beyond that stays under the chart. A row whose label wraps
-   can need more than that, so the rows are never held under their own height. */
-.sv-chart:is([data-preview], [data-panel-chart]) .sv-comparison__rows { flex: 1 1 auto; display: flex; flex-direction: column; min-height: min-content; max-height: calc(var(--sv-row-count) * var(--sv-row-room)); }
-.sv-chart:is([data-preview], [data-panel-chart]) .sv-comparison__rows > li { flex: 1 1 auto; }
 /* A pop-up closes around its chart, so it has no spare height: the rows keep
    their own spacing and the pop-up is only as tall as they need. */
 @container (aspect-ratio < 3.55) {
@@ -2619,8 +2639,8 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 /* A map's table fills what the step leaves, and scrolls inside that. */
 .sv-report[data-panel-chart] .sv-area-table { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .sv-report[data-panel-chart] .sv-area-table .sv-chart__table-scroll { flex: 1 1 0; min-height: 12rem; max-height: none; }
-.sv-report[data-panel-chart] :is(.sv-bars__rows, .sv-composition__rows, .sv-estimates__rows, .sv-periods__rows) { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-evenly; margin-block: 0; }
-.sv-report[data-panel-chart] :is(.sv-bars__row, .sv-estimates__row) { margin: 0; }
+.sv-report[data-panel-chart] :is(.sv-composition__rows, .sv-estimates__rows, .sv-periods__rows) { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-evenly; margin-block: 0; }
+.sv-report[data-panel-chart] .sv-estimates__row { margin: 0; }
 .sv-report[data-panel-chart] .sv-composition__row + .sv-composition__row { margin-top: 0; }
 /* Rows spread to fill the step, but never closer than this: a row's name must sit nearer its own bar than the bar above it. */
 .sv-report[data-panel-chart] .sv-composition__rows { row-gap: .85rem; }
@@ -2721,7 +2741,6 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-deck__card .sv-chart[data-preview] .sv-chart__subtitle { margin: .1rem 0 0; font: .875rem/1.4 var(--font-sans); color: var(--ink-3); }
 .sv-chart[data-preview] .sv-chart__legend { margin-bottom: .25rem; font-size: .7rem; gap: .1rem .9rem; }
 .sv-chart[data-preview] .sv-comparison__columns { flex: 1; min-height: 6rem; height: auto; }
-.sv-chart[data-preview] .sv-comparison__rows { margin: .4rem 0; }
 .sv-chart[data-preview] .sv-graph-heading { margin: .25rem 0 0; font: 500 .8rem/1.3 var(--font-sans); color: var(--ink-3); }
 .sv-chart[data-preview] .sv-chart__desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 0; font-size: .85rem; line-height: 1.45; color: var(--ink-3); }
 .sv-chart[data-preview] .sv-chart__caption { margin-bottom: .5rem; }
@@ -2766,30 +2785,13 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart[data-preview] .sv-chart__subtitle { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: .8rem; }
 .sv-chart[data-preview] .sv-chart__caption a:hover { color: var(--accent); }
 .sv-chart[data-preview] .sv-chart__axis-label { margin: 0; font-size: .75rem; }
-.sv-chart[data-preview] .sv-comparison__rows[data-dense] .sv-comparison__label > span { font-size: .72rem; line-height: 1.2; }
-.sv-chart[data-preview] .sv-comparison__rows[data-dense] .sv-comparison__row { grid-template-columns: minmax(7rem, 38%) minmax(0, 1fr) 3.5rem; }
-/* A walkthrough step has the width for a long value, such as £19,900,000,000. */
-@media (width > 47.5rem) {
-  .sv-walk .sv-chart[data-preview] .sv-comparison__rows[data-dense] .sv-comparison__row { grid-template-columns: minmax(7rem, 38%) minmax(0, 1fr) 6.5rem; }
-  /* It has the height too, so a long comparison needs no clamping there. */
-  .sv-walk .sv-chart[data-preview] .sv-comparison__rows[data-compact] { --sv-row-room: 2.5rem; }
-  .sv-walk .sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__row { gap: .5rem; margin-bottom: .45rem; }
-  .sv-walk .sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__label > span { font-size: .72rem; line-height: 1.2; }
-  .sv-walk .sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__track { height: .9rem; }
-}
-/* Clamped rows: a long comparison squeezed into the fixed slide height. */
-.sv-chart[data-preview] .sv-comparison__rows[data-compact] { --sv-row-room: 1.35rem; }
-.sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__row { gap: .35rem; margin-bottom: .3rem; grid-template-columns: minmax(7rem, 38%) minmax(0, 1fr) auto; }
-.sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__label > :last-child { white-space: nowrap; }
-.sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__label > span { font-size: .64rem; line-height: 1.1; }
-.sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__label > :first-child { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.sv-chart[data-preview] .sv-comparison__rows[data-compact] .sv-comparison__track { height: .4rem; }
 .sv-chart[data-preview] .sv-chart__credit { margin-top: .25rem; font-size: .7rem; }
 .sv-comparison__columns { list-style: none; margin: 1rem 0 .35rem; padding: 0; display: flex; align-items: flex-end; gap: 2px; height: 9rem; }
 .sv-comparison__column { flex: 1; height: 100%; display: flex; align-items: flex-end; }
-.sv-comparison__column-bar { display: block; width: 100%; background: var(--sv-series-1); opacity: .45; border-radius: 2px 2px 0 0; }
-.sv-comparison__column[data-highlight] .sv-comparison__column-bar { background: var(--accent); opacity: 1; }
-.sv-comparison__rank { margin: .5rem 0 0; font: 600 .85rem/1.4 var(--font-sans); color: var(--accent); }
+.sv-comparison__column-bar { display: block; width: 100%; background: var(--sv-bar-plain); border-radius: 2px 2px 0 0; }
+.sv-comparison__columns:has([data-highlight]) .sv-comparison__column-bar { background: var(--sv-bar-quiet); }
+.sv-comparison__columns .sv-comparison__column[data-highlight] .sv-comparison__column-bar { background: var(--sv-bar-strong); }
+.sv-comparison__rank { margin: .5rem 0 0; font: 600 .85rem/1.4 var(--font-sans); color: var(--ink); }
 
 /* Figure previews (home page): the report library's components in their
    `preview` presentation (FigurePreview in components/report/types.ts). As
@@ -2817,21 +2819,28 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart__preview .sv-composition__rows,
 .sv-chart__preview .sv-estimates__rows,
 .sv-chart__preview .sv-periods__rows { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; margin: 0; }
-.sv-chart__preview .sv-bars__row,
+/* Rows of one bar spread into spare height only so far, each up to --sv-row-room
+   from the next, and any height beyond that stays under the chart. A row whose
+   label wraps can need more than that, so they are never held under their own height. */
+.sv-chart__preview .sv-bars { --sv-row-room: 2.5rem; }
+.sv-chart__preview .sv-bars[data-compact] { --sv-row-room: 1.35rem; }
+.sv-chart__preview .sv-bars:is([data-layout="single"], [data-layout="stacked"]) .sv-bars__rows { min-height: min-content; max-height: calc(var(--sv-row-count) * var(--sv-row-room)); }
+/* A preview has a fixed height, so a row's subtitle keeps to one line there; the full chart shows it whole. */
+.sv-chart__preview .sv-bars__subtitle { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .sv-chart__preview .sv-estimates__row { margin: 0; }
 .sv-chart__preview .sv-composition__row + .sv-composition__row { margin-top: 0; }
 /* As in a panel: a name sits nearer its own bar than the one above. Compact rows set name and bar on one line. */
 .sv-chart__preview .sv-composition__rows:not([data-compact]) { row-gap: .55rem; }
 .sv-chart__preview .sv-bars__row { font-size: .8rem; }
-.sv-bars[data-compact] .sv-bars__row { grid-template-columns: minmax(6rem, 34%) minmax(0, 1fr) var(--sv-bars-value, 6ch); grid-template-areas: "label track value"; align-items: center; column-gap: .4rem; font-size: .66rem; line-height: 1.15; }
-.sv-bars[data-compact] .sv-bars__label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; text-align: left; }
-.sv-bars[data-compact] .sv-bars__track { height: .45rem; }
-/* Compact paired or dumbbell rows: each measure's figure side by side on the row's one line, its bars thin. */
-.sv-bars[data-compact]:has(.sv-bars__value[data-stacked]) .sv-bars__row { grid-template-columns: minmax(5rem, 26%) minmax(0, 1fr) calc(var(--sv-bars-value, 6ch) * 2); }
-.sv-bars[data-compact] .sv-bars__value[data-stacked] { flex-direction: row; justify-content: flex-end; gap: .5rem; }
-.sv-bars[data-compact] .sv-bars__value[data-stacked] .sv-bars__value-line { align-self: auto; line-height: 1.15; }
-.sv-bars[data-compact][data-layout="grouped"] .sv-bars__track { height: .7rem; }
-.sv-bars[data-compact][data-layout="dumbbell"] .sv-bars__track { height: .7rem; }
+.sv-bars[data-compact] :is(.sv-bars__row, .sv-bars__axis) { grid-template-columns: minmax(6rem, 36%) .4rem minmax(0, 1fr) var(--sv-bars-value); grid-template-areas: "label . track value"; font-size: .7rem; line-height: 1.2; }
+.sv-bars[data-compact] .sv-bars__rows { gap: .2rem; }
+.sv-bars[data-compact] .sv-bars__label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.sv-bars[data-compact] .sv-bars__track { height: .6rem; }
+/* Compact paired rows: each bar and its figure on a thinner line. */
+.sv-bars[data-compact][data-layout="grouped"] .sv-bars__track { height: calc(.8rem * var(--sv-bars-count, 2)); }
+.sv-bars[data-compact] .sv-bars__value-line { line-height: .8rem; }
+.sv-bars[data-compact][data-layout="dumbbell"] .sv-bars__track { height: .8rem; }
+.sv-bars[data-compact] .sv-bars__dot { width: .65rem; height: .65rem; }
 /* Compact composition rows: name, bar and total on one line, the total in a column of its own width. */
 .sv-composition__rows[data-compact] .sv-composition__row { display: grid; grid-template-columns: minmax(4.5rem, 30%) minmax(0, 1fr) var(--sv-composition-total, 0); column-gap: .4rem; align-items: center; font: .62rem/1.15 var(--font-sans); }
 .sv-composition__rows[data-compact] .sv-composition__head { display: contents; font: inherit; }
@@ -2911,9 +2920,6 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart__preview .sv-key-figures__value { font-size: 2rem; }
 /* A phone's slide is two-thirds the height of a desktop's: everything that spends height on a row spends less. */
 @media (max-width: 47.5rem) {
-  .sv-chart__preview .sv-bars[data-layout="grouped"]:has(.sv-bars__value[data-stacked]) .sv-bars__track { height: calc(.6rem * var(--sv-bars-count, 2)); }
-  /* A lower bound's arrow runs past its bar's end, which may be the track's. */
-  :is(.sv-chart__preview, [data-panel-chart]) .sv-bars:has(.sv-bars__bar[data-qualification="lower-bound"]) .sv-bars__track { margin-right: .6rem; }
   /* Two columns of panels whose names stay readable; a panel's latest figure sits beside its name, and the status line gives the date. */
   .sv-multiples__grid[data-preview] { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; gap: .15rem .8rem; padding: 0 .25rem .25rem 0; }
   .sv-multiples__grid[data-preview] .sv-multiples__panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: .3rem; align-items: baseline; }
@@ -2939,8 +2945,9 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 
 /* A chart's silhouette on a collapsed home-page row: decoration only. */
 .sv-thumb { display: block; width: 100%; height: 100%; }
-.sv-thumb__column { fill: var(--sv-series-1); opacity: .35; }
-.sv-thumb__column[data-highlight] { fill: var(--accent); opacity: 1; }
+.sv-thumb__column { fill: var(--sv-bar-plain); }
+.sv-thumb:has([data-highlight]) .sv-thumb__column { fill: var(--sv-bar-quiet); }
+.sv-thumb .sv-thumb__column[data-highlight] { fill: var(--sv-bar-strong); }
 /* A published range runs on past its bar to the high end. */
 .sv-thumb__whisker { stroke: var(--ink-3); stroke-width: 1.5; }
 .sv-thumb__area { opacity: .8; }

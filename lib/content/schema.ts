@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { NAMED_COLORS } from '@/lib/chart/colors';
 import { glossary } from './glossary';
 import { APPROXIMATE_DATE, PARTIAL_DATE } from './period';
 
@@ -133,6 +134,9 @@ function toSources<T extends Citations>({ source, sources, ...rest }: T) {
 
 /* ------------------------------------------------------------------ series */
 
+/** A level drawn across a chart for its values to be read against, with its name. The label states the figure: "60 needed to end debate". */
+const chartReference = z.object({ value: z.number().finite(), label: z.string().min(1).max(40) });
+
 /**
  * One observation. `period` is a partial date like every other date on the
  * page, so a series can be annual ("1964"), monthly ("2021-06") or daily.
@@ -175,6 +179,12 @@ export const seriesLineSchema = z.object({
    * range, and the series coverage is the union of every line's.
    */
   coverage: seriesCoverageSchema.optional(),
+  /**
+   * A colour that means something of its own: US Democrats `blue`,
+   * Republicans `red`, and `grey` for a line that is only context. Otherwise a
+   * line takes the next colour in order.
+   */
+  color: z.enum(NAMED_COLORS).optional(),
   /** A glossary entry defining what this line measures, opened from its legend key. */
   glossary: z.string().refine(key => key in glossary, { error: issue => `unknown glossary term "${String(issue.input)}"` }).optional(),
   /**
@@ -232,6 +242,8 @@ export const seriesReadingSchema = z.object({
    * zero means nothing on this scale, and say why in `note`.
    */
   zeroBased: z.boolean().optional(),
+  /** A level the lines are read against, drawn across the plot and named: a legal limit, a tie. Its value is audited like a point's. */
+  reference: chartReference.optional(),
   /**
    * Another reading of the same series to draw on this one's plot, against a
    * second value axis on the right: a count and its rate, a total and its
@@ -358,6 +370,8 @@ export const comparisonChartSchema = z.object({
   subtitle: chartSubtitle,
   description: z.string().min(1),
   unit: z.enum(['count', 'percent', 'pounds']),
+  /** A level every row is read against, drawn as a line down the rows and named: the 60 votes a bill needs. */
+  reference: chartReference.optional(),
   valueLabel: z.string().min(1),
   /** When values are slices of a shared total, show each bar's share alongside its value. */
   shareTotal: z.number().positive().optional(),
@@ -796,6 +810,8 @@ export const barChartFigureSchema = z
     /** 'none' keeps the given order, for ordered categories such as age bands. With `series`, 'value' ranks by the first measure. */
     sort: z.enum(['value', 'none']).optional(),
     domainMax: z.number().positive().optional(),
+    /** A level every row is read against, drawn as a line down the rows and named. */
+    reference: chartReference.optional(),
     /**
      * Why rows that are all dates are not drawn as a line. Dated rows are change
      * over time, which a `series` draws (validate.ts rejects them here without
@@ -807,8 +823,13 @@ export const barChartFigureSchema = z
      * `values` (series key → number) instead of `value`. Drawn side by side,
      * never stacked, so no measure is read as a part of another.
      */
-    series: z.array(z.object({ key: slugId, label: z.string().min(1) })).min(2).optional(),
-    /** With `series`: `paired` bars (the default), or a `dumbbell` — two dots joined by a line — for exactly two. */
+    series: z.array(z.object({
+      key: slugId,
+      label: z.string().min(1),
+      /** A colour that means something of its own, as on a series line: Democrats `blue`, Republicans `red`, everyone `grey`. */
+      color: z.enum(NAMED_COLORS).optional(),
+    })).min(2).optional(),
+    /** With `series`: `paired` bars (the default), or a `dumbbell` — a dot per measure, joined by a line — for two or three. */
     style: z.enum(['paired', 'dumbbell']).optional(),
     items: z
       .array(

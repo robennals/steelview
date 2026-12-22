@@ -5,14 +5,14 @@ import type { MapValueEncoding } from './choropleth';
  * area — the ID rule each state enforces, postal voting for all, some or no
  * voters — rather than a number. Coding a category as a value would give it a
  * false order and a legend of made-up steps, so a categorical map has its own
- * encoding: a slot (fill, pattern and colour) per category in list order, a
- * short mark shown in the key and the table, and a count per category.
+ * encoding: a slot (a tint) per category in list order, a short mark shown on
+ * the tiles, in the key and in the table, and a count per category.
  */
 
 export type MapCategory = {
   id: string;
   label: string;
-  /** One to three characters printed on every tile in this category: "SP". The non-colour cue on a tile map. */
+  /** One to three characters printed on every tile in this category: "SP". The cue on a tile map that does not rest on colour. */
   mark: string;
   /**
    * Draw this category as background: a plain neutral fill, so a large

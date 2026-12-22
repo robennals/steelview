@@ -1,8 +1,9 @@
-import { Fragment, type ReactNode } from 'react';
+import { Fragment } from 'react';
 import { axisTickLabels, type BarScale, type Span } from './bar-layout';
 import { QUALIFICATION_KEY, type Qualification } from './qualified';
 import { COMPACT_PREVIEW_ITEMS } from './ranked-columns';
 import { DetailRow, RowDetailHint } from './row-detail';
+import { seriesColor } from './scale';
 import type { ValueFormat } from './types';
 
 /**
@@ -19,14 +20,14 @@ import type { ValueFormat } from './types';
  */
 
 export type BarSegment = Span & {
-  /** Fill colour; defaults to the first series hue, or the accent when the row is highlighted. */
+  /** Fill colour; defaults to the plain bar colour, or the strong or pale one where the chart picks rows out. */
   color?: string;
   /** Spoken name of the segment, for the row's text equivalent. */
   name?: string;
   /**
    * The segment's series slot (1-based) when a row has several: it sets the
-   * fill pattern of a bar and the shape of a dumbbell's dot, so series stay
-   * apart in greyscale and to a reader who cannot tell the hues apart.
+   * shape of a dumbbell's dot, and a bar's fill pattern in print and in a
+   * high-contrast theme, where colour cannot tell the series apart.
    */
   slot?: number;
   /**
@@ -40,6 +41,8 @@ export type BarSegment = Span & {
   whisker?: Span;
   /** The segment runs left of zero, so its value end is its left edge. */
   negative?: boolean;
+  /** Printed inside the segment where it is wide enough: a part's share in a stack. */
+  text?: string;
 };
 
 /** One measure's figure in a row of several, printed on its own line with its series' mark. */
@@ -47,6 +50,8 @@ export type BarRowValue = {
   /** The series it belongs to, said to a screen reader before the figure. */
   name: string;
   slot: number;
+  /** Its series' colour, for the mark before a dumbbell's figure. */
+  color?: string;
   text: string;
   /** A dumbbell end's own label, such as its year, printed before the figure. */
   label?: string;
@@ -54,8 +59,10 @@ export type BarRowValue = {
 
 export type BarRowData = {
   key: string;
-  label: ReactNode;
-  /** The formatted figure shown at the end of the row. */
+  label: string;
+  /** A short second line under the label, saying what the row is. */
+  subtitle?: string;
+  /** The formatted figure, set at the end of the row's bar. Empty where the segments carry their own. */
   valueText: string;
   /** For a row of several measures: one line per measure instead of `valueText`, in series order. */
   values?: BarRowValue[];
@@ -65,6 +72,9 @@ export type BarRowData = {
   detail?: string;
 };
 
+/** A level every row is read against, drawn down the rows and named above them. */
+export type BarReference = { value: number; label: string };
+
 export type BarLayout = 'single' | 'stacked' | 'grouped' | 'dumbbell';
 
 export function BarRows({
@@ -73,6 +83,7 @@ export function BarRows({
   format,
   layout = 'single',
   label,
+  reference,
   preview = false,
 }: {
   rows: BarRowData[];
@@ -87,6 +98,7 @@ export function BarRows({
   layout?: BarLayout;
   /** Accessible name of the list, e.g. the measure. */
   label: string;
+  reference?: BarReference;
   /**
    * A compact preview: rows spread to fill the slide, clamped to one-line
    * labels and thin bars when there are many, and no axis — every value is
@@ -97,12 +109,17 @@ export function BarRows({
   // The value column is sized to the longest figure in characters, so values
   // line up on their last digit without reserving room for numbers that
   // never appear.
-  const textWidth = (row: BarRowData) => (row.values ? Math.max(...row.values.map(v => v.text.length + (v.label ? v.label.length + 1 : 0) + 2)) : row.valueText.length);
-  const valueWidth = Math.max(3, ...rows.map(textWidth)) + 1;
+  const measureWidth = (v: BarRowValue) => v.text.length + (v.label ? v.label.length + 1 : 0) + (layout === 'dumbbell' ? 3.5 : 0);
+  // A dumbbell's figures sit side by side, a column to each measure; a paired row's one under another.
+  const columns = layout === 'dumbbell' ? Math.max(1, ...rows.map(row => row.values?.length ?? 1)) : 1;
+  const columnWidth = Math.max(3, ...rows.map(row => (row.values ? Math.max(...row.values.map(measureWidth)) : row.valueText.length))) + 1;
+  // Every row's figure is inside its bars, so there is no column for one.
+  const valueWidth = rows.every(row => !row.values && row.valueText === '') ? 0 : columnWidth * columns;
   // The label column likewise shrinks to fit short labels ("2019") and caps
-  // at 30% for long ones, which wrap rather than squeeze the bars.
-  const labelWidth = Math.max(4, ...rows.map(row => String(row.label).length)) + 1;
-  const style = { '--sv-bars-value': `${valueWidth}ch`, '--sv-bars-label': `minmax(0, min(30%, ${labelWidth}ch))` };
+  // at 34% for long ones, which wrap rather than squeeze the bars.
+  const labelWidth = Math.max(4, ...rows.map(row => Math.max(row.label.length, row.subtitle?.length ?? 0) + (row.detail ? 2 : 0))) + 1;
+  const style = { '--sv-bars-value': `${valueWidth}ch`, '--sv-bars-value-each': `${columnWidth}ch`, '--sv-bars-label': `minmax(0, min(34%, ${labelWidth}ch))`, '--sv-row-count': rows.length };
+  const referenceAt = reference && scale.x(reference.value);
   // A row of paired bars takes the height of one bar per value.
   const bars = rows.reduce((sum, row) => sum + (row.values?.length ?? 1), 0);
   const dense = rows.length > 12;
@@ -110,21 +127,36 @@ export function BarRows({
   return (
     <div className="sv-bars" data-layout={layout} data-dense={dense || undefined} data-preview={preview || undefined} data-compact={(preview && bars > COMPACT_PREVIEW_ITEMS) || undefined} style={style}>
       {!preview && rows.some(row => row.detail) && <RowDetailHint />}
-      <ol className="sv-bars__rows" aria-label={label}>
-        {rows.map(row => {
-          const cells = <BarRowCells row={row} scale={scale} layout={layout} />;
-          return row.detail && !preview
-            ? <li key={row.key} data-row={String(row.label)}><DetailRow rowClass="sv-bars__row" highlight={row.highlight} summary={cells}>{row.detail}</DetailRow></li>
-            : <li key={row.key} className="sv-bars__row" data-row={String(row.label)} data-highlight={row.highlight || undefined}>{cells}</li>;
-        })}
-      </ol>
+      {reference && referenceAt !== undefined && (
+        <p className="sv-bars__axis sv-bars__reference-head">
+          <span className="sv-bars__ticks">
+            <span className="sv-bars__reference-label" data-edge={referenceAt > 75 ? 'end' : referenceAt < 25 ? 'start' : undefined} style={{ left: `${referenceAt}%` }}>{reference.label}</span>
+          </span>
+        </p>
+      )}
+      <div className="sv-bars__plot">
+        {referenceAt !== undefined && (
+          <div className="sv-bars__axis sv-bars__reference-line" aria-hidden="true">
+            <span className="sv-bars__reference-track"><span className="sv-bars__reference" style={{ left: `${referenceAt}%` }} /></span>
+          </div>
+        )}
+        <ol className="sv-bars__rows" aria-label={label}>
+          {rows.map(row => {
+            const cells = <BarRowCells row={row} scale={scale} layout={layout} preview={preview} referenceAt={referenceAt} />;
+            return row.detail && !preview
+              ? <li key={row.key} data-row={row.label}><DetailRow rowClass="sv-bars__row" highlight={row.highlight} summary={cells}>{row.detail}</DetailRow></li>
+              : <li key={row.key} className="sv-bars__row" data-row={row.label} data-highlight={row.highlight || undefined}>{cells}</li>;
+          })}
+        </ol>
+      </div>
       {!preview && <div className="sv-bars__axis" aria-hidden="true">
         <span className="sv-bars__ticks">
-          {axisTickLabels(scale.ticks, format, { dense }).map((tick, i, all) =>
+          {axisTickLabels(scale.ticks, format, { dense: dense || columns > 1 }).map((tick, i, all) =>
             tick.label === null ? null : (
               <span
                 key={tick.value}
                 className="sv-bars__tick"
+                data-minor={tick.minor || undefined}
                 data-edge={i === 0 ? 'start' : i === all.length - 1 ? 'end' : undefined}
                 style={{ left: `${scale.x(tick.value)}%` }}
               >
@@ -139,11 +171,15 @@ export function BarRows({
 }
 
 /** A row's label, value and track, in a list item or a disclosure's summary alike. */
-function BarRowCells({ row, scale, layout }: { row: BarRowData; scale: BarScale; layout: BarLayout }) {
+function BarRowCells({ row, scale, layout, preview, referenceAt }: { row: BarRowData; scale: BarScale; layout: BarLayout; preview: boolean; referenceAt?: number }) {
   return (
     <>
-      <span className="sv-bars__label">{row.label}</span>
-      {row.values ? <StackedValues values={row.values} layout={layout} /> : <span className="sv-bars__value">{row.valueText}</span>}
+      <span className="sv-bars__label" title={preview ? [row.label, row.subtitle].filter(Boolean).join(': ') : undefined}>
+        {row.subtitle ? <><span className="sv-bars__name">{row.label}</span><span className="sv-bars__subtitle">{row.subtitle}</span></> : row.label}
+      </span>
+      {row.values
+        ? <StackedValues values={row.values} layout={layout} ends={layout === 'grouped' ? row.segments.map(segment => rightEnd(segment, scale)) : undefined} />
+        : row.valueText !== '' && <span className="sv-bars__value" style={{ '--sv-bar-end': Math.max(scale.zero, ...row.segments.map(segment => rightEnd(segment, scale))) / 100 }}>{row.valueText}</span>}
       <span
         className="sv-bars__track"
         aria-hidden="true"
@@ -164,15 +200,24 @@ function BarRowCells({ row, scale, layout }: { row: BarRowData; scale: BarScale;
                   ...(segment.color ? { '--sv-bar-fill': segment.color } : null),
                   ...(layout === 'grouped' ? { top: `${(i / row.segments.length) * 100}%`, height: `${100 / row.segments.length}%` } : null),
                 }}
-              />
+              >
+                {segment.text !== undefined && segment.width >= 9 && <span className="sv-bars__bar-text">{segment.text}</span>}
+              </span>
             )}
             {segment.whisker && <span className="sv-bars__whisker" style={{ left: `${segment.whisker.left}%`, width: `${segment.whisker.width}%` }} />}
           </Fragment>
         ))}
         <span className="sv-bars__zero" style={{ left: `${scale.zero}%` }} />
+        {referenceAt !== undefined && <span className="sv-bars__reference" data-in="row" style={{ left: `${referenceAt}%` }} />}
       </span>
     </>
   );
+}
+
+/** Where a segment stops on the right, for its figure to follow: its bar's end or its range's, or zero for a bar that runs left of it. */
+function rightEnd(segment: BarSegment, scale: BarScale): number {
+  if (segment.negative) return scale.zero;
+  return segment.whisker ? segment.whisker.left + segment.whisker.width : segment.left + segment.width;
 }
 
 /** Where a segment's value lies on the track: its right edge, or its left edge when it runs left of zero. */
@@ -213,17 +258,16 @@ function Dumbbell({ segments }: { segments: BarSegment[] }) {
 }
 
 /**
- * A row's figures for several measures, one per line in series order, each
- * after its series' mark — the bar swatch or the dumbbell dot — and its
- * series name for a screen reader, so a figure is never matched to its bar
- * by colour alone.
+ * A row's figures for several measures, in series order, each after its series
+ * name for a screen reader. A paired row's sit one under another, each at the
+ * end of its own bar; a dumbbell's side by side, each after its own dot.
  */
-function StackedValues({ values, layout }: { values: BarRowValue[]; layout: BarLayout }) {
+function StackedValues({ values, layout, ends }: { values: BarRowValue[]; layout: BarLayout; /** Where each paired bar stops, as a percentage of the track. */ ends?: number[] }) {
   return (
     <span className="sv-bars__value" data-stacked>
-      {values.map(value => (
-        <span key={value.slot} className="sv-bars__value-line">
-          <SeriesMark slot={value.slot} mark={layout === 'dumbbell' ? 'dot' : 'swatch'} />
+      {values.map((value, i) => (
+        <span key={value.slot} className="sv-bars__value-line" style={ends ? { '--sv-bar-end': ends[i] / 100 } : undefined}>
+          {layout === 'dumbbell' && <SeriesMark slot={value.slot} mark="dot" color={value.color} />}
           <span className="sv-visually-hidden">{value.name}: </span>
           {value.label && <span className="sv-bars__value-label">{value.label} </span>}
           {value.text}
@@ -235,7 +279,7 @@ function StackedValues({ values, layout }: { values: BarRowValue[]; layout: BarL
 
 /** A series' mark as a small icon: its bar swatch (fill and pattern) or its dumbbell dot, drawn with the rows' own classes. */
 function SeriesMark({ slot, mark, color }: { slot: number; mark: 'swatch' | 'dot'; color?: string }) {
-  const style = { '--sv-bar-fill': color ?? `var(--sv-series-${((slot - 1) % 8) + 1})` };
+  const style = { '--sv-bar-fill': color ?? seriesColor(slot) };
   return mark === 'dot'
     ? <i className="sv-bars__dot sv-bars__dot-icon" data-slot={slot} style={style} aria-hidden="true" />
     : <i className="sv-bars__swatch" data-slot={slot} style={{ ...style, background: 'var(--sv-bar-fill)' }} aria-hidden="true" />;
@@ -274,10 +318,9 @@ function sentenceCase(text: string): string {
 }
 
 /**
- * Mark + name for each series or split value: the bar swatch, with the
- * slot's pattern, or the dumbbell dot. Identity never rests on colour
- * alone: the mark's pattern or shape differs, and the table view names
- * every cell.
+ * Mark + name for each series or split value: the bar swatch, or the
+ * dumbbell dot, whose shape differs by series. The table view names every
+ * cell, and in print and high contrast a swatch carries its slot's pattern.
  */
 export function BarLegend({ items, mark = 'swatch' }: { items: Array<{ key: string; label: string; color: string; slot: number }>; mark?: 'swatch' | 'dot' }) {
   return (

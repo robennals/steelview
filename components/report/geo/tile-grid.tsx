@@ -36,8 +36,8 @@ type TileGridProps = {
  * The tile view: every area one rectangle of whole cells in a CSS grid, each
  * printing its name, or its code where the name does not fit (MapReadout
  * decides, at every zoom), and on a numeric map its value. A categorical
- * tile prints no mark: its tint and pattern say the category. Each tile is
- * focusable, with its sentence in the shared readout. Clicking a tile zooms to it; see MapReadout.
+ * tile prints its category's mark, as the key does, so the category never
+ * rests on colour alone. Each tile is focusable, with its sentence in the shared readout. Clicking a tile zooms to it; see MapReadout.
  */
 export function TileGrid({ tiles, lookFor, highlight, label, descriptionId, categorical, preview = false }: TileGridProps) {
   const rows = Math.max(...tiles.map(tile => tile.row + (tile.h ?? 1)));
@@ -75,6 +75,7 @@ export function TileGrid({ tiles, lookFor, highlight, label, descriptionId, cate
           >
             {!preview && <span className="sv-tile-map__name" aria-hidden="true">{tile.name}</span>}
             <span className="sv-tile-map__code" aria-hidden="true">{tile.code}</span>
+            {categorical && look.tileText && <span className="sv-tile-map__mark" aria-hidden="true">{look.tileText}</span>}
             {!preview && !categorical && <span className="sv-tile-map__value" aria-hidden="true">{dense ? look.denseText : look.tileText}</span>}
             {!preview && !categorical && dense && <span className="sv-tile-map__value sv-tile-map__value--zoomed" aria-hidden="true">{look.tileText}</span>}
           </li>

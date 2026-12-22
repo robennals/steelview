@@ -146,7 +146,7 @@ test('estimates read "at least", "at most" and range only, with sources and publ
   assert.match(html, /25 to 35/);
   assert.match(html, /at least 30/);
   assert.match(html, /at most 50/);
-  assert.match(html, /Range only/);
+  assert.match(html, /without a dot, only a range was published/);
   assert.match(html, /<a href="#source-x-14">AEI \[14\]<\/a>/);
   assert.match(html, /<td>\$38 billion<\/td>/);
   assert.doesNotMatch(html, /Includes/);
@@ -187,8 +187,8 @@ test('a qualified bar carries its mark, prints its words, and the key names only
       { label: 'Capital', value: 120 },
     ],
   }));
-  assert.match(html, /<span class="sv-bars__value">at least 159<\/span>/);
-  assert.match(html, /<span class="sv-bars__value">60–80<\/span>/);
+  assert.match(html, /<span class="sv-bars__value"[^>]*>at least 159<\/span>/);
+  assert.match(html, /<span class="sv-bars__value"[^>]*>60–80<\/span>/);
   assert.match(html, /class="sv-bars__bar" data-qualification="lower-bound"/);
   assert.match(html, /class="sv-bars__bar" data-qualification="range"[^>]*><\/span><span class="sv-bars__whisker"/);
   assert.match(html, /At least this value: the source gives a lower bound/);
@@ -301,7 +301,7 @@ test('the table prints every row\'s detail, and a chart with none has no Detail 
 
 test('a bar preview shows only the title of a row with detail', () => {
   const html = renderToStaticMarkup(createElement(BarChart, { valueLabel: 'Share', preview: { href: '#x' }, items: [{ label: 'A', value: 1, detail: 'A words' }, { label: 'B', value: 2 }] }));
-  assert.match(html, /<li class="sv-bars__row" data-row="A"><span class="sv-bars__label">A<\/span>/);
+  assert.match(html, /<li class="sv-bars__row" data-row="A"><span class="sv-bars__label" title="A">A<\/span>/);
   assert.doesNotMatch(html, /<details|sv-row-detail|A words/);
 });
 
@@ -382,4 +382,16 @@ test('a log-axis chart marks its values and ticks as multiples', () => {
   }));
   assert.match(html, />1\.69×</);
   assert.match(html, />1×</);
+});
+
+test('a dumbbell takes three measures in named colours, one dot and one figure each', () => {
+  const html = renderToStaticMarkup(createElement(PairedBarChart, {
+    valueLabel: 'Share',
+    style: 'dumbbell',
+    series: [{ key: 'all', label: 'All', color: 'grey' }, { key: 'rep', label: 'Republicans', color: 'red' }, { key: 'dem', label: 'Democrats', color: 'blue' }],
+    items: [{ label: 'Photo ID', values: { all: 83, rep: 95, dem: 71 } }, { label: 'Early voting', values: { all: 80, rep: 71, dem: 89 } }],
+  })).split('<noscript>')[0];
+  assert.equal(html.match(/<span class="sv-bars__dot" data-slot="\d" style="[^"]*--sv-bar-fill:var\(--sv-red\)/g)?.length, 2);
+  assert.equal(html.match(/<span class="sv-bars__dot" /g)?.length, 6);
+  assert.equal(html.match(/class="sv-bars__value-line"/g)?.length, 6);
 });

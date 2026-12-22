@@ -798,7 +798,15 @@ test('quotes: a stance names one of the figure\'s categories, and every category
   assert.ok(hasError(topic, 'figure damage-claims: quote by "Pete Hegseth" has stance "court", but the figure has no `categories`'));
 });
 
-test('F10: a paired bar chart gives every series in every row, and only a dumbbell of two labels its ends', () => {
+test('a comparison already in percent of the whole does not print each value again as a share', () => {
+  const { topic, fact } = figuresTopic();
+  fact.comparisons = [{ id: 'systems', title: 'T', description: 'd', unit: 'percent', valueLabel: '%', shareTotal: 100, sources: [1], items: [{ label: 'A', value: 60 }, { label: 'B', value: 40 }] }];
+  assert.ok(hasError(topic, 'comparison systems is already in percent of the whole'));
+  delete fact.comparisons[0].shareTotal;
+  assert.ok(!hasError(topic, 'already in percent of the whole'));
+});
+
+test('F10: a paired bar chart gives every series in every row, and only a dumbbell of two or three labels its ends', () => {
   const { topic, fact } = figuresTopic();
   const paired = figureOf(fact, 'barChart', 'hours-to-count');
   paired.items[0].values = { y2020: 73 };
@@ -813,7 +821,9 @@ test('F10: a paired bar chart gives every series in every row, and only a dumbbe
   assert.ok(hasError(topic, 'figure hours-to-count: domainMax must be at least every value'));
   const dumbbell = figureOf(fact, 'barChart', 'pre-vra-registration');
   dumbbell.series?.push({ key: 'third', label: 'Third' });
-  assert.ok(hasError(topic, 'figure pre-vra-registration: a dumbbell joins two measures, but the chart has 3 series'));
+  assert.ok(!hasError(topic, 'a dumbbell joins'));
+  dumbbell.series?.push({ key: 'fourth', label: 'Fourth' });
+  assert.ok(hasError(topic, 'figure pre-vra-registration: a dumbbell joins two or three measures, but the chart has 4 series'));
   dumbbell.items[0].labels = { earlier: '1958', nope: '1964' };
   assert.ok(hasError(topic, 'row "Alabama" labels "nope", which is not a series'));
 });

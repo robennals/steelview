@@ -188,9 +188,8 @@ export function EstimateRange({
       <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} style={widths}>
         {!preview && <p className="sv-estimates__key" aria-hidden="true">
           <span className="sv-estimates__key-item"><i className="sv-estimates__key-dot" />{pointLabel}</span>
-          {spans.some(Boolean) && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" />{intervalLabel}</span>}
+          {spans.some(Boolean) && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" />{intervalLabel}{rangeOnly && ' (without a dot, only a range was published)'}</span>}
           {approximate && <span className="sv-estimates__key-item"><i className="sv-estimates__key-dot" data-qualification="approximate" />Hollow: an approximate value</span>}
-          {rangeOnly && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" />Range only: no dot where no central estimate was published</span>}
           {openBound && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" data-open="" />Dashed: only this bound was published</span>}
           {beyondAxis && <span className="sv-estimates__key-item"><i className="sv-estimates__key-arrow" />Arrow: continues beyond the axis</span>}
           {nullValue !== null && <span className="sv-estimates__key-item"><i className="sv-estimates__key-null" />{nullLabel}</span>}
@@ -230,6 +229,7 @@ export function EstimateRange({
                         )}
                       </span>
                       <span className="sv-estimates__track" aria-hidden="true">
+                        {scale.zero !== undefined && <span className="sv-estimates__null" data-in="row" style={{ left: `${scale.zero}%` }} />}
                         {whisker && (
                           <span
                             className="sv-estimates__whisker"

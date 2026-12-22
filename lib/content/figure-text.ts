@@ -66,6 +66,7 @@ export function figureProse(figure: Figure): string[] {
         return [
           ...base(figure),
           ...(figure.series ?? []).map(s => s.label),
+          figure.reference?.label,
           ...figure.items.flatMap(item => [item.label, item.detail, ...Object.values(item.labels ?? {})]),
         ];
       case 'sliceExplorer': {
@@ -117,7 +118,7 @@ export function chartProse(fact: Pick<Fact, 'series' | 'additionalSeries' | 'com
     ...(fact.additionalSeries ?? []).map(s => ({ chart: `series ${s.id}`, prose: seriesProse(s) })),
     ...(fact.comparisons ?? []).map(c => ({
       chart: `comparison ${c.id}`,
-      prose: [...base(c), c.groupLabel, c.itemLabel, c.allGroupsLabel, ...(c.groups ?? []), ...c.items.flatMap(item => [item.label, item.detail])],
+      prose: [...base(c), c.reference?.label, c.groupLabel, c.itemLabel, c.allGroupsLabel, ...(c.groups ?? []), ...c.items.flatMap(item => [item.label, item.detail])],
     })),
   ];
   return charts.map(({ chart, prose }) => ({ chart, prose: prose.filter((s): s is string => typeof s === 'string' && s.length > 0) }));
@@ -135,7 +136,7 @@ function seriesProse(series: Series): Array<string | undefined> {
     series.focus?.label,
     ...series.breaks.flatMap(b => [b.label, b.note]),
     ...series.events.flatMap(e => [e.label, e.note]),
-    ...series.readings.flatMap(r => [r.label, r.valueLabel, r.note, ...r.lines.flatMap(line => [line.name, line.coverage?.note])]),
+    ...series.readings.flatMap(r => [r.label, r.valueLabel, r.note, r.reference?.label, ...r.lines.flatMap(line => [line.name, line.coverage?.note])]),
   ];
 }
 
@@ -251,13 +252,15 @@ export function figureValues(figure: Figure): FigureValue[] {
           }),
         ),
       );
-    case 'barChart':
-      return figure.items.flatMap(item => {
-        const rest = { format: figure.format, citations: figure.sources, valuesFrom: figure.valuesFrom };
+    case 'barChart': {
+      const rest = { format: figure.format, citations: figure.sources, valuesFrom: figure.valuesFrom };
+      const bars = figure.items.flatMap(item => {
         if (item.value !== undefined) return numberValues(`bar "${item.label}"`, item.value, { ...rest, asPublished: item.asPublished });
         // A paired row: one value per series, `null` where the source publishes none.
         return Object.entries(item.values ?? {}).flatMap(([key, value]) => (value === null ? [] : numberValues(`bar "${item.label}" ${key}`, value, rest)));
       });
+      return figure.reference ? [...numberValues('reference line', figure.reference.value, rest), ...bars] : bars;
+    }
     case 'sliceExplorer':
       return figure.rows.flatMap(row => {
         const name = figure.dimensions.map(d => row[d.key]).join(', ');

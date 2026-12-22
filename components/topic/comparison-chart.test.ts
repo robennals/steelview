@@ -37,16 +37,16 @@ const render = (c: Comparison) => renderToStaticMarkup(createElement(ComparisonC
 
 test('the breakdown table heads its item column with itemLabel, never "Country"', () => {
   const html = render({ ...chart, itemLabel: 'Method' });
-  assert.match(html, /<th scope="col">Method<\/th>/);
+  assert.match(html, /<th scope="col" class="sv-data__th-text">Method<\/th>/);
   assert.doesNotMatch(html, /Country/);
 });
 
 test('a row with detail opens under itself; its neighbours, and every preview, stay plain', () => {
   const withDetail: Comparison = { ...chart, items: [{ ...chart.items[0], detail: 'Counted by court record' }, chart.items[1]] };
   const html = render({ ...withDetail, groups: undefined, groupLabel: undefined, items: withDetail.items.map(item => ({ ...item, values: undefined })) });
-  assert.match(html, /<li data-row="Impersonation"><details class="sv-row-detail"><summary class="sv-comparison__row"><span class="sv-comparison__label"><span>Impersonation<\/span>/);
+  assert.match(html, /<li data-row="Impersonation"><details class="sv-row-detail"><summary class="sv-bars__row"><span class="sv-bars__label">Impersonation<\/span>/);
   assert.match(html, /<div class="sv-row-detail__body">Counted by court record<\/div>/);
-  assert.match(html, /<li class="sv-comparison__row" data-row="[^"]+">/);
+  assert.match(html, /<li class="sv-bars__row" data-row="[^"]+">/);
   assert.equal(html.match(/Select a row for its details/g)?.length, 1);
   const preview = renderToStaticMarkup(createElement(ComparisonChart, { fact, chart: withDetail, sources: [source], preview: { href: '#x' } }));
   assert.doesNotMatch(preview, /<details class="sv-row-detail|sv-row-detail|Counted by court record/);
@@ -54,13 +54,13 @@ test('a row with detail opens under itself; its neighbours, and every preview, s
 
 test('the breakdown table prints every detail, and only if a row has one', () => {
   const html = render({ ...chart, items: [{ ...chart.items[0], detail: 'Counted by court record' }, chart.items[1]] });
-  assert.match(html, /<th>Detail<\/th>/);
-  assert.match(html, /<td>Counted by court record<\/td>/);
-  assert.doesNotMatch(render(chart), /<th>Detail<\/th>/);
+  assert.match(html, /<th scope="col" class="sv-data__th-text">Detail<\/th>/);
+  assert.match(html, /<td class="sv-data__td-text sv-data__td-long">Counted by court record<\/td>/);
+  assert.doesNotMatch(render(chart), />Detail<\/th>/);
 });
 
 test('without itemLabel the item column reads "Category"', () => {
-  assert.match(render(chart), /<th scope="col">Category<\/th>/);
+  assert.match(render(chart), /<th scope="col" class="sv-data__th-text">Category<\/th>/);
 });
 
 test('the breakdown table caption names the grouping', () => {
@@ -73,7 +73,7 @@ const renderPreview = (c: Comparison) => renderToStaticMarkup(createElement(Comp
 test('a preview drops the group controls, the breakdown table and the note, which stay on the full chart', () => {
   const html = renderPreview({ ...chart, note: 'Shares do not sum to 100%.' });
   assert.doesNotMatch(html, /sv-comparison-controls/);
-  assert.doesNotMatch(html, /Show all breakdowns/);
+  assert.doesNotMatch(html, /<table/);
   assert.doesNotMatch(html, /Shares do not sum/);
 });
 
@@ -87,7 +87,7 @@ test('a preview is its title and bars: the value label and credit stay on the fu
 test('a row subtitle is drawn under its label, in the full chart and the preview alike', () => {
   const withSubtitle = { ...chart, items: chart.items.map((item, i) => i === 0 ? { ...item, subtitle: 'Iraq, 2003–2010' } : item) };
   for (const html of [render(withSubtitle), renderPreview(withSubtitle)]) {
-    assert.match(html, new RegExp(`<span class="sv-comparison__name">${chart.items[0].label}</span><span class="sv-comparison__subtitle">Iraq, 2003–2010</span>`));
+    assert.match(html, new RegExp(`<span class="sv-bars__name">${chart.items[0].label}</span><span class="sv-bars__subtitle">Iraq, 2003–2010</span>`));
   }
 });
 
@@ -137,4 +137,17 @@ test('a figure of a million or more is written as prose writes it beside its bar
   assert.match(html, />£290m</);
   assert.match(html, />£950,000</);
   assert.match(html, /<td>£290,000,000<\/td>/);
+});
+
+test('a reference level is a named line across the rows and a row of the table, never a bar', () => {
+  const html = render({ ...chart, groups: undefined, groupLabel: undefined, items: chart.items.map(item => ({ ...item, values: undefined })), reference: { value: 60, label: '60 needed' } });
+  assert.match(html, /<span class="sv-bars__reference-label"[^>]*>60 needed<\/span>/);
+  assert.equal(html.match(/class="sv-bars__bar"/g)?.length, 2);
+  assert.match(html, /<th scope="row">60 needed<\/th><td>60<\/td>/);
+});
+
+test('bars that all make 100% label their parts, not their totals', () => {
+  const html = render({ ...chart, unit: 'percent', items: [{ label: 'All', value: 100, values: [40, 60] }, { label: 'Some', value: 100, values: [70, 30] }] });
+  assert.doesNotMatch(html, /class="sv-bars__value"/);
+  assert.match(html, /<span class="sv-bars__bar-text">40%<\/span>/);
 });

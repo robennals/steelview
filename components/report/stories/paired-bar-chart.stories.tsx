@@ -124,3 +124,23 @@ export const DumbbellWithEndLabels: Story = {
 
 /** A dumbbell of the counting hours: the line is the change between elections. */
 export const DumbbellTwoElections: Story = { args: { style: 'dumbbell' } };
+
+/** One question asked of three groups, a row to each policy, in the parties' own colours. */
+export const DumbbellByParty: Story = {
+  args: {
+    title: 'Support for photo ID and two weeks of early voting',
+    description: 'Share of US adults, and of each party, who favor each policy, August 2025.',
+    valueLabel: '% who favor',
+    categoryLabel: 'Policy',
+    format: { unit: 'percent' },
+    domainMax: 100,
+    style: 'dumbbell',
+    series: [{ key: 'all', label: 'All adults', color: 'grey' }, { key: 'rep', label: 'Republicans', color: 'red' }, { key: 'dem', label: 'Democrats', color: 'blue' }],
+    items: [
+      { label: 'Photo ID to vote', values: { all: 83, rep: 95, dem: 71 } },
+      { label: 'Two weeks of early in-person voting', values: { all: 80, rep: 71, dem: 89 } },
+    ],
+    sources: [{ label: 'Pew Research Center' }],
+    note: undefined,
+  },
+};

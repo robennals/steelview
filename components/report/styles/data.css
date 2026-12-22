@@ -1,6 +1,11 @@
 /* Fact-report library — data components. */
 
 @layer components {
+  /* Lengths, so one set in `ch` is measured once, on the row, and is the same
+     in a highlighted row's bold figure as in its neighbours. */
+  @property --sv-bars-room { syntax: "<length>"; inherits: true; initial-value: 0px; }
+  @property --sv-bars-each { syntax: "<length>"; inherits: true; initial-value: 0px; }
+
   /* ------------------------------------------------------------ shared */
 
   /* Text columns in a numeric table read left-aligned. */
@@ -71,7 +76,7 @@
 
   /* The marker follows the label, joined to its last word by a no-break
      space so it never wraps onto a line of its own. */
-  .sv-row-detail > summary :is(.sv-bars__label, .sv-estimates__label, .sv-composition__label, .sv-comparison__label > :first-child)::after {
+  .sv-row-detail > summary :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label)::after {
     content: "\00a0\25B8";
     color: var(--ink-3);
     font-size: 1.4em;
@@ -79,15 +84,15 @@
     line-height: 0;
   }
 
-  .sv-row-detail[open] > summary :is(.sv-bars__label, .sv-estimates__label, .sv-composition__label, .sv-comparison__label > :first-child)::after {
+  .sv-row-detail[open] > summary :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label)::after {
     content: "\00a0\25BE";
   }
 
-  .sv-row-detail > summary:hover :is(.sv-bars__label, .sv-estimates__label, .sv-composition__label, .sv-comparison__label > :first-child) {
+  .sv-row-detail > summary:hover :is(.sv-bars__label, .sv-estimates__label, .sv-composition__label) {
     color: var(--ink);
   }
 
-  .sv-row-detail > summary:hover :is(.sv-bars__label, .sv-estimates__label, .sv-composition__label, .sv-comparison__label > :first-child)::after {
+  .sv-row-detail > summary:hover :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label)::after {
     color: var(--accent);
   }
 
@@ -140,31 +145,42 @@
 
   /* -------------------------------------------------------- bar rows */
 
-  /* Label | bar | value on a column wide enough for it; label and value
-     above a full-width bar on a phone. A container query, not a media
-     query, because the same chart sits in a page column and in a modal. */
+  /* Label | bar | value on a column wide enough for it; label above a
+     full-width bar on a phone. A container query, not a media query, because
+     the same chart sits in a page column and in a modal.
+
+     A row is its bar and its figure: no track behind the bar, and the figure
+     set at the bar's end, where the eye already is. The figure's column stays
+     clear of the bars (`--sv-bars-value`), so the longest bar's fits too. */
   .sv-bars {
     container-type: inline-size;
-    --sv-bars-label: minmax(6rem, 30%);
+    --sv-bars-label: minmax(6rem, 34%);
+    --sv-bars-value: 6ch;
+    --sv-bars-gap: 0.75rem;
+    --sv-row-room: 3.75rem;
     margin: 0.5rem 0 0.25rem;
   }
 
   .sv-bars__rows {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
     list-style: none;
     margin: 0;
     padding: 0;
   }
 
   .sv-bars__row {
+    --sv-bars-room: var(--sv-bars-value);
+    --sv-bars-each: var(--sv-bars-value-each);
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) var(--sv-bars-value);
     grid-template-areas:
-      "label value"
-      "track track";
-    align-items: baseline;
-    column-gap: 0.75rem;
-    row-gap: 0.25rem;
-    margin-bottom: 0.7rem;
+      "label label"
+      "track value";
+    align-items: center;
+    column-gap: 0;
+    row-gap: 0.2rem;
     font-family: var(--font-sans);
     font-size: 0.8125rem;
     line-height: 1.35;
@@ -175,14 +191,35 @@
     grid-area: label;
     color: var(--ink-2);
     min-width: 0;
+    overflow-wrap: break-word;
   }
 
+  .sv-bars__name {
+    display: block;
+    font-weight: 600;
+  }
+
+  .sv-bars__subtitle {
+    display: block;
+    color: var(--ink-3);
+  }
+
+  /* From the start of the track to the end of the value column, then moved
+     along by the bar's length. */
   .sv-bars__value {
-    grid-area: value;
+    grid-column: track-start / value-end;
+    grid-row: track;
+    z-index: 2;
+    justify-self: start;
+    margin-left: calc((100% - var(--sv-bars-room)) * var(--sv-bar-end, 0) + 0.4rem);
     color: var(--ink);
     font-variant-numeric: tabular-nums;
-    text-align: right;
     white-space: nowrap;
+  }
+
+  /* A figure past an arrowhead gives it room. */
+  .sv-bars__row:has(.sv-bars__bar:is([data-qualification="lower-bound"], [data-qualification="upper-bound"])) .sv-bars__value {
+    padding-left: 0.6rem;
   }
 
   .sv-bars__row[data-highlight] .sv-bars__label,
@@ -195,34 +232,111 @@
     grid-area: track;
     position: relative;
     display: block;
-    height: 0.9rem;
-    background: var(--paper-sunk);
+    height: 0.95rem;
+  }
+
+  .sv-bars[data-layout="stacked"] .sv-bars__track {
+    height: 1.35rem;
   }
 
   .sv-bars[data-layout="grouped"] .sv-bars__track {
-    height: calc(0.5rem * var(--sv-bars-count, 2) + 0.2rem);
+    height: calc(1.05rem * var(--sv-bars-count, 2));
   }
 
+  /* With no row picked out every bar is one middling blue; with one, it is
+     strong and the rest go pale, so the eye lands on the row that matters. */
   .sv-bars__bar {
-    --sv-bar-fill: var(--sv-series-1);
+    --sv-bar-fill: var(--sv-bar-plain);
     position: absolute;
     top: 0;
     height: 100%;
+    border-radius: 0 2px 2px 0;
     background: var(--sv-bar-fill);
+  }
+
+  .sv-bars:has(.sv-bars__row[data-highlight]) .sv-bars__bar {
+    --sv-bar-fill: var(--sv-bar-quiet);
+  }
+
+  .sv-bars .sv-bars__row[data-highlight] .sv-bars__bar {
+    --sv-bar-fill: var(--sv-bar-strong);
+  }
+
+  .sv-bars__bar[data-negative] {
+    border-radius: 2px 0 0 2px;
   }
 
   /* A hairline of paper between stacked segments, so two neighbouring parts
      never merge into one even where their hues are close. */
   .sv-bars[data-layout="stacked"] .sv-bars__bar {
-    box-shadow: inset -1px 0 0 var(--paper);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    box-shadow: inset -2px 0 0 var(--paper);
+  }
+
+  .sv-bars__bar-text {
+    color: var(--paper);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
   }
 
   .sv-bars[data-layout="grouped"] .sv-bars__bar {
-    border-block: 1px solid var(--paper-sunk);
+    border-block: 2px solid var(--paper);
   }
 
-  .sv-bars__row[data-highlight] .sv-bars__bar {
-    --sv-bar-fill: var(--accent);
+  /* A level the rows are read against: one solid ink line down the chart, its
+     name above it. On a phone the labels sit above their bars, where such a
+     line would run through them, so each row draws its own stretch instead. */
+  .sv-bars__plot {
+    position: relative;
+  }
+
+  .sv-bars .sv-bars__reference-line {
+    display: none;
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    pointer-events: none;
+  }
+
+  .sv-bars__reference-track {
+    grid-area: track;
+    position: relative;
+  }
+
+  .sv-bars__reference {
+    position: absolute;
+    top: -0.35rem;
+    bottom: -0.35rem;
+    width: 2px;
+    margin-left: -1px;
+    background: var(--ink);
+    z-index: 1;
+  }
+
+  .sv-bars__reference-head {
+    margin: 0 0 0.35rem;
+  }
+
+  .sv-bars__reference-label {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .sv-bars__reference-label[data-edge="start"] {
+    transform: none;
+  }
+
+  .sv-bars__reference-label[data-edge="end"] {
+    transform: translateX(-100%);
   }
 
   /* ------------------------------------------ qualified values on bars */
@@ -306,68 +420,66 @@
 
   /* ------------------------------------- several series in one row */
 
-  /* Each series slot past the first lays a pattern of paper over its fill —
-     stripes, dots, lines — so paired bars, split bars and their swatches
-     still differ in greyscale. An overlay rather than a background, so it
-     sits over any qualification mark the bar also carries. */
-  .sv-bars__bar[data-slot]::before,
-  .sv-bars__swatch[data-slot]::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-  }
-
   .sv-bars__swatch[data-slot] {
     position: relative;
     display: inline-block;
   }
 
-  .sv-bars__bar[data-slot="2"]::before,
-  .sv-bars__swatch[data-slot="2"]::before {
-    background: linear-gradient(135deg, var(--paper) 0 20%, transparent 20% 50%, var(--paper) 50% 70%, transparent 70%) 0 0 / 5px 5px;
+  /* Colour, the order of the bars and the figure at each one's end tell the
+     series apart. On paper, and in a high-contrast theme, colour may be lost,
+     so there each slot past the first lays a pattern over its fill. */
+  @media print, (forced-colors: active), (prefers-contrast: more) {
+    .sv-bars__bar[data-slot],
+    .sv-bars__swatch[data-slot] {
+      forced-color-adjust: none;
+      print-color-adjust: exact;
+    }
+
+    .sv-bars__bar[data-slot]::before,
+    .sv-bars__swatch[data-slot]::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+
+    .sv-bars__bar[data-slot="2"]::before,
+    .sv-bars__swatch[data-slot="2"]::before {
+      background: linear-gradient(135deg, var(--paper) 0 20%, transparent 20% 50%, var(--paper) 50% 70%, transparent 70%) 0 0 / 5px 5px;
+    }
+
+    .sv-bars__bar[data-slot="3"]::before,
+    .sv-bars__swatch[data-slot="3"]::before {
+      background: radial-gradient(circle, var(--paper) 0 1px, transparent 1.4px) 0 0 / 4px 4px;
+    }
+
+    .sv-bars__bar[data-slot="4"]::before,
+    .sv-bars__swatch[data-slot="4"]::before {
+      background: repeating-linear-gradient(0deg, transparent 0 2px, var(--paper) 2px 3px);
+    }
+
+    .sv-bars__bar[data-slot="5"]::before,
+    .sv-bars__swatch[data-slot="5"]::before {
+      background: repeating-linear-gradient(90deg, transparent 0 2px, var(--paper) 2px 3px);
+    }
   }
 
-  .sv-bars__bar[data-slot="3"]::before,
-  .sv-bars__swatch[data-slot="3"]::before {
-    background: radial-gradient(circle, var(--paper) 0 1px, transparent 1.4px) 0 0 / 4px 4px;
-  }
-
-  .sv-bars__bar[data-slot="4"]::before,
-  .sv-bars__swatch[data-slot="4"]::before {
-    background: repeating-linear-gradient(0deg, transparent 0 2px, var(--paper) 2px 3px);
-  }
-
-  .sv-bars__bar[data-slot="5"]::before,
-  .sv-bars__swatch[data-slot="5"]::before {
-    background: repeating-linear-gradient(90deg, transparent 0 2px, var(--paper) 2px 3px);
-  }
-
-  /* A row's figures, one line per series, each the height of its bar in a
-     paired row so a figure sits beside its own bar. */
+  /* A paired row's figures, one line per series, each the height of its bar
+     and set at its end. */
   .sv-bars__value[data-stacked] {
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    justify-self: stretch;
+    margin-left: 0;
   }
 
-  /* The marks line up in a column at the left of the value column, the
-     figures on their last digit at its right. */
   .sv-bars__value-line {
     display: flex;
-    align-self: stretch;
     align-items: center;
     gap: 0.3rem;
     line-height: 1.05rem;
-  }
-
-  .sv-bars__value-line > :first-child {
-    margin-right: auto;
-  }
-
-  .sv-bars__value-line .sv-bars__swatch {
-    width: 0.6rem;
-    height: 0.6rem;
+    margin-left: calc((100% - var(--sv-bars-room)) * var(--sv-bar-end, 0) + 0.4rem);
   }
 
   .sv-bars__value-label {
@@ -375,22 +487,34 @@
     font-weight: 400;
   }
 
-  .sv-bars[data-layout="grouped"]:has(.sv-bars__value[data-stacked]) .sv-bars__track {
-    height: calc(1.05rem * var(--sv-bars-count, 2));
+  /* A dumbbell's figures sit side by side in columns of their own, each after
+     its dot, so a column of them reads down the chart. */
+  .sv-bars[data-layout="dumbbell"] .sv-bars__value[data-stacked] {
+    grid-column: value;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+
+  .sv-bars[data-layout="dumbbell"] .sv-bars__value-line {
+    justify-content: flex-end;
+    width: var(--sv-bars-each);
+    margin-left: 0;
   }
 
   /* A dumbbell: no bar, a hairline to read across, and a dot per measure —
-     a ring for the first, a disc for the second — joined by a line. */
+     a ring for the first, a disc for the second, a diamond for a third —
+     joined by a line. */
   .sv-bars[data-layout="dumbbell"] .sv-bars__track {
     height: 1.1rem;
     background: linear-gradient(var(--rule), var(--rule)) center / 100% 1px no-repeat;
+    margin-inline: 0.4rem;
   }
 
   .sv-bars__link {
     position: absolute;
     top: 50%;
-    height: 2px;
-    background: var(--ink-3);
+    height: 3px;
+    background: var(--rule-strong);
     transform: translateY(-50%);
   }
 
@@ -412,6 +536,12 @@
   .sv-bars__dot[data-slot="1"] {
     z-index: 3;
     background: transparent;
+  }
+
+  .sv-bars__dot[data-slot="3"] {
+    border-radius: 1px;
+    scale: 0.8;
+    rotate: 45deg;
   }
 
   .sv-bars__dot-icon[data-slot="1"] {
@@ -504,8 +634,13 @@
 
   .sv-bars__axis {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    margin-top: -0.2rem;
+    grid-template-columns: minmax(0, 1fr) var(--sv-bars-value);
+    grid-template-areas: "track value";
+    margin-top: 0.15rem;
+  }
+
+  .sv-bars__ticks {
+    grid-area: track;
   }
 
   .sv-bars__ticks,
@@ -522,8 +657,15 @@
     font-family: var(--font-sans);
     font-size: 0.6875rem;
     font-variant-numeric: tabular-nums;
+    line-height: 1.1rem;
     color: var(--ink-3);
     white-space: nowrap;
+  }
+
+  @container (max-width: 29.99rem) {
+    .sv-bars__axis .sv-bars__tick[data-minor] {
+      display: none;
+    }
   }
 
   .sv-bars__tick[data-edge="start"] {
@@ -534,89 +676,41 @@
     transform: translateX(-100%);
   }
 
-  /* A long ranking keeps label, bar and value on one line even on a phone:
-     stacked, thirty rows would run to several screens. */
-  .sv-bars[data-dense] .sv-bars__row,
-  .sv-bars[data-dense] .sv-bars__axis {
-    grid-template-columns: minmax(5.5rem, 32%) minmax(0, 1fr) var(--sv-bars-value, 6ch);
-    grid-template-areas: "label track value";
-    align-items: center;
-    column-gap: 0.5rem;
-  }
-
-  .sv-bars[data-dense] .sv-bars__row {
-    margin-bottom: 0.3rem;
+  /* Label, then bar, on one line: wherever there is width for it, and for a
+     long ranking even on a phone, where stacked its thirty rows would run to
+     several screens. */
+  .sv-bars[data-dense] :is(.sv-bars__row, .sv-bars__axis) {
+    --sv-bars-gap: 0.5rem;
+    grid-template-columns: minmax(5.5rem, 32%) var(--sv-bars-gap) minmax(0, 1fr) var(--sv-bars-value);
+    grid-template-areas: "label . track value";
     font-size: 0.75rem;
   }
 
-  .sv-bars[data-dense] .sv-bars__label {
-    text-align: right;
-  }
-
-  /* A right-aligned label keeps its edge in line with its neighbours': the
-     whole chart leaves a slot at the end of the label column, and the marker
-     sits in it, centred on the row however many lines the label takes. */
-  .sv-bars[data-dense]:has(.sv-row-detail) .sv-bars__label {
-    padding-right: 0.7rem;
-  }
-
-  .sv-bars[data-dense] .sv-row-detail > summary .sv-bars__label::after {
-    position: absolute;
-    top: 50%;
-    right: 0;
-    translate: 0 -50%;
-  }
-
-  .sv-bars[data-dense] .sv-bars__axis {
-    grid-template-areas: ". track .";
-    margin-top: 0.15rem;
-    font-size: 0.75rem;
-  }
-
-  .sv-bars[data-dense] .sv-bars__ticks {
-    grid-area: track;
+  .sv-bars[data-dense] .sv-bars__rows {
+    gap: 0.3rem;
   }
 
   @container (min-width: 30rem) {
     .sv-bars__row,
     .sv-bars__axis {
-      grid-template-columns: var(--sv-bars-label) minmax(0, 1fr) var(--sv-bars-value, 6ch);
-      grid-template-areas: "label track value";
-      align-items: center;
+      grid-template-columns: var(--sv-bars-label) var(--sv-bars-gap) minmax(0, 1fr) var(--sv-bars-value);
+      grid-template-areas: "label . track value";
     }
 
-    .sv-bars__row {
-      margin-bottom: 0.45rem;
+    .sv-bars__rows {
+      gap: 0.55rem;
     }
 
-    .sv-bars[data-dense] .sv-bars__row {
-      margin-bottom: 0.25rem;
-      font-size: 0.75rem;
+    .sv-bars .sv-bars__reference-line {
+      display: grid;
     }
 
-    .sv-bars__label {
-      text-align: right;
+    .sv-bars__reference[data-in="row"] {
+      display: none;
     }
 
-    .sv-bars:has(.sv-row-detail) .sv-bars__label {
-      padding-right: 0.7rem;
-    }
-
-    .sv-row-detail > summary .sv-bars__label::after {
-      position: absolute;
-      top: 50%;
-      right: 0;
-      translate: 0 -50%;
-    }
-
-    .sv-bars__axis {
-      grid-template-areas: ". track .";
-      column-gap: 0.75rem;
-      margin-top: 0.15rem;
-    }
-
-    .sv-bars__ticks {
-      grid-area: track;
+    .sv-bars[data-dense] .sv-bars__rows {
+      gap: 0.3rem;
     }
   }
 
@@ -810,7 +904,6 @@
   .sv-composition__bar {
     display: flex;
     height: 1.75rem;
-    background: var(--paper-sunk);
   }
 
   .sv-composition__segment {
@@ -971,17 +1064,13 @@
   }
 
   /* The panel the text is about: a heavier rule (which survives greyscale)
-     and its line in the accent. */
+     and its line strong, against its neighbours' pale ones. */
   .sv-multiples__panel[data-highlight] {
-    border-top: 3px solid var(--accent);
+    border-top: 3px solid var(--ink);
   }
 
-  .sv-multiples__panel[data-highlight] .sv-multiples__line {
-    stroke: var(--accent);
-  }
-
-  .sv-multiples__panel[data-highlight] .sv-multiples__end {
-    background: var(--accent);
+  .sv-multiples__grid:has(.sv-multiples__panel[data-highlight]) .sv-multiples__panel:not([data-highlight]) .sv-multiples__line {
+    stroke: var(--sv-bar-plain);
   }
 
   .sv-multiples__name .sv-item-credit {
@@ -1174,6 +1263,23 @@
     border-left: 2px solid var(--ink);
   }
 
+  /* On a phone a row's name sits above its plot, where lines drawn down the
+     whole chart would run through it, so the reference line is drawn in each
+     row's plot instead. */
+  .sv-estimates__null[data-in="row"] {
+    display: none;
+  }
+
+  @container (max-width: 31.99rem) {
+    .sv-estimates:not([data-compact]) .sv-estimates__gridlines {
+      display: none;
+    }
+
+    .sv-estimates:not([data-compact]) .sv-estimates__null[data-in="row"] {
+      display: block;
+    }
+  }
+
   .sv-estimates__axis[data-position="top"] {
     margin-bottom: 0.15rem;
   }
@@ -1314,25 +1420,8 @@
       grid-template-areas: ". track .";
     }
 
-
-
     .sv-estimates__row {
       padding-block: 0.5rem;
-    }
-
-    .sv-estimates__label {
-      text-align: right;
-    }
-
-    .sv-estimates:has(.sv-row-detail) .sv-estimates__label {
-      padding-right: 0.7rem;
-    }
-
-    .sv-row-detail > summary .sv-estimates__label::after {
-      position: absolute;
-      top: 50%;
-      right: 0;
-      translate: 0 -50%;
     }
   }
 

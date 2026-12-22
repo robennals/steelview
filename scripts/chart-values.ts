@@ -96,8 +96,15 @@ function citedQuotes(sources: readonly Source[], citations: readonly number[]): 
 }
 
 function seriesValues(series: Series, chart: string, prefix: string): ChartValue[] {
-  return series.readings.flatMap((reading) =>
-    reading.lines.flatMap((line) =>
+  return series.readings.flatMap((reading) => [
+    ...(reading.reference ? [{
+      chart,
+      where: `${prefix}reading ${reading.id} reference line`,
+      renderings: seriesRenderings(reading.reference.value, reading.unit),
+      allowedQuotes: [series.source.quote, ...(reading.source ? [reading.source.quote] : [])],
+      valuesFrom: reading.valuesFrom,
+    }] : []),
+    ...reading.lines.flatMap((line) =>
       line.points.map((point) => ({
         chart,
         where: `${prefix}reading ${reading.id} line ${line.name} ${point.period}`,
@@ -106,8 +113,8 @@ function seriesValues(series: Series, chart: string, prefix: string): ChartValue
         allowedQuotes: [series.source.quote, ...(reading.source ? [reading.source.quote] : []), ...(line.source ? [line.source.quote] : [])],
         valuesFrom: reading.valuesFrom,
       }))
-    )
-  );
+    ),
+  ]);
 }
 
 /** Every value a figure reports, as chart values. */
@@ -138,8 +145,9 @@ export function chartValues(fact: ChartedFact): ChartValue[] {
   for (const comparison of fact.comparisons ?? []) {
     const chart = `comparison ${comparison.id}`;
     const allowedQuotes = citedQuotes(sources, comparison.sources);
+    const base = { chart, allowedQuotes, valuesFrom: comparison.valuesFrom };
+    if (comparison.reference) values.push({ ...base, where: `${chart} reference line`, renderings: comparisonRenderings(comparison.reference.value, comparison.unit) });
     for (const item of comparison.items) {
-      const base = { chart, allowedQuotes, valuesFrom: comparison.valuesFrom };
       values.push({ ...base, where: `${chart} ${item.label}`, renderings: comparisonRenderings(item.value, comparison.unit) });
       (item.values ?? []).forEach((value, i) => {
         const group = comparison.groups?.[i] ?? `group ${i + 1}`;

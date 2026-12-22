@@ -142,8 +142,8 @@ for (const theme of ['light', 'dark'] as const) {
     for (let slot = 1; slot <= MAX_CATEGORIES; slot++) {
       const series = tokens[`--sv-series-${slot}`];
       assert.ok(series, `--sv-series-${slot} is defined`);
-      const ratio = contrast(ink, mix(hex(series), paper, 0.3));
-      assert.ok(ratio >= 4.5, `slot ${slot}: ink on the 30% tint of ${series} is ${ratio.toFixed(2)}:1`);
+      const ratio = contrast(ink, mix(hex(series), paper, 0.45));
+      assert.ok(ratio >= 4.5, `slot ${slot}: ink on the 45% tint of ${series} is ${ratio.toFixed(2)}:1`);
     }
     const quiet = contrast(ink, hex(tokens['--paper-sunk']));
     assert.ok(quiet >= 4.5, `quiet slot: ink on --paper-sunk is ${quiet.toFixed(2)}:1`);
