@@ -167,7 +167,8 @@
     gap: 0.7rem;
     list-style: none;
     margin: 0;
-    padding: 0;
+    /* The zero line reaches this far past the last bar. */
+    padding: 0 0 0.15rem;
   }
 
   .sv-bars__row {
