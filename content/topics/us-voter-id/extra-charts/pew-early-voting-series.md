@@ -28,10 +28,13 @@ series:
       valueLabel: '% who favor'
       lines:
         - name: All adults
+          color: grey
           points: [{period: '2021-04', value: 78}, {period: '2024-01', value: 76}, {period: '2025-08', value: 80}]
         - name: Rep/lean Rep
+          color: red
           points: [{period: '2021-04', value: 63}, {period: '2024-01', value: 64}, {period: '2025-08', value: 71}]
         - name: Dem/lean Dem
+          color: blue
           points: [{period: '2021-04', value: 91}, {period: '2024-01', value: 88}, {period: '2025-08', value: 89}]
 observationMarks:
   republicans-moved-toward-early-voting: {lines: ["Rep/lean Rep"], from: "2021-04", to: "2025-08"}

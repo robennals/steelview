@@ -18,9 +18,9 @@ export type BarScale = {
   zero: number;
 };
 
-/** A zero-based scale over the given values, widened to round ticks. */
-export function barScale(values: number[], domainMax?: number): BarScale {
-  const { domain, ticks } = zeroBasedDomain(values.filter(Number.isFinite), domainMax);
+/** A zero-based scale over the given values and any reference line, widened to round ticks. */
+export function barScale(values: number[], domainMax?: number, reference?: { value: number }): BarScale {
+  const { domain, ticks } = zeroBasedDomain([...values, ...(reference ? [reference.value] : [])].filter(Number.isFinite), domainMax);
   const x = linearScale(domain, [0, 100]);
   return { domain, ticks, x, zero: x(0) };
 }
@@ -109,17 +109,17 @@ export function tickLabels(ticks: number[], format: ValueFormat = {}): Array<{ v
 const NARROWEST_TRACK_CH = { dense: 24, roomy: 46 };
 
 /**
- * `tickLabels` thinned to what the track can hold: a label every second or
- * third tick when all of them, each with a gap, would be wider than the track.
- * Positions are percentages and the track's width is only known in the browser,
- * so this allows for the narrowest the track gets. Zero stays labelled.
+ * `tickLabels`, marking the ones a narrow track has no room for: all but every
+ * second or third when all of them, each with a gap, would be wider than the
+ * narrowest track. CSS hides those only where the chart is narrow. Zero always
+ * stays labelled.
  */
-export function axisTickLabels(ticks: number[], format: ValueFormat = {}, { dense = false } = {}): Array<{ value: number; label: string | null }> {
+export function axisTickLabels(ticks: number[], format: ValueFormat = {}, { dense = false } = {}): Array<{ value: number; label: string | null; minor: boolean }> {
   const labels = tickLabels(ticks, format);
   const longest = Math.max(...labels.map(tick => tick.label?.length ?? 0));
   const every = Math.ceil((labels.length * (longest + 2)) / NARROWEST_TRACK_CH[dense ? 'dense' : 'roomy']);
   const zero = Math.max(0, ticks.indexOf(0));
-  return labels.map((tick, i) => (Math.abs(i - zero) % every === 0 ? tick : { ...tick, label: null }));
+  return labels.map((tick, i) => ({ ...tick, minor: Math.abs(i - zero) % every !== 0 }));
 }
 
 function compactsExactly(value: number): boolean {

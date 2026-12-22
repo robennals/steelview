@@ -114,6 +114,7 @@ function chartErrors(f: Fact, topic: Topic): string[] {
     if (chart.domainMax !== undefined && chart.items.some(item => item.value > chart.domainMax!)) {
       errors.push(`chart ${f.id}: comparison domainMax must be at least every item value`);
     }
+    if (chart.unit === 'percent' && chart.shareTotal === 100) errors.push(`chart ${f.id}: comparison ${chart.id} is already in percent of the whole, so \`shareTotal\` would print every value twice`);
     if (chart.groups) {
       if (chart.defaultGroup !== undefined && chart.defaultGroup >= chart.groups.length) errors.push(`chart ${f.id}: invalid default comparison group`);
       if (new Set(chart.groups).size !== chart.groups.length) errors.push(`chart ${f.id}: duplicate comparison group`);
@@ -813,7 +814,7 @@ function kindErrors(figure: ComponentFigure, where: string, f: Fact, topic: Topi
  * F10, for a bar chart with `series`: the series keys are distinct, every
  * row gives every series (`null` where the source has no figure, so a gap
  * is a decision, not an omission) and at least one value, a dumbbell has
- * exactly two series, and only a dumbbell labels its ends, by series key.
+ * two or three series, and only a dumbbell labels its ends, by series key.
  */
 /** Past this a row label wraps into a block beside its bar; AUTHORING asks for about 40. */
 const MAX_ROW_LABEL = 60;
@@ -859,7 +860,7 @@ function pairedBarErrors(figure: FigureOf<'barChart'>, series: Array<{ key: stri
   const keys = series.map(s => s.key);
   if (new Set(keys).size !== keys.length) errors.push(`${where} series keys must be unique`);
   const dumbbell = figure.style === 'dumbbell';
-  if (dumbbell && keys.length !== 2) errors.push(`${where} a dumbbell joins two measures, but the chart has ${keys.length} series`);
+  if (dumbbell && keys.length > 3) errors.push(`${where} a dumbbell joins two or three measures, but the chart has ${keys.length} series`);
   for (const item of figure.items) {
     const values = item.values ?? {};
     for (const key of Object.keys(values)) if (!keys.includes(key)) errors.push(`${where} row "${item.label}" has a value for "${key}", which is not a series`);

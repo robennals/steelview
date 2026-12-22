@@ -1,6 +1,7 @@
 import { niceTicks } from '@/lib/chart/series-chart';
 
 export { niceTicks };
+export { colorOf, seriesColor } from '@/lib/chart/colors';
 
 /** A linear map from a data domain onto a pixel (or percentage) range. */
 export function linearScale([d0, d1]: [number, number], [r0, r1]: [number, number]) {
@@ -20,11 +21,6 @@ export function zeroBasedDomain(values: number[], fixedMax?: number): { domain: 
   return { domain: [ticks[0], ticks[ticks.length - 1]], ticks };
 }
 
-/** The colour of chart series slot `n` (1-based, wraps after eight). */
-export function seriesColor(slot: number): string {
-  return `var(--sv-series-${((slot - 1) % 8) + 1})`;
-}
-
 /**
  * A colour for a value on a sequential or diverging scale, built from the
  * page's own tokens with `color-mix` so it re-steps for dark mode with no
@@ -32,7 +28,7 @@ export function seriesColor(slot: number): string {
  */
 export function rampColor(t: number, kind: 'sequential' | 'diverging' = 'sequential'): string {
   if (kind === 'diverging') {
-    const end = t < 0 ? 'var(--sv-series-7)' : 'var(--sv-series-1)';
+    const end = t < 0 ? 'var(--sv-diverging-low)' : 'var(--sv-series-1)';
     const strength = Math.round(Math.min(1, Math.abs(t)) * 88);
     return `color-mix(in oklab, ${end} ${strength}%, var(--paper-sunk))`;
   }

@@ -24,7 +24,7 @@ import { categoryOf, categorySlots, isCategorical } from '@/components/report/ge
 import { mapScale } from '@/components/report/geo/choropleth';
 import { boundsOf, clipToBounds, fitBounds, pathFor as geoPathFor } from '@/components/report/geo/project';
 import { periodSpan } from '@/components/report/period-timeline';
-import { seriesColor } from '@/components/report/scale';
+import { colorOf, seriesColor } from '@/components/report/scale';
 import { defaultChoices, sliceView } from '@/components/report/slice-view';
 import { layoutPanels } from '@/components/report/small-multiples-layout';
 import { extentValues, pointValue, qualificationOf } from '@/components/report/qualified';
@@ -61,23 +61,23 @@ export function ChartThumb({ fact, chart, reading, preview = false, picked }: {
   switch (target?.kind) {
     case 'series': {
       const { series } = target;
-      const layout = layoutReading(series, series.readings.find(r => r.id === reading) ?? series.readings[0], 'narrow');
+      const layout = layoutReading(series, series.readings.find(r => r.id === reading) ?? series.readings[0], 'narrow', undefined, { names: true });
       const g = layout.geometry;
       return (
         <Thumb viewBox={`${g.left} ${g.top} ${g.plotWidth} ${g.plotHeight}`}>
-          {layout.lines.flatMap(line => line.band ? [<path key={`${line.name}-band`} d={bandPath(line.band)} fill={`var(--sv-series-${line.slot})`} fillOpacity="0.35" />] : [])}
+          {layout.lines.flatMap(line => line.band ? [<path key={`${line.name}-band`} d={bandPath(line.band)} fill={line.color} fillOpacity="0.35" />] : [])}
           {layout.lines.flatMap(line => line.runs.map((run, i) => (
-            <path key={`${line.name}-${i}`} d={pathFor(run.points)} fill="none" stroke={`var(--sv-series-${line.slot})`} strokeWidth="2" vectorEffect="non-scaling-stroke" />
+            <path key={`${line.name}-${i}`} d={pathFor(run.points)} fill="none" stroke={line.color} strokeWidth={line.context ? 1 : 2} vectorEffect="non-scaling-stroke" />
           )))}
         </Thumb>
       );
     }
     case 'comparison': {
-      const { items, groups, domainMax } = target.comparison;
+      const { items, groups, domainMax, reference } = target.comparison;
       // As ComparisonChart draws it: grouped bars are sorted, and only a preview becomes columns.
-      return preview && !groups && fitsRankedColumns(items)
+      return preview && !groups && !reference && fitsRankedColumns(items)
         ? <ColumnsThumb items={items} />
-        : <BarsThumb items={items} sort={groups ? 'value' : 'none'} domainMax={domainMax} />;
+        : <BarsThumb items={items} sort={groups ? 'value' : 'none'} domainMax={domainMax} reference={reference} />;
     }
     case 'figure':
       return figureThumb(target.figure, fact, preview, picked);
@@ -99,7 +99,7 @@ export function figureThumb(figure: ComponentFigure, fact: Fact, preview = false
       const bars = barChartProps(figure, context);
       // As BarChart draws it: a preview of many exact values becomes ranked columns.
       const columns = bars.items.every(item => qualificationOf(item.value) === 'exact') ? bars.items.map(item => ({ ...item, value: pointValue(item.value) })) : [];
-      return preview && fitsRankedColumns(columns) ? <ColumnsThumb items={columns} /> : <BarsThumb {...bars} />;
+      return preview && !figure.reference && fitsRankedColumns(columns) ? <ColumnsThumb items={columns} /> : <BarsThumb {...bars} />;
     }
     case 'compositionBar':
       return <CompositionThumb {...compositionBarProps(figure, context)} />;
@@ -170,9 +170,9 @@ function ColumnsThumb({ items }: { items: Array<{ value: number; highlight?: boo
  * published range is a bar to its low end and a whisker on to its high end,
  * as on the chart; a bound's arrowhead is too small to draw here.
  */
-function BarsThumb({ items, sort, domainMax }: Pick<BarChartProps, 'items' | 'sort' | 'domainMax'>) {
+function BarsThumb({ items, sort, domainMax, reference }: Pick<BarChartProps, 'items' | 'sort' | 'domainMax' | 'reference'>) {
   const ordered = orderBars(items, sort);
-  const scale = barScale(ordered.flatMap(item => extentValues(item.value)), domainMax);
+  const scale = barScale(ordered.flatMap(item => extentValues(item.value)), domainMax, reference);
   const row = 100 / Math.max(1, ordered.length);
   return (
     <Thumb>
@@ -186,6 +186,7 @@ function BarsThumb({ items, sort, domainMax }: Pick<BarChartProps, 'items' | 'so
           </g>
         );
       })}
+      {reference && <line className="sv-thumb__rule" x1={scale.x(reference.value)} x2={scale.x(reference.value)} y1={0} y2={100} vectorEffect="non-scaling-stroke" />}
     </Thumb>
   );
 }
@@ -195,9 +196,9 @@ function BarsThumb({ items, sort, domainMax }: Pick<BarChartProps, 'items' | 'so
  * colours and order: thin bars one under another, or for a dumbbell two dots
  * joined by a line. A missing measure draws nothing.
  */
-function PairedBarsThumb({ series, items, style = 'paired', domainMax }: PairedBarChartProps) {
+function PairedBarsThumb({ series, items, style = 'paired', domainMax, reference }: PairedBarChartProps) {
   const valuesOf = (item: PairedBarChartProps['items'][number]) => series.map(s => item.values[s.key] ?? null);
-  const scale = barScale(items.flatMap(item => valuesOf(item).flatMap(value => (value === null ? [] : extentValues(value)))), domainMax);
+  const scale = barScale(items.flatMap(item => valuesOf(item).flatMap(value => (value === null ? [] : extentValues(value)))), domainMax, reference);
   const row = 100 / Math.max(1, items.length);
   return (
     <Thumb>
@@ -210,13 +211,13 @@ function PairedBarsThumb({ series, items, style = 'paired', domainMax }: PairedB
           return (
             <g key={i}>
               {ends.length > 1 && <line className="sv-thumb__rule" x1={Math.min(...xs)} x2={Math.max(...xs)} y1={y} y2={y} vectorEffect="non-scaling-stroke" />}
-              {ends.map(end => <Dot key={end.slot} x={end.x} y={y} color={seriesColor(end.slot)} />)}
+              {ends.map(end => <Dot key={end.slot} x={end.x} y={y} color={colorOf(end.slot, series[end.slot - 1].color)} />)}
             </g>
           );
         }
         const bar = (row * 0.8) / series.length;
         return spans.map((span, slot) => span && (
-          <rect key={`${i}-${slot}`} x={span.left} width={Math.max(0.5, span.width)} y={i * row + row * 0.1 + slot * bar} height={bar * 0.85} fill={seriesColor(slot + 1)} />
+          <rect key={`${i}-${slot}`} x={span.left} width={Math.max(0.5, span.width)} y={i * row + row * 0.1 + slot * bar} height={bar * 0.85} fill={colorOf(slot + 1, series[slot].color)} />
         ));
       })}
     </Thumb>
@@ -247,7 +248,7 @@ function SliceThumb(props: SliceExplorerProps) {
 /**
  * Every panel's line in a grid, wider than tall like the thumbnail, from the
  * panels' own layout — so on their shared scale unless the figure gives each
- * its own; the highlighted panel's line in the accent.
+ * its own; the highlighted panel's line strong and the rest paler.
  */
 function PanelsThumb({ panels, independentScales, zeroBased }: SmallMultiplesProps) {
   const { panels: laid } = layoutPanels(panels, { independentScales, zeroBased });
@@ -259,7 +260,7 @@ function PanelsThumb({ panels, independentScales, zeroBased }: SmallMultiplesPro
     <Thumb>
       {laid.map((panel, i) => (
         <svg key={panel.name} x={(i % cols) * width + width * 0.08} y={Math.floor(i / cols) * height + height * 0.15} width={width * 0.84} height={height * 0.7} viewBox="0 0 100 100" preserveAspectRatio="none" overflow="visible">
-          <path d={panel.path} fill="none" stroke={panels[i].highlight ? 'var(--accent)' : 'var(--sv-series-1)'} strokeWidth={1.5} vectorEffect="non-scaling-stroke" />
+          <path d={panel.path} fill="none" stroke={panels[i].highlight || !panels.some(p => p.highlight) ? 'var(--sv-series-1)' : 'var(--sv-bar-plain)'} strokeWidth={1.5} vectorEffect="non-scaling-stroke" />
         </svg>
       ))}
     </Thumb>

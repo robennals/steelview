@@ -13,7 +13,7 @@ export type AreaLook = {
   readout: string;
   /** What a focused area is called: "Arkansas: Strict photo ID". */
   ariaLabel: string;
-  /** Printed on a numeric tile: the value. Empty for a category, which its tint and pattern show. */
+  /** Printed on a tile: the value, or the category's mark. Empty for a `quiet` category, the ground the others stand on. */
   tileText: string;
   /** Printed on a numeric tile too small for the value: a bound's ▲ or ▼. Empty for a category. */
   denseText: string;
@@ -23,7 +23,7 @@ export type AreaLook = {
   insetText: string;
   /** A numeric area's colour on the scale. */
   color?: string;
-  /** A categorical area's slot, 1 to 6: its tint and pattern. */
+  /** A categorical area's slot, 1 to 6: its tint. */
   slot?: number;
   missing: boolean;
   /** The figure is a bound, an approximation or a range: drawn with a stipple. */
@@ -68,7 +68,7 @@ export function mapShading(
         return {
           readout: categoryReadoutText(area.name, category, encoding.categoryData[area.id]?.note),
           ariaLabel: categoryAriaText(area.name, category),
-          tileText: '',
+          tileText: category && !category.quiet ? category.mark : '',
           denseText: '',
           insetText: category?.label ?? 'No data',
           slot: category && slotOf.get(category.id),

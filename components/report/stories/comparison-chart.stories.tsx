@@ -50,3 +50,25 @@ export const Grouped: Story = {
     sources: internationalImmigrationSources,
   },
 };
+
+/** Two votes against the 60 a bill needs, drawn as a line rather than a third bar. */
+export const ReferenceLine: Story = {
+  args: {
+    fact: asylumComparisonFact,
+    chart: {
+      id: 'senate-votes',
+      title: 'Senate votes on national voting rules',
+      description: 'Senators voting yes on two votes to end debate.',
+      unit: 'count',
+      valueLabel: 'Senators voting yes',
+      domainMax: 100,
+      reference: { value: 60, label: '60 needed to end debate' },
+      sources: [1],
+      items: [
+        { label: 'Freedom to Vote: John R. Lewis Act', subtitle: 'Democratic bill, 19 Jan 2022', value: 49 },
+        { label: 'S. 5271', subtitle: 'Republican photo-ID-only bill, 8 Aug 2026', value: 52 },
+      ],
+    },
+    sources: asylumComparisonFact.sources,
+  },
+};

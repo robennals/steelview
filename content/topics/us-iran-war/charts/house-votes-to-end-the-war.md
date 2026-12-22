@@ -11,7 +11,7 @@ series:
   title: 'House votes to end the war'
   subtitle: 'Each House vote on withdrawing US forces, March–September 2026'
   description: >-
-    Every House roll call on a concurrent resolution directing the President to remove US forces from hostilities with Iran, 5 March to 15 September 2026. The first reading shows yes and no votes; the second shows members who voted against their party's majority.
+    Every House roll call on a concurrent resolution directing the President to remove US forces from hostilities with Iran, 5 March to 15 September 2026. The first reading shows the margin, yes votes minus no votes; the second shows both counts; the third shows members who voted against their party's majority.
   periodLabel: 'Date of roll call'
   coverage:
     from: '2026-03-05'
@@ -30,6 +30,15 @@ series:
       source: 5
   source: house-clerk-2026-war-powers-votes-latest
   readings:
+    - id: house-margin
+      label: 'Margin: yes votes minus no votes'
+      unit: count
+      valueLabel: 'Yes votes minus no votes'
+      note: 'Derived: yes votes minus no votes, from the totals-by-vote field of each roll call. Below zero, the House rejected the resolution; a tie also rejects it.'
+      reference: {value: 0, label: 'Tie'}
+      lines:
+        - name: Yes votes minus no votes
+          points: [{period: '2026-03-05', value: -7}, {period: '2026-04-16', value: -1}, {period: '2026-05-14', value: 0}, {period: '2026-06-03', value: 7}, {period: '2026-07-23', value: 6}, {period: '2026-09-15', value: 16}]
     - id: house-votes
       label: 'Yes and no votes'
       unit: count
@@ -47,14 +56,16 @@ series:
       note: 'From the totals-by-party field of each roll call: Republican yea-total and Democratic nay-total.'
       lines:
         - name: Republicans voting yes
+          color: red
           points: [{period: '2026-03-05', value: 2}, {period: '2026-04-16', value: 1}, {period: '2026-05-14', value: 3}, {period: '2026-06-03', value: 4}, {period: '2026-07-23', value: 4}, {period: '2026-09-15', value: 7}]
         - name: Democrats voting no
+          color: blue
           points: [{period: '2026-03-05', value: 4}, {period: '2026-04-16', value: 1}, {period: '2026-05-14', value: 1}, {period: '2026-06-03', value: 0}, {period: '2026-07-23', value: 0}, {period: '2026-09-15', value: 0}]
 observationMarks:
-  house-passed-three-resolutions: {lines: ["Yes (end the war)", "No"], from: "2026-03-05", to: "2026-09-15"}
+  house-passed-three-resolutions: {lines: ["Yes votes minus no votes"], from: "2026-03-05", to: "2026-09-15"}
   republican-defections-small-but-growing: {lines: ["Republicans voting yes"], from: "2026-03-05", to: "2026-09-15", at: "2026-09-15"}
 ---
-## Observations {#house-votes-to-end-the-war--observations-house-votes}
+## Observations {#house-votes-to-end-the-war--observations-house-margin}
 
 ### The House narrowly rejected the first three resolutions to end the war, then passed the next three {#house-votes-to-end-the-war--house-passed-three-resolutions}
 

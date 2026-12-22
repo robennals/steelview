@@ -269,13 +269,13 @@ test('on a phone, a short bar chart takes the height it needs, neither clipped n
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(TOPIC);
   const viewpoint = await openViewpoint(page, 'open-and-build');
-  await expect(viewpoint.locator('.sv-comparison__rows').first()).toBeAttached();
-  const slides = viewpoint.locator('.sv-walk__chart:has(.sv-comparison__rows)');
+  await expect(viewpoint.locator('.sv-comparison .sv-bars__rows').first()).toBeAttached();
+  const slides = viewpoint.locator('.sv-walk__chart:has(.sv-comparison .sv-bars__rows)');
   expect(await slides.count()).toBeGreaterThan(0);
   for (const slide of await slides.all()) {
     const clipped = await slide.locator('.sv-slide').evaluate(el => el.scrollHeight > el.clientHeight);
     expect(clipped).toBe(false);
-    expect(await gapBetween(slide, '.sv-comparison__rows', '.sv-walk__explore')).toBeLessThan(60);
+    expect(await gapBetween(slide, '.sv-comparison .sv-bars__rows', '.sv-walk__explore')).toBeLessThan(60);
   }
 });
 
@@ -328,9 +328,9 @@ test('a pop-up closes around its chart, a graph keeping a wide shape, in the mid
   // A sheet is shown only once its chart has arrived, and so has its final size.
   const settled = () => expect(sheet).toHaveCSS('opacity', '1');
   await settled();
-  // The Graph/Table switch stands apart from the legend under it.
-  const legend = (await sheet.locator('.sv-chart__legend').filter({ visible: true }).first().boundingBox())!;
-  expect(legend.y - await bottom(sheet.locator('.sv-chart__view-controls').filter({ visible: true }).first())).toBeGreaterThanOrEqual(8);
+  // The Graph/Table switch stands apart from the graph under it, whose lines are named at their ends.
+  const plot = (await sheet.locator('.sv-chart__svg:visible').first().boundingBox())!;
+  expect(plot.y - await bottom(sheet.locator('.sv-chart__view-controls').filter({ visible: true }).first())).toBeGreaterThanOrEqual(8);
   // The graph keeps a wide shape, as steeper lines read worse, and the sheet ends just under it.
   const graph = (await sheet.locator('.sv-chart__svg:visible').first().boundingBox())!;
   expect(graph.width / graph.height).toBeGreaterThan(2.3);
@@ -346,9 +346,9 @@ test('a pop-up closes around its chart, a graph keeping a wide shape, in the mid
   await page.goto(`${ASYLUM}#detention-issues--chart-detention-issues`);
   await settled();
   const bars = sheet.locator('.sv-comparison');
-  expect(await bottom(sheet) - await bottom(bars.locator('.sv-comparison__scale'))).toBeLessThan(80);
+  expect(await bottom(sheet) - await bottom(bars.locator('.sv-bars__axis:not(.sv-bars__reference-head, .sv-bars__reference-line)'))).toBeLessThan(80);
   // The rows are not spread apart: each is only as tall as its label and bar.
-  const spare = await bars.locator('.sv-comparison__rows > li').evaluateAll(items => items.map(item =>
+  const spare = await bars.locator('.sv-bars__rows > li').evaluateAll(items => items.map(item =>
     item.getBoundingClientRect().height - Math.max(...[...item.querySelectorAll('*')].map(child => child.getBoundingClientRect().height))));
   expect(spare.length).toBeGreaterThan(1);
   for (const extra of spare) expect(extra).toBeLessThan(2);

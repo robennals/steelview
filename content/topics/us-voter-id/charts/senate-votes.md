@@ -19,6 +19,7 @@ comparison:
   unit: count
   valueLabel: Senators voting yes
   domainMax: 100
+  reference: {value: 60, label: '60 needed to end debate'}
   sources: [2, 6]
   items:
     - label: "Freedom to Vote: John R. Lewis Act"
@@ -27,15 +28,12 @@ comparison:
     - label: "S. 5271"
       subtitle: "Republican photo-ID-only bill, 8 Aug 2026"
       value: 52
-    - label: Needed to end debate
-      value: 60
-      highlight: true
   note: >-
     Yes votes only; the recorded results were 49–51 and 52–46. The 2022 vote was on the combined Freedom to Vote: John R. Lewis Act vehicle (H.R. 5746). The 2026 vote was on a stripped-down version of the SAVE America Act requiring photo ID but no proof of citizenship, as reported by American Democracy Minute (an advocacy outlet) citing The Hill; the official Senate roll-call pages could not be fetched. The earlier 20 October 2021 cloture failure on the Freedom to Vote Act is not shown, because the source read does not give its tally. These are not the only Senate votes on either bill.
 observationMarks:
-  national-bills-stalled: {rows: ["Freedom to Vote: John R. Lewis Act", "S. 5271", "Needed to end debate"]}
+  national-bills-stalled: {rows: ["Freedom to Vote: John R. Lewis Act", "S. 5271"]}
   house-passed-save-america-act: {rows: ["S. 5271"]}
-  save-america-act-status: {rows: ["S. 5271", "Needed to end debate"]}
+  save-america-act-status: {rows: ["S. 5271"]}
   no-time-series: {whole: true}
 ---
 ## Observations {#senate-votes--observations-senate-votes}

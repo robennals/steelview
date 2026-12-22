@@ -17,12 +17,12 @@ comparison:
     - label: Mainly absentee or mail ballots
       value: 16
       highlight: true
-    - label: "Absentee or mail, plus other illegal votes"
-      detail: "Absentee or mail ballots, plus other illegal votes"
-      value: 5
     - label: "Ineligible voters or ballot order"
       detail: "Ineligible or out-of-district voters, or ballot order"
       value: 8
+    - label: "Absentee or mail, plus other illegal votes"
+      detail: "Absentee or mail ballots, plus other illegal votes"
+      value: 5
     - label: "Votes ruled invalid"
       detail: "Voting method not stated"
       value: 2

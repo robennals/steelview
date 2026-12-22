@@ -31,6 +31,8 @@ import {
   layoutContext,
   bandPath,
   stackFloors,
+  namesFit,
+  wrapLabel,
 } from './series-chart';
 
 const source = {
@@ -655,4 +657,48 @@ test('stack floors are the running totals of the lines before each', () => {
 test('an unstacked reading has no bands', () => {
   const s = series();
   assert.ok(layoutReading(s, s.readings[0], 'wide').lines.every(line => line.band === undefined));
+});
+
+test('a line takes the colour its author names; a grey one is context only where lines are named at their ends', () => {
+  const s = series();
+  s.readings[0].lines[0].color = 'red';
+  s.readings[0].lines[1].color = 'grey';
+  const named = layoutReading(s, s.readings[0], 'wide', undefined, { names: true });
+  assert.deepEqual(named.lines.map(line => [line.color, line.context]), [['var(--sv-red)', false], ['var(--sv-grey)', true]]);
+  // Beside a legend two greys could not be told apart, so a line falls back to its slot's colour.
+  const legend = layoutReading(s, s.readings[0], 'wide');
+  assert.deepEqual(legend.lines.map(line => [line.color, line.context]), [['var(--sv-red)', false], ['var(--sv-series-2)', false]]);
+});
+
+test('end labels sit in the order the lines end, clear of each other, however close the ends', () => {
+  const s = series();
+  s.readings[0].lines[1].points = s.readings[0].lines[0].points.map(p => ({ ...p, value: p.value - 2 }));
+  const { endLabels, geometry } = layoutReading(s, s.readings[0], 'wide', undefined, { names: true });
+  assert.deepEqual(endLabels?.map(label => label.name), ['Immigration', 'Net migration']);
+  assert.ok(endLabels![1].y - endLabels![0].y >= geometry.fontSize);
+  assert.ok(namesFit(s, s.readings[0], ['wide'], [undefined]));
+});
+
+test('a line that ends early, has its own range or a definition keeps the legend', () => {
+  const early = series();
+  early.readings[0].lines[1].points.pop();
+  assert.equal(layoutReading(early, early.readings[0], 'wide', undefined, { names: true }).endLabels, null);
+  const defined = series();
+  defined.readings[0].lines[0].glossary = 'net-migration';
+  assert.equal(namesFit(defined, defined.readings[0], ['wide'], [undefined]), false);
+});
+
+test('wrapLabel breaks a long name between words onto two lines, or gives up', () => {
+  assert.deepEqual(wrapLabel('Germany', 10), ['Germany']);
+  assert.deepEqual(wrapLabel('Democratic candidate supporters', 20), ['Democratic candidate', 'supporters']);
+  assert.equal(wrapLabel('An extremely long name that needs three lines', 12), null);
+});
+
+test('a reference line sits at its value, and stretches the scale to hold it', () => {
+  const s = series();
+  s.readings[0].reference = { value: 900, label: 'Target' };
+  const { reference, valueTicks, geometry } = layoutReading(s, s.readings[0], 'wide');
+  assert.equal(reference?.label, 'Target');
+  assert.ok(reference!.y >= geometry.top && reference!.y <= geometry.top + geometry.plotHeight);
+  assert.ok(valueTicks.some(tick => tick.value >= 900));
 });

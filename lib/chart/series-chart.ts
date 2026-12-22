@@ -1,3 +1,4 @@
+import { colorOf, seriesColor } from './colors';
 import { comparePeriods, normalizePeriod, periodToYear, periodYear } from '@/lib/content/period';
 import type { ObservationMark } from '@/lib/content/types';
 import type { Series, SeriesBreak, SeriesLine, SeriesPoint, SeriesReading } from '@/lib/content/types';
@@ -374,6 +375,10 @@ export type Bridge = { from: PlottedPoint; to: PlottedPoint; period: string };
 export type PlottedLine = {
   name: string;
   slot: number;
+  /** Its colour: the one its author named, else its slot's. A context line is grey only where it is named at its end. */
+  color: string;
+  /** Drawn thin and grey behind the others: a line there only for context. */
+  context: boolean;
   /** The value axis the line is read against: the reading's own on the left, or the one drawn alongside it on the right. */
   axis: 'left' | 'right';
   /** Contiguous stretches of the line, split at breaks and wherever the drawing changes kind. */
@@ -393,6 +398,12 @@ export type ValueTick = { value: number; y: number; label: string | null };
 export type TimeTick = { year: number; x: number; label: string };
 export type BreakMark = { period: string; label: string; note: string; x: number };
 
+/** A line's name, set at the line's right end in place of a legend key. */
+export type EndLabel = { name: string; color: string; /** A grey line, there to be compared with. */ context: boolean; lines: string[]; x: number; y: number; /** Where the line itself ends, which the label is joined to. */ from: { x: number; y: number } };
+
+/** A level the lines are read against: a legal limit, a threshold, a tie. */
+export type ReferenceMark = { label: string; y: number; /** Where its label sits: over the stretch of the line with most room around it. */ labelX: number; labelY: number; anchor: 'start' | 'middle' | 'end' };
+
 export type ReadingLayout = {
   /** The variant's geometry, its plot narrowed to make room for a right-hand axis when there is one. */
   geometry: ChartGeometry;
@@ -406,6 +417,9 @@ export type ReadingLayout = {
    */
   secondAxis: { side: 'left' | 'right'; x: number } | null;
   timeTicks: TimeTick[];
+  /** Each line's name at its end, when asked for and there is room for all of them; else null, and the chart needs its legend. */
+  endLabels: EndLabel[] | null;
+  reference: ReferenceMark | null;
   breaks: BreakMark[];
   /** The y of value 0, when zero is inside the domain — the line a net series crosses. */
   zeroY: number | null;
@@ -645,6 +659,84 @@ function valueSpan(values: number[], fromZero: boolean): [number, number] {
   return fromZero ? [Math.min(0, ...values), Math.max(0, ...values)] : [Math.min(...values), Math.max(...values)];
 }
 
+/** The width of one character of a line's name, as a share of the type size: proportional text, so narrower than an axis number. */
+const LABEL_CHAR = 0.56;
+/** The most of the drawing's width that names at the lines' ends may take. */
+const END_LABEL_SHARE = 0.26;
+/** The space between a line's end and its name. */
+const END_LABEL_GAP = 16;
+const LABEL_LINE_HEIGHT = 1.15;
+
+/** A name broken at its spaces into at most two lines of `max` characters, or null when it will not go. */
+export function wrapLabel(name: string, max: number): string[] | null {
+  if (name.length <= max) return [name];
+  const words = name.split(' ');
+  for (let i = words.length - 1; i > 0; i--) {
+    const [first, second] = [words.slice(0, i).join(' '), words.slice(i).join(' ')];
+    if (first.length <= max) return second.length <= max ? [first, second] : null;
+  }
+  return null;
+}
+
+/**
+ * Each line's name just right of its end, moved up or down only as far as
+ * keeps names off each other. Null when a line stops short of the plot's
+ * edge, or a name would have to sit too far from its line to be read with it.
+ */
+function placeEndLabels(lines: PlottedLine[], wrapped: Array<string[] | null>, geometry: ChartGeometry): EndLabel[] | null {
+  const { left, top, plotWidth, plotHeight, fontSize, markerRadius } = geometry;
+  const right = left + plotWidth;
+  const height = fontSize * LABEL_LINE_HEIGHT;
+  if (lines.some(line => line.last.x < right - plotWidth * 0.03)) return null;
+  const labels = lines.map((line, i) => {
+    // A stacked line's name belongs to its band, so it sits at the middle of it.
+    const floor = line.band?.floor[line.band.floor.length - 1].y;
+    const y = floor === undefined ? line.last.y : (line.last.y + floor) / 2;
+    return { name: line.name, color: line.color, context: line.context, lines: wrapped[i] ?? [line.name], x: right + END_LABEL_GAP, y, from: { x: line.last.x + markerRadius, y } };
+  }).sort((a, b) => a.y - b.y);
+  const half = (label: EndLabel) => (label.lines.length * height) / 2;
+  // Down the list each name clears the one above it; back up it, the foot of the plot pushes the last ones up.
+  labels.forEach((label, i) => { label.y = Math.max(label.y, i > 0 ? labels[i - 1].y + half(labels[i - 1]) + half(label) : top - markerRadius + half(label)); });
+  for (let i = labels.length - 1; i >= 0; i--) {
+    const floor = i === labels.length - 1 ? top + plotHeight + height / 2 : labels[i + 1].y - half(labels[i + 1]);
+    labels[i].y = Math.min(labels[i].y, floor - half(labels[i]));
+  }
+  const fits = labels.every(label => label.y - half(label) >= 0 && Math.abs(label.y - label.from.y) <= fontSize * 4);
+  return fits ? labels : null;
+}
+
+/** Whether every line can be named at its end at every one of `variants`, so the legend can go. */
+export function namesFit(series: Series, reading: SeriesReading, variants: SeriesVariant[], windows: Array<FocusWindow | undefined>): boolean {
+  // The legend also carries a line's own published range and its definition, which a name at its end cannot.
+  if (hasOwnSpans(series) || reading.lines.some(line => line.glossary)) return false;
+  return variants.every(variant => windows.every(window => layoutReading(series, reading, variant, window, { names: true }).endLabels !== null));
+}
+
+/** The reference line's label, over whichever third of the line the data stays furthest from. */
+function placeReference({ label }: { label: string }, y: number, lines: PlottedLine[], geometry: ChartGeometry): ReferenceMark {
+  const { left, plotWidth, top, plotHeight, fontSize } = geometry;
+  const width = label.length * fontSize * LABEL_CHAR;
+  const spots = [
+    { labelX: left + 6, anchor: 'start' as const, from: left, to: left + width + 6 },
+    { labelX: left + plotWidth / 2, anchor: 'middle' as const, from: left + (plotWidth - width) / 2, to: left + (plotWidth + width) / 2 },
+    { labelX: left + plotWidth - 6, anchor: 'end' as const, from: left + plotWidth - width - 6, to: left + plotWidth },
+  ].flatMap(spot => [y - fontSize * 0.45, y + fontSize * 1.1].map(labelY => ({ ...spot, labelY })));
+  const points = lines.flatMap(line => line.runs.flatMap(run => run.points));
+  const clearance = (spot: (typeof spots)[number]) => {
+    const middle = spot.labelY - fontSize * 0.35;
+    if (middle < top || middle > top + plotHeight - fontSize / 2) return -1;
+    return Math.min(plotHeight, ...points.filter(p => p.x >= spot.from - 8 && p.x <= spot.to + 8).map(p => Math.abs(p.y - middle)));
+  };
+  const best = spots.reduce((a, b) => (clearance(b) > clearance(a) + 1 ? b : a));
+  return { label, y, labelX: best.labelX, labelY: best.labelY, anchor: best.anchor };
+}
+
+/** A time tick's label kept whole inside the drawing: the last year is nudged in rather than cut at the edge. */
+function insideFrame(tick: TimeTick, geometry: Pick<ChartGeometry, 'width' | 'fontSize'>): number {
+  const half = (tick.label.length * geometry.fontSize * 0.6) / 2;
+  return Math.min(tick.x, geometry.width - half);
+}
+
 /**
  * Lay out one reading's plot. With a `window`, the x domain is the window and
  * the y domain is fitted to the values inside it (plus the nearest point
@@ -656,7 +748,9 @@ export function layoutReading(
   series: Series,
   reading: SeriesReading,
   variant: SeriesVariant,
-  window?: FocusWindow
+  window?: FocusWindow,
+  /** Name each line at its end, if every name fits (`namesFit`). */
+  { names = false }: { names?: boolean } = {}
 ): ReadingLayout {
   const base = CHART_GEOMETRY[variant];
   const partner = alongsideOf(series, reading);
@@ -673,7 +767,7 @@ export function layoutReading(
   const floors = reading.stacked ? stackFloors(shown) : null;
   const floorOf = (line: number, point: number) => floors?.[line][point] ?? 0;
   const valuesOn = (axis: DrawnLine['axis']) => shown.flatMap((points, i) => (drawn[i].axis === axis ? points.map((p, j) => p.value + floorOf(i, j)) : []));
-  const values = valuesOn('left');
+  const values = [...valuesOn('left'), ...(reading.reference ? [reading.reference.value] : [])];
   // Two axes are compared by their slopes, which only mean the same on both if
   // both start at zero, so a plot with a reading alongside always does.
   const fromZero = reading.zeroBased !== false || partner !== undefined;
@@ -687,7 +781,11 @@ export function layoutReading(
   const secondLabels = partner ? secondTicks.map(value => tickText(value, partner)) : [];
   const stacked = partner && reading.alongsideAxis === 'left' ? roomForStackedTicks(base, ownLabels, secondLabels) : null;
   const leftFitted = roomForTicks(base, ownLabels);
-  const geometry = stacked ? stacked.geometry : partner ? roomOnRight(leftFitted, secondLabels) : leftFitted;
+  const wrapped = names ? drawn.map(({ line }) => wrapLabel(line.name, Math.floor((base.width * END_LABEL_SHARE) / (base.fontSize * LABEL_CHAR)))) : [];
+  const nameable = names && !partner && drawn.length > 1 && wrapped.every(lines => lines !== null);
+  const nameRoom = nameable ? Math.max(...wrapped.flatMap(lines => lines ?? []).map(text => text.length)) * base.fontSize * LABEL_CHAR + END_LABEL_GAP + base.markerRadius : 0;
+  const geometry = stacked ? stacked.geometry : partner ? roomOnRight(leftFitted, secondLabels)
+    : nameable ? { ...leftFitted, plotWidth: Math.min(leftFitted.plotWidth, base.width - leftFitted.left - Math.ceil(nameRoom)) } : leftFitted;
   const secondAxis = !partner ? null : stacked ? { side: 'left' as const, x: stacked.outerX } : { side: 'right' as const, x: geometry.left + geometry.plotWidth + 8 };
 
   // The declared coverage, not the data, sets the time domain: the two are
@@ -721,6 +819,8 @@ export function layoutReading(
     return {
       name: line.name,
       slot: slots.get(line.name) ?? 1,
+      color: line.color === 'grey' && !names ? seriesColor(slots.get(line.name) ?? 1) : colorOf(slots.get(line.name) ?? 1, line.color),
+      context: names && line.color === 'grey',
       axis,
       runs,
       bridges,
@@ -735,6 +835,9 @@ export function layoutReading(
     const first = line.runs.flatMap((run) => run.points).find((p) => p.point.status === 'forecast');
     return first ? [first.x] : [];
   });
+
+  const endLabels = nameable ? placeEndLabels(lines, wrapped, geometry) : null;
+  const reference = reading.reference ? placeReference(reading.reference, y(reading.reference.value), lines, geometry) : null;
 
   const zeroIndex = ticks.indexOf(0);
   // Keep zero labelled whichever ticks the narrow variant drops: it is the
@@ -763,10 +866,13 @@ export function layoutReading(
       window || shortMonthly
         ? windowTicks(window ?? { from: series.coverage.from, to: end }, geometry, x)
         : yearTicks(periodYear(series.coverage.from), periodYear(end), yearTickStep(periodYear(series.coverage.from), periodYear(end), geometry)).map(
-            (year) => ({ year, x: x(String(year)), label: String(year) })
+            // A series that starts in autumn has its first year's label at the plot's edge, not at a January left of it.
+            (year) => ({ year, x: Math.max(geometry.left, x(String(year))), label: String(year) })
           ),
       geometry.fontSize
-    ),
+    ).map((tick) => ({ ...tick, x: insideFrame(tick, geometry) })),
+    endLabels,
+    reference,
     breaks: series.breaks
       .filter((gap) => !window || periodWithin(gap.period, window))
       .map((gap) => ({ ...gap, x: x(gap.period) })),
@@ -798,7 +904,7 @@ export function stackFloors(lines: SeriesPoint[][]): number[][] {
 /** An observation's mark as drawn on a plot: veils over what it is not about, and dots on what it is. */
 export type PlottedMark = {
   veils: Array<{ x0: number; x1: number }>;
-  points: Array<{ x: number; y: number; slot: number; label: string }>;
+  points: Array<{ x: number; y: number; slot: number; color: string; label: string }>;
 };
 
 /**
@@ -820,14 +926,14 @@ export function plotMark(layout: ReadingLayout, drawn: DrawnLine[], mark: Observ
     const y = line.axis === 'right' ? layout.y2 : layout.y;
     // On a stack the dot sits on the line's band, at the running total; its label is still the line's own value.
     const stackedY = line.band?.top.find(p => p.point.period === mark.at)?.y;
-    return source && point ? [{ x: layout.x(point.period), y: stackedY ?? y(point.value), slot: line.slot, label: formatValue(point.value, source.unit) }] : [];
+    return source && point ? [{ x: layout.x(point.period), y: stackedY ?? y(point.value), slot: line.slot, color: line.color, label: formatValue(point.value, source.unit) }] : [];
   });
   return { veils, points };
 }
 
 export type ContextLayout = {
   geometry: ContextGeometry;
-  lines: Array<{ name: string; slot: number; points: PlottedPoint[] }>;
+  lines: Array<{ name: string; color: string; points: PlottedPoint[] }>;
   timeTicks: TimeTick[];
   /** Breaks, drawn as short ticks on the strip's baseline. */
   breaks: number[];
@@ -861,15 +967,15 @@ export function layoutContext(
     geometry,
     lines: reading.lines.map((line, index) => ({
       name: line.name,
-      slot: slots.get(line.name) ?? 1,
+      color: colorOf(slots.get(line.name) ?? 1, line.color),
       points: shown[index].map((point) => ({ x: x(point.period), y: y(point.value), point })),
     })),
     timeTicks: dropCrowdedTicks(
       yearTicks(periodYear(series.coverage.from), periodYear(end), yearTickStep(periodYear(series.coverage.from), periodYear(end), geometry)).map(
-        (year) => ({ year, x: x(String(year)), label: String(year) })
+        (year) => ({ year, x: Math.max(geometry.left, x(String(year))), label: String(year) })
       ),
       geometry.fontSize
-    ),
+    ).map((tick) => ({ ...tick, x: insideFrame(tick, geometry) })),
     breaks: series.breaks.map((gap) => x(gap.period)),
     window: { x0: x(window.from), x1: x(window.to) },
   };

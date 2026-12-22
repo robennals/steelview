@@ -41,8 +41,10 @@ series:
         Derived: Republicans recorded "Yea" and Democrats recorded "Nay", counted from the member records of each archived roll-call XML file (votes 46, 58, 69, 79, 88, 113, 118, 129, 174, 184, 192, 216 and 244). The two independents voted yes every time. On 24 June one further Republican voted "Present".
       lines:
         - name: Republicans voting yes
+          color: red
           points: [{period: '2026-03-04', value: 1}, {period: '2026-03-18', value: 1}, {period: '2026-03-24', value: 1}, {period: '2026-04-15', value: 1}, {period: '2026-04-22', value: 1}, {period: '2026-04-30', value: 2}, {period: '2026-05-13', value: 3}, {period: '2026-05-19', value: 4}, {period: '2026-06-16', value: 4}, {period: '2026-06-23', value: 4}, {period: '2026-06-24', value: 2}, {period: '2026-07-30', value: 3}, {period: '2026-09-24', value: 4}]
         - name: Democrats voting no
+          color: blue
           points: [{period: '2026-03-04', value: 1}, {period: '2026-03-18', value: 1}, {period: '2026-03-24', value: 1}, {period: '2026-04-15', value: 1}, {period: '2026-04-22', value: 1}, {period: '2026-04-30', value: 1}, {period: '2026-05-13', value: 1}, {period: '2026-05-19', value: 1}, {period: '2026-06-16', value: 1}, {period: '2026-06-23', value: 1}, {period: '2026-06-24', value: 1}, {period: '2026-07-30', value: 1}, {period: '2026-09-24', value: 1}]
 observationMarks:
   senate-adopted-one-resolution: {lines: ["Yes (end the war)", "No"], at: "2026-06-23"}

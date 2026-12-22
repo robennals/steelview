@@ -59,7 +59,7 @@ cards:
   - heading: Republicans and Democrats worry about different things
     visual:
       cite: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
-      kind: comparison
+      kind: barChart
       title: Confidence in voter eligibility checks
     citations:
       - phrase: Republicans doubt that non-citizens will be stopped from voting. Democrats are less sure than Republicans that every eligible voter can vote

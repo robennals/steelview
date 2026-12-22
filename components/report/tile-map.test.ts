@@ -86,7 +86,7 @@ test('numeric mode is unchanged: tiles carry values and no slot', () => {
   assert.doesNotMatch(html, /rowgroup/);
 });
 
-test('a categorical GeoMap fills regions with one pattern per category slot', () => {
+test('a categorical GeoMap colours regions by category slot, with a pattern each for print and high contrast', () => {
   const html = renderToStaticMarkup(createElement(GeoMap, {
     regions: UK_ITL1_REGIONS,
     categoryLabel: 'Rule',
@@ -95,7 +95,7 @@ test('a categorical GeoMap fills regions with one pattern per category slot', ()
   }));
   const patterns = [...html.matchAll(/<pattern id="([^"]+-cat-\d)"/g)].map(m => m[1]);
   assert.equal(patterns.length, 2);
-  assert.match(html, new RegExp(`fill:url\\(#${patterns[0]}\\)[^>]*data-region="london"`));
+  assert.match(html, new RegExp(`data-slot="1"[^>]*--sv-cat-pattern:url\\(#${patterns[0]}\\)[^>]*data-region="london"`));
   assert.match(html, /aria-label="Wales: Rule B"/);
   assert.match(html, /data-readout="Wales: Rule B — Devolved"/);
 });

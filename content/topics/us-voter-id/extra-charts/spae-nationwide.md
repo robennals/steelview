@@ -24,8 +24,10 @@ series:
       valueLabel: '% confident'
       lines:
         - name: Republicans
+          color: red
           points: [{period: '2012', value: 44}, {period: '2016', value: 80}, {period: '2020', value: 22}, {period: '2022', value: 42}, {period: '2024', value: 88}]
         - name: Democrats
+          color: blue
           points: [{period: '2012', value: 84}, {period: '2016', value: 69}, {period: '2020', value: 93}, {period: '2022', value: 92}, {period: '2024', value: 79}]
 observationMarks:
   post-election-winner-swing: {lines: ["Republicans", "Democrats"], from: "2012", to: "2024"}

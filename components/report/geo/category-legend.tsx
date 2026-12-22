@@ -2,9 +2,9 @@ import { NO_DATA, type MapCategory } from './categorical';
 
 /**
  * The key of a categorical map: one entry per category, in the author's
- * order, each a swatch carrying the slot's fill, pattern and mark, then the
+ * order, each a swatch carrying the slot's fill and mark, then the
  * label and how many areas are in it; then "No data" with its count when any
- * area is missing. The swatch shows all three cues the map uses, so the key
+ * area is missing. The swatch shows both cues a tile carries, so the key
  * can be matched to a tile in greyscale as well as in colour.
  */
 export function CategoryLegend({

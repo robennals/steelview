@@ -7,7 +7,7 @@ declare module 'react' {
   interface CSSProperties {
     /** Number of positions in a crux; `.sv-positions` sizes its grid from it. */
     '--sv-position-count'?: number;
-    /** Number of rows in a comparison chart; `.sv-comparison__rows` caps its height from it. */
+    /** Number of rows in a bar chart; `.sv-bars__rows` caps its height from it. */
     '--sv-row-count'?: number;
 
     // Fact-report library (components/report).
@@ -15,6 +15,9 @@ declare module 'react' {
     '--sv-bars-label'?: string;
     '--sv-bars-value'?: string;
     '--sv-bars-count'?: number;
+    /** Bar rows: one measure's column among a dumbbell's figures, and where a figure's bar stops (0 to 1). */
+    '--sv-bars-value-each'?: string;
+    '--sv-bar-end'?: number;
     /** Bar rows: a bar's, dumbbell dot's or series mark's fill, by series. */
     '--sv-bar-fill'?: string;
     /** Event strip: plot insets that line it up with the chart above, and marker stacking. */
@@ -36,6 +39,8 @@ declare module 'react' {
     /** Tile map: grid dimensions. */
     '--sv-tile-cols'?: number;
     '--sv-tile-rows'?: number;
+    /** Real-shape map: the pattern an area's category takes in print and high contrast. */
+    '--sv-cat-pattern'?: string;
     /** Map legend: number of colour steps. */
     '--sv-steps'?: number;
   }

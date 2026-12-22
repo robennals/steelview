@@ -70,15 +70,14 @@ series:
       tickUnit: kg
       note: >-
         Each point is the figure in that quarter's IAEA report (sources 17–49, 51 and the series source), in kilograms of uranium. The deal's limit of 300 kg of UF6 gas "corresponds to 202.8 kg of uranium" in the IAEA's own conversion; it is drawn flat across the whole range for reference, although Iran stopped observing it in July 2019.
+      reference: {value: 202.8, label: 'Limit under the 2015 deal'}
       lines:
         - name: Enriched stock (IAEA)
           glossary: enriched-uranium
           points: [{period: '2017-02-18', value: 101.7}, {period: '2017-05-27', value: 79.8}, {period: '2017-08-21', value: 88.4}, {period: '2017-11-05', value: 96.7}, {period: '2018-02-12', value: 109.5}, {period: '2018-05-14', value: 123.9}, {period: '2018-08-18', value: 139.4}, {period: '2018-11-04', value: 149.4}, {period: '2019-02-16', value: 163.8}, {period: '2019-05-20', value: 174.1}, {period: '2019-07-01', value: 205.0}, {period: '2019-08-19', value: 241.6}, {period: '2019-11-03', value: 372.3}, {period: '2020-02-19', value: 1020.9}, {period: '2020-05-20', value: 1571.6}, {period: '2020-08-25', value: 2105.4}, {period: '2020-11-02', value: 2442.9}, {period: '2021-02-16', value: 2967.8}, {period: '2021-05-22', value: 3241.0}, {period: '2021-08-30', value: 2441.3}, {period: '2021-11-06', value: 2489.7}, {period: '2022-02-19', value: 3197.1}, {period: '2022-05-15', value: 3809.3}, {period: '2022-08-21', value: 3940.9}, {period: '2022-10-22', value: 3673.7}, {period: '2023-02-12', value: 3760.8}, {period: '2023-05-13', value: 4744.5}, {period: '2023-08-19', value: 3795.5}, {period: '2023-10-28', value: 4486.8}, {period: '2024-02-10', value: 5525.5}, {period: '2024-05-11', value: 6201.3}, {period: '2024-08-17', value: 5751.8}, {period: '2024-10-26', value: 6604.4}, {period: '2025-02-08', value: 8294.4}, {period: '2025-05-17', value: 9247.6}, {period: '2025-06-13', value: 9874.9}]
-        - name: Limit under the 2015 deal
-          points: [{period: '2017-02-18', value: 202.8}, {period: '2025-06-13', value: 202.8}]
 observationMarks:
-  deal-era-compliance: {lines: ["Enriched stock (IAEA)", "Limit under the 2015 deal"], from: "2017-02-18", to: "2025-06-13"}
-  breaches-after-us-exit: {lines: ["Enriched stock (IAEA)", "Limit under the 2015 deal"], from: "2018-05-14", to: "2019-07-01", at: "2019-07-01"}
+  deal-era-compliance: {lines: ["Enriched stock (IAEA)"], from: "2017-02-18", to: "2025-06-13"}
+  breaches-after-us-exit: {lines: ["Enriched stock (IAEA)"], from: "2018-05-14", to: "2019-07-01", at: "2019-07-01"}
   total-stock-dips: {lines: ["Enriched stock (IAEA)"], from: "2021-05-22", to: "2024-08-17", at: "2021-08-30"}
   estimates-after-2021: {lines: ["Enriched stock (IAEA)"], from: "2021-02-16", to: "2025-06-13"}
 ---

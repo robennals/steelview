@@ -41,14 +41,14 @@ test('large ticks are compacted, and ticks compaction would round go unlabelled'
 test('a dense chart labels only the axis ticks its narrow track can hold', () => {
   const ticks = [0, 500, 1000, 1500, 2000, 2500];
   // Amnesty's executions by country: thirteen rows, a track under 100px on a phone.
-  assert.deepEqual(axisTickLabels(ticks, {}, { dense: true }).map(t => t.label), ['0', null, '1,000', null, '2,000', null]);
+  assert.deepEqual(axisTickLabels(ticks, {}, { dense: true }).map(t => (t.minor ? null : t.label)), ['0', null, '1,000', null, '2,000', null]);
   // A chart of a few rows has the width for all six.
-  assert.deepEqual(axisTickLabels(ticks).map(t => t.label), ['0', '500', '1,000', '1,500', '2,000', '2,500']);
+  assert.deepEqual(axisTickLabels(ticks).map(t => (t.minor ? null : t.label)), ['0', '500', '1,000', '1,500', '2,000', '2,500']);
 });
 
 test('thinning an axis keeps zero labelled, wherever it falls', () => {
   const ticks = [-1000, -500, 0, 500, 1000, 1500];
-  assert.deepEqual(axisTickLabels(ticks, {}, { dense: true }).map(t => t.label !== null), [true, false, true, false, true, false]);
+  assert.deepEqual(axisTickLabels(ticks, {}, { dense: true }).map(t => !t.minor), [true, false, true, false, true, false]);
 });
 
 test('a bound or an approximation is drawn to its value and keeps its qualification', () => {

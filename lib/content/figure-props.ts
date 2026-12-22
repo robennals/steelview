@@ -255,6 +255,7 @@ export function barChartProps(f: FigureOf<'barChart'>, c: FigureContext): R.BarC
     format: toValueFormat(f.format),
     sort: f.sort,
     domainMax: f.domainMax,
+    reference: f.reference,
     items: f.items.map(item => {
       // The schema refuses a row without `value` unless the chart has `series`; the check narrows the type.
       if (item.value === undefined) throw new Error(`bar chart ${f.id} row "${item.label}" needs \`value\``);
@@ -275,6 +276,7 @@ export function pairedBarChartProps(f: FigureOf<'barChart'>, c: FigureContext): 
     format: toValueFormat(f.format),
     sort: f.sort,
     domainMax: f.domainMax,
+    reference: f.reference,
     items: f.items.map(item => ({ label: item.label, values: item.values ?? {}, labels: item.labels, highlight: item.highlight, detail: item.detail })),
   };
 }

@@ -190,24 +190,25 @@
 
   /* -------------------------------------------------- categorical maps */
 
-  /* One look per category slot, shared by tiles, legend swatches (CSS
-     backgrounds) and GeoMap's SVG <pattern>s, which read the same
-     --sv-cat-fill-N tint. Each slot is a 30% tint of its series colour on
-     paper — light enough for ink text in both themes (a unit test checks
-     4.5:1 from the tokens in app/globals.css) — plus a 1px overlay in the
-     full series colour, so the categories still differ in greyscale:
+  /* One look per category slot, shared by tiles, legend swatches and GeoMap's
+     areas: a flat 45% tint of its series colour on paper, light enough for ink
+     text in both themes (a unit test checks 4.5:1 from the tokens in
+     app/globals.css). A tile and its key also carry the category's mark, so
+     neither rests on colour alone. In print and in a high-contrast theme,
+     where a tint may be lost, each slot adds a 1px overlay in the full series
+     colour:
        1 none · 2 dots on a 6px grid · 3 horizontal lines · 4 vertical lines
        5 grid · 6 diagonal (perpendicular to the "No data" hatch).
      Slot 7 is the neutral ground of a `quiet` category: no tint, no overlay.
      The palette is categorical even for ordered categories: an ordered ramp
      would read as a measured quantity. */
   .sv-report {
-    --sv-cat-fill-1: color-mix(in srgb, var(--sv-series-1) 30%, var(--paper));
-    --sv-cat-fill-2: color-mix(in srgb, var(--sv-series-2) 30%, var(--paper));
-    --sv-cat-fill-3: color-mix(in srgb, var(--sv-series-3) 30%, var(--paper));
-    --sv-cat-fill-4: color-mix(in srgb, var(--sv-series-4) 30%, var(--paper));
-    --sv-cat-fill-5: color-mix(in srgb, var(--sv-series-5) 30%, var(--paper));
-    --sv-cat-fill-6: color-mix(in srgb, var(--sv-series-6) 30%, var(--paper));
+    --sv-cat-fill-1: color-mix(in srgb, var(--sv-series-1) 45%, var(--paper));
+    --sv-cat-fill-2: color-mix(in srgb, var(--sv-series-2) 45%, var(--paper));
+    --sv-cat-fill-3: color-mix(in srgb, var(--sv-series-3) 45%, var(--paper));
+    --sv-cat-fill-4: color-mix(in srgb, var(--sv-series-4) 45%, var(--paper));
+    --sv-cat-fill-5: color-mix(in srgb, var(--sv-series-5) 45%, var(--paper));
+    --sv-cat-fill-6: color-mix(in srgb, var(--sv-series-6) 45%, var(--paper));
     --sv-cat-fill-7: var(--paper-sunk);
   }
 
@@ -220,38 +221,64 @@
     --sv-px: calc(1px / var(--sv-map-zoom, 1));
   }
 
-  .sv-cat-fill {
-    --sv-cat-bg-1: var(--sv-cat-fill-1);
-    --sv-cat-bg-2:
-      radial-gradient(circle at calc(3 * var(--sv-px)) calc(3 * var(--sv-px)), var(--sv-series-2) 0 var(--sv-px), transparent calc(1.25 * var(--sv-px))) 0 0 / calc(6 * var(--sv-px)) calc(6 * var(--sv-px)),
-      var(--sv-cat-fill-2);
-    --sv-cat-bg-3:
-      repeating-linear-gradient(0deg, var(--sv-series-3) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
-      var(--sv-cat-fill-3);
-    --sv-cat-bg-4:
-      repeating-linear-gradient(90deg, var(--sv-series-4) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
-      var(--sv-cat-fill-4);
-    --sv-cat-bg-5:
-      repeating-linear-gradient(0deg, var(--sv-series-5) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
-      repeating-linear-gradient(90deg, var(--sv-series-5) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
-      var(--sv-cat-fill-5);
-    --sv-cat-bg-6:
-      repeating-linear-gradient(135deg, var(--sv-series-6) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
-      var(--sv-cat-fill-6);
-    --sv-cat-bg-7: var(--sv-cat-fill-7);
-  }
+  .sv-cat-fill[data-slot="1"] { --sv-cat-tint: var(--sv-cat-fill-1); background: var(--sv-cat-fill-1); }
+  .sv-cat-fill[data-slot="2"] { --sv-cat-tint: var(--sv-cat-fill-2); background: var(--sv-cat-fill-2); }
+  .sv-cat-fill[data-slot="3"] { --sv-cat-tint: var(--sv-cat-fill-3); background: var(--sv-cat-fill-3); }
+  .sv-cat-fill[data-slot="4"] { --sv-cat-tint: var(--sv-cat-fill-4); background: var(--sv-cat-fill-4); }
+  .sv-cat-fill[data-slot="5"] { --sv-cat-tint: var(--sv-cat-fill-5); background: var(--sv-cat-fill-5); }
+  .sv-cat-fill[data-slot="6"] { --sv-cat-tint: var(--sv-cat-fill-6); background: var(--sv-cat-fill-6); }
+  .sv-cat-fill[data-slot="7"] { --sv-cat-tint: var(--sv-cat-fill-7); background: var(--sv-cat-fill-7); }
 
-  .sv-cat-fill[data-slot="1"] { --sv-cat-tint: var(--sv-cat-fill-1); background: var(--sv-cat-bg-1); }
-  .sv-cat-fill[data-slot="2"] { --sv-cat-tint: var(--sv-cat-fill-2); background: var(--sv-cat-bg-2); }
-  .sv-cat-fill[data-slot="3"] { --sv-cat-tint: var(--sv-cat-fill-3); background: var(--sv-cat-bg-3); }
-  .sv-cat-fill[data-slot="4"] { --sv-cat-tint: var(--sv-cat-fill-4); background: var(--sv-cat-bg-4); }
-  .sv-cat-fill[data-slot="5"] { --sv-cat-tint: var(--sv-cat-fill-5); background: var(--sv-cat-bg-5); }
-  .sv-cat-fill[data-slot="6"] { --sv-cat-tint: var(--sv-cat-fill-6); background: var(--sv-cat-bg-6); }
-  .sv-cat-fill[data-slot="7"] { --sv-cat-tint: var(--sv-cat-fill-7); background: var(--sv-cat-bg-7); }
+  .sv-geo-map__svg [data-slot="1"] { fill: var(--sv-cat-fill-1); }
+  .sv-geo-map__svg [data-slot="2"] { fill: var(--sv-cat-fill-2); }
+  .sv-geo-map__svg [data-slot="3"] { fill: var(--sv-cat-fill-3); }
+  .sv-geo-map__svg [data-slot="4"] { fill: var(--sv-cat-fill-4); }
+  .sv-geo-map__svg [data-slot="5"] { fill: var(--sv-cat-fill-5); }
+  .sv-geo-map__svg [data-slot="6"] { fill: var(--sv-cat-fill-6); }
+  .sv-geo-map__svg [data-slot="7"] { fill: var(--sv-cat-fill-7); }
+
+  @media print, (forced-colors: active), (prefers-contrast: more) {
+    .sv-cat-fill,
+    .sv-geo-map__svg [data-slot] {
+      forced-color-adjust: none;
+      print-color-adjust: exact;
+    }
+
+    .sv-cat-fill {
+      --sv-cat-bg-1: var(--sv-cat-fill-1);
+      --sv-cat-bg-2:
+        radial-gradient(circle at calc(3 * var(--sv-px)) calc(3 * var(--sv-px)), var(--sv-series-2) 0 var(--sv-px), transparent calc(1.25 * var(--sv-px))) 0 0 / calc(6 * var(--sv-px)) calc(6 * var(--sv-px)),
+        var(--sv-cat-fill-2);
+      --sv-cat-bg-3:
+        repeating-linear-gradient(0deg, var(--sv-series-3) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
+        var(--sv-cat-fill-3);
+      --sv-cat-bg-4:
+        repeating-linear-gradient(90deg, var(--sv-series-4) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
+        var(--sv-cat-fill-4);
+      --sv-cat-bg-5:
+        repeating-linear-gradient(0deg, var(--sv-series-5) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
+        repeating-linear-gradient(90deg, var(--sv-series-5) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
+        var(--sv-cat-fill-5);
+      --sv-cat-bg-6:
+        repeating-linear-gradient(135deg, var(--sv-series-6) 0 var(--sv-px), transparent var(--sv-px) calc(5 * var(--sv-px))),
+        var(--sv-cat-fill-6);
+      --sv-cat-bg-7: var(--sv-cat-fill-7);
+    }
+
+    .sv-cat-fill[data-slot="1"] { background: var(--sv-cat-bg-1); }
+    .sv-cat-fill[data-slot="2"] { background: var(--sv-cat-bg-2); }
+    .sv-cat-fill[data-slot="3"] { background: var(--sv-cat-bg-3); }
+    .sv-cat-fill[data-slot="4"] { background: var(--sv-cat-bg-4); }
+    .sv-cat-fill[data-slot="5"] { background: var(--sv-cat-bg-5); }
+    .sv-cat-fill[data-slot="6"] { background: var(--sv-cat-bg-6); }
+    .sv-cat-fill[data-slot="7"] { background: var(--sv-cat-bg-7); }
+
+    .sv-geo-map__svg [data-slot] { fill: var(--sv-cat-pattern); }
+  }
 
   /* Text sits on a patch of the plain tint, so a pattern line never runs
      through a letter and the measured contrast is the contrast read. */
-  .sv-cat-fill > span {
+  .sv-cat-fill > span:not(.sv-tile-map__mark) {
     align-self: flex-start;
     background: var(--sv-cat-tint);
     padding: 0.05rem 0.15rem;
@@ -781,6 +808,23 @@
     font-weight: 600;
     letter-spacing: 0.04em;
     line-height: 1;
+  }
+
+  /* A category's mark: smaller and lighter than the area's own code, which it follows. */
+  .sv-tile-map__mark {
+    align-self: flex-end;
+    font-size: 0.625rem;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  .sv-tile-map__grid[data-cols="dense"] .sv-tile-map__mark {
+    display: none;
+  }
+
+  [data-zoomed="detail"] .sv-tile-map__grid[data-cols="dense"] .sv-tile-map__mark {
+    display: block;
+    font-size: inherit;
   }
 
   .sv-tile-map__value {

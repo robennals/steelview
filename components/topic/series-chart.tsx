@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { ChartAbout, MarkerCards, MarkerKey, MarkerLane, SourceLine, formatDate, groupMarkers, numberMarkers, type MarkerEvent, type NumberedMarker, type PlacedGroup, type SourceCredit } from '@/components/report';
+import { colorOf } from '@/lib/chart/colors';
 import { MarkerShape, shapeForSlot } from '@/components/report/marker-shape';
 import { ChartViewToggle } from './chart-view-toggle';
 import { GlossaryTerm } from './glossary-term';
@@ -26,6 +27,7 @@ import {
   layoutReading,
   lineSpan,
   midSentence,
+  namesFit,
   pathFor,
   periodWithin,
   plotMark,
@@ -75,6 +77,14 @@ function readingName(series: Series, reading: SeriesReading): string {
 }
 const FORECAST_LABEL = 'Forecast';
 
+/** The shape a card's plot takes on a phone, where the narrow plot does not fill the space. */
+const PHONE_PREVIEW = 'preview-portrait';
+
+/** A line's colour in the legend, where grey lines could not be told apart: it is kept for lines named at their ends. */
+function keyColor(line: SeriesLine, slots: Map<string, number>): string {
+  return colorOf(slots.get(line.name) ?? 1, line.color === 'grey' ? undefined : line.color);
+}
+
 /** The one line read against an axis, if only one is: its axis then takes the line's colour and name. */
 function soleLine(lines: PlottedLine[], axis: PlottedLine['axis']): PlottedLine | undefined {
   const on = lines.filter(line => line.axis === axis);
@@ -89,6 +99,7 @@ function Plot({
   window,
   marks = [],
   markers,
+  names = false,
 }: {
   series: Series;
   reading: SeriesReading;
@@ -100,8 +111,10 @@ function Plot({
   marks?: MarkedObservation[];
   /** The chart's events and measurement changes, grouped for this drawing, with their cards. A preview has neither. */
   markers?: { groups: PlacedGroup[]; cardsId: string };
+  /** Each line named at its end, in place of the legend. */
+  names?: boolean;
 }) {
-  const layout = layoutReading(series, reading, variant, window);
+  const layout = layoutReading(series, reading, variant, window, { names });
   // The layout's own geometry: its plot may sit further right, to fit the value labels.
   const g = layout.geometry;
   const partner = alongsideOf(series, reading);
@@ -229,8 +242,17 @@ function Plot({
         </defs>
       )}
 
-      {layout.lines.map((line) => (
-        <g key={line.name} data-series={line.name} style={{ color: `var(--sv-series-${line.slot})` }} clipPath={window ? `url(#${clipId})` : undefined}>
+      {/* A level the lines are read against: a legal limit, a tie. Solid ink, so it is not taken for a line of data. */}
+      {layout.reference && (
+        <g className="sv-chart__reference">
+          <line x1={g.left} x2={right} y1={layout.reference.y} y2={layout.reference.y} vectorEffect="non-scaling-stroke" />
+          <text x={layout.reference.labelX} y={layout.reference.labelY} fontSize={g.fontSize} textAnchor={layout.reference.anchor}>{layout.reference.label}</text>
+        </g>
+      )}
+
+      {/* Context lines first, so the ones the chart is about are drawn over them. */}
+      {[...layout.lines].sort((a, b) => Number(b.context) - Number(a.context)).map((line) => (
+        <g key={line.name} data-series={line.name} data-context={line.context || undefined} style={{ color: line.color }} clipPath={window ? `url(#${clipId})` : undefined}>
           {/* A stacked line fills its band down to the lines below it. */}
           {line.band && <path className="sv-chart__band" d={bandPath(line.band)} />}
           {/* A bridge is the step across a break: same colour, dashed and
@@ -269,7 +291,7 @@ function Plot({
           {/* A sparse line has a dot on every measured value, so the reader
               sees where the data is and that the line between is only drawn. */}
           {line.dots.filter(p => p !== line.last).map(p => (
-            <MarkerShape key={`dot-${p.point.period}`} className="sv-chart__dot" shape={shapeForSlot(line.slot)} cx={p.x} cy={p.y} r={g.markerRadius - 0.5} />
+            <MarkerShape key={`dot-${p.point.period}`} className="sv-chart__dot" shape={shapeForSlot(line.slot)} cx={p.x} cy={p.y} r={line.context ? 2 : g.markerRadius - 0.5} />
           ))}
           {line.hollow.filter(p => p !== line.last).map(p => (
             <MarkerShape key={`hollow-${p.point.period}`} className="sv-chart__hollow" shape={shapeForSlot(line.slot)} cx={p.x} cy={p.y} r={g.markerRadius - 1} />
@@ -280,8 +302,18 @@ function Plot({
             shape={shapeForSlot(line.slot)}
             cx={line.last.x}
             cy={line.last.y}
-            r={g.markerRadius}
+            r={line.context ? g.markerRadius - 1 : g.markerRadius}
           />
+        </g>
+      ))}
+
+      {/* Each line's name at its end, joined to it by a short stroke in its colour. */}
+      {layout.endLabels?.map(label => (
+        <g key={`name-${label.name}`} className="sv-chart__name" data-series={label.name} data-context={label.context || undefined} style={{ color: label.color }}>
+          <line x1={label.from.x + 1} y1={label.from.y} x2={label.x - 3} y2={label.y} vectorEffect="non-scaling-stroke" />
+          <text x={label.x} y={label.y - ((label.lines.length - 1) * g.fontSize * 1.15) / 2} fontSize={g.fontSize} dominantBaseline="central">
+            {label.lines.map((text, i) => <tspan key={i} x={label.x} dy={i === 0 ? 0 : g.fontSize * 1.15}>{text}</tspan>)}
+          </text>
         </g>
       ))}
 
@@ -308,7 +340,7 @@ function Plot({
           <g key={id} className="sv-chart__mark" data-mark={id}>
             {veils.map(veil => <rect key={veil.x0} className="sv-chart__mark-veil" x={veil.x0} y={g.top} width={veil.x1 - veil.x0} height={g.plotHeight} />)}
             {points.map(point => (
-              <g key={point.slot} style={{ color: `var(--sv-series-${point.slot})` }}>
+              <g key={point.slot} style={{ color: point.color }}>
                 <circle className="sv-chart__mark-point" cx={point.x} cy={point.y} r={g.markerRadius + 2} vectorEffect="non-scaling-stroke" />
                 <text className="sv-chart__mark-label" x={point.x + (point.x > g.left + g.plotWidth / 2 ? -10 : 10)} y={point.y - 10} fontSize={g.fontSize} textAnchor={point.x > g.left + g.plotWidth / 2 ? 'end' : 'start'}>{point.label}</text>
               </g>
@@ -319,7 +351,7 @@ function Plot({
 
       {/* With a second axis, each axis read by one line takes that line's
           colour and name, so hovering the line lights up its axis too. */}
-      <g className="sv-chart__axis-ticks" data-series={ownAxisLine?.name} style={ownAxisLine ? { color: `var(--sv-series-${ownAxisLine.slot})` } : undefined}>
+      <g className="sv-chart__axis-ticks" data-series={ownAxisLine?.name} style={ownAxisLine ? { color: ownAxisLine.color } : undefined}>
         {layout.valueTicks.map((tick) =>
           tick.label === null ? null : (
             <text
@@ -337,7 +369,7 @@ function Plot({
         )}
       </g>
       {secondAxis && (
-        <g className="sv-chart__axis-ticks" data-series={secondAxisLine?.name} style={secondAxisLine ? { color: `var(--sv-series-${secondAxisLine.slot})` } : undefined}>
+        <g className="sv-chart__axis-ticks" data-series={secondAxisLine?.name} style={secondAxisLine ? { color: secondAxisLine.color } : undefined}>
           {layout.secondTicks.map((tick) =>
             tick.label === null ? null : (
               <text
@@ -393,8 +425,8 @@ const MARKER_SIZE = { disc: 24, perDigit: 7 };
  * whole width, so each sits exactly under its date at whatever shape and size
  * the drawing is shown — which is why each drawing groups for itself.
  */
-function placeMarkers(series: Series, reading: SeriesReading, variant: SeriesVariant, window: FocusWindow | undefined, markers: NumberedMarker[]): PlacedGroup[] {
-  const { x } = layoutReading(series, reading, variant, window);
+function placeMarkers(series: Series, reading: SeriesReading, variant: SeriesVariant, window: FocusWindow | undefined, markers: NumberedMarker[], names: boolean): PlacedGroup[] {
+  const { x } = layoutReading(series, reading, variant, window, { names });
   const { width } = CHART_GEOMETRY[variant];
   const at = (period: string) => (x(period) / width) * 100;
   return groupMarkers(markers, markers.map(m => x(m.event.date)), { ...MARKER_SIZE, within: [0, width] }).map(({ members, center }) => ({
@@ -469,7 +501,7 @@ function ContextStrip({ series, reading, window }: { series: Series; reading: Se
             <line className="sv-chart__axis" x1={g.left} x2={g.left + g.plotWidth} y1={bottom} y2={bottom} vectorEffect="non-scaling-stroke" />
             {layout.breaks.map(x => <line key={`break-${x}`} className="sv-chart__break" x1={x} x2={x} y1={bottom - 6} y2={bottom} vectorEffect="non-scaling-stroke" />)}
             {layout.lines.map(line => (
-              <path key={line.name} className="sv-chart__context-line" style={{ color: `var(--sv-series-${line.slot})` }} d={pathFor(line.points)} vectorEffect="non-scaling-stroke" />
+              <path key={line.name} className="sv-chart__context-line" style={{ color: line.color }} d={pathFor(line.points)} vectorEffect="non-scaling-stroke" />
             ))}
             {layout.timeTicks.map(tick => (
               <text key={tick.year} className="sv-chart__tick" x={tick.x} y={bottom + g.fontSize + 4} fontSize={g.fontSize} textAnchor="middle">{tick.label}</text>
@@ -579,6 +611,14 @@ function Reading({
   const unmeasured = unmeasuredSpan(series);
   const window = focusWindow(series);
   const bridged = drawn.filter(({ line }) => crossesBreak(series, line));
+  // Every shape a reader with room may be shown is named the same way, and a phone's is decided on its own.
+  const views = window && !preview ? [window, undefined] : [undefined];
+  const roomy: SeriesVariant[] = preview ? PREVIEW_VARIANTS[preview.fit ?? 'wide'].filter(v => v !== PHONE_PREVIEW) : panel ? PREVIEW_VARIANTS.panel : ['wide'];
+  const named = {
+    roomy: namesFit(series, reading, roomy, views),
+    phone: namesFit(series, reading, preview?.fit === 'card' ? ['narrow', PHONE_PREVIEW] : ['narrow'], views),
+  };
+  const namesOn = (variant: SeriesVariant) => (variant === 'narrow' || variant === PHONE_PREVIEW ? named.phone : named.roomy);
   const statusSentence = [
     estimates > 0 ? `${estimates} value${estimates === 1 ? ' is an estimate or provisional' : 's are estimates or provisional'}` : null,
     forecasts.length > 0 ? `${forecasts.length} ${forecasts.length === 1 ? 'is a forecast' : 'are forecasts'} from ${formatDate(firstForecast)}` : null,
@@ -586,6 +626,8 @@ function Reading({
   const description = [
     series.description,
     `Read as ${midSentence(reading.label)}: ${reading.valueLabel}.`,
+    drawn.length > 1 ? `Lines: ${drawn.map(({ line }) => line.name).join(', ')}.` : null,
+    reading.reference ? `A level line marks ${midSentence(reading.reference.label)}, at ${formatValue(reading.reference.value, reading.unit)}.` : null,
     partner ? `Drawn with it, against ${reading.alongsideAxis === 'left' ? 'a second axis left of the first' : 'the right-hand axis'}: ${midSentence(partner.label)}, ${midSentence(partner.valueLabel)}.` : null,
     window && !preview
       ? `The graph shows ${spanText(window)}; a strip above it shows the full published range ${spanText(series.coverage)}.`
@@ -614,12 +656,12 @@ function Reading({
     // A preview is drawn at each shape its place can use, of which the page
     // shows the one that best fills the space, and at the narrow size for a phone.
     const variants: SeriesVariant[] = preview ? [...PREVIEW_VARIANTS[preview.fit ?? 'wide'], 'narrow'] : panel ? [...PREVIEW_VARIANTS.panel, 'narrow'] : ['narrow', 'wide'];
-    const groups = new Map(variants.map(variant => [variant, preview ? [] : placeMarkers(series, reading, variant, shown, inView)]));
+    const groups = new Map(variants.map(variant => [variant, preview ? [] : placeMarkers(series, reading, variant, shown, inView, namesOn(variant))]));
     return <>
       {/* Whether a row of event numbers sits under the graph, so a pop-up can leave room for it. */}
       <div className="sv-chart__plot" style={{ '--sv-lane-levels': [...groups.values()].some(placed => placed.length > 0) ? 1 : 0 }}>
         {variants.map(variant => (
-          <Plot key={variant} series={series} reading={reading} variant={variant} descriptionId={descriptionId} window={preview ? undefined : shown} marks={panel ? marks : undefined} markers={preview ? undefined : { groups: groups.get(variant) ?? [], cardsId }} />
+          <Plot key={variant} series={series} reading={reading} variant={variant} descriptionId={descriptionId} window={preview ? undefined : shown} names={namesOn(variant)} marks={panel ? marks : undefined} markers={preview ? undefined : { groups: groups.get(variant) ?? [], cardsId }} />
         ))}
       </div>
       {!preview && <>
@@ -643,7 +685,7 @@ function Reading({
           ? <p className="sv-chart__axis-label">{[reading, partner].map((r, i) => {
             const name = r.lines.length === 1 ? r.lines[0].name : undefined;
             return <span key={r.id}>{i > 0 && ' '}{name
-              ? <span data-series={name} style={{ color: `var(--sv-series-${slots.get(name) ?? 1})` }}>{name}</span>
+              ? <span data-series={name} style={{ color: keyColor(r.lines[0], slots) }}>{name}</span>
               : r.label}: {midSentence(r.valueLabel)}{i === 0 ? ' (inner axis).' : ' (outer axis).'}</span>;
           })}</p>
           : <p className="sv-chart__axis-label">Left: {reading.valueLabel}. Right: {midSentence(partner.valueLabel)}</p>
@@ -658,14 +700,14 @@ function Reading({
         : <ChartViewToggle label={reading.label} graph={graph} table={<ReadingTable series={series} reading={reading} />} />)(<>
           {/* The legend is part of the graph, not its data table: it identifies
               the rendered lines without repeating a dated value beside each name. */}
-          <ul className="sv-chart__legend">
+          {!(named.roomy && named.phone) && <ul className="sv-chart__legend" data-only={named.roomy ? 'phone' : named.phone ? 'roomy' : undefined}>
             {drawn.map(({ line, axis }) => (
               <li
                 key={`${axis}-${line.name}`}
                 className="sv-chart__key"
                 data-series={line.name}
                 tabIndex={0}
-                style={{ color: `var(--sv-series-${slots.get(line.name) ?? 1})` }}
+                style={{ color: keyColor(line, slots) }}
               >
                 <svg className="sv-chart__swatch" viewBox="0 0 20 8" aria-hidden="true" focusable="false">
                   <line x1="1" y1="4" x2="19" y2="4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
@@ -674,7 +716,7 @@ function Reading({
                 <span className="sv-chart__key-name">{line.glossary ? <GlossaryTerm term={line.glossary}>{line.name}</GlossaryTerm> : line.name}{spanSuffix(series, line)}{axis === 'right' && reading.alongsideAxis !== 'left' && ' (right axis)'}</span>
               </li>
             ))}
-          </ul>
+          </ul>}
           {/* A preview always draws the full published range, with no event markers. */}
           {window && !preview ? (
             <>
