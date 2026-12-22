@@ -20,13 +20,13 @@ Yes, presidents have used force abroad hundreds of times without a declaration o
 
 The administration didn't ask Congress for approval before the 60 days ran out. Instead, it said the fighting had ended with the April ceasefire. One legal scholar called that claim highly misleading. From June, the US struck Iran again, each time citing an Iranian attack.
 
-### The nuclear danger was real, but it didn't need a war
+### The nuclear danger didn't need a war
 
-In May 2025, US intelligence judged that Iran was probably less than a week from having enough bomb-grade uranium for one bomb. But that March it had judged that Iran wasn't building one, though pressure on its leader to do so had probably grown.
+In March 2025, US intelligence judged that Iran wasn't building a nuclear weapon. The June 2025 strikes then devastated its nuclear sites. US estimates since then have reportedly put Iran between nine months and two years from a bomb.
 
-The June 2025 strikes then devastated Iran's nuclear sites. Iran kept inspectors out of key sites afterward, and US intelligence judged that it meant to rebuild. But US estimates since then have reportedly put Iran between nine months and two years from a bomb, so we think there was still time to talk.
+Two days before the war began, the US was still holding talks with Iran, with the head of the UN nuclear agency advising on inspections.
 
-Two days before the war began, the US was still holding talks with Iran, with the head of the UN nuclear agency advising on inspections. Nobody knows whether those talks would have worked, but we think they deserved the chance.
+Yes, Iran had come very close to having enough bomb-grade uranium, and after the strikes it meant to rebuild and kept inspectors out of key sites. Nobody knows whether the talks would have solved that. But there was still time to talk, and we think that should have come before a war.
 
 ### Iran's attacks on Americans didn't need a war either
 

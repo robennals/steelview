@@ -6,19 +6,19 @@ The US should lift its blockade of Iran's oil as Iran reopens the Strait of Horm
 
 ### The strikes set Iran back, but that probably won't last
 
-The strikes did real damage. For the first time in 20 years, a leading group of nuclear experts sees no way for Iran to make bomb-grade uranium in its known enrichment plants. In May 2026 they saw no sign of rebuilding there, though no inspector has checked.
+The strikes did set Iran back. A leading group of nuclear experts says Iran could have made a first bomb within months before them, and now it would need more than a year. In May 2026, US intelligence reportedly put it at 9 to 12 months, and one critic of that figure said at least two and a half years.
 
-But past strikes on nuclear sites have delayed programs only modestly. Before the strikes, the experts say, Iran could have made a first bomb within months, and now it would need more than a year.
+But that extra time probably won't last. Past strikes on nuclear sites have delayed programs only modestly. And before the 2026 war, US intelligence judged that Iran meant to rebuild.
 
-Other estimates vary. In May 2026, US intelligence reportedly said 9 to 12 months, and one critic of that figure said at least two and a half years.
+In May 2026 the experts saw no sign of rebuilding at the enrichment plants. But no inspector has checked, so the US should use the time it has.
 
 ### The blockade gives the US something to trade
 
-Iran wants to sell its oil again. After the US began its blockade in April, Iran's oil exports collapsed to their lowest level since early 2020.
+After the US began its blockade in April, Iran's oil exports collapsed to their lowest level since early 2020.
 
 That pressure has already had an effect. A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement, in which it reaffirmed its promise never to make nuclear weapons. But that agreement didn't get inspectors into any of Iran's enrichment plants.
 
-It soon broke down, and the US reimposed the blockade in July. In late October, Qatar was pushing a plan in which Iran would reopen the Strait of Hormuz and the US would lift its blockade. We think that's the right place to start.
+It soon broke down, and the US reimposed the blockade in July. In late October, Qatar was pushing a plan in which Iran would reopen the Strait of Hormuz and the US would lift its blockade. We think that's the right place to start, and that Iran would agree, because it wants to sell its oil again.
 
 ### Only inspectors can find out what has happened to the uranium
 
@@ -40,20 +40,18 @@ One study found that countries are most likely to give up a nuclear program when
 
 The Strait of Hormuz normally carries oil equal to about a fifth of what the world uses, and ships there are still being attacked. Shipping security officials counted 23 attacks in or near the strait in the first two weeks of October.
 
-In June and July, attacks on ships led to new US strikes on Iran. In late October, US officials told allies to prepare for possible new US strikes, and for Iran to strike back at them.
+Even after the June agreement, attacks on ships led to new US strikes on Iran. In late October, US officials told allies to prepare for possible new US strikes, and for Iran to strike back at them.
 
-The standoff is also expensive. Escorted ships are getting through, but in late October oil still cost nearly three-quarters more than before the war. We think a deal that reopened the strait would make a wider war less likely.
+The standoff is expensive. Escorted ships are getting through, but in late October oil still cost nearly three-quarters more than before the war. We think a deal that reopened the strait would make a wider war less likely.
 
 ### So trade the blockade for an open strait, then sanctions relief for nuclear limits
 
 First, both sides should let ships through. Iran would reopen the Strait of Hormuz and stop attacking ships, and the US would lift its blockade.
 
-Then they should settle the nuclear limits. The US would lift sanctions in steps, as inspectors confirm that they can visit any site they suspect, that Iran has diluted its 60% uranium, and that it has paused enriching.
+Then they should settle the nuclear limits. The US would lift sanctions in steps, as inspectors confirm that they can visit any site they suspect, that Iran has diluted its 60% uranium, and that it has paused enriching. These limits should last longer than the 2015 deal's.
 
 Yes, lifting the blockade first gives up some pressure. But the sanctions would still be there, and the blockade can come back if Iran cheats.
 
-Getting there will be hard. The June agreement broke down within a month, after Iran attacked ships and the US struck back, and regional mediators made no progress in Tehran in late October. That's why we should start with a simple trade that each side can see the other keep.
+Getting there will be hard. The June agreement also called for safe passage for ships, but it broke down within a month, after Iran attacked ships and the US struck back. The two sides still disagree over who goes first. So they should move together, in steps that each can see the other keep.
 
-A nuclear deal won't stop Iran's missiles. The two research groups judge that Iran worked to rebuild its missiles and drones after the April ceasefire, and oil money may help pay for them. But a missile without a nuclear bomb is far less dangerous than a missile with one.
-
-A deal would also let Iran's rulers sell oil again. But we think a richer government with inspectors inside is less dangerous than a poorer one whose uranium nobody can see.
+Yes, a nuclear deal won't stop Iran's missiles, and it would let Iran's rulers sell oil again. But a missile without a nuclear bomb is far less dangerous than a missile with one. And we think a richer government with inspectors inside is less dangerous than a poorer one whose uranium nobody can see.

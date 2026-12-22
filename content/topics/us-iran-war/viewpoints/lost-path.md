@@ -14,21 +14,19 @@ The deal wasn't permanent. Its limits on centrifuges, the machines that enrich u
 
 ### US intelligence judged that Iran wasn't building a bomb
 
-In spring 2025, Iran was probably less than a week from having enough bomb-grade uranium for one bomb.
+In March 2025, US intelligence judged that Iran wasn't building a nuclear weapon, and that its leader hadn't restarted the weapons program he halted in 2003. That May, UN inspectors found no credible sign that an organized weapons program was still running.
 
-But US intelligence judged that Iran wasn't building a bomb, and that its leader hadn't ordered one, though pressure on him had probably grown. UN inspectors found no credible sign that an organized weapons program was still running, though they couldn't vouch that Iran's program was peaceful.
+The June 2025 strikes then set Iran back. US estimates since then have reportedly put it between nine months and two years from a bomb.
 
-In March 2026, US intelligence said Iran had meant to rebuild and had refused inspectors access to key sites. It didn't say whether Iran had decided to build a bomb.
-
-US estimates since the June 2025 strikes have reportedly put Iran between nine months and two years from a bomb. Iran had rebuilt work at one weapons-related site, but we think there was still time to negotiate.
+Yes, Iran had enough enriched uranium to get close to a bomb, and pressure on its leader to build one had probably grown. After the strikes it meant to rebuild, and it kept inspectors out of key sites. But in March 2026, US intelligence still didn't say that Iran had decided to build a bomb. We think there was time to negotiate.
 
 ### The US was still in talks when it went to war
 
-Two days before the war began, US and Iranian negotiators held indirect talks in Geneva, with the head of the UN nuclear agency advising on inspections. Nobody knows whether those talks would have worked.
+Two days before the war began, US and Iranian negotiators held indirect talks in Geneva, with the head of the UN nuclear agency advising on inspections.
 
-Strikes had already ended talks once. A round planned for June 2025 was reportedly called off after Israel attacked.
+It wasn't the first time that an attack cut talks short. A round planned for June 2025 was reportedly called off after Israel attacked.
 
-Talks can fail. In June 2026, under a blockade, Iran reaffirmed that it would never make nuclear weapons. But that agreement broke down within a month, after attacks on ships that the US blamed on Iran, and US strikes in response. It didn't get inspectors into any of Iran's enrichment plants.
+Yes, talks can fail, and nobody knows whether these would have worked. An agreement signed in June 2026, during the war, broke down within a month. But the 2015 deal had held Iran back, so we think these talks deserved the chance to do it again.
 
 ### The war has killed more than a thousand Iranian civilians
 

@@ -123,7 +123,7 @@ cards:
       notes:
         - The letters for June 9, June 26, June 28 and July 7 each describe the strikes as a response to an Iranian attack. Later letters are not cited.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
-  - heading: The nuclear danger was real, but it didn't need a war
+  - heading: The nuclear danger didn't need a war
     visual:
       cite: "#chart-official-statements-on-weapons-work/ata-2025-not-building,ata-2026-silent"
       kind: timeline
@@ -135,27 +135,23 @@ cards:
             highlight:
               - 'U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon'
               - 'In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years'
-      - phrase: In May 2025, US intelligence judged that Iran was probably less than a week from having enough bomb-grade uranium for one bomb
+      - phrase: Iran had come very close to having enough bomb-grade uranium
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
             highlight:
               - enough weapons-grade HEU for one nuclear weapon
               - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
-      - phrase: that March it had judged that Iran wasn't building one
+      - phrase: In March 2025, US intelligence judged that Iran wasn't building a nuclear weapon
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: We continue to assess Iran is not building a nuclear weapon
-      - phrase: though pressure on its leader to do so had probably grown
-        quotes:
-          - id: odni-2025-iran-not-building-a-weapon
-            highlight: though pressure has probably built on him to do so
-      - phrase: The June 2025 strikes then devastated Iran's nuclear sites
+      - phrase: The June 2025 strikes then devastated its nuclear sites
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: the devastation of its nuclear infrastructure sustained during the 12-Day War
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: These attacks took place between 13–24 June 2025.
-      - phrase: Iran kept inspectors out of key sites afterward, and US intelligence judged that it meant to rebuild
+      - phrase: after the strikes it meant to rebuild and kept inspectors out of key sites
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.
@@ -167,9 +163,10 @@ cards:
               - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
     verification:
       status: verified
-      textHash: "2de4a979ae82"
+      textHash: "631d44202f77"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card opened with the case for war. It now makes its own point first and concedes once. Cut: that pressure on the leader to build a bomb had probably grown, and the "less than a week" figure (now "very close").'
         - 'Hostile review (2026-12-21): the card gave only the longest US estimate; it now gives the range, 9 months to two years.'
         - The not-building judgment is from March 2025, before the June 2025 strikes, and the text and heading now date and attribute it; the chart shows it and the 2026 assessment, which says Iran meant to recover and does not judge a weapons decision. Both are in the text.
         - 'Voice pass (2026-12-21): the heading now states the point of the card; its two facts are in the text. No facts cut.'
