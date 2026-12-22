@@ -1689,6 +1689,12 @@ belongs in a crux. In practice:
   without a source that shows it. A pattern that fits a cause is not evidence
   of the cause: if the chart says its data "is not a test of cause", the
   viewpoint cannot claim one.
+- **A surprising claim needs a second source.** If a claim would surprise an
+  informed reader and rests on one weak source, such as a radio script or an
+  advocacy group's summary, find a second source that reached it independently.
+  If none turns up, or better sources disagree, cut the claim. "The House
+  passed a bill banning all-mail voting" rested on one radio script, and
+  better sources contradicted it.
 - **No predictions or comparisons the evidence does not make.** Say what has
   happened, or state the conditional.
 - **Headings and lines are claims too.** The rule covers every sentence, not
@@ -2045,6 +2051,10 @@ fail:
   you name one country, check it is not an outlier.
 - **Is the gap big enough to matter?** A difference of a few percent may be
   noise. Say why the size of the gap matters, or leave it out.
+- **Do several studies measure the same thing?** Chart every one we can find,
+  with its range, and have every viewpoint that uses them give the same range:
+  "between about 2 and 8 points", not the one study that suits it. If some
+  measure a different group or period, say so on the chart.
 
 **Concede the true part, and measure it.** Do not deny an effect a reader can
 see for themselves. More people need more homes. Say how much of the change
@@ -2089,8 +2099,10 @@ raising pay everywhere only raises prices. Say why this remedy fits this
 problem.
 
 **A concession goes in the text.** Readers see the text and its sources, not
-the links file's notes. A weakness the notes admit must be answered in the
-text, or the claim it weakens narrowed.
+the links file's notes. If a fair reader who learned of a weakness would feel
+misled about the card's main point, answer it in the text or narrow the claim.
+Smaller limits stay in the notes: a card that lists every caveat is hard to
+read and makes no point.
 
 **Words must not change what is measured.** "Lets in fewer skilled workers"
 and "lets in workers of lower average skill" are different claims. Use the

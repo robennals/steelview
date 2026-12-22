@@ -56,7 +56,9 @@ In Denton County, Texas, 84 people were flagged. Of those, 14 proved they were c
 
 States should keep the federal form's sworn statement of citizenship, which people sign under penalty of perjury.
 
-They should also check registrations, new and old, against government records, including passport records, before writing to anyone. If someone is still flagged after that, the state should ask them about it, and not cancel them just for failing to answer.
+They should also check registrations, new and old, against government records, including passport records, before writing to anyone.
+
+If someone is still flagged after that, the state should ask them about it. It should remove them once it confirms they aren't a citizen, but not just because they didn't answer. Anyone removed by mistake should be able to prove their citizenship at the polls, and vote.
 
 Where states ask for ID at the polls, voters without it should be able to sign a sworn statement instead. Tennessee already allows this for voters who are too poor to pay for ID.
 

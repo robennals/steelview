@@ -254,9 +254,10 @@ cards:
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
     verification:
       status: verified
-      textHash: "f3fabf1f23e2"
+      textHash: "9df0c036db1f"
       checkedAt: 2026-12-21
       notes:
+        - 'Holder check (2026-12-22): voting-rights groups accept removing confirmed non-citizens; they object to treating silence as proof (joint comment on North Carolina rules, January 2026; Campaign Legal Center and others, letter to Texas, August 2024). Michigan, under a Democratic secretary of state, does cancel people who do not answer, after its own review of their records.'
         - 'Hostile review (2026-12-21): Texas already let voters fix errors and mailed notices, so these two remedies now ask for more than Texas did. The editor should confirm that silence should not end a registration.'
         - Texas already sent notices before cancelling; the remedy differs by checking fuller records, such as passports, before any notice. Whether silence alone should ever end a registration is listed for the editor.
         - "Louisiana ended its polling-place affidavit option in 2026."
