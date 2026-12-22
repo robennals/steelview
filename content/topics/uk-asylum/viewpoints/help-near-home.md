@@ -66,7 +66,7 @@ Three things make this hard.
 
 First, a safe country has to agree to take people, and British courts have to accept that it's safe. Rwanda agreed, but the Supreme Court blocked the plan and no asylum seekers were sent. France took back only about 4% of the people who crossed from September 2025 to June 2026, in a pilot that has since ended.
 
-Without a country that will take them, people just wait: under a 2023 law that barred claims, many were simply put on hold. So the bar should start only once a country has agreed to take people.
+Without a country that will take them, people just wait: under a 2023 law that barred claims, many were simply put on hold. So Britain also has to find a country that will take them.
 
 Even then, we can't be sure the boats would stop. No country has shown that sending people to a third country does that on its own. Australia's offshore camps didn't, until it also turned boats back. Britain has dropped that idea because it's rarely safe in the Channel.
 

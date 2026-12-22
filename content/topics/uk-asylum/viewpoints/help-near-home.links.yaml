@@ -333,9 +333,10 @@ cards:
             highlight: "costs incurred in donor countries for providing basic assistance to asylum seekers and refugees from developing countries during the first 12 months of their stay"
     verification:
       status: verified
-      textHash: "d6d5ea0cde78"
+      textHash: "afeae82beeed"
       checkedAt: 2026-12-21
       notes:
+        - 'Holder check (2026-12-22): no holder was found who would delay the bar until a country agrees, so that condition is gone. Whether one would agree is now a crux.'
         - 'Hostile review (2026-12-21): the settlement ban had run only 16 days in the count we cite, so the card uses the year of offshore camps instead.'
         - "Hostile review (2026-12-21): Rwanda had agreed to take people, so the text now says that the Supreme Court blocked the plan. For the editor: that the bar should start only once a country has agreed to take people, and that money saved here should be kept for refugees abroad, are positions added to answer the review."
         - 'Voice pass (2026-12-21): the closing slogan ("a polite way of saying no") became "We don''t think that''s enough", with what the holder wants instead; how many places is the editor''s decision. No fact cut. That no country has shown third-country return works alone is the crux "What would stop the Channel crossings".'

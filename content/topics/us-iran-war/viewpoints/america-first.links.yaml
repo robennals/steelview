@@ -298,6 +298,11 @@ cards:
         - 'Hostile review (2026-12-21): the last line repeated the heading. It now gives the holders'' own reason, that the US was fighting partly for its allies, from the President''s letter to Congress. That American soldiers should not die in other countries'' wars is the viewpoint''s value.'
   - heading: So Congress should end the war and bring the troops home
     citations:
+      - phrase: 'it''s holding up ships to push the US to change course'
+        quotes:
+          - id: foreign-policy-2026-iran-restricts-strait-to-change-course
+            highlight:
+              - 'restricting traffic through the Strait of Hormuz to keep energy prices high and push Trump to change course'
       - phrase: In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel
         quotes:
           - id: isw-2026-dni-iran-targeting-us-personnel
@@ -316,9 +321,10 @@ cards:
             highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
     verification:
       status: verified
-      textHash: "ee04da28d892"
+      textHash: "c232ecd1e0f8"
       checkedAt: 2026-12-21
       notes:
+        - 'Holder check (2026-12-22): the editor says its holders treat an open strait as a requirement, and assume Iran would agree if offered more; whether it would is now a crux. Swanson (Foreign Policy) would end the blockade with or without a deal, and writers in The American Conservative and Responsible Statecraft name no condition for ending it.'
         - 'Hostile review (2026-12-21): a blockade that waits for a deal would keep the war going, which this side is against, so it now ends too. The editor should confirm this position.'
         - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched.
         - That giving up the blockade costs leverage over the uranium is conceded in the text; that the search "is not worth more American lives" is the viewpoint's value judgment.

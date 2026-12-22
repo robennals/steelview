@@ -188,9 +188,10 @@ cards:
             highlight: "there were substantially more people recruited internationally compared to 2021/22 or earlier, which has played a part in the increase in filled posts and the reduction in vacant posts seen over the period"
     verification:
       status: verified
-      textHash: "4a853373575a"
+      textHash: "519655602638"
       checkedAt: 2026-12-21
       notes:
+        - 'Holder check (2026-12-22): no holder was found who expects the route to reopen, so the card no longer hints at it.'
         - 'Hostile review (2026-12-21): the card now says what follows, as the crux on care recruitment does.'
         - The lifetime cost of a care worker (−£36,000) is about the same as the median UK resident of the same age; the first card says so, and this card does not repeat the figure.
         - The 107,000 is local authority and independent employers, 2021/22 to 2025/26. It is given as the reason the outcome is uncertain, not as a cost of recruiting abroad; no source says overseas recruitment caused it.
@@ -296,7 +297,7 @@ cards:
             highlight: "Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens."
     verification:
       status: verified
-      textHash: "f2024872828a"
+      textHash: "1b7d7b9fa766"
       checkedAt: 2026-12-21
       notes:
         - The source says a temporary stay beats a permanent one for lower-earning skilled workers; a longer wait before settling is a partial step towards that, not what the source tests. Left as the editor wrote it, narrowed to lower-paid skilled workers, pending the editor's decision (B8).

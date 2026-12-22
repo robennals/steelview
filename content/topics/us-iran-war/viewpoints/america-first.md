@@ -57,7 +57,9 @@ Far more Americans died in Iraq. But we don't think these Americans had to die. 
 
 War should be a last resort, for when Americans are in danger and nothing else will work.
 
-The US should stop new strikes and bring home troops from bases near Iran, without waiting for a deal. In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel. The US should lift the blockade too, and press Iran to reopen the Strait of Hormuz.
+The US should stop new strikes and bring home troops from bases near Iran. In October, the intelligence chief warned that Iran had substantially increased its efforts to target US personnel.
+
+The US should also offer Iran more, including an end to the blockade, for a deal that reopens the Strait of Hormuz. We think Iran would take it, because it's holding up ships to push the US to change course.
 
 Congress should vote to make the withdrawal binding. That will be hard, because the President can veto it, and it takes two-thirds of each chamber to override a veto.
 

@@ -221,7 +221,7 @@ cards:
         - These are unofficial reporting times, not the official canvass. MIT says the hours may be overstated by up to half an hour. MIT's finding on causes comes from 2020 and names late arrival alongside mail volume and bans on early processing; it does not say which mattered most, so the card does not claim that a deadline speeds a count. "No state can finish while ballots it has to count may still be in the mail" follows from the windows themselves (up to 20 days in Washington). Arizona took 147 hours in 2024. Texas, a fast counter, has a one-day window. Pennsylvania's drop from 49 to 8 hours is left out, since fewer mail ballots after the pandemic may explain it.
   - heading: So every state should require ballots to arrive by the time polls close
     citations:
-      - phrase: 'Ballots from troops and citizens abroad could still have extra time, as they do in Ohio'
+      - phrase: 'Ballots from troops and citizens abroad should still have extra time, as they do in Ohio'
         quotes:
           - id: ncsl-2026-states-ending-late-ballot-windows
             highlight:
@@ -234,7 +234,7 @@ cards:
               - First, pre-processing make a difference, although it makes the biggest difference in the early hours of counting.
     verification:
       status: verified
-      textHash: "a462ba7498b7"
+      textHash: "df5eab6a9129"
       checkedAt: 2026-12-21
       notes:
         - 'Hostile review (2026-12-21): added the exemption for military and overseas ballots, which about 30 states accept late; a position for the editor to check. How many such ballots arrive late is not in this topic.'
