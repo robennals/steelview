@@ -50,7 +50,7 @@ A deal that lifts sanctions would help a government that shoots its own proteste
 
 Refusing a deal probably won't bring down the government or stop the killing. Executions fell after 2015, during the last deal, and fell further after a 2017 change to the drug law. They then stayed low for three years after sanctions returned. The worst killing of protesters came under sanctions.
 
-So America should stop its strikes, but it shouldn't pay a government that does this.
+America should stop its strikes, but it shouldn't pay a government that does this.
 
 There is a real cost. A deal might get inspectors back to Iran's uranium, as the 2015 deal got them in, and without one it stays unwatched. But Iran refused them access to key sites even before this war, and the June agreement didn't get them into any enrichment plant. We think refusing is worth that price.
 

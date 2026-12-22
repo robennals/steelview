@@ -316,7 +316,7 @@ cards:
             highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
     verification:
       status: verified
-      textHash: "4fda0452f9bc"
+      textHash: "ee04da28d892"
       checkedAt: 2026-12-21
       notes:
         - 'Hostile review (2026-12-21): a blockade that waits for a deal would keep the war going, which this side is against, so it now ends too. The editor should confirm this position.'
