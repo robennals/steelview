@@ -1977,6 +1977,9 @@ in the same sentence
 ([Concessions and an independent voice](#concessions-and-an-independent-voice)).
 If the viewpoint has no honest reply, the caveat is a real weakness: say so
 once, in the conclusion, with what would have to be true for the case to hold.
+If it comes down to a hopeful prediction or assumption, state what the
+viewpoint expects ("We think Iran would take that trade, because…") and put
+the doubt in a crux.
 "The government plans a few hundred places at first. At that scale, 'help them
 there' is only a polite way of saying no."
 
@@ -2109,6 +2112,31 @@ and "lets in workers of lower average skill" are different claims. Use the
 one the data supports.
 
 ### Concessions and an independent voice
+
+**A step argues its own point.** Someone who read a step without its heading
+should be able to say what the heading was. So:
+
+- **Open with the point,** and the best evidence for it, never with the case
+  against it.
+- **Concede briefly.** One short passage, usually a sentence or two, with the
+  strongest evidence against the point. If more of the step is concession than
+  argument, cut the weaker concessions. The rival viewpoints make them.
+- **End on the point,** not on a doubt.
+- **The conclusion follows the same rule.** It argues for the remedy. Gather
+  its costs into one passage and answer them, rather than giving each its own
+  paragraph.
+
+Cutting concessions is not a license to mislead. Everything the step says must
+still be true, backed by its evidence, and what holders of the view really
+argue. Keep any fact without which a fair reader would feel misled about the
+step's main point. If the point can't stand beside that fact, change the point
+rather than pile up caveats under it.
+
+"US intelligence judged that Iran wasn't building a bomb" once opened with how
+close Iran was to having bomb-grade uranium, and spent most of its words on
+reasons to worry. It now opens with the intelligence judgment and what UN
+inspectors found, concedes in one paragraph how close Iran was, and ends on why
+there was still time to negotiate.
 
 **Could this be published standalone, elsewhere, unchanged?** Do not mention
 other viewpoints, the site, the data presentation or the act of steelmanning.
@@ -2763,6 +2791,9 @@ Run this before opening a pull request.
       claim, and no question is handed back to the reader.
 - [ ] Weaker facts are cut, and listed in the card's notes; the strongest
       evidence against each point is still there.
+- [ ] Each step, and the conclusion, opens with its own point, concedes
+      briefly, and ends on its point. None spends more words on the other side
+      than on its own.
 - [ ] Concessions land in the flow of the argument, each said once, and
       say straight away why they do not change the conclusion. They cite the
       counter-point that contextualises them. No "what this view concedes"

@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "a737fe1e6f87"
+    textHash: "cf7f7981ec8d"
     checkedAt: 2026-12-21
 cards:
   - heading: The strikes set Iran back, but that probably won't last
@@ -14,15 +14,16 @@ cards:
       kind: quotes
       title: What did the strikes do to Iran's enriched uranium and nuclear industry?
     citations:
-      - phrase: For the first time in 20 years, a leading group of nuclear experts sees no way for Iran to make bomb-grade uranium in its known enrichment plants
+      - phrase: 'before the 2026 war, US intelligence judged that Iran meant to rebuild'
         quotes:
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight:
+              - 'Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War'
       - phrase: no inspector has checked
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran or whether Iran has suspended all enrichment related activities, including R&D.
-      - phrase: past strikes on nuclear sites have delayed programs only modestly
+      - phrase: Past strikes on nuclear sites have delayed programs only modestly
         quotes:
           - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
             highlight: There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
@@ -34,11 +35,11 @@ cards:
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: it would need more than a year today
-      - phrase: In May 2026, US intelligence reportedly said 9 to 12 months
+      - phrase: In May 2026, US intelligence reportedly put it at 9 to 12 months
         quotes:
           - id: fdd-2026-iran-9-12-months-from-weapon
             highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
-      - phrase: 'In May 2026 they saw no sign of rebuilding there'
+      - phrase: 'In May 2026 the experts saw no sign of rebuilding at the enrichment plants'
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: 'they have remained destroyed and no reconstruction efforts have been detected.'
@@ -48,9 +49,11 @@ cards:
             highlight: 'Any realistic assessment accounting for all these setbacks would place the timeline at two and a half years at least, absent foreign assistance.'
     verification:
       status: verified
-      textHash: "b3c93e353419"
+      textHash: "f254835a7eba"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now argues that the delay will not last. Cut: that the experts see no way to make bomb-grade uranium in the known plants, which the visual shows.'
+        - 'Hostile review (2026-12-22): reordered, so the estimates come together and the point about rebuilding comes last. Cut two filler sentences.'
         - The three time estimates are all of time to a first weapon, so they are compared like with like. The Institute's "within months" is for a weapon that could not yet go on a missile. The May 2026 estimate is FDD's report of a Reuters story, hence "reportedly"; FDD itself argues the real figure is at least two and a half years. The Pentagon's July 2025 estimate of about two years measured the June 2025 strikes alone, so it is not set beside these.
         - The Institute's analysis is dated 9 June 2026, after the 2026 war began, so "now" means after both rounds of strikes. Its "before the strikes" is a judgment made looking back in 2026, and the text now says so rather than dating it to before June 2025.
         - 'Voice pass (2026-12-21): "only for a time" became "probably won''t last": past strikes point that way but do not settle it. No facts cut.'
@@ -96,9 +99,10 @@ cards:
               - those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
     verification:
       status: verified
-      textHash: "5e417d7aaaeb"
+      textHash: "a5259a5c1f8f"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-22): the text now says that its holders expect Iran to agree, and why. That is an assumption, and the crux on a better offer covers it.'
         - Export figures are Vortexa's, for May, under the first blockade; there is no export figure for the blockade resumed in July. ISW/CTP's judgment is about the first blockade. The memorandum's other terms are unpublished. The IAEA's report of 1 September 2026, after the memorandum, still records no access to any enrichment plant.
         - No source in the topic shows Iran offering inspections or enrichment limits for the blockade's end. "Limits that inspectors can check should be part of the price" is the viewpoint's policy; whether Iran will pay it is the crux on force and a deal.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
@@ -186,7 +190,7 @@ cards:
             highlight: 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
     verification:
       status: verified
-      textHash: "a30ce82aae11"
+      textHash: "5c0bf8163efb"
       checkedAt: 2026-12-21
       notes:
         - Mehta's summary gives no figures, so the text says "most likely", as the source does. "Lifting the blockade can be that reward" is the viewpoint's policy.
@@ -225,19 +229,35 @@ cards:
             highlight:
               - U.S. officials have told several Middle East countries and regional allies to be prepared for potential renewed military action against Iran after next week’s midterm elections in the United States — as well as the possibility that Iran will attempt to retaliate against them
               - President Donald Trump has not made a final decision on whether to carry out new strikes against Iran
-      - phrase: In June and July, attacks on ships led to new US strikes on Iran
+      - phrase: Even after the June agreement, attacks on ships led to new US strikes on Iran
         href: "#chart-ceasefire-incidents/mou-broke-down"
     verification:
       status: verified
-      textHash: "f4a9d8e383a2"
+      textHash: "a24c6b450a34"
       checkedAt: 2026-12-21
       notes:
+        - 'Hostile review (2026-12-22): the strikes of June and July came after an agreement, not for want of one, and the text now says so.'
         - Brent was $71.32 on 27 February and $123.10 on 27 October, 73% higher. AP's account (29 October) is of a warning before the midterms; whether the strikes took place is not in the topic's sources.
         - 'Voice pass (2026-12-21): cut the 5 million barrels a day still shut down in September. The risk of war now comes before the cost. "We think it would make a wider war less likely" is a belief no source here tests; the editor should decide whether to keep it.'
         - 'Hostile review (2026-12-21): the timeline of attacks and strikes replaces the oil-price chart, which showed cost, not the risk of war. The deal now covers the strait, so it meets the attacks this card counts.'
-  - heading: So the US should trade its blockade for safe shipping and checked nuclear limits
+  - heading: So trade the blockade for an open strait, then sanctions relief for nuclear limits
     citations:
-      - phrase: The June agreement broke down within a month, after Iran attacked ships and the US struck back
+      - phrase: 'The June agreement also called for safe passage for ships'
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - 'The MOU requires the Government of the Islamic Republic of Iran to make arrangements using its best efforts for the safe passage of commercial vessels'
+      - phrase: 'The two sides still disagree over who goes first'
+        quotes:
+          - id: isw-2026-mecca-pact-seeks-new-ceasefire
+            highlight:
+              - 'The United States and Iran reportedly continue to disagree on the sequencing of the agreement.'
+      - phrase: 'the 2015 deal''s'
+        quotes:
+          - id: aca-2025-jcpoa-limits-at-a-glance
+            highlight:
+              - 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
+      - phrase: it broke down within a month, after Iran attacked ships and the US struck back
         quotes:
           - id: white-house-2026-war-powers-letter-june-26-28
             highlight:
@@ -247,22 +267,15 @@ cards:
             highlight: I write to apprise you of military action commenced on July 7, 2026, against the Government of the Islamic Republic of Iran.
           - id: isw-2026-ceasefire-effectively-ended
             highlight: The US-Iran ceasefire has effectively ended
-      - phrase: regional mediators made no progress in Tehran in late October
-        quotes:
-          - id: isw-2026-mecca-pact-seeks-new-ceasefire
-            highlight: Senior officials from the Mecca Pact’s three signatories met with senior Iranian officials in Tehran on October 26 to discuss a new US-Iran ceasefire
-          - id: isw-2026-dni-iran-targeting-us-personnel
-            highlight: Regional sources said that the summit made no progress on any issue.
-      - phrase: The two research groups judge that Iran worked to rebuild its missiles and drones after the April ceasefire
-        quotes:
-          - id: isw-2026-ceasefire-effectively-ended
-            highlight: Iran has continuously made efforts to reconstitute its ballistic missile and drone programs since the ceasefire on April 8.
     verification:
       status: verified
-      textHash: "9d4c89371b83"
+      textHash: "c1e4ab5e3a91"
       checkedAt: 2026-12-21
       notes:
-        - The remedy does not say whether Iran must give up or dilute its 60% uranium, or limit missiles, and "stopped enriching" does not say for how long; these are listed for the editor.
+        - 'Argue the point (2026-12-22): four concessions in a row became two. Cut: that Iran worked to rebuild its missiles after the April ceasefire.'
+        - 'Hostile review (2026-12-22): the text now admits that June tried something similar and that the order is still disputed (ISW/CTP, 26 October 2026, "reportedly"), and it asks both sides to move together. The limits should outlast those of 2015, to match the card on past deals.'
+        - 'Holder check (2026-12-22): the editor agreed to open the strait first and settle nuclear limits after. Max Boot (Council on Foreign Relations), 20 April 2026: "both sides end their blockades of the strait", to "buy time for the two sides to undertake the laborious and lengthy negotiations needed to reach a new nuclear deal". Diluting the uranium and pausing enrichment follow Kelsey Davenport (Arms Control Association), 15 June 2026: "A verifiable suspension on enrichment, combined with the dilution of the HEU stockpile". The length of the pause is left open.'
+        - The remedy does not limit missiles, and does not say how long the pause in enriching lasts.
         - "That lifting the blockade lets Iran's rulers sell oil again is the plain reading of the export collapse. That a missile without a bomb is the smaller danger, and that a government with inspectors at every site is the smaller danger, are the viewpoint's judgments."
         - 'Voice pass (2026-12-21): cut the closing line that this is not backing down. "We think" marks the judgment that inspectors matter more than money.'
         - 'Hostile review (2026-12-21): the deal now includes reopening the strait and ending attacks on ships, which is how the June agreement broke down. The earlier text blamed that breakdown on unchecked promises. The sequence is the US account; no Iranian record is in the topic.'
