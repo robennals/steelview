@@ -2,7 +2,7 @@
 name: No Iranian bomb
 draft: ai
 ---
-Iran must never get a nuclear weapon. In February 2026, inspectors were shut out of the bombed sites and couldn't see its uranium, and that risk justified a war. The US should keep its blockade until inspectors can account for Iran's 60% uranium and visit every site they need to see. Then it should lift it.
+Iran must never get a nuclear weapon. In February 2026, inspectors were shut out of the bombed sites and couldn't see its uranium, and that risk justified a war. The US should keep its blockade until Iran gives up that uranium, stops enriching for good, and lets inspectors check. Then it should lift it.
 
 ### In 2025, Iran was very close to enough uranium for a bomb
 
@@ -60,7 +60,7 @@ Pressure followed by inspections has worked. Iraq's program ended after a war an
 
 Another study found that countries are most likely to give up a program when they are threatened with sanctions, with force in the background, and are offered a reward that lets them save face. So the US should be patient, and offer a way out.
 
-### So the war was justified, and the blockade should stay until inspectors are back
+### So the war was justified, and the blockade should stay until the uranium is gone
 
 In February 2026, Iran and the US were holding talks, with the head of the UN nuclear agency advising. But Iran had ended its inspection agreement in November. Inspectors had been back to about half the sites that weren't bombed, and to none of the ones that were.
 
@@ -70,10 +70,14 @@ The war has had real costs. It has killed thousands of Iranians and 22 Americans
 
 But a bomb is very hard to undo. Of the ten countries that have built nuclear weapons, only one has given them up.
 
-The war hasn't gotten inspectors back to the uranium. So the US should keep the blockade until they can account for it, and can visit every site they need to see, as Iran let them do in 2018, under the 2015 deal.
+The war hasn't gotten inspectors back to the uranium. So the US should keep the blockade until Iran does three things:
 
-That deal did hold Iran back until the US left it, but its cap on enrichment was set to end after 15 years. These visits should have no end date.
+- hands over its 60% uranium
+- gives up enrichment for good
+- lets inspectors visit every site they need to see, as it did in 2018, under the 2015 deal
+
+That deal did hold Iran back until the US left it, but its cap on enrichment was set to end after 15 years. These terms should have no end date, because enriching uranium is how Iran got so close to a bomb.
 
 Once that happens, the US should lift the blockade and let ships carry Iran's oil again. If Iran shuts inspectors out, the blockade should come back. The US shouldn't try to overthrow Iran's government. When outsiders impose a new government, the risk of civil war more than doubles.
 
-This might not work. The blockade hasn't won that access yet, and pressure has taken years before. We are betting that Iran will trade access for its oil before Americans tire of the cost. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.
+This might not work. The blockade hasn't even gotten inspectors back yet, and pressure has taken years before. We are betting that Iran will give up its uranium and enrichment to sell its oil again, before Americans tire of the cost. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.

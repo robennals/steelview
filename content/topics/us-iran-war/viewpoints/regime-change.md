@@ -2,7 +2,7 @@
 name: Stand with Iranians
 draft: ai
 ---
-The danger comes from Iran's government, and not only from its uranium. America shouldn't pay that government by lifting sanctions in a deal, and it shouldn't fight to overthrow it. It should stand with the Iranians who want it gone.
+The danger comes from Iran's government, and not only from its uranium. America should lift sanctions only if that government stops persecuting its people, and it shouldn't fight to overthrow it. It should stand with the Iranians who want it gone.
 
 ### Iran's government kills people who protest
 
@@ -44,14 +44,22 @@ America can't do much to decide the outcome. One study found that neither outsid
 
 Open war has a terrible price too. This one has already killed thousands of Iranians, by Iran's own count, and driven millions from their homes.
 
-### So America should refuse to pay Iran's rulers, and stand with Iranians
+### So America should lift sanctions only if Iran stops persecuting its people
 
-A deal that lifts sanctions would help a government that shoots its own protesters. Iran's economy grew in the first year of the last deal. That probably helped ordinary Iranians too, and refusing a deal means they go without. We think that's a terrible cost. But the same deal would also help the people who shoot them.
+A deal that lifts sanctions would help a government that shoots its own protesters. Iran's economy grew in the first year of the last deal. That probably helped ordinary Iranians too. But the same deal would also help the people who shoot them.
 
-Refusing a deal probably won't bring down the government or stop the killing. Executions fell after 2015, during the last deal, and fell further after a 2017 change to the drug law. They then stayed low for three years after sanctions returned. The worst killing of protesters came under sanctions.
+So America should stop its strikes, and lift sanctions only if Iran's government:
 
-America should stop its strikes, but it shouldn't pay a government that does this.
+- frees its political prisoners
+- stops executing people in protest cases
+- guarantees that it won't shut down the internet nationwide again
 
-There is a real cost. A deal might get inspectors back to Iran's uranium, as the 2015 deal got them in, and without one it stays unwatched. But Iran refused them access to key sites even before this war, and the June agreement didn't get them into any enrichment plant. We think refusing is worth that price.
+Iran's rulers may well refuse. Then ordinary Iranians would go without what a deal could bring them, and we think that's a terrible cost.
+
+Keeping sanctions probably won't bring down the government or stop the killing. Executions fell after 2015, during the last deal, and fell further after a 2017 change to the drug law. They then stayed low for three years after sanctions returned. The worst killing of protesters came under sanctions.
+
+But we don't think America should pay a government while it does this.
+
+There is another cost. A deal might get inspectors back to Iran's uranium, as the 2015 deal got them in, and without one it stays unwatched. But Iran refused them access to key sites even before this war, and the June agreement didn't get them into any enrichment plant. We think holding out for these terms is worth that price.
 
 America should protect the government's critics abroad, and help Iranians get online and talk to each other. That probably won't decide whether they win, and outside help can make a movement look less legitimate. But America should be on the side of people who are risking their lives for their freedom.

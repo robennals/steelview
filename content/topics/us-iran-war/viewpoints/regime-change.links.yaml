@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "89901740b0ad"
+    textHash: "85ca92ea8b83"
     checkedAt: 2026-12-21
 cards:
   - heading: Iran's government kills people who protest
@@ -215,8 +215,13 @@ cards:
         - The sentence on governments imposed from outside was replaced by the covert-action finding, which answers the case for arming rebels.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
         - 'Hostile review (2026-12-21): the covert-action study reports that targeted countries were more likely to have civil wars, not that the operations caused them. Its other sentence, that backed campaigns are over three times likelier to win against a repressive opponent, covers armed and peaceful ones together; the card gives the separate findings for each.'
-  - heading: So America should refuse to pay Iran's rulers, and stand with Iranians
+  - heading: So America should lift sanctions only if Iran stops persecuting its people
     citations:
+      - phrase: 'guarantees that it won''t shut down the internet nationwide again'
+        quotes:
+          - id: freedom-house-2026-relief-conditional-on-five-things
+            highlight:
+              - 'a binding guarantee against another nationwide internet shutdown'
       - phrase: Iran's economy grew in the first year of the last deal
         quotes:
           - id: world-bank-2026-iran-grew-2016-shrank-2018-19
@@ -255,9 +260,10 @@ cards:
             highlight: 'has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.'
     verification:
       status: verified
-      textHash: "2ea54f47cdc3"
+      textHash: "fe97143bcfef"
       checkedAt: 2026-12-21
       notes:
+        - 'Holder check (2026-12-22): the editor agreed to replace refusing any deal with human-rights conditions, which are three of those Freedom House set out in June 2026. Its others concern Americans held in Iran. Holders are split: Freedom House takes no position on the strikes, and Iranians abroad who oppose both the government and the war mostly want sanctions ended or say they hurt ordinary people. None that we found takes a position on the blockade.'
         - 'Hostile review (2026-12-21): the conclusion never said what to do about the strikes. It now says to stop them, as the card before implies. The editor should confirm this position.'
         - The growth series do not separate sanctions from oil prices, and nothing in the topic shows sanctions relief reaching the security forces, so the text no longer claims it would strengthen them; refusing is defended as a value. IHRNGO's series is 972 (2015), 530 (2016), 517 (2017), then 273, 280 and 267 (2018–20), rising from 2021 as the 2017 drug-law change was reversed in practice.
         - "\"Put down three waves of protest\" is drawn from the three crackdowns in the first card. That America should not pay the government, and that the unwatched uranium is a price worth paying, are the viewpoint's values."

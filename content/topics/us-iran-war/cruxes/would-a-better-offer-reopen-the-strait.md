@@ -7,7 +7,7 @@ positions:
   - viewpoint: america-first
     holds: "Iran is holding up ships to get the pressure on it eased, so a better offer would reopen the strait."
   - viewpoint: deal-now
-    holds: "Iran would trade an open strait for its oil sales, but the blockade should lift in steps, as Iran keeps its side."
+    holds: "Iran would trade an open strait for its oil sales, so both sides should let ships through first and settle the nuclear terms after."
   - viewpoint: nuclear
-    holds: "Pressure got Iran to sign in June, and easing it before inspectors are back would give away the reason to agree."
+    holds: "Pressure got Iran to sign in June, and easing it before Iran gives up its uranium would give away the reason to agree."
 ---

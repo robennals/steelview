@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "51cd9dbcc825"
+    textHash: "cd6b7ba040b3"
     checkedAt: 2026-12-21
 cards:
   - heading: In 2025, Iran was very close to enough uranium for a bomb
@@ -295,7 +295,7 @@ cards:
         - Three of 22 is for programmes already under way; the same reviewer notes sanctions deterred others from starting, hence "sanctions alone". "Patience" is the card's own reading of Libya's 20-plus years; the conclusion concedes the blockade has not yet won access to the uranium or the enrichment plants. The air-power count covers 1917–1999. Osirak's effect is disputed (the chart's own observation), hence "one study finds". The card argues for a way out; the conclusion's remedy names none beyond the blockade's end, which is listed for the editor.
         - 'Voice pass (2026-12-21): cut the finding that past air campaigns won what they demanded about a third of the time: it covers air power of every kind, 1917 to 1999, not nuclear programs. "Can backfire" replaces "usually not enough" and rests on the one Osirak study.'
         - 'Hostile review (2026-12-21): the study is about countries threatened with sanctions, and the 22 cases are programs already under way; the text now says both.'
-  - heading: So the war was justified, and the blockade should stay until inspectors are back
+  - heading: So the war was justified, and the blockade should stay until the uranium is gone
     citations:
       - phrase: Iran and the US were holding talks, with the head of the UN nuclear agency advising
         quotes:
@@ -348,7 +348,7 @@ cards:
             highlight:
               - ten acquired deliverable nuclear weapons
               - one state that developed nuclear weapons subsequently gave them up
-      - phrase: can visit every site they need to see, as Iran let them do in 2018, under the 2015 deal
+      - phrase: lets inspectors visit every site they need to see, as it did in 2018, under the 2015 deal
         quotes:
           - id: iaea-2018-within-jcpoa-limits
             highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
@@ -364,7 +364,7 @@ cards:
             highlight: CENTCOM forces resumed America’s blockade against all ships entering or departing Iranian ports on July 14.
           - id: reuters-2026-blockade-cuts-iran-oil-exports
             highlight: Iran's exports averaged about 209,000 bpd in May, Vortexa data shows, down sharply from 1.34 million bpd in April and nearly 1.9 million bpd in March.
-      - phrase: The blockade hasn't won that access yet
+      - phrase: The blockade hasn't even gotten inspectors back yet
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
@@ -384,9 +384,10 @@ cards:
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "63d18913113a"
+      textHash: "950ab1af1cd8"
       checkedAt: 2026-12-21
       notes:
+        - 'Holder check (2026-12-22): the editor agreed that the blockade should stay until Iran gives up its 60% uranium and enrichment, which is what holders ask for. Lindsey Graham, 21 April 2026: "Doing whatever it takes to get the highly enriched uranium out of Iran" and "Ensuring the regime can never enrich uranium again". This replaces the older note that dropped enrichment as a condition. Michael Singh (Washington Institute) differs and would trade the blockade for the strait.'
         - 'Hostile review (2026-12-21): talks that covered inspections did not mean trusting Iran, so the case now rests on the time that waiting gave it.'
         - The phrase "about half the sites that were not bombed" is the IAEA's 7 of 13 (February 2026). "The war has not got inspectors back to the uranium or to any enrichment plant" leaves room for the one inspection at Bushehr, a power plant, in June 2026. Petrol rose from $2.94 (23 February) to $4.35 (5 October), about 48%. The 23 attacks on ships were recorded by shipping and maritime security officials (via Bloomberg, as ISW/CTP reports). The Institute says Iran's new rulers are "widely perceived" as keener on a bomb; the text says "widely seen" and does not claim the war caused it.
         - The condition for ending the blockade is the viewpoint's policy. It is now the part still unmet - the 440.9 kg the IAEA cannot account for, and the access to every needed site that the IAEA had in 2018 and has lacked since February 2021. "Stops enriching" was dropped as a condition because US and Iranian officials say enrichment has not resumed; the text says the visits would check that claim, which the IAEA says it cannot. The reward, lifting the blockade, is named; it answers the card on past programmes, which calls for a way out. No source in the topic shows Iran accepting these terms. Hengaw's 7,650 is to 8 April; most of its dead are military.

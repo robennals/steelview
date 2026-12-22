@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "a737fe1e6f87"
+    textHash: "cf7f7981ec8d"
     checkedAt: 2026-12-21
 cards:
   - heading: The strikes set Iran back, but that probably won't last
@@ -96,7 +96,7 @@ cards:
               - those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
     verification:
       status: verified
-      textHash: "5e417d7aaaeb"
+      textHash: "2446678a94f6"
       checkedAt: 2026-12-21
       notes:
         - Export figures are Vortexa's, for May, under the first blockade; there is no export figure for the blockade resumed in July. ISW/CTP's judgment is about the first blockade. The memorandum's other terms are unpublished. The IAEA's report of 1 September 2026, after the memorandum, still records no access to any enrichment plant.
@@ -186,7 +186,7 @@ cards:
             highlight: 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
     verification:
       status: verified
-      textHash: "a30ce82aae11"
+      textHash: "5c0bf8163efb"
       checkedAt: 2026-12-21
       notes:
         - Mehta's summary gives no figures, so the text says "most likely", as the source does. "Lifting the blockade can be that reward" is the viewpoint's policy.
@@ -235,7 +235,7 @@ cards:
         - Brent was $71.32 on 27 February and $123.10 on 27 October, 73% higher. AP's account (29 October) is of a warning before the midterms; whether the strikes took place is not in the topic's sources.
         - 'Voice pass (2026-12-21): cut the 5 million barrels a day still shut down in September. The risk of war now comes before the cost. "We think it would make a wider war less likely" is a belief no source here tests; the editor should decide whether to keep it.'
         - 'Hostile review (2026-12-21): the timeline of attacks and strikes replaces the oil-price chart, which showed cost, not the risk of war. The deal now covers the strait, so it meets the attacks this card counts.'
-  - heading: So the US should trade its blockade for safe shipping and checked nuclear limits
+  - heading: So trade the blockade for an open strait, then sanctions relief for nuclear limits
     citations:
       - phrase: The June agreement broke down within a month, after Iran attacked ships and the US struck back
         quotes:
@@ -259,10 +259,11 @@ cards:
             highlight: Iran has continuously made efforts to reconstitute its ballistic missile and drone programs since the ceasefire on April 8.
     verification:
       status: verified
-      textHash: "9d4c89371b83"
+      textHash: "8cf3c631a58c"
       checkedAt: 2026-12-21
       notes:
-        - The remedy does not say whether Iran must give up or dilute its 60% uranium, or limit missiles, and "stopped enriching" does not say for how long; these are listed for the editor.
+        - 'Holder check (2026-12-22): the editor agreed to open the strait first and settle nuclear limits after. Max Boot (Council on Foreign Relations), 20 April 2026: "both sides end their blockades of the strait", to "buy time for the two sides to undertake the laborious and lengthy negotiations needed to reach a new nuclear deal". Diluting the uranium and pausing enrichment follow Kelsey Davenport (Arms Control Association), 15 June 2026: "A verifiable suspension on enrichment, combined with the dilution of the HEU stockpile". The length of the pause is left open.'
+        - The remedy does not limit missiles, and does not say how long the pause in enriching lasts.
         - "That lifting the blockade lets Iran's rulers sell oil again is the plain reading of the export collapse. That a missile without a bomb is the smaller danger, and that a government with inspectors at every site is the smaller danger, are the viewpoint's judgments."
         - 'Voice pass (2026-12-21): cut the closing line that this is not backing down. "We think" marks the judgment that inspectors matter more than money.'
         - 'Hostile review (2026-12-21): the deal now includes reopening the strait and ending attacks on ships, which is how the June agreement broke down. The earlier text blamed that breakdown on unchecked promises. The sequence is the US account; no Iranian record is in the topic.'
