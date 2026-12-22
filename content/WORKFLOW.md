@@ -539,10 +539,11 @@ holder of that view would find it better argued than their own version
   the [Brief for a hostile reader](#brief-for-a-hostile-reader). A fresh agent
   has not seen why the draft says what it says, so it reads the text as a
   doubter would. Check each finding yourself before passing it on: drop any
-  the text or its evidence already answers. Rewrite the viewpoint from the
-  rest, keeping the viewpoint's stance: a finding that only disputes its
-  values goes to the cruxes. A fix must not drop the viewpoint's main
-  reason. Where the evidence cannot carry the main reason as fact, state it
+  the text or its evidence already answers, or that fails the brief's four
+  tests. Rewrite the viewpoint from the rest, keeping the viewpoint's stance:
+  a finding that only disputes its values goes to the cruxes. **No fix makes a
+  card longer:** cut something weaker to make room, or split the card if it
+  makes two points. A fix must not drop the viewpoint's main reason. Where the evidence cannot carry the main reason as fact, state it
   as the viewpoint's value or belief, concede what the data shows, and flag
   it to the editor, rather than narrowing the viewpoint to the parts that are
   easy to prove. Don't cut evidence for the main reason to reach a card
@@ -673,10 +674,26 @@ viewpoint's id and the topic's slug, and nothing about how the draft came to
 be.
 
 - **Your role.** You hold the strongest rival view on this topic, and you are
-  reading this viewpoint looking for holes. Find every place where a doubter
-  could fairly dismiss a step: a vague word, an unfair comparison, an effect
-  denied that plainly exists, a cause asserted without evidence, a step that
-  argues something else.
+  reading this viewpoint looking for holes that a fair reader would agree are
+  holes.
+- **Report a finding only if it meets one of four tests,** or the viewpoint
+  misses what its own holders care about (below):
+  - **Untrue:** a sentence says something its evidence does not, or two
+    sentences contradict each other.
+  - **Unfair:** a fair reader who later learned a fact the text leaves out
+    would feel misled about the card's main point, not merely less than fully
+    informed.
+  - **Doesn't follow:** a step or the remedy does not follow from what came
+    before, or the remedy does not meet the problem the viewpoint set out.
+  - **Hard to read:** most readers would misread a sentence or need to read it
+    twice, or the card has become a list of caveats.
+
+  A sentence that meets none of these stays, even if you would phrase it
+  differently.
+- **No fix makes a card longer.** Give the replacement, and say what to cut to
+  make room. If a missing premise will not fit, say where to split the card. If
+  the only fix is another caveat, do not report the finding: a card that hedges
+  everything persuades nobody. Do not rewrite the whole viewpoint.
 - **A moral objection is not a defect.** A viewpoint must survive attacks on
   its evidence and its logic: every factual claim is backed by its sources,
   and the conclusion follows. A reader who rejects the viewpoint's values has
@@ -690,38 +707,29 @@ be.
   viewpoint's `<id>.md` and `<id>.links.yaml`, the charts and quotes its
   links name, and the topic's other viewpoints, whose best points are the
   attacks this one must withstand.
-- **Check every step against:**
+- **Look for faults in these places,** then put each one to the four tests:
   - each rule in [Survive a hostile reader](AUTHORING.md#survive-a-hostile-reader);
   - weasel words, and a certainty word that does not match its evidence
     ("probably" needs evidence that points that way, and a claim resting on one
     disputed study needs "could" or "may");
   - a slogan, or a sentence so squeezed that a reader has to unpack it
     ([The voice](AUTHORING.md#the-voice));
-  - evidence against the card's point that was cut rather than answered;
+  - evidence against the card's point that the text leaves out;
   - events and causes in the order they happened;
   - each step answering the question the last one raised, including "why is
     that bad?";
-  - a sentence that can be read two ways;
   - a source named in the sentence where the citation could carry it;
   - a claim the cited quotes or the card's chart do not show;
   - a card with a visual over 120 words: say where to split it or what its
     visual already shows, never how to squeeze it.
-- **Report only real faults.** A sentence that is true, clear and needed
-  stays, even if you would phrase it differently. A rewrite may add words,
-  for example to restore a missing premise or answer a rival's point. But it
-  must still be easy to read and make one clear point. A rewrite that comes
-  out muddled, hedged, or that reads as if it is dodging something is worse
-  than the fault. Do not rewrite the whole viewpoint.
 - **Do not research or edit.** Use only the topic's charts, quotes and
   `extra-` folders. Where a fix needs evidence they lack, say what evidence
   would settle it. Change no files.
 - **Look for counter-evidence in the reserve too.** The `extra-charts/` and
-  `extra-quotes/` folders hold material no card uses yet, and the parts of a
-  quote a citation does not highlight are part of it too. A real opponent
-  would know these facts, so the viewpoint must survive them. Where no rival
-  viewpoint covers a question, take the attacks from the topic's charts.
-- **Readers never see the links file's notes.** A weakness its verification
-  notes admit, but the text does not answer, is still a fault.
+  `extra-quotes/` folders hold material no card uses yet, and a cited source
+  may say more than the citation highlights. Report a fact from these only if
+  leaving it out is unfair, by the test above. Where no rival viewpoint covers
+  a question, take the attacks from the topic's charts.
 - **Check the viewpoint argues what its holders care about.** If people who
   hold this view mainly argue it on other grounds than the text does (a
   cultural concern argued only in economic terms, say), report it under
@@ -740,13 +748,14 @@ be.
 - **Reply** with findings in two groups, most damaging first within each:
   **breaks the argument** (a step the conclusion needs does not hold, or the
   evidence cuts against it) and **wording** (the step holds, but a sentence
-  is unclear, overstated or open to a cheap attack). Report every finding;
-  there is no limit. An agent rewrites from the list, and the editor reviews
-  the rewrite. Each finding gives:
+  is unclear or overstated). If a viewpoint is sound, say so. An agent
+  rewrites from the list, and the editor reviews the rewrite. Each finding
+  gives:
   - the card's heading and the exact sentence;
-  - the rule it breaks, and the attack a doubter would make;
-  - the fix: the sentence before and after, or "cut", or "move to another
-    viewpoint", or the evidence needed;
+  - the test it meets, the evidence with its file, and the attack a doubter
+    would make;
+  - the fix: the sentence before and after and what to cut to make room, or
+    "cut", or "move to another viewpoint", or the evidence needed;
   - whether the step's argument still holds without the fix.
 
   End with the strongest attack the viewpoint still cannot answer once every
