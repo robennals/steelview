@@ -47,4 +47,4 @@ Plotting then rose: more than half of all his cases fall in 2011–2021 (table).
 
 The dataset more than doubled between the 2022 and 2024 publications (table). The 2022 study covered assassination, surveillance and abduction plots; the 2024 map adds intimidation. [1](#source-plot-counts-1) [2](#source-plot-counts-2)
 
-Levitt works at a think tank whose analysts generally favour a hard line on Iran. Neither publication says how many plots were foiled and how many carried out.
+Levitt works at a think tank whose analysts generally favor a hard line on Iran. Neither publication says how many plots were foiled and how many carried out.

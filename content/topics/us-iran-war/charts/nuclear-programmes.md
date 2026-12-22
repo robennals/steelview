@@ -9,7 +9,7 @@ figure:
   kind: periodTimeline
   title: States that explored nuclear weapons
   subtitle: All 31, and when each explored, pursued or acquired them, 1939–2017
-  description: When each state Bleek codes explored, pursued and acquired nuclear weapons. Of the 31, fourteen stopped exploring without launching a programme, seven launched programmes without acquiring weapons, and ten acquired them; Iran is the one state coded as still pursuing.
+  description: When each state Bleek codes explored, pursued and acquired nuclear weapons. Of the 31, fourteen stopped exploring without launching a program, seven launched programs without acquiring weapons, and ten acquired them; Iran is the one state coded as still pursuing.
   rowLabel: State
   from: '1939'
   to: 2017-06
@@ -147,8 +147,8 @@ figure:
       periods:
         - {from: '1983', to: '1991', category: explore, label: Explore}
   events:
-    - {period: '1991', label: 'Iraq forced to give up its programme after the Gulf War and "submit to an intensive verification regime"', source: 2}
-    - {period: '2003', label: Libya abandons its programmes and allows inspections, source: 2}
+    - {period: '1991', label: 'Iraq forced to give up its program after the Gulf War and "submit to an intensive verification regime"', source: 2}
+    - {period: '2003', label: Libya abandons its programs and allows inspections, source: 2}
     - {period: '2007-09-06', label: Israel destroys Syria's Al-Kibar facility, source: 2}
     - {period: '2015', label: Iran accepts the nuclear deal's limits, source: 2}
   note: 'Bleek''s Table 1, coded as of June 2017. Stages overlap: a state that pursues or acquires is also still coded as exploring, so the later stage is drawn over the earlier one. A bar with no end was still open in 2017. Kazakhstan, Ukraine and Belarus, which inherited Soviet weapons, are not in Bleek''s table. Bleek notes other codings: Jo and Gartzke date Iraq''s pursuit from 1973, and Iran could "reasonably" be coded as dropping back to exploration after 2003 or in 2015.'
@@ -164,9 +164,9 @@ observationMarks:
 
 ### Ten states built nuclear weapons in about 70 years; most that tried stopped {#nuclear-programmes--acquisition-base-rate}
 
-Of the 31 states Bleek codes as exploring a weapon, ten acquired one, and fourteen stopped before launching a programme. [2](#source-nuclear-programmes-2) Only South Africa built weapons and then gave them up. [2](#source-nuclear-programmes-2)
+Of the 31 states Bleek codes as exploring a weapon, ten acquired one, and fourteen stopped before launching a program. [2](#source-nuclear-programmes-2) Only South Africa built weapons and then gave them up. [2](#source-nuclear-programmes-2)
 
-### Iraq's programme ended after a war and years of intensive inspection {#nuclear-programmes--iraq-ended-after-war-and-inspection}
+### Iraq's program ended after a war and years of intensive inspection {#nuclear-programmes--iraq-ended-after-war-and-inspection}
 
 Bleek dates the end of Iraq's pursuit to 1991, when after the Gulf War it was forced to give up its weapons capabilities "and submit to an intensive verification regime". [2](#source-nuclear-programmes-2) Air strikes alone did not end it: Iraq's pursuit is coded from 1981, after Israel bombed the Osirak reactor. [2](#source-nuclear-programmes-2)
 
@@ -174,15 +174,15 @@ Bleek dates the end of Iraq's pursuit to 1991, when after the Gulf War it was fo
 
 After Israel destroyed the Al-Kibar reactor in 2007, Syria "returned to exploring". Bleek finds no public evidence of a decision either to continue or to stop. [2](#source-nuclear-programmes-2)
 
-### Libya gave up its programme in 2003 and accepted inspections {#nuclear-programmes--libya-2003-with-inspections}
+### Libya gave up its program in 2003 and accepted inspections {#nuclear-programmes--libya-2003-with-inspections}
 
-Libya "returned to no activity in 2003", announcing it was abandoning its weapons of mass destruction programmes "and allowing international inspections". [2](#source-nuclear-programmes-2) Hufbauer and colleagues count Libya as a sanctions success, but "only after 20+ years". [3](#source-nuclear-programmes-3)
+Libya "returned to no activity in 2003", announcing it was abandoning its weapons of mass destruction programs "and allowing international inspections". [2](#source-nuclear-programmes-2) Hufbauer and colleagues count Libya as a sanctions success, but "only after 20+ years". [3](#source-nuclear-programmes-3)
 
-### Osirak: did the strike delay Iraq or start its bomb programme? {#nuclear-programmes--osirak-coding-dispute}
+### Osirak: did the strike delay Iraq or start its bomb program? {#nuclear-programmes--osirak-coding-dispute}
 
 Braut-Hegghammer finds the 1981 strike "triggered a covert nuclear weapons program that did not previously exist", and Bleek follows her in dating Iraq's pursuit from 1981. [1](#source-nuclear-programmes-1) [2](#source-nuclear-programmes-2)
 
-Other datasets disagree: Jo and Gartzke date Iraq's pursuit from 1973, and Bleek grants that the earlier work could "reasonably" be coded as pursuit. [2](#source-nuclear-programmes-2) Which coding is right decides whether Osirak counts as a strike that started a programme or one that hit a programme already under way.
+Other datasets disagree: Jo and Gartzke date Iraq's pursuit from 1973, and Bleek grants that the earlier work could "reasonably" be coded as pursuit. [2](#source-nuclear-programmes-2) Which coding is right decides whether Osirak counts as a strike that started a program or one that hit a program already under way.
 
 ### Bleek codes Iran as pursuing a weapon since 1989, with two alternative codings {#nuclear-programmes--iran-coding}
 

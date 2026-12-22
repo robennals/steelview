@@ -9,5 +9,5 @@ positions:
   - viewpoint: regime-change
     holds: "Nothing important changed: executions rose and protests met mass killing, so this government has to go."
   - viewpoint: nuclear
-    holds: "Domestic moderation is beside the point while the Leader controls the nuclear programme and the Revolutionary Guards."
+    holds: "Domestic moderation is beside the point while the Leader controls the nuclear program and the Revolutionary Guards."
 ---

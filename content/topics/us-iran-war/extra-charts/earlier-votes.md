@@ -18,7 +18,7 @@ sources:
   - constitution-1787-war-and-commander-powers
 figure:
   kind: "dataTable"
-  title: Congress and unauthorised uses of force
+  title: Congress and unauthorized uses of force
   subtitle: Votes on US operations, 2011–2026, and research on Congress's effect
   description: "The main roll calls found on these operations, the count of all uses of force since 1798, and one study of Congress's effect."
   caption: "One row per vote or count"
@@ -27,7 +27,7 @@ figure:
     - {key: "vote", label: "Vote", sortable: false}
     - {key: "result", label: "Result", sortable: false}
   rows:
-    - {operation: "Libya, 2011", vote: "House: authorise the operation (24 Jun 2011)", result: {value: "Failed, 123–295", sources: [6]}}
+    - {operation: "Libya, 2011", vote: "House: authorize the operation (24 Jun 2011)", result: {value: "Failed, 123–295", sources: [6]}}
     - {operation: "Libya, 2011", vote: "House: limit funding (24 Jun 2011)", result: {value: "Failed, 180–238", sources: [7]}}
     - {operation: "Yemen (Saudi-led war), 2019", vote: "S.J.Res.7: Senate 54–46, House 247–175", result: {value: "Vetoed; override failed 53–45 (2 May 2019)", sources: [8, 9]}}
     - {operation: "Iran, 2020", vote: "S.J.Res.68: Senate 55–45, House 227–186", result: {value: "Vetoed; override failed 49–44 (7 May 2020)", sources: [10, 11]}}
@@ -47,13 +47,13 @@ observationMarks:
 
 The Constitution gives Congress the power "To declare War" and makes the President "Commander in Chief". [14](#source-earlier-votes-14)
 
-CRS counts eleven declarations of war covering five wars, and "hundreds of instances" of US forces used abroad in conflict or potential conflict. [5](#source-earlier-votes-5) The administration did not seek authorisation for this war before the 60-day mark. [3](#source-earlier-votes-3)
+CRS counts eleven declarations of war covering five wars, and "hundreds of instances" of US forces used abroad in conflict or potential conflict. [5](#source-earlier-votes-5) The administration did not seek authorization for this war before the 60-day mark. [3](#source-earlier-votes-3)
 
-CRS does not code the instances by authorisation, length or scale (see What we don't know yet).
+CRS does not code the instances by authorization, length or scale (see What we don't know yet).
 
 ### The main binding attempts since 2011 to end an operation all failed {#earlier-votes--binding-attempts-failed}
 
-Joint resolutions on Yemen in 2019 and Iran in 2020 passed both chambers and were vetoed; neither override reached two-thirds. In 2011 the House rejected both authorising the Libya operation and limiting its funding; the 2025 Iran resolution failed in the Senate (table). [6](#source-earlier-votes-6) [7](#source-earlier-votes-7) [9](#source-earlier-votes-9) [11](#source-earlier-votes-11) [12](#source-earlier-votes-12)
+Joint resolutions on Yemen in 2019 and Iran in 2020 passed both chambers and were vetoed; neither override reached two-thirds. In 2011 the House rejected both authorizing the Libya operation and limiting its funding; the 2025 Iran resolution failed in the Senate (table). [6](#source-earlier-votes-6) [7](#source-earlier-votes-7) [9](#source-earlier-votes-9) [11](#source-earlier-votes-11) [12](#source-earlier-votes-12)
 
 ### The resolutions may not bind the President {#earlier-votes--concurrent-resolutions-not-binding}
 

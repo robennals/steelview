@@ -7,5 +7,5 @@ positions:
   - viewpoint: nuclear
     holds: "Near-weapons-grade uranium needs only a decision to become a bomb; with the bombed sites closed to inspectors, no one could check. That risk justified war."
   - viewpoint: lost-path
-    holds: "Iran had the material but no programme, and a capability under watch could have been contained without war."
+    holds: "Iran had the material but no program, and a capability under watch could have been contained without war."
 ---

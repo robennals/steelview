@@ -25,7 +25,7 @@ figure:
     - {date: "2026-07-13", title: "ISW/CTP: Iran \"continuously made efforts to reconstitute its ballistic missile and drone programs\"", description: "From the April ceasefire on.", category: "rearming", source: 1}
     - {date: "2026-10-01", endDate: "2026-10-14", title: "23 attacks on vessels near Hormuz", description: "Officials told Bloomberg, via ISW/CTP.", category: "attacks", source: 4}
     - {date: "2026-10-08", title: "The President pledges no attack on Iran before the midterms", category: "us", source: 3}
-    - {date: "2026-10-19", title: "New defence minister plans to rebuild \"in mountains and security structures\"", description: "ISW/CTP reads his appointment as prioritising missiles.", category: "rearming", source: 2}
+    - {date: "2026-10-19", title: "New defense minister plans to rebuild \"in mountains and security structures\"", description: "ISW/CTP reads his appointment as prioritizing missiles.", category: "rearming", source: 2}
     - {date: "2026-10-21", title: "NYT reports plans for \"a short and intensive operation\" after 3 November", category: "us", source: 5}
     - {date: "2026-10-23", title: "Intelligence chief warns of Iran's \"advanced stages\" of planning attacks on US targets", description: "As reported by ISW/CTP; the memo itself could not be fetched.", category: "rearming", source: 6}
     - {date: "2026-10-24", title: "Houthis fire missiles and drones at Saudi Arabia", description: "ISW/CTP.", category: "attacks", source: 7}
@@ -42,7 +42,7 @@ observationMarks:
 
 ### Iran worked to rebuild missiles and drones, in ISW/CTP's assessment {#latest--iran-reconstituting-missiles}
 
-ISW/CTP assesses that Iran "continuously made efforts to reconstitute its ballistic missile and drone programs" from the April ceasefire. [1](#source-latest-1) In October it read the new defence minister's appointment, and his plan to rebuild "in mountains and security structures", as prioritising missiles. [2](#source-latest-2)
+ISW/CTP assesses that Iran "continuously made efforts to reconstitute its ballistic missile and drone programs" from the April ceasefire. [1](#source-latest-1) In October it read the new defense minister's appointment, and his plan to rebuild "in mountains and security structures", as prioritizing missiles. [2](#source-latest-2)
 
 These are assessments by ISW and AEI's Critical Threats Project, not imagery or official findings.
 

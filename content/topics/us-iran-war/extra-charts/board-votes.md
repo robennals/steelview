@@ -12,7 +12,7 @@ figure:
   rowLabel: Resolution
   showCounts: true
   categories:
-    - {key: in-favour, label: In favour}
+    - {key: in-favour, label: In favor}
     - {key: against, label: Against}
     - {key: abstained, label: Abstained}
   rows:

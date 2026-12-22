@@ -10,7 +10,7 @@ sources:
   - white-house-2026-september-strikes-on-tankers
   - ap-2026-trump-no-strikes-before-midterms
 series:
-  title: 'US petrol (gasoline) prices'
+  title: 'US gasoline prices'
   subtitle: 'US$ a gallon, regular retail, monthly average, 1990–2026'
   description: >-
     Average US retail price of regular gasoline, all formulations, in dollars a gallon including taxes, not adjusted for inflation. Weekly values are given in the observations.
@@ -60,7 +60,7 @@ observationMarks:
 ---
 ## Observations {#gasoline-monthly-series--observations-gasoline-monthly}
 
-### Petrol rose by about half, and has fallen only slightly {#gasoline-monthly-series--pump-prices-up-by-half}
+### Gasoline rose by about half, and has fallen only slightly {#gasoline-monthly-series--pump-prices-up-by-half}
 
 The weekly US average for regular rose from $2.937 a gallon just before the war to $4.500 in mid-May. [1](#source-gasoline-monthly-series-1)
 

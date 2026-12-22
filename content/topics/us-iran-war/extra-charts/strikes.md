@@ -15,7 +15,7 @@ figure:
     - {key: "topic", label: "Question", rowHeader: true, sortable: false}
     - {key: "finding", label: "Finding", sortable: false}
   rows:
-    - {topic: "Size of the delay", finding: {value: "Peacetime attacks delayed programmes, \"although the size of this effect is rather modest\"", sources: [1]}}
+    - {topic: "Size of the delay", finding: {value: "Peacetime attacks delayed programs, \"although the size of this effect is rather modest\"", sources: [1]}}
     - {topic: "When strikes worked", finding: {value: "When the attacker \"struck well before a nuclear threat was imminent\"", sources: [1]}}
     - {topic: "Wartime strikes", finding: {value: "\"less successful\"", sources: [1]}}
     - {topic: "Iran, as of 2011", finding: {value: "\"many of the conditions that were conducive to past success are not present in the contemporary Iran case\"", sources: [1]}}
@@ -26,9 +26,9 @@ observationMarks:
 ---
 ## Observations {#strikes--observations-strikes}
 
-### Strikes on nuclear sites have delayed programmes modestly {#strikes--strikes-delay-modestly}
+### Strikes on nuclear sites have delayed programs modestly {#strikes--strikes-delay-modestly}
 
-Kreps and Fuhrmann find that peacetime strikes delayed programmes, "although the size of this effect is rather modest", and wartime strikes did less well. [1](#source-strikes-1)
+Kreps and Fuhrmann find that peacetime strikes delayed programs, "although the size of this effect is rather modest", and wartime strikes did less well. [1](#source-strikes-1)
 
 ### Strikes worked best well before a country neared a bomb {#strikes--strikes-worked-early}
 

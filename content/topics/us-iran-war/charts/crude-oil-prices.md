@@ -87,7 +87,7 @@ WTI, the US benchmark, went from $66.96 before the strikes to $114.58 at its Apr
 
 ### About this report's data {#crude-oil-prices--about}
 
-**What this measures.** Crude oil spot prices (Brent, the world benchmark, and WTI, the US one), the real price US refiners paid for imported crude, US retail petrol, consumer prices, and ships and oil passing through the Strait of Hormuz, as of late October 2026.
+**What this measures.** Crude oil spot prices (Brent, the world benchmark, and WTI, the US one), the real price US refiners paid for imported crude, US retail gasoline, consumer prices, and ships and oil passing through the Strait of Hormuz, as of late October 2026.
 
 **Frequency.** The price charts use EIA's monthly averages over each full published range, because the daily and weekly series have thousands of points. Daily and weekly values are quoted in the observations.
 
