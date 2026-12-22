@@ -441,12 +441,8 @@
      steps back, so the passages a claim rests on are what the eye lands on. */
   .sv-source blockquote[data-highlighted] { color: var(--ink-3); }
   .sv-source blockquote mark {
-    padding: 0.05em 0.1em;
-    border-radius: 2px;
-    background: var(--accent-wash);
+    background: none;
     color: var(--ink);
-    box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
   }
 
   /* A quote is laid out as its source sets it (quote-text.tsx): paragraphs,
@@ -467,18 +463,25 @@
     margin-top: 0.4rem;
     font-family: var(--font-sans);
     font-size: 0.75rem;
-    line-height: 1.7;
+    line-height: 1.5;
     color: var(--ink-3);
   }
 
   /* The citation link sits inside a sentence, so it is an inline link rather
      than a control, and takes the WCAG 2.5.8 inline exception rather than the
-     44px minimum. It still gets as much vertical room as the line allows. */
+     44px minimum. Its padding adds to what a finger can hit without moving the
+     lines around it. */
   .sv-source figcaption a {
-    color: var(--accent);
-    display: inline-block;
     padding: 0.5rem 0;
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--rule-strong);
+    text-underline-offset: 0.18em;
   }
+
+  /* As a card of quotes sets its own "See all". */
+  .sv-source__all { margin: 0; font: 600 0.85rem/1.4 var(--font-sans); }
+  .sv-source__all a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; }
 
   /* Present to a screen reader, absent to the eye. Used for a chart's text
      description, which the plot points at with aria-describedby. */
@@ -2549,7 +2552,7 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart[data-panel-chart] { display: flex; flex: 1 1 auto; flex-direction: column; margin: 0; }
 .sv-chart[data-panel-chart] :is(.sv-chart__highlight, .sv-show-as__view:not([hidden]), .sv-chart__reading, .sv-chart__view, .sv-chart__focus, [data-focus-view]:not([hidden])) { display: flex; flex: 1 1 auto; flex-direction: column; }
 .sv-chart[data-panel-chart] .sv-graph-heading { margin: 0 0 0.2rem; font-size: 1.1rem; }
-.sv-chart[data-panel-chart] .sv-chart__view-controls { align-self: flex-start; }
+.sv-chart[data-panel-chart] .sv-chart__view-controls { flex: none; align-self: flex-start; }
 /* The notes under the graph stay small, so the graph has the room. */
 .sv-chart[data-panel-chart] :is(.sv-chart__axis-label, .sv-chart__annotation-key, .sv-chart__credit) { margin-block: 0 0.3rem; }
 /* The description on one line, opening to the rest (chart-about.tsx). */
@@ -2624,12 +2627,19 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
   .sv-chart[data-panel-chart] .sv-chart__variant[data-variant="preview"] { display: none; }
   .sv-chart[data-panel-chart] .sv-chart__variant[data-variant="preview-broad"] { display: block; }
 }
+/* A graph's type grows with it; in a wide panel the axis numbers would outgrow the panel's own text. */
+@container (min-width: 50rem) {
+  .sv-chart[data-panel-chart] .sv-chart__plot .sv-chart__tick { font-size: 10px; }
+}
 @media (max-width: 40rem) {
   .sv-chart[data-panel-chart] .sv-chart__plot .sv-chart__variant { display: none; }
   .sv-chart[data-panel-chart] .sv-chart__plot .sv-chart__variant[data-variant="narrow"] { display: block; }
   /* A long title takes its height from the graph, not from the panel's edge. */
   .sv-chart[data-panel-chart], .sv-chart[data-panel-chart] :is(.sv-chart__highlight, .sv-show-as__view, .sv-chart__reading, .sv-chart__view) { min-height: 0; }
-  .sv-chart[data-panel-chart] .sv-chart__plot { flex: 1 1 16rem; min-height: 12rem; }
+  /* No taller than the narrow graph is drawn at the sheet's full width, with
+     its markers, so what is under the graph stays beside it. */
+  .sv-chart[data-panel-chart]:not(.sv-report) .sv-chart__view { flex-grow: 0; }
+  .sv-chart[data-panel-chart] .sv-chart__plot { flex: 0 1 calc(100vw * 250 / 360 + var(--sv-lane-levels, 0) * 1.6rem); min-height: 12rem; }
 }
 
 /* A report figure in a data panel: as for a chart, the graph takes whatever its
@@ -2827,7 +2837,9 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart__preview .sv-bars:is([data-layout="single"], [data-layout="stacked"]) .sv-bars__rows { min-height: min-content; max-height: calc(var(--sv-row-count) * var(--sv-row-room)); }
 /* A preview has a fixed height, so a row's subtitle keeps to one line there; the full chart shows it whole. */
 .sv-chart__preview .sv-bars__subtitle { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.sv-chart__preview .sv-estimates__row { margin: 0; }
+.sv-chart__preview .sv-estimates__plot { flex: 1; display: flex; flex-direction: column; }
+/* The rows share the preview's height, so they bring little room of their own: with it, a long chart lost its last rows and its axis. */
+.sv-chart__preview .sv-estimates__row { margin: 0; padding-block: .15rem; }
 .sv-chart__preview .sv-composition__row + .sv-composition__row { margin-top: 0; }
 /* As in a panel: a name sits nearer its own bar than the one above. Compact rows set name and bar on one line. */
 .sv-chart__preview .sv-composition__rows:not([data-compact]) { row-gap: .55rem; }
@@ -2954,4 +2966,5 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-thumb__area[data-missing] { fill: var(--rule); }
 .sv-thumb__rule { stroke: var(--ink-4); stroke-width: 1; }
 .sv-thumb__card { fill: var(--paper); stroke: var(--rule-strong); stroke-width: 1; }
+.sv-thumb__quote { fill: var(--ink-3); }
 .sv-thumb__text, .sv-thumb__label { fill: var(--ink-4); opacity: .6; }
