@@ -148,6 +148,10 @@ cards:
       kind: series
       title: Adult social care workforce
     citations:
+      - phrase: "the people already recruited from abroad helped fill the gaps"
+        quotes:
+          - id: skills-for-care-2026-overseas-recruits-cut-vacancies
+            highlight: "there were substantially more people recruited internationally compared to 2021/22 or earlier, which has played a part in the increase in filled posts and the reduction in vacant posts seen over the period"
       - phrase: "cost the public purse more than they pay in"
         quotes:
           - id: migration-advisory-committee-2025-care-workers-minus-36000
@@ -164,11 +168,7 @@ cards:
             highlight: the estimated number of people starting direct care providing roles in the independent sector, after having arrived in the UK, showed a large decrease from 105,000 in 2023/24, to 30,000 in 2025/26
       - phrase: "the vacancy rate is at its lowest in ten years"
         href: "#chart-social-care-workforce/care-vacancies-fell"
-      - phrase: "fewer vacancies in other jobs may have helped too"
-        quotes:
-          - id: skills-for-care-2026-inactivity-and-wider-vacancies-matter
-            highlight: At the same time, vacancies across the wider economy fell, which may have reduced competition for workers from other sectors.
-      - phrase: "They fill about 107,000 fewer care posts than in 2021/22"
+      - phrase: 'British workers fill about 107,000 fewer care posts than in 2021/22'
         quotes:
           - id: skills-for-care-2026-british-share-83-to-65-percent
             highlight:
@@ -178,19 +178,13 @@ cards:
         quotes:
           - id: skills-for-care-2026-fewer-british-starters
             highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles
-      - phrase: "The route closed to new recruits only in July 2025"
-        quotes:
-          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
-            highlight: the closure of the Health and Care Worker visa route to new overseas applicants from July 2025
-      - phrase: "The people already recruited from abroad helped fill the gaps"
-        quotes:
-          - id: skills-for-care-2026-overseas-recruits-cut-vacancies
-            highlight: "there were substantially more people recruited internationally compared to 2021/22 or earlier, which has played a part in the increase in filled posts and the reduction in vacant posts seen over the period"
     verification:
       status: verified
-      textHash: "519655602638"
+      textHash: "de75dd362de7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a second blind reader found the concession longer than the case, so it is shorter and answered.'
+        - 'Argue the point (2026-12-22): a blind reader took the card as showing that foreign recruits filled the gaps. That is now the concession.'
         - 'Holder check (2026-12-22): no holder was found who expects the route to reopen, so the card no longer hints at it.'
         - 'Hostile review (2026-12-21): the card now says what follows, as the crux on care recruitment does.'
         - The lifetime cost of a care worker (−£36,000) is about the same as the median UK resident of the same age; the first card says so, and this card does not repeat the figure.
@@ -219,7 +213,7 @@ cards:
         quotes:
           - id: migration-advisory-committee-2024-69-percent-switchers-go-skilled
             highlight: 'Amongst those switching from the Graduate route to a sponsored working visa, 69% were switching into occupations that are classified as: Managers, directors, and senior officials; Professional occupations; or Associate professional and technical occupations.'
-      - phrase: "From mid-2021 to 2023, only 42% of students who went straight onto a work visa took graduate-level jobs"
+      - phrase: 'from mid-2021 to 2023, only 42% of students who went straight onto a work visa took graduate-level jobs'
         href: "#chart-graduate-switcher-jobs/graduate-switchers-jobs"
       - phrase: "against 75% of British graduates"
         quotes:
@@ -229,9 +223,10 @@ cards:
               - "In contrast, only 42% of those switching directly from the Student route to a sponsored working route are in these roles."
     verification:
       status: verified
-      textHash: "a8ddf0970c4f"
+      textHash: "08780ac13161"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the students its heading is about.'
         - '"Graduate-level jobs" are managerial, professional and associate professional and technical occupations, as the Migration Advisory Committee defines them. The switches are those made between July 2021 and December 2023.'
         - '"Permission to be in Britain" is any leave, not settlement. The rise began before the pandemic year, with the 2019 cohort at 25%. The 2020 cohort was the first that could take the graduate visa, so part of its rise may be that route, which the card says did well; the heading now names only the students who switched straight to work, the group the evidence shows took jobs below graduate level.'
         - The share who had settled after five years (under 1%) is cut, since time as a student does not count towards the usual five-year path, so it could not be otherwise. No count of direct switchers against graduate-route switchers is in the topic.
@@ -270,17 +265,18 @@ cards:
             highlight: There average lifetime contributions are +£3,000 and -£67,000 respectively.
           - id: migration-advisory-committee-2025-health-care-workers-plus-54000
             highlight: For the H&C main applicants (Figure 17), the lifetime fiscal contribution is positive (£54,000)
-      - phrase: "Care workers lost the right to bring their families in 2024"
+      - phrase: 'They lost the right to bring their families in 2024'
         quotes:
           - id: home-office-2025-care-visas-fell-68-percent
             highlight: the Spring 2024 policy measures no longer permitting Care Workers to bring dependants
-      - phrase: "The route's other workers, mainly nurses and doctors, add about £166,000 each on average"
+      - phrase: 'the route''s other workers, mainly nurses and doctors, add about £166,000 each on average'
         href: "#chart-lifetime-by-route/lifetime-route-detail"
     verification:
       status: verified
-      textHash: "de1aba861eac"
+      textHash: "5a1b47dc74eb"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on care workers, where the family costs are not covered.'
         - Earnings are 2023/24 medians of those with payroll earnings. Skilled Worker dependants earned £30,200 against £56,600 for main applicants; Health and Care dependants £22,100 against £30,900. The "not working" figure is from tax (payroll) records, so it leaves out self-employment.
         - Lifetime figures are the Migration Advisory Committee's for the 2022/23 cohort. Skilled Worker adult dependants average +£3,000; Health and Care adult dependants −£67,000, against +£54,000 for the average Health and Care main applicant. The 1.21 is the route's ratio of all dependants, children included, to workers, across nurses, doctors and care workers; the −£67,000 is for adults only, and the text now says "the adults among them". The comparison is with the average health and care worker, named with its figure, not with skilled workers in general.
         - The 79% share of the route's visas in the year to June 2026 is no longer in the text, since as a share of a route closed to new care recruits it read as the 2024 change failing; the clause that replaced it, that families of those sponsored earlier could still follow, is gone too, since read after the 2024 change it meant workers sponsored before 2024, and the Home Office's statement is about workers sponsored before a further limit in July 2025 on medium-skilled jobs.

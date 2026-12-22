@@ -74,7 +74,7 @@ cards:
               - "have been categorized in state records as U.S. citizens, without providing proof of citizenship. At least 218,000 of them are voters, according to data provided by the Secretary of State’s Office."
     verification:
       status: verified
-      textHash: "f269f3f4b874"
+      textHash: "f0cb22f328fd"
       checkedAt: 2026-12-21
       notes:
         - The eight Maricopa non-citizens are shown by the card's chart; all held licences issued before October 1996 (its note). The card now says plainly that Arizona was already a documents state and that its licence route failed; the conclusion answers by accepting only a licence that states citizenship, from an office that kept a copy of the document, so the mark can be checked. No source shows how accurately such records are kept; that is evidence still needed.
@@ -137,7 +137,7 @@ cards:
             highlight: "the cards display the same gold star insignia for a citizen as for a lawfully present noncitizen."
     verification:
       status: verified
-      textHash: "8d714f017a81"
+      textHash: "83856fb99227"
       checkedAt: 2026-12-21
       notes:
         - The survey was commissioned by voting-access groups (chart's who-ran-the-survey observation). No source says how many of the 21 million are already registered or hold a licence that states citizenship, so the card claims only that the rule asks as few as it can, not how far the 21 million would shrink. That count is evidence still needed.
@@ -150,17 +150,17 @@ cards:
       kind: barChart
       title: "Kansas: blocked applicants and non-citizens"
     citations:
-      - phrase: In about three years, Kansas's rule held up 31,089 applicants and stopped 28 non-citizens
+      - phrase: 'In about three years, Kansas''s rule blocked 31,089 applicants and stopped 28 non-citizens'
         quotes:
           - id: kansas-district-court-2018-31089-denied-registration
             highlight:
               - "These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
               - "28 noncitizens attempted to register to vote after the DPOC law was passed but were thwarted by operation of that law."
-      - phrase: A federal appeals court held that it unconstitutionally burdened the right to vote
+      - phrase: 'a federal appeals court held that it unconstitutionally burdened the right to vote'
         quotes:
           - id: tenth-circuit-2020-kansas-dpoc-unconstitutional
             highlight: "we conclude the DPOC requirement unconstitutionally burdens the right to vote"
-      - phrase: Most of the people held up had applied at the license office, which for a time didn't always accept the citizenship papers people offered
+      - phrase: 'Most of the people it blocked had applied at the license office, which for a time didn''t always accept the citizenship papers people offered'
         quotes:
           - id: kansas-district-court-2018-31089-denied-registration
             highlight: "These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
@@ -168,7 +168,7 @@ cards:
             highlight:
               - "Of the 30,732 applicants whose applications were, as of March 31, 2016, suspended or canceled due to failure to provide DPOC, approximately 75% were motor-voter applicants."
               - "at least for some period the DOV did not accept DPOC offered by applicants if it was unnecessary to fulfill the proof of residency requirement to obtain a driver’s license."
-      - phrase: The court said they may not have had papers within reach, may not have known enough about the rule, or couldn't or wouldn't take the steps. Kansas had notified them repeatedly
+      - phrase: 'Kansas had notified them repeatedly'
         quotes:
           - id: kansas-district-court-2018-little-evidence-on-dpoc
             highlight:
@@ -176,11 +176,18 @@ cards:
               - "these applicants lack immediate access to such documents because they were repeatedly notified of the need to produce DPOC in order to register, yet they did not complete the registration process"
               - "these applicants were otherwise unable or unwilling to go through the steps to produce DPOC."
               - "these applicants were not well enough informed about the DPOC requirement to locate their DPOC and provide it to the county election office in order to become registered"
+      - phrase: 'the trial court found that it only added to the burden'
+        quotes:
+          - id: kansas-district-court-2018-most-blocked-at-licence-office
+            highlight:
+              - 'this alternative procedure adds, not subtracts, from the burdensomeness of the law'
     verification:
       status: verified
-      textHash: "f1eceabdd8c3"
+      textHash: "d69bd65c6091"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a second blind reader could not tell its side until the end. It now opens on how the state ran the rule.'
+        - 'Argue the point (2026-12-22): adds that the state fallback only made things harder, and concedes once that others were blocked too.'
         - "Voice pass (2026-12-21): cut the hearing for people without papers. \"Didn't always accept\" replaces \"did not keep\", closer to the court's \"did not accept DPOC offered by applicants if it was unnecessary\". The heading says \"partly\" because the applicants outside the license office still far outnumbered the 28. The court gives two counts: 16,802 of 31,089 (about 54%) applied at the license office, or about 75% of 30,732; \"most\" holds on either. \"Leaving those people out\" is arithmetic on them (between about 7,700 and 14,300, against 28). The court found no evidence of how many lacked papers; that is the could-blocked-applicants-have-complied crux."
         - "Hostile review (2026-12-21): the text quoted only the reason that suited its remedy; it now gives all three and the repeated notices, and the better rule helps people get papers."
   - heading: Photo ID stops people from voting in someone else's name
@@ -207,7 +214,7 @@ cards:
         quotes:
           - id: electoral-commission-2003-ni-personation-unquantified
             highlight: "the precise extent of electoral fraud in Northern Ireland has never been quantified and therefore it is not possible to assess accurately the impact of the measures put in place to prevent it."
-      - phrase: Few cases are found in the US now
+      - phrase: 'few cases are found in the US now'
         quotes:
           - id: levitt-2014-31-impersonation-incidents
             highlight: "So far, I’ve found about 31 different incidents (some of which involve multiple ballots) since 2000, anywhere in the country."
@@ -215,11 +222,11 @@ cards:
         quotes:
           - id: umd-cdce-2024-21-million-lack-licence
             highlight: "just over 1% of adult U.S. citizens do not have any form of government-issued photo identification, which amounts to nearly 2.6 million people."
-      - phrase: A government study found falls of 2 to 3 points in two states
+      - phrase: 'a government study found falls of 2 to 3 points in turnout in two states'
         quotes:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight: "GAO found that turnout among eligible and registered voters declined more in Kansas and Tennessee than it declined in comparison states—by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
-      - phrase: The same study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points
+      - phrase: 'A national study found no clear effect on turnout from strict ID laws, within about 3 points either way'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
@@ -231,22 +238,28 @@ cards:
             highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
           - id: electoral-commission-2003-ni-register-drop-reasons
             highlight: "the removal of the practice of carrying names forward from the previous register for a period of one year"
-      - phrase: "a national study found that strict ID laws had no effect on fraud"
+      - phrase: 'The same study found that strict ID laws had no effect on fraud'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
               - "Finally, strict ID requirements have no effect on fraud – actual or perceived."
     verification:
       status: verified
-      textHash: "03fa231bbe6f"
+      textHash: "7e19f116f39e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended on turnout falls. The points against it are now one passage, and the card ends on why ID is worth checking. No facts cut.'
         - A tendered ballot is the one issued to a voter who arrives after someone else has voted in their name (Representation of the People Act 1983, rule 40). The Commons Library gives a 94% fall by 2005, measured from 1983, before the 1985 plain-ID rule, so it spans plain ID, photo ID (2003) and the 2002 register change; the card names all three and the Commission's caveat. No tendered-ballot counts for 1987–2001 have been found; they would show what plain ID alone did.
         - The national study (2008–2018) cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; the card sets the two side by side.
         - "Voice pass (2026-12-21): cut the police suspicion under the plain-ID rule. \"Stop\" in the heading is what an ID check does at the polls, not a measured effect."
         - "Hostile review (2026-12-21): the national study's finding on fraud is now conceded and answered; the tendered-ballot figure was cut for room. Every viewpoint gives the same turnout range."
   - heading: So new voters should prove citizenship, and voters at the polls should show photo ID
     citations:
+      - phrase: 'it wants proof when people apply'
+        quotes:
+          - id: govinfo-2026-save-america-act-text
+            highlight:
+              - 'at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship'
       - phrase: as the SAVE America Act would
         quotes:
           - id: govinfo-2026-save-america-act-text
@@ -282,9 +295,10 @@ cards:
               - "we conclude the DPOC requirement unconstitutionally burdens the right to vote and thus AFFIRM the district court’s … injunction."
     verification:
       status: verified
-      textHash: "bd345d495945"
+      textHash: "a656bd4b903f"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the remedy now includes taking papers at the counter, which is what went wrong in Kansas, and says the bill wants proof up front.'
         - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar. The remedy now agrees with the bill that a licence must state citizenship to count at registration, and adds that the issuing office must keep a copy of the document; it departs from the bill at the polls, where any current government photo ID should do. The free copies and a paper-only review are this viewpoint's proposals; no source measures their cost or how well such a review works.
         - Arizona's grace period applies to proof of citizenship because §16-121.01(C) sends an application without it to the §16-134(B) notice, whose deadline covers information required by §16-121.01(C). In practice Arizona also registers applicants on the federal form without proof for federal races only; this viewpoint rejects that fallback.
         - 'Every review on the registrants-found chart found non-citizens already on the lists, and Kansas''s 39 registered before its rule. The records check proposed for those already registered is the safeguard card 3 describes, with notice and time to answer; it is the smallest addition that reaches them.'

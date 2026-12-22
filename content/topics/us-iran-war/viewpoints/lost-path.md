@@ -38,11 +38,11 @@ War should be a last resort, and the US still had other options.
 
 ### Bombing slowed Iran down, but inspectors can no longer see its uranium
 
-One group of nuclear experts judges that Iran would now need more than a year to make a first bomb, up from months before the strikes.
+Before the June 2025 strikes, inspectors had checked almost all of Iran's 60% uranium. They left because of the bombing. Iran then suspended its cooperation by law, refused access to key sites, and ended a new inspection agreement in November 2025.
 
-Before the June 2025 strikes, inspectors had checked almost all of its 60% uranium. They left because of the bombing. Iran then suspended its cooperation by law, refused access to key sites, and ended a new inspection agreement in November 2025.
+Yes, the bombing slowed Iran down. One group of nuclear experts judges that Iran would now need more than a year to make a first bomb, up from months before the strikes. And inspectors didn't find everything under the 2015 deal: Iran kept material from its old secret program at one site until 2018.
 
-Under the 2015 deal, inspectors could visit every site they needed to. They didn't find everything: Iran kept material from its old secret program at one site until 2018. But they could check its uranium. They haven't seen it since the 2025 strikes.
+But under that deal, inspectors could visit every site they needed to, and check its uranium. They haven't seen it since the 2025 strikes.
 
 ### So the US should negotiate, and keep force as a last resort
 

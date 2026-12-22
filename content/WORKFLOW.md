@@ -260,7 +260,7 @@ evidence than the outline asked for. Because every viewpoint is a steelman,
 - **Update the concessions** to the well-supported findings that cut against
   each viewpoint, now that they are known. For each, note why it does not
   stop the argument, and the evidence for that reason; stage 6 turns the pair
-  into a "While …" sentence
+  into one brief concession and its answer
   ([Concessions](AUTHORING.md#concessions-and-an-independent-voice)).
 - **Re-check that the arguments still add up.** Each argument's one-line claim
   becomes a section heading in stage 6, so read the claims alone: if they no
@@ -518,6 +518,15 @@ holder of that view would find it better argued than their own version
   ([Concessions](AUTHORING.md#concessions-and-an-independent-voice)). Do the
   same for the conclusion. Repeat this after every round of review fixes,
   because each fix tends to add a caveat.
+- **Run a blind heading test.** The writer knows what each step is meant to
+  say, so a drifting step still looks right to them. Give a fresh agent the
+  steps with their headings removed, in a shuffled order, and nothing else. For
+  each, it writes the point the step argues in one plain sentence, and says
+  whether the step opens with that point, ends on it, and spends most of its
+  words on it. Compare its sentences with the headings. Where they differ,
+  rewrite the step, or change the heading if the evidence supports a different
+  point. Run it last, after the hostile-reader fixes. One agent can test a whole
+  topic.
 - **Review each card's visual.** Step through each viewpoint on the topic page.
   A visual that does not show its card's point means choosing another
   observation or chart, or going back to stage 5 for the graph it needs. No two
@@ -605,7 +614,8 @@ opening each card's chart in full to check it carries its own context
 no page shows the topic's other charts. Check readability as for charts: look at each viewpoint rendered, and read it
 aloud for sentences that need a second reading. Each viewpoint's
 hostile-reader findings are settled: fixed, sent back to stage 5, or set
-aside by the editor. And `pnpm check:integrity`
+aside by the editor. Its steps have passed the blind heading test since the
+last change to their text. And `pnpm check:integrity`
 passes, so every passage is cited and verified as it now reads, and every
 chart and quote is in the folder its use calls for.
 

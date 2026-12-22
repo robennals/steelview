@@ -53,7 +53,7 @@ cards:
     citations:
       - phrase: Before 2004, Iran ran a secret program of weapons-related work, and it later hid the evidence
         href: "#chart-official-statements-on-weapons-work/past-weapons-work"
-      - phrase: In 2025 they found no sign that an organized weapons program was still running
+      - phrase: 'those inspectors found no sign that an organized weapons program was still running'
         quotes:
           - id: iaea-2025-undeclared-programme-until-2000s
             highlight: The Agency has no credible indications of an ongoing, undeclared structured nuclear programme of the type described above in Iran
@@ -79,9 +79,10 @@ cards:
             highlight: Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.
     verification:
       status: verified
-      textHash: "7a38f0b0716f"
+      textHash: "caf3117ec4f7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a blind reader found this near an even split. The evidence that Iran was not building a bomb is now one concession.'
         - "\"Hid the evidence\" is the IAEA's \"sanitised locations\". The chart's no-assurance-peaceful observation marks the row titled with the \"no credible indications\" phrase; the assurance finding itself is in that observation's text and in the quote cited here."
         - The card now gives the state of things when the 2026 war began, not only before the June 2025 strikes. "Rebuild its nuclear sites" is the 2026 assessment's "recover from the devastation of its nuclear infrastructure"; that assessment does not address whether Iran had decided to build a weapon. That complementary access "could catch hidden work" is the plain purpose of visits to any site the IAEA needs to see; the quotes show it had them in 2018 and lost them in 2021. The Pentagon's July 2025 estimate was cut, so the text no longer sets it beside later estimates that measure something else.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
@@ -130,13 +131,13 @@ cards:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight:
               - 'Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War'
-      - phrase: 'The 2026 war hit four to seven sites linked to weapons work, including that one'
+      - phrase: 'the 2026 war hit four to seven sites linked to weapons work'
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight:
               - 'for a total of four to seven sites'
               - 'At least one site held a post-June reconstituted capability that Israel somehow discovered.'
-      - phrase: 'Inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025'
+      - phrase: 'inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025'
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight:
@@ -153,12 +154,6 @@ cards:
               - for a total of four to seven sites
               - At least one site held a post-June reconstituted capability that Israel somehow discovered.
               - Attacks in phase two have further set back Iran’s ability to make nuclear weapons.
-      - phrase: US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage
-        quotes:
-          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
-            highlight: Recent media reports of the U.S. intelligence community finding that the second phase of the war did not set back timelines for Iran to build nuclear weapons do not accord with the visible damage of nuclear weaponization facilities
-          - id: fdd-2026-iran-9-12-months-from-weapon
-            highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
       - phrase: past strikes on nuclear sites have delayed programs only modestly
         quotes:
           - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
@@ -169,9 +164,11 @@ cards:
             highlight: 'While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today'
     verification:
       status: verified
-      textHash: "e505635184dc"
+      textHash: "a8b5eb20d22a"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): cut the dispute over how far the 2026 war set Iran back, which did not help either point.'
+        - 'Argue the point (2026-12-22): a blind reader could not tell which side this argued. It now opens and ends on Iran rebuilding.'
         - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now spends most of its words on why Iran could rebuild. Cut: that Iran has no known way to make bomb-grade uranium in its known plants, which the visual shows.'
         - 'Hostile review (2026-12-22): the text now says that there is a fourth plant that inspectors have never seen, so "destroyed" covers the main ones.'
         - The card now separates the two rounds of strikes. The Institute's May 2026 report says the 2026 war did no significant further damage to enrichment (so the "no route" finding is the 2025 strikes' work) but hit four to seven weaponization sites, at least one with capability rebuilt after June 2025, and "further set back" Iran. Four of those sites are the IDF's identifications and three the Institute's own. The Institute names the reports that US intelligence found no setback and disputes them; FDD's report of a 9-to-12-month US estimate (May 2026, via Reuters, not read) is cited as one such report. FDD itself calls that a low-end estimate. No inspector has checked any of it, as the text says.
@@ -362,6 +359,12 @@ cards:
 
   - heading: So the blockade should stay until Iran can't build a bomb
     citations:
+      - phrase: 'if there''s credible evidence that Iran is enriching again'
+        quotes:
+          - id: graham-2025-strike-again-if-iran-enriches
+            highlight:
+              - 'If there’s credible evidence that Iran is going back into the enrichment business at other sites'
+              - 'that we hit them before they can do that'
       - phrase: 'The war stopped the inspections that had resumed'
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
@@ -402,9 +405,10 @@ cards:
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "fa788b61f8f4"
+      textHash: "395fdc7a3795"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the editor agreed that it should say the US would strike again. Lindsey Graham says so (December 2025), and Mark Dubowitz says the military campaign can be resumed if Iran refuses real terms (May 2026).'
         - 'Hostile review (2026-12-22): the war itself stopped inspections in February 2026 (IAEA), and the text now says so. It also says why the US can wait. For the editor: whether the US should strike again if Iran moves to build a bomb.'
         - 'Holder check (2026-12-22): the editor agreed that the blockade should stay until Iran gives up its 60% uranium and enrichment, which is what holders ask for. Lindsey Graham, 21 April 2026: "Doing whatever it takes to get the highly enriched uranium out of Iran" and "Ensuring the regime can never enrich uranium again". This replaces the older note that dropped enrichment as a condition. Michael Singh (Washington Institute) differs and would trade the blockade for the strait.'
         - 'Hostile review (2026-12-21): talks that covered inspections did not mean trusting Iran, so the case now rests on the time that waiting gave it.'

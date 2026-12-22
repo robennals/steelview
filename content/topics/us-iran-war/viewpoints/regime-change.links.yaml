@@ -56,7 +56,7 @@ cards:
       kind: comparison
       title: Executions per month, by Iran's president
     citations:
-      - phrase: 'Another group''s monthly count fell sharply once the 2026 war began'
+      - phrase: 'another''s monthly count fell sharply once the 2026 war began'
         quotes:
           - id: hrana-2026-executions-by-month
             highlight:
@@ -84,7 +84,7 @@ cards:
             highlight:
               - Iran, where the country total reached at least 2,159, more than doubling the 2024 figure of at least 972; and accounting for 80% of all recorded executions.
               - The known totals do not include the thousands of people believed to have been executed in China
-      - phrase: nearly half of those it counted in Iran were for drug offenses
+      - phrase: 'nearly half of the executions it counted were for drug offenses'
         quotes:
           - id: ihrngo-2026-executions-by-year-2008-2025
             highlight:
@@ -94,9 +94,10 @@ cards:
         href: "#chart-executions-per-president/execution-rate-by-president"
     verification:
       status: verified
-      textHash: "2ba20b8f286b"
+      textHash: "2aa115a9d4a1"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the concessions come once, and the card ends on the executions of protesters.'
         - 'Hostile review (2026-12-22): the text now says that executions fell once the 2026 war began, which a critic would raise, and cites the count of HRANA. Cut: the surge after the June 2025 war.'
         - Monthly rates are IHRNGO's (Rouhani 44, Pezeshkian 135). IHRNGO links the 2025 surge to the June war and says executions rise when the authorities fear unrest; the text gives the timing. Drug offences are 795 of IHRNGO's 1,639 (49%); the text now ties the share to that one group's count, not to Amnesty's 2,159.
         - The sentence on the Supreme Leader's succession was cut. The Assembly of Experts is itself elected, and no quote in the topic shows how its candidates are vetted.
@@ -143,11 +144,6 @@ cards:
           - id: gamaan-2026-iranians-split-on-the-war
             highlight:
               - 'about 38% of society reported that they had supported military intervention both before and after the 39-day war. By contrast, about 27% said they had opposed military intervention both before and after the war.'
-      - phrase: 'About two in five called the strikes aggression'
-        quotes:
-          - id: gamaan-2026-iranians-split-on-the-war
-            highlight:
-              - '42% considered the U.S. and Israeli military action to be ''military aggression against Iran,'''
       - phrase: only about one in eight people chose the Islamic Republic as the system they prefer
         href: "#chart-gamaan-preferred-system/few-prefer-islamic-republic"
       - phrase: down about seven points in a year
@@ -158,7 +154,7 @@ cards:
         quotes:
           - id: gamaan-2026-iranians-split-on-the-war
             highlight: about 60% felt satisfaction at the weakening of the Islamic Republic during the war
-      - phrase: The survey was done online, mostly through a tool for getting around censorship
+      - phrase: 'the survey was done online, mostly through a tool for getting around censorship'
         quotes:
           - id: gamaan-2026-preferred-political-system
             highlight:
@@ -172,9 +168,10 @@ cards:
               - The lowest presidential turnout in the more than four-decade history of the Islamic republic was the one that got Raisi into office, with 48.8 percent.
     verification:
       status: verified
-      textHash: "482adba33582"
+      textHash: "e66e5ad56018"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): shorter concession. Cut the two in five who called the strikes aggression.'
         - 'Argue the point (2026-12-22): the elections now come last, so the card ends on its own point.'
         - 'Hostile review (2026-12-22): the survey found more steady support for intervention than steady opposition, and the text now gives both. Cut: the share calling the strikes humanitarian intervention.'
         - Psiphon is a free tool for getting round internet censorship; the survey does not say so itself. That users of such a tool may lean against the government is the chart's own caveat, now stated in the text and answered with turnout. "Glad" is GAMAAN's "felt satisfaction". About 38% backed intervention both before and after the war, and about 27% opposed it both times.

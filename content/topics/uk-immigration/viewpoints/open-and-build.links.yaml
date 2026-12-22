@@ -18,13 +18,18 @@ cards:
       kind: quotes
       title: What the sources say
     citations:
+      - phrase: 'higher migration raises GDP per person by 0.8%'
+        quotes:
+          - id: obr-2024-high-migration-gdp-per-person-up-0-8
+            highlight:
+              - 'raises GDP per person 0.8 per cent above our forecast'
       - phrase: "Across rich countries, migrants raise income per person over the long term, mostly by making workers more productive"
         quotes:
           - id: imf-2016-migrant-share-raises-gdp-per-capita
             highlight:
               - migrants do significantly increase income per capita in advanced economies, mostly by raising labor productivity
               - over the long term
-      - phrase: "A later IMF study warned that estimates like this may be too high, but still found a positive effect"
+      - phrase: 'A later IMF study warned that estimates like it may be too high'
         quotes:
           - id: imf-2020-migration-gains-may-be-overstated
             highlight:
@@ -40,17 +45,24 @@ cards:
             highlight: Among the 219 founders and co-founders behind this year’s companies, 91 – or 42% – were born overseas.
           - id: entrepreneurs-network-2025-foreign-born-16-percent-of-population
             highlight: the foreign-born population of the United Kingdom stood at around 16% in 2023
-      - phrase: "the budget watchdog finds that more migration makes the economy bigger, but has only a small effect on income per person, up or down"
+      - phrase: 'Britain''s budget watchdog finds only a small effect on income per person, up or down'
         quotes:
           - id: obr-2024-high-scenario-net-migration-515000
             highlight: GDP is 1.5 per cent higher in 2028-29, but GDP per person is largely unchanged
           - id: obr-2026-gdp-per-person-effect-uncertain
             highlight: Estimates in the economics literature tend to suggest that the impacts of different levels of net inward migration on real GDP per person are relatively small in either a positive or negative direction
+      - phrase: 'the IMF study still found a positive effect'
+        quotes:
+          - id: imf-2020-migration-gains-may-be-overstated
+            highlight:
+              - 'estimated positive effects of immigration'
     verification:
       status: verified
-      textHash: "97d5f6a54be5"
+      textHash: "685e06e7857f"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on a gain per person, which is what the heading claims, not on the size of the economy.'
+        - 'Argue the point (2026-12-22): the card ended on doubt. The doubts are now in one passage, with the answer after them. No facts cut.'
         - The IMF result is Jaumotte, Koloskova and Saxena's panel of 18 advanced economies, 1980–2010. The card no longer gives their "up to 2%", which is the top of their range; it states only the direction, which the article states without qualification.
         - The 147-country cross-section (Ortega and Peri) is cut, since its size was judged implausible and it covers mostly poorer countries.
         - The OBR's 2024 figure is its high-migration scenario (200,000 more a year) with migrants as productive and as likely to work as residents; total GDP is also higher in its other two cases (1% and 2.2%).
@@ -63,6 +75,13 @@ cards:
       kind: comparison
       title: Lifetime fiscal contribution by visa route
     citations:
+      - phrase: 'by about £67,000 each'
+        href: "#chart-lifetime-by-route/lifetime-route-detail"
+      - phrase: 'the people who came on skilled-worker visas in 2022/23 are expected to add about £143,000 each over their lives'
+        quotes:
+          - id: migration-advisory-committee-2025-cohort-adds-47-billion
+            highlight:
+              - 'we estimate that they will contribute a net £47.1bn over their lifetime – or +£143,000 per migrant'
       - phrase: "The average skilled worker outside health and care adds about £690,000 to the public purse over their life"
         quotes:
           - id: migration-advisory-committee-2025-skilled-workers-plus-689000
@@ -81,9 +100,10 @@ cards:
             highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: "02e474337650"
+      textHash: "ccec9a603d09"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): gives the cost of families, and the total once they are counted.'
         - All figures are the Migration Advisory Committee's lifetime present values for the 2022/23 Skilled Worker cohort, at a 3% discount rate. The £690,000 is a mean; the top tenth of earners provide 39% of it.
         - 'The care workers'' −£36,000 and the adult dependants'' −£67,000 are on the card''s chart. The comparison is now stated as the MAC makes it, with the age-matched UK median, and grants that the age-matched mean is higher (+£117,000 for the skilled-worker age mix); the text now gives that figure and says whose ages it matches, so it does not read as care workers costing less than the average. "And the care still has to be done" is cut: whether care can fill its posts at home is the open crux will-care-recruit-at-home.'
         - The top tenth's share (39%) is now in the text, so the £690,000 average is not read as what a typical skilled worker adds.
@@ -108,7 +128,7 @@ cards:
         quotes:
           - id: commons-library-2025-21-percent-of-nhs-staff-not-british
             highlight: Overall, 21.3% of staff report a nationality other than British. For doctors this figure is 36.3%
-      - phrase: "The NHS in England plans to train more of its own staff. But even by about 2038 it expects to recruit around one in ten from abroad, down from nearly a quarter in 2023"
+      - phrase: "the NHS in England plans to train more of its own staff. But even by about 2038 it still expects around one in ten of its workforce to be recruited from abroad"
         quotes:
           - id: nhs-england-2023-ltwp-international-reliance
             highlight:
@@ -116,9 +136,10 @@ cards:
               - In 15 years’ time, we expect around 9–10.5% of our workforce to be recruited from overseas, compared to nearly a quarter now.
     verification:
       status: verified
-      textHash: "85a71cf4c337"
+      textHash: "67d00b0c8e65"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says what the one in ten is a share of, and no longer ends on the need falling.'
         - The ratios are projections on fixed ages (65+ per 1,000 aged 16–64), read off the card's chart of ONS projections. The text now gives the low-migration path (105,000 a year, 580) beside zero and the principal projection (230,000 a year, 525), so the comparison is not only with the extreme; zero is kept because Protect shared culture proposes net migration below zero. On ONS's pension-age measure the rise is smaller (280 to 329 by 2049).
         - The NHS Long Term Workforce Plan (2023) covers England. Its "nearly a quarter now" recruited from overseas is no longer in the text, since beside the 21.3% of staff who are not British it read as the same measure.
         - "Voice pass (2026-12-21): cut the middle projection (580 with 105,000 net migrants a year), which the chart still draws."
@@ -135,15 +156,22 @@ cards:
             highlight:
               - Given the 6.7 percentage point increase in the EU-born working age population ratio between 1993 and 2017 the implied total effect on UK-born nominal wages of EU immigration is of the order of a 5.2 per cent reduction to the 5th percentile a 4.9 per cent reduction at the 10th percentile, a 1.6 per cent reduction to the 25th percentile, a 1.6 per cent increase at the median, a 2.2 per cent increase at the 75th percentile and a 4.4 and 3.1 per cent increase at the 90th and 95th percentiles respectively.
               - the model only estimates the short-run response to migration
-      - phrase: "nobody has published a similar study of them"
+      - phrase: 'Nobody has published a similar study of the people who came after Brexit'
         quotes:
           - id: migration-observatory-2026-no-post-brexit-wage-studies
             highlight: To our knowledge, there are not yet any similar studies on the impacts of post-Brexit migration.
+      - phrase: 'migration isn''t a major factor in what UK-born workers earn'
+        quotes:
+          - id: migration-advisory-committee-2018-migration-not-major-wage-factor
+            highlight:
+              - 'migration is not a major determinate of the wages of UK-born workers'
     verification:
       status: verified
-      textHash: "ab6e753c76e0"
+      textHash: "7d8d579bfbc7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): shorter concession, and the gap after Brexit is answered.'
+        - 'Argue the point (2026-12-22): opens with what the advisers concluded. The loss to the lowest-paid is the concession.'
         - The wage figures are short-run estimates for UK-born workers, 1993–2017, of wages against what they would otherwise have been; "the lowest wages" is the 5th percentile. The text now says "in the short run". Spread over 24 years, the effect is about a fifth of a per cent a year.
         - The heading now names EU immigration and UK-born workers, and "small" is limited to "over those years", since no study covers the larger post-Brexit inflow. The promise that gains "should reach first" the lowest-paid was cut, since the remedy has no measure aimed at them; the card now just says they lost out.
         - "Voice pass (2026-12-21): no fact cut."
@@ -180,9 +208,10 @@ cards:
             highlight: "94% of non-EU-born residents who arrived before 1951 reported an identity from the UK only, compared with 81% for arrivals between 1981 and 1990, and 20% who arrived between 2011 and 2021"
     verification:
       status: verified
-      textHash: "062a30a918cc"
+      textHash: "bcab0af7b2fa"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the gap in the data is now the concession, and the card ends on its point.'
         - The school figures are by ethnic group, mostly UK-born pupils in England, so they show how the children and grandchildren of earlier migrants are doing, not today's arrivals; Black Caribbean, Gypsy and Roma, Irish traveller and Mixed White and Black Caribbean pupils score below White British. No British data yet follow the children of the 2021–24 arrivals.
         - The conviction figure is non-UK citizens' share of cautions and convictions in 2024, against their share of the adult population, and the text now says it is a share, not a rate; naturalised migrants count as British. Rates vary by nationality, which the text now says.
         - The heading now says "earlier migrants", and the text says no British data yet follow the children of the recent arrivals, so the card argues from the record of earlier waves rather than claiming it for today's.
@@ -222,7 +251,7 @@ cards:
             highlight: "It projected that higher net migration would reduce debt as a share of GDP by 30 percentage points by 2072/73, but would not prevent debt from rising from around 100 to 300 percent of GDP."
     verification:
       status: verified
-      textHash: "61c6a5c1dcc5"
+      textHash: "891123c6f1ce"
       checkedAt: 2026-12-21
       notes:
         - "\"People who want to come and work here should be free to\" is a value; \"Britain gains when they do\" rests on the first two cards. \"Keep its doors open\" and \"choose with care\" are the editor's remedy; it does not yet say which of the 2025 changes (degree-level skill bar, care visa closed to new applicants) it would undo, which is left to the editor."

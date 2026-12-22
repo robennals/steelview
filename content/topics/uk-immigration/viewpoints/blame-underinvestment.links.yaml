@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "2880dcb47144"
+    textHash: "fcd892950fcd"
     checkedAt: 2026-12-21
     notes:
       - The summary claims only the surge in work visas, which card 1 shows came mostly through the Health and Care route, counting the family members who came with the workers. "Fix those choices, rather than blame the people who came" is the viewpoint's value judgement; no source shows who blames migrants.
@@ -40,9 +40,10 @@ cards:
             highlight: the 154,000 people granted a Hong Kong BN(O) LTE or LTR visa in 2021 and 2022
     verification:
       status: verified
-      textHash: "04df2fe422dd"
+      textHash: "9884d1e87c46"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on its point, not on the other groups.'
         - Work visas rose by 421,068 from 2019 to 2023, and Health and Care Worker visas by 348,157, so "most" of the rise. The card does not say "four-fifths", since the route opened only in 2020 and health workers sponsored before then sit in "Other sponsored work", so part of the rise is a relabelling; the chart's observation now says "most" too. Both counts include dependants, who outnumbered main applicants on the Health and Care route at the peak.
         - The 2019 baseline leaves out EU workers, who needed no visa until free movement ended at the end of 2020; the card now says so in a sentence of its own, so it does not read as the cause of the tripling.
         - Health and care visas were about 38% of all work visas issued from 2021 to 2025, and work was one of several large routes in net migration. The card claims only the surge in work visas, and says students, Ukrainians and Hong Kongers came through other routes.
@@ -99,9 +100,10 @@ cards:
             highlight: The growth in these routes caused work visas to peak in the YE December 2023 at 613,627.
     verification:
       status: verified
-      textHash: "a1a783161f9d"
+      textHash: "9ee17abdaff7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card ended on a fact against it. It now says what the doctors show. No facts cut.'
         - Doctors per 1,000 people are OECD figures for 2024; Canada (2.7) is named, since it has fewer than Britain (3.49). Italy is no longer named, since its jump between 2019 and 2023 may reflect a change of measure.
         - Medical graduates per 100,000 people were 7.5 in Britain and 11.2 in Germany in 2000. In 2022 Britain trained 13.5, against 14.1 in the Netherlands, 13.9 in Sweden, 13.2 in Spain, 12.5 in Germany and 11.9 in France, so "about as many as its neighbours". "Has not made up the doctors it lacked" reads the 2024 stock, 3.49 per 1,000 against Germany's 4.75.
         - The share trained abroad does not track training alone. Canada trains about half as many per person as Britain and relies less on doctors from abroad (24.6%), and every English-speaking country on the chart (Ireland 43.4%, New Zealand 42.4%, the UK 38.3%, Australia 31.4%, the US 25.0%, Canada 24.6%) is above the OECD average of 19.6%. The card now concedes this in the text, and rests the step on the NHS plan's own figures and aim.
@@ -194,7 +196,7 @@ cards:
           - id: ons-2025-242000-extra-households-a-year
             highlight:
               - 'an average of 242,000 additional households per year'
-      - phrase: 'With no net migration, it would form less than half as many'
+      - phrase: 'with no net migration at all, England would already be adding enough homes'
         quotes:
           - id: ons-2025-household-projections-zero-migration-england-series
             highlight:
@@ -213,11 +215,21 @@ cards:
             highlight: the literature generally suggests positive but relatively small effects
       - phrase: "building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16"
         href: "#chart-net-additional-dwellings/building-peaked-before-migration"
+      - phrase: 'That would still be true if net migration settled at about 108,500'
+        quotes:
+          - id: ons-2025-low-migration-variant-108500
+            highlight:
+              - 'This has a lower long-term net migration total of 108,500 per year'
+          - id: ons-2025-household-projection-migration-variants
+            highlight:
+              - 'E92000001 | ENGLAND | 25958408 | 26233056 | 26233056 | 26645597 | 25744716'
     verification:
       status: verified
-      textHash: "0d5e2c3bc192"
+      textHash: "7a15ec47a6ae"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens with its own point.'
+        - 'Argue the point (2026-12-22): a hostile reader asked what happens if migration stays lower than the main projection. On the low projection England would form about 220,000 households a year, still more than 208,600 homes. With none it would form about 113,000.'
         - 'Hostile review (2026-12-21): the low-migration figure was a ten-year average that included the record arrivals of 2022 to 2024, so it did not show what England needs once migration is low. Less than half: about 113,000 a year, the rise from 23,540,824 to 24,670,656 households over ten years.'
         - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.
         - Building peaked at 248,590 net additional homes in 2019-20. The 208,600 of 2024-25 is the lowest since 2015-16 (195,530). The card no longer says building fell "every year" from 2021-22, since the 2022-23 fall was 170 homes, nor ties the fall to the migration peak, since most of it came after net migration began to fall.
@@ -227,6 +239,15 @@ cards:
         - "Hostile review (2026-12-21): the heading claimed a past failure, but England's homes grew faster than its households from 2001 to 2022 (Live Table 104 and ONS household estimates), so it now claims only that building falls short of projected growth. The 220,000 is an average over a period in which net migration is still falling."
   - heading: "So train doctors, pay carers, and build homes"
     citations:
+      - phrase: 'Public spending on adult social care in England has risen since 2019/20'
+        quotes:
+          - id: health-foundation-2025-social-care-age-adjusted-spending
+            highlight:
+              - 'having risen by around 3.7% per year in real terms since 2019/20'
+      - phrase: 'In July 2025 that route closed to new recruits'
+        quotes:
+          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
+            highlight: the closure of the Health and Care Worker visa route to new overseas applicants from July 2025
       - phrase: 'even with no net migration, England would form more than a million new households by 2032'
         quotes:
           - id: ons-2025-household-projections-zero-migration-england-series
@@ -242,11 +263,11 @@ cards:
             highlight:
               - Higher pay across the rest of the UK is a prerequisite to attract and retain workers in social care.
               - We therefore recommend that the Government introduces a fully funded minimum rate of pay for care workers in England that is above the NLW, where care is being provided through public funds.
-      - phrase: "Allowing for an ageing population, public spending on adult social care in England was lower in 2023/24 than in 2009/10"
+      - phrase: "allowing for an ageing population, it was still lower in 2023/24 than in 2009/10"
         quotes:
           - id: health-foundation-2025-social-care-age-adjusted-spending
             highlight: After adjusting for age, spending was 2.6% lower in real terms in 2023/24 than in 2009/10.
-      - phrase: "Care has coped as recruitment abroad slowed"
+      - phrase: "vacancies have fallen as recruitment abroad slowed"
         quotes:
           - id: skills-for-care-2026-vacancy-rate-down-to-6-1-percent
             highlight: Since then, the rate has steadily decreased to 6.1% in 2025/26, one percentage point lower than in 2018/19.
@@ -266,9 +287,10 @@ cards:
             highlight: Between 2024/25 and 2025/26, the number of filled posts increased by around 22,000 and the number of vacant posts decreased by around 11,500. During the same period, 30,000 staff arrived from outside the UK to work in the sector.
     verification:
       status: verified
-      textHash: "1d7f09e9f4d5"
+      textHash: "75f089d7d995"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says that care spending has risen lately, and that the route care still relied on is now closed.'
         - The NHS plan covers England. The pay remedy is what the Migration Advisory Committee recommended, a fully funded minimum rate for care workers above the legal minimum where care is publicly funded.
         - '"That needs new money" replaces the earlier claim that Britain already spends about as much as Germany or France, which contradicted "underfunded" and had no source for a wage floor redirecting existing money. The Health Foundation''s age-adjusted figure and the Homecare Association''s council rates are the baseline. The Homecare Association speaks for homecare providers, and its minimum price is its own calculation; the text says "homecare" and attributes the shortfall to what providers need.'
         - 'The care paragraph no longer says it is "too early to tell": recruitment of care workers from abroad had fallen steeply well before the July 2025 closure, and the latest year already shows care coping without hiring Britons. Vacancies fell to 6.1% in 2025/26, while posts filled by British workers fell by 40,000 that year and 30,000 recruits still arrived. The Institute for Government finds the workforce''s growth since 2021/22 "entirely dependent on international recruitment".'
