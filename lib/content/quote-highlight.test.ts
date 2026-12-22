@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { findPassage, highlightQuote, isTableQuote, markPassages, tableExcerpt } from './quote-highlight';
+import { findPassage, highlightQuote, isTableQuote, markPassages, tableExcerpt, quoteExcerpt } from './quote-highlight';
 
 const picked = (parts: ReturnType<typeof highlightQuote>) => parts.filter(part => part.key).map(part => part.text.trim());
 
@@ -53,4 +53,24 @@ test('a table quote is cut to its header and the rows a passage falls in', () =>
   assert.equal(tableExcerpt(table, ['United Kingdom | 13 | 1']), 'Requests by state\nSTATE | REFUSED | GRANTED\n…\nUnited Kingdom | 13 | 1\n…');
   assert.equal(tableExcerpt(table, ['Requests by state']), table, 'a passage in no row leaves the table whole');
   assert.equal(tableExcerpt('Not a table. It has | one bar.', ['one bar']), 'Not a table. It has | one bar.');
+});
+
+test('a long quote is cut to the sentences holding its key words, with an ellipsis for each run left out', () => {
+  const filler = 'This sentence only sets the scene, and says nothing that the claim rests on at all.';
+  const quote = `${filler} Turnout rose by two points. ${filler} ${filler} Costs fell in every county. ${filler}`;
+  const excerpt = quoteExcerpt(markPassages(quote, ['rose by two points', 'Costs fell']));
+  assert.equal(excerpt.map(part => part.text).join(''), '… Turnout rose by two points. … Costs fell in every county. …');
+  assert.deepEqual(excerpt.filter(part => part.key).map(part => part.text), ['rose by two points', 'Costs fell']);
+});
+
+test('a short quote, and a long one with no key words, are shown whole', () => {
+  const short = markPassages('Turnout rose. Costs fell.', ['Costs fell']);
+  assert.equal(quoteExcerpt(short), short);
+  const unmarked = markPassages('Nothing here is picked out. '.repeat(20), []);
+  assert.equal(quoteExcerpt(unmarked), unmarked);
+});
+
+test('a gap the quote marks itself is not marked twice', () => {
+  const quote = `Turnout rose by two points. … ${'This sentence says nothing that the claim rests on at all. '.repeat(6)}`.trim();
+  assert.equal(quoteExcerpt(markPassages(quote, ['rose by two points'])).map(part => part.text).join('').trim(), 'Turnout rose by two points. …');
 });

@@ -3,7 +3,7 @@
 import { Fragment, type ReactNode } from 'react';
 import { listTopicSlugs, loadTopic } from './load';
 import { topicQuotes } from './figure-props';
-import { featuredSlides, slideCitations, viewpointWalkthrough } from './walkthrough';
+import { cardExcerpts, featuredSlides, slideCitations, viewpointWalkthrough } from './walkthrough';
 import { ChartSources } from '@/components/topic/chart-sources';
 import { panelCharts } from '@/components/topic/fact-figures';
 import { SlideChart } from '@/components/topic/slide-chart';
@@ -27,13 +27,14 @@ export async function rowCharts(slug: string, kind: 'viewpoint' | 'featured', id
     const viewpoint = topic.viewpoints.find(v => v.id === id);
     if (!viewpoint) return [];
     const { steps } = viewpointWalkthrough(topic, viewpoint);
-    return steps.map(({ cardVisual }, i) => {
+    return steps.map((step, i) => {
+      const { cardVisual } = step;
       if (!cardVisual) return null;
       const { chart, picked } = cardVisual;
       return (
         <Fragment key={i}>
           {/* A card picks out the rows its point rests on: the speakers of its quotes, the events of its timeline. */}
-          <SlideChart slide={chart} fit="card" page={page} picked={picked} />
+          <SlideChart slide={chart} fit="card" page={page} picked={picked} excerpts={cardExcerpts(topic, viewpoint, step)} />
           <ChartSources fact={chart.fact} numbers={slideCitations(chart.fact, chart)} />
         </Fragment>
       );

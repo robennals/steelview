@@ -1182,7 +1182,16 @@ function citationErrors(topic: Topic, factById: Map<string, Fact>): string[] {
  */
 function highlightErrors(topic: Topic): string[] {
   const quotes = new Map((topic.quotes ?? []).map(q => [q.id, q]));
-  return topic.viewpoints.flatMap(v => citedQuotes(v.body).flatMap(({ ids, phrase }) => {
+  const onVisuals = topic.viewpoints.flatMap(v => [...(v.visuals ?? [])].flatMap(([heading, { cite, highlights = {} }]) => {
+    const where = `viewpoint ${v.id}: "${heading}"'s visual`;
+    const shown = cite.startsWith('#quote-') ? cite.slice('#quote-'.length).split(',') : [];
+    return Object.entries(highlights).flatMap(([id, passages]) => {
+      const quote = quotes.get(id);
+      if (!quote || !shown.includes(id)) return [`${where} highlights quote ${id}, which it does not show`];
+      return [passages].flat().filter(passage => !findPassage(quote.quote, passage)).map(passage => `${where} highlights "${passage}", which is not in quote ${id}`);
+    });
+  }));
+  const onCitations = topic.viewpoints.flatMap(v => citedQuotes(v.body).flatMap(({ ids, phrase }) => {
     const chosen = v.highlights?.get(citationKey(ids, phrase));
     const where = `viewpoint ${v.id}: "${phrase}"`;
     const errors: string[] = [];
@@ -1206,6 +1215,7 @@ function highlightErrors(topic: Topic): string[] {
     }
     return errors;
   }));
+  return [...onVisuals, ...onCitations];
 }
 
 export function evidenceErrors(topic: Topic): string[] {

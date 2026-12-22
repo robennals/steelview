@@ -19,6 +19,13 @@ cards:
       cite: "#quote-tabellini-2010-culture-causes-regional-development,putterman-weil-2010-ancestry-predicts-income"
       kind: quotes
       title: What the sources say
+      highlights:
+        tabellini-2010-culture-causes-regional-development:
+          - "Does culture have a causal effect on economic development? The data on European regions suggest that it does."
+          - "strongly correlated with current regional economic development, after controlling for contemporaneous education, urbanization rates around 1850 and national effects"
+        putterman-weil-2010-ancestry-predicts-income:
+          - "much better predictive power for current GDP when one looks at the ancestors of the people who currently live in a country than when one considers the history on that country’s territory"
+          - "a question on which we can only speculate at this point"
     citations:
       - phrase: "countries with a mix of origins tend to be richer"
         quotes:
@@ -42,6 +49,15 @@ cards:
       cite: "#quote-fernandez-fogli-2009-second-generation-work-and-fertility,algan-cahuc-2010-trust-inherited-by-country-of-origin,alesina-giuliano-nunn-2013-children-of-immigrants-gender-roles"
       kind: quotes
       title: What the sources say
+      highlights:
+        fernandez-fogli-2009-second-generation-work-and-fertility:
+          - "Culture is proxied with past female labor force participation and total fertility rates from the woman's country of ancestry."
+          - "the cultural proxies have positive significant explanatory power even after controlling for education and spousal characteristics"
+        algan-cahuc-2010-trust-inherited-by-country-of-origin:
+          - "inherited trust of descendants of US immigrants is significantly influenced by the country of origin"
+          - "trust inherited by fourth generation immigrants"
+          - "This does not mean that these beliefs are completely invariant though."
+        alesina-giuliano-nunn-2013-children-of-immigrants-gender-roles: "those with a heritage of traditional plough use exhibit less equal beliefs about gender roles today"
     citations:
       - phrase: "among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries"
         quotes:
@@ -195,6 +211,17 @@ cards:
       cite: "#quote-alexis-jay-2014-rotherham-pakistani-population-3-percent,crowther-2022-names-unreliable-guide-to-ethnicity,casey-2025-british-pakistani-men-convicted,casey-2025-greater-manchester-suspects-twice-as-asian"
       kind: quotes
       title: What the sources say
+      highlights:
+        alexis-jay-2014-rotherham-pakistani-population-3-percent:
+          - "3.1% of the Borough population"
+          - "the majority of known perpetrators were of Pakistani heritage"
+        crowther-2022-names-unreliable-guide-to-ethnicity: "the majority of CSE suspects in Telford during my Terms of Reference were men of southern Asian heritage"
+        casey-2025-british-pakistani-men-convicted:
+          - "predominantly of British Pakistani ethnicity"
+          - "predominantly Pakistani ethnicity"
+        casey-2025-greater-manchester-suspects-twice-as-asian:
+          - "more than twice as likely to be of Asian ethnicity compared to the proportion of the Asian population in the area"
+          - "the Greater Manchester data has recorded ethnicity for all suspects"
     citations:
       - phrase: "ethnicity isn't recorded for two-thirds of perpetrators"
         quotes:

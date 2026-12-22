@@ -322,6 +322,11 @@ test('a quote citation must say what of each quote backs it, in the quote\'s own
   assert.deepEqual(await problems('It is higher in the first group', 'It is lower in the first group'), [
     'viewpoint one: "Alpha is higher in the first group" highlights "It is lower in the first group", which is not in quote alpha-study',
   ]);
+  // The words a card of quotes picks out are held to the same rule, and only for quotes it shows.
+  const visual = (highlights: string) => problems('      cite: "#chart-alpha/first-group-higher"\n      kind: comparison\n      title: Alpha by group\n', `      cite: "#quote-alpha-study"\n      kind: quotes\n      title: What the sources say\n      highlights:\n        ${highlights}\n`);
+  assert.ok((await visual('alpha-study: "It is lower"')).some(e => e.endsWith("'s visual highlights \"It is lower\", which is not in quote alpha-study")));
+  assert.ok((await visual('beta-note: "Beta"')).some(e => e.endsWith("'s visual highlights quote beta-note, which it does not show")));
+  assert.ok(!(await visual('alpha-study: "Alpha is established."')).some(e => e.includes('visual highlights')));
   const root = await fixtureCopy();
   const dir = path.join(root, 'example', 'viewpoints');
   await writeFile(path.join(dir, 'one.md'), (await readFile(path.join(dir, 'one.md'), 'utf8')).replace('Alpha is higher in the first group', 'Alpha is higher in the first group, at 70%'));
