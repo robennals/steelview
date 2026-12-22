@@ -39,7 +39,7 @@ figure:
     - where: US states before the secret ballot
       when: Before 1888
       says:
-        value: 'Attempts to standardise ballots "were easily thwarted — the vote buyer could simply place a ballot in the hands of the bribed voter and watch until he placed it in the polling box"'
+        value: 'Attempts to standardize ballots "were easily thwarted — the vote buyer could simply place a ballot in the hands of the bribed voter and watch until he placed it in the polling box"'
         sources:
           - 1
     - where: 'Louisville, Massachusetts, New York'

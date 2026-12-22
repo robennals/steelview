@@ -80,7 +80,7 @@ figure:
     - text: USPS v. California (stay denied)
       date: 14 Sep 2026
       says:
-        value: The Postal Service rule stays blocked for 2026; two dissenters say "Congress may create such rules" and may authorise the Postal Service to
+        value: The Postal Service rule stays blocked for 2026; two dissenters say "Congress may create such rules" and may authorize the Postal Service to
         sources:
           - 8
           - 9
@@ -112,7 +112,7 @@ The Court held, 5–4, that "nothing in the federal election-day statutes requir
 
 It pointed to Congress: "If varied deadlines for ballot receipt similarly call for a national solution, the American people must choose it through their elected representatives." It did "not consider the scope of Congress's authority". [11](#source-holdings-11)
 
-### *Watson* recognised a reason states give for Election Day deadlines {#holdings--watson-appearance-of-fraud}
+### *Watson* recognized a reason states give for Election Day deadlines {#holdings--watson-appearance-of-fraud}
 
 The Court noted that legislatures "may have shared plaintiffs' view that an election-day deadline avoids the appearance of fraud from late-arriving ballots". [13](#source-holdings-13) It also read UOCAVA as confirming that "States have the power to set the date by which they must be received". [12](#source-holdings-12)
 

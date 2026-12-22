@@ -60,7 +60,7 @@ figure:
       method: Nationally representative survey, with regression analysis
       asked: Whether voters believe their ballot choices are kept secret
       finding:
-        value: '25 per cent did not believe their choices are kept secret; social forces had "a greater effect on vote choices among people who doubt the formal secrecy of the ballot"'
+        value: '25 percent did not believe their choices are kept secret; social forces had "a greater effect on vote choices among people who doubt the formal secrecy of the ballot"'
         sources:
           - 3
       mode: Any
@@ -109,7 +109,7 @@ observationMarks:
 ---
 ## Observations {#privacy-surveys--observations-privacy-surveys}
 
-### Doubts about secrecy change behaviour {#privacy-surveys--secrecy-doubts-matter}
+### Doubts about secrecy change behavior {#privacy-surveys--secrecy-doubts-matter}
 
 Letters assuring people their ballot was secret raised turnout by an estimated 3.4 percentage points among people who had never voted. [2](#source-privacy-surveys-2) People who doubt secrecy are more swayed by social pressure in how they vote. [3](#source-privacy-surveys-3)
 

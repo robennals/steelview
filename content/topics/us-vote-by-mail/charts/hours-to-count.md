@@ -45,4 +45,4 @@ MIT's 2020 study found counts slower where states had "large volumes of mail bal
 
 ### Experts rate the US count well {#hours-to-count--experts-rate-count-strong}
 
-The Electoral Integrity Project's expert survey of the 2024 election rated "the counting, results and procedural aspects" strong, while overall US scores fell. [2](#source-hours-to-count-2) It measures experts' judgement of the process, not public confidence (see [confidence and disputed results](#chart-pre-election-confidence-by-party)).
+The Electoral Integrity Project's expert survey of the 2024 election rated "the counting, results and procedural aspects" strong, while overall US scores fell. [2](#source-hours-to-count-2) It measures experts' judgment of the process, not public confidence (see [confidence and disputed results](#chart-pre-election-confidence-by-party)).

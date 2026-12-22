@@ -40,7 +40,7 @@ series:
       source: 3
     - period: '2021'
       label: 'Georgia SB 202: ID number replaces signature matching'
-      note: 'Absentee applications and ballots are checked against a licence or state ID number instead of a signature.'
+      note: 'Absentee applications and ballots are checked against a license or state ID number instead of a signature.'
       source: 8
     - period: '2022-03'
       label: 'Texas primary under SB 1: 12.38% rejected'

@@ -126,9 +126,9 @@ In Wisconsin, Michigan and Washington, more mail ballots arrived too late in 202
 
 Washington, an all-mail state with a grace period, shows that late rejections happen under postmark rules as well as under Election Day deadlines. [3](#source-late-ballots-3) [1](#source-late-ballots-1)
 
-### Since 2024 the Postal Service has postmarked mail at regional centres {#late-ballots--postal-delays-and-postmarks}
+### Since 2024 the Postal Service has postmarked mail at regional centers {#late-ballots--postal-delays-and-postmarks}
 
-The Postal Service says more than 95% of mail ballots have arrived on time in recent elections. [3](#source-late-ballots-3) Since 2024 it postmarks mail at regional centres rather than where it is posted, which the reporting says has "particularly affected" states that rely on postmarks. [3](#source-late-ballots-3)
+The Postal Service says more than 95% of mail ballots have arrived on time in recent elections. [3](#source-late-ballots-3) Since 2024 it postmarks mail at regional centers rather than where it is mailed, which the reporting says has "particularly affected" states that rely on postmarks. [3](#source-late-ballots-3)
 
 ### In Nevada the lead changed on ballots that arrived by Election Day {#late-ballots--nevada-2024-lead-change}
 

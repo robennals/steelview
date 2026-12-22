@@ -88,7 +88,7 @@ observationMarks:
 ---
 ## Observations {#uk-election-courts--observations-uk-election-courts}
 
-### British election courts found organised postal fraud and voided elections {#uk-election-courts--uk-election-courts}
+### British election courts found organized postal fraud and voided elections {#uk-election-courts--uk-election-courts}
 
 In Birmingham in 2005 a judge found "literally thousands of votes" falsified, calling the problem "universal". [2](#source-uk-election-courts-2) Election courts voided a Woking ward election in 2013 and Tower Hamlets' 2014 mayoral election. [2](#source-uk-election-courts-2) [3](#source-uk-election-courts-3) Slough's 2008 case was register fraud rather than postal fraud. [2](#source-uk-election-courts-2)
 
@@ -100,6 +100,6 @@ It responded by requiring a signature and date of birth (2006), banning campaign
 
 The Electoral Commission found "no evidence of large-scale electoral fraud" in 2019–2023: 11 convictions from 1,462 allegations of every kind. [7](#source-uk-election-courts-7) Like all detected counts, these are a floor (see [the US fraud report](#chart-absentee-and-impersonation-cases/detected-fraud-is-a-floor)).
 
-### After Britain let anyone vote by post, a court found thousands of postal votes falsified {#uk-election-courts--uk-fraud-under-on-demand}
+### After Britain let anyone vote by mail, a court found thousands of postal votes falsified {#uk-election-courts--uk-fraud-under-on-demand}
 
 The Tower Hamlets election court wrote that "postal voting on demand made personation once again viable". [3](#source-uk-election-courts-3) The Birmingham judgment of 2005 had found "literally thousands of votes" falsified, perhaps half of the winners' votes in two wards. [2](#source-uk-election-courts-2)

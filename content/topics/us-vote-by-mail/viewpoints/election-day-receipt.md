@@ -2,65 +2,57 @@
 name: Ballots in by Election Day
 draft: ai
 ---
-Ballots should arrive by Election Day, so the count can close without waiting on the post.
+Mail ballots should have to arrive by Election Day, so that the count can finish without waiting for the mail.
 
-### Ballots that arrive after Election Day have been fought over up to the Supreme Court
+### Ballots that arrive after Election Day lead to court fights
 
-Fifteen states count ordinary mail ballots that arrive after Election Day, and Washington counts them up to 20 days late. Such ballots have ended up in court.
+Fifteen states count ordinary mail ballots that arrive after Election Day. Washington counts them up to 20 days late.
 
-- **Pennsylvania.** In 2020, Pennsylvania's top court, not its lawmakers, extended the deadline by three days. The 10,097 ballots that came in late were kept apart on a Supreme Court justice's order, and fought over into 2021, though they were far fewer than the winner's 81,000-vote margin.
-- **Mississippi.** Mississippi's five-day window was challenged until the Court ruled in 2026 that federal law allows it.
+- **Pennsylvania.** In 2020, the state's top court, not its lawmakers, gave ballots three extra days to arrive. A Supreme Court justice ordered the 10,097 late ballots to be kept apart, and the fight over them lasted into 2021. They were far fewer than the winner's 81,000-vote margin. But in a closer race they could have mattered.
+- **Mississippi** allows five extra days. That was challenged until the Supreme Court ruled in 2026 that federal law allows it.
 
-So as long as late ballots can still arrive, a close race can't be settled, and the loser has a ready reason to go to court.
+While late ballots can still arrive, a close race can't be settled, and the loser has an obvious reason to go to court.
 
-### Slow counts make people trust the result less
+### People trust a result less when the count is slow
 
-A long count costs trust.
+In a survey experiment, some people were told that a race took six days to call. They trusted the result less than people who were told nothing. The drop among Republicans was almost three times as big as among Democrats.
 
-In a survey experiment, people told that a race took six days to call trusted the result less than people told nothing, and the drop among Republicans was almost three times that among Democrats.
+Explaining the count in advance helps, but it doesn't fix the problem. Some people first watched a short video on how votes are counted. Hearing about the delay still cut their trust by five points.
 
-Explaining the count in advance narrowed the drop but didn't remove it. Among people first shown a short video on how votes are counted, hearing of the delay still cut trust by five points.
+So it's worth explaining a slow count, but it would be better to finish the count sooner.
 
-Explaining helps, but a count that ends sooner gives people less to doubt.
+### The simplest rule is that ballots must arrive before the polls close
 
-### A ballot should be in by the time the polls close
+It's easy to check whether a ballot has arrived by the time the polls close. It's harder to know when it was mailed.
 
-The clearest deadline is one every official can check: the ballot is in when the polls close.
+Postmarks used to answer that, but they're no longer reliable. Since 2024, the Postal Service has stamped mail when it reaches a regional center, not where it's mailed. So a ballot mailed on time can end up with a late postmark.
 
-A postmark no longer shows when a ballot was posted. Since 2024 the Postal Service has stamped mail when it reaches a regional centre, not where it is posted, so a ballot posted on time can carry a late postmark.
+The Supreme Court has left this choice to lawmakers. It called "election fraud and its appearance" serious issues for them to settle. It also noted that lawmakers may think an Election Day deadline "avoids the appearance of fraud from late-arriving ballots".
 
-The Supreme Court left the deadline to lawmakers, and called "election fraud and its appearance" serious issues for them to settle. The Court noted that lawmakers may share the view that an Election Day deadline "avoids the appearance of fraud from late-arriving ballots".
+### Most states already require ballots to arrive by Election Day
 
-### Most states require ballots by Election Day, and three went back to it in 2025
+This is already the normal rule. In 2020, 21 states counted late ballots. Now 15 do, compared with 13 in 2016. North Dakota, Ohio and Utah all went back to an Election Day deadline in 2025.
 
-This is the common rule. The number of states counting late ballots peaked at 21 in 2020 and is down to 15, against 13 in 2016. North Dakota, Ohio and Utah went back to an Election Day deadline in 2025.
+Late ballots aren't simply a blue-state rule. The states that still count them include Texas, Alaska and Mississippi as well as California and New York.
 
-Neither party owns the late-ballot rule: the states still counting late ballots include Texas, Alaska and Mississippi as well as California and New York.
+### States would need to help voters get their ballots in on time
 
-### Some voters would have to post earlier, so states owe them time and other ways to return a ballot
+An earlier deadline has a real cost. In every general election since 2016, late arrival has caused between 12.1% and 26.9% of mail ballot rejections, and an earlier deadline would probably add to them. In Nevada in 2024, about 2% of mail ballots reached its two biggest counties in the four days after Election Day.
 
-Late arrival caused 12.1% to 26.9% of rejected mail ballots in each general election since 2016, and an earlier deadline would add to them.
+Slower mail makes this worse. In 2026 primaries, late rejections nearly doubled in Michigan, which has an Election Day deadline. Late ballots also rose in Washington, even though it gives them extra time.
 
-In Nevada in 2024, ballots reaching its two biggest counties in the four days after Election Day were about 2% of its mail ballots.
+So states with this deadline should send ballots out early, provide drop boxes, and tell voters clearly when to mail their ballots.
 
-Slower mail adds to the cost: in 2026 primaries, late rejections nearly doubled in Michigan, an Election Day state, and late ballots rose in Washington, grace period and all. Late ballots were their smallest share of rejections in 2020, when the most states had grace periods, though much else changed that year too.
+### Big states can count most of their votes within a day
 
-So states with this deadline owe voters early ballots, drop boxes and plain word of when to post.
+Texas and Florida each counted more than ten million votes in about a day. In 2024, five of the seven swing states counted 95% of their vote within nine hours of polls closing.
 
-### Big states show most of the vote can be counted within hours
+Researchers found that counts were slower in states that had more mail ballots, didn't let officials prepare them early, or let ballots arrive after Election Day.
 
-A fast count is possible even with millions of ballots. Texas and Florida each counted more than ten million votes in about a day. In 2024, five of the seven swing states counted 95% of their vote within nine hours of polls closing.
+A deadline isn't enough on its own. Arizona requires ballots by Election Day and prepares them early, but it still took about six days to count 95% of its vote. What a deadline does do is let the count end. No state can finish while ballots it has to count may still be in the mail.
 
-Researchers found counts were slower where states had more mail ballots, barred preparing them early, or let them arrive after Election Day.
+### So every state should require ballots to arrive by the time polls close
 
-A deadline alone isn't enough. Arizona requires ballots by Election Day and prepares them early, yet took about six days to count 95% of its vote.
+State lawmakers should require mail ballots to arrive by the time polls close, and they should tell voters clearly when to mail them. They should also let officials prepare mail ballots before Election Day, which speeds up the first few hours of the count.
 
-But a deadline does fix the end of the count. No state can finish before its last ballot may arrive.
-
-### So each state should require ballots by poll close, and count fast
-
-Each state's lawmakers should require mail ballots to arrive by the time polls close, and tell voters plainly when to post them. They should let officials prepare mail ballots before Election Day, which speeds the first hours of the count.
-
-Some voters who now post on Election Day would have to post earlier, or use a drop box.
-
-In return, the count can end once the ballots in hand are counted, instead of waiting days for the post. And early processing puts more of the result out on election night.
+Some people who now mail their ballot on Election Day would have to mail it earlier or use a drop box. We think that's a fair thing to ask. In return, officials could finish once they had counted the ballots they already had, instead of waiting days for the mail.

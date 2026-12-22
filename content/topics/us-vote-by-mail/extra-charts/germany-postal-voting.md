@@ -5,7 +5,7 @@ sources:
   - german-constitutional-court-2013-postal-voting-upheld
 series:
   title: 'Germany: postal voting'
-  subtitle: 'Share of Bundestag voters who voted by post, 1957–2025'
+  subtitle: 'Share of Bundestag voters who voted by mail, 1957–2025'
   description: >-
     Voters who cast their vote with a postal-ballot certificate, as a share of all voters, at every federal (Bundestag) election since 1957.
   periodLabel: Bundestag election
@@ -32,7 +32,7 @@ series:
       source: 1
   readings:
     - id: germany-postal-share
-      label: Share of voters voting by post
+      label: Share of voters voting by mail
       unit: percent
       valueLabel: '% of all voters'
       note: >-
@@ -66,7 +66,7 @@ observationMarks:
 ---
 ## Observations {#germany-postal-voting--observations-germany-postal-share}
 
-### Germany cast almost half its 2021 vote by post, after decades of growth {#germany-postal-voting--germany-postal-share-rose}
+### Germany cast almost half its 2021 vote by mail, after decades of growth {#germany-postal-voting--germany-postal-share-rose}
 
 Germany's postal share rose from about one voter in twenty in 1957 to more than a quarter in 2017, and jumped to almost half in 2021. [2](#source-germany-postal-voting-2) It fell back in 2025; the source gives no reasons for either move.
 
@@ -78,7 +78,7 @@ Since 2008 German voters have not had to give a reason. The Constitutional Court
 
 ### About this report's data {#germany-postal-voting--about}
 
-**What is measured.** How many countries allow postal voting (IDEA), how much of the vote is cast by post in Germany and the UK (official series), what Britain's and France's governments and courts found, and survey measures of who is present when a mail ballot is filled in.
+**What is measured.** How many countries allow postal voting (IDEA), how much of the vote is cast by mail in Germany and the UK (official series), what Britain's and France's governments and courts found, and survey measures of who is present when a mail ballot is filled in.
 
 **Comparators.** IDEA's full coded set is used, not a hand-picked group. Germany and the UK are charted because they publish official long-run postal series; Switzerland has no national series.
 

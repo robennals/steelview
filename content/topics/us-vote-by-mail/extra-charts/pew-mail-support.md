@@ -9,7 +9,7 @@ series:
   title: 'Support for letting anyone vote by mail'
   subtitle: 'US adults and each party, Pew surveys, 2020–2025'
   description: >-
-    Share of US adults who favour "allowing any voter to vote by mail if they want to", in every Pew survey that asked it. Republicans and Democrats include independents who lean to each party.
+    Share of US adults who favor "allowing any voter to vote by mail if they want to", in every Pew survey that asked it. Republicans and Democrats include independents who lean to each party.
   periodLabel: 'Survey fieldwork month'
   coverage:
     from: '2020-04'
@@ -24,9 +24,9 @@ series:
   source: pew-2025-mail-voting-support-topline
   readings:
     - id: pew-mail
-      label: 'Favour letting any voter vote by mail'
+      label: 'Favor letting any voter vote by mail'
       unit: percent
-      valueLabel: '% who favour'
+      valueLabel: '% who favor'
       lines:
         - name: All adults
           points: [{period: '2020-04', value: 70}, {period: '2024-01', value: 57}, {period: '2025-08', value: 58}]

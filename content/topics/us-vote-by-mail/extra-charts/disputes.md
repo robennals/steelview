@@ -98,7 +98,7 @@ These are prominent recent cases in which a losing side challenged a result, not
 
 ### Mail ballots were central in the three most recent disputes {#disputes--mail-central-in-recent-disputes}
 
-The 2020 dispute followed months of questioning mail voting, Arizona's centred on signature checks of mail ballots, and Bridgeport's on absentee ballots in drop boxes (see the timeline). [1](#source-disputes-1) [9](#source-disputes-9) [10](#source-disputes-10) The three earlier disputes were about a recount, irregularities at the polls and the voter rolls.
+The 2020 dispute followed months of questioning mail voting, Arizona's centered on signature checks of mail ballots, and Bridgeport's on absentee ballots in drop boxes (see the timeline). [1](#source-disputes-1) [9](#source-disputes-9) [10](#source-disputes-10) The three earlier disputes were about a recount, irregularities at the polls and the voter rolls.
 
 ### Every dispute ended with the original winner in office {#disputes--every-dispute-resolved}
 
