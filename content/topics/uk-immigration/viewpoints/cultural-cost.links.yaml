@@ -33,16 +33,18 @@ cards:
             highlight:
               - 'Culture is measured by indicators of individual values and beliefs, such as trust and respect for others'
               - 'The exogenous component of culture due to history is strongly correlated with current regional economic development'
-      - phrase: 'Korea was split in two with very different institutions'
+      - phrase: 'those economists point to Korea, one people split in two with very different institutions, as evidence that institutions matter in their own right'
         quotes:
           - id: acemoglu-johnson-robinson-2005-institutions-fundamental-cause
             highlight:
+              - 'We first document the empirical importance of institutions'
               - 'the division of Korea into two parts with very different economic institutions'
     verification:
       status: verified
-      textHash: "4167acdcb16c"
+      textHash: "4c959dee6556"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a hostile reader found that the step never said a weaker culture could weaken Britain, which the argument needs. It now does. The outcome of the split in Korea is left out, because the abstract does not give it.'
         - 'Argue the point (2026-12-22): trimmed. The finding that countries with a mix of origins tend to be richer moved to the conclusion.'
         - 'Argue the point (2026-12-22): the editor decided that this is the main point and is stated without probably, with institutions added and land left out. No source tests culture and institutions together as the main cause. Acemoglu, Johnson and Robinson explain institutions by political power, not culture, and Korea is the clearest case against culture, so the text concedes it. The Putterman and Weil ancestry finding is no longer in the text.'
         - 'A card of quotes, so its claims are read off the three quotes it shows and carry no pills. (1) Tabellini (JEEA 2010): culture measured by trust, respect for others and confidence in self-determination; instrumented by 19th-century literacy and past political institutions; "strongly correlated with current regional economic development, after controlling for ... national effects"; the abstract opens "Does culture have a causal effect on economic development? The data on European regions suggest that it does." The text says "the study concludes culture is a cause" and "even within one country" (national effects controlled). The abstract is the RePEc copy, which RePEc says it took from another version of the paper; Oxford Academic''s page (read through a fetch tool; it blocks direct download) gives the same opening sentences and the same content. (2) Putterman and Weil: early-development indicators "have much better predictive power for current GDP when one looks at the ancestors of the people who currently live in a country than when one considers the history on that country''s territory"; quoted from the NBER working paper as revised October 2009, the last version before the QJE article (2010), whose full text is paywalled; RePEc''s summary of the published abstract says the same. The concession "the authors cannot say whether people carried culture, skills, institutions or something else" is their own: "we can only speculate", listing "human capital, cultures, genes, institutions, and languages". (3) Algan and Cahuc (AER 2010): "The differences in income per capita in developed countries, relative to Sweden, are overwhelmingly explained by differences in inherited trust"; the text says "most of the income gaps between rich countries and Sweden". Quoted from the authors'' own copy (it thanks four referees; the AER abstract on aeaweb.org matches it word for word); its PDF prints ligatures as symbols ("di¤erences"), restored in the quote.'
@@ -310,11 +312,6 @@ cards:
         - "Hostile review (2026-12-21): two points a rival would raise are now answered in the text: women born in Nigeria (68.1% in work, against 68.5% of UK-born women), and the four in five who say people get on."
   - heading: "So limit immigration from very different cultures to a pace Britain can integrate"
     citations:
-      - phrase: 'countries with a mix of origins tend to be richer'
-        quotes:
-          - id: putterman-weil-2010-mix-of-origins-predicts-higher-income
-            highlight:
-              - 'high within-country variance of early development also predicts higher income per capita'
       - phrase: "it lets ministers, and people they authorise, treat people differently by nationality or by ethnic or national origin in immigration"
         quotes:
           - id: legislation-2010-immigration-may-distinguish-by-nationality
@@ -343,9 +340,10 @@ cards:
             highlight: But in Nigeria, for example, acceptance of homosexuality is low among Christians and Muslims alike (6% and 8%, respectively).
     verification:
       status: verified
-      textHash: "ca782bb7b6f3"
+      textHash: "1e74962f6b97"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): cut the finding on mixed origins. Putterman and Weil found that a mix of levels of early development predicts higher income, which is narrower, and they warn against drawing policy from it.'
         - 'Argue the point (2026-12-22): a blind reader found the list of costs longer than the case, so it is shorter.'
         - 'The remedy is the editor''s main reason, at the level its holders argue it: limits on immigration from countries whose cultures differ most, to a pace Britain can integrate; not no immigration; exceptional contributors still come. Which countries, and what limits, are left to the government in one sentence. Cut this round as policy machinery: which countries fall short on which measure, thresholds and weights, limits that rise as groups fare better, data-collection demands, and settlement rules.'
         - 'Costs conceded and answered: (1) economics: the OBR''s March 2024 lower-migration scenario (net migration settling at 115,000 in 2028-29) has borrowing £19.9 billion higher with spending as planned, or £13.1 billion higher if services per person are held; answered with the case''s value ("Britain''s culture is worth that price"). (2) Some who would integrate well are turned away, since a country''s polls do not describe each of its people; the exceptional-contribution route covers only the most able. (3) Which groups: the limits would fall hardest on people from Eastern Europe, the Middle East, sub-Saharan Africa and South Asia (Pew: acceptance of homosexuality lower in Eastern Europe, Russia, Ukraine, the Middle East and sub-Saharan Africa; majorities in the African countries, India, Indonesia, Turkey and Lebanon agree men should have more right to a job; 87% in Pakistan rejected homosexuality in 2013). Answered: the measure is culture, not race or faith, shown by Nigeria, where Christians (6%) and Muslims (8%) alike seldom accept homosexuality.'

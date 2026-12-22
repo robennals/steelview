@@ -1,6 +1,6 @@
 ---
 title: "Whether good institutions depend on a shared culture"
-tension: "Everyone wants Britain's laws, courts and public life to stay strong. It is hard to tell how much they depend on the culture that built them, or how readily people from elsewhere take them up."
+tension: "Everyone wants Britain's laws, courts and public life to stay strong. It is hard to tell how much they depend on a shared culture, or how readily people from elsewhere take them up."
 kind: assumption
 divides: [cultural-cost, open-and-build]
 positions:

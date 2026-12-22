@@ -6,13 +6,13 @@ A country succeeds mainly because of its culture and institutions, which are dee
 
 ### A country's success comes mainly from its culture and institutions
 
-A country succeeds mainly because of its culture and institutions. The two are deeply interwoven, because institutions only work when people believe in them.
+Culture and institutions are deeply interwoven. We think institutions only work when people believe in them.
 
 Leading economists argue that differences in economic institutions are "the fundamental cause of differences in economic development". Culture matters too. European regions whose history left people with more trust and respect for others are richer today, even within the same country.
 
-Yes, Korea was split in two with very different institutions, and only the South became rich, though both began with one culture. But we think good institutions only last where the culture supports them.
+Yes, those economists point to Korea, one people split in two with very different institutions, as evidence that institutions matter in their own right. But we think good institutions only last where the culture supports them.
 
-British culture is daring, humble and tolerant, fond of eccentrics and willing to try new things. We think that culture, and the institutions it built, made Britain prosperous, safe and free, and are why people want to come here.
+British culture is daring, humble and tolerant, fond of eccentrics and willing to try new things. We think that culture, and the institutions it built, made Britain prosperous, safe and free, and are why people want to come here. If that culture weakened, we think that success could too.
 
 ### Part of a culture lasts for generations after people move
 
@@ -81,7 +81,7 @@ A people should be able to keep its culture and choose who joins it. So Britain 
 
 The Equality Act allows for this: it lets ministers, and people they authorise, treat people differently by nationality or by ethnic or national origin in immigration.
 
-Britain would still have immigration, and countries with a mix of origins tend to be richer. People with exceptional talent, such as leading scientists, doctors and founders of businesses, could come from anywhere. People from countries with cultures close to Britain's wouldn't face these limits.
+Britain would still have immigration. People with exceptional talent, such as leading scientists, doctors and founders of businesses, could come from anywhere. People from countries with cultures close to Britain's wouldn't face these limits.
 
 The limits would have costs.
 

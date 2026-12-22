@@ -60,7 +60,7 @@ States should keep the federal form's sworn statement of citizenship, which peop
 
 They should also check registrations, new and old, against government records, including passport records, before writing to anyone.
 
-If someone is still flagged after that, the state should ask them about it. If they don't answer, it should keep checking its own records, and leave them registered until it can prove they aren't a citizen. Anyone removed by mistake should be able to prove their citizenship at the polls, and vote.
+If someone is still flagged after that, the state should ask them about it. If they don't answer, it should keep checking records, and leave them registered until it can prove they aren't a citizen. Anyone removed by mistake should be able to prove their citizenship at the polls, and vote.
 
 Where states ask for ID at the polls, voters without it should be able to sign a sworn statement instead. Tennessee already allows this for voters who are too poor to pay for ID.
 
