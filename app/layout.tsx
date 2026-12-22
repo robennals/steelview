@@ -3,6 +3,7 @@ import Link from "next/link";
 import { fontVariables } from "./fonts";
 import { HydrationMarker } from "@/components/hydration-marker";
 import { SITE_URL } from "@/lib/site";
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -43,6 +44,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </div>
         </div>
         <HydrationMarker />
+        {/* Cookieless analytics (github.com/robennals/analytics): no cookies, no ids kept across visits. */}
+        <Script src="https://a.ennals.org/a.js" data-site="steelview" strategy="afterInteractive" />
       </body>
     </html>
   );
