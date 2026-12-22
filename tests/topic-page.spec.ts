@@ -434,8 +434,8 @@ test.describe('a slideshow viewpoint on a phone', () => {
     const deck = page.locator(`${SLIDES_VIEWPOINT} .sv-deck`);
     await expect(deck.locator('.sv-deck__outline')).toBeHidden();
     const card = deck.locator('.sv-deck__card').first();
-    await expect(card.locator('.sv-deck__heading')).toContainText('in real danger');
-    await expect(card.locator('.sv-deck__details')).toContainText('would face danger if sent back');
+    await expect(card.locator('.sv-deck__heading')).toContainText('are granted protection');
+    await expect(card.locator('.sv-deck__details')).toContainText('would be in danger if sent back');
     // One graph a card: a phone has room for no more.
     await expect(card.locator('.sv-chart')).toHaveCount(1);
     await expect(card.locator('.sv-chart__caption')).toContainText('Initial decisions on small-boat arrivals');
@@ -530,7 +530,7 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await row.locator('.sv-row__toggle').click(headCorner);
     await row.getByRole('button', { name: /^Point 4:/ }).click();
     const card = row.locator('.sv-deck__card').nth(3);
-    await expect(card.locator('.sv-deck__heading')).toContainText('Being refused asylum');
+    await expect(card.locator('.sv-deck__heading')).toContainText('refused asylum don\'t leave');
     await expect(card.locator('.sv-chart__caption')).toContainText('Asylum claims and later returns');
     // The share each year, as lines, from the first year of claims to the last.
     const graph = card.locator('.sv-chart__variant[data-variant="preview-portrait"]');
@@ -562,7 +562,7 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
   const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(7);
   await expect(card).toBeInViewport();
   await expect(card.locator('.sv-chart')).toHaveCount(0);
-  await expect(card.locator('.sv-deck__details')).toContainText('set resettlement numbers');
+  await expect(card.locator('.sv-deck__details')).toContainText('open more safe routes');
   await expect(card.locator('.sv-deck__prose')).toContainText('would still bar');
 });
 
@@ -681,7 +681,7 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await row.locator('.sv-row__toggle').click(headCorner);
   await row.locator('.sv-deck__outline-item').nth(4).click();
   const card = row.locator('.sv-deck__card').nth(4);
-  await expect(card.locator('.sv-deck__heading')).toContainText('Human-rights law stops removals');
+  await expect(card.locator('.sv-deck__heading')).toContainText('The ECHR stops Britain from removing');
   const quotes = card.locator('.sv-card-quotes');
   await expect(quotes.locator('.sv-chart__caption')).toContainText('What do the Home Office and others say human-rights law does to removals?');
   // Just the two Home Office quotes its links file names, stacked, and no slideshow within the slideshow.
