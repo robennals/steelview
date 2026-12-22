@@ -31,7 +31,7 @@ figure:
     - {date: "2024-07", title: "Pezeshkian, the field's one moderate, elected", category: "opening", source: 12}
     - {date: "2024-12", title: "Harsher hijab law shelved by the Supreme National Security Council", description: "\"most likely with the consent of Supreme Leader Ali Khamenei\"; its decisions \"require the Supreme Leader’s signature\".", category: "opening", source: 5}
     - {date: "2025-05", title: "Speaker told in writing the hijab law \"should not be enacted for the time being\"", category: "opening", source: 6}
-    - {date: "2025-12", title: "Organisers of a marathon where women ran unveiled arrested", category: "reversal", source: 4}
+    - {date: "2025-12", title: "Organizers of a marathon where women ran unveiled arrested", category: "reversal", source: 4}
     - {date: "2025-12", endDate: "2026-02", title: "Protest crackdown: 7,007 deaths by HRANA's count", description: "UN fact-finding mission: these acts \"amount to the crimes against humanity of murder, imprisonment, torture\".", category: "reversal", significance: "major", sources: [1, 2]}
     - {date: "2026-03-08", title: "Mojtaba Khamenei, the late Leader's son, named Leader", category: "succession", source: 7}
 observationMarks:

@@ -5,17 +5,30 @@
 summary:
   verification:
     status: verified
-    textHash: "49b2d725574c"
-    checkedAt: 2026-12-11
+    textHash: "4c268fa2bf42"
+    checkedAt: 2026-12-21
     notes:
-      - The cards back each part of the summary - photo ID (card 4), the records check (card 5), the safeguards that keep a flag from shutting out a citizen (card 6), and early voting (card 7). That Congress should pass it with votes from both parties is the conclusion's remedy, stated there as this viewpoint's judgement.
+      - The cards back each part of the summary - photo ID (card 4), the records check (card 5), the safeguards that keep a flag from shutting out a citizen (card 6), and early voting (card 7). That Congress should pass it with votes from both parties is the conclusion's remedy, stated there as this viewpoint's judgment.
 cards:
-  - heading: Many Americans doubt the count, and the doubt does not simply follow who won
+  - heading: Many Americans don't trust the vote count
     visual:
       cite: "#chart-not-at-all-confident/no-confidence-tripled"
       kind: series
       title: Not at all confident in the vote
     citations:
+      - phrase: 'In 2026, Republicans held the White House and Congress. Yet one survey found they trusted the honesty of elections less than Democrats did'
+        quotes:
+          - id: gallup-2026-49-percent-trust-honesty
+            highlight:
+              - 'In 2026, 63% of Democrats are confident in the honesty of elections, higher than either Republicans (37%) or political independents (35%).'
+              - 'despite Republicans controlling both the White House and Congress'
+      - phrase: 'another found the parties nearly level. Only 55% of Americans were confident'
+        quotes:
+          - id: pew-2026-55-percent-confident-midterms
+            highlight:
+              - 'A narrow majority of Americans (55%) are confident'
+              - '55% now say they have confidence the upcoming midterms will be conducted fairly and accurately.'
+              - '58% now express confidence in the fairness and accuracy of this year’s elections.'
       - phrase: The share with no confidence at all in the vote has roughly tripled in 20 years, to about one in five
         href: "#chart-not-at-all-confident/no-confidence-tripled"
       - phrase: Before the 2024 vote, the gap between the parties hit a record 56 points
@@ -28,40 +41,30 @@ cards:
             highlight: "During presidential election years, the nationwide confidence measure particularly reflects the well-known winner-loser effect, where supporters of the presidential winner experience a rise in confidence while supporters of the loser see a decline."
           - id: caltech-mit-2014-winners-more-confident
             highlight: "among those who voted for the winning candidate, confidence in one's own vote increases by about 20 percentage points after an election. Among those who voted for the loser, confidence declines slightly, by about 2 percentage points."
-      - phrase: the gap narrowed after Republicans won
+      - phrase: it narrowed after Republicans won
         quotes:
           - id: mit-election-lab-2025-confidence-gap-narrowed
             highlight:
               - "The partisan gap in confidence narrowed considerably."
               - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
-      - phrase: in 2026 Republicans again trusted elections' honesty less than Democrats did, though their party held the White House and Congress
-        quotes:
-          - id: gallup-2026-49-percent-trust-honesty
-            highlight: "In 2026, 63% of Democrats are confident in the honesty of elections, higher than either Republicans (37%) or political independents (35%). The World Poll has asked about party identification in the U.S. only since 2024, when there was a 55-percentage-point divide in confidence between Democrats and Republicans. This divide closed to just four points in 2025 but has reopened this year, despite Republicans controlling both the White House and Congress."
-      - phrase: On another 2026 measure the parties were nearly level, while confidence overall fell
-        quotes:
-          - id: pew-2026-55-percent-confident-midterms
-            highlight:
-              - "A narrow majority of Americans (55%) are confident that this November’s midterm elections will be conducted fairly and accurately – down from 61% ahead of the 2024 elections"
-              - "55% now say they have confidence the upcoming midterms will be conducted fairly and accurately."
-              - "58% now express confidence in the fairness and accuracy of this year’s elections."
     verification:
       status: verified
-      textHash: "17d810d21228"
-      checkedAt: 2026-12-18
+      textHash: "18cd0169f091"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into three short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("do not trust the count, and an election" became "don''t trust the count. And an election"); no figure or source changed, and the cited phrases are intact.'
         - Gallup's 2026 figures measure confidence in the honesty of elections, a different question from the 2024 accuracy question; the card names the measure. Gallup's accuracy series also shows 2008 and 2020 as exceptions to the winner pattern, so the card says "usually".
         - The heading no longer says doubt is "growing". The tripling of "not at all confident" is the chart's; Gallup's overall honesty measure (49% in 2026) has averaged 45% since 2006, and Pew's August 2026 survey has Republicans at 55% and Democrats at 58% confident in a fair midterm. The card gives both 2026 measures. No source asks doubters what they doubt; card 2's Pew chart comes nearest.
-  - heading: Each side doubts a different safeguard, and most Americans want both
+        - "Voice pass (2026-12-21): heading cut to one point."
+        - "Hostile review (2026-12-21): the second 2026 survey fits the winner effect, so the text now says which way each party moved."
+  - heading: Republicans and Democrats worry about different things
     visual:
       cite: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
       kind: comparison
       title: Confidence in voter eligibility checks
     citations:
-      - phrase: Republicans doubt that non-citizens will be stopped from voting, and Democrats are less sure than Republicans that every eligible voter can vote
+      - phrase: Republicans doubt that non-citizens will be stopped from voting. Democrats are less sure than Republicans that every eligible voter can vote
         href: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
-      - phrase: at least 85% of Americans call each goal important
+      - phrase: At least 85% say each goal is important
         quotes:
           - id: pew-2026-55-percent-confident-midterms
             highlight:
@@ -69,49 +72,52 @@ cards:
               - "Nearly as many (85%) say it is important that “no ineligible voters are permitted to vote.”"
     verification:
       status: verified
-      textHash: "3a213ef1b1f7"
-      checkedAt: 2026-12-18
+      textHash: "348cc910fd7a"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): the last sentence became its own paragraph. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - 72% of Democratic supporters are confident every qualified voter can vote, so the Democratic doubt is held by a minority of them; the card says only that Democrats are less sure than Republicans.
+        - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
   - heading: Voters trust results less under rules they oppose
     visual:
       cite: "#chart-sb202-effect-on-confidence/sb202-self-reported"
       kind: comparison
       title: "Georgia: SB 202's effect on confidence"
     citations:
-      - phrase: the 2021 law that put ID numbers on mail ballots
+      - phrase: In 2021, Georgia passed a law that put ID numbers on mail ballots
         quotes:
           - id: mit-election-lab-2024-sb202-officials-views
             highlight:
               - "the Republican-controlled General Assembly passed an omnibus reform bill known as the Election Integrity Act of 2021 (hereafter referred to as SB 202)."
               - "SB 202 altered verification for absentee applications and ballots from signature verification to use of a driver’s license or state ID number."
-      - phrase: voters trust results less when they oppose the rules used, even allowing for who won, and especially for voter ID
+      - phrase: voters trust results less when they oppose the rules used, even after allowing for who won. The effect was especially large for voter ID, and among Republicans and independents
         quotes:
           - id: clinton-2026-rules-voters-oppose-lower-confidence
             highlight:
               - "agreement with election procedures matters for voter confidence beyond well-established effects related to partisan control and electoral outcomes."
-              - "Observational and experimental analyses consistently reveal that voters are less likely to express confidence in election results conducted using procedures they oppose. The effects are particularly large for voter identification laws"
+              - "Observational and experimental analyses consistently reveal that voters are less likely to express confidence in election results conducted using procedures they oppose. The effects are particularly large for voter identification laws and among Republicans and independents."
+      - phrase: "Among all voters, more said it raised their trust than lowered it"
+        href: "#chart-sb202-effect-on-confidence/sb202-self-reported"
     verification:
       status: verified
-      textHash: "dd78ca8f737e"
-      checkedAt: 2026-12-18
+      textHash: "c1299a5804dd"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): the cross-state finding became its own paragraph. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - The Georgia figures are what voters said; the survey's authors caution that the Republican rise may partly be the winner's effect, which is why the card's measured claim rests on Clinton. SB 202 did more than change mail-ballot ID; the card names the change the chart's source describes.
-  - heading: Photo ID guards against voting in others' names, and asks little
+        - "Voice pass (2026-12-21): the closing sentence is an inference from the study, so it says \"can\"."
+        - "Hostile review (2026-12-21): added the result for all voters (42.2% raised, 24.6% lowered, on the card's chart) and the study's finding about Republicans and independents."
+  - heading: Photo ID asks little of most voters
     visual:
       cite: "#chart-documents-held/no-id-versus-outdated-id"
       kind: comparison
       title: Gaps in adult citizens' ID
     citations:
-      - phrase: one count found about 31 cases since 2000, among more than a billion ballots
+      - phrase: One count found about 31 cases between 2000 and 2014, out of more than a billion ballots
         quotes:
           - id: levitt-2014-31-impersonation-incidents
             highlight:
               - "So far, I’ve found about 31 different incidents (some of which involve multiple ballots) since 2000, anywhere in the country."
               - "In general and primary elections alone, more than 1 billion ballots were cast in that period."
-      - phrase: in Northern Ireland, where it was organised, police suspected it under a plain ID rule, and it fell sharply once photo ID and a cleaner register followed, with no evidence of lower turnout
+      - phrase: In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout
         quotes:
           - id: commons-library-2025-ni-organised-personation-1980s
             highlight:
@@ -123,48 +129,50 @@ cards:
             highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
           - id: electoral-commission-2003-ni-register-drop-reasons
             highlight: "the removal of the practice of carrying names forward from the previous register for a period of one year"
-      - phrase: A national study found no clear effect on turnout, though it cannot rule out falls of up to 3 points
+      - phrase: A national study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
               - "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
               - "we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
+      - phrase: "A government study found falls of 2 to 3 points in two states"
+        quotes:
+          - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
+            highlight:
+              - "by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
     verification:
       status: verified
-      textHash: "172587bdb092"
-      checkedAt: 2026-12-18
+      textHash: "8999b2cf5378"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into an opening line and two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("Photo ID asks little: just over" became "Photo ID asks little. Just over"; "does not touch" became "doesn''t touch"); no figure or source changed, and the cited phrases are intact.'
         - '"Just over 1%" and the outdated-licence group are shown by the card''s chart. The card now concedes in its text how rarely impersonation is found in the US (Levitt), and the Chicago example was cut: the court''s own words say the election judges took part, so it does not show what an ID check would have stopped.'
         - The Northern Ireland fall is measured from 1983, before even the 1985 plain-ID rule, and the Electoral Commission says the measures' impact cannot be assessed accurately; the card says only that it fell once photo ID and a cleaner register followed plain ID, not which measure did it. The 3-point bound is the study's 95% interval for turnout; GAO found falls of 1.9 to 3.2 points in Kansas and Tennessee.
-  - heading: Photo ID cannot catch a non-citizen registered in their own name, but a records check can
+        - "Voice pass (2026-12-21): cut the police suspicion under the plain-ID rule. The text now says \"ID rules\", since the Northern Ireland fall is measured from before the 1985 plain-ID rule."
+        - "Hostile review (2026-12-21): every viewpoint on this topic now gives both turnout studies and the same range."
+  - heading: A records check can catch non-citizens that photo ID misses
     visual:
       cite: "#chart-registrants-found/found-on-rolls"
       kind: comparison
       title: Non-citizens found on voter rolls
     citations:
-      - phrase: those found in Georgia, and some in Texas, were registered under their own names
+      - phrase: the non-citizens found on the list in Georgia, and some of those in Texas
         quotes:
           - id: ap-2024-georgia-audit-finds-20-noncitizens
             highlight: "the 20 people who were conclusively identified as noncitizens lived in seven counties, mostly in metro Atlanta, and had filled out a sworn statement saying they were not citizens to get out of jury duty."
           - id: texas-tribune-2026-nelson-warns-save-errors
             highlight: "we have learned of individuals who were mistakenly registered to vote—such as due to a clerical error by a voter registrar—even though they acknowledged on a voter registration application that they are not U.S. citizens."
-      - phrase: Matching the lists against government records found them
+      - phrase: They were found by checking the lists against government records
         quotes:
           - id: ap-2024-georgia-audit-finds-20-noncitizens
             highlight: "a check of voter rolls found that 20 of the 8.2 million people registered to vote in the state are not U.S. citizens."
           - id: npr-2025-texas-flags-citizens-cancelled
             highlight: "out of the 84 flagged registered voters he sent notices to, 14 have proven their citizenship. The county determined that another 14 people were registered in error because they had indicated on registration forms they were not citizens."
-      - phrase: check each new registrant against those records, as Georgia does
+      - phrase: check their voter lists and each new registrant against those records, as Georgia does
         quotes:
+          - id: ap-2024-georgia-audit-finds-20-noncitizens
+            highlight: "a check of voter rolls found that 20 of the 8.2 million people registered to vote in the state are not U.S. citizens."
           - id: georgia-sos-2022-1634-noncitizens-tried-registering
             highlight: "The review found that 1,634 people who had attempted to register to vote were not able to be verified by U.S. Citizenship and Immigration Services’ (USCIS) Systematic Alien Verification for Entitlements (SAVE) program."
-      - phrase: By the government's own unaudited count, the federal check flagged under one in 2,000 of the 65 million voters it checked
-        quotes:
-          - id: npr-2026-sauer-says-order-hinders-checks
-            highlight:
-              - "In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states, and has flagged 28,635 as potential noncitizens."
-              - "the government had not yet released the system’s error rate"
       - phrase: Arizona's showed everyone licensed before 1996 as a citizen without proof, and eight such non-citizens voted in Maricopa County
         quotes:
           - id: votebeat-2024-arizona-mvd-pre-1996-licences
@@ -173,11 +181,11 @@ cards:
             highlight:
               - "During their investigation, the attorney’s office found that eight of those 60 were not US citizens."
               - "All eight received their driver’s license before Oct. 1, 1996, when the MVD started requiring proof of citizenship for a driver’s license, according to Mitchell."
-      - phrase: 21 million citizens cannot readily produce them
+      - phrase: 21 million citizens can't easily produce papers
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC), either because they do not have it at all or because they could not access it easily if needed."
-      - phrase: Kansas's papers rule held up 31,089 applicants while stopping 28 non-citizens
+      - phrase: When Kansas demanded them, it held up 31,089 applicants and stopped 28 non-citizens
         quotes:
           - id: kansas-district-court-2018-31089-denied-registration
             highlight:
@@ -185,29 +193,31 @@ cards:
               - "28 noncitizens attempted to register to vote after the DPOC law was passed but were thwarted by operation of that law."
     verification:
       status: verified
-      textHash: "2d6ae3d42af5"
-      checkedAt: 2026-12-18
+      textHash: "6b216a6917dc"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (only the paragraph breaks changed); no figure or source changed, and the cited phrases are intact.'
         - The chart shows every state review it covers found some non-citizens on its lists by checking records. Under one in 2,000 is 28,635 of 65 million, the government's own unaudited count of voters already on the lists; a check of new registrants has no published rate, and new registrants include recently naturalised citizens whom records may not yet show.
         - The card now concedes in its text that records miss some non-citizens (Arizona). The 21 million are all adult citizens who cannot readily produce proof, not only would-be registrants; the card says papers from every new registrant "ask far more", which the gap between 28,635 flags and 21 million supports whatever share of the 21 million registers. The prove-identity viewpoint answers that Kansas failed on design; that is the could-blocked-applicants-have-complied crux.
-  - heading: A flag must never shut out a citizen who has not been told and given a way to answer
+        - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): the non-citizens found were already registered, so the check now covers the lists as well as new registrants."
+        - "Hostile review (2026-12-21): cut the federal check's flag rate for length; it covers existing voters, not new registrants."
+  - heading: Nobody should be blocked without a chance to answer
     visual:
       cite: "#chart-flags-reversed/flag-lists-shrink"
       kind: comparison
       title: Flagged voters later shown to be citizens
     citations:
-      - phrase: Georgia leaves applicants it cannot verify off the rolls, including 624 it could not check at all
+      - phrase: Georgia keeps applicants off the list if it can't verify them
         quotes:
           - id: georgia-sos-2022-1634-noncitizens-tried-registering
             highlight:
               - "In total, 2,258 voter registration applications are currently in “pending citizenship” status. The difference between the two numbers is because there were 624 records where the Secretary of State’s office was not able to obtain the required information to utilize the SAVE verification tool."
               - "All 2,258 individuals were placed in pending status and not added to the voter rolls."
-      - phrase: can leave new citizens' registrations pending
+      - phrase: that can include new citizens
         quotes:
           - id: ajc-2026-georgia-naturalised-citizens-left-pending
             highlight: "The system may then be unable to automatically verify those individuals’ updated citizenship status, leaving their voter registration applications pending."
-      - phrase: In Texas's review of its whole list, Denton County cancelled 56 flagged voters who had not answered a notice, five of whose notices came back undeliverable
+      - phrase: In Denton County, Texas, 56 flagged voters were canceled because they didn't answer a notice. Five of those notices came back undeliverable
         quotes:
           - id: texas-sos-2025-save-flags-2724
             highlight: "After running the entire Texas voter list with more than 18 million voters through the SAVE database, the SOS has identified 2,724 potential noncitizens who are registered to vote in Texas."
@@ -215,14 +225,20 @@ cards:
             highlight:
               - "Denton County confirmed to NPR that Nel’s voter registration was canceled because he has not yet proven his citizenship."
               - "Fifty-five people in Denton County besides Nel have also had their registration canceled after not responding to the notice, including five people whose notices came back as undeliverable, according to Phillips."
+      - phrase: "There's no official count of how many of the 56 were citizens"
+        quotes:
+          - id: npr-2025-texas-flags-citizens-cancelled
+            highlight:
+              - "There is not yet any official data on how many eligible Texas voters like Nel were flagged by SAVE"
     verification:
       status: verified
-      textHash: "58c21e50e4b9"
-      checkedAt: 2026-12-18
+      textHash: "c54c9a3fe658"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): the Georgia and Denton County cases became two bullets between an opening paragraph and the closing "So" sentence. Re-read against the previous text: every claim, qualifier and concession is unchanged (only the breaks changed); no figure or source changed, and the cited phrases are intact.'
         - '"Between about a sixth and nearly all" is read off the chart: Denton County 16.7%, North Carolina 97.6%. Denton''s 56 are Nel plus the 55 others NPR names; whether any of them were citizens is not known, which is the point of a notice that reaches them.'
         - Georgia's other 1,634 pending applicants were called non-citizens by the state. The safeguard now covers reviews of those already on the lists as well as checks at registration, since every program on the chart reviewed existing voters. It is this viewpoint's remedy, not a measured policy.
+        - "Voice pass (2026-12-21): cut the 624 applicants Georgia could not check at all."
+        - "Hostile review (2026-12-21): added that nobody knows how many of the 56 were citizens."
   - heading: Majorities in both parties back photo ID and early voting
     visual:
       cite: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
@@ -233,23 +249,28 @@ cards:
         href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
       - phrase: Each has a majority in both parties
         href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
-      - phrase: in 2024, 66% of Democrats and 96% of Republicans backed requiring first-time registrants to provide proof of citizenship
+      - phrase: In 2024, 66% of Democrats and 96% of Republicans wanted first-time registrants to provide proof of citizenship
         quotes:
           - id: gallup-2024-84-percent-favor-photo-id
             highlight:
               - "providing proof of citizenship when registering to vote for the first time (83%)"
               - "Requiring people who are registering to vote for the first time to provide proof of citizenship | 66% | 84% | 96% | -30%"
+      - phrase: "Most Democrats back photo ID"
+        href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
+      - phrase: "more of Georgia's Democrats said its ID law lowered their trust than said it raised it"
+        href: "#chart-sb202-effect-on-confidence/sb202-self-reported"
     verification:
       status: verified
-      textHash: "6f8b10cd7212"
-      checkedAt: 2026-12-18
+      textHash: "5c4b757169b9"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into two paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no wording changed); no figure or source changed, and the cited phrases are intact.'
         - '"At least 63%" is arithmetic on two shares of the same population: 83% + 80% − 100% = 63%.'
         - Gallup's proof-of-citizenship question asks every first-time registrant to provide proof, which is the prove-identity viewpoint's rule, not this one's. The card states it as support for going further than this viewpoint does, not as support for a records check; no poll found asks about a records check.
-  - heading: So both parties should pass free ID, a citizenship check and early voting together
+        - "Voice pass (2026-12-21): reworded for the voice guide; no fact cut."
+        - "Hostile review (2026-12-21): card 3 and this card seemed to disagree; the text now says why a popular idea can still lose trust as a law."
+  - heading: So both parties should pass ID, citizenship checks and early voting together
     citations:
-      - phrase: paired photo ID with free cards, over a dissent from some of its members, and asked states to make their best efforts to obtain proof of citizenship before registering voters
+      - phrase: paired photo ID with free cards, though some of its members dissented
         quotes:
           - id: carter-baker-2005-states-should-reach-non-drivers
             highlight:
@@ -259,58 +280,35 @@ cards:
             highlight:
               - "The call for States to use the new REAL ID driver’s license for voter identification at the polls is the most troublesome recommendation in the Report."
               - "For some, the Commission’s ID proposal constitutes nothing short of a modern day poll tax."
-      - phrase: a provisional ballot that counts once a voter shows ID within a few days, as strict-ID states already allow
+      - phrase: a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow
         quotes:
           - id: ncsl-2026-id-laws-by-state
             highlight: "Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted."
-      - phrase: as Georgia allows at the polls
-        quotes:
-          - id: ajc-2026-georgia-naturalised-citizens-left-pending
-            highlight: "A spokesperson with Georgia’s secretary of state’s office said naturalized citizens with pending voter registration applications can bring proof of citizenship to polls and cast provisional ballots."
-      - phrase: which 89% of Democrats back
-        href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
-      - phrase: three states do not offer at all
+      - phrase: Three states don't offer it at all
         quotes:
           - id: ncsl-2026-47-states-offer-early-voting
             highlight: "Three states—Alabama, Mississippi and New Hampshire—do not offer early in-person voting"
-      - phrase: Eight of the 10 strict photo-ID states already offer early voting to everyone, most from two weeks or more before Election Day
-        quotes:
-          - id: ncsl-2026-id-laws-by-state
-            highlight:
-              - "Strict"
-              - "Arkansas Georgia Indiana Kansas Mississippi New Hampshire [6] North Carolina Ohio Tennessee Wisconsin [5]"
-          - id: ncsl-2026-47-states-offer-early-voting
-            highlight:
-              - "Arkansas | Fifteen days before election"
-              - "Georgia | Fourth Monday prior to a primary or election"
-              - "Indiana | Twenty-eight days before election (in-person absentee)"
-              - "Kansas | Twenty days before election or Tuesday before election (varies by county)"
-              - "North Carolina | Third Thursday before election"
-              - "Ohio | Twenty-nine days before election (the day after voter registration closes)."
-              - "Tennessee | Twenty days before election"
-              - "Wisconsin | Fourteen days preceding the election (in-person absentee)."
-              - "Three states—Alabama, Mississippi and New Hampshire—do not offer early in-person voting"
-      - phrase: A free ID card still requires proving identity and residence
+      - phrase: Getting a free ID card still means proving who you are and where you live
         quotes:
           - id: scotus-2008-crawford-free-id-no-impersonation
             highlight: "the State offers free photo identification to qualified voters able to establish their residence and identity."
-      - phrase: Most voters back proof of citizenship from every new registrant
+      - phrase: Most Americans back proof of citizenship from every new registrant
         quotes:
           - id: gallup-2024-84-percent-favor-photo-id
             highlight: "providing proof of citizenship when registering to vote for the first time (83%)"
-      - phrase: the federal check already runs in 26 states
+      - phrase: The federal records check already runs in 26 states
         quotes:
           - id: npr-2026-sauer-says-order-hinders-checks
             highlight: "In his appeal, Sauer wrote that since May 2025, the updated version of SAVE has verified more than 65 million voters across 26 states, and has flagged 28,635 as potential noncitizens."
       - phrase: fewer than half of Republican backers were confident in 2026 that non-citizens would be stopped
         href: "#chart-pew-2026-eligibility-confidence/eligibility-confidence-2026"
-      - phrase: Even photo ID on its own fell short in the Senate in 2026
+      - phrase: even photo ID on its own fell short in the Senate in 2026
         href: "#chart-senate-votes/national-bills-stalled"
-      - phrase: some of the 21 million citizens without them to hand
+      - phrase: some of the 21 million citizens without papers in easy reach
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
-      - phrase: Studies disagree on whether ID itself raises trust
+      - phrase: Studies disagree on whether ID rules raise trust
         quotes:
           - id: milyo-2025-strict-id-raises-confidence
             highlight: "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections."
@@ -318,7 +316,7 @@ cards:
             highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud."
           - id: nber-2019-strict-id-no-turnout-effect
             highlight: "Finally, strict ID requirements have no effect on fraud – actual or perceived."
-      - phrase: The Help America Vote Act, passed by both parties in 2002
+      - phrase: Both parties passed the Help America Vote Act in 2002
         quotes:
           - id: clerk-house-2002-hava-conference-report-vote
             highlight:
@@ -328,7 +326,7 @@ cards:
             highlight:
               - "YEAs 92"
               - "NAYs 2"
-      - phrase: asked ID only of some voters who registered by mail
+      - phrase: asked some voters for ID
         quotes:
           - id: lii-2002-hava-first-time-mail-id
             highlight:
@@ -342,12 +340,10 @@ cards:
               - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
     verification:
       status: verified
-      textHash: "10c5517e99be"
-      checkedAt: 2026-12-18
+      textHash: "a529537dc992"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): the three parts of the bargain and the four costs became bullets; the rest became short paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (rewordings: "Congress should pass three things together ... That is this viewpoint''s judgement: a rule one party passes ..." became "This case judges that a rule one party passes ... So Congress should pass three things together ...", with the value judgment still marked as the case''s own; "First, any current ...", "Second, a check of ...", "Third, at least two weeks ..." became bullets opening with those words; the sentence on documents for anyone the records never clear moved from the second part to just after the list, unchanged; "and though the federal check" became ". Yet though the federal check"; the semicolons became full stops; "do not disown" became "don''t disown"); no figure or source changed, and the cited phrases are intact.'
-        - Carter–Baker asked for "proof of citizenship"; the records check, with a document for anyone it cannot clear, is one way to obtain it. The dissent was by Tom Daschle, joined by Spencer Overton and Raul Yzaguirre (the quote's title). Kansas, Mississippi and New Hampshire are the strict states without two weeks of early voting everywhere.
-        - The case for one national law passed by both parties is stated as this viewpoint's judgement; no source measures losing-side confidence under rules passed by both parties against rules passed by one. HAVA passed the House with most of each party (Republicans 172–37, Democrats 184–11) and the Senate 92–2. It asked ID only of some first-time voters who registered by mail (52 U.S.C. §21083(b), the quote's title) and matched registrants' licence or Social Security numbers, but checked no one's citizenship against records; the text grants that it did not stop Republican trust collapsing in 2020 and says only that this fuller bargain is untested.
-        - The concessions now in the text - most voters back proof from every new registrant (Gallup 83%), and fewer than half of Republican backers (45%, up from 35% in 2024) were confident non-citizens would be stopped while SAVE ran in 26 states - are what the papers-or-records crux turns on. No source links the 35% to 45% rise to the checks, so the text does not claim it.
         - The bargain "answers each side's main doubt", not the safeguard each side asked for - most Republican voters asked for papers (card 7), and the bargain gives a records check instead. The costs paragraph rests its case on the 21 million alone; the finding that voters trust results less under rules they oppose is card 3's, and here it would cut both ways, since most voters back papers.
-        - The 2026 Senate vote was on S. 5271, a photo-ID-only bill, which got 52 votes against the 60 needed to end debate. The bargain says nothing about mail ballots; that is listed for the editor.
+        - The 2026 Senate vote was on S. 5271, a photo-ID-only bill, which got 52 votes against the 60 needed to end debate. The bargain covers ID at the polls only; whether mail voters should give ID is for the editor.
+        - "Voice pass (2026-12-21): conclusion cut from 509 words. Cut: Carter–Baker's \"best efforts\" on proof of citizenship, the 89% of Democrats who back early voting, the eight of 10 strict-ID states that offer it, and provisional ballots for flagged registrants. That one party's rules look unfair to the other, and that a joint deal has a better chance, are marked \"we think\"; no source tests them. HAVA passed the House 356-48 and the Senate 92-2, and asked ID only of some first-time voters who registered by mail (52 U.S.C. §21083(b)). Fewer than half of Republican backers is 45%, up from 35% in 2024. The dissent was by Tom Daschle, joined by Spencer Overton and Raul Yzaguirre."
+        - "Hostile review (2026-12-21): photo ID is now \"at the polls\", the citizenship check covers existing lists, and the early voting bullet says what it does for voters without ID. That early voting helps those voters is reasoning; no source here measures it."

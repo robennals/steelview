@@ -2,82 +2,82 @@
 name: ID plus access
 draft: ai
 ---
-Congress, with votes from both parties, should require voters to show photo ID and check each new registrant's citizenship against government records, with free ID, provisional ballots and at least two weeks of early voting, so that no eligible voter is shut out.
+Congress should require photo ID at the polls, and have states check voters' citizenship against government records. The same law should give people free ID, provisional ballots and at least two weeks of early voting, so that no eligible voter is shut out. It should pass with votes from both parties.
 
-### Many Americans doubt the count, and the doubt does not simply follow who won
+### Many Americans don't trust the vote count
 
-A large share of Americans don't trust the count. And an election works only if the losing side accepts it.
+An election only works if the losing side accepts the result. But many Americans don't trust the count. The share with no confidence at all in the vote has roughly tripled in 20 years, to about one in five.
 
-The share with no confidence at all in the vote has roughly tripled in 20 years, to about one in five. Before the 2024 vote, the gap between the parties hit a record 56 points.
+Confidence usually swings to whichever side wins. Before the 2024 vote, the gap between the parties hit a record 56 points, and it narrowed after Republicans won.
 
-Confidence usually swings to whichever side wins, and the gap narrowed after Republicans won. But in 2026 Republicans again trusted elections' honesty less than Democrats did, though their party held the White House and Congress. On another 2026 measure the parties were nearly level, while confidence overall fell.
+But winning doesn't explain everything. In 2026, Republicans held the White House and Congress. Yet one survey found they trusted the honesty of elections less than Democrats did, and another found the parties nearly level. Only 55% of Americans were confident in that second survey.
 
-### Each side doubts a different safeguard, and most Americans want both
+### Republicans and Democrats worry about different things
 
-The two sides doubt different things. Republicans doubt that non-citizens will be stopped from voting, and Democrats are less sure than Republicans that every eligible voter can vote. Yet at least 85% of Americans call each goal important.
+Republicans doubt that non-citizens will be stopped from voting. Democrats are less sure than Republicans that every eligible voter can vote.
 
-A rule that answers one side's doubt and ignores the other's leaves the other side with less reason to trust the result.
+Most Americans care about both. At least 85% say each goal is important. If a rule deals with one side's worry and ignores the other's, the other side has less reason to trust the result.
 
 ### Voters trust results less under rules they oppose
 
-Doubt grows when voters oppose the rules. In Georgia, most Republicans said the 2021 law that put ID numbers on mail ballots raised their trust, and the largest group of Democrats said it lowered theirs.
+In 2021, Georgia passed a law that put ID numbers on mail ballots. Most Republicans said it raised their trust in elections. The largest group of Democrats said it lowered theirs. Among all voters, more said it raised their trust than lowered it, but it pulled the two parties in opposite directions.
 
-Across states, voters trust results less when they oppose the rules used, even allowing for who won, and especially for voter ID.
+This isn't only true in Georgia. One study across states found that voters trust results less when they oppose the rules used, even after allowing for who won. The effect was especially large for voter ID, and among Republicans and independents.
 
-### Photo ID guards against voting in others' names, and asks little
+So even a sensible rule can lower trust if one party forces it on the other.
 
-Photo ID checks that the person voting is the person listed.
+### Photo ID asks little of most voters
 
-Such voting is rarely found in the US now: one count found about 31 cases since 2000, among more than a billion ballots. But in Northern Ireland, where it was organised, police suspected it under a plain ID rule, and it fell sharply once photo ID and a cleaner register followed, with no evidence of lower turnout.
+Photo ID stops people from voting in someone else's name. That is rarely found in the US. One count found about 31 cases between 2000 and 2014, out of more than a billion ballots.
 
-Photo ID asks little. Just over 1% of adult citizens have none, and a rule accepting any current photo ID doesn't touch the many whose licence shows an old address. A national study found no clear effect on turnout, though it cannot rule out falls of up to 3 points.
+But it can happen. In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout.
 
-### Photo ID cannot catch a non-citizen registered in their own name, but a records check can
+Just over 1% of adult citizens have no photo ID. Many more have a license with an old address, but that doesn't matter if any current photo ID is accepted.
 
-Photo ID would not have stopped the non-citizens found on voter lists: those found in Georgia, and some in Texas, were registered under their own names. Matching the lists against government records found them.
+A national study found no clear effect on turnout, though the true effect could be a fall or a rise of up to 3 points. A government study found falls of 2 to 3 points in two states.
 
-So check each new registrant against those records, as Georgia does. By the government's own unaudited count, the federal check flagged under one in 2,000 of the 65 million voters it checked.
+### A records check can catch non-citizens that photo ID misses
 
-Records do miss some: Arizona's showed everyone licensed before 1996 as a citizen without proof, and eight such non-citizens voted in Maricopa County.
+Photo ID won't stop a non-citizen who is registered in their own name. That describes the non-citizens found on the list in Georgia, and some of those in Texas. They were found by checking the lists against government records.
 
-But papers from every new registrant ask far more: 21 million citizens cannot readily produce them, and Kansas's papers rule held up 31,089 applicants while stopping 28 non-citizens.
+So states should check their voter lists and each new registrant against those records, as Georgia does.
 
-### A flag must never shut out a citizen who has not been told and given a way to answer
+Records do miss some people. Arizona's showed everyone licensed before 1996 as a citizen without proof, and eight such non-citizens voted in Maricopa County.
 
-Records make mistakes, so a records check must never be the last word. In every program with a published follow-up, between about a sixth and nearly all of those flagged turned out to be citizens.
+Asking new voters for papers could catch some of them. But 21 million citizens can't easily produce papers. When Kansas demanded them, it held up 31,089 applicants and stopped 28 non-citizens. So we think records should come first.
 
-- Georgia leaves applicants it cannot verify off the rolls, including 624 it could not check at all, and can leave new citizens' registrations pending.
-- In Texas's review of its whole list, Denton County cancelled 56 flagged voters who had not answered a notice, five of whose notices came back undeliverable.
+### Nobody should be blocked without a chance to answer
 
-So no flag, at registration or in a list review, should block or cancel anyone until they have been told and given time and a practical way to answer.
+Records make mistakes. In every program with a published follow-up, somewhere between about a sixth and nearly all of the people flagged turned out to be citizens.
+
+Those mistakes can stop citizens from voting. Georgia keeps applicants off the list if it can't verify them, and that can include new citizens. In Denton County, Texas, 56 flagged voters were canceled because they didn't answer a notice. Five of those notices came back undeliverable. There's no official count of how many of the 56 were citizens.
+
+So no state should block or cancel anyone because of a flag until that person has been told about it, and has had time and a practical way to answer.
 
 ### Majorities in both parties back photo ID and early voting
 
-83% of adults back photo ID, and 80% back two weeks of early voting. Since both are shares of all adults, at least 63% must back both. Each has a majority in both parties.
+83% of adults back photo ID, and 80% back two weeks of early voting. That means at least 63% must back both. Each has a majority in both parties.
 
-Most Americans would go further on citizenship: in 2024, 66% of Democrats and 96% of Republicans backed requiring first-time registrants to provide proof of citizenship. None of these polls asked about a check against government records, which asks less of voters than that.
+But backing an idea isn't the same as backing every law. Most Democrats back photo ID, yet more of Georgia's Democrats said its ID law lowered their trust than said it raised it.
 
-### So both parties should pass free ID, a citizenship check and early voting together
+Most Americans would go further than a records check on citizenship. In 2024, 66% of Democrats and 96% of Republicans wanted first-time registrants to provide proof of citizenship. A records check asks less of voters than that, but none of these polls asked about one.
 
-A commission led by Democrat Jimmy Carter and Republican James Baker paired photo ID with free cards, over a dissent from some of its members, and asked states to make their best efforts to obtain proof of citizenship before registering voters.
+### So both parties should pass ID, citizenship checks and early voting together
 
-This case judges that a rule one party passes in one state becomes the other side's grievance, while one bargain answers each side's main doubt, wherever they vote. So Congress should pass three things together, with votes from both parties:
+We think voting rules passed by one party will often look unfair to the other. A deal that answers each side's main worry has a better chance of being trusted. So Congress should pass three things together, with votes from both parties:
 
-- **Any current government photo ID**, whatever address it shows, free to anyone without it, with a provisional ballot that counts once a voter shows ID within a few days, as strict-ID states already allow.
-- **A check of each new registrant's citizenship** against government records. No flag, at registration or in a review of the lists, blocks or cancels anyone before they have been told and given time to answer.
-- **At least two weeks of early voting**, which 89% of Democrats back and three states do not offer at all. Eight of the 10 strict photo-ID states already offer early voting to everyone, most from two weeks or more before Election Day.
+- **Photo ID at the polls.** Accept any current government photo ID, and make it free to anyone who doesn't have one. A voter without ID can cast a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow.
+- **A citizenship check.** Check voter lists and each new registrant against government records. If the records never clear someone, they can show a document, with free help to get one. If they have no document at all, an official can weigh other evidence.
+- **Early voting.** Every state should offer at least two weeks. That helps people who can't get to the polls on one day, and gives anyone who arrives without ID time to come back. Three states don't offer it at all.
 
-Anyone the records never clear may show a document, with free help getting one, and vote a provisional ballot that counts once they do, as Georgia allows at the polls. A citizen with no document at all may ask an official to weigh other evidence.
+This isn't a new idea. A commission led by Democrat Jimmy Carter and Republican James Baker also paired photo ID with free cards, though some of its members dissented.
 
-The bargain has costs:
+The deal has costs. Getting a free ID card still means proving who you are and where you live. Records will miss some non-citizens. Most Americans back proof of citizenship from every new registrant, which would catch more.
 
-- A free ID card still requires proving identity and residence, and clearing a flag the records never resolve takes a document, which is why the help must be free.
-- Records miss some non-citizens that a document asked of everyone might catch.
-- Most voters back proof of citizenship from every new registrant. Yet though the federal check already runs in 26 states, fewer than half of Republican backers were confident in 2026 that non-citizens would be stopped.
-- Even photo ID on its own fell short in the Senate in 2026.
+But that would fall on some of the 21 million citizens without papers in easy reach, and we think that is too high a price.
 
-These costs are worth paying because papers asked of every new registrant would fall on some of the 21 million citizens without them to hand.
+It may not work. Studies disagree on whether ID rules raise trust. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020.
 
-Studies disagree on whether ID itself raises trust. The Help America Vote Act, passed by both parties in 2002, asked ID only of some voters who registered by mail, and Republicans' trust in the national count still collapsed after 2020.
+The federal records check already runs in 26 states, yet fewer than half of Republican backers were confident in 2026 that non-citizens would be stopped. And even photo ID on its own fell short in the Senate in 2026.
 
-This bargain answers each side's main doubt directly. But whether that holds trust after a defeat is untested. It works only if the losing side's leaders don't disown rules their party voted for.
+We think the deal will only build trust if the losing side's leaders stand by rules their own party voted for. But it answers what each side is most worried about, and we think that makes it worth trying.

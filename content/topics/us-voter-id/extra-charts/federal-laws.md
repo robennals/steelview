@@ -35,15 +35,15 @@ figure:
   rows:
     - year: '1965'
       measure: 'Voting Rights Act'
-      does: {value: 'Section 2 bars voting practices, including registration procedures, that discriminate by race, colour or language-minority status', sources: [3]}
+      does: {value: 'Section 2 bars voting practices, including registration procedures, that discriminate by race, color or language-minority status', sources: [3]}
       status: {value: 'In force; the preclearance formula was struck down in Shelby County (2013)', sources: [3]}
     - year: '1993'
       measure: 'National Voter Registration Act (NVRA)'
-      does: {value: 'Registration by mail and at licence and benefits offices; a federal mail form that asks only for a sworn statement of citizenship, under penalty of perjury; list-maintenance rules, including no systematic removals within 90 days of a federal election', sources: [4, 2, 8]}
+      does: {value: 'Registration by mail and at license and benefits offices; a federal mail form that asks only for a sworn statement of citizenship, under penalty of perjury; list-maintenance rules, including no systematic removals within 90 days of a federal election', sources: [4, 2, 8]}
       status: 'In force'
     - year: '2002'
       measure: 'Help America Vote Act (HAVA)'
-      does: {value: 'Statewide registration databases; a licence number or last four Social Security digits on registrations; photo ID or a utility bill, bank statement or similar document for first-time voters who registered by mail', sources: [5, 6, 7]}
+      does: {value: 'Statewide registration databases; a license number or last four Social Security digits on registrations; photo ID or a utility bill, bank statement or similar document for first-time voters who registered by mail', sources: [5, 6, 7]}
       status: 'In force'
     - year: '2021–22'
       measure: 'Freedom to Vote Act (Democratic)'
@@ -75,7 +75,7 @@ Since 2002, HAVA has required a first-time voter who registered by mail to show 
 - "a current and valid photo identification"
 - a copy of a utility bill, bank statement, government check, paycheck or other government document with their name and address
 
-A voter without one may cast a provisional ballot. [6](#source-federal-laws-6) HAVA also bars states from processing a federal registration without a driver's licence number or the last four digits of a Social Security number. [7](#source-federal-laws-7)
+A voter without one may cast a provisional ballot. [6](#source-federal-laws-6) HAVA also bars states from processing a federal registration without a driver's license number or the last four digits of a Social Security number. [7](#source-federal-laws-7)
 
 The rule accepts non-photo documents and covers only first-time voters who registered by mail; it does not ask for proof of citizenship. [6](#source-federal-laws-6)
 

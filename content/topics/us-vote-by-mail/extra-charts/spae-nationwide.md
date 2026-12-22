@@ -17,7 +17,7 @@ series:
     from: '2012'
     to: '2024'
     note: >-
-      Survey of the Performance of American Elections, as charted in Figure 25 of How We Voted in 2024. The source's chart has no 2018 point, and its 2014 Democratic point is unlabelled, so 2014 is omitted. Values are the labels printed on the source chart.
+      Survey of the Performance of American Elections, as charted in Figure 25 of How We Voted in 2024. The source's chart has no 2018 point, and its 2014 Democratic point is unlabeled, so 2014 is omitted. Values are the labels printed on the source chart.
   source: mit-election-lab-2025-nationwide-confidence-by-party
   readings:
     - id: spae-nationwide-party

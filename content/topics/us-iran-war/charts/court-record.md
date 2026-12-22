@@ -25,12 +25,12 @@ figure:
     - {date: "2024-04-11", title: "1992 Israeli Embassy bombing (29 dead) and 1994 AMIA bombing (85 dead), Buenos Aires", description: "Argentina, Federal Criminal Cassation Court: attacks were by Hezbollah, \"sponsored by the government of Iran\"; crimes against humanity.", category: "court-finding", significance: "major", source: 1}
     - {date: "2024-11-08", title: "Alleged tasking of Farhad Shakeri to surveil and plot against President-elect Trump", description: "US criminal complaint: Shakeri charged; \"remains at large and is believed to reside in Iran\".", category: "charge", source: 6}
     - {date: "2025-10-29", title: "Plot to kill journalist Masih Alinejad in New York", description: "US federal court: Rafat Amirov and Polad Omarov sentenced to 25 years each; DOJ says the IRGC offered $500,000.", category: "conviction", significance: "major", source: 4}
-    - {date: "2026-01-28", title: "Second plot against Alinejad, organised by Farhad Shakeri", description: "US federal court: Carlisle Rivera sentenced to 15 years.", category: "conviction", source: 5}
+    - {date: "2026-01-28", title: "Second plot against Alinejad, organized by Farhad Shakeri", description: "US federal court: Carlisle Rivera sentenced to 15 years.", category: "conviction", source: 5}
     - {date: "2026-09-21", title: "AMIA bombing: seven Iranians and a Lebanese charged, including four former officials", description: "Argentine federal judge (Rafecas): charged as indirect perpetrators; trial in absentia under constitutional challenge.", category: "charge", source: 2}
 observationMarks:
   argentine-court-buenos-aires-bombings: {rows: ["1992 Israeli Embassy bombing (29 dead) and 1994 AMIA bombing (85 dead), Buenos Aires"]}
-  us-convictions-iran-directed-plots: {rows: ["Plot to kill journalist Masih Alinejad in New York", "Second plot against Alinejad, organised by Farhad Shakeri"]}
-  us-plots-were-foiled: {rows: ["Alleged plot to kill the Saudi ambassador in Washington", "Alleged tasking of Farhad Shakeri to surveil and plot against President-elect Trump", "Plot to kill journalist Masih Alinejad in New York", "Second plot against Alinejad, organised by Farhad Shakeri"]}
+  us-convictions-iran-directed-plots: {rows: ["Plot to kill journalist Masih Alinejad in New York", "Second plot against Alinejad, organized by Farhad Shakeri"]}
+  us-plots-were-foiled: {rows: ["Alleged plot to kill the Saudi ambassador in Washington", "Alleged tasking of Farhad Shakeri to surveil and plot against President-elect Trump", "Plot to kill journalist Masih Alinejad in New York", "Second plot against Alinejad, organized by Farhad Shakeri"]}
   amia-indictee-held-office: {rows: ["AMIA bombing: seven Iranians and a Lebanese charged, including four former officials"]}
 ---
 ## Observations {#court-record--observations-court-record}

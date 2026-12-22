@@ -2,66 +2,56 @@
 name: Fix the real causes
 draft: ai
 ---
-Britain's surge in work visas came mostly from recruiting health and care staff abroad, with their families, rather than training and paying its own, and Britain has not built enough homes to keep up. Fix those choices, rather than blame the people who came.
+Britain's surge in work visas came mostly from recruiting health and care staff abroad, along with their families. Britain relied on them instead of paying care workers better, and it had long trained too few doctors. England also isn't building enough homes to keep up. Britain should fix those choices, rather than blame the people who came.
 
 ### Health and care drove the surge in work visas
 
-From 2019 to 2023, work visas, counting family members, roughly tripled, to 613,627. Part of that rise was EU workers, who needed no visa before 2021.
+Between 2019 and 2023, the number of work visas issued each year roughly tripled, to 613,627, counting family members. Most of the rise came through the Health and Care Worker visa, which the government opened to care workers in 2022 to boost the care workforce.
 
-Most of it came through the Health and Care Worker visa, which the government opened to care workers in 2022 to boost the care workforce. Students, Ukrainians and Hong Kongers also came in large numbers, but through other routes.
-
-So the jump in work visas was mostly health and care.
+Part of the rise was EU workers, who didn't need a visa before 2021. Students, Ukrainians and Hong Kongers also came in large numbers, but they came through other routes.
 
 ### Britain trained too few doctors, and recruited the rest abroad
 
-Britain has fewer doctors per person than Germany, France, Spain, Sweden, Denmark or Norway, though more than Canada. In 2000 it trained two-thirds as many new doctors per person as Germany. Since 2010 it has trained about as many as its neighbours, but has not made up the doctors it lacked.
+Britain has fewer doctors per person than Germany, France, Spain or Sweden, though more than Canada. In 2000 it trained only two-thirds as many new doctors per person as Germany. Since 2010 it has trained about as many as its neighbours, but it never made up the doctors it was missing.
 
-Since 2017, UK-trained doctors joining the NHS rose 2%, and doctors trained abroad 121%. Nearly two in five doctors in England and Wales trained abroad, twice the rich-country average, though every English-speaking country is above average too.
+Nearly two in five doctors in England and Wales trained abroad. That's twice the average for rich countries, though every English-speaking country is above average too. In 2023 the NHS said that the number of UK-trained doctors joining it had risen by 2% since 2017, and the number trained abroad by 121%.
 
-Doctors were a small part of the 2023 surge, but by mid-2026 they got most health and care visas. The NHS plans to train more at home.
+But doctors were a small part of the 2023 surge in work visas.
 
-### Britain pays care workers less, against its average wage, than almost any rich country, and fewer Britons take the jobs
+### Care workers' pay in Britain is low by rich-country standards
 
-Across rich countries, about a quarter of care workers were born abroad, and before the care visa Britain's share was close to that.
+In 2018, residential care workers in Britain earned 56% of the average wage, against 71% across rich countries. Of 28 countries, only the United States paid them less by that measure.
 
-What sets Britain apart is pay.
+Care work has also lost ground to other jobs. Care workers earned more than shop workers in 2012/13, but about the same by 2023/24. And there's little reward for staying: in 2026, experienced care workers earned only about 12p an hour more than new starters.
 
-- In 2018 its residential care workers earned 56% of the average wage, against 71% across rich countries, and of 28 countries only the United States was lower.
-- Care workers were paid more than shop workers in 2012/13, but about the same by 2023/24.
-- Experienced care workers earn just 7p an hour more than new starters.
+Pay is an important reason why fewer British people now start in care.
 
-Pay is a significant reason fewer British people now start in care.
+### Britain recruited care workers abroad instead of raising their minimum wage in England
 
-### Britain recruited care workers abroad instead of lifting their pay above the legal minimum
+The government's migration advisers said care was short of staff because it was underfunded. In the decade before the pandemic, public funding for care fell by 7%, while health spending per person rose by 16%.
 
-The government's migration advisers judged care short of staff because it was underfunded: in the decade before the pandemic, public funding for care fell 7% while health spending per person rose 16%.
+Their main recommendation was a minimum wage for care workers in England above the legal minimum, as Scotland and Wales already had. Opening the work visa to them was one part of the package.
 
-Their main recommendation was a minimum wage for care above the legal minimum. Adding care workers to the work visa was one part of the package. The government opened the visa, and about 185,000 people came from abroad to start care jobs by 2024. But by late 2023 it had not acted on the rest.
+The government did that, and about 185,000 people came from abroad to start care jobs by 2024. But by late 2023 it hadn't acted on the rest. It has taken some steps on pay since, but the Institute for Government says it will have to do more.
 
-Many care workers came, as the government now says, when the country needed them. But the advisers warned that using migration as an excuse not to fix care would be "highly damaging".
+The government's advisers had warned that using migration as an excuse not to fix care would be "highly damaging".
 
-### Migration added most of the new demand for homes, and Britain did not build to match it
+### England is building fewer homes than its growing population needs
 
-Since 2005, about two-thirds of Britain's population growth came from net migration. The average household stayed the same size, so households grew as fast as the population.
+About two-thirds of Britain's population growth since 2005 came from net migration. The average household stayed the same size, so more people meant more households.
 
-More people need not mean dearer homes if a country builds for them, and immigration has pushed housing costs up only a little. But building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16.
+That doesn't have to mean dearer homes, if a country builds for them, and immigration has pushed housing costs up only a little. But in England building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16.
 
-With no net migration, England would form fewer new households than that each year to 2032. But on the ONS's low-migration projection, with net migration settling at about 108,500 a year, it would form about 220,000 a year, more than it now builds.
+The ONS's main projection has net migration settling at about 307,000 a year. On that path, England would form about 242,000 new households a year from 2022 to 2032, more than the homes it now adds. With no net migration, it would form less than half as many.
 
 ### So train doctors, pay carers, and build homes
 
-Britain should train more of its own doctors, as the NHS plan for England proposes. It should set a funded minimum wage for care workers above the legal minimum, as the government's migration advisers recommended.
+Britain should train more of its own doctors, as the NHS plan for England proposes. It should set a funded minimum wage for care workers in England above the legal minimum, as the government's migration advisers recommended. And it should build enough homes for its new households.
 
-That needs new money: allowing for an ageing population, public spending on adult social care in England was lower in 2023/24 than in 2009/10. And councils pay well below what homecare providers say they need to pay care workers the legal minimum and stay in business.
+Better pay for carers needs new money. Allowing for an ageing population, public spending on adult social care in England was lower in 2023/24 than in 2009/10.
 
-And Britain should build homes faster than its population grows.
+Cutting migration hasn't yet brought British workers into care. Care has coped as recruitment abroad slowed, and fewer vacancies in other jobs may have helped. But in 2025/26 the number of posts filled by British workers fell by 40,000, while 30,000 people still came from abroad to work in care.
 
-Cutting migration has not brought Britons into care, and only a very deep cut would let today's building keep up with new households.
+Cutting migration would ease the shortage of homes. But even with no net migration, England would form more than a million new households by 2032, so it must keep building.
 
-Care has coped as recruitment abroad slowed, but not by hiring Britons. Since 2021/22 its workforce has grown only because of recruits from abroad, and in 2025/26 posts filled by British workers fell by 40,000, while 30,000 people still came from abroad to work in care.
-
-Fewer vacancies in other jobs may also have made hiring easier, and care vacancies appear to rise when unemployment falls.
-
-As for homes, England's building would outpace the households it forms if net migration stopped altogether, but not on the ONS's low-migration projection, in which it settles at about 108,500 a year.
-
-Blaming migrants for those choices is unfair to them, and does nothing to give Britain the doctors, care workers and homes it lacks.
+It's unfair to blame migrants for choices that Britain made. And blaming them won't give Britain the doctors, care workers and homes it lacks.

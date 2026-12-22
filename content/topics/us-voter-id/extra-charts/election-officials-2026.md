@@ -29,7 +29,7 @@ observationMarks:
 
 ### About a third of local election officials report threats, harassment or abuse because of their job {#election-officials-2026--officials-threatened}
 
-In the Brennan Center's 2026 survey, 32% said they had experienced threats, harassment or abuse because of their job, and 23% were concerned about being assaulted at home or at work. [1](#source-election-officials-2026-1) The share was 36% in 2024 and 38% in 2025, in the same organisation's surveys. [3](#source-election-officials-2026-3) [2](#source-election-officials-2026-2)
+In the Brennan Center's 2026 survey, 32% said they had experienced threats, harassment or abuse because of their job, and 23% were concerned about being assaulted at home or at work. [1](#source-election-officials-2026-1) The share was 36% in 2024 and 38% in 2025, in the same organization's surveys. [3](#source-election-officials-2026-3) [2](#source-election-officials-2026-2)
 
 ### Three in four are concerned that false information about elections makes the job harder or more dangerous {#election-officials-2026--officials-blame-false-information}
 

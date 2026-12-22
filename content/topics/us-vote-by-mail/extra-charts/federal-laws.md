@@ -174,7 +174,7 @@ These are national mail-voting rules, but for a defined group. For everyone else
 
 ### The House-passed SAVE America Act's effect on mail voting is unclear {#federal-laws--save-america-mail-unclear}
 
-The House passed the SAVE America Act, 218–213, in February 2026 and again in July with the defence bill. [7](#source-federal-laws-7) [8](#source-federal-laws-8) An advocacy outlet says the July bill "would end universal mail voting in eight states and DC". [8](#source-federal-laws-8)
+The House passed the SAVE America Act, 218–213, in February 2026 and again in July with the defense bill. [7](#source-federal-laws-7) [8](#source-federal-laws-8) An advocacy outlet says the July bill "would end universal mail voting in eight states and DC". [8](#source-federal-laws-8)
 
 The Congressional Research Service, writing on 10 July, listed a ban on sending ballots except on request only as "a proposed amendment to the House-passed" bill. [11](#source-federal-laws-11) The bill text was not read.
 

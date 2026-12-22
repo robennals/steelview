@@ -5,63 +5,67 @@
 summary:
   verification:
     status: verified
-    textHash: "fac451317d11"
-    checkedAt: 2026-12-10
+    textHash: "d23ab1851252"
+    checkedAt: 2026-12-21
 cards:
-  - heading: Signature problems now reject more mail ballots than any other listed reason
+  - heading: Signature problems are the top reason that mail ballots are rejected
     visual:
       cite: "#chart-rejected-mail-ballots/signatures-largest-reason"
       kind: series
       title: Rejected mail ballots
     citations:
-      - phrase: A signature that does not match, or is incomplete, is now the most common reason given for rejecting a mail ballot. In 2024 it caused two in five rejections, more than twice late arrival's share
+      - phrase: 'The most common reason was a signature that was incomplete or didn''t match. That caused two in five rejections, more than twice as many as arriving late'
         href: "#chart-rejected-mail-ballots/signatures-largest-reason"
-      - phrase: In all, 584,463 mail ballots were rejected in 2024, 1.2% of those returned
+      - phrase: 'In 2024, 584,463 mail ballots were rejected. That''s 1.2% of the ballots that were returned'
         quotes:
           - id: eac-2025-mail-rejection-rate-2024
             highlight: 584,463 were reported as being rejected, for a count rate of 98.8% of the mail ballots that were returned and a rejection rate of 1.2% of the mail ballots that were returned
-      - phrase: in 2024, 317,191 voters came forward and fixed a flagged ballot so that it counted
+      - phrase: In 2024, 317,191 voters came forward and fixed a problem with their ballot, such as missing information or a signature error, so that it counted
         quotes:
           - id: eac-2025-mail-ballots-cured-2024
             highlight: Among states that reported these data, 585,457 ballots were reported to have been set aside for curing, of which 317,191 were successfully cured by voters and 270,753 were ultimately rejected.
-      - phrase: Some states also file signature rejections under "other", which this share leaves out
+      - phrase: 'some states file signature rejections under "other"'
         href: "#chart-rejected-mail-ballots/signature-share-reporting"
     verification:
       status: verified
-      textHash: "ef635210d5e8"
-      checkedAt: 2026-12-18
+      textHash: "c6b45a2aa9d5"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into two paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
+        - 'Voice pass (2026-12-21): "which this share leaves out" became "The real share may be higher". No facts cut.'
         - The 2024 category is "non-matching or incomplete" signatures, so the text names both. Each reason's share is worked out over the states that report it, so the card compares shares, not ballot counts. "Other" is larger than late arrival in 2024; signatures are the most common listed reason. Signature rejections come to roughly half a percent of returned mail ballots; the card gives the total rather than derive that figure. The 317,191 cured ballots cover every fixable problem, missing signatures and other missing information as well as mismatches, and twelve curing states reported no figures; a voter who cures a ballot shows it was theirs, so the card claims "many", not most. No source here says how many uncured mismatch ballots were referred as suspected fraud.
-  - heading: The same check gives very different results from county to county
+  - heading: Different counties get very different results from the same check
     visual:
       cite: "#chart-washington-counties/county-raw-range"
       kind: comparison
       title: "Washington: rejections by county"
     citations:
-      - phrase: In 2020 Washington's county rejection rates ran from 1.5% to under 0.1%
+      - phrase: 'The gap was even wider for mismatches alone'
+        quotes:
+          - id: washington-auditor-2022-county-biggest-rejection-factor
+            highlight:
+              - 'The disparity was even greater when analyzing the likelihood a ballot would be rejected for just signature mismatches'
+      - phrase: In 2020, the share of ballots rejected ran from under 0.1% in one Washington county to 1.5% in another
         href: "#chart-washington-counties/county-raw-range"
-      - phrase: The state auditor called matching "inherently subjective", and its own reviewers disagreed about many signatures
+      - phrase: 'Washington''s state auditor called it "inherently subjective"'
         quotes:
           - id: washington-auditor-2022-signature-matching-subjective
             highlight:
               - deciding whether a signature matches is inherently subjective and requires some level of human judgment
-              - Members of our own team participating in the review also disagreed on whether many of the signatures matched.
-      - phrase: Even among similar voters, some counties were four to seven times as likely as others to reject a ballot for a mismatch or missing signature, and up to 18 times for mismatches alone
+      - phrase: Even among similar voters, some counties were four to seven times as likely as others to reject a ballot for a missing or mismatched signature
         quotes:
           - id: washington-auditor-2022-county-biggest-rejection-factor
             highlight:
               - After accounting for demographic variables like age, race, education levels and income in our regression analysis, we estimated that ballots submitted to some counties were four to seven times more likely to be rejected for signature mismatches or being unsigned than ballots submitted to other counties.
               - The disparity was even greater when analyzing the likelihood a ballot would be rejected for just signature mismatches, with ballots from two counties having 18 times the likelihood of rejection as another county.
-      - phrase: the auditor judged 98.7% of county decisions appropriate
+      - phrase: judged 98.7% of county decisions appropriate
         quotes:
           - id: washington-auditor-2022-lenient-counties-accept-weaker-matches
             highlight: we estimated that 98.7 percent of county decisions were appropriate
-      - phrase: found no bias in them
+      - phrase: The auditor found no bias
         quotes:
           - id: washington-auditor-2022-no-bias-in-decisions
             highlight: we explicitly looked for bias in the decisions to accept or reject individual ballots, to see if that could help explain the differences. We found no evidence of bias in those decisions.
-      - phrase: counties that rejected fewer ballots accepted less certain matches, and cured more
+      - phrase: counties that rejected fewer ballots were more likely to accept weaker matches, and got more of the flagged ballots fixed
         quotes:
           - id: washington-auditor-2022-lenient-counties-accept-weaker-matches
             highlight: we observed that counties with lower rejection rates were more likely to accept less conclusive signature matches, which could contribute to differences in rejection rates.
@@ -69,38 +73,43 @@ cards:
             highlight: Counties with lower rejection rates had higher cure rates (65 percent cured) than the other counties (50 percent cured).
     verification:
       status: verified
-      textHash: "7eb2384faf17"
-      checkedAt: 2026-12-18
+      textHash: "2226a4953a19"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
-        - 'The raw county rates cover every rejection except late ones; the four-to-seven and 18-times figures are after controls for age, race, education and income ("similar voters"). "Agreed with" stands for the auditor''s estimate that 98.7% of county decisions were appropriate. The county rates count rejections after curing, so they reflect both where a county draws the line and how many flagged voters it reaches; the auditor says the weaker matches "could contribute" to the differences, and the closing sentence says "partly" for each. The raw range covers every rejection except late ones.'
-  - heading: In Washington, mail-ballot checks reject young, first-time and Black voters far more often
+        - 'Voice pass (2026-12-21): cut the "up to 18 times for mismatches alone" figure, which compares two counties with one other; the four-to-seven range makes the point.'
+        - 'The raw county rates cover every rejection except late ones; the four-to-seven figure is after controls for age, race, education and income ("similar voters"). "Agreed with" stands for the auditor''s estimate that 98.7% of county decisions were appropriate. The county rates count rejections after curing, so they reflect both where a county draws the line and how many flagged voters it reaches; the auditor says the weaker matches "could contribute" to the differences, and the closing sentence says "partly". The raw range covers every rejection except late ones.'
+  - heading: In Washington, young, first-time and Black voters have more ballots rejected
     visual:
       cite: "#chart-washington-race/washington-race-gaps"
       kind: comparison
       title: "Washington: rejections by race"
     citations:
-      - phrase: Black voters' mail ballots were rejected at four times white voters' rate
+      - phrase: 'The auditor couldn''t explain the gaps between racial groups'
+        quotes:
+          - id: washington-auditor-2022-no-bias-in-decisions
+            highlight:
+              - 'we are not able to explain what causes rejection rates to vary for these groups of voters.'
+      - phrase: had their mail ballots rejected at four times the rate of white voters
         href: "#chart-washington-race/washington-race-gaps"
-      - phrase: twice as often once age and other factors are allowed for
+      - phrase: twice as often once age and other factors were allowed for
         quotes:
           - id: washington-auditor-2022-rejections-by-age-and-race
             highlight: Even when controlling for other variables, we estimated Black voters were twice as likely to have ballots rejected than white voters.
-      - phrase: The youngest voters were rejected most
+      - phrase: were rejected most
         quotes:
           - id: washington-auditor-2022-rejections-by-age-and-race
             highlight:
               - Exhibit 5 – Ballots of younger voters were rejected at a higher rate than those of older voters
               - As Exhibit 5 shows, the youngest group of voters had a rejection rate of 2.68 percent, while the oldest voters had a rejection rate of just 0.17 percent.
-      - phrase: that gap held for mismatches alone
+      - phrase: the gap was still there for mismatches alone
         quotes:
           - id: washington-auditor-2022-rejections-by-age-and-race
             highlight: we estimated that Washington's youngest voters were almost three times more likely to have their ballots rejected than Washington's oldest voters. This was consistent when we considered only ballots rejected for mismatched signatures.
-      - phrase: First-time voters were rejected at more than five times the rate of voters who had voted before
+      - phrase: were rejected at more than five times the rate of people who had voted before
         quotes:
           - id: washington-auditor-2022-first-time-voters-rejected-more
             highlight: The rejection rate of ballots cast by first-time voters was more than five times greater than for voters with previous voting experience.
-      - phrase: Studies in Florida also found young and inexperienced mail voters rejected more often
+      - phrase: Studies in Florida also found that young and inexperienced mail voters were rejected more often
         quotes:
           - id: election-law-blog-2020-florida-young-voters-rejected-more
             highlight: We find that younger voters and voters needing assistance are disproportionately likely to have their VBM ballots rejected.
@@ -108,24 +117,26 @@ cards:
             highlight: Our analysis of ballot rejections in the political battleground state of Florida shows that inexperienced mail voters were three and 2.75 times more likely, respectively, in the 2016 and 2018 General Elections to have their ballots rejected than experienced mail voters.
     verification:
       status: verified
-      textHash: "3933c923da18"
-      checkedAt: 2026-12-18
+      textHash: "c507341e0b67"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into a lead-in, three bullets with bold prefixes (Race, Age, Experience) and a closing paragraph. Rewording: "In Washington, Black voters''" became the lead-in "In Washington:" over the three bullets, which were already about Washington, as the heading says. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
+        - 'Voice pass (2026-12-21): no facts cut.'
         - Race is estimated from surname and address. The racial figures count unsigned envelopes too and are not reported for mismatches alone; the auditor found no bias in individual decisions, so the card claims an uneven result, not biased officials. The Florida findings come from the papers' abstracts and cover young and inexperienced voters, not race.
-  - heading: Telling voters of a problem saves most flagged ballots
+  - heading: Most flagged ballots are saved when voters are told of the problem
     visual:
       cite: "#chart-cure-2024/more-than-half-cured"
       kind: comparison
       title: Mail ballots set aside for curing
     citations:
-      - phrase: more than half the ballots set aside were fixed and counted
+      - phrase: more than half of the ballots set aside were fixed and counted
         href: "#chart-cure-2024/more-than-half-cured"
-      - phrase: Washington lets voters cure, and its gaps between counties and groups remained
+      - phrase: Washington does this, and its gaps between counties and between groups of voters remained
         quotes:
           - id: washington-auditor-2022-low-rejection-counties-cure-more
             highlight: Counties with lower rejection rates had higher cure rates (65 percent cured) than the other counties (50 percent cured).
-      - phrase: In 2018 a federal court found that New Hampshire did not even tell voters their ballot had been rejected for a mismatch, and struck the practice down
+          - id: washington-auditor-2022-rejections-by-age-and-race
+            highlight: Even when controlling for other variables, we estimated Black voters were twice as likely to have ballots rejected than white voters.
+      - phrase: 'In 2018 a federal court found that New Hampshire didn''t even tell voters their ballot had been rejected for a mismatch, and struck the practice down'
         quotes:
           - id: nh-district-court-2018-signature-matching-flawed
             highlight:
@@ -133,70 +144,60 @@ cards:
               - The court grants plaintiffs’ request for declaratory relief insofar as RSA 659:50, III is unconstitutional under the Fourteenth Amendment of the United States Constitution. The court also grants plaintiffs’ request for permanent injunctive relief.
     verification:
       status: verified
-      textHash: "8f2064bf4362"
-      checkedAt: 2026-12-18
+      textHash: "4b158bc0cefe"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into three paragraphs. Rewording: "does not make checks equal" became "doesn''t make checks equal". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
-        - 'Curing covers every fixable problem, including missing signatures, not only mismatches, and the text says so. Twelve of the 43 curing states did not report figures. "Saves most" means more than half, as cured. Washington''s county and group gaps (cards 2 and 3) are rejection rates after curing, so curing did not close them; no source here shows cure outcomes by voter group. "Each was fixed by a voter who was told" restates what curing is; the card does not claim every flagged ballot would otherwise have been rejected, since states that cure may flag more freely. The Texas appeals-court sentence was cut: it was a stay-stage ruling with no final outcome in the sources, and it argued legality, not curing.'
-  - heading: A check without judgement still rejects ballots, but leaves nothing to an official's eye
+        - 'Voice pass (2026-12-21): cut "Each was fixed by a voter who was told of the problem", which restated the sentence before.'
+        - 'Curing covers every fixable problem, including missing signatures, not only mismatches, and the text says so. Twelve of the 43 curing states did not report figures. "Saves most" means more than half, as cured. Washington''s county and group gaps (cards 2 and 3) are rejection rates after curing, so curing did not close them; no source here shows cure outcomes by voter group. The card does not claim every flagged ballot would otherwise have been rejected, since states that cure may flag more freely. The Texas appeals-court sentence was cut: it was a stay-stage ruling with no final outcome in the sources, and it argued legality, not curing.'
+  - heading: Checking an ID number doesn't depend on an official's opinion
     visual:
       cite: "#chart-texas-georgia/id-number-checks-also-reject"
       kind: series
       title: Texas and Georgia rejection rates
     citations:
-      - phrase: Georgia replaced signature matching with an ID number in 2021
+      - phrase: 'Its rejection rate has since been lower than in 2016 and 2018, but higher than its incomplete figure for 2020'
+        href: "#chart-texas-georgia/georgia-fell-after-sb202"
+      - phrase: 'In 2024 its rate was still about twice what it was in 2018'
+        href: "#chart-texas-georgia/texas-rose-under-id-number"
+      - phrase: 'added an ID number on top of signatures'
+        quotes:
+          - id: npr-2022-texas-mail-rejections-spiked
+            highlight:
+              - 'The surge in the rejection rate in March followed a voting law passed by Republicans in the state legislature in 2021 that created new ID requirements for mail ballots.'
+      - phrase: replaced signature matching with an ID number in 2021
         quotes:
           - id: mit-election-lab-2024-georgia-sb202-id-number-check
             highlight:
               - the Republican-controlled General Assembly passed an omnibus reform bill known as the Election Integrity Act of 2021 (hereafter referred to as SB 202).
               - SB 202 altered verification for absentee applications and ballots from signature verification to use of a driver’s license or state ID number.
-      - phrase: Its rejection rate fell below 2016 and 2018 levels
-        href: "#chart-texas-georgia/georgia-fell-after-sb202"
-      - phrase: has since been at or above the national rate
-        href: "#chart-texas-georgia/id-number-checks-also-reject"
-      - phrase: The largest group of county officials surveyed said the change had not cut rejections
-        quotes:
-          - id: mit-election-lab-2024-georgia-sb202-id-number-check
-            highlight: A plurality of LEOs indicated that the absentee ballot/application verification process did not result in fewer rejections
-      - phrase: Texas's rate rose when it added an ID number on top of signatures
-        quotes:
-          - id: npr-2022-texas-mail-rejections-spiked
-            highlight: The surge in the rejection rate in March followed a voting law passed by Republicans in the state legislature in 2021 that created new ID requirements for mail ballots.
-          - id: eac-2023-texas-mail-ballots-2022
-            highlight: 3.4% of returned mail ballots rejected
-      - phrase: at first, many voters missed the new field on the envelope
+      - phrase: At first, many voters missed the new field on the envelope
         quotes:
           - id: npr-2022-texas-mail-rejections-spiked
             highlight:
               - During the state's primary in March, state officials said 24,636 mail-in ballots were rejected in that election. That's a 12.38% rejection rate
               - In many cases, voters completely missed the field on the ballot return envelope that requires either a partial Social Security number or driver's license number.
-      - phrase: in one Georgia county, an envelope signed by the voter's spouse passed the check
-        quotes:
-          - id: georgia-sos-2020-cobb-signature-audit
-            highlight:
-              - The audit found that only two ballots should have been identified by Cobb County Elections Officials for cure notification that weren’t. In one case, the ballot was “mistakenly signed by the elector’s spouse,”
-              - pulled from 30 randomly selected boxes of the accepted ABM ballots
     verification:
       status: verified
-      textHash: "46abd2d49006"
-      checkedAt: 2026-12-18
+      textHash: "2d61ac23e33e"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs. Rewording: "or it does not" became "or it doesn''t". Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
-        - Georgia's 2022 rate (1.5%) equalled the national rate and its 2024 rate (1.7%) was above it (1.2%); its 2020 rate (0.4%) is a floor, as its count was incomplete, and its 2016 and 2018 rates under signature matching were higher. The officials' survey reports a plurality. Texas's 3.4% in November 2022 came after envelope redesigns; the first election under the rule was the March 2022 primary (12.38%). In Cobb County the spouse signed by mistake and the voter filled in the ballot herself, so the case shows a check that missed a signature not the voter's, not a fraud. No source here measures how many forgeries either kind of check catches; the crux on strict and fair checks carries that. "No official has to judge it" follows from the check itself; no chart here shows county spread under an ID-number check.
-  - heading: So voters must be told of a problem, and checks should not turn on who does them
+        - 'Hostile review (2026-12-21): gives the whole range for Georgia and the latest Texas rate, and says plainly that nobody has measured which check stops more forgeries. Cut the Georgia spouse case, one honest mistake from an audit that praised signature checks.'
+        - 'Voice pass (2026-12-21): cut the survey of Georgia county officials (their opinion; the rejection rates show the same thing). The spouse case now says the signature was a mistake, as its quote does.'
+        - Georgia's 2022 rate (1.5%) equalled the national rate and its 2024 rate (1.7%) was above it (1.2%); its 2020 rate (0.4%) is a floor, as its count was incomplete, and its 2016 and 2018 rates under signature matching were higher. Texas's 3.4% in November 2022 came after envelope redesigns; the first election under the rule was the March 2022 primary (12.38%). In Cobb County the spouse signed by mistake and the voter filled in the ballot herself, so the case shows a check that missed a signature not the voter's, not a fraud. No source here measures how many forgeries either kind of check catches; the crux on strict and fair checks carries that. "No official has to judge it" follows from the check itself; no chart here shows county spread under an ID-number check.
+  - heading: So states should let voters fix problems, and move away from judging signatures
     citations:
       - phrase: as 35 states and DC already must for signature problems
         quotes:
           - id: ncsl-2026-35-states-require-cure-notice
             highlight: Thirty-five states and Washington, D.C., have ballot curing processes statewide requiring election officials to notify voters when there is a missing signature or a signature discrepancy—and requiring that voters must be given an opportunity to correct it.
-      - phrase: have two reviewers from different parties check every mismatch, as Colorado does
+      - phrase: two reviewers from different parties should check it, as Colorado requires
         quotes:
           - id: ncsl-2026-washington-colorado-signature-review
             highlight: If the election judge determines the signatures do not match, two other election judges of different political party affiliations shall simultaneously compare the signatures.
     verification:
       status: verified
-      textHash: "d43deca1053e"
-      checkedAt: 2026-12-18
+      textHash: "35e97eba4f85"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs; no words changed. Re-read against the previous text: every claim, qualifier and concession is unchanged; no figure or source changed, and the cited phrases are intact.'
+        - 'Voice pass (2026-12-21): names ID numbers as the example of a check without judgment (card 5); "will be the ones who lose out" became "will probably be". No facts cut.'
         - 'The 35 states include some that do not compare signatures, which can only cure missing ones; no source here says how many of the 32 states that compare signatures lack a statewide cure rule. Two-party review is offered for trust ("so that no voter need fear a partisan official"), a value; the Washington auditor found no bias in decisions, and nothing here shows two-party review narrows county differences. A single statewide standard applied centrally or by approved software would meet county variation more directly; that is an editor''s decision (see the report). "Train its staff" was cut in round one: all ten audited Washington counties trained staff and still differed several-fold.'

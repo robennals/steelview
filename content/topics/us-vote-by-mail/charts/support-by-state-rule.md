@@ -6,10 +6,10 @@ sources:
 figure:
   kind: barChart
   title: 'Support for mail voting, by state rule'
-  subtitle: 'Favour letting any voter vote by mail, Pew, August 2025'
+  subtitle: 'Favor letting any voter vote by mail, Pew, August 2025'
   description: >-
-    Share of US adults, and of each party, who favour allowing any voter to vote by mail, grouped by whether their state mails every voter a ballot, lets any voter ask for one, or requires an excuse. August 2025.
-  valueLabel: '% who favour'
+    Share of US adults, and of each party, who favor allowing any voter to vote by mail, grouped by whether their state mails every voter a ballot, lets any voter ask for one, or requires an excuse. August 2025.
+  valueLabel: '% who favor'
   categoryLabel: Rule in the respondent's state
   format: {unit: percent, decimals: 0}
   domainMax: 100

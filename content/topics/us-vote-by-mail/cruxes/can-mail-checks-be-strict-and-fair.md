@@ -9,5 +9,5 @@ positions:
   - viewpoint: mail-works
     holds: "With notice and a chance to fix problems, most flagged ballots end up counted, and the rest is a design flaw to fix."
   - viewpoint: signature-discretion
-    holds: "Signature comparison varies with who checks. Checks without judgement treat voters alike, though they also reject ballots and none is proven safer."
+    holds: "Signature comparison varies with who checks. Checks without judgment treat voters alike, though they also reject ballots and none is proven safer."
 ---

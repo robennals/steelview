@@ -22,7 +22,7 @@ figure:
     - {id: signature, label: Signature compared with the one on file, mark: S}
     - {id: signed-only, label: 'Envelope must be signed, but the signature is not compared', mark: E}
     - {id: witness, label: Witness (or notary) signature, mark: W}
-    - {id: notary, label: Notarised envelope, mark: N}
+    - {id: notary, label: Notarized envelope, mark: N}
   areas:
     AZ: signature
     AR: {category: signature, note: A witness signature is also required}
@@ -39,7 +39,7 @@ figure:
     ME: signature
     MA: signature
     MI: signature
-    MS: {category: signature, note: The envelope must also be notarised}
+    MS: {category: signature, note: The envelope must also be notarized}
     MT: signature
     NE: signature
     NV: signature
@@ -47,19 +47,19 @@ figure:
     NJ: signature
     NY: signature
     ND: signature
-    OH: {category: signature, note: "Also a state ID or driver's licence number or the last four digits of the Social Security number"}
+    OH: {category: signature, note: "Also a state ID or driver's license number or the last four digits of the Social Security number"}
     OR: signature
     RI: signature
     SD: signature
     TN: signature
-    TX: {category: signature, note: "Also a state ID or driver's licence number or the last four digits of the Social Security number"}
+    TX: {category: signature, note: "Also a state ID or driver's license number or the last four digits of the Social Security number"}
     UT: {category: signature, note: From 2029 the last four digits of an ID or Social Security number replace signature comparison}
     WA: signature
     WV: signature
     PR: signature
     CT: signed-only
     DE: signed-only
-    GA: {category: signed-only, note: "Also a state ID or driver's licence number"}
+    GA: {category: signed-only, note: "Also a state ID or driver's license number"}
     MD: signed-only
     NM: {category: signed-only, note: Also the last four digits of the Social Security number}
     PA: signed-only
@@ -71,7 +71,7 @@ figure:
     AL: {category: witness, note: Two witnesses or a notary}
     AK: {category: witness, note: A witness or a notary}
     LA: witness
-    MN: {category: witness, note: "A witness or a notary, and an ID or driver's licence number or the last four digits of the Social Security number"}
+    MN: {category: witness, note: "A witness or a notary, and an ID or driver's license number or the last four digits of the Social Security number"}
     NC: {category: witness, note: Two witnesses or a notary}
     SC: witness
     WI: witness

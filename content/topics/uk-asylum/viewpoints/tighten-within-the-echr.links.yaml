@@ -5,22 +5,18 @@
 summary:
   verification:
     status: verified
-    textHash: db27f2fdcf2a
-    checkedAt: 2026-12-10
+    textHash: "c66011f2d5fe"
+    checkedAt: 2026-12-21
     notes:
       - '"Cut claims that fail" replaces "cut asylum claims": the evidence that these measures cut claims is Albania, where most claims failed, and the conclusion says the plan does not reach Sudanese and Eritrean claimants.'
 cards:
-  - heading: Asylum claims hit a record, and too few whose claims fail leave
+  - heading: Britain has been getting record numbers of asylum claims
     visual:
       cite: "#chart-people-claiming-asylum-in-the-uk/claims-over-time"
       kind: series
       title: People claiming asylum in the UK
     citations:
-      - phrase: Asylum claims passed their 2002 peak
-        quotes:
-          - id: home-office-2026-claims-peaked-2002-then-fell
-            highlight: "Figure 1 shows an initial peak in the number of people claiming asylum in the UK of around 103,000 in the YE December 2002. … After this, claims increased rapidly, surpassing the 2002 peak"
-      - phrase: reached record levels in 2024 and in the year to September 2025
+      - phrase: More people claimed asylum in Britain in 2024 than in any year on record
         quotes:
           - id: migration-observatory-2026-record-105000-claims-2024
             highlight: In 2024, around 105,000 people claimed asylum in the UK, the highest number since records began in 1979.
@@ -30,13 +26,13 @@ cards:
         quotes:
           - id: nao-2025-asylum-support-4-billion
             highlight: The largest contributing element of the costs is direct spending on asylum support, on which the Home Office spent around £4.0 billion in 2024-25 (£4.7 billion in 2023-24).
-      - phrase: since 2015, under a third of each year's have, though recent claims are still working through appeals
+      - phrase: Since 2015, under a third of each year's refused or withdrawn claims have ended in a recorded return, though some recent claims are still going through appeals
         href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       - phrase: Claims have begun to fall, by a fifth in the year to June 2026
         quotes:
           - id: home-office-2026-85891-claimed-asylum
             highlight: In the YE June 2026, 85,891 people claimed asylum in the UK, 21% fewer than in the previous year.
-      - phrase: no one can say how much Britain's own measures cut boat crossings this year
+      - phrase: nobody can say how much Britain's own measures cut boat crossings this year
         quotes:
           - id: migration-observatory-2026-boat-decline-causes-unclear
             highlight:
@@ -44,14 +40,13 @@ cards:
               - it is hard to know how much restrictive measures contributed to reducing them in 2026.
     verification:
       status: verified
-      textHash: "17f2ee319edb"
-      checkedAt: 2026-12-18
+      textHash: "97e4c3152890"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
-        - The share is of refused or withdrawn claims, and the text says "refused or withdrawn". Against refusals alone it was 34–55% for 2015–22 claims; the heading's "whose claims fail" covers both. Not being recorded leaving is an upper bound on staying.
+        - 'Voice pass (2026-12-21): cut the 2002 peak and the year to September 2025 (the chart shows both), and the slogan about refusals in name only. The heading now makes the one point the chart shows; that failed claims rarely end in a recorded return is in the text. That share is of refused or withdrawn claims; against refusals alone it was 34–55% for 2015–22 claims.'
         - '"A fall whose causes are unclear may not last" is the holder''s inference. EU first-time claims fell 27% in 2025, so part of the fall may not be Britain''s doing.'
         - Calendar 2025 (about 101,900) was just under 2002 (about 103,100); the record is 2024 and the year to September 2025, as the text says.
-  - heading: Albanian claims kept falling once Britain began refusing and returning Albanians
+  - heading: Returning Albanians probably helped keep claims low, without leaving the ECHR
     visual:
       cite: "#chart-albania-claims/albanian-claims-fell-by-every-route"
       kind: series
@@ -71,13 +66,13 @@ cards:
             highlight:
               - most returns of small boat arrivals have been to Albania – 76% of the total
               - overall returns to the country increased sharply following the signing of a returns agreement the same year.
-      - phrase: Albanian claims fell from their 2022 peak, and by 2026 were the lowest since 2012
+      - phrase: Albanian claims fell from their 2022 peak, and by 2026 they were the lowest since 2012
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
-      - phrase: the first fall came before the deal
+      - phrase: had both already fallen sharply before the deal
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: available data suggest that such arrivals had already fallen sharply prior to the December 2022 announcement of the agreement. While around 9,000 Albanians arrived by small boat in Q3 2022 (1 July to 30 September), this had fallen to around 1,000 in October, 166 in November, and 28 in December 2022.
-      - phrase: the deal is plausibly a major reason Albanian boat arrivals stayed low
+      - phrase: it probably helped keep them low
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
@@ -85,16 +80,17 @@ cards:
         quotes:
           - id: migration-observatory-2025-uk-albania-returns-deal
             highlight: "The ability to remove Albanian citizens was not new, however: Albania had long been one of the countries that accepted substantial numbers of removals and deportations from the UK."
+      - phrase: "Claims and crossings"
+        href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
     verification:
       status: verified
-      textHash: "e0c2418e803f"
-      checkedAt: 2026-12-18
+      textHash: "e6c7eb94640d"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
+        - "Hostile review (2026-12-21): most of the fall in claims came before the deal, so the heading now credits the returns only with keeping claims low."
+        - 'Voice pass (2026-12-21): "plausibly a major reason" became "probably helped": the source says the deal could be a major driver, so the text says only that it helped, which the timing of refusals, returns and low claims also points to. "That counts every route" is the chart''s single line, the total of all routes. "Few Albanians are in danger at home" is Britain''s own finding: 3% of decisions were grants in 2024, against almost half in 2021 and 2022.'
         - Claims are counted by every route and the source's "major driver" is about boat arrivals, so between them the card covers both. Neither counts Albanians who come without claiming and are not detected.
-        - '"Counting every route" is the chart''s single line, the total of all routes; it does not show each route separately.'
-        - '"Britain finds that most of its claimants are not in danger" is Britain''s own finding: almost half of Albanian decisions were grants in 2021 and 2022, 3% in 2024.'
-  - heading: Inside the ECHR, Britain has cut its decision queue and refuses far more claims at first decision
+  - heading: Britain has already sped up asylum decisions inside the ECHR
     visual:
       cite: "#chart-waiting-for-an-asylum-decision-or-appeal/backlog-and-hotels-below-peaks"
       kind: series
@@ -108,15 +104,15 @@ cards:
         quotes:
           - id: home-office-2026-16021-in-hotels-down-50pc
             highlight: 16,021 (17%) were in hotel accommodation, 50% lower than at the end of June 2025, and 71% lower than the peak of 56,018 at the end of September 2023
-      - phrase: it has more decision-makers, and each decides more claims
+      - phrase: Britain has more decision-makers, and each of them decides more claims
         quotes:
           - id: home-office-2026-more-decision-makers-more-decisions
             highlight: The increase in the number of decisions from the YE June 2024 was due to a combination of factors, including an increase in the number of asylum decision makers, and improvements in decision maker productivity.
-      - phrase: It also withdrew more claims, after widening the grounds for withdrawal in 2023
+      - phrase: It also withdrew more claims
         quotes:
           - id: migration-observatory-2026-withdrawals-resolved-faster
             highlight: In 2023, the government updated its guidance, expanding the criteria under which a claim could be withdrawn, although withdrawal numbers had already begun to rise before the change.
-      - phrase: The number of people on asylum support fell by only a quarter, because most now wait for an appeal or have been refused
+      - phrase: the number on asylum support has fallen by only a quarter, because most are now waiting for an appeal or have been refused
         quotes:
           - id: home-office-2026-support-down-12pc
             highlight: 25% fewer than at the end of September 2023, when the number of supported asylum seekers peaked at 123,758 people.
@@ -128,24 +124,24 @@ cards:
             highlight: In 2022, the share of asylum applications (main applicants) receiving a grant at the initial decision rose to a record high of 76%
           - id: migration-observatory-2026-grant-rate-fell-to-42pc
             highlight: This upward trend ended in 2023, when the percentage of successful applications at the initial decision stage dropped to 67%, declining further to 42% in 2025
-      - phrase: Part of that fall came as danger passed, as in Syria
+      - phrase: That's partly because danger passed, as in Syria
         quotes:
           - id: home-office-2026-syrian-grant-rate-98-to-10pc
             highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
-      - phrase: plausibly a 2022 British law that raised the bar of proof
+      - phrase: A 2022 law that raised the standard of proof may also have played a part
         quotes:
           - id: migration-observatory-2026-naba-may-cut-grant-rates
             highlight: The decline in overall grant rates may be linked to changes introduced by the Nationality and Borders Act 2022 (NABA), which raised the standard of proof in asylum claims.
     verification:
       status: verified
-      textHash: "0fd9553be3cb"
-      checkedAt: 2026-12-18
+      textHash: "3218f76ac1b3"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
+        - "Hostile review (2026-12-21): cut the 2023 change to the grounds for withdrawal, because the rise began before it."
+        - 'Voice pass (2026-12-21): "plausibly" became "may", matching the source''s "may be linked". No fact cut.'
         - 76% was a record; the grant rate was 33% in 2018, so 42% in 2025 is above the 2018 level. Most of the fall came within nationalities, notably Afghans, Syrians, Turks and Vietnamese; the text names changed conditions and the higher bar of proof, and a changed mix of cases may also play a part.
         - In the year to June 2026, 79% of the 16,265 withdrawals were implicit, usually for missing an interview or other step; those people are not known to have left.
-        - The heading's "refuses far more claims at first decision" leaves room for appeals, which the next card says succeed about two times in five.
-  - heading: Appeals come next, and refusals must end in returns
+  - heading: Faster decisions only help if appeals and returns keep up
     citations:
       - phrase: The wait has now moved to appeals
         href: "#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals"
@@ -153,119 +149,117 @@ cards:
         quotes:
           - id: ministry-of-justice-2026-38pc-appeals-allowed
             highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
-      - phrase: would replace the appeals tribunal with a body the government says could recruit more decision-makers and cut delays
+      - phrase: would replace the appeals tribunal with a new body. The government says that would make it easier to recruit more decision-makers and cut delays
         quotes:
           - id: house-of-commons-library-2026-bill-creates-iiaa
             highlight:
               - The bill would create a new organisation called the Independent Immigration Appeals Authority (IIAA) which would eventually replace the tribunal.
               - The government says this would make it easier to recruit more decision-makers, helping to reduce delays and process appeals more quickly.
-      - phrase: rewrite how judges weigh family life
+      - phrase: change how judges weigh family life
         quotes:
           - id: house-of-commons-library-2026-bill-part-2-article-8
             highlight: Part 2 (clauses 17 to 20) contains measures to reform interpretation of Article 8 of the European Convention on Human Rights.
-      - phrase: A lawyer who advises leaving expects such limits to be ruled incompatible with the ECHR
+      - phrase: A lawyer who advises leaving the ECHR thinks limits like these would probably be ruled incompatible with it
         quotes:
           - id: lord-wolfson-2025-legislation-within-echr-limited
             highlight: any legislation that sought to provide meaningful mitigations or solutions to these problems would face significant and potentially debilitating litigation (including in the UK) and would likely be held incompatible with the ECHR
           - id: lord-wolfson-2025-uk-can-leave-echr-legally
             highlight: the simple answer is to leave the ECHR, which the UK could do legally pursuant to Article 58.
-      - phrase: refusing and returning Albanians has plausibly worked inside it
-        quotes:
-          - id: migration-observatory-2025-albania-fall-not-just-deal
-            highlight: the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
       - phrase: The Bill's own assessment expects that 55% of people refused on family-life grounds may still not leave
         quotes:
           - id: home-office-2026-55pc-denied-article-8-may-stay
             highlight: It has been estimated that 55 per cent of those who are denied Article 8 claims may not leave the UK, based on those refused a Family and Private life visa in 2022.
-      - phrase: 12,568 asylum-related returns in the year to June 2026, the most on record
+      - phrase: Asylum-related returns rose to 12,568 the next year, the most on record
         quotes:
           - id: home-office-2026-12568-asylum-related-returns
             highlight:
               - In the YE June 2026, there were 12,568 asylum-related returns, 14% more than in YE June 2025.
               - Asylum-related returns in the YE June 2026 are the highest volume in this statistical series (starting YE December 2010).
-      - phrase: in the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed
+      - phrase: In the year to June 2025, 58,000 people were refused asylum and fewer than 11,000 were removed
         quotes:
           - id: home-office-2025-58000-refused-11000-removed
             highlight: However, between June 2024 and June 2025, 58,000 people had their asylum claim refused. In the same period, less than 11,000 people were removed from the country.
+      - phrase: "in 2017 the Supreme Court ruled against deporting people before their appeals, and that policy restarted only in 2023, for countries with suitable video links"
+        quotes:
+          - id: house-of-commons-library-2024-out-of-country-appeals-unfair
+            highlight: "As a result of the judgment, the Home Office paused the ‘deport first, appeal later’ policy. Six years later, in June 2023, Home Secretary Suella Braverman restarted it for people being deported to countries where appropriate video link facilities are available."
+      - phrase: "About two-thirds of people refused in 2024-25 went on to appeal"
+        quotes:
+          - id: nao-2025-68pc-of-refused-appeal
+            highlight: "in 2024-25, 68% of people who received a refusal at initial decision went on to lodge an appeal"
     verification:
       status: verified
-      textHash: "9a9f191095d9"
-      checkedAt: 2026-12-18
+      textHash: "24a8efead5cb"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
+        - 'Hostile review (2026-12-21): the years now run in order, and the card says returns are still too few.'
+        - "Hostile review (2026-12-21): the text now says that an earlier reform was held up in court, and that many refused people were appealing. That a court defeat needn't end a reform is an inference from that one policy."
+        - 'Voice pass (2026-12-21): cut the mention of Albania, which has its own card. "Would probably be ruled incompatible" is the lawyer''s "would likely".'
         - A card of text, because it rests on a Bill. The 39% counts only appeals a judge decided, not those withdrawn or struck out.
         - The Bill's adjudicators would not have to be legally qualified, and their chair would be appointed by the Home Secretary. The text backs the Bill to cut delays and also says decisions must be right; whether the new body gets them right is the crux "Whether the new Bill will speed up removals".
         - The last sentence's two counts are from the same year, but the people removed are not only those refused that year, so they are not a removal rate; they show removals have not kept pace with refusals. The 12,568 returns are for a later year.
         - '"That is untested" is the crux: the 2014 reforms were later undone, and in 2017 the Supreme Court stopped "deport first, appeal later".'
-  - heading: Human-rights claims are a small part of what is raised against removal
+  - heading: Most late claims aren't made on human rights grounds alone
     visual:
       cite: "#chart-detention-issues/late-claims-not-human-rights-claims,2022-update"
       kind: comparison
       title: Issues raised in immigration detention
     citations:
-      - phrase: people held for removal after immigration offences most often raised asylum claims, medical reports, slavery referrals and fresh claims
+      - phrase: People more often raised asylum claims, medical reports, slavery referrals and fresh claims
         href: "#chart-detention-issues/late-claims-not-human-rights-claims"
-      - phrase: Human-rights applications were raised in only 5% of detentions
+      - phrase: only 5% of detentions for removal after immigration offences involved a human rights application
         quotes:
           - id: home-office-2021-fewer-detainees-rights-claims
             highlight:
               - "At the same time there has been a decrease in the proportion of detentions during which the person:"
               - "- applied on human rights or other right-based grounds (from 10% to 5%)"
-      - phrase: An asylum claim can argue a risk the ECHR also covers, but it is judged under the Refugee Convention
+      - phrase: An asylum claim can argue a risk that the ECHR also covers. But it's judged under the Refugee Convention
         quotes:
           - id: house-of-commons-library-2025-article-3-claims-via-asylum
             highlight:
               - In the UK, people who argue that their removal would expose them to such treatment usually claim asylum.
               - Asylum claims (and appeals) are based on the UN Refugee Convention rather than Article 3.
-      - phrase: 86% of people who raised a rights-based claim in 2022 were released
-        quotes:
-          - id: home-office-2025-86pc-raising-rights-claims-released
-            highlight: In January to September 2022, 86% of people who raised rights-based applications, while in detention awaiting removal, were released.
-      - phrase: the Home Office cannot say the claim was why
-        quotes:
-          - id: home-office-2021-release-reasons-complicated
-            highlight: we cannot say that someone raised an issue and was released as a consequence, only that they raised the issue and were subsequently released.
-      - phrase: In 2019, 16% of detentions brought a slavery referral
-        quotes:
-          - id: home-office-2021-more-detainees-referred-modern-slavery
-            highlight: referred as a potential victim of modern slavery (from 3% to 16%)
-      - phrase: By 2022, more than 2 in 5 people held for removal were referred
+      - phrase: In 2022, more than 2 in 5 people held for removal were referred as possible victims
         quotes:
           - id: home-office-2025-2-in-5-detainees-slavery-referrals
             highlight: More than 2 in 5 people detained for removal between January 2022 and September 2022, were referred as potential victims of modern slavery.
-      - phrase: even the lawyer who advises leaving the ECHR suggests considering leaving a separate treaty on trafficking and changing British law
+      - phrase: even the lawyer who advises leaving the ECHR suggests changing British law and considering leaving a separate treaty on trafficking
         quotes:
           - id: lord-wolfson-2025-stringent-regime-outside-echr
             highlight: I consider it would be prudent to consider withdrawal from ECAT and, at least, significantly amend the Modern Slavery Act 2015
+      - phrase: "They came up in 16% of the same detentions in 2019"
+        quotes:
+          - id: home-office-2021-more-detainees-referred-modern-slavery
+            highlight: "referred as a potential victim of modern slavery (from 3% to 16%)"
     verification:
       status: verified
-      textHash: "0b6cb7cd3f2a"
-      checkedAt: 2026-12-18
+      textHash: "f983b0badaa1"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into three paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged (the semicolon before "by 2022, more than 2 in 5 ..." became a full stop, so that cited phrase now starts "By", same words); no figure or source changed, and the cited phrases are intact.'
+        - "Hostile review (2026-12-21): the 5% is a floor, so the heading no longer says that few people make human rights claims. The 16% for slavery referrals is back, because it covers the same detentions as the 5%. Cut the 86% released after a rights-based claim, since most people who raised any issue were released."
+        - 'Voice pass (2026-12-21): no fact cut. The 5% is for 2019 and people detained after immigration offences.'
         - The chart counts issues raised, not what caused a release; the Home Office says it cannot say anyone was released because of an issue. The 2019 data cover people detained after immigration offences, not foreign offenders, who raise different issues.
         - An asylum claim can carry an Article 3 risk, so the 5% rights-based row is a floor, not a full count, of ECHR-based issues. The text no longer says the other rows rest on British law; slavery referrals rest on a Council of Europe trafficking treaty as well as British law.
-        - The 2019 slavery share is of detentions of people held after immigration offences, and the 2022 share is of everyone detained for removal, so the text gives them as two figures, not one series.
         - The conclusion does not say whether this plan would leave the trafficking treaty; that is for the editor.
-  - heading: Leaving the ECHR would risk police cooperation with the EU for gains British law can partly reach
+  - heading: Leaving the ECHR would risk a lot for little proven gain
     citations:
       - phrase: the Refugee Convention forbids that too
         quotes:
           - id: lord-wolfson-2025-refugee-convention-non-refoulement
             highlight: Under Article 33(1) of the Refugee Convention, no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
-      - phrase: those who blocked deportation on human-rights grounds alone equalled about 3% of those deported
+      - phrase: the number who blocked deportation on human rights grounds alone was about 3% of the number deported
         quotes:
           - id: house-of-commons-library-2025-31400-fnos-removed
             highlight: In the same 2015/16 to 2020/21 period, the Home Office removed 31,400 foreign national offenders from the UK. The 1,000 foreign criminals able to block deportation on ECHR grounds alone represent 3% of that figure.
-      - phrase: among foreign offenders, most such wins rest on family life
+      - phrase: Most human rights appeals that foreign offenders win rest on family life
         quotes:
           - id: home-office-2022-fno-appeals-allowed-article-8
             highlight: of 1,011 appeals against deportation by FNOs that were allowed on Human Rights grounds at First Tier Tribunal, an estimated 70% were allowed solely on Article 8 grounds.
-      - phrase: which the Bill already rewrites inside the ECHR
+      - phrase: which the Bill now before Parliament tries to limit while staying in the ECHR
         quotes:
           - id: house-of-commons-library-2026-bill-part-2-article-8
             highlight: Part 2 (clauses 17 to 20) contains measures to reform interpretation of Article 8 of the European Convention on Human Rights.
-      - phrase: the Acts of Parliament that put the Refugee Convention into British law, which the Supreme Court relied on to stop the Rwanda plan
+      - phrase: the Acts that put the Refugee Convention into British law, which the Supreme Court relied on to stop the Rwanda plan
         quotes:
           - id: uk-supreme-court-2023-refoulement-barred-by-statute
             highlight: Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR.
@@ -275,7 +269,7 @@ cards:
         quotes:
           - id: home-office-2024-only-four-volunteers-sent-rwanda
             highlight: During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda.
-      - phrase: leaving would give the EU a ready reason to end police and criminal-records cooperation with Britain
+      - phrase: Leaving would give the EU a ready reason to end police and criminal-records cooperation with Britain
         quotes:
           - id: lord-wolfson-2025-eu-could-end-tca-part-3
             highlight: withdrawal from the ECHR would provide the EU with a ground to terminate Part 3 of the TCA.
@@ -286,24 +280,29 @@ cards:
               - Part Three of the TCA concerns criminal law enforcement co-operation.
               - "- 269.4. Cooperation with Europol (Title V & ANNEX 41);"
               - "- 269.8. Exchange of criminal record information (Title IX & ANNEX 44)."
-      - phrase: whether leaving would break the Good Friday Agreement is disputed
+      - phrase: People also disagree about whether it would break the Good Friday Agreement
         quotes:
           - id: policy-exchange-2025-gfa-does-not-require-echr
             highlight: UK withdrawal from the ECHR would not constitute a breach of the Belfast Agreement.
           - id: caj-2025-echr-withdrawal-would-breach-gfa
             highlight: "The conclusion is clear: withdrawal from the ECHR would breach the B/GFA"
+      - phrase: "the European Court of Human Rights stopped three removals in 2022"
+        quotes:
+          - id: home-secretary-2022-ecthr-halted-three-rwanda-removals
+            highlight: "it prohibited the removal of three of those on last night’s flight"
     verification:
       status: verified
-      textHash: "54bd299cf065"
-      checkedAt: 2026-12-18
+      textHash: "8eefd33b5537"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four paragraphs. Re-read against the previous text: every claim, qualifier and concession is unchanged ("..., and whether leaving would break the Good Friday Agreement is disputed" became a sentence of its own, "And whether leaving ..."); no figure or source changed, and the cited phrases are intact.'
+        - "Hostile review (2026-12-21): the text now says that the European Court of Human Rights helped stop the Rwanda plan being tested, and that the Bill only tries to limit family-life claims."
+        - 'Voice pass (2026-12-21): no fact cut. "Little proven gain" is the holder''s judgment, from the 3%, the family-life share the Bill covers, and Rwanda never being tested.'
         - The 3% is foreign offenders only (2015/16 to 2020/21), and the text now says so and that no one counts everyone the ECHR alone keeps here. The 70% is of foreign offenders' human-rights appeals allowed from April 2016 to November 2021. The text limits "most such wins" to foreign offenders, whom the 70% covers. The Bill's impact assessment expects 11,700 more family-life refusals, so family-life cases reach well beyond offenders.
         - The card now concedes that leaving and changing the Acts behind the Refugee Convention could free third-country removals, the largest gain the rival plan seeks, and answers only that no one knows whether such removals would stop crossings. That is the crux "What would stop the Channel crossings".
         - Either side can end the police cooperation part on twelve months' notice for any reason; leaving the ECHR gives the EU a stated ground. Wolfson judges the consequences "more likely to be political than legal".
   - heading: So Britain should refuse weak claims fast, rewrite appeals, and stay in the ECHR
     citations:
-      - phrase: The returns deal plausibly kept Albanian boat arrivals low
+      - phrase: The deal with Albania probably helped
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
@@ -321,11 +320,11 @@ cards:
         quotes:
           - id: home-office-2026-sudan-eritrea-highest-grant-rates
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
-      - phrase: protection should last 30 months and be renewed only if going home is still unsafe
+      - phrase: "it now gives most new refugees only 30 months' protection, renewed only if it's still unsafe to go home"
         quotes:
           - id: home-secretary-2026-30-month-protection
             highlight: Under these changes, adults and accompanied children claiming asylum from today will receive a 30-month period of protection, if granted. At a 30-month review, refugees with a continuing need of sanctuary will have their protection renewed, while those whose countries are now deemed safe will be expected to return home.
-      - phrase: after Syria's government fell, Syrians' grant rate dropped from 98% to 10% in a year
+      - phrase: After Syria's government fell, the share of Syrians granted protection dropped from 98% to 10% in a year
         quotes:
           - id: home-office-2026-syrian-grant-rate-98-to-10pc
             highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
@@ -333,10 +332,11 @@ cards:
             highlight: the fall of the Assad regime in December 2024
     verification:
       status: verified
-      textHash: "e649002957ea"
-      checkedAt: 2026-12-18
+      textHash: "0bda74fe32d1"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split the two paragraphs into four. Re-read against the previous text: every claim, qualifier and concession is unchanged (no words changed); no figure or source changed, and the cited phrases are intact.'
+        - "Hostile review (2026-12-21): the plan now covers slavery referrals, which the text calls more common than human rights claims. For the editor: tightening that law is a position added here; whether to leave the trafficking treaty is still open. The 30-month rule is now described as current policy."
+        - 'Voice pass (2026-12-21): "plausibly" became "probably helped" (see the Albania card). No fact cut.'
         - The conclusion now says the plan has no proven way to raise returns to countries that will not take their people back; 49% of UK returns in 2025 were to countries without a formal deal.
         - The Syrian grant rate is for new decisions; it says nothing about holders of protection leaving after a review, and the text says the review depends on returns.
         - The topic has no figure for the share of claims from nationalities that are both mostly refused and returnable; Sudanese and Eritreans together were about 30% of boat arrivals in the year to June 2026.

@@ -115,7 +115,7 @@ test('the table is one list of areas that sorts and filters by column', async ({
   await expect(names).toHaveText(['Luxembourg']);
   await map.getByRole('searchbox', { name: 'Country', exact: true }).fill('');
 
-  await map.getByRole('combobox').selectOption('All voters may vote by post');
+  await map.getByRole('combobox').selectOption('All voters may vote by mail');
   await expect(names).toHaveCount(11);
   await map.getByRole('button', { name: 'Country', exact: true }).click();
   await expect(names.first()).toHaveText('Canada');

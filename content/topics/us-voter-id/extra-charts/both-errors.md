@@ -20,7 +20,7 @@ figure:
       flagged: {value: '578', sources: [1]}
     - review: 'Denton County, Texas'
       found: {value: '14 non-citizens', sources: [2]}
-      flagged: {value: '14, plus 56 cancelled for not replying, status unknown', sources: [2]}
+      flagged: {value: '14, plus 56 canceled for not replying, status unknown', sources: [2]}
     - review: 'Alabama, 2024'
       found: {value: 'At least 159 removed', sources: [3]}
       flagged: {value: 'About 2,000', sources: [3]}

@@ -6,20 +6,20 @@ sources:
   - idea-2023-postal-voting-oecd-comparison
 figure:
   kind: map
-  title: 'Who can vote by post'
+  title: 'Who can vote by mail'
   subtitle: 'By country, for voters at home, 2025'
   description: >-
     Each country by whether International IDEA lists it as allowing in-country postal voting for all voters, for some, or neither. IDEA codes 204 countries. The United States is outlined. Data as of 20 August 2025.
   preset: world
   default: map
   areaLabel: Country
-  categoryLabel: Who may vote by post in-country
+  categoryLabel: Who may vote by mail in-country
   highlight: [US]
   sources: [1, 2]
   note: >-
     All voters (11): Canada, Germany, Iceland, South Korea, Liechtenstein, Luxembourg, New Zealand, Poland, Switzerland, United Kingdom, United States. Some voters (21): Australia, Austria, Bangladesh, Bhutan, Fiji, France, Greece, India, Ireland, Japan, Lithuania, Malaysia, Marshall Islands, Micronesia, Netherlands, Pakistan, Palau, Papua New Guinea, Slovenia, Spain, Zimbabwe. The counts are from IDEA's printed lists; a pie chart in the same fact sheet shows a different split, which does not match its own lists. "No in-country postal voting" is derived, not published: IDEA prints no list of countries without it, so every other sovereign state on the map, the small ones drawn as dots included, is given that category. IDEA's own total of 204, minus the 32 listed, leaves 172; the map's count differs because it covers only sovereign states, and IDEA does not say which 204 it codes. Taiwan, Kosovo, Palestine and Vatican City read "No data", because it is not known whether IDEA codes them. Territories such as Greenland, Western Sahara and Puerto Rico are drawn plainly, as background, not as countries. The denominator, 204, is from IDEA's overview page, whose data date from 2021 to 2023, so the two dates differ. Postal voting from abroad is a separate dataset and is not shown here.
   categories:
-    - {id: all, label: All voters may vote by post, mark: A}
+    - {id: all, label: All voters may vote by mail, mark: A}
     - {id: some, label: 'Some voters, by country-specific criteria', mark: S}
     - {id: none, label: No in-country postal voting (derived), mark: "—"}
   areas:
@@ -223,9 +223,9 @@ observationMarks:
 ---
 ## Observations {#idea-postal-voting--observations-idea-postal-voting}
 
-### Only 11 countries let every voter vote by post from home {#idea-postal-voting--universal-postal-voting-is-rare}
+### Only 11 countries let every voter vote by mail from home {#idea-postal-voting--universal-postal-voting-is-rare}
 
-Only 11 of the 204 countries International IDEA codes let all voters vote by post at home. [1](#source-idea-postal-voting-1) [2](#source-idea-postal-voting-2)
+Only 11 of the 204 countries International IDEA codes let all voters vote by mail at home. [1](#source-idea-postal-voting-1) [2](#source-idea-postal-voting-2)
 
 Another 21 let some voters. Among OECD members it is more common: 27% of them offer it to all voters. [2](#source-idea-postal-voting-2)
 

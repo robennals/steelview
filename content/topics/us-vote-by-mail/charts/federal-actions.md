@@ -39,7 +39,7 @@ figure:
     - {date: '2026-02', title: 'House passes SAVE America Act, 218–213', category: congress, source: 4}
     - {date: '2026-03', title: Executive Order 14399 orders a Postal Service ballot rule, category: president, sources: [7, 18]}
     - {date: '2026-06', title: 'Watson v. RNC: federal law allows late-arriving ballots', category: court, source: 13}
-    - {date: '2026-07', title: 'House passes SAVE America Act again, with the defence bill', category: congress, source: 5}
+    - {date: '2026-07', title: 'House passes SAVE America Act again, with the defense bill', category: congress, source: 5}
     - {date: '2026-07', title: Kansas court blocks end of grace period, category: state, source: 15}
     - {date: '2026-08', title: Trump v. California lets EO 14399 proceed, category: court, source: 8}
     - {date: '2026-08', title: 'Senate rejects photo-ID bill S. 5271, 52–46', category: congress, source: 6}

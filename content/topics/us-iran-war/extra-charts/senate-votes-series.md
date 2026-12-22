@@ -27,7 +27,7 @@ series:
       label: 'Yes and no votes'
       unit: count
       valueLabel: 'Senators voting'
-      note: 'Yeas and nays as printed in the Senate vote list. A yes vote favours ending the war in every case.'
+      note: 'Yeas and nays as printed in the Senate vote list. A yes vote favors ending the war in every case.'
       lines:
         - name: Yes (end the war)
           points: [{period: '2026-03-04', value: 47}, {period: '2026-03-18', value: 47}, {period: '2026-03-24', value: 47}, {period: '2026-04-15', value: 47}, {period: '2026-04-22', value: 46}, {period: '2026-04-30', value: 47}, {period: '2026-05-13', value: 49}, {period: '2026-05-19', value: 50}, {period: '2026-06-16', value: 47}, {period: '2026-06-23', value: 50}, {period: '2026-06-24', value: 47}, {period: '2026-07-23', value: 47}, {period: '2026-07-30', value: 49}, {period: '2026-09-24', value: 49}]
@@ -69,4 +69,4 @@ The same pattern, one Republican yes and one Democratic no, appeared in the fail
 
 ### Several Senate votes were on procedure, not the resolution {#senate-votes-series--procedural-votes}
 
-Eleven of the 14 Senate votes were motions to discharge a committee, and one was a motion to proceed. A yes vote on each favoured ending the war, but only the two votes on House resolutions were votes on a resolution itself. [1](#source-senate-votes-series-1)
+Eleven of the 14 Senate votes were motions to discharge a committee, and one was a motion to proceed. A yes vote on each favored ending the war, but only the two votes on House resolutions were votes on a resolution itself. [1](#source-senate-votes-series-1)

@@ -14,7 +14,7 @@ figure:
   nullValue: 0
   nullLabel: No effect
   note: >-
-    Bonica, Grumbach, Hill and Jefferson (Electoral Studies, 2021), main difference-in-differences model on voters registered before 2010, against Arizona, Nevada and New Mexico. Only central estimates are quoted; the paper draws 95% confidence intervals in its figures. The same paper's check with the national Census survey gives 5.8 points for Colorado, and about 2.9 points across all states that mail every voter a ballot. Colorado also opened voting centres and allowed same-day registration at the same time; restricting the study to voters registered years earlier keeps out the effect of same-day registration, but not of the voting centres.
+    Bonica, Grumbach, Hill and Jefferson (Electoral Studies, 2021), main difference-in-differences model on voters registered before 2010, against Arizona, Nevada and New Mexico. Only central estimates are quoted; the paper draws 95% confidence intervals in its figures. The same paper's check with the national Census survey gives 5.8 points for Colorado, and about 2.9 points across all states that mail every voter a ballot. Colorado also opened voting centers and allowed same-day registration at the same time; restricting the study to voters registered years earlier keeps out the effect of same-day registration, but not of the voting centers.
   estimates:
     - {label: All registered voters, estimate: 8.1, source: 1}
     - {label: Born after 1980, estimate: 10.1, source: 1}
@@ -44,4 +44,4 @@ Turnout rose about 7.8 points among registered Democrats and 6.8 among registere
 
 ### Other estimates are smaller, and Colorado changed more than its ballots {#colorado-all-mail-turnout--other-estimates-smaller}
 
-The study's check using the national Census survey found 5.8 points for Colorado, and about 2.9 points across all states that mail every voter a ballot. [1](#source-colorado-all-mail-turnout-1) The same 2013 law also set up voting centres open to any voter in the county and allowed same-day registration. [2](#source-colorado-all-mail-turnout-2) The study measures voters registered years earlier, to keep out the effect of same-day registration. [1](#source-colorado-all-mail-turnout-1)
+The study's check using the national Census survey found 5.8 points for Colorado, and about 2.9 points across all states that mail every voter a ballot. [1](#source-colorado-all-mail-turnout-1) The same 2013 law also set up voting centers open to any voter in the county and allowed same-day registration. [2](#source-colorado-all-mail-turnout-2) The study measures voters registered years earlier, to keep out the effect of same-day registration. [1](#source-colorado-all-mail-turnout-1)

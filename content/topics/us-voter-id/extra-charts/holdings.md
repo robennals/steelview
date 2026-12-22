@@ -98,7 +98,7 @@ Three more justices concurred, finding the burden of a free photo ID "simply not
 
 The lead opinion said the only fraud the law addresses is in-person impersonation, and "the record contains no evidence of any such fraud actually occurring in Indiana at any time in its history". It relied instead on documented cases elsewhere. [6](#source-holdings-6)
 
-It also recorded the trial court's estimate that around 43,000 Indiana residents lacked a state licence or ID card. [9](#source-holdings-9) The dissent said the law "threatens to impose nontrivial burdens on the voting right of tens of thousands of the State's citizens". [10](#source-holdings-10)
+It also recorded the trial court's estimate that around 43,000 Indiana residents lacked a state license or ID card. [9](#source-holdings-9) The dissent said the law "threatens to impose nontrivial burdens on the voting right of tens of thousands of the State's citizens". [10](#source-holdings-10)
 
 ### State courts can review state legislatures' election rules {#holdings--moore-state-courts}
 

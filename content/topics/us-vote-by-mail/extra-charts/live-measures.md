@@ -84,7 +84,7 @@ A federal court in Massachusetts blocked the Postal Service's final rule on 4 Se
 
 Justice Kavanaugh, concurring, gave a narrower reason: the rule may be within the Postal Service's authority, but election officials lacked "sufficient time to reasonably implement the rule before the elections". [7](#source-live-measures-7) The rule could return for later elections.
 
-### Two justices said Congress could authorise such a rule {#live-measures--alito-congress-may-create-rules}
+### Two justices said Congress could authorize such a rule {#live-measures--alito-congress-may-create-rules}
 
 Justices Alito and Thomas dissented: "Even assuming the rule here is a regulation of elections, Congress may create such rules under the Elections Clause. And, by statute, it may authorize the Postal Service to issue such rules." [8](#source-live-measures-8) In their view the dispute was about the Postal Service's statutory powers, not the states' constitutional ones.
 

@@ -9,7 +9,7 @@ series:
   title: 'Gallup: support for three voting policies'
   subtitle: 'Photo ID, early voting and automatic registration, by party, 2016–2024'
   description: >-
-    Share of US adults who favour each policy in the three Gallup polls that asked all three. Gallup's party groups do not include leaners, so Republican and Democratic figures are not directly comparable with Pew's.
+    Share of US adults who favor each policy in the three Gallup polls that asked all three. Gallup's party groups do not include leaners, so Republican and Democratic figures are not directly comparable with Pew's.
   periodLabel: 'Survey fieldwork month'
   coverage:
     from: '2016-08'

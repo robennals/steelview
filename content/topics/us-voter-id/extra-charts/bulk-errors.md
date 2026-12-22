@@ -41,7 +41,7 @@ figure:
       shown: {value: 'About 8,000 wrongly included; Leon County confirmed 34 of nearly 700', sources: [6]}
       outcome: 'US Commission on Civil Rights report (2001)'
     - program: 'Florida non-citizens, 2012'
-      method: 'Licence records, then SAVE'
+      method: 'License records, then SAVE'
       flagged: 'Not stated in the opinion'
       shown: {value: 'Named plaintiffs were citizens', sources: [3]}
       outcome: 'Held unlawful under the 90-day limit (2014)'
@@ -66,7 +66,7 @@ figure:
       shown: {value: 'Fewer than 5,000 corrected by September 2016', sources: [4]}
       outcome: '—'
     - program: 'Georgia "exact match", 2018'
-      method: 'Licence and Social Security records'
+      method: 'License and Social Security records'
       flagged: 'More than 53,000 applications on hold'
       shown: {value: 'Could vote by showing photo ID', sources: [9]}
       outcome: '—'
@@ -81,7 +81,7 @@ figure:
       shown: {value: 'About 2,000 citizens', sources: [12]}
       outcome: 'Blocked under the 90-day limit (October 2024)'
     - program: 'Virginia non-citizens, 2024'
-      method: 'Licence-agency citizenship checkbox'
+      method: 'License-agency citizenship checkbox'
       flagged: '1,610 removed'
       shown: {value: 'State showed none were non-citizens (district court)', sources: [14]}
       outcome: {value: 'Removals allowed by Supreme Court stay', sources: [13]}
@@ -107,7 +107,7 @@ derivedFigures:
 
 ### Bulk matches have repeatedly flagged eligible voters {#bulk-errors--bulk-matching-errs}
 
-Programmes in the timeline flagged people who were eligible. The Brennan Center describes the two usual causes as bad source data (Arkansas's felony list) and loose matching rules (Texas's "weak" death matches, Crosscheck's name-and-birth-date match). [4](#source-bulk-errors-4)
+Programs in the timeline flagged people who were eligible. The Brennan Center describes the two usual causes as bad source data (Arkansas's felony list) and loose matching rules (Texas's "weak" death matches, Crosscheck's name-and-birth-date match). [4](#source-bulk-errors-4)
 
 A 2017 Stanford-led study estimated that Crosscheck applied nationally would "impede 300 legal votes for every double vote prevented." [5](#source-bulk-errors-5) In North Carolina, the challengers' brief quotes the Fourth Circuit as finding "97.6% of persons identified by the DMV as noncitizens, in fact were citizens". [14](#source-bulk-errors-14)
 
@@ -124,10 +124,10 @@ The federal [SAVE](#glossary-save) database was overhauled in 2025 to check citi
 In Texas: [18](#source-bulk-errors-18) [16](#source-bulk-errors-16) [19](#source-bulk-errors-19)
 
 - **Flagged:** 2,724, about 0.015% of its registrants.
-- **July 2026:** the elections director said SAVE had "some inaccurate information" while "most of the data" matched the licence agency's.
+- **July 2026:** the elections director said SAVE had "some inaccurate information" while "most of the data" matched the license agency's.
 - **September 2026:** 578 of the 2,724 (21.2%) had demonstrated citizenship, 506 of them because passport information was added to SAVE after the first run.
 
-Flagged Texans who do not reply within 30 days are cancelled but can be reinstated at the polls with [proof of citizenship](#glossary-documentary-proof-of-citizenship). [15](#source-bulk-errors-15) The non-citizen findings themselves are in [Non-Citizens on US Voter Rolls](#chart-registrants-found).
+Flagged Texans who do not reply within 30 days are canceled but can be reinstated at the polls with [proof of citizenship](#glossary-documentary-proof-of-citizenship). [15](#source-bulk-errors-15) The non-citizen findings themselves are in [Non-Citizens on US Voter Rolls](#chart-registrants-found).
 
 ### Advocates' purge totals are mostly the lawful removals in the federal data {#bulk-errors--purge-totals-mostly-lawful}
 

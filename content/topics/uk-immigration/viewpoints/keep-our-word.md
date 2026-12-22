@@ -2,53 +2,56 @@
 name: Keep our word
 draft: ai
 ---
-People who were lawfully on a five-year path to settlement should be able to settle on the terms they were given. A longer wait should apply only to people who came after it was announced.
+People who were legally on a five-year path to settlement should be able to settle on the terms they were given. A longer wait should apply only to people who joined that path after it was announced.
 
-### About 2.2 million people were on a path to settlement the state set out
+### About 2.2 million people were on a five-year path to settlement
 
-About 2.2 million people were on a five-year path to settlement at the end of 2024. Settlement is the right to stay in Britain for good. Most came to work, or came with someone who did, on terms the state set out. Not all of them face the longer wait, as the next card shows.
+Settlement is the right to stay in Britain for good. At the end of 2024, about 2.2 million people were on a five-year path to it. That means they could apply to settle after five years if they met the conditions. The government set those terms.
 
-### The government has decided that many of them must wait longer, part-way through
+Most of them came to work, or came with someone who did. Not all of them face the longer wait.
 
-In November 2026 the government confirmed that the standard wait for settlement will rise from five years to ten for people already here, not only for newcomers. Being in Britain, it said, gives no automatic right to settle under the rules in force when someone arrived.
+### The government is making many of them wait longer, part-way through
 
-Five years stays for Hong Kongers, for workers paid at least £50,271, for some NHS and school staff, and for care workers on the route before May 2025 who earn at least £25,000. Other skilled workers will normally wait ten years, and so will the partners who came with them.
+In November 2026 the government confirmed that the standard wait for settlement will rise from five years to ten, and that this includes people already here. It said that being in Britain doesn't give anyone an automatic right to settle under the rules in force when they arrived.
 
-### Changing the terms part-way through has been ruled an abuse of power before
+Those who keep the five-year wait include Hong Kongers, workers paid at least £50,271, some NHS and school staff, and care workers who were on the route before May 2025 and earn at least £25,000. Other skilled workers will normally wait ten years, and so will the partners who came with them.
 
-In 2006 ministers changed the tests for staying and settling on one work scheme, for migrants already on it too, arguing, as the government does now, that people could not expect the rules they arrived under to last.
+### In 2008 a court ruled a similar change an abuse of power
 
-In 2008 the High Court ruled that applying the change to them was "conspicuous unfairness and an abuse of power", finding no public interest that outweighed it. That change, harsher than today's, could leave people unable to stay at all.
+In 2006 ministers changed the tests for settling on one work scheme, even for migrants already on it. They argued that people couldn't expect the rules to last. The government says the same now, and that courts normally go by the rules in force when a case is decided.
 
-The court read that scheme's papers as promising its terms would last. The rules skilled workers came under said one who met the requirements after five years "will be granted settlement". No court has yet said whether that is a promise too.
+In 2008 the High Court ruled that applying the change to them was "conspicuous unfairness and an abuse of power".
 
-### The longer wait falls on lower-paid workers, including care workers Britain recruited
+That change was harsher than today's: it could leave people unable to stay at all. And the court read that scheme's papers as promising its terms would last.
 
-Skilled workers paid under £50,271 must wait longer, unless they are in a group named above. £50,271 is well above what a typical full-time worker in Britain earns.
+The rules skilled workers came under said that someone who met the requirements after five years "will be granted settlement". No court has said whether that's a promise. But we think a government should keep to what its rules told people.
 
-Care workers on the route before May 2025 keep five years only if they earn at least £25,000 a year. In 2023/24, half of care workers on the visa earned under £23,100, counting part-time work. Pay has risen since. Those who fall short can apply for a further five-year visa instead.
+### The longer wait hits care workers and people paid more than a typical worker
 
-The government itself says many care workers came when the country needed them. Care workers cost the public purse more than they pay over their lives, but so does a typical UK resident of their age.
+Skilled workers paid under £50,271 must wait longer, unless they're in an exempt group. That is well above what a typical full-time worker in Britain earns.
 
-### A longer wait would cost these families more, for years longer
+Care workers who were on the route before May 2025 keep five years only if they earn at least £25,000 a year. In 2023/24, half of care workers on the visa earned under £23,100, counting part-time work, though pay has risen since. Those who fall short can apply for a further five-year visa instead.
 
-- A longer wait keeps workers tied to the employer who sponsors them for longer, and migrants on such visas have less power to bargain for better pay than those who have settled.
-- MPs judged the plan would likely mean more child poverty.
-- A single skilled worker pays about £9,900 in fees before settling after five years, and £16,900 after ten, mostly because a health charge is paid for every year.
-- Until they settle, people are usually barred from most benefits, however long they have worked and paid tax.
+The government itself says that many care workers came when the country needed them. They do cost the public purse more than they pay over their lives, but so does a typical UK resident of their age.
 
-### So keep five years for everyone who came before the change was announced
+### A longer wait would cost people money and security
 
-Parliament may set any terms it likes for people who come after it has said what they are. But everyone who was on a five-year path before May 2025, when the government announced the longer wait, should be able to settle after five years if they meet the conditions they were given.
+- **Less power at work.** Migrants on visas tied to their employer have less power to bargain for better pay than those who have settled. A longer wait keeps them in that position for longer.
+- **Higher fees.** A single skilled worker pays about £9,900 in fees before settling after five years, and £16,900 after ten, mostly because they pay a health charge every year.
+- **Less help in hard times.** Until they settle, people are usually barred from most benefits, however long they've worked and paid tax.
 
-Rules must mean what they say, in the sense people reasonably took them: meet the conditions for five years, and you can apply to settle.
+A committee of MPs judged that the plan would probably mean more child poverty.
 
-The government chose May 2025 as its cut-off for care workers because only people who came later "would have been aware of the intended change". That reason is just as true of every worker and family who came before then.
+### So keep five years for everyone already on the path in May 2025
 
-MPs who examined the plan found it "common" for the Home Office to protect people already on a route, though there is precedent for changing the rules for them too.
+Parliament can set whatever terms it likes for people who come in future. But everyone who was on a five-year path before May 2025, when the government announced the longer wait, should be able to settle after five years if they meet the conditions they were given.
 
-They found it hard to see a justification for changing the terms of people who came before 2021, but accepted that some people already here must wait longer if the government is to reduce the impact of recent high immigration.
+The government protects only some groups. But it chose May 2025 as the cut-off because people who applied later "would have been aware of the intended change". Everyone who joined earlier had no such warning, so we think they should all be protected.
 
-Keeping five years for everyone who came before May 2025 means more people settle in the next few years than the government wants. Reducing that impact is not worth breaking faith with people who came in good faith.
+A committee of MPs found it "common" for the Home Office to protect people already on a route, though there is precedent for changing the rules for them too.
 
-A longer wait would also save the public purse money, since people pay the health charge and claim few benefits for longer. But Britain set that price when it gave them their terms. Raising it afterwards is a broken deal, not a saving.
+It found it hard to see a justification for changing the terms of people who came before 2021. But it accepted that some people already here must wait longer if the government is to reduce the impact of recent high immigration.
+
+Keeping our word has a cost. More people would settle in the next few years than the government wants, and a longer wait would save public money, because people pay the health charge and can claim few benefits for longer.
+
+But Britain set that price when it gave people their terms, and it's wrong to raise it afterwards for people who came in good faith.

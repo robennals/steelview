@@ -6,7 +6,7 @@ sources:
 comparison:
   title: 'Early processing and count speed'
   subtitle: 'Votes reported four hours after polls closed, average state, 2020'
-  description: 'Share of votes reported, by whether a state let mail ballots be processed before Election Day (MIT Election Lab analysis, as summarised by Charles Stewart III).'
+  description: 'Share of votes reported, by whether a state let mail ballots be processed before Election Day (MIT Election Lab analysis, as summarized by Charles Stewart III).'
   unit: percent
   valueLabel: '% of votes reported'
   domainMax: 100

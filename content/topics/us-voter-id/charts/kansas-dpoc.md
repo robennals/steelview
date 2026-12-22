@@ -11,20 +11,20 @@ figure:
   title: 'Kansas: blocked applicants and non-citizens'
   subtitle: 'Proof-of-citizenship law, as found by a federal court in 2018'
   description: >-
-    Registration applications suspended or cancelled for lack of proof of citizenship from 1 January 2013 until the 2016 preliminary injunction, beside the trial court's counts of non-citizen registrations over about 19 years.
+    Registration applications suspended or canceled for lack of proof of citizenship from 1 January 2013 until the 2016 preliminary injunction, beside the trial court's counts of non-citizen registrations over about 19 years.
   valueLabel: People
   categoryLabel: Count
   format: {unit: count}
   sort: none
   sources: [2, 3]
   note: >-
-    Figures are the federal district court's findings after a 2018 trial. "Blocked" is applicants suspended or cancelled, not citizens shown to be unable to obtain documents; the court found no evidence on how many lacked them. The 67 are the 39 who registered before the law and 28 stopped by it. The non-citizen counts cover registrations from 1999; the blocked count covers about three years.
+    Figures are the federal district court's findings after a 2018 trial. "Blocked" is applicants suspended or canceled, not citizens shown to be unable to obtain documents; the court found no evidence on how many lacked them. The 67 are the 39 who registered before the law and 28 stopped by it. The non-citizen counts cover registrations from 1999; the blocked count covers about three years.
   items:
-    - {label: "Suspended or cancelled (2013–2016)", detail: "Applications suspended or cancelled for lack of proof of citizenship", value: 31089, highlight: true}
+    - {label: "Suspended or canceled (2013–2016)", detail: "Applications suspended or canceled for lack of proof of citizenship", value: 31089, highlight: true}
     - {label: "Non-citizen registrants (about 19 years)", detail: "Non-citizens who registered or tried to", value: {value: 67, qualifier: at most, asPublished: 'at most, 67 noncitizens'}}
     - {label: "Non-citizens on the rolls (1999–2013)", detail: "Non-citizens confirmed on the rolls", value: 39}
 observationMarks:
-  kansas-blocked-vs-noncitizens: {rows: ["Suspended or cancelled (2013–2016)", "Non-citizens on the rolls (1999–2013)"]}
+  kansas-blocked-vs-noncitizens: {rows: ["Suspended or canceled (2013–2016)", "Non-citizens on the rolls (1999–2013)"]}
   kansas-noncitizens-not-zero: {rows: ["Non-citizen registrants (about 19 years)", "Non-citizens on the rolls (1999–2013)"]}
 derivedFigures:
   - method: ratio-percent

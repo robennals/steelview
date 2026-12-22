@@ -16,7 +16,7 @@ series:
     from: '1945'
     to: '2019'
     note: >-
-      The Commons Library table runs 1945–2019. The Electoral Commission's 2024 report gives no share of valid votes cast by post, so 2024 is not on the line; its postal figures are in the table further down.
+      The Commons Library table runs 1945–2019. The Electoral Commission's 2024 report gives no share of valid votes cast by mail, so 2024 is not on the line; its postal figures are in the table further down.
   breaks: []
   events:
     - period: '2001-02'

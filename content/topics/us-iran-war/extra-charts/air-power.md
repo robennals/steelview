@@ -8,7 +8,7 @@ comparison:
   title: Air-power coercion attempts
   subtitle: By outcome, 1917–1999, as counted by Horowitz and Reiter
   description: >-
-    All 53 attempts Horowitz and Reiter identify to coerce a state with air power, counted as a success when the target changed its behaviour as demanded.
+    All 53 attempts Horowitz and Reiter identify to coerce a state with air power, counted as a success when the target changed its behavior as demanded.
   unit: count
   valueLabel: Attempts
   shareTotal: 53

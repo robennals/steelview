@@ -21,7 +21,7 @@ figure:
   events:
     - {date: "2026-04-07", endDate: "2026-04-08", title: "Two-week ceasefire ordered, then extended", category: "both", significance: "major", source: 1}
     - {date: "2026-06-08", title: "Engaged a US Army Apache, \"forcing its crash landing\"", category: "iran", source: 1}
-    - {date: "2026-06-09", title: "Strikes on missile sites, mining, air defences, command", category: "us", source: 1}
+    - {date: "2026-06-09", title: "Strikes on missile sites, mining, air defenses, command", category: "us", source: 1}
     - {date: "2026-06-17", title: "Memorandum of understanding signed", category: "both", significance: "major", sources: [5, 2]}
     - {date: "2026-06-25", endDate: "2026-06-27", title: "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", category: "iran", source: 2}
     - {date: "2026-06-26", endDate: "2026-06-28", title: "Strikes on drone, missile and command sites, on 26 and 28 Jun", category: "us", source: 2}
@@ -31,7 +31,7 @@ figure:
     - {date: "2026-07-12", title: "Struck \"dozens of Iranian military targets\"", category: "us", source: 4}
     - {date: "2026-07-14", title: "Blockade reimposed", category: "us", sources: [4, 6]}
 observationMarks:
-  both-sides-fired: {rows: ["Engaged a US Army Apache, \"forcing its crash landing\"", "Strikes on missile sites, mining, air defences, command", "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", "Strikes on drone, missile and command sites, on 26 and 28 Jun"]}
+  both-sides-fired: {rows: ["Engaged a US Army Apache, \"forcing its crash landing\"", "Strikes on missile sites, mining, air defenses, command", "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", "Strikes on drone, missile and command sites, on 26 and 28 Jun"]}
   mou-broke-down: {rows: ["Memorandum of understanding signed", "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", "Strikes on drone, missile and command sites, on 26 and 28 Jun", "Strikes resume", "Blockade reimposed"]}
 ---
 ## Observations {#ceasefire-incidents--observations-ceasefire-incidents}

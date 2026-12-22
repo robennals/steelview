@@ -25,7 +25,7 @@ series:
       unit: percent
       valueLabel: White turnout minus group turnout (percentage points)
       note: >-
-        Values are the article's Datawrapper chart data ("White-Nonwhite Turnout Gap in Georgia, 2014–2022" and "White-Black Turnout Gap in Georgia, 2014–2022"), rounded to one decimal; for example the published 2022 gaps are 8.5546 and 7.3364. Race is self-reported or modelled by the data vendor; turnout is ballots cast over citizen voting-age population. The vertical unit is percentage points of turnout, not a percentage of the electorate.
+        Values are the article's Datawrapper chart data ("White-Nonwhite Turnout Gap in Georgia, 2014–2022" and "White-Black Turnout Gap in Georgia, 2014–2022"), rounded to one decimal; for example the published 2022 gaps are 8.5546 and 7.3364. Race is self-reported or modeled by the data vendor; turnout is ballots cast over citizen voting-age population. The vertical unit is percentage points of turnout, not a percentage of the electorate.
       lines:
         - name: White minus nonwhite
           points: [{period: '2014', value: 6.0}, {period: '2016', value: 6.6}, {period: '2018', value: 5.4}, {period: '2020', value: 6.3}, {period: '2022', value: 8.6}]

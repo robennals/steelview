@@ -32,4 +32,4 @@ Most recipients never replied, and of those who did, about four times as many sa
 
 Justice Breyer read the silence as showing "nothing at all that is statutorily significant"; the Court's majority held that federal law nonetheless makes removal "mandatory" once the notice and two-election conditions are met. [1](#source-ohio-2012-notices-1)
 
-Amici cited by Justice Sotomayor reported that African-American-majority neighbourhoods in downtown Cincinnati had 10% of voters removed for inactivity, against 4% in a majority-white suburb. [3](#source-ohio-2012-notices-3)
+Amici cited by Justice Sotomayor reported that African-American-majority neighborhoods in downtown Cincinnati had 10% of voters removed for inactivity, against 4% in a majority-white suburb. [3](#source-ohio-2012-notices-3)

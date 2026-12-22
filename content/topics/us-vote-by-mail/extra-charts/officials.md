@@ -63,7 +63,7 @@ figure:
         value: Two supervisors voted to delay certification past the deadline
         sources:
           - 6
-      outcome: 'Certified on a judge''s order; Judd pleaded guilty to a misdemeanour, Crosby awaiting trial (as of September 2025)'
+      outcome: 'Certified on a judge''s order; Judd pleaded guilty to a misdemeanor, Crosby awaiting trial (as of September 2025)'
     - case: 'Arizona governor, 2022'
       did:
         value: 'The losing candidate sued, claiming Maricopa County did not verify mail-ballot signatures'

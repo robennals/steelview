@@ -11,13 +11,13 @@ series:
   title: 'Support for photo ID and automatic registration'
   subtitle: 'By party, Pew surveys, 2018–2025'
   description: >-
-    Share of US adults who favour requiring all voters to show government-issued photo identification, and who favour automatically registering all eligible citizens, in every Pew American Trends Panel wave that asked. Republicans and Democrats include independents who lean to each party.
+    Share of US adults who favor requiring all voters to show government-issued photo identification, and who favor automatically registering all eligible citizens, in every Pew American Trends Panel wave that asked. Republicans and Democrats include independents who lean to each party.
   periodLabel: 'Survey fieldwork month'
   coverage:
     from: '2018-10'
     to: '2025-08'
     note: >-
-      Pew first asked both items in this wording in September–October 2018 and most recently in August 2025. Party figures are published for 2018, 2021, 2024 and 2025; for July 2023 Pew states the Democratic photo-ID figure (61%) but not the Republican one, and for April 2020 and July 2023 it publishes automatic-registration party values only as unlabelled chart points, so those points are omitted rather than read off a chart. Totals for 2020 and 2023 are the topline's "strongly" plus "somewhat favor".
+      Pew first asked both items in this wording in September–October 2018 and most recently in August 2025. Party figures are published for 2018, 2021, 2024 and 2025; for July 2023 Pew states the Democratic photo-ID figure (61%) but not the Republican one, and for April 2020 and July 2023 it publishes automatic-registration party values only as unlabeled chart points, so those points are omitted rather than read off a chart. Totals for 2020 and 2023 are the topline's "strongly" plus "somewhat favor".
   breaks:
     - period: '2025-08'
       label: 'Some interviews by telephone'
@@ -57,7 +57,7 @@ observationMarks:
 
 ### Photo ID has majority support in both parties {#support-for-photo-id-and-automatic-registration--photo-id-majorities}
 
-Every Pew reading since 2018 shows large majorities of both parties in favour of photo ID (chart). [1](#source-support-for-photo-id-and-automatic-registration-1) Gallup's October 2024 poll agrees, at 84% of adults. [4](#source-support-for-photo-id-and-automatic-registration-4)
+Every Pew reading since 2018 shows large majorities of both parties in favor of photo ID (chart). [1](#source-support-for-photo-id-and-automatic-registration-1) Gallup's October 2024 poll agrees, at 84% of adults. [4](#source-support-for-photo-id-and-automatic-registration-4)
 
 MIT's post-election survey of voters finds Republican support "nearly unanimous" (92.4% in 2024) and Democratic support rebounding after a dip. [6](#source-support-for-photo-id-and-automatic-registration-6)
 
@@ -71,9 +71,9 @@ Republican support stayed in the 90s throughout. The rise came while photo ID wa
 
 Automatic registration splits the parties far more than photo ID, and Republican support for it fell after 2018 and has not recovered (chart). [1](#source-support-for-photo-id-and-automatic-registration-1) [3](#source-support-for-photo-id-and-automatic-registration-3)
 
-[No-excuse](#glossary-no-excuse-absentee) mail voting splits them further: 83% of Democrats and 32% of Republicans favoured it in 2025. [1](#source-support-for-photo-id-and-automatic-registration-1) Of the access measures Pew asks about, only early in-person voting has majority support in both parties.
+[No-excuse](#glossary-no-excuse-absentee) mail voting splits them further: 83% of Democrats and 32% of Republicans favored it in 2025. [1](#source-support-for-photo-id-and-automatic-registration-1) Of the access measures Pew asks about, only early in-person voting has majority support in both parties.
 
-### 83% of adults favoured requiring photo ID in August 2025 {#support-for-photo-id-and-automatic-registration--photo-id-83-percent}
+### 83% of adults favored requiring photo ID in August 2025 {#support-for-photo-id-and-automatic-registration--photo-id-83-percent}
 
 Pew's August 2025 reading is the highest in its series. [1](#source-support-for-photo-id-and-automatic-registration-1)
 

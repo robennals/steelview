@@ -5,25 +5,25 @@
 summary:
   verification:
     status: verified
-    textHash: 17a7eea5ff86
-    checkedAt: 2026-12-10
+    textHash: "603d6d92f780"
+    checkedAt: 2026-12-21
 cards:
-  - heading: The 2015 deal held Iran's uranium in check until the US walked away
+  - heading: The 2015 deal kept Iran's uranium in check until the US left
     visual:
       cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
       kind: series
       title: Iran's enriched-uranium stock
     citations:
-      - phrase: In every inspection report from 2017 until mid-2019, Iran's uranium stock stayed under the 2015 deal's limit
+      - phrase: in every inspection report from 2017 until mid-2019, Iran stayed under that limit
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      - phrase: The deal capped enrichment for 15 years from 2016, though its limits on centrifuges ran for only ten
+      - phrase: Its limits on centrifuges, the machines that enrich uranium, were due to end in January 2026, but its cap on enrichment was set to last until 2031
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight:
               - For 10 years operating centrifuges reduced to 5,060 IR-1 machines
               - For 15 years level of uranium enrichment capped at 3.67 percent uranium-235
               - January 16, 2016, Implementation Day
-      - phrase: The US left the deal in 2018, and about a year later Iran broke the limit
+      - phrase: The US left the deal in 2018. About a year later Iran broke the limit
         href: "#chart-irans-enriched-uranium-stock/breaches-after-us-exit"
       - phrase: Iran began making it in 2021
         quotes:
@@ -31,78 +31,87 @@ cards:
             highlight: has been enriching UF6 up to 60% U-235 since 17 April 2021
     verification:
       status: verified
-      textHash: 64a813d9b1d6
-      checkedAt: 2026-12-18
+      textHash: "f7c9e4334d2d"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into two short paragraphs and a closing line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
-        - Reports from February 2017 to May 2019. Iran said in May 2019 it would no longer be bound by the limits. The 15-year cap from January 2016 runs to January 2031; the centrifuge limits ran to January 2026, a month before the war, which the text now says.
-  - heading: US intelligence judged Iran was not building a bomb, and the 2025 strikes pushed it further back
+        - Reports from February 2017 to May 2019. Iran said in May 2019 it would no longer be bound by the limits. The 15-year cap from January 2016 runs to January 2031; the centrifuge limits ran to January 2026, a month before the war.
+        - 'Voice pass (2026-12-21): reworded only; no facts cut.'
+        - 'Hostile review (2026-12-21): the text now gives the years the limits ended, since the centrifuge limits ran out a month before the war.'
+  - heading: US intelligence judged that Iran wasn't building a bomb
     visual:
       cite: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025,ata-2025-not-building,ata-2026-silent"
       kind: timeline
       title: Official statements on weapons work
     citations:
-      - phrase: Iran was the only country without nuclear weapons making 60% uranium
+      - phrase: 'US estimates since the June 2025 strikes have reportedly put Iran between nine months and two years from a bomb'
         quotes:
-          - id: iaea-2025-undeclared-programme-until-2000s
-            highlight: the fact that Iran is the only non-nuclear-weapon State in the world that is producing and accumulating uranium enriched to 60% remains a matter of serious concern
-      - phrase: was probably under a week from enough bomb-grade uranium for one bomb
+          - id: fdd-2026-iran-9-12-months-from-weapon
+            highlight:
+              - 'U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon'
+              - 'In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years'
+      - phrase: Iran was probably less than a week from having enough bomb-grade uranium for one bomb
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
             highlight:
               - enough weapons-grade HEU for one nuclear weapon
               - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
-      - phrase: UN inspectors found no credible sign of an organised weapons programme still running
+      - phrase: UN inspectors found no credible sign that an organized weapons program was still running
         href: "#chart-official-statements-on-weapons-work/no-ongoing-programme-2025"
-      - phrase: they could not vouch that the programme was peaceful
+      - phrase: they couldn't vouch that Iran's program was peaceful
         quotes:
           - id: iaea-2025-undeclared-programme-until-2000s
             highlight: the Agency will not be in a position to provide assurance that Iran’s nuclear programme is exclusively peaceful.
-      - phrase: US intelligence judged that Iran was not building a bomb and that its leader had not ordered one
+      - phrase: US intelligence judged that Iran wasn't building a bomb, and that its leader hadn't ordered one
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: We continue to assess Iran is not building a nuclear weapon and that Khamenei has not reauthorized the nuclear weapons program he suspended in 2003
-      - phrase: though pressure to build one was growing
+      - phrase: though pressure on him had probably grown
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: though pressure has probably built on him to do so
-      - phrase: In 2026 it said only that Iran meant to rebuild
+      - phrase: It didn't say whether Iran had decided to build a bomb
         href: "#chart-official-statements-on-weapons-work/ata-2026-silent"
-      - phrase: the June 2025 strikes set Iran back by about two years, by the Pentagon's reported estimate
+      - phrase: 'US intelligence said Iran had meant to rebuild and had refused inspectors access to key sites'
         quotes:
-          - id: fdd-2026-iran-9-12-months-from-weapon
-            highlight: In July 2025, the Pentagon estimated that the June strikes had pushed Iran back to roughly two years
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight: 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities.'
+      - phrase: 'Iran had rebuilt work at one weapons-related site'
+        quotes:
+          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
+            highlight: 'At least one site held a post-June reconstituted capability'
     verification:
       status: verified
-      textHash: 7f6257a2c1a8
-      checkedAt: 2026-12-18
+      textHash: "072f917f3688"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
+        - 'Hostile review (2026-12-21): the card gave only the longest US estimate; it now gives the range, 9 months to two years.'
         - '"Organised programme" is the IAEA''s "structured programme". "Had not ordered one" is "has not reauthorized" the programme halted in 2003. "That is its latest public judgment on a bomb" follows from the chart: the 2026 assessment says Iran meant to recover and, as CRS notes, does not address weapons activities.'
         - The Pentagon estimate is reported by FDD, hence "reported". FDD's sentence says the strikes "pushed Iran back to roughly two years"; the topic's breakout table reads it as a two-year setback. "Two years is time to bargain" is the viewpoint's judgment.
-  - heading: Talks were under way when the bombs fell
+        - 'Voice pass (2026-12-21): the heading keeps one point. "Two years is time to bargain" became "enough time to negotiate", still the viewpoint''s judgment. No facts cut.'
+        - 'Hostile review (2026-12-21): the text now reports the refused access and the rebuilt site, and marks "still time to negotiate" as a belief. The Pentagon estimate is worded as time left, as FDD has it ("back to roughly two years"). US intelligence''s later figure, 9 to 12 months, came in May 2026.'
+  - heading: The US was still in talks when it went to war
     visual:
       cite: "#chart-negotiations/talks-under-way-when-strikes-came"
       kind: timeline
       title: US–Iran negotiations and agreements
     citations:
-      - phrase: US and Iranian negotiators held indirect talks in Geneva two days before the strikes, with the head of the UN nuclear agency advising on inspections
+      - phrase: US and Iranian negotiators held indirect talks in Geneva, with the head of the UN nuclear agency advising on inspections
         quotes:
           - id: iaea-2026-grossi-attended-geneva-talks
             highlight:
               - The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva, in which he provided advice on issues relevant to the verification of Iran’s nuclear programme.
               - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
-      - phrase: a round planned for June 2025 was reportedly called off after Israel attacked
+      - phrase: A round planned for June 2025 was reportedly called off after Israel attacked
         quotes:
           - id: wikipedia-2026-talks-suspended-after-strikes
             highlight: Following the attack, the sixth round of US-Iran talks, scheduled in Oman on June 15, were indefinitely suspended
-      - phrase: In June 2026, under a US blockade, Iran reaffirmed its promise never to make nuclear weapons
+      - phrase: In June 2026, under a blockade, Iran reaffirmed that it would never make nuclear weapons
         quotes:
           - id: crs-2026-mou-iran-shall-not-develop-weapons
             highlight: A June 2026 memorandum of understanding (MOU) between the United States and Iran states that 'Iran reaffirms that it shall not procure or develop nuclear weapons.'
           - id: isw-2026-blockade-resumes-helped-secure-mou
             highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-      - phrase: that agreement broke down within a month
+      - phrase: that agreement broke down within a month, after attacks on ships that the US blamed on Iran, and US strikes in response
         quotes:
           - id: white-house-2026-war-powers-letter-june-26-28
             highlight:
@@ -110,41 +119,36 @@ cards:
               - Despite this commitment, Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
           - id: isw-2026-ceasefire-effectively-ended
             highlight: The US-Iran ceasefire has effectively ended
-      - phrase: it got inspectors into none of Iran's enrichment plants
+      - phrase: It didn't get inspectors into any of Iran's enrichment plants
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
-      - phrase: Countries are most likely to give up nuclear programmes when they face sanctions, with force in the background, and are offered face-saving rewards
-        quotes:
-          - id: llnl-2020-incentives-drive-nuclear-reversal
-            highlight:
-              - especially when the threat to use force remains 'on the table'
-              - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
     verification:
       status: verified
-      textHash: 'd733cf60450b'
-      checkedAt: 2026-12-18
+      textHash: "dc402aa0dc15"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into four short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The 2025 suspension rests on Wikipedia, a tertiary source, hence "reportedly". No source in the topic says what was on the table at Geneva, or how close the sides were, so the text claims only that inspections were being discussed.
         - The memorandum "reaffirms" an earlier pledge, and its other terms are unpublished. The IAEA's September 2026 report, after the memorandum, records no access to any enrichment plant.
-  - heading: The war has killed thousands of Iranians, more than a thousand of them civilians
+        - 'Voice pass (2026-12-21): reworded; the text now says that nobody knows whether the February talks would have succeeded.'
+        - 'Hostile review (2026-12-21): the text now says how the June agreement broke down; the sequence is the US account. Cut the study of nuclear reversal, which the conclusion uses.'
+  - heading: The war has killed more than a thousand Iranian civilians
     visual:
       cite: "#chart-iranian-deaths-by-counter/counters-disagree"
       kind: compositionBar
       title: Deaths in Iran from the war, by counter
     citations:
-      - phrase: By one group's count most of the dead were in the armed forces
+      - phrase: By one group's count, most of them were in the armed forces
         href: "#chart-iranian-deaths-by-counter/most-deaths-military-by-hengaw"
-      - phrase: by the April ceasefire two groups had counted between 1,030 and 1,701 civilians killed
+      - phrase: by the April ceasefire, two groups had counted between 1,030 and 1,701 civilians killed
         href: "#chart-iranian-deaths-by-counter/counters-disagree"
       - phrase: The larger count includes at least 254 children
         href: "#chart-iranian-deaths-by-counter/civilian-minimum-by-april"
-      - phrase: These two groups' counts stop at the April ceasefire, before US strikes began again in June
+      - phrase: Those counts stop in April, and US strikes began again in June
         quotes:
           - id: airwars-2026-civilian-harm-incidents-tracked
             highlight: In June, U.S. strikes began again after negotiations faltered.
-      - phrase: By July, the WHO estimated that 3.2 million people had been driven from their homes inside Iran
+      - phrase: By July, the World Health Organization estimated that 3.2 million people had been driven from their homes inside Iran
         quotes:
           - id: who-2026-iran-displaced-injured-deaths
             highlight:
@@ -153,22 +157,22 @@ cards:
               - All numbers are estimates
     verification:
       status: verified
-      textHash: 345c185f813f
-      checkedAt: 2026-12-18
+      textHash: "5e145e2dc69f"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into an opening line, two short paragraphs and a closing line. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The two counts that stop at the ceasefire are HRANA's (to 7 April) and Hengaw's (to 8 April), as the chart shows; Airwars kept tracking incidents after June, and is cited only for the strikes resuming. Hengaw counts 1,030 civilians of 7,650 dead; HRANA counts 1,701 civilians, 1,221 military and 714 unclassified, and its 1,701 includes at least 254 children. WHO's report is dated 22 July, with data as of 21 July, and gives no figure for people who have returned.
-  - heading: The strikes set Iran back, but without a deal its best uranium is out of sight
+        - 'Voice pass (2026-12-21): the closing slogan became a plain judgment, "the US still had other options", which the card on talks supports. No facts cut.'
+  - heading: Bombing slowed Iran down, but inspectors can no longer see its uranium
     visual:
       cite: "#chart-inspections/verification-stopped,stock-unaccounted-for,access-narrowed-in-steps"
       kind: timeline
       title: What IAEA inspectors could see in Iran
     citations:
-      - phrase: Bombing has slowed Iran down
+      - phrase: One group of nuclear experts judges that Iran would now need more than a year to make a first bomb, up from months before the strikes
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today
-      - phrase: Inspectors had checked almost all of Iran's 60% uranium before the June 2025 strikes, then left for their safety
+      - phrase: Before the June 2025 strikes, inspectors had checked almost all of its 60% uranium. They left because of the bombing
         quotes:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight:
@@ -180,11 +184,11 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
-      - phrase: refused inspectors access to key sites
+      - phrase: refused access to key sites
         quotes:
           - id: odni-2026-iran-intended-to-recover-nuclear
             highlight: refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities
-      - phrase: in November 2025 ended a new inspection agreement
+      - phrase: ended a new inspection agreement in November 2025
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Iran, in a letter of 20 November 2025, informed the Director General that the Cairo agreement was “no longer valid and shall henceforth be regarded as terminated”.
@@ -192,56 +196,53 @@ cards:
         quotes:
           - id: iaea-2018-within-jcpoa-limits
             highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
-      - phrase: they have been kept from the uranium, before this war and since
+      - phrase: They haven't seen it since the 2025 strikes
         href: "#chart-inspections/stock-unaccounted-for"
-      - phrase: experts see no route for Iran to make bomb-grade uranium in its known enrichment plants, they will not guess how quickly Iran could make it
+      - phrase: 'Iran kept material from its old secret program at one site until 2018'
         quotes:
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight:
-              - for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
-              - no breakout estimate to WGU is included in the Institute’s analysis of the IAEA report, since to do so would require unsubstantiated speculation
+          - id: iaea-2025-undeclared-programme-until-2000s
+            highlight: 'Iran retained unknown nuclear material and/or heavily contaminated equipment, and other assets, arising from the former undeclared structured nuclear programme, at Turquzabad in the period 2009 until 2018'
     verification:
       status: verified
-      textHash: d1d339f1dd7c
-      checkedAt: 2026-12-18
+      textHash: "7700ba1fc5c9"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split into an opening line and three short paragraphs. Re-read against the previous text: the wording is unchanged; every claim, qualifier and concession stands, no figure or source changed, and the cited phrases are intact.'
         - The card says who kept inspectors out between the two rounds of strikes, and that it happened with no bombing. Inspectors left for their safety in June 2025, then Iran's law, its refusal of access (US intelligence's account) and its ending of the Cairo agreement kept them out. Whether a deal would bring them back is the crux on force and a deal.
-        - The 2018 access is the IAEA's own statement under the 2015 deal. Inspectors had checked the 60% stock in 2025 with no deal in force; the text now dates the loss of access to June 2025. The Institute declines to give a breakout estimate, which the text now says.
-  - heading: So the US should rule out new strikes and bargain for inspectors
+        - The 2018 access is the IAEA's own statement under the 2015 deal. Inspectors had checked the 60% stock in 2025 with no deal in force; the text now dates the loss of access to June 2025.
+        - 'Voice pass (2026-12-21): the size of the setback (months to more than a year) is now in the text, from a quote the card already cited. "More than a year" is for a first weapon.'
+        - 'Hostile review (2026-12-21): the text now says that inspectors under the 2015 deal missed material Iran had hidden, which deal-now also says. Cut, for length, that the experts see no route to bomb-grade uranium in the known plants and will not estimate a time.'
+  - heading: So the US should negotiate, and keep force as a last resort
     citations:
-      - phrase: it began making 60% uranium in 2021 in response to an attack that April
+      - phrase: countries are more likely to give up nuclear programs when force stays in the background
+        quotes:
+          - id: llnl-2020-incentives-drive-nuclear-reversal
+            highlight:
+              - especially when the threat to use force remains 'on the table'
+              - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
+      - phrase: Iran told inspectors that it began making 60% uranium in April 2021 in response to an attack that month
         quotes:
           - id: aca-2023-iran-meeting-nuclear-obligations
             highlight: "April 13, 2021: Iran notifies the International Atomic Energy Agency that it has begun to boost enrichment levels to 60 percent … in response to the April 11 attack."
-      - phrase: Iran's economy grew in 2016 and 2017, under the last deal, and shrank in 2018, the year the US left, and in 2019
-        quotes:
-          - id: world-bank-2026-iran-grew-2016-shrank-2018-19
-            highlight:
-              - Country | Year | GDP growth (annual %)
-              - Iran, Islamic Rep. | 2019 | -2.36143538770575
-              - Iran, Islamic Rep. | 2018 | -3.74796015711334
-              - Iran, Islamic Rep. | 2017 | 3.02685468694025
-              - Iran, Islamic Rep. | 2016 | 8.8150866425182
-          - id: aca-2025-jcpoa-limits-at-a-glance
-            highlight: January 16, 2016, Implementation Day
-          - id: aca-2023-iran-meeting-nuclear-obligations
-            highlight: "May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA"
-      - phrase: in late October its foreign minister said Tehran "continues to give diplomacy a chance to succeed"
+      - phrase: "In late October, Iran's foreign minister said Tehran \"continues to give diplomacy a chance to succeed\""
         quotes:
           - id: ap-2026-allies-told-prepare-renewed-strikes
             highlight: Iranian Foreign Minister Abbas Araghchi said Wednesday in a post on X that Tehran “continues to give diplomacy a chance to succeed”
-      - phrase: Iran has accepted checked limits once before, in 2015
+      - phrase: It accepted them for that trade in 2015
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight: For 15 years level of uranium enrichment capped at 3.67 percent uranium-235
           - id: iaea-2018-within-jcpoa-limits
             highlight: Throughout the reporting period, Iran’s total enriched uranium stockpile has not exceeded 300 kg of UF6 enriched up to 3.67% U-235
+      - phrase: 'they are widely seen as keener on a bomb'
+        quotes:
+          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
+            highlight: 'the new Iranian regime is widely perceived as more motivated to decide to make nuclear weapons'
     verification:
       status: verified
-      textHash: 8379b4fe45ae
-      checkedAt: 2026-12-18
+      textHash: "7c205d8b81cb"
+      checkedAt: 2026-12-21
       notes:
-        - 'Readability pass (2026-12-18): split the long first paragraph into four short ones. Re-read against the previous text: every claim, qualifier and concession is unchanged (one rewording in the last paragraph: "While easing sanctions would give Iran''s government more money, the same government ..." became "Easing sanctions would give Iran''s government more money. But the same government ..."); no figure or source changed, and the cited phrases are intact.'
-        - The growth series do not separate sanctions from oil prices, hence "plausibly". 2018 straddles the US exit in May, so the text calls it the year the US left. No source in the topic shows Iran offering or accepting inspections since June 2025; the text says the foreign minister's words are not that.
-        - The remedy still rules out strikes "for good" while the Mehta study it cites keeps force in the background, and it says nothing of the blockade. Both are listed for the editor. AP (29 October) reports no US strike since early September, hence "rule out new strikes" rather than "stop bombing".
+        - No source in the topic shows Iran offering or accepting inspections since June 2025; the text says the foreign minister's words are not that.
+        - 'Editor''s decision (2026-12-21): the remedy no longer rules out strikes for good. It holds off on new ones and keeps force as a last resort, which fits the study it cites. The study is about countries in general, and the text says so. AP (29 October) reports no US strike since early September.'
+        - 'Voice pass (2026-12-21): "plausibly worth enough" became "may be worth enough", since the growth figures do not separate sanctions from oil prices. No facts cut.'
+        - 'Hostile review (2026-12-21): cut the growth figures for 2016 to 2019: Iran''s economy also grew in 2020 to 2024 with no deal, so they did not show what a deal is worth to Iran. Added Iran''s new leaders and an answer to the June collapse. For the editor: ending the blockade as part of the trade is a new position.'

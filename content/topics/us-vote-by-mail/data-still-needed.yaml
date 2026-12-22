@@ -5,9 +5,11 @@
     - measure: National shares of votes by method from the Census survey for 2004–2016, as published numbers
       why: The Congressional Research Service charts the survey back to 2004, but only as an image; Census's own method-of-voting table starts in 2018. The longer run would show how far mail had grown before the pandemic.
     - measure: Effects of universal or no-excuse mail voting on turnout and party share in 2022 and 2024
-      why: Both studies here end in 2018 or 2020, before mail voting split sharply by party. A partisan effect could look different now that Democrats use mail far more than Republicans.
+      why: The studies here end in 2018 or 2020, before or just as mail voting split sharply by party. A partisan effect could look different now that Democrats use mail far more than Republicans.
+    - measure: Ballots mailed to people who have moved or died in states that mail every voter a ballot, how many come back undeliverable, and how many are misused
+      why: It is an obvious objection to mailing everyone a ballot, and nothing read for this topic measures it, so the mail-works case cannot answer it.
     - measure: Election costs per vote before and after mailing every voter a ballot, in states other than Colorado and for the reform's mail part alone
-      why: The only cost figure here is Pew's 2016 Colorado brief, which covers 46 counties and a package that also replaced polling places with voting centres. Whether mailing every voter a ballot saves money elsewhere is unmeasured.
+      why: The only cost figure here is Pew's 2016 Colorado brief, which covers 46 counties and a package that also replaced polling places with voting centers. Whether mailing every voter a ballot saves money elsewhere is unmeasured.
     - measure: Studies testing whether ballot tracking, cure notices or watched drop boxes raise confidence in mail ballots or reduce fraud
       why: The rules the mail-voting case proposes are described by sources here, but none is shown to change trust or detected fraud.
     - measure: Hours to count 95% of the vote in each state that mails every voter a ballot (Oregon, Washington, Colorado, Utah, Hawaii), and whether their voters' trust in the count differs from other states'
@@ -21,7 +23,7 @@
     - measure: A systematic search for any case in which election officials used signature review to change, or try to change, an election result, including Maricopa County's 2021 review and Colorado's referrals of uncured mismatches to prosecutors
       why: No such case was found, but the search was not exhaustive. Whether signature discretion has ever been used to tilt a result is the step between "decisions vary" and "decisions can be abused", and only a documented record can show it either way.
     - measure: Rejection rates for signature mismatch alone, by race and ethnicity, in more than one state
-      why: Washington's racial gaps count unsigned ballots as well as mismatches, and its auditor found no bias in individual decisions. Mismatch-only rates by group would show whether the judgement call itself, rather than missing signatures or late cure, drives the gaps.
+      why: Washington's racial gaps count unsigned ballots as well as mismatches, and its auditor found no bias in individual decisions. Mismatch-only rates by group would show whether the judgment call itself, rather than missing signatures or late cure, drives the gaps.
     - measure: The full text of Baringer, Herron and Smith (Election Law Journal, 2020) on Florida's 2018 rejections, with its signature-only rates by age, race and county
       why: Only the authors' abstract could be read (the journal site blocks automated access and the draft is gone), so Florida cannot yet serve as a second state beside Washington on signature rejections by group.
     - measure: How often signature checks accept a signature that is not the voter's (a false-acceptance rate), tested against known non-matching signatures
@@ -46,7 +48,7 @@
       why: The surveys here measure others being present or helping, which is mostly lawful and benign. None measures coercion of mail voters, which is what the secret-ballot argument against mail voting turns on.
     - measure: Studies of what the secret ballot did to turnout, vote buying and intimidation in the US and Britain (for example Heckelman 1995 on US turnout and Kam 2017 on British bribery), and the numbers behind the Chile study.
       why: The only effect evidence read here is the Chile abstract, which gives no figures. US and British evidence would show whether secrecy changed outcomes in places comparable to the US.
-    - measure: An official Swiss national series of the share of votes cast by post, and the postal share of valid votes at the UK's 2024 general election.
+    - measure: An official Swiss national series of the share of votes cast by mail, and the postal share of valid votes at the UK's 2024 general election.
       why: Switzerland's figure is a journalistic estimate from cantonal reports, and the UK series stops in 2019; both would extend the international comparison to the latest elections.
     - measure: The original Oregon surveys (Southwell and Burchett 1997; Southwell 2004), with their question wording and samples.
       why: Their figures are known only second-hand, and the cited survey covered a 1996 special election, not universal mail voting after 1998.

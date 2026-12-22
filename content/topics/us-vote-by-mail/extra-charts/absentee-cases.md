@@ -18,7 +18,7 @@ sources:
   - ballotpedia-2020-paterson-all-mail-election-voided
 figure:
   kind: dataTable
-  title: Organised absentee and mail-ballot cases
+  title: Organized absentee and mail-ballot cases
   subtitle: US schemes, 1980–2026
   description: 'How each scheme worked, how it came to light and how it ended. A dash means the source read does not say.'
   caption: One card per case
@@ -72,7 +72,7 @@ figure:
       margin: Not given
       light: Surge in absentee ballots
       remedy: Overturned by a federal judge
-      criminal: 'Two campaign workers convicted of misdemeanours; candidate not convicted (Heritage, as of 2026)'
+      criminal: 'Two campaign workers convicted of misdemeanors; candidate not convicted (Heritage, as of 2026)'
     - case: Miami mayoral election (dated 1998 by Carter–Baker)
       how:
         value: Absentee ballot fraud
@@ -157,7 +157,7 @@ movedAnchors:
 ---
 ## Observations {#absentee-cases--observations-absentee-cases}
 
-### Organised absentee schemes have voided elections {#absentee-cases--absentee-schemes-voided-elections}
+### Organized absentee schemes have voided elections {#absentee-cases--absentee-schemes-voided-elections}
 
 North Carolina's elections board found its 2018 congressional race "corrupted by fraud, improprieties, and irregularities so pervasive" that it ordered a new election. [1](#source-absentee-cases-1) Courts did the same in East Chicago, Bridgeport and elsewhere (see the timeline). [3](#source-absentee-cases-3) [8](#source-absentee-cases-8)
 

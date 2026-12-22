@@ -19,7 +19,7 @@ figure:
     - {key: "success", label: "What counts as success, or the outcome measured", sortable: false}
     - {key: "finding", label: "Main finding", sortable: false}
   rows:
-    - {study: "Miller, Stopping the Bomb (2018)", cases: "22 US sanctions episodes after a programme had started", success: "The programme stopped", finding: {value: "Three of 22; the threat of sanctions deterred others from starting", sources: [1]}}
+    - {study: "Miller, Stopping the Bomb (2018)", cases: "22 US sanctions episodes after a program had started", success: "The program stopped", finding: {value: "Three of 22; the threat of sanctions deterred others from starting", sources: [1]}}
     - {study: "Mehta, Delaying Doomsday", cases: "All proliferators, plus case studies of India, Iran and North Korea", success: "Nuclear reversal", finding: {value: "Reversal \"most likely when states are threatened with sanctions and offered face-saving rewards\", with force \"on the table\"", sources: [2]}}
     - {study: "Fortna, Peace Time (2004)", cases: "Ceasefires between states (number not on the page read)", success: "Peace lasts", finding: {value: "\"Strong agreements markedly lessen the risk of further war\"", sources: [3]}}
 observationMarks:
@@ -29,9 +29,9 @@ observationMarks:
 ---
 ## Observations {#nonproliferation-pressure--observations-nonproliferation-pressure}
 
-### Sanctions stopped three of 22 programmes already under way, and deterred others from starting {#nonproliferation-pressure--nonproliferation-sanctions-three-of-22}
+### Sanctions stopped three of 22 programs already under way, and deterred others from starting {#nonproliferation-pressure--nonproliferation-sanctions-three-of-22}
 
-In Miller's data, once a programme had started, US sanctions succeeded "in only three of 22 cases". [1](#source-nonproliferation-pressure-1) His reviewer Fuhrmann adds that "we cannot infer much" from those cases alone: counting states deterred from starting a programme gives "a much more sanguine picture". [1](#source-nonproliferation-pressure-1)
+In Miller's data, once a program had started, US sanctions succeeded "in only three of 22 cases". [1](#source-nonproliferation-pressure-1) His reviewer Fuhrmann adds that "we cannot infer much" from those cases alone: counting states deterred from starting a program gives "a much more sanguine picture". [1](#source-nonproliferation-pressure-1)
 
 Threats worked when "credible" and when the state was "highly dependent on the United States". [1](#source-nonproliferation-pressure-1)
 

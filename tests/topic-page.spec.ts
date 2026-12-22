@@ -434,8 +434,8 @@ test.describe('a slideshow viewpoint on a phone', () => {
     const deck = page.locator(`${SLIDES_VIEWPOINT} .sv-deck`);
     await expect(deck.locator('.sv-deck__outline')).toBeHidden();
     const card = deck.locator('.sv-deck__card').first();
-    await expect(card.locator('.sv-deck__heading')).toContainText('in real danger');
-    await expect(card.locator('.sv-deck__details')).toContainText('would face danger if sent back');
+    await expect(card.locator('.sv-deck__heading')).toContainText('are granted protection');
+    await expect(card.locator('.sv-deck__details')).toContainText('would be in danger if sent back');
     // One graph a card: a phone has room for no more.
     await expect(card.locator('.sv-chart')).toHaveCount(1);
     await expect(card.locator('.sv-chart__caption')).toContainText('Initial decisions on small-boat arrivals');
@@ -530,7 +530,7 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await row.locator('.sv-row__toggle').click(headCorner);
     await row.getByRole('button', { name: /^Point 4:/ }).click();
     const card = row.locator('.sv-deck__card').nth(3);
-    await expect(card.locator('.sv-deck__heading')).toContainText('Being refused asylum');
+    await expect(card.locator('.sv-deck__heading')).toContainText('refused asylum don\'t leave');
     await expect(card.locator('.sv-chart__caption')).toContainText('Asylum claims and later returns');
     // The share each year, as lines, from the first year of claims to the last.
     const graph = card.locator('.sv-chart__variant[data-variant="preview-portrait"]');
@@ -552,17 +552,17 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
   // With the list showing, the numbered circles would only repeat it.
   await expect(page.locator(`${SLIDES_VIEWPOINT} .sv-deck__points`)).toBeHidden();
   // One card per step of the argument, the last its conclusion. Readers' suggestions are outside that list.
-  await expect(outline.locator('li')).toHaveCount(8);
+  await expect(outline.locator('li')).toHaveCount(9);
   await expect(outline.locator('li').last()).toContainText('So Britain should open safe routes, decide claims fairly, and let people work');
   await expect(outline.locator('.sv-deck__afterword')).toHaveText('Readers’ suggestions');
   const conclusion = outline.getByRole('button', { name: /So Britain should open safe routes/ });
   await conclusion.click();
   await expect(conclusion).toHaveAttribute('aria-current', 'step');
   // Its line cites a table, which reads as more text, so the card gives its evidence in full.
-  const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(7);
+  const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(8);
   await expect(card).toBeInViewport();
   await expect(card.locator('.sv-chart')).toHaveCount(0);
-  await expect(card.locator('.sv-deck__details')).toContainText('set resettlement numbers');
+  await expect(card.locator('.sv-deck__details')).toContainText('open more safe routes');
   await expect(card.locator('.sv-deck__prose')).toContainText('would still bar');
 });
 
@@ -595,7 +595,7 @@ test('a viewpoint ends with a slide for suggestions, which opens the box to make
   await expect(sheet.getByRole('heading', { name: 'Make “Keep our word” stronger' })).toBeVisible();
   await expect(sheet).toContainText('Strengthen an opposing viewpoint, or debate a crux.');
   await expect(sheet.getByPlaceholder('What would make this argument stronger?')).toBeVisible();
-  await expect(sheet.getByRole('combobox')).toContainText('Card 6: So keep five years for everyone who came before the change was announced');
+  await expect(sheet.getByRole('combobox')).toContainText('Card 6: So keep five years for everyone already on the path in May 2025');
   await expect(sheet).toContainText('Posting isn’t switched on here.');
   // With posting off there is nothing to sign in for.
   await expect(sheet.getByRole('button', { name: /Sign in/ })).toHaveCount(0);
@@ -652,9 +652,9 @@ test('a closed slideshow viewpoint previews its graphs, and a graph opens the ro
   // A graph on each of its first seven cards; its conclusion is a card of text.
   const thumbs = row.locator('.sv-walk__thumb');
   await expect(thumbs).toHaveCount(7);
-  await expect(thumbs.nth(3)).toContainText('4. A safe route lets Britain choose who comes');
+  await expect(thumbs.nth(3)).toContainText('4. Safe routes let Britain choose who comes');
   await thumbs.nth(3).click();
-  await expect(row.locator('.sv-deck__outline-item[aria-current]')).toContainText('A safe route lets Britain choose who comes');
+  await expect(row.locator('.sv-deck__outline-item[aria-current]')).toContainText('Safe routes let Britain choose who comes');
   await expect(row.locator('.sv-deck__card').nth(3)).toBeInViewport();
 });
 
@@ -681,7 +681,7 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await row.locator('.sv-row__toggle').click(headCorner);
   await row.locator('.sv-deck__outline-item').nth(4).click();
   const card = row.locator('.sv-deck__card').nth(4);
-  await expect(card.locator('.sv-deck__heading')).toContainText('Human-rights law stops removals');
+  await expect(card.locator('.sv-deck__heading')).toContainText('The ECHR stops Britain from removing');
   const quotes = card.locator('.sv-card-quotes');
   await expect(quotes.locator('.sv-chart__caption')).toContainText('What do the Home Office and others say human-rights law does to removals?');
   // Just the two Home Office quotes its links file names, stacked, and no slideshow within the slideshow.

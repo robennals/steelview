@@ -88,6 +88,6 @@ Reports in early October gave a total of 21; DCAS has since added one more non-h
 
 **US casualty data.** DCAS publishes its tables through a JSON interface behind its web app; the series sums its two categories. The July split means a month's casualties appear in one category or the other, so neither category alone is a complete record.
 
-**How confident to be.** The independent Iranian counts are minimums from organisations working without access to the country. The government count has no split and is relayed by WHO without checking. Cost estimates differ in what they include; none is an audited figure.
+**How confident to be.** The independent Iranian counts are minimums from organizations working without access to the country. The government count has no split and is relayed by WHO without checking. Cost estimates differ in what they include; none is an audited figure.
 
 **Commonly mistaken for.** The $1.6 trillion figure for "the Iraq war" is all post-9/11 operations; Iraq's share was $815 billion. [2](#source-us-military-casualties-in-the-iran-war-2) The Brookings estimate of $150–300 billion is often called prewar, but was made in August 2003. [3](#source-us-military-casualties-in-the-iran-war-3)

@@ -1576,8 +1576,8 @@ sanded.
 A viewpoint is read as a slideshow of cards, one per section, each making one
 point of the argument with the evidence for it. A card is three things:
 
-- **The heading: the point.** One sentence of the argument, under about fifteen
-  words ([Write an argument someone can follow](#write-an-argument-someone-can-follow)).
+- **The heading: the point.** One sentence making one point of the argument,
+  in about twelve words and never over fifteen ([Write an argument someone can follow](#write-an-argument-someone-can-follow)).
 - **The text: short paragraphs, and bullets where the points are parallel.**
   About 40 to 120 words that complete the step: open with the point, give the
   data it rests on, as pills, say what it shows for the argument, and make any
@@ -1704,12 +1704,18 @@ the viewpoint explains why that evidence gives someone a reason to act.
 **A viewpoint is a tree: a summary, then a sequence of headed sections whose
 headings add up to it.** The summary states the belief or choice being
 defended, in one sentence. Then give usually four to six sections, each headed with an `###` heading. Each
-heading is one claim in the argument, stated as a sentence the holder would say
+heading is one simple claim in the argument, stated as a sentence the holder would say
 — "Iran had brought itself within reach of a bomb", not "The nuclear
 programme". Read in order without the text beneath them, the headings should
 make the whole case: someone who accepted every heading should accept the
 summary. A reader skimming the headings gets the argument; a reader who doubts
 one reads the section beneath it.
+
+**One simple point per heading.** Aim for about twelve words. A heading that
+joins two claims with ", and", ", but" or ", so" usually needs only one of
+them: "Driver's license records aren't reliable proof of citizenship". Put the
+other in the text, or in a card of its own. Never put a rival's point in the
+heading and leave the text to answer it.
 
 **Test each heading: could it be a chart's title?** "Australia's boat arrivals
 fell to almost none once boats were turned back" could; it reports a finding.
@@ -1761,8 +1767,10 @@ argument, however good its citations.
 find long or complicated sentences hard, and a viewpoint that loses them has
 failed however good its argument. In practice:
 
-- **One idea per sentence.** Aim for about 10–15 words, and split anything
-  over about 20. Prefer two sentences to one joined by "and", "which" or a dash.
+- **One idea per sentence.** Aim for about 10–20 words, and split anything
+  over about 25. Prefer two sentences to one joined by "and", "which" or a
+  dash. But link them: a run of clipped sentences is as hard to follow as one
+  long one ([Prose style](#prose-style)).
 - **Say who did what.** "Iran has attacked its enemies for decades", not "a
   regime with Iran's record". Avoid nouns standing in for actions or
   histories ("its record", "the capability", "leverage").
@@ -1781,15 +1789,9 @@ failed however good its argument. In practice:
   the view. If a sentence could be taken two ways, rewrite it so only the
   one you mean fits.
 - **Read it aloud.** If a sentence needs a second reading, rewrite it.
-- **Sound like a person, not a machine.** Write plainly and directly, as the
-  editor does on Messy Progress: contractions where they are natural ("can't",
-  "isn't"), a concession said once as "Yes, X. But Y." rather than hedged
-  throughout, and a conclusion that opens with "So". No dashes as punctuation,
-  few semicolons, and none of the filler that marks machine prose:
-  "crucially", "notably", "moreover", "ultimately", "not just X but Y", "it's
-  worth noting", "This isn't about X. It's about Y." Don't open every card the
-  same way: mark a belief as the case's own ("This case holds …") where a
-  claim needs marking, and nowhere else.
+- **Sound like a person, not a machine.** The voice is the editor's on
+  [Messy Progress](https://messyprogress.substack.com)
+  ([The voice](#the-voice)).
 
 **Every sentence must earn its place in the argument.** Short is not enough;
 each sentence should carry something the argument needs, and say it in as few
@@ -1880,12 +1882,24 @@ number is for.
 > ended with the person recorded as returned. Since 2015 it has been under one
 > in seven.
 
-**Close a section by saying what its evidence shows.** One sentence that draws
-the inference, where the reader might not draw it alone: "A system that says no
-when the danger ends can be believed when it says yes." This is not the
-portentous one-liner that [Prose style](#prose-style) bans. The test is whether
-the sentence makes a claim the section's evidence supports and the reader could
-dispute. "The numbers speak for themselves" does not.
+**Stop when the point is made.** A section needs no closing line. Add one only
+where the reader would not see what the evidence shows, and then say it as an
+ordinary sentence: "So removing people is much harder than refusing them." If it
+would fit on a placard, it is a slogan; cut it
+([Prose style](#prose-style)).
+
+**Tell it in order, with no missing steps.** Say what something is and why it
+matters before giving its number, and tell events in the order they happened.
+"Its stock more than doubled" means nothing to a reader who has not been told
+what the stock is for. If a reader has to work out how one sentence leads to
+the next, a sentence is missing.
+
+**Cut the weaker fact.** A card with two strong facts is more convincing than
+one with two strong facts and three weak ones. Drop a fact that needs a long
+explanation, that repeats a point, that is only somebody's opinion, or that
+could be squeezed in only as a clause. Two things are never cut as "weak": the
+strongest evidence against the card's point, and a qualification that keeps a
+sentence true. List what was cut in the card's notes, for the editor.
 
 **Give scale by comparison.** One comparison does more than three totals:
 "Small boats have brought between 29,000 and 46,000 people a year. In 2022
@@ -1894,22 +1908,27 @@ repeats a point the section has already made.
 
 **No weasel words.** State what is true, plainly. If a claim turns out false,
 cut it or replace it with the true claim; never soften it into something vague
-that leaves the false reading open. Match the wording to the strength of the
-evidence, and let the citation show who judges it rather than naming the source
-in the sentence:
+that leaves the false reading open. Use one certainty word at most, an everyday
+one, and match it to the evidence:
 
-- **No qualifier** where the evidence is strong. Nothing is certain, and
-  hedging a well-supported claim misleads as much as overstating a weak one.
-- **"Likely"** where credible sources judge it more probable than not
-  ("turning boats back was likely the main reason Australia's boats stopped").
-- **"Plausibly"** where a credible source says it is possible, or the evidence
-  fits it but does not settle it ("the deal is plausibly a major reason the
-  numbers stayed low").
+| The evidence | Write | Example |
+| --- | --- | --- |
+| Strong: official counts, court findings, studies that agree | no qualifier | "Turnout rose in all three states." |
+| Points one way but does not settle it | "probably", "likely" | "The deal is probably a big reason the numbers stayed low." |
+| Thin: one study, a disputed one, or a parallel from elsewhere | "may", "might", "could" | "A bomb could make Iran even more dangerous." |
+| None: a belief the holders share | "we think" | "We think the extra votes are worth that risk." |
 
-Below that, leave the claim out. When checking links, check that the qualifier
-matches its citation: "likely" needs a source that judges it probable, not one
-that only calls it possible. Put events in the order they happened, causes
-before what followed.
+Hedging a well-supported claim misleads as much as overstating a weak one. Say
+"one study found" where the claim rests on one study. Don't write "plausibly",
+"arguably", "it is possible that" or "this case holds". Use "we think" sparingly,
+only where a reader might mistake a belief for a finding; a plain statement of
+value ("Every citizen should have an equal voice") needs no marker. When
+checking links, check that the certainty word matches its citation: "probably"
+needs evidence that points that way, not a source that only calls it possible.
+
+**Say what we don't know, then take a position.** "Nobody knows how much
+pressure goes unseen. We think the extra votes are worth that risk." Never hand
+the question back with "readers must judge": a viewpoint has a view.
 
 **Answer every caveat, or cut it.** A fact that cuts against the case, left
 standing with no reply, reads as the author losing the thread. Give the reply
@@ -2050,24 +2069,25 @@ Delete phrases such as “this argument must concede”, “the evidence should 
 stated honestly”, “neither side should claim” and “the moral case should be
 stated openly”. Make the case itself.
 
-**Mark a concession as a concession, and say why it does not stop the
-argument.** A fact that cuts against the viewpoint must never read as though
-it supports it. Open the sentence with "While", state the fact (with its year
-when the date matters), then give the reason it does not change the
-conclusion — ideally backed by evidence:
+**Concede once, plainly, then say why it does not stop the argument.** A fact
+that cuts against the viewpoint must never read as though it supports it. State
+it in a sentence of its own, usually as "Yes, X. But Y.", with its year when the
+date matters. Then give the reason it does not change the conclusion, ideally
+backed by evidence:
 
-> While [US intelligence judged in 2025 that Iran was not building a
-> bomb](#quote-…), [it warned that pressure to build one was probably
+> Yes, [US intelligence judged in 2025 that Iran was not building a
+> bomb](#quote-…). But [it also warned that pressure to build one was probably
 > growing](#quote-…).
 
 rather than
 
-> US intelligence also judged that Iran was not building a bomb. But that
-> only described what Iran intended at the time.
+> While US intelligence judged in 2025 that Iran was not building a bomb, though
+> pressure to build one had probably grown, inspectors could not vouch for it.
 
-The second leaves the reader unsure which side the fact is on and answers it
-with assertion, not evidence. Keep the rebuttal in the same sentence or the
-one straight after, so the concession is never left standing alone.
+The second packs the concession, its answer and a new point into one sentence.
+Vary the opening: "Yes" on every card is a tic of its own, and "But" alone often
+does the job. Keep the answer in the sentence straight after, so the concession
+is never left standing alone.
 
 Integrate a real concession where it affects the proposed choice. Explain how
 the policy responds, or why the benefit is still worth the cost. For example:
@@ -2081,6 +2101,49 @@ append a catalogue of every possible objection. Frontmatter is an evidence
 index; its existence does not require every listed item to become a paragraph.
 A concession should sharpen the decision, not dissolve the viewpoint into a
 neutral summary of the evidence. The final section should follow from the reasons given.
+
+### The voice
+
+Viewpoints should read as if the editor wrote them. The model is his own
+writing on [Messy Progress](https://messyprogress.substack.com): calm, plain and
+direct, like a thoughtful friend explaining something they know well.
+
+- **Explain, don't compress.** Write "Asylum seekers can't work for their first
+  year", not "work bans apply for twelve months". Give the reader the linking
+  words: "because", "so", "but", "that's down from".
+- **Use contractions** where they are natural: "can't", "isn't", "doesn't".
+- **Facts flat, opinions marked.** State facts without fuss, and mark a belief
+  with "we think".
+- **Say who did what.** "A software error registered about 6,600 people", not
+  "erroneous registrations occurred".
+- **Be fair to the people who disagree.** Give their reason in words they would
+  accept, then answer it. Never sneer.
+- **No drama.** No slogans, rhetorical questions stacked for effect, or
+  exclamation marks. No dashes as punctuation, and few semicolons.
+- **Use the topic's own English.** US topics use US spelling and words
+  ("license", "gas", "program"); UK topics use British ones ("licence",
+  "petrol", "programme"). This covers viewpoints, cruxes, charts and their
+  labels. Quotes, titles of publications and names of organizations keep their
+  own spelling, and so do ids.
+
+Before and after, from the voter ID topic:
+
+> Before: Checking records works only as well as the records. … But its licence
+> office marked everyone licensed before 1996 as a citizen without seeing any,
+> so at least 218,000 voters were recorded as citizens with no proof on file; by
+> October 2024, two had been found to be non-citizens. … A licence record is
+> only as good as the office behind it.
+>
+> After: Some states use driver's license records to check whether a voter is a
+> citizen. Those records can be badly wrong. … But the office marked everyone
+> licensed before 1996 as a citizen without checking. At least 218,000 voters
+> ended up recorded as citizens with no proof on file. By October 2024, two of
+> them had been found to be non-citizens.
+
+The aim is that someone who holds the view thinks "yes, that's what I think, put
+better than I've seen it put". Someone who doesn't should see why a sensible
+person would think it. Both should finish a little less certain, because the
+evidence is less one-sided than they expected.
 
 ### A repeatable writing workflow
 
@@ -2359,7 +2422,7 @@ for Britain?" is the argument, not a crux of it.
 
 One failure mode has a name here: **LLM-speak**. It is prose that sounds
 like insight and carries none, and it is the fastest way to lose a reader who
-came to check numbers. Six forms, each with the fix.
+came to check numbers. Eight forms, each with the fix.
 
 **1. Self-referential commentary about the page, or about a claim's own
 importance.**
@@ -2430,6 +2493,36 @@ public tends to hear this as" — each is an empirical claim about the world
 with no source behind it, and each slips past the sourcing rule by not
 looking like a claim. `check:figures` will not catch them, because they
 contain no figure. Either find the survey and quote it, or cut the sentence.
+
+**7. Slogans.** Neat, balanced lines that sound quotable, usually closing a
+paragraph. They assert the point again instead of supporting it.
+
+> Before: A licence record is only as good as the office behind it.
+>
+> After: [cut it: the card has already shown the records were wrong]
+
+> Before: So a decision that is right the first time is both the fair one and
+> the cheap one.
+>
+> After: Better decisions would probably save money too.
+
+**8. Machine tics.** Each is harmless once and a giveaway in bulk:
+
+- **Stock words**: "crucial", "pivotal", "key", "robust", "landscape",
+  "underscore", "highlight", "showcase", "foster", "leverage", "navigate",
+  "nuanced", "multifaceted", "testament", "notably", "moreover",
+  "ultimately".
+- **Threes**: three adjectives, clauses or examples because three sounds
+  complete. Give as many as there are.
+- **Contrast for effect**: "not X, but Y", "X rather than Y" and "It's not
+  about X. It's about Y.", where nobody had claimed X.
+- **Fancy verbs for "is" and "has"**: "serves as", "stands as", "represents",
+  "boasts".
+- **A comment tacked on with "-ing"**: "…, highlighting the need for reform".
+- **Vague crowds**: "experts say", "critics argue", "many believe". Say who, or
+  how many studies.
+- **Telegram style**: sentences with the small words squeezed out, or a figure
+  dropped in after a comma or semicolon with no verb.
 
 **The general test.** Read the sentence and ask what a reader now knows that
 they did not know before. If the answer is "that the author finds this
@@ -2504,7 +2597,7 @@ phrased as strongly as it truly can be, that a body covers all four
 obligations, that a quote was copied rather than recalled, that a series was
 chosen where one was available, that comparators are the source's own, that a
 viewpoint is the strongest version of itself, that concessions read in the
-flow, or that the prose is free of the six patterns above. Those are caught
+flow, or that the prose is free of the eight patterns above. Those are caught
 in review or not at all.
 
 **Not yet enforced.**
@@ -2616,7 +2709,14 @@ Run this before opening a pull request.
 - [ ] Could be published standalone elsewhere, unchanged. No sentence refers
       to this page, to other viewpoints, or to what people commonly get
       wrong.
-- [ ] Concessions land in the flow of the argument, open with "While", and
+- [ ] Each heading makes one simple point, in about twelve words.
+- [ ] It reads as the editor's own writing ([The voice](#the-voice)): no
+      slogans, no telegram style, and the topic's own English.
+- [ ] Each certainty word matches its evidence, there is one at most per
+      claim, and no question is handed back to the reader.
+- [ ] Weaker facts are cut, and listed in the card's notes; the strongest
+      evidence against each point is still there.
+- [ ] Concessions land in the flow of the argument, each said once, and
       say straight away why they do not change the conclusion. They cite the
       counter-point that contextualises them. No "what this view concedes"
       section.
@@ -2645,7 +2745,7 @@ Run this before opening a pull request.
       distribution.
 - [ ] Viewpoint `order` alternates across the spectrum and groups no side
       together.
-- [ ] Prose is free of all six LLM-speak patterns. Read it once looking only
+- [ ] Prose is free of all eight LLM-speak patterns. Read it once looking only
       for those.
 - [ ] `topic.md` `lastUpdated` is today.
 - [ ] `pnpm build`, `pnpm lint`, `pnpm test:unit` and `pnpm check:figures`

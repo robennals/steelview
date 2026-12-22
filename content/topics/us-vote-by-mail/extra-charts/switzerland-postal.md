@@ -19,7 +19,7 @@ figure:
       label: What the sources say
       sortable: false
   rows:
-    - finding: Share voting by post
+    - finding: Share voting by mail
       says:
         value: '"Cantons report that around 90% of citizens now vote by post"'
         sources:
@@ -35,12 +35,12 @@ figure:
         sources:
           - 3
 observationMarks:
-  switzerland-about-90-percent: {rows: ["Share voting by post"]}
+  switzerland-about-90-percent: {rows: ["Share voting by mail"]}
 ---
 ## Observations {#switzerland-postal--observations-switzerland-postal}
 
-### Switzerland votes about 90% by post, with occasional proven fraud {#switzerland-postal--switzerland-about-90-percent}
+### Switzerland votes about 90% by mail, with occasional proven fraud {#switzerland-postal--switzerland-about-90-percent}
 
-Cantons report that "around 90%" of Swiss citizens vote by post, which has not led to "major political debates about security or fraud". [2](#source-switzerland-postal-2) [1](#source-switzerland-postal-1)
+Cantons report that "around 90%" of Swiss citizens vote by mail, which has not led to "major political debates about security or fraud". [2](#source-switzerland-postal-2) [1](#source-switzerland-postal-1)
 
 Cases occur: in Bern 300 votes were voided in 2016 for identical handwriting, and an Upper Valais man was convicted in 2018 of forging at least 193 ballots. [2](#source-switzerland-postal-2) [3](#source-switzerland-postal-3)

@@ -5,20 +5,20 @@ sources:
   - umd-cdce-2024-licence-gaps-by-race
   - umd-cdce-2024-licence-gaps-by-party
 comparison:
-  title: Licence problems by race and party
-  subtitle: 'No licence, or one lacking current name or address, 2023'
+  title: License problems by race and party
+  subtitle: 'No license, or one lacking current name or address, 2023'
   description: >-
-    Share of adult citizens in each group. The first part of each bar is no driver's licence at all; the second is a licence that does not show the holder's current name or address.
+    Share of adult citizens in each group. The first part of each bar is no driver's license at all; the second is a license that does not show the holder's current name or address.
   unit: percent
   valueLabel: Share of adult citizens in group (%)
   domainMax: 40
   sources: [1, 2]
-  groupLabel: Problem with licence
+  groupLabel: Problem with license
   allGroupsLabel: Either problem
-  groups: [No licence at all, Licence lacks current name or address]
+  groups: [No license at all, License lacks current name or address]
   defaultGroup: 0
   note: >-
-    The source gives the total without a licence showing current name and address, and the share with no licence at all; the second segment is the total minus the first. A person with no licence may still hold another photo ID.
+    The source gives the total without a license showing current name and address, and the share with no license at all; the second segment is the total minus the first. A person with no license may still hold another photo ID.
   items:
     - label: Black
       value: 28
@@ -46,6 +46,6 @@ observationMarks:
 ---
 ## Observations {#licence-by-group--observations-licence-by-group}
 
-### Black and Hispanic citizens are at least three times as likely as white citizens to have no licence {#licence-by-group--no-licence-by-race-party}
+### Black and Hispanic citizens are at least three times as likely as white citizens to have no license {#licence-by-group--no-licence-by-race-party}
 
-On the chart's default view, no licence at all, Black (18%) and Hispanic (15%) citizens are at least three times as likely as white citizens (5%) to have none; independents (18%) are also high. [1](#source-licence-by-group-1) [2](#source-licence-by-group-2) For white citizens the more common problem is an outdated licence. [1](#source-licence-by-group-1) A missing licence is not the same as missing photo ID, which the survey does not break down by group.
+On the chart's default view, no license at all, Black (18%) and Hispanic (15%) citizens are at least three times as likely as white citizens (5%) to have none; independents (18%) are also high. [1](#source-licence-by-group-1) [2](#source-licence-by-group-2) For white citizens the more common problem is an outdated license. [1](#source-licence-by-group-1) A missing license is not the same as missing photo ID, which the survey does not break down by group.

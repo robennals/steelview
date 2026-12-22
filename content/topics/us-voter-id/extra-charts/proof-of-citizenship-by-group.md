@@ -7,7 +7,7 @@ sources:
 comparison:
   title: 'Support for proof of citizenship'
   subtitle: 'At first registration, by party and race (Gallup), October 2024'
-  description: 'Share of US adults who favour requiring people registering to vote for the first time to provide proof of citizenship (Gallup, October 1–12, 2024).'
+  description: 'Share of US adults who favor requiring people registering to vote for the first time to provide proof of citizenship (Gallup, October 1–12, 2024).'
   unit: percent
   valueLabel: '% who favor'
   domainMax: 100
@@ -33,7 +33,7 @@ observationMarks:
 ---
 ## Observations {#proof-of-citizenship-by-group--observations-proof-of-citizenship-by-group}
 
-### 83% of adults favour proof of citizenship at first registration {#proof-of-citizenship-by-group--proof-of-citizenship-support}
+### 83% of adults favor proof of citizenship at first registration {#proof-of-citizenship-by-group--proof-of-citizenship-support}
 
 Support for requiring [proof of citizenship](#glossary-documentary-proof-of-citizenship) at first registration matches support for photo ID, and divides by party and race in the same way (chart). [1](#source-proof-of-citizenship-by-group-1) [2](#source-proof-of-citizenship-by-group-2)
 

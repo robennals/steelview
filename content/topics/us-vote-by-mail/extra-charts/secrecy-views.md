@@ -40,7 +40,7 @@ figure:
         value: '"Unrestricted postal voting undermines the fundamental secrecy of the ballot"'
         sources:
           - 6
-    - who: 'Birch and Watt, 2004 (as summarised by Essex)'
+    - who: 'Birch and Watt, 2004 (as summarized by Essex)'
       said:
         value: Remote voting risks "the loss of ballot secrecy and the possibility of undue influence"
         sources:
@@ -58,7 +58,7 @@ figure:
 observationMarks:
   german-court-reduced-control: {rows: ["Germany's Constitutional Court, 2013"]}
   secrecy-trade-off-conceded: {rows: ["Germany's Constitutional Court, 2013", "Pickles review, 2016 (reporting submissions)"]}
-  no-study-of-mail-coercion: {rows: ["Birch and Watt, 2004 (as summarised by Essex)", "Southwell (Oregon), 2020"]}
+  no-study-of-mail-coercion: {rows: ["Birch and Watt, 2004 (as summarized by Essex)", "Southwell (Oregon), 2020"]}
 ---
 ## Observations {#secrecy-views--observations-secrecy-views}
 

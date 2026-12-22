@@ -21,7 +21,7 @@ series:
       source: 4
     - period: '2017'
       label: 'Drug-law amendment'
-      note: 'The 2017 amendment to the Anti-Narcotics Law narrowed the death penalty for drug offences; IHRNGO says it has been "reversed in practice" since 2021.'
+      note: 'The 2017 amendment to the Anti-Narcotics Law narrowed the death penalty for drug offenses; IHRNGO says it has been "reversed in practice" since 2021.'
       source: 4
     - period: '2021-08'
       label: 'Raisi takes office'
@@ -70,7 +70,7 @@ IHRNGO describes "a consistent upward trend ... regardless of the president in p
 
 ### A fall after 2015 followed a drug-law change that has since been undone {#ihrngo-executions-series--drug-law-fall-reversed}
 
-Executions fell sharply from 2016 to 2020 (chart). IHRNGO links the decline to the 2017 drug-law amendment, which narrowed the death penalty for drug offences. [4](#source-ihrngo-executions-series-4)
+Executions fell sharply from 2016 to 2020 (chart). IHRNGO links the decline to the 2017 drug-law amendment, which narrowed the death penalty for drug offenses. [4](#source-ihrngo-executions-series-4)
 
 It says the amendment "has been reversed in practice" since 2021: drug executions averaged 26 a year in 2018–2020 and reached at least 795 in 2025. [4](#source-ihrngo-executions-series-4)
 

@@ -2,94 +2,78 @@
 name: No Iranian bomb
 draft: ai
 ---
-Iran must never get a nuclear weapon. In February 2026, with inspectors kept from the bombed sites and its uranium unseen, the risk was worth a war to set it back. The US must keep its blockade until inspectors can account for Iran's 60% uranium and visit every site they need to see, and then lift it.
+Iran must never get a nuclear weapon. In February 2026, inspectors were shut out of the bombed sites and couldn't see its uranium, and that risk justified a war. The US should keep its blockade until inspectors can account for Iran's 60% uranium and visit every site they need to see. Then it should lift it.
 
-### Before the 2025 strikes, Iran was one short step from enough uranium for a bomb
+### In 2025, Iran was very close to enough uranium for a bomb
 
-Iran was making uranium close to what a bomb needs, and making it fast.
+Nuclear bombs use uranium enriched to about 90%. Iran was already making uranium enriched to 60%, and getting from 60% to 90% takes relatively little more work. No other country without nuclear weapons was doing this.
 
-Its stock of uranium enriched to 60% more than doubled in under eight months before the June 2025 strikes. Bombs use uranium enriched to about 90%, and going from 60% to 90% takes relatively little more work. No other country without nuclear weapons was making 60% uranium.
+Iran was also building up its stock quickly. The amount of 60% uranium it held more than doubled in under eight months before the June 2025 strikes.
 
-In May 2025, US intelligence judged Iran probably under a week from enough bomb-grade uranium for one bomb. A leading group of nuclear experts judged that a first bomb, though not one that could go on a missile, was then only months away.
+In May 2025, US intelligence judged that Iran was probably less than a week from having enough bomb-grade uranium for one bomb. Turning that into a weapon would have taken longer. A leading group of nuclear experts judged that Iran could have made a first bomb within months, though not one that could go on a missile.
 
-### Iran had hidden weapons work before, and inspectors could not vouch for it
+### Iran had hidden weapons work before, so its word wasn't enough
 
-Iran's word could not settle what the uranium was for. Before 2004 it ran a secret programme of weapons-related work, and it later hid the evidence.
+Before 2004, Iran ran a secret program of weapons-related work, and it later hid the evidence.
 
-In 2025 UN inspectors found no sign that an organised weapons programme was still running, but said they could not assure the world the programme was peaceful. Since 2021 they had lost the extra visits that could catch hidden work.
+Inspectors couldn't settle whether that work was over. In 2025 they found no sign that an organized weapons program was still running. But they also said they couldn't assure the world that Iran's program was peaceful. Since 2021, Iran had stopped allowing the extra visits that could catch hidden work.
 
-US intelligence judged in 2025 that Iran was not building a bomb. But it warned that pressure on Iran's leader to build one had probably grown. After the June 2025 strikes, Iran refused inspectors access to key sites, and US intelligence judged that it meant to rebuild its nuclear sites.
+US intelligence judged in 2025 that Iran wasn't building a bomb. But it also said that pressure on Iran's leader to build one had probably grown. After the June 2025 strikes, Iran refused to let inspectors into key sites, and US intelligence judged that it meant to rebuild.
 
-### Iran already plots attacks on its enemies, and a bomb could shield it from all-out retaliation
+### A nuclear bomb could make Iran even more dangerous
 
-Iran's government already uses violence abroad. US courts have sentenced men hired on behalf of Iran's Revolutionary Guards for plots to kill a journalist in New York.
+Iran's government already uses violence abroad. US courts have sentenced men hired for Iran's Revolutionary Guards over plots to kill a journalist in New York. Britain's domestic security service says it tracked more than twenty potentially lethal Iran-backed plots in one year. An Argentine court found that Iran-backed Hezbollah bombed two targets in Buenos Aires in the 1990s.
 
-Britain's domestic security service says it tracked more than twenty potentially lethal Iran-backed plots in one year. In the 1990s, Iran-backed Hezbollah bombed two targets in Buenos Aires, an Argentine court found.
+If Iran had a bomb, other countries might be more afraid to hit back. One study found that this happened with Pakistan. Its bomb protected it from all-out retaliation by India, and that encouraged it to act more aggressively. India did still hit back, but only as far as a limited war.
 
-A US president warned in 2012 that an Iranian bomb would embolden Iran's proxies. One study finds that Pakistan's bomb, by shielding it against all-out retaliation from India, encouraged it to act more aggressively, though India still hit back, up to a limited war.
+Other countries might want a bomb too. In 2018, Saudi Arabia's crown prince said that if Iran built one, his country would do the same.
 
-In 2018 Saudi Arabia's crown prince said if Iran built a bomb, his country would too.
+### The strikes set Iran back, but it could rebuild
 
-### The strikes have set Iran back, but only for now
+The June 2025 strikes destroyed Iran's enrichment plants. The same nuclear experts judge that, for the first time in 20 years, Iran has no known way to make bomb-grade uranium in them. A first bomb would now take it more than a year, up from months.
 
-US and Iranian officials say Iran has not resumed enriching. An independent institute judges that, for the first time in 20 years, Iran has no known route to make bomb-grade uranium in its known enrichment plants; the 2025 strikes did that.
+They found that the 2026 war hit four to seven more sites that they link to work on the weapon itself. At least one held work that Iran had rebuilt since 2025. US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
 
-The 2026 war hit four to seven more sites for building the weapon itself, the institute finds, one holding work rebuilt since 2025, and set Iran back further. US intelligence reportedly found that the 2026 war did not, and the institute says that does not fit the visible damage.
+No inspector has checked any of this. And past strikes on nuclear sites have delayed programs only modestly.
 
-No inspector has checked any of this, and past strikes delayed programmes only modestly.
+### Inspectors don't know where Iran's 60% uranium is
 
-### No inspector can say where Iran's 60% uranium is
+In June 2025, when the first strikes began, Iran held 440.9 kg of uranium enriched to 60%. Inspectors left during the bombing for their own safety.
 
-The job is not done while no inspector can say where Iran's best uranium is.
+Iran then made it harder for them to come back. In July 2025 it passed a law suspending its cooperation with them, and in November it ended a new inspection agreement. By February 2026, they had seen none of the bombed sites.
 
-When the first strikes began in June 2025, Iran held 440.9 kg of uranium enriched to 60%. Inspectors left for their safety during the bombing.
+After the 2025 strikes, the head of the UN nuclear agency said the agency believed most of the uranium, but less than 70% of it, was in tunnels at Isfahan. US officials say they are watching it, but the agency says it can't tell how much is left or where it is.
 
-In July 2025 Iran passed a law suspending its cooperation with them, and in November it ended a new inspection agreement. By February 2026 they had seen none of the bombed sites.
+### The blockade helped get Iran to sign an agreement
 
-After the 2025 strikes, the agency's head put most of the uranium, but less than 70%, in tunnels at Isfahan. US officials say they are watching it, but the agency cannot say how much is left or where it is.
+The US began blockading Iran's ports in April 2026. Iran's oil exports collapsed to their lowest level since early 2020.
 
-### The first blockade pushed Iran to sign a pledge, but not to let inspectors in
+That pressure had an effect. A joint report by two US research groups judges that the blockade made Iran somewhat less willing to keep fighting, and that it was critical to getting Iran to sign an agreement in June. In that agreement, Iran reaffirmed that it would never make nuclear weapons.
 
-Iran's oil exports collapsed after the US blockade began in April, to the lowest level since early 2020.
+But the agreement broke down within a month, and it didn't get inspectors into any of Iran's enrichment plants. The blockade resumed in July. In late October, regional mediators made no progress in Tehran.
 
-Two US research groups judge that the blockade had a real, if limited, effect on Iran's will to keep fighting, and was critical to getting Iran to sign the June agreement. In it, Iran reaffirmed that it would never make nuclear weapons.
+### Pressure followed by inspections has ended nuclear programs before
 
-That agreement broke down within a month, and it did not get inspectors into any of Iran's enrichment plants. The blockade resumed in July. In late October, regional mediators made no progress in Tehran.
+Bombing alone can backfire. One study found that Israel's 1981 strike on Iraq's reactor started a secret Iraqi bomb program. Sanctions rarely stop a program once it has started. They did so in only three of 22 cases.
 
-### Pressure, then inspection, has ended nuclear programmes before, but it can take years
+Pressure followed by inspections has worked. Iraq's program ended after a war and close inspections. Libya gave up its program in 2003 and let inspectors in, though that took more than 20 years of sanctions.
 
-Neither bombing nor sanctions alone is usually enough. One study finds that Israel's 1981 strike on Iraq's reactor started a secret Iraqi bomb programme, and sanctions alone have stopped a programme already under way in only three of 22 cases.
+Another study found that countries are most likely to give up a program when they are threatened with sanctions, with force in the background, and are offered a reward that lets them save face. So the US should be patient, and offer a way out.
 
-What ended Iraq's programme was a war followed by close inspection. Libya gave up its programme in 2003 and let inspectors in, though only after more than 20 years of sanctions.
+### So the war was justified, and the blockade should stay until inspectors are back
 
-Countries are most likely to give up a programme when they face sanctions, with force in the background, and are offered face-saving rewards. Past air campaigns won what they demanded only about a third of the time.
+In February 2026, Iran and the US were holding talks, with the head of the UN nuclear agency advising. But Iran had ended its inspection agreement in November. Inspectors had been back to about half the sites that weren't bombed, and to none of the ones that were.
 
-So pressure needs a way out, and patience.
+Waiting gave more time to a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. We think that risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
 
-### So the US was right to go to war in 2026, and should lift the blockade only once inspectors can account for the uranium
+The war has had real costs. It has killed thousands of Iranians and 22 Americans, and the average US price of gas rose by about half after it began. Ships are still being attacked near the Strait of Hormuz. Iran's new rulers are widely seen as keener on a bomb, though far less able to build one.
 
-In February 2026 talks were under way, with the UN agency's head advising. But Iran had ended its inspection agreement in November, and eight months after the 2025 strikes, inspectors had been back to about half the sites that were not bombed, and to none that were.
+But a bomb is very hard to undo. Of the ten countries that have built nuclear weapons, only one has given them up.
 
-Waiting meant trusting those talks while a government with a record of hidden weapons work meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight.
+The war hasn't gotten inspectors back to the uranium. So the US should keep the blockade until they can account for it, and can visit every site they need to see, as Iran let them do in 2018, under the 2015 deal.
 
-That risk, as it stood then, justified the war, and the war set Iran back further. But the war has not got inspectors back to the uranium or to any enrichment plant, so the pressure must stay.
+That deal did hold Iran back until the US left it, but its cap on enrichment was set to end after 15 years. These visits should have no end date.
 
-The war has killed thousands of Iranians and 22 Americans, and the average US price of petrol rose by about half after it began.
+Once that happens, the US should lift the blockade and let ships carry Iran's oil again. If Iran shuts inspectors out, the blockade should come back. The US shouldn't try to overthrow Iran's government. When outsiders impose a new government, the risk of civil war more than doubles.
 
-The standoff still costs: in two weeks of October, 23 attacks on ships were recorded in or near the Strait of Hormuz, and US officials have told allies to prepare for possible new strikes.
-
-And Iran's new rulers are widely seen as keener on a bomb, though far less able to build one. Those costs are real. But a bomb, once built, is rarely given up: of the ten countries that have built nuclear weapons, only one has given them up.
-
-Overthrowing Iran's government should not be the aim: when outsiders impose a new government, the risk of civil war more than doubles.
-
-So the US should keep the blockade until inspectors can account for the 440.9 kg of 60% uranium and can again visit every site they need to see, as Iran let them do in 2018.
-
-Unlike the 2015 deal's cap on enrichment, which was set to end after 15 years, those visits should have no end date. They would also check what officials now only say, that Iran has not resumed enriching.
-
-Iran's foreign minister says the uranium lies under the rubble and Iran has no plan to recover it. Inspectors can check that.
-
-The blockade has not yet won inspectors access to the uranium or the enrichment plants, and pressure has taken years before. This case rests on a bet that Iran will trade access for its oil before Americans tire of the cost.
-
-Lifting the blockade sooner might ease that cost, but it would give up the pressure that pushed Iran to sign the June agreement.
-
-Once inspectors can account for the uranium and visit every site they need to see, the US should lift the blockade, and ships could again carry Iran's oil.
+This might not work. The blockade hasn't won that access yet, and pressure has taken years before. We are betting that Iran will trade access for its oil before Americans tire of the cost. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.
