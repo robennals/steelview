@@ -469,7 +469,7 @@ viewpoint is read as a slideshow of cards, one per section
 visual before writing its text. Each viewpoint is a one-sentence summary, then
 one `###` section per outline argument. Each section is a card:
 
-- **the heading**, the argument's point in one sentence;
+- **the heading**, one simple point in one sentence, about twelve words;
 - **the text**: short paragraphs, with bullets for parallel points, about 40
   to 120 words that complete the step, give the data it rests on and make any
   concession it needs, no paragraph or bullet over 60 words;
@@ -483,7 +483,8 @@ three short paragraphs. The headings and lines,
 read card after card, make the whole argument, and each card shows the data it
 rests on. Everything a viewpoint says must be true and backed by what it cites
 ([Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow)).
-Write in short, plain sentences a middle-school reader can follow. Pill text states the
+Write in short, plain sentences a middle-school reader can follow, in the
+editor's own voice ([The voice](AUTHORING.md#the-voice)). Pill text states the
 point the argument needs and leaves exact figures, dates and sources to the
 quotes it opens. The
 human and agent then edit together, one viewpoint at a time, until the
@@ -503,6 +504,13 @@ holder of that view would find it better argued than their own version
   answers its caveats; the text meets the other viewpoints' best points
   without naming them; and nothing follows the conclusion. Use the findings
   the charts and quotes hold, and list for the editor any premise that has none.
+- **Do a voice pass.** Once the argument is settled, reread the whole viewpoint
+  against [The voice](AUTHORING.md#the-voice) and [Prose
+  style](AUTHORING.md#prose-style), looking only at how it reads: slogans,
+  squeezed sentences, missing steps, certainty words that don't match the
+  evidence, facts too weak to keep. Reread each changed sentence against its
+  quotes, because simpler wording often claims slightly more. When restyling
+  several viewpoints, show the editor a few before-and-after cards first.
 - **Review each card's visual.** Step through each viewpoint on the topic page.
   A visual that does not show its card's point means choosing another
   observation or chart, or going back to stage 5 for the graph it needs. No two
@@ -684,8 +692,12 @@ be.
   attacks this one must withstand.
 - **Check every step against:**
   - each rule in [Survive a hostile reader](AUTHORING.md#survive-a-hostile-reader);
-  - weasel words, and a qualifier that does not match its source ("likely"
-    needs a source that judges it probable);
+  - weasel words, and a certainty word that does not match its evidence
+    ("probably" needs evidence that points that way, and a claim resting on one
+    disputed study needs "could" or "may");
+  - a slogan, or a sentence so squeezed that a reader has to unpack it
+    ([The voice](AUTHORING.md#the-voice));
+  - evidence against the card's point that was cut rather than answered;
   - events and causes in the order they happened;
   - each step answering the question the last one raised, including "why is
     that bad?";
