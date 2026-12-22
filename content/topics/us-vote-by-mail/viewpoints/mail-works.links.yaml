@@ -179,10 +179,6 @@ cards:
       kind: barChart
       title: Privacy when voting, by method
     citations:
-      - phrase: 'so that someone who bribed a voter couldn''t watch them vote'
-        quotes:
-          - id: supreme-court-1992-vote-buyer-watched-ballot-cast
-            highlight: the vote buyer could simply place a ballot in the hands of the bribed voter and watch until he placed it in the polling box
       - phrase: over 23% of mail voters had someone else in the room, and over 6% showed someone their ballot
         href: "#chart-privacy-2010/mail-voters-often-not-alone"
       - phrase: In Oregon, 1% or fewer said they felt pressured
@@ -205,9 +201,10 @@ cards:
         href: "#chart-privacy-2010/in-person-no-screen"
     verification:
       status: verified
-      textHash: "5df5e6fb8b8b"
+      textHash: "71e7d91174fe"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): shorter concession. Cut the history of voting booths.'
         - 'Argue the point (2026-12-22): opens with its own point, and makes the concession once. Cut the guess that the real number is probably higher.'
         - 'Voice pass (2026-12-21): the card now takes a position ("We think the extra votes are worth that risk") where it handed the judgment to the reader. No facts cut; that the reluctance to report comes from a British review is now in the footnote only.'
         - The card concedes the secrecy cost, since nothing measures coercion of mail voters; the size of the unseen risk is an empirical gap (the how-much-mail-fraud-goes-undetected crux), and the weighing is a value (secrecy-or-access). The 23% and 6% come from a 2010 national survey; the Oregon figures come from surveys after 1998, known second-hand; the Oregon pilot (Washington County, 2000) was preliminary. The British review speaks of households in Britain, not Oregon. The same 2010 survey found 22% of in-person voters had no privacy screen, so a booth protects secrecy better rather than perfectly.
@@ -300,7 +297,7 @@ cards:
           - id: mit-election-lab-2024-hours-to-count-vote
             highlight:
               - 'most large jumps due to California incrementally reporting about a third of its votes over the course of the month after Election Day.'
-      - phrase: Mail ballots take longer to count
+      - phrase: Mail ballots do take longer to count
         quotes:
           - id: mit-election-lab-2024-hours-to-count-vote
             highlight: A MEDSL report found that “states were slower to report overall vote counts if they had large volumes of mail ballots, prohibited preprocessing mail ballots, and allowed mail ballots to arrive after Election Day.”
@@ -331,9 +328,10 @@ cards:
               - 'enough to counteract much of the decrease in trust'
     verification:
       status: verified
-      textHash: "09cb23bebc96"
+      textHash: "7e1e69eaf69f"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens with its own point.'
         - 'Argue the point (2026-12-22): each problem now comes before its answer, and the card ends on the extra votes. Cut the two-hour national count.'
         - 'Hostile review (2026-12-21): California, which mails every voter a ballot, replaces Arizona, which does not, and the heading no longer answers a slow count in all-mail states with a national figure.'
         - 'Voice pass (2026-12-21): cut the rise in late rejections in 2026 primaries (the election-day-receipt viewpoint makes that point; the 17.8% carries the concession here). The delivery figure is now attributed in the text to the Postal Service.'

@@ -32,9 +32,9 @@ Hospitals already depend on people from abroad. About a fifth of NHS staff in En
 
 Many people worry that immigration pushes wages down. The government's migration advisers looked at the evidence, and found that migration isn't a major factor in what UK-born workers earn.
 
-Yes, the lowest-paid did lose out. The advisers estimated that EU immigration from 1993 to 2017 left the lowest wages about 5% lower in the short run than they would otherwise have been, and raised wages from the middle up. And nobody has published a similar study of the people who came after Brexit.
+Yes, some people did lose out. The advisers estimated that EU immigration from 1993 to 2017 left the lowest wages about 5% lower in the short run than they would otherwise have been, and raised wages from the middle up. But even for the lowest-paid, that works out at only about 0.2% a year over twenty-four years.
 
-But even for the lowest-paid, that works out at only about 0.2% a year over twenty-four years.
+Nobody has published a similar study of the people who came after Brexit. So the best evidence we have is that the effect is small.
 
 ### Earlier migrants and their children have become part of Britain
 

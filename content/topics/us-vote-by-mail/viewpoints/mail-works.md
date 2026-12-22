@@ -46,11 +46,9 @@ Yes, the study's other checks found smaller rises, of 5.8 points in Colorado and
 
 Few people who vote by mail say anyone pressures them. In Oregon, 1% or fewer said they felt pressured, and a researcher wrote in 2020 that there was no evidence of bribes or threats being a problem there.
 
-Yes, voting at home is less private. Voting booths were introduced so that someone who bribed a voter couldn't watch them vote. In a 2010 survey, over 23% of mail voters had someone else in the room, and over 6% showed someone their ballot.
+Yes, voting at home is less private, and people often don't report pressure at home. In a 2010 survey, over 23% of mail voters had someone else in the room, and over 6% showed someone their ballot. In one Oregon county in 2000, about 5% said someone else had marked their ballot.
 
-In one Oregon county in 2000, about 5% said someone else had marked their ballot. And people often don't report pressure at home.
-
-But polling places aren't always private either. In the same survey, 22% of people who voted in person had no curtain or privacy screen. We think the extra votes are worth the risk.
+But polling places aren't always private either. In the same survey, 22% of people who voted in person had no curtain or privacy screen. And someone else in the room isn't the same as pressure. We think the extra votes are worth the risk.
 
 ### Every state checks mail ballots before counting them
 
@@ -70,11 +68,11 @@ Many problems can be fixed. In the states that reported figures for 2024, more t
 
 ### Mail ballots can slow the count, but the extra votes are worth the wait
 
-Mail ballots take longer to count. A day after the 2024 election, Washington, Utah and Colorado stood out for how many votes they still had left. California counted about a third of its votes over the following month.
+We think a slower count is a fair price for more votes. Mail ballots do take longer to count. A day after the 2024 election, Washington, Utah and Colorado stood out for how many votes they still had left. California counted about a third of its votes over the following month.
 
 This matters, because people trust a result less when the count takes longer than expected. But states can deal with most of that. In one experiment, a short video explaining the count in advance undid much of the damage. Preparing mail ballots before Election Day speeds up the first few hours.
 
-Yes, some ballots arrive too late to count, and they made up 17.8% of rejected ballots in 2024. But the Postal Service says it delivered 99.88% of ballots within a week. We think a few more days of counting is a fair price for the extra votes.
+Yes, some ballots arrive too late to count, and they made up 17.8% of rejected ballots in 2024. But the Postal Service says it delivered 99.88% of ballots within a week. We think more people voting matters more than knowing the result a few days sooner.
 
 ### So every state should mail every voter a ballot
 

@@ -156,11 +156,11 @@ cards:
             highlight:
               - "These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
               - "28 noncitizens attempted to register to vote after the DPOC law was passed but were thwarted by operation of that law."
-      - phrase: A federal appeals court held that it unconstitutionally burdened the right to vote
+      - phrase: 'a federal appeals court held that it unconstitutionally burdened the right to vote'
         quotes:
           - id: tenth-circuit-2020-kansas-dpoc-unconstitutional
             highlight: "we conclude the DPOC requirement unconstitutionally burdens the right to vote"
-      - phrase: 'Most of the people blocked had applied at the license office, which for a time didn''t always accept the citizenship papers people offered'
+      - phrase: 'Most of the people it blocked had applied at the license office, which for a time didn''t always accept the citizenship papers people offered'
         quotes:
           - id: kansas-district-court-2018-31089-denied-registration
             highlight: "These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
@@ -183,9 +183,10 @@ cards:
               - 'this alternative procedure adds, not subtracts, from the burdensomeness of the law'
     verification:
       status: verified
-      textHash: "f3014f51c2d7"
+      textHash: "d69bd65c6091"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a second blind reader could not tell its side until the end. It now opens on how the state ran the rule.'
         - 'Argue the point (2026-12-22): adds that the state fallback only made things harder, and concedes once that others were blocked too.'
         - "Voice pass (2026-12-21): cut the hearing for people without papers. \"Didn't always accept\" replaces \"did not keep\", closer to the court's \"did not accept DPOC offered by applicants if it was unnecessary\". The heading says \"partly\" because the applicants outside the license office still far outnumbered the 28. The court gives two counts: 16,802 of 31,089 (about 54%) applied at the license office, or about 75% of 30,732; \"most\" holds on either. \"Leaving those people out\" is arithmetic on them (between about 7,700 and 14,300, against 28). The court found no evidence of how many lacked papers; that is the could-blocked-applicants-have-complied crux."
         - "Hostile review (2026-12-21): the text quoted only the reason that suited its remedy; it now gives all three and the repeated notices, and the better rule helps people get papers."

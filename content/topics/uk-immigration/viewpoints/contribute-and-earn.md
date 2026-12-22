@@ -30,9 +30,9 @@ Then it stepped up its checks, and the rate reached 2.5 in a hundred in 2025, cl
 
 Recruitment from abroad has fallen, from 105,000 people in 2023/24 to 30,000 in 2025/26. Yet the vacancy rate is at its lowest in ten years.
 
-Yes, the people already recruited from abroad helped fill the gaps, and fewer vacancies in other jobs may have helped too. British workers haven't taken the jobs. They fill about 107,000 fewer care posts than in 2021/22, because fewer British people start in care. The route closed to new recruits only in July 2025.
+That recruitment had real costs. Care workers from abroad cost the public purse more than they pay in, and low pay, and visas tied to one employer, left them open to exploitation.
 
-But that route had real costs. Care workers from abroad cost the public purse more than they pay in, and low pay, and visas tied to one employer, left them open to exploitation. We think care should recruit and train people at home instead.
+Yes, the people already recruited from abroad helped fill the gaps. British workers fill about 107,000 fewer care posts than in 2021/22, because fewer British people start in care. But that's why we think care should recruit and train people at home, instead of relying on people from abroad.
 
 ### Most students who went straight onto a work visa took non-graduate jobs
 

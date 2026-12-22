@@ -20,7 +20,7 @@ For sex offences, age doesn't explain the gap. The Economist allowed for age and
 
 Yes, this isn't true of every group. Syrians were close to the British rate, and the figures leave out Eritreans and Sudanese, the two largest groups now crossing. No statistics record who had claimed asylum, so we can't say how often asylum seekers themselves offend.
 
-But Britain should be able to choose who comes, and small boats take that choice away.
+But where there are figures, several nationalities that claim asylum are far above the British rate. We think Britain should be able to choose who comes, and small boats take that choice away.
 
 ### People on small boats have already reached a safe country
 

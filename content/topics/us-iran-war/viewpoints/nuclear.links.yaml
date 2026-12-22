@@ -154,12 +154,6 @@ cards:
               - for a total of four to seven sites
               - At least one site held a post-June reconstituted capability that Israel somehow discovered.
               - Attacks in phase two have further set back Iran’s ability to make nuclear weapons.
-      - phrase: US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage
-        quotes:
-          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
-            highlight: Recent media reports of the U.S. intelligence community finding that the second phase of the war did not set back timelines for Iran to build nuclear weapons do not accord with the visible damage of nuclear weaponization facilities
-          - id: fdd-2026-iran-9-12-months-from-weapon
-            highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
       - phrase: past strikes on nuclear sites have delayed programs only modestly
         quotes:
           - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
@@ -170,9 +164,10 @@ cards:
             highlight: 'While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today'
     verification:
       status: verified
-      textHash: "2dc2417ca1e3"
+      textHash: "a8b5eb20d22a"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): cut the dispute over how far the 2026 war set Iran back, which did not help either point.'
         - 'Argue the point (2026-12-22): a blind reader could not tell which side this argued. It now opens and ends on Iran rebuilding.'
         - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now spends most of its words on why Iran could rebuild. Cut: that Iran has no known way to make bomb-grade uranium in its known plants, which the visual shows.'
         - 'Hostile review (2026-12-22): the text now says that there is a fourth plant that inspectors have never seen, so "destroyed" covers the main ones.'

@@ -103,9 +103,10 @@ cards:
         href: "#chart-conviction-rates-asylum-nationalities/asylum-nationalities-all-offences"
     verification:
       status: verified
-      textHash: "8d7a73040e69"
+      textHash: "3aa714884c37"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): answers its concession before turning to the choice.'
         - 'Argue the point (2026-12-22): says the first figure is before allowing for age or sex.'
         - 'Argue the point (2026-12-22): the caveats were spread through the card. They are now in one passage after the evidence. No facts cut.'
         - 'Hostile review (2026-12-21): the figures leave these groups out; the card no longer says none exist.'

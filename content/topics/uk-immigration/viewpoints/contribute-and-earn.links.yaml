@@ -168,11 +168,7 @@ cards:
             highlight: the estimated number of people starting direct care providing roles in the independent sector, after having arrived in the UK, showed a large decrease from 105,000 in 2023/24, to 30,000 in 2025/26
       - phrase: "the vacancy rate is at its lowest in ten years"
         href: "#chart-social-care-workforce/care-vacancies-fell"
-      - phrase: "fewer vacancies in other jobs may have helped too"
-        quotes:
-          - id: skills-for-care-2026-inactivity-and-wider-vacancies-matter
-            highlight: At the same time, vacancies across the wider economy fell, which may have reduced competition for workers from other sectors.
-      - phrase: "They fill about 107,000 fewer care posts than in 2021/22"
+      - phrase: 'British workers fill about 107,000 fewer care posts than in 2021/22'
         quotes:
           - id: skills-for-care-2026-british-share-83-to-65-percent
             highlight:
@@ -182,15 +178,12 @@ cards:
         quotes:
           - id: skills-for-care-2026-fewer-british-starters
             highlight: the decreasing number of direct care workers with a British nationality in the workforce is related to fewer people with a British nationality starting in these roles over time, rather than an increase in the number of British workers leaving these roles
-      - phrase: "The route closed to new recruits only in July 2025"
-        quotes:
-          - id: skills-for-care-2026-overseas-recruits-fell-to-30000
-            highlight: the closure of the Health and Care Worker visa route to new overseas applicants from July 2025
     verification:
       status: verified
-      textHash: "5b517c7358c8"
+      textHash: "de75dd362de7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a second blind reader found the concession longer than the case, so it is shorter and answered.'
         - 'Argue the point (2026-12-22): a blind reader took the card as showing that foreign recruits filled the gaps. That is now the concession.'
         - 'Holder check (2026-12-22): no holder was found who expects the route to reopen, so the card no longer hints at it.'
         - 'Hostile review (2026-12-21): the card now says what follows, as the crux on care recruitment does.'

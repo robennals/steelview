@@ -40,13 +40,13 @@ The government's advisers had warned that using migration as an excuse not to fi
 
 ### England is building fewer homes than its growing population needs
 
-About two-thirds of Britain's population growth since 2005 came from net migration. The average household stayed the same size, so more people meant more households.
+England needs to build more homes for the people it has and the people who are coming. About two-thirds of Britain's population growth since 2005 came from net migration. The average household stayed the same size, so more people meant more households.
 
 That doesn't have to mean dearer homes, if a country builds for them, and immigration has pushed housing costs up only a little. But in England building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16.
 
 The ONS's main projection has net migration settling at about 307,000 a year. On that path, England would form about 242,000 new households a year from 2022 to 2032, more than the homes it now adds. That would still be true if net migration settled at about 108,500.
 
-Yes, with no net migration at all, England would already be adding enough homes. But we don't think Britain should go that far. It should build more.
+Yes, with no net migration at all, England would already be adding enough homes. But we don't think Britain should go that far. We think it should build more.
 
 ### So train doctors, pay carers, and build homes
 

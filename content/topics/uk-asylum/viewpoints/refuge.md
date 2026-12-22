@@ -18,7 +18,9 @@ Britain is an island, so few refugees can get here without crossing another coun
 
 ### Many people on the boats fled war or unrest, and few had a safe route
 
-Much of the rise in asylum claims came from danger abroad. Oxford researchers cite conflict in the Middle East and instability in the Horn of Africa and South Asia. Not everyone did. Albanians were over a quarter of the people who crossed in 2022, and by 2024 Britain granted just 3% of Albanian claims.
+Much of the rise in asylum claims came from danger abroad. Oxford researchers cite conflict in the Middle East and instability in the Horn of Africa and South Asia.
+
+Yes, not everyone did. Albanians were over a quarter of the people who crossed in 2022, and by 2024 Britain granted just 3% of Albanian claims. But of everyone who has crossed since 2018 and got a decision, six in ten were granted protection.
 
 Refugees usually can't ask Britain for asylum from abroad. For Eritreans, Sudanese and Iranians, the main safe route was only for the husband, wife or child of someone already granted refuge here, and Britain paused even that in September 2025.
 

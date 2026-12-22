@@ -30,11 +30,9 @@ So even a sensible rule can lower trust if one party forces it on the other.
 
 Just over 1% of adult citizens have no photo ID. Many more have a license with an old address, but that doesn't matter if any current photo ID is accepted.
 
-In return, photo ID makes it harder to vote in someone else's name. In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout.
+Yes, a government study found falls of 2 to 3 points in turnout in two states. But a national study found no clear effect on turnout, within about 3 points either way.
 
-Yes, that is rarely found in the US. A national study found that strict ID laws had no effect on fraud, and no clear effect on turnout, within about 3 points either way. A government study found falls of 2 to 3 points in turnout in two states.
-
-But most people in both parties want photo ID. So a deal that both sides trust probably has to include it.
+Photo ID makes it harder to vote in someone else's name, though that is rarely found in the US, and the national study found that strict ID laws had no effect on fraud. We think its main value is trust. Most people in both parties want photo ID, so a deal that both sides trust probably has to include it.
 
 ### A records check can catch non-citizens that photo ID misses
 

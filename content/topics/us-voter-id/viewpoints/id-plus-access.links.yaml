@@ -111,41 +111,30 @@ cards:
       kind: comparison
       title: Gaps in adult citizens' ID
     citations:
-      - phrase: In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout
-        quotes:
-          - id: commons-library-2025-ni-organised-personation-1980s
-            highlight:
-              - "in the early 1980s personation was taking place on a “planned and well organised basis”."
-              - "There was no evidence to suggest a fall in turnout, but there was plenty of evidence that fraud declined sharply."
-          - id: electoral-commission-2003-ni-personation-unquantified
-            highlight: "the experience of RUC officers on duty at polling stations certainly suggests that abuse is taking place."
-          - id: commons-library-2025-uk-photo-id-rules
-            highlight: "Voters in Northern Ireland have been required to show ID when voting in all elections there since 1985, and photo ID since 2003."
-          - id: electoral-commission-2003-ni-register-drop-reasons
-            highlight: "the removal of the practice of carrying names forward from the previous register for a period of one year"
       - phrase: 'no clear effect on turnout, within about 3 points either way'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
               - "we find that the laws have no negative effect on registration or turnout, overall or for any group defined by race, gender, age, or party affiliation."
               - "we obtain point estimates of -0.1 percentage point for effects both on overall registration and turnout (with 95 percent confidence intervals of [-2.3; 2.1pp] and [-3.0; 2.8pp], respectively)"
-      - phrase: 'A government study found falls of 2 to 3 points in turnout in two states'
+      - phrase: 'a government study found falls of 2 to 3 points in turnout in two states'
         quotes:
           - id: gao-2014-id-laws-cut-turnout-kansas-tennessee
             highlight:
               - "by an estimated 1.9 to 2.2 percentage points more in Kansas and 2.2 to 3.2 percentage points more in Tennessee"
-      - phrase: 'A national study found that strict ID laws had no effect on fraud'
+      - phrase: 'the national study found that strict ID laws had no effect on fraud'
         quotes:
           - id: nber-2021-strict-id-no-turnout-effect
             highlight:
               - 'strict ID requirements have no effect on fraud – actual or perceived'
-      - phrase: 'most people in both parties want photo ID'
+      - phrase: 'Most people in both parties want photo ID'
         href: "#chart-id-and-early-voting-2025/both-policies-have-majorities"
     verification:
       status: verified
-      textHash: "6d690020ad82"
+      textHash: "2bfbc5786a18"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says plainly that the case for photo ID in this deal is trust, not fraud. Cut Northern Ireland.'
         - 'Argue the point (2026-12-22): says why the deal needs photo ID, and that the national study found no effect on fraud. Cut the count of 31 cases and the line on free ID.'
         - 'Argue the point (2026-12-22): the card opened with how rare the fraud is and ended on turnout falls. It now opens with how few people lack ID, and concedes once. No facts cut.'
         - '"Just over 1%" and the outdated-licence group are shown by the card''s chart. The card now concedes in its text how rarely impersonation is found in the US (Levitt), and the Chicago example was cut: the court''s own words say the election judges took part, so it does not show what an ID check would have stopped.'

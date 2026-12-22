@@ -34,8 +34,6 @@ Iran can rebuild, and past strikes on nuclear sites have delayed programs only m
 
 Yes, the strikes did real damage. The June 2025 strikes destroyed Iran's main enrichment plants, and the 2026 war hit four to seven sites linked to weapons work. The same nuclear experts judge that a first bomb would now take Iran more than a year, up from months.
 
-US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
-
 But a year isn't long. And inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025.
 
 ### Inspectors don't know where Iran's 60% uranium is

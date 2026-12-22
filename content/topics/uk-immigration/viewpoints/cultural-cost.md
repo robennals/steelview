@@ -65,7 +65,7 @@ One analysis of cautions and convictions for sex offences allowed for people's a
 
 Yes, the Afghan figure is uncertain, because a few serial offenders could skew it. For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons, though convictions are only one sign of outlook.
 
-But an average hides large differences between countries. That's why limits should depend on where people come from.
+But an average hides large differences between countries, and for some the gap is still wide. That's why we think limits should depend on where people come from.
 
 ### Integration takes decades, so the pace of arrivals matters
 

@@ -73,6 +73,8 @@ cards:
       kind: compositionBar
       title: How each nationality came, latest year
     citations:
+      - phrase: 'of everyone who has crossed since 2018 and got a decision, six in ten were granted protection'
+        href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
       - phrase: Much of the rise in asylum claims came from danger abroad
         quotes:
           - id: migration-observatory-2026-claims-driven-by-events
@@ -113,9 +115,10 @@ cards:
             highlight: "to number in the hundreds at first, but this will grow into the low thousands as levels of illegal migration fall"
     verification:
       status: verified
-      textHash: "98f0bb6506c9"
+      textHash: "cbf14a88b7fe"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): answers the point about Albanians.'
         - "Hostile review (2026-12-21): the text now gives the later low thousands as well as the first hundreds."
         - 'Voice pass (2026-12-21): cut that the UK Resettlement Scheme took no new referrals in 2025/26, since it has reopened.'
         - The researchers' finding is about all asylum claims, of which about two in five came from people who had held a visa; the heading says "many people in the boats", not most.

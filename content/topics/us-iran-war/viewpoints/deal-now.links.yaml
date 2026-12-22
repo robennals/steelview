@@ -31,23 +31,24 @@ cards:
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today
-      - phrase: now it would need more than a year
+      - phrase: 'more than a year'
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: it would need more than a year today
-      - phrase: In May 2026, US intelligence reportedly put it at 9 to 12 months
+      - phrase: 'estimates run from 9 months'
         quotes:
           - id: fdd-2026-iran-9-12-months-from-weapon
             highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
-      - phrase: 'That same month, the experts saw no sign of rebuilding at the enrichment plants'
+      - phrase: 'In May 2026 one group of nuclear experts saw no sign of rebuilding at the enrichment plants'
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: 'they have remained destroyed and no reconstruction efforts have been detected.'
     verification:
       status: verified
-      textHash: "12a70032b3a0"
+      textHash: "b3e2d25d1988"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): shorter concession, with the two estimates given as a range.'
         - 'Argue the point (2026-12-22): opens on why the gain will not last. Cut one critic of the US estimate.'
         - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now argues that the delay will not last. Cut: that the experts see no way to make bomb-grade uranium in the known plants, which the visual shows.'
         - 'Hostile review (2026-12-22): reordered, so the estimates come together and the point about rebuilding comes last. Cut two filler sentences.'

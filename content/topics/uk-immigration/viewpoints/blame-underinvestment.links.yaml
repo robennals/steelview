@@ -225,9 +225,10 @@ cards:
               - 'E92000001 | ENGLAND | 25958408 | 26233056 | 26233056 | 26645597 | 25744716'
     verification:
       status: verified
-      textHash: "50c3123a5727"
+      textHash: "7a15ec47a6ae"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens with its own point.'
         - 'Argue the point (2026-12-22): a hostile reader asked what happens if migration stays lower than the main projection. On the low projection England would form about 220,000 households a year, still more than 208,600 homes. With none it would form about 113,000.'
         - 'Hostile review (2026-12-21): the low-migration figure was a ten-year average that included the record arrivals of 2022 to 2024, so it did not show what England needs once migration is low. Less than half: about 113,000 a year, the rise from 23,540,824 to 24,670,656 households over ten years.'
         - The 68% counts migrants themselves; their children born here count as natural change. Household size was 2.36 in both 2005 and 2025, so households grew about as fast as the population.

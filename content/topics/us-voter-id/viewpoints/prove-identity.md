@@ -44,11 +44,11 @@ A REAL ID license isn't enough on its own, because it has the same gold star for
 
 ### Kansas's rule failed partly because the state ran it badly
 
-In about three years, Kansas's rule blocked 31,089 applicants and stopped 28 non-citizens. A federal appeals court held that it unconstitutionally burdened the right to vote.
+Kansas shows what a badly run rule does. Most of the people it blocked had applied at the license office, which for a time didn't always accept the citizenship papers people offered. Kansas did have another way to prove citizenship, but the trial court found that it only added to the burden.
 
-Part of this was the state's own fault. Most of the people blocked had applied at the license office, which for a time didn't always accept the citizenship papers people offered. Kansas did have another way to prove citizenship, but the trial court found that it only added to the burden.
+Yes, the result was bad. In about three years, Kansas's rule blocked 31,089 applicants and stopped 28 non-citizens, and a federal appeals court held that it unconstitutionally burdened the right to vote. Thousands of those blocked had applied in other ways, though Kansas had notified them repeatedly.
 
-Yes, thousands who applied in other ways were blocked too, though Kansas had notified them repeatedly. So notices aren't enough. A better rule would take people's papers once, at the counter, and help them get any they lack.
+But we think a state could avoid most of that. A better rule would take people's papers once, at the counter, and help them get any they lack.
 
 ### Photo ID stops people from voting in someone else's name
 
