@@ -552,14 +552,14 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
   // With the list showing, the numbered circles would only repeat it.
   await expect(page.locator(`${SLIDES_VIEWPOINT} .sv-deck__points`)).toBeHidden();
   // One card per step of the argument, the last its conclusion. Readers' suggestions are outside that list.
-  await expect(outline.locator('li')).toHaveCount(8);
+  await expect(outline.locator('li')).toHaveCount(9);
   await expect(outline.locator('li').last()).toContainText('So Britain should open safe routes, decide claims fairly, and let people work');
   await expect(outline.locator('.sv-deck__afterword')).toHaveText('Readers’ suggestions');
   const conclusion = outline.getByRole('button', { name: /So Britain should open safe routes/ });
   await conclusion.click();
   await expect(conclusion).toHaveAttribute('aria-current', 'step');
   // Its line cites a table, which reads as more text, so the card gives its evidence in full.
-  const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(7);
+  const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(8);
   await expect(card).toBeInViewport();
   await expect(card.locator('.sv-chart')).toHaveCount(0);
   await expect(card.locator('.sv-deck__details')).toContainText('open more safe routes');
