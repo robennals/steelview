@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "3929f2b934cf"
+    textHash: "c79aa35f5ce8"
     checkedAt: 2026-12-21
 cards:
   - heading: The 2015 deal kept Iran's uranium in check until the US left
@@ -208,8 +208,14 @@ cards:
         - The card says who kept inspectors out between the two rounds of strikes, and that it happened with no bombing. Inspectors left for their safety in June 2025, then Iran's law, its refusal of access (US intelligence's account) and its ending of the Cairo agreement kept them out. Whether a deal would bring them back is the crux on force and a deal.
         - The 2018 access is the IAEA's own statement under the 2015 deal. Inspectors had checked the 60% stock in 2025 with no deal in force; the text now dates the loss of access to June 2025. The Institute declines to give a breakout estimate, which the text now says.
         - 'Voice pass (2026-12-21): the size of the setback (months to more than a year) is now in the text, from a quote the card already cited. "More than a year" is for a first weapon; the estimate the Institute declines to give is for bomb-grade uranium.'
-  - heading: So the US should rule out new strikes and negotiate to get inspectors back
+  - heading: So the US should negotiate, and keep force as a last resort
     citations:
+      - phrase: countries are more likely to give up nuclear programs when force stays in the background
+        quotes:
+          - id: llnl-2020-incentives-drive-nuclear-reversal
+            highlight:
+              - especially when the threat to use force remains 'on the table'
+              - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
       - phrase: Iran began making 60% uranium in April 2021 in response to an attack that month
         quotes:
           - id: aca-2023-iran-meeting-nuclear-obligations
@@ -239,9 +245,9 @@ cards:
             highlight: Throughout the reporting period, Iran’s total enriched uranium stockpile has not exceeded 300 kg of UF6 enriched up to 3.67% U-235
     verification:
       status: verified
-      textHash: "2b2995352138"
+      textHash: "20a35e0ae6f9"
       checkedAt: 2026-12-21
       notes:
         - The growth series do not separate sanctions from oil prices, hence "plausibly". 2018 straddles the US exit in May, so the text calls it the year the US left. No source in the topic shows Iran offering or accepting inspections since June 2025; the text says the foreign minister's words are not that.
-        - The remedy still rules out strikes "for good" while the Mehta study it cites keeps force in the background, and it says nothing of the blockade. Both are listed for the editor. AP (29 October) reports no US strike since early September, hence "rule out new strikes" rather than "stop bombing".
+        - 'Editor''s decision (2026-12-21): the remedy no longer rules out strikes for good. It holds off on new ones and keeps force as a last resort, which fits the study it cites. The study is about countries in general, and the text says so. The text says nothing of the blockade. AP (29 October) reports no US strike since early September.'
         - 'Voice pass (2026-12-21): "plausibly worth enough" became "may be worth enough", since the growth figures do not separate sanctions from oil prices. No facts cut.'

@@ -2,7 +2,7 @@
 name: The slower path
 draft: ai
 ---
-A deal with inspectors had held Iran back, and talks were under way when the US chose war. The war has killed thousands of Iranians. The US should rule out new strikes and get inspectors back through a deal.
+A deal with inspectors had held Iran back, and talks were under way when the US chose war. The war has killed thousands of Iranians. The US should hold off on new strikes and get inspectors back through a deal, keeping force only as a last resort.
 
 ### The 2015 deal kept Iran's uranium in check until the US left
 
@@ -46,9 +46,11 @@ Before the June 2025 strikes, inspectors had checked almost all of its 60% urani
 
 Under the 2015 deal, inspectors could visit every site they needed to. Today the same experts see no way for Iran to make bomb-grade uranium in its known enrichment plants, but they won't estimate how quickly it could make some, because that would be speculation.
 
-### So the US should rule out new strikes and negotiate to get inspectors back
+### So the US should negotiate, and keep force as a last resort
 
-The US should rule out further strikes for good. It should offer Iran the kind of trade that worked before: Iran accepts limits on enrichment that inspectors can check, and the US eases sanctions.
+The US should hold off on new strikes and offer Iran the kind of trade that worked before: Iran accepts limits on enrichment that inspectors can check, and the US eases sanctions.
+
+The US doesn't have to promise never to use force. One study found that countries are more likely to give up nuclear programs when force stays in the background. But that is where it should stay, unless talks have clearly failed.
 
 Attacks can make things worse. Iran began making 60% uranium in April 2021 in response to an attack that month.
 
