@@ -14,11 +14,11 @@ There is little evidence that this has led to widespread fraud. But someone else
 
 ### Cleaning the list removes names that someone could misuse
 
-An ID check needs honest people to run it. In Chicago and Kansas City, where votes were cast in other people's names on a large scale, election judges took part. They would also have been the ones checking ID.
-
 Once a name is off the list, nobody can vote under it at the polls. Someone would have to register falsely, write extra names into the poll book or stuff the ballot box.
 
-Neither stops every kind of fraud. In 14 of 20 notable cases since 1878, officials changed ballots, ballots went by mail, or real voters sold their votes. With honest officials, an ID check does stop voting in another person's name.
+An ID check can't replace that, because it needs honest people to run it. In Chicago and Kansas City, where votes were cast in other people's names on a large scale, election judges took part. They would also have been the ones checking ID.
+
+Yes, a clean list doesn't stop every kind of fraud. In 14 of 20 notable cases since 1878, officials changed ballots, ballots went by mail, or real voters sold their votes. But it does take away the old names that someone could vote under.
 
 ### Non-citizens are found by checking records, not ID
 

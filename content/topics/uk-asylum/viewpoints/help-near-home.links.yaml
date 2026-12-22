@@ -36,7 +36,7 @@ cards:
             highlight: The majority of those arriving in small boats are men over the age of 18 – around 76% of 2025 arrivals for whom this information was recorded.
       - phrase: who fled from Sudan to Chad
         href: "#chart-where-refugees-live/sudanese-refugees-next-door"
-      - phrase: Women and children do often join later through family reunion
+      - phrase: 'women and children do often join later through family reunion'
         quotes:
           - id: migration-observatory-2026-76pc-boat-arrivals-adult-men
             highlight:
@@ -48,9 +48,10 @@ cards:
             highlight: On 4 September 2025, the Refugee Family Reunion route was paused
     verification:
       status: verified
-      textHash: "aa5b0e0f0fc0"
+      textHash: "913fc7a955a9"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the concession moved up so the card ends on its point.'
         - 'Voice pass (2026-12-21): no fact cut. "We think she should come first" is the holder''s value.'
         - '"The people best able to make that journey" rests on the share of adult men, not on cost; the price of a crossing has fallen.'
         - Under this viewpoint's remedy the families of people who cross would lose the family-reunion route for good. Whether resettlement should take in such families is for the editor.
@@ -127,19 +128,20 @@ cards:
             highlight: In 2025, the ‘Refugees in donor countries’ sector received the largest amount of UK ODA (£2,403 million) for the fourth consecutive year
           - id: fcdo-2026-in-donor-refugee-costs-by-year
             highlight: 2025[Note 1] | 2,403 | 18.35
-      - phrase: Britain sets its aid budget as a share of national income
+      - phrase: 'it sets its aid budget as a share of national income'
         quotes:
           - id: fcdo-2026-aid-cut-from-0-7pc
             highlight: In February 2025, the UK government took the decision to reduce ODA spending to 0.3 per cent of GNI by 2027
-      - phrase: in 2022 and 2023, when Britain added extra aid to help meet these costs
+      - phrase: 'Britain added extra aid in 2022 and 2023 to help meet these costs'
         quotes:
           - id: fcdo-2026-aid-cut-from-0-7pc
             highlight: The ODA:GNI ratio temporarily increased to 0.51 and 0.58 per cent in 2022 and 2023 respectively as a result of additional ODA made available to respond to increased levels of in-donor refugee costs.
     verification:
       status: verified
-      textHash: "1cb2df1e311e"
+      textHash: "24e5d45ed3ee"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the rule, not the exception.'
         - 'Voice pass (2026-12-21): cut the cash figure (£2,403 million), which the share makes unnecessary.'
         - The aid counts the first 12 months of support for everyone here, including Ukrainians and others on routes Britain chose. The topic has no split by scheme, so the conclusion moves only the aid that paid for people who cross, as fewer cross.
         - Britain is not unusual here; it ranks seventh among donors for aid spent on refugees at home.
@@ -171,11 +173,17 @@ cards:
             highlight:
               - the number of Britons who answered that they want deportations AND that this includes small boat asylum seekers stands at the equivalent of 38% of the general public
               - that equivalent national figure falls to 16% for asylum seekers following the correct legal process
+      - phrase: 'both groups backed a wider plan that would also admit no new migrants'
+        quotes:
+          - id: yougov-2025-45pc-back-no-new-migrants
+            highlight:
+              - 'admitting no more new migrants, and requiring large numbers of migrants who came to the UK in recent years to leave'
     verification:
       status: verified
-      textHash: "06f8dbd8c67b"
+      textHash: "1631c31ecd81"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a hostile reader pointed out that the poll asked about a plan that also ends new migration, so the card says so and leads with the Ukrainian hosts.'
         - "Hostile review (2026-12-21): the poll asked about people \"following the correct legal process\", not how they arrived, so the heading and text now say that."
         - 'Voice pass (2026-12-21): the poll now comes first. It asked whom people would require to leave, not whom they back, and its category was "asylum seekers following the correct legal process". That help should be a kind Britain''s people will keep supporting is the holder''s value. Cut the closing restatement of the poll.'
         - Hong Kongers are no longer cited; BN(O) is a route for holders of a British passport, not a refugee route. Hosts are a self-selected group.
@@ -269,7 +277,7 @@ cards:
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
     verification:
       status: verified
-      textHash: "3f00bc3ea98f"
+      textHash: "295a278c0989"
       checkedAt: 2026-12-21
       notes:
         - 'Argue the point (2026-12-22): reordered, so the card ends on its own point. Cut: that the safe country would have to agree, which the conclusion says.'
@@ -280,6 +288,16 @@ cards:
         - '"Most people who cross are granted protection" rests on the 60% grant rate on decided small-boat cases since 2018, and on Sudanese and Eritrean grant rates, the two largest boat nationalities.'
   - heading: So Britain should stop granting asylum to people who cross, and help refugees near home
     citations:
+      - phrase: 'the hundreds the government expects at first'
+        quotes:
+          - id: home-office-2026-resettlement-hundreds-at-first
+            highlight:
+              - 'to number in the hundreds at first'
+      - phrase: 'Their first year here can count as aid too'
+        quotes:
+          - id: fcdo-2026-in-donor-refugee-costs-defined
+            highlight:
+              - 'costs incurred in donor countries for providing basic assistance to asylum seekers and refugees from developing countries during the first 12 months of their stay'
       - phrase: which shelter most refugees
         quotes:
           - id: united-nations-2026-most-refugees-in-neighbouring-countries
@@ -302,18 +320,6 @@ cards:
         quotes:
           - id: home-office-2022-boat-turnaround-policy-withdrawn
             highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
-      - phrase: 'Britain spent £715 million on the Rwanda scheme and a 2023 law that barred claims'
-        quotes:
-          - id: home-office-2024-rwanda-and-ima-715-million
-            highlight: The table below shows the total Home Office spend to date on the Migration and Economic Development Partnership (MEDP) and the IMA up until June 2024 - £715 million.
-      - phrase: 'each return to France cost about £56,000'
-        quotes:
-          - id: euronews-2026-return-costs-56000-each
-            highlight: Home Secretary Shabana Mahmood told MPs on 15 September that it cost the UK taxpayer an average of about £56,000 (€65,500) per migrant to return them.
-      - phrase: The government expects only hundreds of arrivals at first, across resettlement and three new sponsorship routes, rising to the low thousands as crossings fall
-        quotes:
-          - id: home-office-2026-resettlement-hundreds-at-first
-            highlight: The government expects the total arrivals across UK Resettlement and the 3 new community sponsorship routes to number in the hundreds at first, but this will grow into the low thousands as levels of illegal migration fall.
       - phrase: "Rwanda agreed, but the Supreme Court blocked the plan and no asylum seekers were sent"
         quotes:
           - id: home-office-2024-only-four-volunteers-sent-rwanda
@@ -326,9 +332,10 @@ cards:
             highlight: "In February 2025, the UK government took the decision to reduce ODA spending to 0.3 per cent of GNI by 2027 to fund an increase in defence spending"
     verification:
       status: verified
-      textHash: "6db25593fef6"
+      textHash: "1679b588e179"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): states the belief that fewer people would cross, and admits that resettled refugees can count as aid too. Cut the £715 million and £56,000 figures.'
         - 'Argue the point (2026-12-22): half the card was a list of what makes the plan hard. It now says what the plan needs, and concedes once. Cut: that the 2023 law left many claims on hold, and that the first year of support for resettled refugees also counts as aid.'
         - 'Holder check (2026-12-22): no holder was found who would delay the bar until a country agrees, so that condition is gone. Whether one would agree is now a crux.'
         - 'Hostile review (2026-12-21): the settlement ban had run only 16 days in the count we cite, so the card uses the year of offshore camps instead.'

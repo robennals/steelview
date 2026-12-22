@@ -16,19 +16,17 @@ Claims have begun to fall, by a fifth in the year to June 2026. But nobody can s
 
 In December 2022, Britain signed a returns deal with Albania. It then began refusing nearly all Albanian claims and sending people home. It did all of this without leaving the ECHR.
 
-Albanian claims fell from their 2022 peak, and by 2026 they were the lowest since 2012. That counts every route, so people didn't just switch from boats to another way of claiming.
+Yes, this won't work for every country. Albania took its people back even before the deal, and Britain now finds that few Albanians are in danger at home. Claims and crossings had also both already fallen sharply.
 
-Claims and crossings had both already fallen sharply before the deal. But it probably helped keep them low.
-
-This won't work for every country. Albania took its people back even before the deal, and Britain now finds that few Albanians are in danger at home. It can work where both of those things are true.
+But the deal probably helped keep them low. Albanian claims fell from their 2022 peak, and by 2026 they were the lowest since 2012. That counts every route, so people didn't just switch from boats to another way of claiming.
 
 ### Britain has already sped up asylum decisions inside the ECHR
 
 The queue for a first decision is down by more than three-quarters from its peak, and hotel use is down by over two-thirds. Britain has more decision-makers, and each of them decides more claims. It also withdrew more claims.
 
-Britain is refusing more claims too. The share granted at first decision fell from a record 76% in 2022 to 42% in 2025. That's partly because danger passed, as in Syria. A 2022 law that raised the standard of proof may also have played a part.
+Yes, the number on asylum support has fallen by only a quarter, because most are now waiting for an appeal or have been refused.
 
-But the number on asylum support has fallen by only a quarter, because most are now waiting for an appeal or have been refused.
+But Britain is refusing more claims too. The share granted at first decision fell from a record 76% in 2022 to 42% in 2025. A 2022 law that raised the standard of proof may have played a part, and Britain did that inside the ECHR.
 
 ### Appeals and returns are the next things to fix
 
@@ -40,13 +38,13 @@ Returns have to rise as well. In the year to June 2025, 58,000 people were refus
 
 Yes, the Bill hasn't been tested. A lawyer who advises leaving the ECHR thinks limits like these would probably be ruled incompatible with it. But a court can hold up a reform without ending it. The Supreme Court ruled in 2017 against deporting people before their appeals, and that policy restarted in 2023, for countries with suitable video links.
 
-### Most late claims aren't made on human rights grounds alone
+### Most late claims to stop removal aren't human rights applications
 
-In 2019, only 5% of detentions for removal after immigration offences involved a human rights application. People more often raised asylum claims, medical reports, slavery referrals and fresh claims.
+In 2019, people held for removal after immigration offences raised at least one issue in 73% of detentions. But only 5% involved a human rights application. People more often raised asylum claims, medical reports, slavery referrals and fresh claims.
 
-An asylum claim can argue a risk that the ECHR also covers. But it's judged under the Refugee Convention, which Britain would keep. Nobody has counted how many also rely on the ECHR.
+Yes, an asylum claim can argue a risk that the ECHR also covers. But it's judged under the Refugee Convention, which Britain would keep.
 
-Slavery referrals are more common. They came up in 16% of the same detentions in 2019. In 2022, more than 2 in 5 people held for removal were referred as possible victims. To deal with that, even the lawyer who advises leaving the ECHR suggests changing British law and considering leaving a separate treaty on trafficking.
+Slavery referrals have grown. In 2022, more than 2 in 5 people held for removal were referred as possible victims. To deal with that, even the lawyer who advises leaving the ECHR suggests changing British law and considering leaving a separate treaty on trafficking.
 
 ### Leaving the ECHR would risk a lot for little proven gain
 
@@ -64,8 +62,10 @@ The risks are clearer. Leaving would give the EU a ready reason to end police an
 
 Britain should finish what it has started. It should decide claims fast, refuse the weak ones and return the people it refuses. It should finish changing its own laws on appeals and family life, and tighten its law on slavery referrals. And it should stay in the ECHR while it does.
 
-Protection should last only as long as the danger does. Britain now gives most new refugees only 30 months' protection, renewed only if it's still unsafe to go home, and it should keep that rule. After Syria's government fell, the share of Syrians granted protection dropped from 98% to 10% in a year.
+To raise returns, it should limit visas for countries that won't take their people back. It should also remove families who have a safe home country, as the government plans.
 
-Yes, this plan has limits. Some countries won't take their people back, and studies in the EU found that formal returns deals did little to raise returns. It also won't stop Sudanese and Eritreans, the two largest groups now crossing, most of whom are granted protection.
+Protection should last only as long as the danger does. Britain now gives most new refugees only 30 months' protection, renewed only if it's still unsafe to go home, and it should keep that rule.
+
+Yes, this plan has limits. Some countries won't take their people back, and studies in the EU found that formal returns deals did little to raise returns. It also won't stop everyone: six in ten small-boat arrivals since 2018 who got a decision were granted protection.
 
 But Britain has a duty to protect people in danger, and leaving the ECHR wouldn't let it send them back either. What it can do is return far more of the people who have no right to stay, without the risks of leaving.

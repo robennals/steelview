@@ -10,7 +10,9 @@ On election night in 2024, the President said, "I'm not going to start a war. I'
 
 Most voters already opposed this war in early March, and by June nearly two in three Americans disapproved of it. Most Republicans support it, but independents oppose it by more than two to one.
 
-The House narrowly rejected three resolutions to end the war, then passed the next three. The Senate passed one of them in June, 50 to 48, but its latest vote, in September, failed 49 to 50. These resolutions may not bind the President. But they show how divided Congress is.
+The House narrowly rejected three resolutions to end the war, then passed the next three. The Senate passed one of them in June, 50 to 48.
+
+Yes, its latest vote, in September, failed 49 to 50. These resolutions may not bind the President. But most Americans oppose this war, and both houses have now voted to end it.
 
 ### Congress never approved this war
 

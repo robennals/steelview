@@ -5,7 +5,7 @@
 summary:
   verification:
     status: verified
-    textHash: "9a8a657ab67d"
+    textHash: "00b7bbb4f74e"
     checkedAt: 2026-12-21
 cards:
   - heading: Late ballots can leave a close race unsettled for days
@@ -58,13 +58,14 @@ cards:
     citations:
       - phrase: In a survey experiment, some people were told that Arizona's 2022 governor's race took six days to call. They trusted the result less than people who were told nothing. The drop among Republicans was almost three times as big as among Democrats
         href: "#chart-delay-trust-experiment/delay-lowers-trust"
-      - phrase: Hearing about the delay still cut their trust by five points
+      - phrase: 'A short video beforehand won back more than half of the lost trust'
         href: "#chart-delay-trust-experiment/explaining-the-delay-limits-the-drop"
     verification:
       status: verified
-      textHash: "7d5bc3f9cf89"
+      textHash: "d8a9224de0eb"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a hostile reader found that the old wording understated what the video did. It won back most of the drop, and the card now says so.'
         - 'Voice pass (2026-12-21): no facts cut.'
         - "Five points is 69.1% (video, not told of a delay) less 64.1% (video, then told), against a 6.5-point drop without the video. The experiment tells respondents of a delay rather than watching voters after a real one. The Republican drop was 9.6 points, against 3.6 for Democrats. Against people who saw no video and heard of no delay, the gap after the video was under three points. The six-day count it describes was Arizona's, a state that already requires ballots by Election Day; the card claims only that slow counts cost trust, and card 6 says what a deadline does and does not do for speed."
   - heading: The simplest rule is that ballots must arrive before the polls close
@@ -73,32 +74,34 @@ cards:
       kind: quotes
       title: What did the Supreme Court say about ballot deadlines in Watson v. RNC?
     citations:
-      - phrase: 'some lawmakers may share the challengers'' view that an Election Day deadline "avoids the appearance of fraud from late-arriving ballots"'
+      - phrase: 'some may have chosen an Election Day deadline because it "avoids the appearance of fraud from late-arriving ballots"'
         quotes:
           - id: supreme-court-2026-deadline-avoids-appearance-of-fraud
             highlight:
               - 'an election-day deadline avoids the appearance of fraud from late-arriving ballots'
-      - phrase: 'Since 2024, the Postal Service has stamped mail when it reaches a regional center, not where it''s mailed. So a ballot mailed on time can end up with a late postmark'
+      - phrase: 'since 2024, the Postal Service has stamped mail when it reaches a regional center, not where it''s mailed. So a postmark no longer shows for certain when a ballot was mailed'
         quotes:
           - id: inquirer-2026-late-mail-rejections-rising
             highlight:
               - The Postal Service further slowed down mail in 2024 when it implemented a centralized system that postmarks mail when it reaches regional centers, not when it first enters the mail stream.
               - The delay has particularly affected mail voting, especially in states that rely on postmarks to determine if a ballot is valid.
-      - phrase: The Supreme Court has left this choice to lawmakers
+      - phrase: 'left the choice to lawmakers'
         quotes:
           - id: supreme-court-2026-policy-for-legislatures-not-courts
             highlight: policy arguments are properly directed to legislatures, not courts
           - id: supreme-court-2026-not-whether-deadline-good-idea
             highlight: The question today is not whether requiring ballots to be received by election day is a good or bad idea
-      - phrase: 'called "election fraud and its appearance" serious issues for them to settle'
+      - phrase: 'In 2026 the Supreme Court ruled that federal law lets states count late ballots'
         quotes:
-          - id: supreme-court-2026-watson-fraud-for-democratic-process
-            highlight: Election fraud and its appearance are serious issues. Like other such issues, however, they must be addressed through the democratic process.
+          - id: supreme-court-2026-watson-holding-late-ballots-allowed
+            highlight:
+              - 'nothing in the federal election-day statutes requires ballots to be received by election day'
     verification:
       status: verified
-      textHash: "8d62db1c2cd8"
+      textHash: "84d85264858d"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says what the Court decided, which went against a national deadline, before quoting it.'
         - 'Voice pass (2026-12-21): no facts cut.'
         - The Court did not decide whether an Election Day deadline is a good idea, only that legislatures may choose it. The Court described the appearance-of-fraud reason as a view legislatures may have shared, not its own finding; the text attributes it so. The postmark finding is from press reporting; the Postal Service says more than 95% of mail ballots arrived on time in recent elections. A later postmark cannot let a ballot mailed after Election Day slip in; its harm is to on-time voters, which is why the card offers it as a reason to measure the deadline by receipt, not as a fraud argument. "Simplest" is a judgment.
   - heading: Most states already require ballots to arrive by Election Day
@@ -116,21 +119,12 @@ cards:
               - North Dakota HB 1165 (2025) changed the receipt deadline for absentee ballots to be received before the close of polls on Election Day.
               - Ohio SB 293 (2025) changed the receipt deadline for most absentee ballots to the close of polls on Election Day.
               - Utah HB 300 (2025) required ballots to be received by the election officer by 8 p.m. on Election Day.
-      - phrase: The states that still count them include Texas, Alaska and Mississippi as well as California and New York
-        quotes:
-          - id: ncsl-2026-mail-ballot-receipt-deadlines
-            highlight:
-              - State | Mail Receipt by Election Day | Postmarked by Election Day | Absentee/Mail Ballot Deadline Details
-              - Alaska | | ✓ | Must be received within 10 days if postmarked on or before Election Day.
-              - California | | ✓ | Must be received no later than seven days after Election Day.
-              - Mississippi | | ✓ | Must be received within five business days of the election if postmarked on or before Election Day.
-              - New York | | ✓ | Must be received within seven days of the election if postmarked by Election Day.
-              - Texas | | ✓ | Must be received by 5 p.m. on the day after the election if postmarked on or before Election Day.
     verification:
       status: verified
-      textHash: "5d63cdca7711"
+      textHash: "5a594f3d4735"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): cut the list of states that still count late ballots, which argued the other side.'
         - 'Voice pass (2026-12-21): "Neither party owns the late-ballot rule" became "aren''t simply a blue-state rule", which is what the list of states shows. No facts cut.'
         - Kansas legislated the same change, but a court has blocked it, so NCSL's 15 includes Kansas. The 15 is NCSL's expected count for November 2026, still above 2016's 13. The three 2025 changes were made by Republican-led legislatures. Counting military and overseas ballots, about 30 states accept some late ballots.
   - heading: States can help voters get their ballots in on time
@@ -170,9 +164,10 @@ cards:
               - Washington | | ✓ | Must be received no later than the day before certification, which is 21 days after a general election and 14 days after a primary if postmarked on or before Election Day.
     verification:
       status: verified
-      textHash: "53d5205a0a2c"
+      textHash: "5c25f408e0da"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the concession is in the middle, and the card ends on what states can do.'
         - 'Argue the point (2026-12-22): the card was mostly the cost of its own rule. It now argues that states can keep that cost small, concedes once, and answers with Washington. No facts cut. That voters would adapt is the assumption of the viewpoint, marked as a belief.'
         - 'Voice pass (2026-12-21): cut that late ballots were their smallest share of rejections in 2020, when most states had grace periods: it cuts against this case, but the text already said much else changed that year. The direct costs (12.1% to 26.9%, Nevada, Michigan) stay. "would add" became "would probably add".'
         - Shares are of rejected ballots; rejections were 1.2% of returned mail ballots in 2024. The Nevada 2% counts only Clark and Washoe's late ballots, so the statewide share is at least that large. Wisconsin, another Election Day state, saw late rejections rise from about 2,300 (47% of rejections) in spring 2023 to about 5,000 (78%) in its 2026 spring primary. The last sentence is what the viewpoint holds states owe; no source here measures whether early mailing or drop boxes cut late ballots.
@@ -235,9 +230,10 @@ cards:
               - First, pre-processing make a difference, although it makes the biggest difference in the early hours of counting.
     verification:
       status: verified
-      textHash: "df5eab6a9129"
+      textHash: "29ea2a6ce21e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the reason for the rule.'
         - 'Hostile review (2026-12-21): added the exemption for military and overseas ballots, which about 30 states accept late; a position for the editor to check. How many such ballots arrive late is not in this topic.'
         - 'Voice pass (2026-12-21): added "We think that''s a fair thing to ask", the weighing the card implied; cut the closing sentence on election-night results, which repeated the first paragraph.'
         - By 24 hours after polls closed the early-processing gap between states "had essentially disappeared", so the card credits early processing with a faster election night, and the deadline only with letting the count end once the ballots in hand are counted. "Each state's lawmakers" leaves the choice with states, as Watson does; the viewpoint asks nothing of Congress. Staffing, which the earlier draft named, is dropped as unsourced.

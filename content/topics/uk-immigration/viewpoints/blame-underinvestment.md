@@ -2,13 +2,15 @@
 name: Fix the real causes
 draft: ai
 ---
-Britain's surge in work visas came mostly from recruiting health and care staff abroad, along with their families. Britain relied on them instead of paying care workers better, and it had long trained too few doctors. England also isn't building enough homes to keep up. Britain should fix those choices, rather than blame the people who came.
+Britain's surge in work visas came mostly from recruiting health and care staff abroad, along with their families. Britain relied on them instead of paying care workers better, and it had long trained too few doctors. England also isn't building enough homes to keep up. Britain should fix those problems, rather than blame the people who came.
 
 ### Health and care drove the surge in work visas
 
-Between 2019 and 2023, the number of work visas issued each year roughly tripled, to 613,627, counting family members. Most of the rise came through the Health and Care Worker visa, which the government opened to care workers in 2022 to boost the care workforce.
+Between 2019 and 2023, the number of work visas issued each year roughly tripled, to 613,627, counting family members.
 
-Part of the rise was EU workers, who didn't need a visa before 2021. Students, Ukrainians and Hong Kongers also came in large numbers, but they came through other routes.
+Yes, part of the rise was EU workers, who didn't need a visa before 2021. Students, Ukrainians and Hong Kongers also came in large numbers, but they came through other routes.
+
+But most of the rise came through the Health and Care Worker visa, which the government opened to care workers in 2022 to boost the care workforce.
 
 ### Britain trained too few doctors, and recruited the rest abroad
 
@@ -42,16 +44,20 @@ About two-thirds of Britain's population growth since 2005 came from net migrati
 
 That doesn't have to mean dearer homes, if a country builds for them, and immigration has pushed housing costs up only a little. But in England building peaked in 2019-20, and in 2024-25 England added 208,600 homes, the fewest since 2015-16.
 
-The ONS's main projection has net migration settling at about 307,000 a year. On that path, England would form about 242,000 new households a year from 2022 to 2032, more than the homes it now adds. With no net migration, it would form less than half as many.
+The ONS's main projection has net migration settling at about 307,000 a year. On that path, England would form about 242,000 new households a year from 2022 to 2032, more than the homes it now adds. That would still be true if net migration settled at about 108,500.
+
+Yes, with no net migration at all, England would already be adding enough homes. But we don't think Britain should go that far. It should build more.
 
 ### So train doctors, pay carers, and build homes
 
 Britain should train more of its own doctors, as the NHS plan for England proposes. It should set a funded minimum wage for care workers in England above the legal minimum, as the government's migration advisers recommended. And it should build enough homes for its new households.
 
-Better pay for carers needs new money. Allowing for an ageing population, public spending on adult social care in England was lower in 2023/24 than in 2009/10.
+Better pay for carers needs new money. Public spending on adult social care in England has risen since 2019/20. But allowing for an ageing population, it was still lower in 2023/24 than in 2009/10.
 
-Cutting migration hasn't yet brought British workers into care. Care has coped as recruitment abroad slowed, and fewer vacancies in other jobs may have helped. But in 2025/26 the number of posts filled by British workers fell by 40,000, while 30,000 people still came from abroad to work in care.
+Cutting migration hasn't yet brought British workers into care. Yes, vacancies have fallen as recruitment abroad slowed, and fewer vacancies in other jobs may have helped. But in 2025/26 the number of posts filled by British workers fell by 40,000, while 30,000 people still came from abroad to work in care.
+
+In July 2025 that route closed to new recruits, so care has to find staff here.
 
 Cutting migration would ease the shortage of homes. But even with no net migration, England would form more than a million new households by 2032, so it must keep building.
 
-It's unfair to blame migrants for choices that Britain made. And blaming them won't give Britain the doctors, care workers and homes it lacks.
+It's unfair to blame migrants for choices that Britain made. And blaming them won't give Britain the doctors, care workers and homes it needs.

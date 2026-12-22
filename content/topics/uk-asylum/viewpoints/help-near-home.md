@@ -8,9 +8,9 @@ Britain should stop granting asylum to people who cross from safe countries. Ins
 
 Most of the world's refugees stay in the countries next to the one they fled. To reach the Channel, someone has to travel through Europe and pay smugglers for the last stretch. About three in four of the people who crossed in 2025 were adult men.
 
-So when Britain helps whoever arrives by boat, it helps the people who were most able to make the journey. It does little for a widow with small children who fled from Sudan to Chad. We think she should come first.
+Yes, women and children do often join later through family reunion. But that only works once someone has taken the risk of coming here, and Britain paused that route in September 2025.
 
-Women and children do often join later through family reunion. But that only works once someone has taken the risk of coming here, and Britain paused that route in September 2025.
+So when Britain helps whoever arrives by boat, it helps the people who were most able to make the journey. It does little for a widow with small children who fled from Sudan to Chad. We think she should come first.
 
 ### People who reach the Channel have already escaped the danger they fled
 
@@ -30,13 +30,15 @@ That's what the UN asked for, not the full cost, and the help there is much more
 
 Aid rules let Britain count the first year of support for refugees and asylum seekers here as aid. In 2025 that took nearly a fifth of its aid.
 
-Britain sets its aid budget as a share of national income. So a pound of aid spent here is usually a pound that isn't spent abroad. The exception was in 2022 and 2023, when Britain added extra aid to help meet these costs.
+Yes, Britain added extra aid in 2022 and 2023 to help meet these costs. But it sets its aid budget as a share of national income. So a pound of aid spent here is usually a pound that isn't spent abroad.
 
 ### Far fewer people want to remove asylum seekers who follow the legal process
 
-We think Britain should help refugees in a way that its people will keep supporting, and following the rules makes a big difference to that. In one 2025 poll, 38% of adults wanted recent small-boat arrivals made to leave. Only 16% said the same of asylum seekers following the legal process.
+We think Britain should help refugees in a way that its people will keep supporting. People here have shown they are willing to help. Britain gave visas to hundreds of thousands of Ukrainians, and people opened their homes to them. Most of those hosts said they would consider hosting people from other countries in a future crisis.
 
-People here have shown they are willing to help. Britain gave visas to hundreds of thousands of Ukrainians, and people opened their homes to them. Most of those hosts said they would consider hosting people from other countries in a future crisis.
+Following the rules makes a big difference. In one 2025 poll, 38% of adults wanted recent small-boat arrivals made to leave. Only 16% said the same of asylum seekers following the legal process.
+
+Yes, both groups backed a wider plan that would also admit no new migrants. But even among them, far fewer wanted to remove people who had followed the rules.
 
 ### Australia stopped the boats and kept resettling refugees
 
@@ -50,7 +52,7 @@ Fewer people did reach Australia in all than in its peak boat years. But it coul
 
 In December 2022, Britain signed a returns deal with Albania. It then began refusing nearly all Albanian claims and sending people home. Albanian asylum claims, by every route, fell from their 2022 peak, and by 2026 they were the lowest since 2012.
 
-Albanians could be sent home because few of them faced danger there. Most people who cross are granted protection, so they would have to go to a safe country instead, such as France.
+Albanians could be sent home, because Britain now found that few of them faced danger there. Most people who cross are granted protection, so they would have to go to a safe country instead, such as France.
 
 Yes, claims and crossings had both already fallen sharply before the deal. But it probably helped keep them low, so expecting to be sent back probably puts some people off.
 
@@ -58,16 +60,16 @@ Yes, claims and crossings had both already fallen sharply before the deal. But i
 
 People who cross from a safe country should be sent back there, or have their claims heard in another safe country that agrees to take them. Nobody should be sent back to danger. But crossing the Channel shouldn't win someone a home in Britain.
 
-As fewer people cross, Britain should move the aid that paid for their first year here to the countries next to each conflict, which shelter most refugees.
+We think far fewer people would cross if it didn't win them a home here. As they stop, Britain should move the aid that paid for their first year here to the countries next to each conflict, which shelter most refugees.
 
 It should also bring in a set number of refugees each year, chosen with the United Nations from those countries. They should be the people who need it most: the sick, children on their own and women at risk.
 
 For this to work, Britain needs three things.
 
 - **A safe country that will take people.** Rwanda agreed, but the Supreme Court blocked the plan and no asylum seekers were sent. France took back only about 4% of the people who crossed from September 2025 to June 2026, in a pilot that has since ended. Britain needs an agreement that takes far more, and that its courts accept.
-- **Money that follows refugees.** Britain spent £715 million on the Rwanda scheme and a 2023 law that barred claims, and each return to France cost about £56,000. Money is only saved once people stop crossing. Whatever is saved should go to refugees abroad, and not be lost as Britain cuts its aid budget.
-- **Many more resettled refugees.** The government expects only hundreds of arrivals at first, across resettlement and three new sponsorship routes, rising to the low thousands as crossings fall. If Britain turns away the people who cross, it should bring in many more than that.
+- **Money that follows refugees.** Money is only saved once people stop crossing. Whatever is saved should go to refugees abroad, and not be lost as Britain cuts its aid budget.
+- **Many more resettled refugees.** Britain should bring in far more than the hundreds the government expects at first. Their first year here can count as aid too, but we think these are the right people to spend it on.
 
-Yes, some people might still cross. No country has shown that sending people to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back, which is rarely safe in the Channel.
+Yes, no country has shown that sending people to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back, which is rarely safe in the Channel.
 
 But we think Britain's places should still go to the refugees who need them most, and not to those who could pay a smuggler.

@@ -28,11 +28,11 @@ Then it stepped up its checks, and the rate reached 2.5 in a hundred in 2025, cl
 
 ### Care vacancies haven't risen as recruitment from abroad has slowed
 
-Care workers from abroad cost the public purse more than they pay in, and low pay, and visas tied to one employer, left them open to exploitation.
+Recruitment from abroad has fallen, from 105,000 people in 2023/24 to 30,000 in 2025/26. Yet the vacancy rate is at its lowest in ten years.
 
-Recruitment from abroad has since fallen, from 105,000 people in 2023/24 to 30,000 in 2025/26. Yet the vacancy rate is at its lowest in ten years. The people already recruited from abroad helped fill the gaps, and fewer vacancies in other jobs may have helped too.
+Yes, the people already recruited from abroad helped fill the gaps, and fewer vacancies in other jobs may have helped too. British workers haven't taken the jobs. They fill about 107,000 fewer care posts than in 2021/22, because fewer British people start in care. The route closed to new recruits only in July 2025.
 
-This isn't because British workers took the jobs. They fill about 107,000 fewer care posts than in 2021/22, because fewer British people start in care. The route closed to new recruits only in July 2025. We think care should recruit and train people at home instead.
+But that route had real costs. Care workers from abroad cost the public purse more than they pay in, and low pay, and visas tied to one employer, left them open to exploitation. We think care should recruit and train people at home instead.
 
 ### Most students who went straight onto a work visa took non-graduate jobs
 
@@ -40,7 +40,7 @@ A study visa should end with the student leaving, or with skills that make them 
 
 More students now stay. Of the people who came to study in 2020, two in five still had permission to be in Britain five years later. For those who came between 2012 and 2016, it was fewer than one in five.
 
-From mid-2021 to 2023, only 42% of students who went straight onto a work visa took graduate-level jobs, against 75% of British graduates, and almost half became care workers. Students who took the graduate visa first did much better. Of those who then switched to a work visa, 69% took graduate-level jobs.
+Yes, students who took the graduate visa first did fairly well. Of those who then switched to a work visa, 69% took graduate-level jobs. But from mid-2021 to 2023, only 42% of students who went straight onto a work visa took graduate-level jobs, against 75% of British graduates, and almost half became care workers.
 
 ### Count the family, not just the worker
 
@@ -49,7 +49,7 @@ A work visa can bring in a whole family.
 - **On the main skilled-worker route,** adult family members roughly pay their way over their lives. About half had no job on tax records, and those who did work earned about half as much as the workers.
 - **On the health and care route,** workers brought 1.21 family members each in the year to September 2023. The adults among them cost the public purse about £67,000 each on average, more than the £54,000 the average health and care worker adds.
 
-Care workers lost the right to bring their families in 2024, and that should stay. The route's other workers, mainly nurses and doctors, add about £166,000 each on average. That more than covers the cost of a partner.
+Yes, the route's other workers, mainly nurses and doctors, add about £166,000 each on average. That more than covers the cost of a partner. But care workers don't add enough to cover one. They lost the right to bring their families in 2024, and that should stay.
 
 ### So choose who comes, count their families, and police each route
 

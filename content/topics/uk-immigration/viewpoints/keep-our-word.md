@@ -8,7 +8,7 @@ People who were legally on a five-year path to settlement should be able to sett
 
 Settlement is the right to stay in Britain for good. At the end of 2024, about 2.2 million people were on a five-year path to it. That means they could apply to settle after five years if they met the conditions. The government set those terms.
 
-Most of them came to work, or came with someone who did. Not all of them face the longer wait.
+Most of them came to work, or came with someone who did.
 
 ### The government is making many of them wait longer, part-way through
 
@@ -18,13 +18,11 @@ Those who keep the five-year wait include Hong Kongers, workers paid at least £
 
 ### In 2008 a court ruled a similar change an abuse of power
 
-In 2006 ministers changed the tests for settling on one work scheme, even for migrants already on it. They argued that people couldn't expect the rules to last. The government says the same now, and that courts normally go by the rules in force when a case is decided.
+In 2006 ministers changed the tests for settling on one work scheme, even for migrants already on it. In 2008 the High Court ruled that applying the change to them was "conspicuous unfairness and an abuse of power". And the court read that scheme's papers as promising its terms would last.
 
-In 2008 the High Court ruled that applying the change to them was "conspicuous unfairness and an abuse of power".
+Yes, that change was harsher than today's: it could leave people unable to stay at all. The government also says that courts normally go by the rules in force when a case is decided, and no court has said whether today's rules were a promise.
 
-That change was harsher than today's: it could leave people unable to stay at all. And the court read that scheme's papers as promising its terms would last.
-
-The rules skilled workers came under said that someone who met the requirements after five years "will be granted settlement". No court has said whether that's a promise. But we think a government should keep to what its rules told people.
+But the rules skilled workers came under said that someone who met the requirements after five years "will be granted settlement". We think a government should keep to what its rules told people.
 
 ### The longer wait hits care workers and people paid more than a typical worker
 

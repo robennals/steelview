@@ -44,7 +44,7 @@ cards:
           - id: washington-auditor-2022-county-biggest-rejection-factor
             highlight:
               - 'The disparity was even greater when analyzing the likelihood a ballot would be rejected for just signature mismatches'
-      - phrase: In 2020, the share of ballots rejected ran from under 0.1% in one Washington county to 1.5% in another
+      - phrase: 'ran from under 0.1% in one Washington county to 1.5% in another'
         href: "#chart-washington-counties/county-raw-range"
       - phrase: 'Washington''s state auditor called it "inherently subjective"'
         quotes:
@@ -73,9 +73,10 @@ cards:
             highlight: Counties with lower rejection rates had higher cure rates (65 percent cured) than the other counties (50 percent cured).
     verification:
       status: verified
-      textHash: "2226a4953a19"
+      textHash: "419cd29dd4d8"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says what the rejections were mostly for.'
         - 'Voice pass (2026-12-21): cut the "up to 18 times for mismatches alone" figure, which compares two counties with one other; the four-to-seven range makes the point.'
         - 'The raw county rates cover every rejection except late ones; the four-to-seven figure is after controls for age, race, education and income ("similar voters"). "Agreed with" stands for the auditor''s estimate that 98.7% of county decisions were appropriate. The county rates count rejections after curing, so they reflect both where a county draws the line and how many flagged voters it reaches; the auditor says the weaker matches "could contribute" to the differences, and the closing sentence says "partly". The raw range covers every rejection except late ones.'
   - heading: In Washington, young, first-time and Black voters have more ballots rejected
@@ -117,9 +118,10 @@ cards:
             highlight: Our analysis of ballot rejections in the political battleground state of Florida shows that inexperienced mail voters were three and 2.75 times more likely, respectively, in the 2016 and 2018 General Elections to have their ballots rejected than experienced mail voters.
     verification:
       status: verified
-      textHash: "c507341e0b67"
+      textHash: "207d10554439"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): same order as the heading, and the note on unsigned envelopes covers both groups it applies to.'
         - 'Voice pass (2026-12-21): no facts cut.'
         - Race is estimated from surname and address. The racial figures count unsigned envelopes too and are not reported for mismatches alone; the auditor found no bias in individual decisions, so the card claims an uneven result, not biased officials. The Florida findings come from the papers' abstracts and cover young and inexperienced voters, not race.
   - heading: Most flagged ballots are saved when voters are told of the problem
@@ -142,11 +144,17 @@ cards:
             highlight:
               - the voter is not even given notice that her ballot has been rejected due to a signature mismatch.
               - The court grants plaintiffs’ request for declaratory relief insofar as RSA 659:50, III is unconstitutional under the Fourteenth Amendment of the United States Constitution. The court also grants plaintiffs’ request for permanent injunctive relief.
+      - phrase: 'Most states tell voters when there is a problem with the signature on their envelope, and give them a chance to fix it'
+        quotes:
+          - id: ncsl-2026-35-states-require-cure-notice
+            highlight:
+              - 'Thirty-five states and Washington, D.C., have ballot curing processes statewide requiring election officials to notify voters'
     verification:
       status: verified
-      textHash: "4b158bc0cefe"
+      textHash: "f7aa91ff03ec"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a blind reader took the last paragraph as the point, so the concession moved up. Thirty-five states is most, not some.'
         - 'Voice pass (2026-12-21): cut "Each was fixed by a voter who was told of the problem", which restated the sentence before.'
         - 'Curing covers every fixable problem, including missing signatures, not only mismatches, and the text says so. Twelve of the 43 curing states did not report figures. "Saves most" means more than half, as cured. Washington''s county and group gaps (cards 2 and 3) are rejection rates after curing, so curing did not close them; no source here shows cure outcomes by voter group. The card does not claim every flagged ballot would otherwise have been rejected, since states that cure may flag more freely. The Texas appeals-court sentence was cut: it was a stay-stage ruling with no final outcome in the sources, and it argued legality, not curing.'
   - heading: Checking an ID number doesn't depend on an official's opinion
@@ -155,7 +163,7 @@ cards:
       kind: series
       title: Texas and Georgia rejection rates
     citations:
-      - phrase: 'Its rejection rate has since been lower than in 2016 and 2018, but higher than its incomplete figure for 2020'
+      - phrase: 'Its rejection rate was already falling, and has since stayed below its 2018 level'
         href: "#chart-texas-georgia/georgia-fell-after-sb202"
       - phrase: 'In 2024 its rate was still about twice what it was in 2018'
         href: "#chart-texas-georgia/texas-rose-under-id-number"
@@ -178,9 +186,10 @@ cards:
               - In many cases, voters completely missed the field on the ballot return envelope that requires either a partial Social Security number or driver's license number.
     verification:
       status: verified
-      textHash: "237d6d8c5eb4"
+      textHash: "02ad7f778f13"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a hostile reader said Georgia does not show the check works, since rejections were falling before it. The card now claims only that rejections need not rise.'
         - 'Argue the point (2026-12-22): the card spent most of its words on ID numbers not reducing rejections. It now opens and ends on its own point. No facts cut.'
         - 'Hostile review (2026-12-21): gives the whole range for Georgia and the latest Texas rate, and says plainly that nobody has measured which check stops more forgeries. Cut the Georgia spouse case, one honest mistake from an audit that praised signature checks.'
         - 'Voice pass (2026-12-21): cut the survey of Georgia county officials (their opinion; the rejection rates show the same thing). The spouse case now says the signature was a mistake, as its quote does.'
@@ -197,8 +206,9 @@ cards:
             highlight: If the election judge determines the signatures do not match, two other election judges of different political party affiliations shall simultaneously compare the signatures.
     verification:
       status: verified
-      textHash: "35e97eba4f85"
+      textHash: "3be44b3cd554"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the point. The doubts about ID numbers are in the card before.'
         - 'Voice pass (2026-12-21): names ID numbers as the example of a check without judgment (card 5); "will be the ones who lose out" became "will probably be". No facts cut.'
         - 'The 35 states include some that do not compare signatures, which can only cure missing ones; no source here says how many of the 32 states that compare signatures lack a statewide cure rule. Two-party review is offered for trust ("so that no voter need fear a partisan official"), a value; the Washington auditor found no bias in decisions, and nothing here shows two-party review narrows county differences. A single statewide standard applied centrally or by approved software would meet county variation more directly; that is an editor''s decision (see the report). "Train its staff" was cut in round one: all ten audited Washington counties trained staff and still differed several-fold.'

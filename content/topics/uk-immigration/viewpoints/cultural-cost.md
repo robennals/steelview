@@ -37,7 +37,9 @@ Being tolerant means treating women and gay people as equals. We value that for 
 
 In 2019, 86% of people in Britain said homosexuality should be accepted, against 37% in India and 7% in Nigeria. In Britain, 14% said men have more right to scarce jobs, against seven in ten or more in India and Nigeria.
 
-Views change, and people who move may differ from those who stay. Some groups do very well here, such as Indian pupils at school. But a gap shows up here too. In a 2024 poll for the Henry Jackson Society, only 28% of British Muslims were against outlawing homosexuality, compared with 62% of the public.
+Views can change fast. India's acceptance rose 22 points from 2014, but it's still less than half Britain's. And people who move may differ from those who stay. Some groups do very well here, such as Indian pupils at school.
+
+But a gap shows up here too. In a 2024 poll for the Henry Jackson Society, only 28% of British Muslims were against outlawing homosexuality, compared with 62% of the public.
 
 ### Some groups mix less with the rest of Britain
 
@@ -61,19 +63,17 @@ We think different attitudes to women show up in how some men treat them.
 
 One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice. These figures go by citizenship, not heritage.
 
-Yes, the Afghan figure is uncertain, because a few serial offenders could skew it. For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons.
+Yes, the Afghan figure is uncertain, because a few serial offenders could skew it. For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons, though convictions are only one sign of outlook.
 
 But an average hides large differences between countries. That's why limits should depend on where people come from.
 
 ### Integration takes decades, so the pace of arrivals matters
 
-Integration does happen. Pakistani and Bangladeshi employment rose from 44% to 61% between 2004 and 2022.
+In 2021, fewer than a third of working-age women born in Bangladesh or Pakistan were in work, against seven in ten born in the UK. About one in four people who came from those countries before 1991 still couldn't speak English well.
 
-But it's slow. In 2021, fewer than a third of working-age women born in Bangladesh or Pakistan were in work, against seven in ten born in the UK. About one in four people who came from those countries before 1991 still couldn't speak English well.
+Yes, integration does happen. Pakistani and Bangladeshi employment rose from 44% to 61% between 2004 and 2022. And women born in Nigeria work about as much as women born here. So the pace Britain can manage differs by country.
 
-Other groups do better: women born in Nigeria work about as much as women born here. But a job doesn't show whether someone shares Britain's outlook.
-
-So the faster people arrive from very different cultures, the more are still settling in at any time. About four in five adults say people from different backgrounds get on well where they live. But we think getting on isn't the same as sharing a way of life.
+But the faster people arrive from very different cultures, the more are still settling in at any time. About four in five adults say people from different backgrounds get on well where they live. But we think getting on isn't the same as sharing a way of life.
 
 ### So limit immigration from very different cultures to a pace Britain can integrate
 
@@ -85,8 +85,8 @@ Britain would still have immigration. People with exceptional talent, such as le
 
 The limits would have costs.
 
-- **Less tax.** In the budget watchdog's 2024 scenario where net migration settles at 115,000 a year, borrowing is £13 billion to £20 billion higher in 2028-29. Still welcoming the most able would keep some of that money, because skilled workers outside health and care pay in far more than they take out over their lives.
-- **Some people would lose out unfairly.** Some people, and some whole groups, who would have done well here would be turned away, because a country's polls don't describe everyone in it.
+- **Less tax.** In the budget watchdog's 2024 scenario where net migration settles at 115,000 a year, borrowing is £13 billion to £20 billion higher in 2028-29 than in its main forecast. Still welcoming the most able would keep some of that money.
+- **Some people would lose out unfairly.** Some who would have done well here would be turned away, because a country's polls don't describe everyone in it.
 - **Some regions would be hit hardest.** These would be the regions whose outlooks differ most from Britain's, such as Eastern Europe, the Middle East, sub-Saharan Africa and South Asia, and so many Muslims would be affected. The limits would be based on outlook, not on race or religion: in Nigeria, Christians and Muslims alike seldom accept homosexuality.
 
 Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.

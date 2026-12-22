@@ -18,17 +18,13 @@ cards:
     citations:
       - phrase: Of the people who arrived by small boat since 2018 and got a decision, six in ten were granted protection
         href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
-      - phrase: A 2022 law that raised the standard of proof may be part of the reason
-        quotes:
-          - id: migration-observatory-2026-naba-may-cut-grant-rates
-            highlight: The decline in overall grant rates may be linked to changes introduced by the Nationality and Borders Act 2022 (NABA), which raised the standard of proof in asylum claims.
       - phrase: The share of all claims granted at first decision fell from 76% in 2022 to 42% in 2025
         quotes:
           - id: migration-observatory-2026-grant-rate-record-76pc-2022
             highlight: In 2022, the share of asylum applications (main applicants) receiving a grant at the initial decision rose to a record high of 76%
           - id: migration-observatory-2026-grant-rate-fell-to-42pc
             highlight: This upward trend ended in 2023, when the percentage of successful applications at the initial decision stage dropped to 67%, declining further to 42% in 2025
-      - phrase: in past years, appeals raised the final grant rate by 20 points on average
+      - phrase: 'In past years, appeals raised the final grant rate by 20 points on average'
         quotes:
           - id: home-office-2026-final-grant-rate-20-points-higher
             highlight: For claims between 2007 and 2022, the grant rate when based on the latest decision was, on average, 20 percentage points higher than when based on the initial decision.
@@ -42,17 +38,12 @@ cards:
         quotes:
           - id: home-office-2026-sudan-eritrea-highest-grant-rates
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
-      - phrase: After Syria's government fell, the share of Syrians granted protection dropped from 98% to 10% in a year
-        quotes:
-          - id: home-office-2026-syrian-grant-rate-98-to-10pc
-            highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
-          - id: migration-observatory-2026-syrian-arrivals-down-67pc
-            highlight: the fall of the Assad regime in December 2024
     verification:
       status: verified
-      textHash: "a53f96cb6d01"
+      textHash: "e3b9c40ccd8e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): nearly half the card was about refusals. Cut the Syrian figures and the 2022 law.'
         - 'Voice pass (2026-12-21): the heading now says which claims it covers. "When a law raised the bar of proof" became "may be part of the reason", the source''s "may be linked"; changed conditions, as in Syria, also cut grants. No fact cut.'
         - Six in ten is of decided claims from 2018–2025 arrivals (79,589 granted, 53,305 refused); with withdrawals counted, 44.5% of everyone who claimed was granted. For people who arrived in 2023 and 2024, refusals slightly outnumbered grants at first decision; the text now gives the fall in grants and the higher bar of proof.
         - The 20-point rise is the average for claims made in 2007–2022, from first decision to latest decision. Whether appeals will lift recent claims by as much is not known.
@@ -122,7 +113,7 @@ cards:
             highlight: "to number in the hundreds at first, but this will grow into the low thousands as levels of illegal migration fall"
     verification:
       status: verified
-      textHash: "380a4f344058"
+      textHash: "98f0bb6506c9"
       checkedAt: 2026-12-21
       notes:
         - "Hostile review (2026-12-21): the text now gives the later low thousands as well as the first hundreds."
@@ -139,7 +130,7 @@ cards:
     citations:
       - phrase: It gave visas to hundreds of thousands of Ukrainians and Hong Kongers, and almost none of them came by boat
         href: "#chart-routes-by-nationality/nationalities-with-safe-routes-rarely-came-by-boat"
-      - phrase: Its resettlement scheme has a yearly cap
+      - phrase: can cap the numbers, as it does for resettlement
         quotes:
           - id: home-office-2026-ukrs-reopens-for-referrals
             highlight: The Home Secretary has announced the reopening of the UK Resettlement Scheme (UKRS) for new referrals
@@ -163,14 +154,14 @@ cards:
             highlight: bringing the total grants to 290,044 visas since the schemes opened in March 2022
     verification:
       status: verified
-      textHash: "d9def1c1c2e5"
+      textHash: "4cf17ab6aab0"
       checkedAt: 2026-12-21
       notes:
         - "Hostile review (2026-12-21): control is now claimed only for people who come by these routes."
         - 'Voice pass (2026-12-21): gained the Ukraine comparison from the per-head card. "Not shown to stop the boats on its own" became "may not stop the boats on their own"; no source in the topic tests whether a route draws others off the boats. "Safe route" there counts visas and resettlement granted, not arrivals; Ukraine grants (209,706) were most of the 273,413 in 2022, and in the year to June 2026 the ratio was about 1.1 to 1.'
         - 'Homes for Ukraine and BN(O) had no cap; only resettlement is capped. Ukrainians could also reach the EU without a visa, so the side-by-side count is not a test of cause.'
         - Not everyone given a Ukraine visa used it; the text counts visas, not arrivals.
-  - heading: The Rwanda plan cost a fortune and was never tested
+  - heading: The Rwanda plan cost a fortune and put refugees at risk
     visual:
       cite: "#chart-rwanda-spend/rwanda-untested"
       kind: comparison
@@ -184,25 +175,27 @@ cards:
         quotes:
           - id: home-office-2024-only-four-volunteers-sent-rwanda
             highlight: During more than 2 years in which the policy and partnership operated, only four volunteers and no asylum seekers were sent to Rwanda.
-      - phrase: The National Audit Office said the scheme's value depended on whether it put people off crossing
-        quotes:
-          - id: nao-2024-rwanda-value-rests-on-deterrence
-            highlight: This report does not conclude on value for money, given that this would rest on whether the partnership deters individuals from making illegal journeys to claim asylum in the UK.
       - phrase: "The Supreme Court blocked the plan in 2023"
         quotes:
           - id: uk-supreme-court-2023-refoulement-barred-by-statute
             highlight: "Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR."
-      - phrase: "a new government dropped it in 2024"
+      - phrase: 'A new government dropped it in 2024'
         quotes:
           - id: full-fact-2026-rwanda-partnership-ended
             highlight: informed the Rwandan Government that we will be ending the migration and economic development partnership
           - id: home-office-2024-rwanda-220-million-not-paid
             highlight: "due to the partnership ending"
+      - phrase: 'because refugees sent there risked being sent back to danger'
+        quotes:
+          - id: uk-supreme-court-2023-real-risk-of-refoulement
+            highlight:
+              - 'asylum seekers would face a real risk of ill-treatment by reason of refoulement'
     verification:
       status: verified
-      textHash: "2fdf9e2c9114"
+      textHash: "c52674df9b5c"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the card never said why the Court blocked the plan, which is the strongest reason this side has. Cut the audit office line.'
         - 'Hostile review (2026-12-21): Yvette Cooper told Parliament on 22 July 2024 that the partnership was ending; the treaty itself ended in March 2026.'
         - "Hostile review (2026-12-21): the text now says why the plan was never tested."
         - 'Voice pass (2026-12-21): no fact cut.'
@@ -292,7 +285,7 @@ cards:
         - 'Hostile review (2026-12-21): split in two, because the card made two points. "If more of them could work, fewer would need that support" is an inference; the topic has no figure for the saving.'
         - Work permission is limited to the Immigration Salary List for applications made up to 26 March 2026, and to degree-level jobs (RQF level 6 or above) for applications made after; "a government list" covers both.
         - The European study is a working paper on EU countries, not the UK; it finds shorter bans go with somewhat more applications, an association about a quarter the size of that with earlier applications from the same country.
-  - heading: Quicker and better decisions would probably save money too
+  - heading: Better first decisions and faster appeals would probably save money
     visual:
       cite: "#chart-waiting-for-an-asylum-decision-or-appeal/queue-moved-to-appeals"
       kind: series
@@ -312,9 +305,10 @@ cards:
             highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
     verification:
       status: verified
-      textHash: "3c5c41539e37"
+      textHash: "51623d4d6b45"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the heading now names what would change.'
         - 'Hostile review (2026-12-21): split from the work card, and gained the time an appeal takes, which is the evidence for the summary''s "fast". "Probably" marks an inference: the topic has no figure for the saving.'
         - Asylum support covers people waiting for a first decision or an appeal, and some who have been refused. The 39% counts only appeals a judge decided, not those withdrawn or struck out.
   - heading: So Britain should open safe routes, decide claims fairly, and let people work
@@ -381,9 +375,10 @@ cards:
             highlight: "is no longer processing new cases"
     verification:
       status: verified
-      textHash: "0fdc75a1487e"
+      textHash: "869f459bf97e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): asks for faster appeals, and for a third country to be safe as well as willing.'
         - 'Argue the point (2026-12-22): shorter, with the doubt about the crossings answered in one place. Cut: that leaving the ECHR and rewriting other laws might make removal to another country easier, which "Bar and remove" argues.'
         - "Hostile review (2026-12-21): the text now answers removal to a safe third country, says that most refused people are not recorded as leaving, and says that Albanian crossings had fallen sharply, not begun to fall. \"Many more places than the hundreds\" replaced \"enough places to match the need\", which conflicted with a yearly cap. How many places is for the editor."
         - 'Voice pass (2026-12-21): "plausibly helps" became "probably helps"; the evidence is Albania alone, a low-grant country with a long record of taking people back, and the text says the fall began earlier. That safe routes won''t end the crossings is still conceded. "Each pound can reach more people" rests on the UN appeal for Sudan (under a dollar a day for each person, host communities included) against £27 a day for the cheapest housing here. That help abroad can''t replace a hearing is the holder''s value.'

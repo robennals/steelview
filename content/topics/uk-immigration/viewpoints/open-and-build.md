@@ -10,7 +10,7 @@ Across rich countries, migrants raise income per person over the long term, most
 
 One reason may be the ideas and companies that migrants create. In the United States, immigrants are 16% of inventors but wrote 23% of patents. In Britain, 42% of the founders of the 100 fastest-growing firms were born abroad, against about 16% of the population.
 
-Yes, the gain may be smaller than that. A later IMF study warned that estimates like it may be too high, and Britain's budget watchdog finds only a small effect on income per person, up or down. But the IMF study still found a positive effect, and the watchdog finds that more migration makes the whole economy bigger.
+Yes, the gain may be smaller. A later IMF study warned that estimates like it may be too high, and Britain's budget watchdog finds only a small effect on income per person, up or down. But the IMF study still found a positive effect, and in one of the watchdog's scenarios, higher migration raises GDP per person by 0.8%.
 
 ### Skilled workers outside health and care pay far more in than they take out
 
@@ -18,7 +18,7 @@ The average skilled worker outside health and care adds about £690,000 to the p
 
 Health and care workers as a whole pay in more than they take out too, by about £54,000 each. Care workers alone cost about £36,000 each, which is about the same as a typical UK resident of their age.
 
-The adult family members of health and care workers cost more than they pay in. But that's a reason to set terms for families. It's no reason to turn away the workers.
+Yes, the adult family members of health and care workers cost more than they pay in, by about £67,000 each. But even counting families, the people who came on skilled-worker visas in 2022/23 are expected to add about £143,000 each over their lives. So Britain can set terms for families without turning away the workers.
 
 ### An ageing Britain needs workers from abroad
 
@@ -26,13 +26,15 @@ Britain will get older whatever happens, but it would age fastest with no migrat
 
 Migrants grow old too, so migration delays the strain of ageing rather than ending it. But without it, each worker would have to support more pensioners, and sooner.
 
-Hospitals already depend on people from abroad. About a fifth of NHS staff in England aren't British, and over a third of doctors. The NHS in England plans to train more of its own staff. But even by about 2038 it expects to recruit around one in ten from abroad, down from nearly a quarter in 2023.
+Hospitals already depend on people from abroad. About a fifth of NHS staff in England aren't British, and over a third of doctors. Yes, the NHS in England plans to train more of its own staff. But even by about 2038 it still expects around one in ten of its workforce to be recruited from abroad.
 
 ### EU immigration changed UK-born workers' wages by only a few percent
 
-Many people worry that immigration pushes wages down. The government's migration advisers looked at this for EU immigration. They estimated that EU immigration from 1993 to 2017 left the lowest wages about 5% lower in the short run than they would otherwise have been, and raised wages from the middle up.
+Many people worry that immigration pushes wages down. The government's migration advisers looked at the evidence, and found that migration isn't a major factor in what UK-born workers earn.
 
-So the lowest-paid did lose out, by about 0.2% a year over twenty-four years. We don't know yet about the people who came after Brexit, because nobody has published a similar study of them.
+Yes, the lowest-paid did lose out. The advisers estimated that EU immigration from 1993 to 2017 left the lowest wages about 5% lower in the short run than they would otherwise have been, and raised wages from the middle up. And nobody has published a similar study of the people who came after Brexit.
+
+But even for the lowest-paid, that works out at only about 0.2% a year over twenty-four years.
 
 ### Earlier migrants and their children have become part of Britain
 
@@ -42,11 +44,11 @@ In England and Wales, about four in five people born outside the EU who came in 
 
 Foreign nationals make up about as large a share of people cautioned or convicted as of the adult population, and a smaller share once you allow for their younger ages. Rates vary by nationality: Indians and Pakistanis are convicted less often than their numbers would suggest, and Albanians and Afghans more.
 
-The school results are the record of families who came earlier. No British data yet follow the children of recent arrivals.
+Yes, no British data yet follow the children of recent arrivals. But the children of earlier migrants did well, and we think theirs can too.
 
 ### So welcome workers, and spend the gains on homes and services
 
-We think people who want to come and work here should be free to, and Britain gains overall when they do. So Britain should welcome people who come to work, and set terms for groups that cost more than they pay in.
+We think people who want to come and work here should be free to. And Britain gains overall from the people who come on skilled-worker visas. So Britain should welcome people who come to work, and set terms for groups that cost more than they pay in.
 
 More people do need more homes and services, and England is adding fewer homes than the number of new households it expects. Migration accounts for about half of those new households. But Britain can build for them, and that's no reason to turn workers away.
 

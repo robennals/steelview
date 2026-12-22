@@ -6,11 +6,11 @@ The US should lift its blockade of Iran's oil as Iran reopens the Strait of Horm
 
 ### The strikes set Iran back, but that probably won't last
 
-The strikes did set Iran back. A leading group of nuclear experts says Iran could have made a first bomb within months before them, and now it would need more than a year. In May 2026, US intelligence reportedly put it at 9 to 12 months, and one critic of that figure said at least two and a half years.
+Past strikes on nuclear sites have delayed programs only modestly. And before the 2026 war, US intelligence judged that Iran meant to rebuild.
 
-But that extra time probably won't last. Past strikes on nuclear sites have delayed programs only modestly. And before the 2026 war, US intelligence judged that Iran meant to rebuild.
+Yes, the strikes bought time. A leading group of nuclear experts says Iran could have made a first bomb within months before them, and now it would need more than a year. In May 2026, US intelligence reportedly put it at 9 to 12 months. That same month, the experts saw no sign of rebuilding at the enrichment plants.
 
-In May 2026 the experts saw no sign of rebuilding at the enrichment plants. But no inspector has checked, so the US should use the time it has.
+But no inspector has checked. So the US should use the time it has to get a deal.
 
 ### The blockade gives the US something to trade
 

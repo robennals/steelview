@@ -118,10 +118,8 @@ cards:
       kind: barChart
       title: Attitudes to homosexuality and to women working, by country
     citations:
-      - phrase: "Views change"
-        quotes:
-          - id: pew-2020-acceptance-lowest-eastern-europe-middle-east-africa
-            highlight: India also saw a 22-point increase since 2014, the first time the question was asked of a nationally representative sample there.
+      - phrase: 'India''s acceptance rose 22 points from 2014'
+        href: "#chart-attitudes-by-country/views-are-changing"
       - phrase: "people who move may differ from those who stay"
         href: "#chart-attitudes-by-country/people-in-countries-not-migrants"
       - phrase: "Indian pupils at school"
@@ -132,9 +130,10 @@ cards:
             highlight: Only 28% say it would be undesirable to outlaw homosexuality in the UK (compared to 62% of the public as a whole)
     verification:
       status: verified
-      textHash: "a6b4d746792d"
+      textHash: "49e2fa3ac371"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says how fast views in India have changed, which a hostile reader said was missing.'
         - 'Round 7 (review 5, B3, B4), the editor''s decision: the outlook itself is the concern. The text now says the case values Britain''s equal treatment of women and gay people "in itself, not just for its effects on crime or work", so a group that does well on crime, school or work but holds a very different outlook is still within the case''s concern, and that is a value (crux favour-similar-cultures), not a factual claim. Conceded briefly in the text: some such groups do well here, "Indians at school" (Indian pupils'' average Attainment 8 was 59.4 in 2022/23, second only to Chinese, against 44.9 for White British; gcse-by-ethnicity) and "Filipino women in work" (about four in five women born in the Philippines were in work in 2021, against about seven in ten born in the UK, though 75% in the Philippines agreed men have more right to scarce jobs). Indian citizens'' low conviction rate is in the sex-offence card. The examples kept (India, Nigeria) are claimed to differ in outlook only, which the chart shows; no harm is claimed for them.'
         - 'Round 7 (B3): "cultures travel, so these polls are a fair guide" became "part of a culture lasts, so these polls show the gap''s direction here, not its size". Card 2''s studies find immigrants'' children carry part, not all, of the home-country difference, and movers may differ from those who stay, so the polls overstate the gap among people here. The British poll (Henry Jackson Society, 2024) is the one measure taken here and finds the gap still large among British Muslims.'
         - 'New in round 5: the card''s chart (attitudes-by-country) plots Pew Research Center''s 2019 survey of 34 countries, all of them, on two directly measured outlooks: the share saying homosexuality should be accepted (topline Q31: UK 86%, India 37%, Nigeria 7%) and the share agreeing that when jobs are scarce men should have more right to a job (UK 14%, India 79%, Nigeria 70%; "seven in ten or more"). These figures are read off the chart. India and Nigeria are chosen because the ONS names them among the commonest nationalities of arrivals (card 2). Source files saved in reviews/round3/datasets-uk-immigration/www.pewresearch.org/.'
@@ -255,9 +254,10 @@ cards:
         href: "#chart-conviction-rates-by-origin/nationality-not-heritage-or-status"
     verification:
       status: verified
-      textHash: "ce3a41ae510c"
+      textHash: "220a6155375a"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says what the convictions do and do not show.'
         - 'Argue the point (2026-12-22): the caveats are now one passage, and the card ends on why they support limits by country. No facts cut.'
         - 'Round 7 (review 5, B5, W2, W3). (1) "Different outlooks on women can show in how some men treat them" is now stated as the case''s belief ("This case holds"): no source links home-country outlooks to offending. (2) The Pakistani-nationals sentence is cut, as the reviewer proposed and the round-6 brief allowed ("or not at all"): it explained who the figures leave out, not why Pakistani citizens, recent arrivals, are convicted of all offences at 0.81 times the British rate, unadjusted for age. An age-adjusted sex-offence rate for Pakistani nationals would settle it (the Ministry of Justice data the Information Commissioner ordered released; the chart''s detailed-figures-withheld subtlety). (3) The narrowing of the gap while foreign nationals'' share of adults grew by about half is conceded in the text without a reply; sex-offence rates by nationality for 2023–25 would show which groups it came from. (W2) "Across all offences" now qualifies Indians and Chinese. (W3) "The analysts call the Afghan figure uncertain", as The Economist said of "the number".'
         - 'Offending as one sign that some cultures differ in ways that harm Britain: the sex-offence rates by nationality (The Economist''s analysis of Ministry of Justice data, age- and sex-standardised, 2020–22), with the sources'' own concessions in the text: the analysts call the figure "still uncertain", and foreign nationals'' sex-offence rate fell from 1.8 to 2.0 times the British rate in 2012–15 ("about twice") to 1.2 times in 2024.'
@@ -284,9 +284,10 @@ cards:
             highlight: "81% of adults agreed that their local area is a place where people from different backgrounds get along well together"
     verification:
       status: verified
-      textHash: "9fcb4dfca9ed"
+      textHash: "9a3c9badf0bf"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens with its own evidence, and makes the concession once.'
         - 'Round 7 (review 5, B8, W4, W5). (b) The card now leads with women''s work, which follows the outlook card 4 measures, and keeps English second and only for Bangladesh and Pakistan (Census 2021, arrivals before 1991: Bangladesh 24.6%, Pakistan 22.8% cannot speak English well or at all, "about one in four"); English also follows the home country''s language (Iraq, Iran and Nigeria are low on the chart), so it is not offered as a measure of outlook. The commission''s cultural and religious reasons are now in the behaviour card. (W4) "whenever they came" says the women''s figure covers every arrival period. (W5) "Segregation fell" became "every group became more evenly spread across neighbourhoods", which is what the index of dissimilarity measures. (a) The harm is now stated, as the case''s belief: "the more people are part-way through, the less of a common way of life neighbours share". No data link trust or cohesion to the pace of change in an area (the cohesion chart, in extra-charts); this is the crux does-speed-of-arrival-matter, whose cultural-cost position now names it. The residents-at-any-time step follows from the premises: if integration takes decades, faster arrival means more people part-way through.'
         - 'Round 6: merged from the old cards 4 (behaviour) and 6 (integration takes decades), to keep eight cards once the bridge and grooming cards came in. The card''s chart shows both points it names: English among arrivals before 1991 (Census 2021: China 34.8%, Bangladesh and Turkey 24.6%, Pakistan 22.8% cannot speak English well or at all) and women''s work (Census 2021: Bangladesh 28.5%, Pakistan 30.9%, born in the UK 68.5%). Both are read off the chart and carry no pill.'
         - 'Conceded and answered: gaps do close (Pakistani and Bangladeshi employment from 44% to 61%, 2004–2022; segregation down for every group across four censuses, 1991–2021), "but that took decades", which is the card''s point. "The more residents at any time have not yet learned English, found work or mixed with other Britons" follows from the premises: if integration takes decades, faster arrival means more people part-way through it. That speed itself slows integration is not claimed; it is the crux does-speed-of-arrival-matter.'
@@ -306,8 +307,6 @@ cards:
             highlight: The lower migration scenario is symmetric to this, with lower receipts and spending, meaning that borrowing is £19.9 billion higher and debt 3.1 per cent of GDP higher in 2028-29.
           - id: obr-2024-6-1-billion-to-serve-extra-migrants
             highlight: The lower migration scenario has the opposite effect with borrowing and debt £13.1 billion and 2.5 per cent of GDP higher.
-      - phrase: "skilled workers outside health and care pay in far more than they take out over their lives"
-        href: "#chart-lifetime-by-route/skilled-workers-large-net-gain"
       - phrase: "These would be the regions whose outlooks differ most from Britain's, such as Eastern Europe, the Middle East, sub-Saharan Africa and South Asia"
         quotes:
           - id: pew-2020-acceptance-lowest-eastern-europe-middle-east-africa
@@ -324,9 +323,10 @@ cards:
             highlight: But in Nigeria, for example, acceptance of homosexuality is low among Christians and Muslims alike (6% and 8%, respectively).
     verification:
       status: verified
-      textHash: "ba99226ae106"
+      textHash: "1e74962f6b97"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a blind reader found the list of costs longer than the case, so it is shorter.'
         - 'The remedy is the editor''s main reason, at the level its holders argue it: limits on immigration from countries whose cultures differ most, to a pace Britain can integrate; not no immigration; exceptional contributors still come. Which countries, and what limits, are left to the government in one sentence. Cut this round as policy machinery: which countries fall short on which measure, thresholds and weights, limits that rise as groups fare better, data-collection demands, and settlement rules.'
         - 'Costs conceded and answered: (1) economics: the OBR''s March 2024 lower-migration scenario (net migration settling at 115,000 in 2028-29) has borrowing £19.9 billion higher with spending as planned, or £13.1 billion higher if services per person are held; answered with the case''s value ("Britain''s culture is worth that price"). (2) Some who would integrate well are turned away, since a country''s polls do not describe each of its people; the exceptional-contribution route covers only the most able. (3) Which groups: the limits would fall hardest on people from Eastern Europe, the Middle East, sub-Saharan Africa and South Asia (Pew: acceptance of homosexuality lower in Eastern Europe, Russia, Ukraine, the Middle East and sub-Saharan Africa; majorities in the African countries, India, Indonesia, Turkey and Lebanon agree men should have more right to a job; 87% in Pakistan rejected homosexuality in 2013). Answered: the measure is culture, not race or faith, shown by Nigeria, where Christians (6%) and Muslims (8%) alike seldom accept homosexuality.'
         - '"And so on many Muslims": about nine in ten residents born in Pakistan or Bangladesh are Muslim, and four in five born in Iraq or Afghanistan (the chart observation born-in-pakistan-bangladesh-mostly-muslim); Pakistan and Bangladesh differ on most of the measures in cards 3 and 4, and the Middle East is one of the regions Pew finds least accepting. The text names this cost rather than leave a hostile reader to.'

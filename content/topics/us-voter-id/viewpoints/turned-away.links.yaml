@@ -67,9 +67,10 @@ cards:
             highlight: "The Office of the Texas Secretary of State today referred 117 cases to the Office of the Attorney General for investigation of potential noncitizen voting."
     verification:
       status: verified
-      textHash: "a2e4698eecb5"
+      textHash: "d347e44d81c7"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the doubt now comes once, near the end, and is answered.'
         - The federal database can flag only people some federal record shows as non-citizens, so the Texas check shares the blind spot of every count; the card says "only the cases records show" and uses the 0.015% as a ceiling on what records show, not as a count of all non-citizens. No confirmed count of the 117 referrals has been published.
         - "Voice pass (2026-12-21): the heading says \"are found\", because the counts cover only detected votes."
         - "Hostile review (2026-12-21): the Texas check shares the blind spot of every count, so the text now says nobody knows how many are missed."
@@ -104,11 +105,22 @@ cards:
             highlight:
               - "approximately 75% were motor-voter applicants."
               - "at least for some period the DOV did not accept DPOC offered by applicants"
+      - phrase: 'Only 39 were confirmed to have registered between 1999 and 2013, before it took effect'
+        quotes:
+          - id: kansas-district-court-2018-67-noncitizens-found
+            highlight:
+              - 'there are only 39 confirmed noncitizens who successfully registered to vote between 1999 and 2013 when the DPOC law became effective'
+      - phrase: 'nobody knows how many of them had papers they could have shown'
+        quotes:
+          - id: kansas-district-court-2018-little-evidence-on-dpoc
+            highlight:
+              - 'There is no evidence about how many canceled and suspended applicants in fact lack DPOC'
     verification:
       status: verified
-      textHash: "c7e387906734"
+      textHash: "1342a6852602"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): adds the 39 found before the law, and swaps in the stronger concession, that nobody knows how many had papers.'
         - "Voice pass (2026-12-21): cut the 39 non-citizens confirmed before the rule and the court's remark on the cost of fetching papers. \"Probably\" covers all 31,089, since the 99% is the expert's figure for the 14,770. The could-blocked-applicants-have-complied crux covers it."
         - "Hostile review (2026-12-21): the court's three reasons were swapped for the license office's part in it, which rivals raise. \"Thousands\" is 31,089 less 16,802, or 25% of 30,732 on the court's other count (about 7,700 to 14,300)."
   - heading: Texas's ID-number rule for mail ballots cost thousands of voters their vote
@@ -140,9 +152,10 @@ cards:
             highlight: "Texas | 7,976,548 | 621,386 | 533,566 | 85.87 | 527,787 | 98.92 | 9,377 | 1.76 | -3,598 | -0.67 | 5,452,510 | 68.36"
     verification:
       status: verified
-      textHash: "6899e5a7776c"
+      textHash: "31a352c32228"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens with the rule and its cost. The fraud count is now the concession.'
         - The 90% covers one primary; Texas mail voting is limited to groups such as over-65s. Texas's later rejection figures are not split by reason, so the card states the November rate without blaming all of it on the rule. Texas's 2024 rate was 3.5%.
         - "Voice pass (2026-12-21): 12.38% rounded. \"Badly designed\" is the viewpoint's judgment, from the missed field and the fall after envelopes were redesigned."
         - "Hostile review (2026-12-21): cut Georgia. Its rate was lower after the switch than in 2016 and 2018, but higher than its incomplete 2020 count, so \"didn't go up\" was not shown."
@@ -229,9 +242,10 @@ cards:
               - "There is not yet any official data on how many eligible Texas voters like Nel were flagged by SAVE"
     verification:
       status: verified
-      textHash: "430a873c1fdf"
+      textHash: "74fbeb9c3df9"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens on the point of its heading. A blind reader had taken it as a case for records checks.'
         - Not every one of the 56 cancelled is known to be a citizen; they were cancelled for silence, not shown to be non-citizens. Some non-citizens are missed by records too, as in Maricopa County, where licence records wrongly listed eight as citizens.
         - "Voice pass (2026-12-21): \"We think\" now marks the preference for records checks over papers, which no source measures."
         - "Hostile review (2026-12-21): accounts for all 84 people flagged."
@@ -249,15 +263,12 @@ cards:
         quotes:
           - id: just-the-news-2026-house-passes-save-america
             highlight: "Safeguard American Voter Eligibility (SAVE) America Act, which requires individuals to present proof of citizenship to register to vote"
-      - phrase: About 21 million citizens can't easily produce it
-        quotes:
-          - id: umd-cdce-2024-21-million-lack-dpoc
-            highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
     verification:
       status: verified
-      textHash: "9df0c036db1f"
+      textHash: "b5d77f992045"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the evidence in the Kansas card.'
         - 'Holder check (2026-12-22): voting-rights groups accept removing confirmed non-citizens; they object to treating silence as proof (joint comment on North Carolina rules, January 2026; Campaign Legal Center and others, letter to Texas, August 2024). Michigan, under a Democratic secretary of state, does cancel people who do not answer, after its own review of their records.'
         - 'Hostile review (2026-12-21): Texas already let voters fix errors and mailed notices, so these two remedies now ask for more than Texas did. The editor should confirm that silence should not end a registration.'
         - Texas already sent notices before cancelling; the remedy differs by checking fuller records, such as passports, before any notice. Whether silence alone should ever end a registration is listed for the editor.

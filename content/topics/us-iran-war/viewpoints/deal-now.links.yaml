@@ -39,19 +39,16 @@ cards:
         quotes:
           - id: fdd-2026-iran-9-12-months-from-weapon
             highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
-      - phrase: 'In May 2026 the experts saw no sign of rebuilding at the enrichment plants'
+      - phrase: 'That same month, the experts saw no sign of rebuilding at the enrichment plants'
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: 'they have remained destroyed and no reconstruction efforts have been detected.'
-      - phrase: 'one critic of that figure said at least two and a half years'
-        quotes:
-          - id: fdd-2026-iran-9-12-months-from-weapon
-            highlight: 'Any realistic assessment accounting for all these setbacks would place the timeline at two and a half years at least, absent foreign assistance.'
     verification:
       status: verified
-      textHash: "f254835a7eba"
+      textHash: "12a70032b3a0"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens on why the gain will not last. Cut one critic of the US estimate.'
         - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now argues that the delay will not last. Cut: that the experts see no way to make bomb-grade uranium in the known plants, which the visual shows.'
         - 'Hostile review (2026-12-22): reordered, so the estimates come together and the point about rebuilding comes last. Cut two filler sentences.'
         - The three time estimates are all of time to a first weapon, so they are compared like with like. The Institute's "within months" is for a weapon that could not yet go on a missile. The May 2026 estimate is FDD's report of a Reuters story, hence "reportedly"; FDD itself argues the real figure is at least two and a half years. The Pentagon's July 2025 estimate of about two years measured the June 2025 strikes alone, so it is not set beside these.

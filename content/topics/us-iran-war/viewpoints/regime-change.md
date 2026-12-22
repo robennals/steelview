@@ -16,9 +16,9 @@ A UN fact-finding mission found that the government's abuses of women, minoritie
 
 Iranians can't vote this government out. The Guardian Council decides who can run, and in 2024 it approved only six of the more than 80 people who registered to run for president.
 
-Voters did elect a moderate that year, and his government paused a harsher hijab law. But executions more than doubled under him, from an average of 51 a month under the president before him to 135. Another group's monthly count fell sharply once the 2026 war began. But it also found that 35 people were executed over the January protests.
+Voters did elect a moderate that year. But executions more than doubled under him, from an average of 51 a month under the president before him to 135. In 2025, Iran carried out four in five of the world's recorded executions, not counting China.
 
-In 2025, Iran carried out four in five of the world's recorded executions, not counting China. One rights group found that nearly half of those it counted in Iran were for drug offenses.
+Yes, his government paused a harsher hijab law. One rights group found that nearly half of the executions it counted were for drug offenses, and another's monthly count fell sharply once the 2026 war began. But that second group also found that 35 people were executed over the January protests.
 
 ### Iran's rulers also threaten people in other countries
 
@@ -32,7 +32,7 @@ The danger doesn't stop at Iran's borders.
 
 In one large survey, only about one in eight people chose the Islamic Republic as the system they prefer. That was down about seven points in a year. About three in five said they were glad to see it weakened during the war.
 
-The survey was done online, mostly through a tool for getting around censorship, so it may lean against the government. And Iranians are split on American force: about 38% backed military intervention both before and after the war, and about 27% opposed it both times. About two in five called the strikes aggression.
+Yes, the survey was done online, mostly through a tool for getting around censorship, so it may lean against the government. And Iranians are split on American force: about 38% backed military intervention both before and after the war, and about 27% opposed it both times.
 
 But elections also suggest that many have given up on this system. The last two presidential elections had the lowest turnout since the 1979 revolution.
 

@@ -10,7 +10,7 @@ An election only works if the losing side accepts the result. But many Americans
 
 Confidence usually swings to whichever side wins. Before the 2024 vote, the gap between the parties hit a record 56 points, and it narrowed after Republicans won.
 
-But winning doesn't explain everything. In 2026, Republicans held the White House and Congress. Yet one survey found they trusted the honesty of elections less than Democrats did, and another found the parties nearly level. Only 55% of Americans were confident in that second survey.
+But winning doesn't explain everything. In 2026, Republicans held the White House and Congress. Yet one survey found they trusted the honesty of elections less than Democrats did. In another, Republicans' confidence had risen since 2024, but only to 55%.
 
 ### Republicans and Democrats worry about different things
 
@@ -30,11 +30,11 @@ So even a sensible rule can lower trust if one party forces it on the other.
 
 Just over 1% of adult citizens have no photo ID. Many more have a license with an old address, but that doesn't matter if any current photo ID is accepted.
 
-In return, photo ID stops people from voting in someone else's name. In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout.
+In return, photo ID makes it harder to vote in someone else's name. In Northern Ireland, where it was organized, it fell sharply after ID rules and a cleaner voter list came in, with no evidence of lower turnout.
 
-Yes, that is rarely found in the US. One count found about 31 cases between 2000 and 2014, out of more than a billion ballots. And a government study found falls of 2 to 3 points in turnout in two states, though a national study found no clear effect, within about 3 points either way.
+Yes, that is rarely found in the US. A national study found that strict ID laws had no effect on fraud, and no clear effect on turnout, within about 3 points either way. A government study found falls of 2 to 3 points in turnout in two states.
 
-But free ID would make it easier still for the few who don't have one.
+But most people in both parties want photo ID. So a deal that both sides trust probably has to include it.
 
 ### A records check can catch non-citizens that photo ID misses
 
@@ -44,7 +44,7 @@ So states should check their voter lists and each new registrant against those r
 
 Records do miss some people. Arizona's showed everyone licensed before 1996 as a citizen without proof, and eight such non-citizens voted in Maricopa County.
 
-Asking new voters for papers could catch some of them. But 21 million citizens can't easily produce papers. When Kansas demanded them, it held up 31,089 applicants and stopped 28 non-citizens. So we think records should come first.
+Asking new voters for papers could catch some of them. But 21 million citizens can't easily produce papers. When Kansas demanded them, it blocked 31,089 applicants and stopped 28 non-citizens. So we think records should come first.
 
 ### Nobody should be blocked without a chance to answer
 
@@ -58,22 +58,24 @@ So no state should block or cancel anyone because of a flag until that person ha
 
 83% of adults back photo ID, and 80% back two weeks of early voting. That means at least 63% must back both. Each has a majority in both parties.
 
-But backing an idea isn't the same as backing every law. Most Democrats back photo ID, yet more of Georgia's Democrats said its ID law lowered their trust than said it raised it.
+Most Americans would go further than a records check on citizenship. In 2024, 66% of Democrats and 96% of Republicans wanted first-time registrants to provide proof of citizenship. None of these polls asked about a records check, but it asks less of voters, so we think it could win support from both sides too.
 
-Most Americans would go further than a records check on citizenship. In 2024, 66% of Democrats and 96% of Republicans wanted first-time registrants to provide proof of citizenship. A records check asks less of voters than that, but none of these polls asked about one.
+Yes, backing an idea isn't the same as backing every law. Most Democrats back photo ID, yet more of Georgia's Democrats said its ID law lowered their trust than said it raised it. That's why the two parties should write the law together.
 
 ### So both parties should pass ID, citizenship checks and early voting together
 
 We think voting rules passed by one party will often look unfair to the other. A deal that answers each side's main worry has a better chance of being trusted. So Congress should pass three things together, with votes from both parties:
 
 - **Photo ID at the polls.** Accept any current government photo ID, and make it free to anyone who doesn't have one. A voter without ID can cast a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow.
-- **A citizenship check.** Check voter lists and each new registrant against government records. If the records never clear someone, they can show a document, with free help to get one. If they have no document at all, an official can weigh other evidence.
+- **A citizenship check.** Check voter lists and each new registrant against government records. Nobody should be blocked or removed until they've been told and given time to answer. They can answer with a document, with free help to get one, or with other evidence.
 - **Early voting.** Every state should offer at least two weeks. That helps people who can't get to the polls on one day, and gives anyone who arrives without ID time to come back. Three states don't offer it at all.
 
 This isn't a new idea. A commission led by Democrat Jimmy Carter and Republican James Baker also paired photo ID with free cards, though some of its members dissented.
 
-Yes, the deal has costs. Getting a free ID card still means proving who you are and where you live, and records will miss some non-citizens. But asking every new registrant for papers would fall on some of the 21 million citizens without papers in easy reach, and we think that is too high a price.
+Yes, the deal has costs. Getting a free ID card still means proving who you are and where you live. But asking every new registrant for papers would fall on some of the 21 million citizens without papers in easy reach, and we think that is too high a price.
 
-Nor is trust guaranteed. Studies disagree on whether ID rules raise trust. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020. The deal will only work if the losing side's leaders stand by rules their own party voted for.
+We think most people who want papers would accept a records check instead.
+
+Nor is trust guaranteed. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020. The deal will only work if the losing side's leaders stand by rules their own party voted for.
 
 But it answers what each side is most worried about, and we think that gives it the best chance of being trusted.

@@ -68,11 +68,11 @@ cards:
               - overall returns to the country increased sharply following the signing of a returns agreement the same year.
       - phrase: Albanian claims fell from their 2022 peak, and by 2026 they were the lowest since 2012
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
-      - phrase: had both already fallen sharply before the deal
+      - phrase: 'had also both already fallen sharply'
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: available data suggest that such arrivals had already fallen sharply prior to the December 2022 announcement of the agreement. While around 9,000 Albanians arrived by small boat in Q3 2022 (1 July to 30 September), this had fallen to around 1,000 in October, 166 in November, and 28 in December 2022.
-      - phrase: it probably helped keep them low
+      - phrase: 'the deal probably helped keep them low'
         quotes:
           - id: migration-observatory-2025-albania-fall-not-just-deal
             highlight: the deal could be a major driver of continuing low numbers of Albanian small boat arrivals
@@ -84,9 +84,10 @@ cards:
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
     verification:
       status: verified
-      textHash: "e6c7eb94640d"
+      textHash: "2f2306abed9f"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the limits come once, in the middle, and the card ends on the result.'
         - "Hostile review (2026-12-21): most of the fall in claims came before the deal, so the heading now credits the returns only with keeping claims low."
         - 'Voice pass (2026-12-21): "plausibly a major reason" became "probably helped": the source says the deal could be a major driver, so the text says only that it helped, which the timing of refusals, returns and low claims also points to. "That counts every route" is the chart''s single line, the total of all routes. "Few Albanians are in danger at home" is Britain''s own finding: 3% of decisions were grants in 2024, against almost half in 2021 and 2022.'
         - Claims are counted by every route and the source's "major driver" is about boat arrivals, so between them the card covers both. Neither counts Albanians who come without claiming and are not detected.
@@ -124,19 +125,16 @@ cards:
             highlight: In 2022, the share of asylum applications (main applicants) receiving a grant at the initial decision rose to a record high of 76%
           - id: migration-observatory-2026-grant-rate-fell-to-42pc
             highlight: This upward trend ended in 2023, when the percentage of successful applications at the initial decision stage dropped to 67%, declining further to 42% in 2025
-      - phrase: That's partly because danger passed, as in Syria
-        quotes:
-          - id: home-office-2026-syrian-grant-rate-98-to-10pc
-            highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
-      - phrase: A 2022 law that raised the standard of proof may also have played a part
+      - phrase: 'A 2022 law that raised the standard of proof may have played a part'
         quotes:
           - id: migration-observatory-2026-naba-may-cut-grant-rates
             highlight: The decline in overall grant rates may be linked to changes introduced by the Nationality and Borders Act 2022 (NABA), which raised the standard of proof in asylum claims.
     verification:
       status: verified
-      textHash: "3218f76ac1b3"
+      textHash: "b4138be07128"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on refusals, not on the support figure.'
         - "Hostile review (2026-12-21): cut the 2023 change to the grounds for withdrawal, because the rise began before it."
         - 'Voice pass (2026-12-21): "plausibly" became "may", matching the source''s "may be linked". No fact cut.'
         - 76% was a record; the grant rate was 33% in 2018, so 42% in 2025 is above the 2018 level. Most of the fall came within nationalities, notably Afghans, Syrians, Turks and Vietnamese; the text names changed conditions and the higher bar of proof, and a changed mix of cases may also play a part.
@@ -196,7 +194,7 @@ cards:
         - The Bill's adjudicators would not have to be legally qualified, and their chair would be appointed by the Home Secretary. The text backs the Bill to cut delays and also says decisions must be right; whether the new body gets them right is the crux "Whether the new Bill will speed up removals".
         - The last sentence's two counts are from the same year, but the people removed are not only those refused that year, so they are not a removal rate; they show removals have not kept pace with refusals. The 12,568 returns are for a later year.
         - '"That is untested" is the crux: the 2014 reforms were later undone, and in 2017 the Supreme Court stopped "deport first, appeal later".'
-  - heading: Most late claims aren't made on human rights grounds alone
+  - heading: Most late claims to stop removal aren't human rights applications
     visual:
       cite: "#chart-detention-issues/late-claims-not-human-rights-claims,2022-update"
       kind: comparison
@@ -204,13 +202,13 @@ cards:
     citations:
       - phrase: People more often raised asylum claims, medical reports, slavery referrals and fresh claims
         href: "#chart-detention-issues/late-claims-not-human-rights-claims"
-      - phrase: only 5% of detentions for removal after immigration offences involved a human rights application
+      - phrase: 'only 5% involved a human rights application'
         quotes:
           - id: home-office-2021-fewer-detainees-rights-claims
             highlight:
               - "At the same time there has been a decrease in the proportion of detentions during which the person:"
               - "- applied on human rights or other right-based grounds (from 10% to 5%)"
-      - phrase: An asylum claim can argue a risk that the ECHR also covers. But it's judged under the Refugee Convention
+      - phrase: 'an asylum claim can argue a risk that the ECHR also covers. But it''s judged under the Refugee Convention'
         quotes:
           - id: house-of-commons-library-2025-article-3-claims-via-asylum
             highlight:
@@ -224,15 +222,17 @@ cards:
         quotes:
           - id: lord-wolfson-2025-stringent-regime-outside-echr
             highlight: I consider it would be prudent to consider withdrawal from ECAT and, at least, significantly amend the Modern Slavery Act 2015
-      - phrase: "They came up in 16% of the same detentions in 2019"
+      - phrase: 'people held for removal after immigration offences raised at least one issue in 73% of detentions'
         quotes:
-          - id: home-office-2021-more-detainees-referred-modern-slavery
-            highlight: "referred as a potential victim of modern slavery (from 3% to 16%)"
+          - id: home-office-2021-73pc-detainees-raised-issue
+            highlight:
+              - 'Most people detained following immigration offences were recorded as having raised one or more of the issues in detention (73% in 2019)'
     verification:
       status: verified
-      textHash: "f983b0badaa1"
+      textHash: "d61e799bb0ce"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): the old heading claimed more than the figures show. The new one matches what the Home Office counted.'
         - "Hostile review (2026-12-21): the 5% is a floor, so the heading no longer says that few people make human rights claims. The 16% for slavery referrals is back, because it covers the same detentions as the 5%. Cut the 86% released after a rights-based claim, since most people who raised any issue were released."
         - 'Voice pass (2026-12-21): no fact cut. The 5% is for 2019 and people detained after immigration offences.'
         - The chart counts issues raised, not what caused a release; the Home Office says it cannot say anyone was released because of an issue. The 2019 data cover people detained after immigration offences, not foreign offenders, who raise different issues.
@@ -299,30 +299,26 @@ cards:
         - Either side can end the police cooperation part on twelve months' notice for any reason; leaving the ECHR gives the EU a stated ground. Wolfson judges the consequences "more likely to be political than legal".
   - heading: So Britain should refuse weak claims fast, rewrite appeals, and stay in the ECHR
     citations:
+      - phrase: 'limit visas for countries that won''t take their people back'
+        quotes:
+          - id: home-office-2025-visa-penalties-and-family-returns
+            highlight:
+              - 'We will act against countries who fail to co-operate with the return of their citizens, including through imposing visa penalties'
+      - phrase: 'remove families who have a safe home country, as the government plans'
+        quotes:
+          - id: home-office-2025-visa-penalties-and-family-returns
+            highlight:
+              - 'including families who have a safe home country they can return to'
+      - phrase: 'six in ten small-boat arrivals since 2018 who got a decision were granted protection'
+        href: "#chart-small-boat-decisions/small-boat-claims-mostly-granted"
       - phrase: 'studies in the EU found that formal returns deals did little to raise returns'
         quotes:
           - id: migration-observatory-2026-return-deals-little-effect
             highlight: A formal deal, however, is neither sufficient nor necessary to ensure a high number of returns. Several studies have found they had little to no effect on overall return rates in the EU.
-      - phrase: the two largest groups now crossing
-        quotes:
-          - id: home-office-2026-eritreans-top-boat-nationality
-            highlight: Eritreans were the most common nationality arriving by small boat in the YE June 2026, with 5,875 arrivals
-          - id: home-office-2026-top-5-nationalities-two-thirds
-            highlight: The top 5 most common nationalities (Eritrean, Sudanese, Afghan, Somali, and Iranian) arriving on small boats in the YE June 2026
-      - phrase: most of whom are granted protection
-        quotes:
-          - id: home-office-2026-sudan-eritrea-highest-grant-rates
-            highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
       - phrase: 'Britain now gives most new refugees only 30 months'' protection, renewed only if it''s still unsafe to go home'
         quotes:
           - id: home-secretary-2026-30-month-protection
             highlight: Under these changes, adults and accompanied children claiming asylum from today will receive a 30-month period of protection, if granted. At a 30-month review, refugees with a continuing need of sanctuary will have their protection renewed, while those whose countries are now deemed safe will be expected to return home.
-      - phrase: After Syria's government fell, the share of Syrians granted protection dropped from 98% to 10% in a year
-        quotes:
-          - id: home-office-2026-syrian-grant-rate-98-to-10pc
-            highlight: The grant rate for Syrian nationals has decreased substantially, from 98% in the YE June 2025 to 10% in the latest year.
-          - id: migration-observatory-2026-syrian-arrivals-down-67pc
-            highlight: the fall of the Assad regime in December 2024
       - phrase: 'leaving the ECHR wouldn''t let it send them back either'
         quotes:
           - id: lord-wolfson-2025-refugee-convention-non-refoulement
@@ -330,9 +326,11 @@ cards:
               - 'no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened'
     verification:
       status: verified
-      textHash: "46f98843c11d"
+      textHash: "eb1c12e8dd49"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a hostile reader found that the plan never said how returns would rise. These are the two steps the government set out in November 2025.'
+        - 'Argue the point (2026-12-22): uses the same figure for small boats as the other viewpoints.'
         - 'Argue the point (2026-12-22): the limits took up most of the card. They are now one passage with an answer. Cut: why the Albania deal worked, which its own card covers.'
         - "Hostile review (2026-12-21): the plan now covers slavery referrals, which the text calls more common than human rights claims. For the editor: tightening that law is a position added here; whether to leave the trafficking treaty is still open. The 30-month rule is now described as current policy."
         - 'Voice pass (2026-12-21): "plausibly" became "probably helped" (see the Albania card). No fact cut.'

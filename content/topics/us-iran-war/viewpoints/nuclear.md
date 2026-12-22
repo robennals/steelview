@@ -14,11 +14,11 @@ In May 2025, US intelligence judged that Iran was probably less than a week from
 
 ### Iran had hidden weapons work before, so its word wasn't enough
 
-Before 2004, Iran ran a secret program of weapons-related work, and it later hid the evidence.
+Before 2004, Iran ran a secret program of weapons-related work, and it later hid the evidence. Since 2021, Iran had stopped allowing the extra visits that could catch hidden work. So in 2025 inspectors said they couldn't assure the world that Iran's program was peaceful.
 
-Inspectors couldn't settle whether that work was over. In 2025 they found no sign that an organized weapons program was still running. But they also said they couldn't assure the world that Iran's program was peaceful. Since 2021, Iran had stopped allowing the extra visits that could catch hidden work.
+Yes, those inspectors found no sign that an organized weapons program was still running, and US intelligence judged in 2025 that Iran wasn't building a bomb.
 
-US intelligence judged in 2025 that Iran wasn't building a bomb. But it also said that pressure on Iran's leader to build one had probably grown. After the June 2025 strikes, Iran refused to let inspectors into key sites, and US intelligence judged that it meant to rebuild.
+But US intelligence also said that pressure on Iran's leader to build one had probably grown. After the June 2025 strikes, Iran refused to let inspectors into key sites, and US intelligence judged that it meant to rebuild. The world couldn't just trust what Iran said.
 
 ### A nuclear bomb could make Iran even more dangerous
 
@@ -30,11 +30,13 @@ Other countries might want a bomb too. In 2018, Saudi Arabia's crown prince said
 
 ### The strikes set Iran back, but it could rebuild
 
-The June 2025 strikes destroyed Iran's main enrichment plants. The same nuclear experts judge that a first bomb would now take Iran more than a year, up from months.
+Iran can rebuild, and past strikes on nuclear sites have delayed programs only modestly. Before the 2026 war, US intelligence judged that Iran meant to rebuild, and it had already rebuilt work on at least one site that the experts link to the weapon itself.
 
-But past strikes on nuclear sites have delayed programs only modestly. Before the 2026 war, US intelligence judged that Iran meant to rebuild, and it had already rebuilt work on at least one site that the experts link to the weapon itself. Inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025.
+Yes, the strikes did real damage. The June 2025 strikes destroyed Iran's main enrichment plants, and the 2026 war hit four to seven sites linked to weapons work. The same nuclear experts judge that a first bomb would now take Iran more than a year, up from months.
 
-The 2026 war hit four to seven sites linked to weapons work, including that one. US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
+US intelligence reportedly found that this war didn't set Iran back any further, but the experts say that doesn't fit the visible damage.
+
+But a year isn't long. And inspectors have never seen a fourth enrichment plant, which Iran declared in June 2025.
 
 ### Inspectors don't know where Iran's 60% uranium is
 

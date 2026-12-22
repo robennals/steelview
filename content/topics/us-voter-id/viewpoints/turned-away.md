@@ -18,23 +18,25 @@ An ID check also misses most other kinds of fraud. Of 20 notable cases since 187
 
 Non-citizens do sometimes vote, but that is rarely found either. When states have checked their records, they have found between about 2 and 22 non-citizen votes per million ballots. In 2024, Iowa found 35 among more than 1.6 million ballots. One of its congressional races that year was won by 798 votes.
 
-These are only the cases that records show, and nobody knows how many they miss. A much bigger check also found few. When Texas checked all 18 million people on its list against federal records, it flagged about 0.015% of them, and some of those were later shown to be citizens. It referred 117 cases for possible non-citizen voting.
+When Texas checked all 18 million people on its list against federal records, it flagged about 0.015% of them, and some of those were later shown to be citizens. It referred 117 cases for possible non-citizen voting.
+
+Yes, these are only the cases that records show, and nobody knows how many they miss. But we don't think a guess justifies blocking citizens.
 
 ### In Kansas, demanding papers blocked far more citizens than non-citizens
 
-Kansas tried demanding citizenship papers. It blocked 31,089 applicants who didn't show them in time, about one in eight new registrations. The law stopped 28 non-citizens.
+Kansas tried demanding citizenship papers. It blocked 31,089 applicants who didn't show them in time, about one in eight new registrations. The law stopped 28 non-citizens. Only 39 were confirmed to have registered between 1999 and 2013, before it took effect.
 
 Nearly all of the people blocked were probably citizens. Of the 14,770 still suspended in 2016, even the figures from the state's own expert implied that more than 99% were citizens.
 
-Some of this was bad administration. Many had applied at the license office, which for a time didn't always accept the papers people offered. But thousands who applied in other ways were blocked too.
+Yes, nobody knows how many of them had papers they could have shown. Many had applied at the license office, which for a time didn't always accept the papers people offered. But thousands who applied in other ways were blocked too.
 
 ### Texas's ID-number rule for mail ballots cost thousands of voters their vote
 
-One count found 491 alleged cases of absentee ballot fraud since 2000. That is more than any other kind, but still few over about 12 years. Texas now asks for an ID number on mail ballots, but its rule was badly designed.
-
-In the first primary under the new rule, Texas rejected about 12% of mail ballots, mostly because the ID number was missing or didn't match. Many voters missed a field under the envelope flap. About 90% of the 30,000 people whose application or ballot was rejected didn't vote another way.
+Texas now asks for an ID number on mail ballots. In the first primary under the new rule, Texas rejected about 12% of mail ballots, mostly because the ID number was missing or didn't match. Many voters missed a field under the envelope flap. About 90% of the 30,000 people whose application or ballot was rejected didn't vote another way.
 
 By that November, after counties redesigned envelopes and explained the rule to voters, the rate was 3.4%. That was still about twice the 2018 rate.
+
+Yes, some mail-ballot fraud happens. One count found 491 alleged cases of absentee ballot fraud since 2000. That is more than any other kind. But it's few over about 12 years, and far fewer than the voters this rule stopped in one primary.
 
 ### These rules fall harder on some citizens than others
 
@@ -46,11 +48,11 @@ Yes, a national study found no fall for any group, and no clear effect overall, 
 
 ### States shouldn't cancel a registration just because a record flags it
 
-Where reviews give a reason, non-citizens got onto the lists through mistakes by clerks or by the non-citizens themselves. We think checking records is a better way to catch those mistakes than demanding new voters' papers.
-
-But many of the people flagged by records checks are citizens. In Texas, 578 of the 2,724 people flagged later proved they were citizens, 506 of them because passport records reached the database only after the first check.
+Many of the people flagged by records checks are citizens. In Texas, 578 of the 2,724 people flagged later proved they were citizens, 506 of them because passport records reached the database only after the first check.
 
 In Denton County, Texas, 84 people were flagged. Of those, 14 proved they were citizens, and another 14 had said on their forms that they weren't. The other 56 were canceled because they didn't answer a notice. There's no official count of how many of the 56 were citizens.
+
+Yes, some of the people flagged aren't citizens. Where reviews give a reason, non-citizens got onto the lists through mistakes by clerks or by the non-citizens themselves. But a flag is only a reason to look again. It doesn't prove that someone isn't a citizen.
 
 ### So keep the sworn statement, and check records fairly
 
@@ -64,4 +66,4 @@ Where states ask for ID at the polls, voters without it should be able to sign a
 
 Where states ask for an ID number on a mail ballot, the space for it should be easy to see, and any of the voter's ID numbers should count. Officials should contact voters about a missing or mismatched number while there's time to fix it.
 
-And Congress should not pass the SAVE America Act, which would require proof of citizenship to register. About 21 million citizens can't easily produce it.
+And Congress should not pass the SAVE America Act, which would require proof of citizenship to register. Kansas showed how many citizens that can block.
