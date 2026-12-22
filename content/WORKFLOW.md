@@ -541,7 +541,7 @@ holder of that view would find it better argued than their own version
   doubter would. Check each finding yourself before passing it on: drop any
   the text or its evidence already answers, or that fails the brief's four
   tests. Rewrite the viewpoint from the rest, keeping the viewpoint's stance:
-  a finding that only disputes its values goes to the cruxes. **No fix makes a
+  a finding that only disputes its values or assumptions goes to the cruxes. **No fix makes a
   card longer:** cut something weaker to make room, or split the card if it
   makes two points. A fix must not drop the viewpoint's main reason. Where the evidence cannot carry the main reason as fact, state it
   as the viewpoint's value or belief, concede what the data shows, and flag
@@ -561,6 +561,13 @@ holder of that view would find it better argued than their own version
   shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
+- **Never fill a gap with a position its holders don't hold.** Before a review
+  finding changes what a viewpoint asks for, find what two or three real
+  advocates say they want, and give the editor their words with the change. If
+  they differ, take the most common position or leave the point open. If the
+  gap is something they assume ("Iran would reopen the strait if America
+  offered more"), say in the text what they expect, and send the disagreement
+  to a crux.
 - **Leave definitions to the legend.** Where a step would define a term its
   chart draws, give the chart's line a `glossary` entry instead.
 - **The agent proposes; the human decides** on every change of argument.
@@ -699,6 +706,15 @@ be.
   and the conclusion follows. A reader who rejects the viewpoint's values has
   found a crux, not a weakness. Report it as a candidate crux, and do not ask
   for the stance to change.
+- **Nor is a different assumption.** Viewpoints also differ over what would
+  happen, how people would respond, how hard something would be, or what
+  nobody has measured. "Iran would reopen the strait if America offered more"
+  is such an assumption. If its holders really believe it and the evidence
+  doesn't rule it out, report it as a candidate crux, and do not ask for a
+  remedy that works without it. It is a fault only if:
+  - the evidence contradicts it;
+  - the text states it as fact, rather than as what its holders expect;
+  - the argument needs it and the text never says so. The fix is to state it.
 - **Read first, in full:** in `AUTHORING.md`, [The bar](AUTHORING.md#the-bar),
   [Lead with the data](AUTHORING.md#lead-with-the-data),
   [Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow),
@@ -743,8 +759,9 @@ be.
 - **Review the summary, the remedy and the charts too.** Report a fault in
   the summary under "Summary". A remedy that does not meet the problem the
   viewpoint sets out is a fault for the editor to decide, not one to reword:
-  say what is missing. A slip in a chart's own observation is reported
-  beside the finding it affects.
+  say what is missing. First check that the gap isn't an assumption its
+  holders make, which is a crux. A slip in a chart's own observation is
+  reported beside the finding it affects.
 - **Reply** with findings in two groups, most damaging first within each:
   **breaks the argument** (a step the conclusion needs does not hold, or the
   evidence cuts against it) and **wording** (the step holds, but a sentence
