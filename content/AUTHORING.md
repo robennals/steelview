@@ -603,7 +603,7 @@ table and the line styles below.
 | **More than about four lines** | `smallMultiples`, or readings behind "Show as" | one plot of crossing lines |
 | **Change between two dates across many items** (each country, 2019 and 2025) | `barChart` with `series` and `style: dumbbell` | a line per item |
 | **Comparing or ranking items at one time** | horizontal bars (`barChart` or `comparison`), ranked by value; items with an order of their own (age bands, arrival decades, income levels) keep it, `sort: none` | a line, which implies the items lie on a continuum |
-| **Two measures for each item** | paired bars in one unit; `scatterPlot` when the question is whether the two go together | two charts the reader must line up by eye |
+| **Two or three measures for each item, or the same question asked of each group** (both parties' support for each policy) | `barChart` with `series` and `style: dumbbell`, one row per item, so what is compared sits side by side; paired bars when each measure is a size counted from zero; `scatterPlot` when the question is whether the two go together | two charts the reader must line up by eye |
 | **Parts of a whole at one time, or across groups** | `compositionBar` | a pie |
 | **Estimates with uncertainty, or counters that disagree** | `estimateRange` | bars of the central figures |
 | **Where something happens**, when the geography itself matters | `map`; otherwise ranked bars | a map that only decorates a ranking |
@@ -645,6 +645,40 @@ did not change: a presidential-turnout series that changes source in 2017
 does not dash the parliamentary line beside it. A break is a change in how
 something is measured; a part year or a provisional figure is not one, and is
 a point `status` instead.
+
+<a id="chart-emphasis"></a>
+### Draw what the reader should see
+
+**Plot the quantity the claim is about.** If the point is that votes got
+closer and then flipped, plot the margin, not two lines of totals. Keep the
+totals as another reading.
+
+**Draw a threshold as a line, not a row.** A limit, a target or the votes a
+bill needs is a `reference` (`{value: 60, label: '60 needed to end debate'}`)
+on the comparison, bar chart or series reading. It is drawn across every value
+and listed in the table. A row or a second flat line for it looks like data.
+
+**Highlight one thing, or nothing.** `highlight` turns a row strong blue and
+every other row pale, so use it only for the row the chart is about. A small
+group that shares one property the chart is about may be highlighted together.
+If no row matters more than the others, leave it out.
+
+**A colour means one thing everywhere.** Lines and measures take the shared
+colours in order. Set `color` only when a colour has a meaning of its own:
+
+- `blue` for US Democrats and `red` for Republicans, on every chart that
+  compares them, with `grey` for everyone together.
+- `grey` for a line that is there only as context, when the chart is about
+  another line: other countries beside the UK. The lines an observation
+  compares are never grey.
+
+The chart names lines at their ends, and shows a legend only where the names
+do not fit, or a line has a glossary term or its own range. Keep line names
+short, about 20 characters, so they fit. Areas and bars are flat colour;
+patterns appear only in print and high-contrast themes.
+
+**Print each number once.** Do not set `shareTotal` on values that are already
+percentages of the whole (the build rejects it).
 
 Time series use `series`. Snapshot bars use `comparison`, with a `title`, `description`, `unit` (`count`, `percent`, `pounds`), `valueLabel`,
 numbered `sources`, and `items` containing `label` and `value`. Optional `highlight`
@@ -1094,7 +1128,7 @@ is the file's name.
 | `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks |
 | `map` | one dataset over a preset's areas, drawn both in real shapes and as tiles from one legend, with a Map / Tiles / Table switch; shaded by a number or by a category. `preset: us-states`, `europe`, `uk-regions` or `world`; `default: map` (the default) or `tiles` picks the view shown first, which is also what a reader without JavaScript sees beside the table. Optional enlarged `insets` for the real-shape view, for a single small area a reader must see at once; both views already zoom to an area when it is clicked, so a world map needs none. See "A map draws every area twice" below |
 | `tileMap`, `geoMap` | older spellings of `map`, still accepted: `tileMap` with `map: us-states`, `europe-countries` or `uk-regions` is a `map` with `default: tiles`; `geoMap` with `regions: world`, `europe` or `uk-itl1` is a `map` with `default: map` (`uk-itl1` is `uk-regions`). New figures use `map` |
-| `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for exactly two, a `dumbbell`; never stacked; a row may carry a `detail` |
+| `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail` |
 | `compositionBar` | the parts of a whole, one bar per row; a row from another counter cites its own `source` (or `sources`); the parts must add up (`unit: percent`, or a row `total`) |
 | `estimateRange` | estimates with ranges; omit `high` for "at least", `low` for "at most" or an upper confidence bound quoted alone (drawn as a short dashed tail, and not called "includes no effect" unless the bound settles it), `estimate` for range only; `nullValue: null` for costs; `itemLabel` heads the row column (default "Estimate"); a row prints its name, the plot and its central estimate (or its range, if that is all there is), and opens to show the `year`, full interval, `asPublished`, `note` and sources; with a fixed `domain`, marks past it sit at the edge with an arrowhead; an `about` estimate is drawn hollow. `axis: log` spaces multiples by ratio (needs a positive `nullValue`, 1 for ratios). With `switchGroups`, the rows' `group`s become a dropdown named `groupLabel` that shows one group at a time — several comparisons on one measure in one chart — while the table lists every row; `defaultGroup` picks the first shown, and `pointLabel` renames the dot in the key |
 | `sliceExplorer` | tidy `rows` × `dimensions` × `measures` that a reader breaks down, filters and splits (votes by roll call × party × position); a dimension that must never be added together — separate votes or polls — is `combinable: false`. Every row is also listed under "All N rows of the data" |
@@ -1327,13 +1361,14 @@ key figure, a tile) use the short form, "at least 159".
 **Two measures per row are paired, never stacked.** A `barChart` with
 `series` gives each row `values` by series key — every key, `null` where the
 source publishes no figure (it prints "—" and draws nothing). Paired bars
-sit one under another, each from zero, the series told apart by fill
-pattern as well as colour; a `dumbbell` draws a ring for the first measure
-and a disc for the second, joined by a line, and suits a before-and-after.
+sit one under another, each from zero, with each figure at the end of its
+bar; a `dumbbell` draws a ring for the first measure, a disc for the second
+and a diamond for a third, joined by a line. It suits a before-and-after, or
+one question asked of several groups.
 When the measures' dates differ by row, a dumbbell row labels its ends by
 series key (`labels: { earlier: 1958, latest: 1964 }`), shown before each
-figure and in the table. Each figure is printed on its own line after its
-series' mark; the table has one column per measure. Rows keep the order
+figure and in the table. A dumbbell's figures sit side by side, each after its
+measure's mark; the table has one column per measure. Rows keep the order
 written unless `sort: value`, which ranks by the first series. Values may be
 qualified; a range in a dumbbell is a capsule from low to high.
 
@@ -1485,10 +1520,10 @@ coding it as a number, which would imply a false order:
 ```
 
 Category ids and marks are unique, and every area names one of the
-`categories`. Fills and patterns follow the list order, so put the category the
+`categories`. Fills follow the list order, and each tile prints its category's mark, so put the category the
 figure is about first. A large remainder that is not the point of the figure
 ("Not on the list", 38 states) takes `quiet: true`: a plain neutral fill, so it
-recedes instead of taking the loudest pattern. A map has at most one.
+recedes instead of taking a strong colour. A map has at most one.
 
 **A map draws every area twice.** Each preset is a set of areas with a tile
 and a shape apiece, and both views draw all of them, so a reader can always
@@ -2573,7 +2608,7 @@ them.
 | At most six key figures | `lib/content/validate.ts` (F8) |
 | Map areas belong to the preset (the US territories and the world's small states included), insets enlarge an area the map draws, breaks ascend, and a gap among the areas drawn is explained in `note` | `lib/content/validate.ts` (F9) |
 | Bars (a range's high end included) fit `domainMax`; composition rows use known categories, have no negative part and total more than zero; estimates run low ≤ estimate ≤ high inside `domain` | `lib/content/validate.ts` (F10) |
-| A bar chart's rows give `value`, or with `series` a `values` map naming every series (`null` for none) and at least one number; `style` only with `series`; a dumbbell has exactly two series and only it labels ends, by series key | `lib/content/schema.ts`, `lib/content/validate.ts` (F10, `pairedBarErrors`) |
+| A bar chart's rows give `value`, or with `series` a `values` map naming every series (`null` for none) and at least one number; `style` only with `series`; a dumbbell has two or three series and only it labels ends, by series key | `lib/content/schema.ts`, `lib/content/validate.ts` (F10, `pairedBarErrors`) |
 | A slice explorer's rows name every dimension, no combination twice, values within a dimension's `values` (each used), numbers for measures; its defaults exist, never split by a `combinable: false` dimension or pick two of its values, and draw at least one bar | `lib/content/validate.ts` (`sliceErrors`) |
 | Small-multiple panels have unique names and points that run forwards across the figure's coverage, or their own inside it; the figure's coverage is the union of the panels' own | `lib/content/validate.ts` (`smallMultiplesErrors`) |
 | A composition row sums to its `total`, or to 100 with `unit: percent`, within half a unit in each part's last published place | `lib/content/validate.ts` (F10, `compositionSumError`) |
