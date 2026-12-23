@@ -79,7 +79,7 @@ cards:
       kind: estimateRange
       title: Conviction rates for nationalities that claim asylum
     citations:
-      - phrase: The Economist did, and found Afghans were convicted of sex offences at seven times the British rate
+      - phrase: 'The Economist allowed for age and sex, and still found Afghans were convicted of sex offences at seven times the British rate'
         quotes:
           - id: telegraph-2026-afghans-seven-times-sex-crime-rate
             highlight: After population numbers had been taken into account, and the statistics standardised for age and sex, the rate of sex crimes committed by Afghans was seven times that of people who described themselves as British, the analysis showed.
@@ -87,7 +87,7 @@ cards:
         quotes:
           - id: telegraph-2026-sex-crime-figure-uncertain
             highlight: 'However, The Economist said the number was "still uncertain", adding: "It may be skewed by a few serial offenders, by quirks in reporting and detection rates for such crimes."'
-      - phrase: In 2021, Iraqi, Afghan and Iranian citizens were cautioned or convicted at between four and six and a half times the British rate, though Syrians were close to it
+      - phrase: 'Iraqi, Afghan and Iranian citizens were cautioned or convicted at between four and six and a half times the British rate'
         href: "#chart-conviction-rates-asylum-nationalities/asylum-nationalities-all-offences"
       - phrase: No statistics record who had claimed asylum
         quotes:
@@ -99,11 +99,16 @@ cards:
         quotes:
           - id: home-office-2026-top-5-nationalities-two-thirds
             highlight: "The top 5 most common nationalities (Eritrean, Sudanese, Afghan, Somali, and Iranian) arriving on small boats in the YE June 2026"
+      - phrase: 'Syrians were close to the British rate'
+        href: "#chart-conviction-rates-asylum-nationalities/asylum-nationalities-all-offences"
     verification:
       status: verified
-      textHash: "01bc194d8cbb"
+      textHash: "3aa714884c37"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): answers its concession before turning to the choice.'
+        - 'Argue the point (2026-12-22): says the first figure is before allowing for age or sex.'
+        - 'Argue the point (2026-12-22): the caveats were spread through the card. They are now in one passage after the evidence. No facts cut.'
         - 'Hostile review (2026-12-21): the figures leave these groups out; the card no longer says none exist.'
         - "Hostile review (2026-12-21): the text now says that the two largest groups crossing are not in the figures, and that the age-adjusted analysis is The Economist's own."
         - 'Voice pass (2026-12-21): the text now gives the year (2021) and says outright that the data can''t show how often asylum seekers themselves offend. No fact was cut.'
@@ -121,27 +126,7 @@ cards:
             highlight: most small boat migrants travel through the EU before reaching beaches in Northern France
           - id: migration-observatory-2026-shift-to-belgium-departures
             highlight: In the first half of 2026, there was a shift towards more small boats leaving from Belgium
-      - phrase: bars countries from sending refugees back to danger
-        quotes:
-          - id: lord-wolfson-2025-refugee-convention-non-refoulement
-            highlight: no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
-      - phrase: punishing them for entering illegally
-        quotes:
-          - id: kirsten-mcconnachie-2025-article-31-no-penalties
-            highlight: “Contracting States shall not impose penalties, on account of their illegal entry or presence, on refugees”
-      - phrase: if they came directly from danger
-        quotes:
-          - id: kirsten-mcconnachie-2025-crown-argued-narrow-reading
-            highlight: the phrase ‘coming directly’
-          - id: legislation-gov-uk-2022-naba-s37-coming-directly
-            highlight: come to the United Kingdom directly from a country where their life or freedom was threatened
-      - phrase: Since 2022, British law has said that a refugee who stopped in another country didn't come directly, unless they couldn't reasonably have claimed there
-        quotes:
-          - id: legislation-gov-uk-2022-naba-s37-coming-directly
-            highlight: (1) A refugee is not to be taken to have come to the United Kingdom directly from a country where their life or freedom was threatened if, in coming from that country, they stopped in another country outside the United Kingdom, unless they can show that they could not reasonably be expected to have sought protection under the Refugee Convention in that country.
-          - id: legislation-gov-uk-2022-naba-s37-in-force-june-2022
-            highlight: S. 37 in force at 28.6.2022
-      - phrase: The UN refugee agency says that misapplies the treaty
+      - phrase: 'the UN refugee agency reads the Refugee Convention, a UN treaty, more generously than British law does'
         quotes:
           - id: kirsten-mcconnachie-2025-few-reach-uk-directly
             highlight: This approach was described by UNHCR as a “fundamental misapplication of Article 31(1)”.
@@ -153,9 +138,10 @@ cards:
             highlight: "the percentage of successful applications at the initial decision stage dropped to 67%, declining further to 42% in 2025"
     verification:
       status: verified
-      textHash: "1a1c5808f9e7"
+      textHash: "22d666ebfa4e"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): cut the detail on Article 31 and section 37, which took half the card and did not help its point.'
         - "Hostile review (2026-12-21): the EU-wide grant rate replaced the rate for Afghans alone, which was one of the highest."
         - 'Voice pass (2026-12-21): no fact cut. "What matters most is keeping refugees out of danger" is the holder''s reading of the Convention, set against UNHCR''s; in 1999 an English court held that "some element of choice is indeed open to refugees".'
         - The EU's 39% counts everyone who got a decision; Britain's 42% counts main applicants. On the same basis as the EU, Britain's rate was 40.6%, France's 40.0% and Belgium's 29.7% (recognition-2025).
@@ -170,23 +156,24 @@ cards:
         href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
       - phrase: For claims made from 2015 to 2022, the number of recorded returns was between a third and just over half the number of refusals
         href: "#chart-refused-cohorts/fewer-refused-recorded-leaving"
-      - phrase: Some people also leave without being recorded
+      - phrase: 'some people also leave without being recorded'
         quotes:
           - id: migration-observatory-2026-unrecorded-departures
             highlight: Some departures will not have been recorded for reasons other than overstaying
-      - phrase: An asylum appeal takes over a year on average
+      - phrase: 'an asylum appeal takes over a year on average'
         quotes:
           - id: ministry-of-justice-2026-appeals-take-65-weeks
             highlight: The mean time for Asylum/Protection was 72 weeks
-      - phrase: In 2019, half of all attempts to enforce a return were cancelled, up from a tenth in 2013. That rise was mostly due to last-minute asylum claims and legal challenges
+      - phrase: 'in 2019, half of all attempts to enforce a return were cancelled, up from a tenth in 2013. That rise was mostly due to last-minute asylum claims and legal challenges'
         quotes:
           - id: migration-observatory-2026-legal-challenges-cut-returns
             highlight: A report from the National Audit Office showed that 52% of enforced return attempts were cancelled in 2019, up from 11% in 2013 – a rise the authors say is “mostly explained” by last-minute asylum claims and legal challenges.
     verification:
       status: verified
-      textHash: "e4ce86dab8d8"
+      textHash: "078be642b212"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the point, not on the other legal challenges that could remain. Those are why the next card argues for leaving the ECHR.'
         - 'Hostile review (2026-12-21): the source does not show how much higher the real figure is, so the card no longer says it is higher.'
         - "Hostile review (2026-12-21): the text now says that a bar would not stop other legal challenges. Slavery referrals are one of them; whether this plan would change the slavery law is for the editor."
         - 'Voice pass (2026-12-21): no fact cut; the periods are now given latest first, with the comparison after.'
@@ -207,27 +194,32 @@ cards:
         quotes:
           - id: home-office-2025-fnos-stay-on-article-3
             highlight: we see examples of foreign national offenders who are being allowed to stay in the UK on the basis of an Article 3 protection claim, despite committing serious criminal offences in the UK
-      - phrase: Published counts of cases blocked on ECHR grounds are small
+      - phrase: 'published counts of cases blocked on ECHR grounds are small'
         quotes:
           - id: house-of-commons-library-2025-31400-fnos-removed
             highlight: The 1,000 foreign criminals able to block deportation on ECHR grounds alone represent 3% of that figure.
           - id: home-office-2021-fewer-detainees-rights-claims
             highlight: "- applied on human rights or other right-based grounds (from 10% to 5%)"
-      - phrase: leave out people who argue, in an asylum claim, that removal would put them in danger
-        quotes:
-          - id: house-of-commons-library-2025-article-3-claims-via-asylum
-            highlight:
-              - In the UK, people who argue that their removal would expose them to such treatment usually claim asylum.
-              - The asylum system is the primary mechanism for dealing with cases that might otherwise be covered by Article 3.
       - phrase: could face crippling legal challenges and would likely be ruled incompatible
         quotes:
           - id: lord-wolfson-2025-legislation-within-echr-limited
             highlight: any legislation that sought to provide meaningful mitigations or solutions to these problems would face significant and potentially debilitating litigation (including in the UK) and would likely be held incompatible with the ECHR
+      - phrase: 'The European Court of Human Rights also stopped the removal of three people to Rwanda in 2022'
+        quotes:
+          - id: home-secretary-2022-ecthr-halted-three-rwanda-removals
+            highlight:
+              - 'it prohibited the removal of three of those on last night’s flight'
+      - phrase: 'no asylum seekers were ever sent there'
+        quotes:
+          - id: home-office-2024-only-four-volunteers-sent-rwanda
+            highlight:
+              - 'only four volunteers and no asylum seekers were sent to Rwanda'
     verification:
       status: verified
-      textHash: "64cec0180c4b"
+      textHash: "90a3e4170193"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): a hostile reader pointed out that asylum claims are judged under the Refugee Convention, so they are not hidden ECHR cases. The Rwanda removals are a clearer example.'
         - "Hostile review (2026-12-21): cut the 86% of people released after a rights-based claim, because in 2019 people who raised any issue were released 94% of the time."
         - 'Voice pass (2026-12-21): the heading now makes one point; the legal challenge to reform from inside is in the text. "Shouldn''t be here" is the holder''s judgment. The cases counted are the 1,000 foreign offenders who blocked deportation on ECHR grounds alone and the 5% of detentions with a rights-based application.'
         - '"Blocks removals the Refugee Convention would allow" names what leaving gains: family-life cases, which the Refugee Convention does not cover, and offenders kept here on Article 3 grounds. The text cites both; the topic has no total of either.'
@@ -239,11 +231,6 @@ cards:
       kind: series
       title: Albanian asylum claims
     citations:
-      - phrase: 'blocked the Rwanda plan because Rwanda might have sent refugees back to danger'
-        quotes:
-          - id: uk-supreme-court-2023-real-risk-of-refoulement
-            highlight:
-              - 'there are substantial grounds for believing that asylum seekers would face a real risk of ill-treatment by reason of refoulement'
       - phrase: In December 2022, Britain signed a returns deal with Albania
         quotes:
           - id: migration-observatory-2025-uk-albania-returns-deal
@@ -278,17 +265,14 @@ cards:
             highlight: granted refugee status or other leave (grant rate) | 79,589 | 72,236(60%)
           - id: home-office-2026-sudan-eritrea-highest-grant-rates
             highlight: Among the top 10 nationalities receiving initial decisions, Sudan (92%) and Eritrea (84%) had the highest proportion of claims granted in the YE June 2026
-      - phrase: It relied on human rights law and British Acts
-        quotes:
-          - id: uk-supreme-court-2023-refoulement-barred-by-statute
-            highlight: Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR.
-      - phrase: "Claims and crossings"
+      - phrase: 'claims and crossings'
         href: "#chart-albania-claims/albanian-claims-fell-by-every-route"
     verification:
       status: verified
-      textHash: "7082c85c2f53"
+      textHash: "777d20caa825"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): half the card was about why the example would not carry over. It now ends on its own point. Cut: that Britain did this inside the ECHR, which "Tighten within the ECHR" argues, and the Supreme Court ruling on Rwanda, which the conclusion covers.'
         - 'Hostile review (2026-12-21): the card now gives the reason the Court blocked the plan.'
         - "Hostile review (2026-12-21): the heading no longer credits the returns with the fall, most of which came before the deal (8,726 claims in July to September 2022, 3,011 in October to December). The text now says that the laws the Supreme Court relied on protect refugees from being sent back to danger; no quote here states its finding about Rwanda itself."
         - 'Voice pass (2026-12-21): "plausibly a major reason" became "probably helped": the source says the deal could be a major driver, so the text says only that it helped, which the timing of refusals, returns and low claims also points to.'
@@ -297,10 +281,21 @@ cards:
         - The Supreme Court stopped the Rwanda plan because of the risk that Rwanda would send people on to danger. The card says only which laws it relied on; whether a third-country scheme outside those laws would deter crossings is the crux "What would stop the Channel crossings".
   - heading: So Britain should bar these claims, remove those who come, and leave the ECHR
     citations:
-      - phrase: Under a 2023 law, many claims were simply put on hold
+      - phrase: 'up to £150,874 for each person'
         quotes:
-          - id: home-office-2026-ima-put-claims-on-hold
-            highlight: Initial decisions could not be made for many asylum claims made on or after 7 March 2023 because they were put on hold under the terms of the Illegal Migration Act.
+          - id: nao-2024-rwanda-150874-per-person
+            highlight:
+              - 'up to £150,874 per individual for processing and operational costs'
+      - phrase: 'the Supreme Court relied on those too'
+        quotes:
+          - id: uk-supreme-court-2023-refoulement-barred-by-statute
+            highlight:
+              - 'not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act'
+      - phrase: 'ruled that Rwanda might send refugees back to danger'
+        quotes:
+          - id: uk-supreme-court-2023-real-risk-of-refoulement
+            highlight:
+              - 'asylum seekers would face a real risk of ill-treatment by reason of refoulement'
       - phrase: Rwanda took no asylum seekers
         quotes:
           - id: home-office-2024-only-four-volunteers-sent-rwanda
@@ -325,15 +320,15 @@ cards:
             highlight: boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia. More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
           - id: kaldor-centre-2021-arrivals-fell-after-interceptions
             highlight: the number of boat arrivals dropped dramatically after Australia began maritime interceptions
-      - phrase: Britain has dropped that idea because it's rarely safe in the Channel
+      - phrase: 'which is rarely safe in the Channel'
         quotes:
           - id: home-office-2022-boat-turnaround-policy-withdrawn
             highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
-      - phrase: an enforced return cost about £48,800 in 2024/25
+      - phrase: An enforced return cost about £48,800 in 2024/25
         quotes:
           - id: migration-observatory-2026-enforced-return-48800
             highlight: Enforced returns cost an average of £48,800 in the 2024/25 financial year
-      - phrase: Britain can lawfully do while staying in the Refugee Convention
+      - phrase: 'Britain can lawfully do that while staying in the Refugee Convention'
         quotes:
           - id: lord-wolfson-2025-uk-can-leave-echr-legally
             highlight: the simple answer is to leave the ECHR, which the UK could do legally pursuant to Article 58.
@@ -351,10 +346,6 @@ cards:
             highlight: "The conclusion is clear: withdrawal from the ECHR would breach the B/GFA"
           - id: policy-exchange-2025-gfa-does-not-require-echr
             highlight: UK withdrawal from the ECHR would not constitute a breach of the Belfast Agreement.
-      - phrase: the Supreme Court relied on those too when it stopped the Rwanda plan
-        quotes:
-          - id: uk-supreme-court-2023-refoulement-barred-by-statute
-            highlight: Asylum seekers are thus protected against refoulement not only by the Human Rights Act but also by provisions in the 1993 Act, the 2002 Act and the 2004 Act, under which Parliament has given effect to the Refugee Convention as well as the ECHR.
       - phrase: Britain would still be bound by the Refugee Convention's ban on sending refugees back to danger
         quotes:
           - id: lord-wolfson-2025-stringent-regime-outside-echr
@@ -363,9 +354,11 @@ cards:
             highlight: no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
     verification:
       status: verified
-      textHash: "731fe8a95c92"
+      textHash: "a2a947f97468"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): says why the Supreme Court stopped the Rwanda plan, and that sending people to a third country would cost far more than an ordinary return.'
+        - 'Argue the point (2026-12-22): five paragraphs in a row gave reasons the plan could fail. What it needs is now stated as part of the remedy, and the doubts are in one passage with an answer. Cut: that a 2023 law put many claims on hold, and that it would be up to Parliament to keep to the ban on returning people to danger.'
         - "Hostile review (2026-12-21): \"laws that the courts can't overrule\" was wrong, because a British court cannot strike down an Act of Parliament."
         - 'Voice pass (2026-12-21): cut the one legal study on the Good Friday Agreement (both sides are still cited), the line about smugglers and the closing slogans. "We think it''s worth it, so that a Parliament voters can dismiss decides who stays" is the holder''s value, in the words of the crux "Self-government and promises to other countries". "We think people would stop crossing" is a prediction no case in the topic tests, and the text says so (crux "What would stop the Channel crossings").'
         - '"Most people crossing cannot be sent home" rests on the 60% grant rate on decided small-boat claims from people who arrived in 2018–2025 (79,589 of 132,894 people). With withdrawals counted, 44.5% of everyone who claimed was granted; the overall first-decision grant rate fell to 42% in 2025.'

@@ -155,7 +155,7 @@ cards:
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today
-      - phrase: Before the June 2025 strikes, inspectors had checked almost all of its 60% uranium. They left because of the bombing
+      - phrase: 'Before the June 2025 strikes, inspectors had checked almost all of Iran''s 60% uranium. They left because of the bombing'
         quotes:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight:
@@ -175,7 +175,7 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Iran, in a letter of 20 November 2025, informed the Director General that the Cairo agreement was “no longer valid and shall henceforth be regarded as terminated”.
-      - phrase: Under the 2015 deal, inspectors could visit every site they needed to
+      - phrase: 'under that deal, inspectors could visit every site they needed to'
         quotes:
           - id: iaea-2018-within-jcpoa-limits
             highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
@@ -187,9 +187,10 @@ cards:
             highlight: 'Iran retained unknown nuclear material and/or heavily contaminated equipment, and other assets, arising from the former undeclared structured nuclear programme, at Turquzabad in the period 2009 until 2018'
     verification:
       status: verified
-      textHash: "7700ba1fc5c9"
+      textHash: "ec7e7fc7ea57"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens on the loss of inspections, not on what the strikes achieved.'
         - The card says who kept inspectors out between the two rounds of strikes, and that it happened with no bombing. Inspectors left for their safety in June 2025, then Iran's law, its refusal of access (US intelligence's account) and its ending of the Cairo agreement kept them out. Whether a deal would bring them back is the crux on force and a deal.
         - The 2018 access is the IAEA's own statement under the 2015 deal. Inspectors had checked the 60% stock in 2025 with no deal in force; the text now dates the loss of access to June 2025.
         - 'Voice pass (2026-12-21): the size of the setback (months to more than a year) is now in the text, from a quote the card already cited. "More than a year" is for a first weapon.'

@@ -2,17 +2,17 @@
 name: Protect shared culture
 draft: ai
 ---
-A country's success probably depends more on its culture than its land. Record numbers of people have come to Britain, many from countries with very different outlooks, and part of a culture lasts for generations. So Britain should limit immigration from those countries to a pace it can integrate, while still welcoming people with exceptional talent.
+A country succeeds mainly because of its culture and institutions, which are deeply interwoven. Record numbers of people have come to Britain, many from countries with very different outlooks, and part of a culture lasts for generations. So Britain should limit immigration from those countries to a pace it can integrate, while still welcoming people with exceptional talent.
 
-### A country's success probably depends more on its culture than its land
+### A country's success comes mainly from its culture and institutions
 
-European regions whose history left people with more trust and respect for others are richer today, even within the same country.
+Culture and institutions are deeply interwoven. We think institutions only work when people believe in them.
 
-Across the world, the early history of a people's ancestors tells you far more about how rich their country is than the early history of its land. The study that found this can't say whether they brought culture, skills or institutions.
+Leading economists argue that differences in economic institutions are "the fundamental cause of differences in economic development". Culture matters too. European regions whose history left people with more trust and respect for others are richer today, even within the same country.
 
-It also found that countries with a mix of origins tend to be richer, and we don't want to end immigration.
+Yes, those economists point to Korea, one people split in two with very different institutions, as evidence that institutions matter in their own right. But we think good institutions only last where the culture supports them.
 
-British culture is daring, humble and tolerant. It is fond of eccentrics and willing to try new things. We think that is a big part of why Britain became prosperous, safe and free, and why people want to come here.
+British culture is daring, humble and tolerant, fond of eccentrics and willing to try new things. We think that culture, and the institutions it built, made Britain prosperous, safe and free, and are why people want to come here. If that culture weakened, we think that success could too.
 
 ### Part of a culture lasts for generations after people move
 
@@ -21,7 +21,7 @@ People don't leave their culture behind when they move. Studies of immigrants' f
 - **Work and family.** How much immigrants' daughters worked, and how many children they had, followed the pattern in their parents' home countries.
 - **Trust.** How much immigrants' descendants trust other people still tracks the country their families came from, even four generations on.
 
-Cultures do change. People whose ancestors farmed with the plough tend to have less equal views of women's roles. But among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries. So part of the difference travels with families, but most of it doesn't.
+Yes, cultures change too. People whose ancestors farmed with the plough tend to have less equal views of women's roles, and among immigrants' children in America, that effect is only about a quarter to a third as big as it is across countries. But even that share survived the move to a new country.
 
 ### Since 2021, record numbers of people have moved to Britain
 
@@ -37,7 +37,9 @@ Being tolerant means treating women and gay people as equals. We value that for 
 
 In 2019, 86% of people in Britain said homosexuality should be accepted, against 37% in India and 7% in Nigeria. In Britain, 14% said men have more right to scarce jobs, against seven in ten or more in India and Nigeria.
 
-Views change, and people who move may differ from those who stay. Some groups do very well here, such as Indian pupils at school. But a gap shows up here too. In a 2024 poll for the Henry Jackson Society, only 28% of British Muslims were against outlawing homosexuality, compared with 62% of the public.
+Views can change fast. India's acceptance rose 22 points from 2014, but it's still less than half Britain's. And people who move may differ from those who stay. Some groups do very well here, such as Indian pupils at school.
+
+But a gap shows up here too. In a 2024 poll for the Henry Jackson Society, only 28% of British Muslims were against outlawing homosexuality, compared with 62% of the public.
 
 ### Some groups mix less with the rest of Britain
 
@@ -59,21 +61,19 @@ There has been little research on whether culture plays a part. We think attitud
 
 We think different attitudes to women show up in how some men treat them.
 
-One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice.
+One analysis of cautions and convictions for sex offences allowed for people's age and sex. The rate for Afghan nationals was seven times the British rate in 2020 to 2022. For people from the Middle East and north Africa it was at least three times, and for sub-Saharan Africans at least twice. These figures go by citizenship, not heritage.
 
-The analysts call the Afghan figure uncertain, because a few serial offenders could skew it.
+Yes, the Afghan figure is uncertain, because a few serial offenders could skew it. For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons, though convictions are only one sign of outlook.
 
-For foreign nationals as a whole, the gap has narrowed, from about twice the British rate in 2012–15 to 1.2 times in 2024. But an average can hide large differences between countries. Across all offences, Indian, Pakistani and Chinese citizens are convicted less often than Britons. These figures go by citizenship, not heritage.
+But an average hides large differences between countries, and for some the gap is still wide. That's why we think limits should depend on where people come from.
 
 ### Integration takes decades, so the pace of arrivals matters
 
-Integration does happen. Pakistani and Bangladeshi employment rose from 44% to 61% between 2004 and 2022.
+In 2021, fewer than a third of working-age women born in Bangladesh or Pakistan were in work, against seven in ten born in the UK. About one in four people who came from those countries before 1991 still couldn't speak English well.
 
-But it's slow. In 2021, fewer than a third of working-age women born in Bangladesh or Pakistan were in work, against seven in ten born in the UK. About one in four people who came from those countries before 1991 still couldn't speak English well.
+Yes, integration does happen. Pakistani and Bangladeshi employment rose from 44% to 61% between 2004 and 2022. And women born in Nigeria work about as much as women born here. So the pace Britain can manage differs by country.
 
-Other groups do better: women born in Nigeria work about as much as women born here. But a job doesn't show whether someone shares Britain's outlook.
-
-So the faster people arrive from very different cultures, the more are still settling in at any time. About four in five adults say people from different backgrounds get on well where they live. But we think getting on isn't the same as sharing a way of life.
+But the faster people arrive from very different cultures, the more are still settling in at any time. About four in five adults say people from different backgrounds get on well where they live. But we think getting on isn't the same as sharing a way of life.
 
 ### So limit immigration from very different cultures to a pace Britain can integrate
 
@@ -85,8 +85,8 @@ Britain would still have immigration. People with exceptional talent, such as le
 
 The limits would have costs.
 
-- **Less tax.** In the budget watchdog's 2024 scenario where net migration settles at 115,000 a year, borrowing is £13 billion to £20 billion higher in 2028-29. Still welcoming the most able would keep some of that money, because skilled workers outside health and care pay in far more than they take out over their lives.
-- **Some people would lose out unfairly.** Some people, and some whole groups, who would have done well here would be turned away, because a country's polls don't describe everyone in it.
+- **Less tax.** In the budget watchdog's 2024 scenario where net migration settles at 115,000 a year, borrowing is £13 billion to £20 billion higher in 2028-29 than in its main forecast. Still welcoming the most able would keep some of that money.
+- **Some people would lose out unfairly.** Some who would have done well here would be turned away, because a country's polls don't describe everyone in it.
 - **Some regions would be hit hardest.** These would be the regions whose outlooks differ most from Britain's, such as Eastern Europe, the Middle East, sub-Saharan Africa and South Asia, and so many Muslims would be affected. The limits would be based on outlook, not on race or religion: in Nigeria, Christians and Muslims alike seldom accept homosexuality.
 
 Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.

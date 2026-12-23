@@ -108,7 +108,7 @@ cards:
             highlight:
               - "require states to offer early voting and no-excuse absentee voting;"
               - "require jurisdictions with voter identification requirements to accept specified information or documentation to satisfy ID requirements;"
-      - phrase: it held up one in eight new registrations
+      - phrase: it blocked one in eight new registrations
         quotes:
           - id: kansas-district-court-2018-14770-on-suspense-list
             highlight: "Canceled or suspended applicants represented 12.4% of new voter registrations between January 1, 2013 and December 11, 2015."
@@ -120,7 +120,7 @@ cards:
         href: "#chart-senate-votes/national-bills-stalled"
     verification:
       status: verified
-      textHash: "f25f944b9caa"
+      textHash: "7363c81b99e5"
       checkedAt: 2026-12-21
       notes:
         - The SAVE America Act itself, with proof of citizenship, has had no Senate cloture vote. The 21 million is a national survey commissioned by voting-access groups; "cannot readily get" includes people who hold papers but could not reach them quickly.
@@ -227,7 +227,7 @@ cards:
         quotes:
           - id: doj-2024-vra-section-2-nationwide
             highlight: "Section 2 of the VRA is a nationwide prohibition against voting practices and procedures (including redistricting plans and at-large election systems and voter registration procedures) that discriminate on the basis of race, color or membership in a language minority group."
-      - phrase: Kansas's demand for citizenship papers held up 31,089 applicants
+      - phrase: Kansas's demand for citizenship papers blocked 31,089 applicants
         quotes:
           - id: kansas-district-court-2018-31089-denied-registration
             highlight: "These figures amount to 31,089 total applicants who were denied registration for failure to provide DPOC, 16,802 of whom applied through the DOV."
@@ -260,7 +260,7 @@ cards:
               - "we AFFIRM the district court’s injunction because section 5 of the NVRA preempts the DPOC requirement."
     verification:
       status: verified
-      textHash: "186135fffae3"
+      textHash: "de582fa4afd9"
       checkedAt: 2026-12-21
       notes:
         - The same appeals court also held, in Fish, that the 1993 voter registration law (NVRA) pre-empted Kansas's rule for applicants at motor-vehicle offices. The text now gives both holdings. The viewpoint does not say whether the NVRA's limit on what a state may ask of federal-form applicants should stay; that is listed for the editor.

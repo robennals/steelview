@@ -28,7 +28,7 @@ A rule that shuts citizens out could cost more votes than that. Stopping those r
 
 Both parties have tried to set the rules for everyone. The Republican bill would require proof of citizenship to register and ID to vote. The Democratic one would have required early voting, and made states that ask for ID accept alternatives.
 
-If Congress makes a mistake, it reaches every state at once. Kansas tried demanding citizenship papers, as the Republican bill would, and it held up one in eight new registrations. About 21 million citizens don't have such papers in easy reach. Photo ID is a much smaller demand, but we think that choice should be each state's too.
+If Congress makes a mistake, it reaches every state at once. Kansas tried demanding citizenship papers, as the Republican bill would, and it blocked one in eight new registrations. About 21 million citizens don't have such papers in easy reach. Photo ID is a much smaller demand, but we think that choice should be each state's too.
 
 The Democratic bill fell short of the 60 votes needed to end debate in the Senate, and so did a photo-ID-only version of the Republican one.
 
@@ -54,7 +54,7 @@ Congress probably could set a national ID rule. The Supreme Court calls its powe
 
 We think Congress should stick to rules that protect the right to vote, as the Voting Rights Act does nationwide. In 2013 the Supreme Court struck down the formula for deciding which places needed approval before changing their voting rules. But the Act's ban on racial discrimination covers every state.
 
-Where a state's rule does shut voters out, the Constitution and federal law already give them some protection. Kansas's demand for citizenship papers held up 31,089 applicants, and a federal appeals court held that it unconstitutionally burdened the right to vote. It also held that the rule broke a federal registration law.
+Where a state's rule does shut voters out, the Constitution and federal law already give them some protection. Kansas's demand for citizenship papers blocked 31,089 applicants, and a federal appeals court held that it unconstitutionally burdened the right to vote. It also held that the rule broke a federal registration law.
 
 A national ID rule might not shut many voters out. Our reason for leaving it to the states is that each state should be able to choose, and one state's mistake shouldn't become everyone's.
 

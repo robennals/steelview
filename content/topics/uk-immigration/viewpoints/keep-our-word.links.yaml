@@ -30,7 +30,7 @@ cards:
             highlight: Dependants of people holding worker visas (645,000, of which 328,000 adults).
     verification:
       status: verified
-      textHash: "695628478781"
+      textHash: "b551d825416e"
       checkedAt: 2026-12-21
       notes:
         - Worker main applicants and their dependants are about 1.4 million of the 2.2 million, nearly two-thirds. The Migration Observatory says the worker count includes some visas that do not lead to settlement, such as intra-company transfers (10% of new worker visas in 2024); taking even a fifth of the workers out still leaves well over half, so "most" holds. The 2.2 million itself is the Observatory's count of visas that have a five-year path.
@@ -97,7 +97,7 @@ cards:
         quotes:
           - id: high-court-2008-change-applied-to-migrants-already-here
             highlight: the new scheme changed the criteria for extensions and settlement and made them applicable to new entrants as well as migrants already in the UK under the old scheme
-      - phrase: "The government says the same now, and that courts normally go by the rules in force when a case is decided"
+      - phrase: 'The government also says that courts normally go by the rules in force when a case is decided'
         quotes:
           - id: high-court-2008-no-expectation-rules-stay-fixed
             highlight: I do not accept that those who receive a grant of leave in a category have a legitimate expectation that the rules for further grants of leave within that category which existed at the time of their first grant of leave will apply to them for the rest of the time that they spend in the UK.
@@ -115,7 +115,7 @@ cards:
         quotes:
           - id: high-court-2008-hsmp-made-clear-representation
             highlight: contain a clear representation, made by the defendant, that once a migrant had embarked on the scheme he would enjoy the benefits of the scheme according to the terms prevailing at the date he joined
-      - phrase: "The rules skilled workers came under said that someone who met the requirements after five years \"will be granted settlement\""
+      - phrase: 'the rules skilled workers came under said that someone who met the requirements after five years "will be granted settlement"'
         quotes:
           - id: home-office-2025-skilled-worker-will-be-granted-settlement
             highlight:
@@ -123,9 +123,10 @@ cards:
               - SW 25.1. If the decision maker is satisfied all the suitability and eligibility requirements for settlement as a Skilled Worker are met, the applicant will be granted settlement, otherwise the application will be refused.
     verification:
       status: verified
-      textHash: "c79028592cbf"
+      textHash: "6957c361e381"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): opens with the ruling. The government case is now one concession.'
         - The court weighed the unfairness against the public interest and found none that outweighed it; the text now says so, and grants that the 2006 change could leave people unable to stay at all, which is harsher than a longer wait.
         - 'The rules are quoted from Appendix Skilled Worker as it stood before the May 2025 White Paper (GOV.UK page updated 12 March 2025, archived 28 March 2025): "Skilled Worker is a route to settlement", five years'' continuous residence, and "will be granted settlement" once the requirements are met. That is the Immigration Rules'' own wording, stronger than the GOV.UK guidance, which says a worker "may be able to apply"; both are on the card.'
         - '"No court has yet said whether that is a promise too" states the open legal question. The 2008 ruling turned on a "clear representation" the court read in that scheme''s papers, that the terms on joining would last; the text says so, and today''s rules contain no such statement. The government''s own response notes that, without transitional provisions, applications are ordinarily decided under the rules in force at the time.'

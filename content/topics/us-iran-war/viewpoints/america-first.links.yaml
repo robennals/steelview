@@ -58,9 +58,10 @@ cards:
             highlight: "244 (49-50) | Rejected | On the Concurrent Resolution: H. Con. Res. 89; A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. | H.Con.Res. 89 | Sep 24"
     verification:
       status: verified
-      textHash: "b48cbefc0dd6"
+      textHash: "ef6c3a59f570"
       checkedAt: 2026-12-21
       notes:
+        - 'Argue the point (2026-12-22): ends on the votes to end the war, not on how divided Congress is.'
         - Quinnipiac (registered voters, 6–8 March) and Gallup (adults, 1–15 June) ask different questions. Gallup's independents disapprove 68% to 26%.
         - The Senate list is the latest available to the topic (to 24 September 2026).
         - 'Voice pass (2026-12-21): cut the first campaign quote ("I don''t have wars"), which repeats the second.'

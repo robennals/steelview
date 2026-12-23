@@ -28,35 +28,35 @@ One state is stepping back. From 2029, Utah will mail ballots only to voters who
 
 Since 2020, seven studies have looked at places that began mailing every voter a ballot. All seven found that turnout rose, by about 2 to 8 points. Six put the rise below 5 points.
 
-Older studies disagree. Some found that Oregon's turnout rose by about 10 points, though one of those findings couldn't be reproduced. Others found that it fell: in very small California precincts, in one Colorado town, and at some kinds of election in Oregon.
+Several states closed polling places at the same time, which may have held the rise down.
 
-Several states cut back their polling places at the same time, so the studies often measure both.
+Yes, older studies are more mixed. Some found that Oregon's turnout rose by about 10 points, though one of those findings couldn't be reproduced. Others found that it fell: in very small California precincts, in one Colorado town, and at some kinds of election in Oregon.
 
-Just letting people ask for a mail ballot doesn't seem to raise turnout. In Texas and Indiana, voters could ask without an excuse from age 65. In 2020, 65-year-olds there voted at nearly the same rate as 64-year-olds.
+It isn't enough to let people ask for a ballot. In Texas and Indiana, voters could ask without an excuse from age 65. In 2020, 65-year-olds there voted at nearly the same rate as 64-year-olds. The gain comes from sending a ballot to everyone.
 
 ### In Colorado, turnout rose most among groups that vote less
 
 Colorado began mailing every voter a ballot in 2014. By one study's main estimate, turnout among people who were already registered rose by about 8 points. That's measured against registered voters, not all adults.
 
-The rise was larger among groups that vote less. It was about 10 points for young voters, against about 6 for voters with a graduate degree. Republicans gained about as much as Democrats.
+The rise was larger among groups that vote less. It was about 10 points for young voters and about 9 for Black and Latino voters, against about 6 for voters with a graduate degree. Republicans gained about as much as Democrats.
 
-The study's other checks found smaller rises, of 5.8 points in Colorado and 2.9 points across states that mail every voter a ballot. But every estimate was a gain. Colorado also opened voting centers, which may explain part of the rise.
+Yes, the study's other checks found smaller rises, of 5.8 points in Colorado and 2.9 points across states that mail every voter a ballot. Colorado also opened voting centers, which may explain part of the rise. But every estimate was a gain.
 
 ### Voting at home is less private, but few voters say they feel pressured
 
-Voting booths were introduced so that someone who bribed a voter couldn't watch them vote. Voting by mail takes away that protection. In a 2010 survey, over 23% of mail voters had someone else in the room, and over 6% showed someone their ballot.
+Few people who vote by mail say anyone pressures them. In Oregon, 1% or fewer said they felt pressured, and a researcher wrote in 2020 that there was no evidence of bribes or threats being a problem there.
 
-But having someone in the room isn't the same as being pressured. In Oregon, 1% or fewer said they felt pressured, and a researcher wrote in 2020 that there was no evidence of bribes or threats being a problem there.
+Yes, voting at home is less private, and people often don't report pressure at home. In a 2010 survey, over 23% of mail voters had someone else in the room, and over 6% showed someone their ballot. In one Oregon county in 2000, about 5% said someone else had marked their ballot.
 
-The real number is probably higher, because people often don't report pressure at home. In one Oregon county in 2000, about 5% said someone else had marked their ballot. Nobody knows how much pressure goes unseen. We think the extra votes are worth that risk.
+But polling places aren't always private either. In the same survey, 22% of people who voted in person had no curtain or privacy screen. And someone else in the room isn't the same as pressure. We think the extra votes are worth the risk.
 
 ### Every state checks mail ballots before counting them
 
 Every state checks the envelope before it counts the ballot inside. Thirty-two states compare the signature with the one on file. The others check in different ways, such as looking for a signature or requiring a witness.
 
-These checks don't stop every scheme. In one collection of proven fraud cases, about two-thirds of the elections that were thrown out involved mail or absentee ballots. Each was for a local or state office, apart from one seat in Congress.
+Yes, these checks don't stop every scheme. In one collection of proven fraud cases, about two-thirds of the elections that were thrown out involved mail or absentee ballots. One was an all-mail city election in Paterson, New Jersey.
 
-Nobody knows how many schemes are never found. That's why states also need stronger rules, such as banning campaign workers from handling ballots.
+But none of them was in Oregon, Washington, Colorado or Utah, which have voted mostly by mail for years. And states can make cheating harder still, by banning campaign workers from handling ballots.
 
 ### Few mail ballots are rejected, and most flagged ones get fixed
 
@@ -64,15 +64,15 @@ In 2024, 1.2% of returned mail ballots were rejected, or about one in eighty. Th
 
 In Washington, which votes by mail, young voters and Black voters have more of their ballots rejected. But even among the youngest, fewer than 3 in 100 were rejected in 2020. And states that mail every voter a ballot rejected about the same share in 2024 as other states.
 
-Many problems can be fixed. Where voters were told about a problem and given a chance to correct it, more than half of the flagged ballots were fixed and counted. Thirty-five states and DC already require this for signature problems.
+Many problems can be fixed. In the states that reported figures for 2024, more than half of the flagged ballots were fixed and counted. Thirty-five states and DC already require this for signature problems.
 
 ### Mail ballots can slow the count, but the extra votes are worth the wait
 
-Mail ballots take longer to count. A day after the 2024 election, Washington, Utah and Colorado stood out for how many votes they still had left. California counted about a third of its votes over the following month. This matters, because people trust a result less when the count takes longer than expected.
+We think a slower count is a fair price for more votes. Mail ballots do take longer to count. A day after the 2024 election, Washington, Utah and Colorado stood out for how many votes they still had left. California counted about a third of its votes over the following month.
 
-But nationally, most of the count is quick. In 2024 it took about two hours to count a majority of the national vote. Preparing mail ballots before Election Day speeds up the first few hours.
+This matters, because people trust a result less when the count takes longer than expected. But states can deal with most of that. In one experiment, a short video explaining the count in advance undid much of the damage. Preparing mail ballots before Election Day speeds up the first few hours.
 
-The Postal Service says it delivered 99.88% of ballots within a week in 2024. Still, 17.8% of rejected ballots had arrived too late.
+Yes, some ballots arrive too late to count, and they made up 17.8% of rejected ballots in 2024. But the Postal Service says it delivered 99.88% of ballots within a week. We think more people voting matters more than knowing the result a few days sooner.
 
 ### So every state should mail every voter a ballot
 
@@ -83,10 +83,8 @@ Every state should mail every registered voter a ballot, and keep places to vote
 - keep drop boxes fixed down, sealed, watched by camera and emptied by teams from both parties
 - ban campaign workers from handling ballots
 
-We found no study showing that these rules raise trust. But they let each voter see that their ballot arrived and was accepted, and they help catch cheating. In Bridgeport, Connecticut, a judge threw out a 2023 primary over mishandled ballots put into drop boxes, and the boxes' cameras helped expose it.
+These rules let each voter see that their ballot arrived and was accepted, and they help catch cheating. In Bridgeport, Connecticut, a judge threw out a 2023 primary over mishandled ballots put into drop boxes, and the boxes' cameras helped expose it.
 
-Some costs remain. A count with many mail ballots is slower, and someone who is pressured at home may not get to a polling place.
-
-Many voters, especially Republicans, also don't trust the mail count. In states that require an excuse, only 22% of Republicans even want to let any voter vote by mail. Voters trust results less when they oppose the rules, so this may lower some people's trust. We think the extra votes are worth these costs.
+Yes, some costs remain. A count with many mail ballots is slower, and someone who is pressured at home may not get to a polling place. Many voters, especially Republicans, don't trust the mail count, and we found no study showing that these rules raise trust. But we think the extra votes are worth these costs.
 
 Each state should decide this for itself, through its lawmakers or its voters, as Oregon did. Congress shouldn't impose it or ban it, because the rules would then swing for every state whenever its majority changed. And the Postal Service should carry every ballot a state mails.

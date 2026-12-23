@@ -2780,6 +2780,9 @@ Run this before opening a pull request.
       them.
 - [ ] A hostile-reader review has run, and the editor has settled each of its
       findings ([Survive a hostile reader](#survive-a-hostile-reader)).
+- [ ] A fresh agent, shown each step without its heading, names the same point
+      the heading makes (the blind heading test in
+      [`WORKFLOW.md`](WORKFLOW.md#6-write-the-viewpoints)).
 - [ ] The conclusion follows from the reasons, with a concrete choice or judgment.
 - [ ] The values it applies are stated in its own words, not linked.
 - [ ] Each empirical premise cites the quotes from credible sources that state
