@@ -97,9 +97,9 @@ For each viewpoint, the outline gives:
 - **Its main reason and its remedy, in one sentence**, as its holders put
   them, at the level of detail they argue them. For cultural-cost: "Britain's
   culture is part of what makes it Britain; people from very different
-  cultures have arrived faster than ever; so limit arrivals from those
-  cultures to the pace at which they can integrate, while still admitting
-  people who will contribute exceptionally." The human approves this line
+  cultures have arrived faster than ever; so cut immigration a lot, and limit
+  it most from those cultures, to the pace at which they can integrate, while
+  still admitting people who will contribute exceptionally." The human approves this line
   with the outline. Every later rewrite and fix is checked against it, and
   any change to it goes to the human.
 - **Two or three real holders**, each with a link, a date and their own words
@@ -610,12 +610,16 @@ holder of that view would find it better argued than their own version
     done this for any new summary or conclusion. If they still match, run
     `pnpm stamp:viewpoint <topic>/<viewpoint> --position`. If they don't, undo
     the change or take it to the editor. Never stamp to clear the error.
+  - **Keep the card clear, simple and scannable.** Don't complicate the text to
+    say everything. Rewrite the passage and cut something, rather than adding a
+    sentence for each finding. Leave out a detail that isn't core to the point,
+    unless a reader would be misled without it.
   - **When a finding seems to need a new position,** run the
     [Brief for a holder check](#brief-for-a-holder-check) first, and give the
     editor the holders' words with the proposed change.
   - **When the gap is something holders assume** ("Iran would reopen the strait
-    if America offered more"), say in the text what they expect, and send the
-    disagreement to a crux.
+    if America offered more"), send the disagreement to a crux. Say in the text
+    what they expect only where it is core to the point.
   - **When holders leave the gap open,** the text may leave it open too
     ([The remedy answers the first practical question](AUTHORING.md#the-remedy-answers-the-first-practical-question)).
   - **Record what the editor approves.** Where the editor chooses to depart
@@ -777,10 +781,10 @@ be.
   nobody has measured. "Iran would reopen the strait if America offered more"
   is such an assumption. If its holders really believe it and the evidence
   doesn't rule it out, report it as a candidate crux, and do not ask for a
-  remedy that works without it. It is a fault only if:
+  remedy that works without it. The text doesn't have to spell it out, as long
+  as a crux covers it. It is a fault only if:
   - the evidence contradicts it;
-  - the text states it as fact, rather than as what its holders expect;
-  - the argument needs it and the text never says so. The fix is to state it.
+  - the text states it as fact, rather than as what its holders expect.
 - **Read first, in full:** in `AUTHORING.md`, [The bar](AUTHORING.md#the-bar),
   [Lead with the data](AUTHORING.md#lead-with-the-data),
   [Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow),
@@ -821,8 +825,9 @@ be.
   the summary and conclusion would no longer satisfy a holder of the main
   reason given in the topic's outline.
 - **Check the cruxes fit.** For each crux that names this viewpoint, its
-  position must be something the text says or plainly implies. If it isn't,
-  report which of the two is wrong.
+  position must be something the text says or implies, or an assumption the
+  viewpoint relies on, even if unstated. Report it only if the viewpoint
+  doesn't depend on it, or its holders don't believe it.
 - **Don't ask for detail the holders leave open.** "Which countries, by what
   test?" is not a fault in a viewpoint whose holders leave that to the
   government. Report it only if the position cannot work without the
@@ -859,8 +864,9 @@ a viewpoint asks for. One agent can cover a topic.
 
 - **Find two or three real advocates for each viewpoint:** politicians, campaign
   groups, think tanks or columnists, by name. Prefer their own pages, bills and
-  articles. Look for how most supporters put it, not for someone who happens to
-  match the draft.
+  articles. Look for what a real share of supporters ask for, not for someone
+  who happens to match the draft. They won't all want the same thing; say where
+  they split.
 - **Quote what they want done,** in at most 40 of their own words, with the link
   and date. Copy only from a page you have opened, never from a search result
   or memory.
@@ -871,7 +877,7 @@ a viewpoint asks for. One agent can cover a topic.
   evidenced case than its holders do. What it asks for has to match.
 - **Note what they leave open or simply assume.** That tells the writer what the
   text can leave vague, and what belongs in a crux.
-- **Check the cruxes too.** List each crux position that its viewpoint's text
-  neither says nor plainly implies.
+- **Check the cruxes too.** List each crux position that its viewpoint
+  neither says, implies nor relies on, or that its holders don't believe.
 - **Change no files.** Reply with, for each viewpoint: what it asks for in one
   sentence; each holder's name, date, link and words; and any difference.

@@ -87,4 +87,4 @@ These rules let each voter see that their ballot arrived and was accepted, and t
 
 Yes, some costs remain. A count with many mail ballots is slower, and someone who is pressured at home may not get to a polling place. Many voters, especially Republicans, don't trust the mail count, and we found no study showing that these rules raise trust. But we think the extra votes are worth these costs.
 
-Each state should decide this for itself, through its lawmakers or its voters, as Oregon did. Congress shouldn't impose it or ban it, because the rules would then swing for every state whenever its majority changed. And the Postal Service should carry every ballot a state mails.
+States can do this themselves, as Oregon did. Congress could also require it for federal elections, as some members have proposed. Either way, Congress shouldn't ban it, and the Postal Service should carry every ballot a state mails.

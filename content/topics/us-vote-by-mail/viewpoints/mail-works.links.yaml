@@ -3,7 +3,7 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Every state, by its own choice, mails every registered voter a ballot and keeps in-person voting, with tracking, notice and cure, secured drop boxes and no campaign handling; Congress neither imposes nor bans it; USPS carries every ballot."
+  asks: "Every state mails every registered voter a ballot and keeps in-person voting, with tracking, notice and cure, secured drop boxes and no campaign handling; states can adopt it or Congress can require it for federal elections; Congress doesn't ban it; USPS carries every ballot."
   holders:
     - who: "Barbara Smith Warner, executive director, National Vote at Home Institute (endorsing the federal Vote at Home Act)"
       date: "2025-05-23"
@@ -17,7 +17,7 @@ position:
       date: "2021"
       url: "https://www.kqed.org/news/11869522/touting-voter-turnout-vote-by-mail-advocates-seek-permanent-change-to-california-elections"
       words: "While we see so many efforts in other states to make it harder for people to vote, let’s have California be a real example of what works well"
-  textHash: "5baf8b5def42"
+  textHash: "7bc3353f6106"
 summary:
   verification:
     status: verified
@@ -386,16 +386,20 @@ cards:
             highlight:
               - a video surfaced of Democratic Town Committee vice chairwoman Wanda Geter-Pataky apparently placing multiple absentee ballots into one of the four absentee ballot drop boxes in the city.
               - The counting of any ballots that were mishandled in violation of state law and placed into drop boxes by Ms. Geter-Pataky, Ms. Martinez, and others, was a mistake in the vote count,
+      - phrase: Congress could also require it for federal elections, as some members have proposed
+        quotes:
+          - id: crs-2026-executive-orders-and-mail-bills
+            highlight: 'the Voter Empowerment Act, the Universal Right to Vote by Mail Act, and the Vote at Home Act would require states to offer early and no-excuse mail voting, no-excuse mail voting, and all-mail elections, respectively, for federal races.'
       - phrase: as Oregon did
         quotes:
           - id: ncsl-2026-all-mail-states-year-adopted
             highlight: Oregon | Or. Rev. Stat. § 254.465 | 1998 | 2000 | Citizen initiative
     verification:
       status: verified
-      textHash: "938cef9d0341"
-      checkedAt: 2026-12-21
+      textHash: "89c384bb3d57"
+      checkedAt: 2026-12-23
       notes:
-        - "Compared with its holders (2026-12-22): A direct conflict on who decides. The card says Congress should not impose it; Wyden's bill would impose it on every state for federal elections, and the National Vote at Home Institute endorses that bill. No holder was found who wants every state to do this and also says Congress must not require it; Berman pursued it in one state but was not seen opposing a federal rule. The bill also asks for prepaid return postage and automatic registration, which the card leaves out."
+        - "Compared with its holders (2026-12-23): The editor agreed to drop the line against Congress requiring it, because Wyden's bill would require it for federal elections and the National Vote at Home Institute endorses that bill. The text allows either route, since Berman pursued it in one state. The bill also asks for prepaid return postage and automatic registration, which the card leaves out."
         - 'Argue the point (2026-12-22): the costs are now one passage with an answer. Cut: that only 22% of Republicans in excuse states back mail voting for all, and that voters trust results less when they oppose the rules. "States decide" gives the first.'
         - 'Voice pass (2026-12-21): cut from about 330 words to 250: the repeat of the voided-elections count, that support is highest where every voter is mailed a ballot, and that most states already offer tracking and cure. "Worth those costs" and "worth that too" became one "We think".'
         - The weighing ("We think the extra votes are worth these costs") is a value, stated as one; the secrecy-or-access and more-voters-or-agreed-rules cruxes carry it. The 22% is Pew's August 2025 figure for Republicans in states requiring an excuse; Clinton's study (APSR, 2026) finds the rule effect largest for voter ID and among Republicans and independents. The rules named are the ones a source here describes; none is shown by a study to raise trust or cut fraud, which the text concedes. Drop boxes were also attacked in 2024 (incendiary devices in Portland and Vancouver, Washington, damaged hundreds of ballots; same NPR page). "A Congress that may impose it may as readily end it" is the reason for state adoption, a reading of Congress's power, not an empirical claim; it replaces round 3's reason (voters trust results less under rules they oppose), which cut against mailing every voter a ballot where most voters oppose it.

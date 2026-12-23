@@ -53,10 +53,11 @@ Yes, the route's other workers, mainly nurses and doctors, add about £166,000 e
 
 ### So choose who comes, count their families, and police each route
 
-Britain has the right to decide who comes, and it should choose people who add to the country. Many migrants plainly do, and Britain should welcome them.
+Britain has the right to decide who comes, and who stays for good. It should choose people who add to the country. Many migrants plainly do, and Britain should welcome them.
 
-It should keep the skill bar high enough that a worker's family pays its way too. It should check employers properly, and make sure each visa is used for what it's meant for.
+- **Skills.** Keep the bar high enough that a worker's family pays its way too.
+- **Checks.** Check employers properly, and make sure each visa is used for what it's meant for.
+- **Talent.** We think the routes for the most talented should grow. They are only a small slice of work visas.
+- **Settling.** People should earn the right to stay for good by working and paying in, because it opens the door to most benefits. People who pay in less should wait longer.
 
-We think the routes for the most talented should grow. They are only a small slice of work visas.
-
-Settling means the right to stay for good, and it opens the door to most benefits. We think people should earn that by working and paying in. So people who pay in less should wait longer.
+The longer wait should include people already here who haven't settled. The government has confirmed this, though some groups keep the five-year wait. Yes, many came expecting to settle after five years. But we think settling has to be earned. Anyone who has already settled should keep that right.

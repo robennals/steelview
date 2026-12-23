@@ -1613,6 +1613,17 @@ than they usually make.** The evidence can be stronger, the reasoning tighter
 and the claims easier to defend. What it asks for stays theirs. A position
 nobody holds is not a steelman, however easy it is to defend.
 
+- **Match what a real share of supporters want.** They won't all want the same
+  thing, so pick a version that a good number of them ask for, not a blend that
+  none of them would sign.
+- **The freedom is in the facts and sources.** The argument may differ from the
+  one supporters usually make, where that makes it stronger and easier to defend.
+- **Never claim more than we can back up** at the confidence the text states. If
+  the usual argument can't be backed up, find a better one for the same request.
+- **Leave out what isn't core.** The conclusion doesn't have to list everything
+  supporters ask for. Keep what the viewpoint's point needs, and keep it easy to
+  scan.
+
 The links file records this in `position`: what the viewpoint asks for, two or
 three real holders with their own words, and any departure the editor has
 approved.
@@ -2007,9 +2018,9 @@ in the same sentence
 ([Concessions and an independent voice](#concessions-and-an-independent-voice)).
 If the viewpoint has no honest reply, the caveat is a real weakness: say so
 once, in the conclusion, with what would have to be true for the case to hold.
-If it comes down to a hopeful prediction or assumption, state what the
-viewpoint expects ("We think Iran would take that trade, because…") and put
-the doubt in a crux.
+If it comes down to a hopeful prediction or assumption, put the doubt in a crux.
+Where the assumption is core to the point, also state what the viewpoint expects
+("We think Iran would take that trade, because…").
 "The government plans a few hundred places at first. At that scale, 'help them
 there' is only a polite way of saying no."
 
@@ -2533,9 +2544,11 @@ number alone decides little." Each position is headed by its viewpoint's
 `name`.
 
 **Each position fits its viewpoint.** It is something the viewpoint's text says
-or plainly implies. If the text never mentions it, either the crux has given the
-viewpoint a belief it doesn't argue from, or the text is missing a step. Fix
-whichever is wrong, and check again whenever a viewpoint's text changes.
+or implies, or something the viewpoint assumes without saying: that a step would
+go well, or that an uncertain fact holds. The text doesn't have to spell out
+every assumption; the crux can do that. The position doesn't fit if the
+viewpoint would stand just as well without it, or if its holders don't believe
+it. Check again whenever a viewpoint's text changes.
 
 **A prediction or missing-data crux still does not argue the facts.** Say why the
 doubt matters to people, and name what is unknown without weighing the evidence.
@@ -2874,7 +2887,7 @@ Run this before opening a pull request.
 - [ ] `kind` is right: prediction, assumption, tradeoff or priority.
 - [ ] Each position is written as that viewpoint would state it, in 25 words
       or fewer, including rejecting the framing where that is the honest answer.
-- [ ] Each position is something its viewpoint's text says or plainly implies.
+- [ ] Each position is something its viewpoint says, implies or relies on.
 - [ ] The topic has cruxes of all three kinds, or a reason it does not.
 
 **Whole topic**
