@@ -562,8 +562,8 @@ test('a slideshow viewpoint on a wide screen lists its points down the left, a p
   const card = page.locator(`${SLIDES_VIEWPOINT} .sv-deck__card`).nth(8);
   await expect(card).toBeInViewport();
   await expect(card.locator('.sv-chart')).toHaveCount(0);
-  await expect(card.locator('.sv-deck__details')).toContainText('open more safe routes');
-  await expect(card.locator('.sv-deck__prose')).toContainText('would still bar');
+  await expect(card.locator('.sv-deck__details')).toContainText('give refugees a safe way here');
+  await expect(card.locator('.sv-deck__prose')).toContainText('who is a refugee');
 });
 
 // The browser tests run with no database (playwright.config.ts), so feedback
