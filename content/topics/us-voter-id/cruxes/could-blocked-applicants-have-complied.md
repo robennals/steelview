@@ -5,7 +5,7 @@ kind: prediction
 divides: [prove-identity, turned-away, id-plus-access]
 positions:
   - viewpoint: prove-identity
-    holds: "Most could, if papers are free and people get clear notice. Kansas failed partly because it was badly run."
+    holds: "Most could, if papers are free and offices accept them. Kansas failed partly because it was badly run."
   - viewpoint: turned-away
     holds: "Millions of citizens cannot readily reach a birth certificate or passport, and eligible people would stay off the rolls."
   - viewpoint: id-plus-access

@@ -18,7 +18,7 @@ The average skilled worker outside health and care adds about £690,000 to the p
 
 Health and care workers as a whole pay in more than they take out too, by about £54,000 each. Care workers alone cost about £36,000 each, which is about the same as a typical UK resident of their age.
 
-Yes, the adult family members of health and care workers cost more than they pay in, by about £67,000 each. But even counting families, the people who came on skilled-worker visas in 2022/23 are expected to add about £143,000 each over their lives. So the workers more than cover the cost of the families they bring.
+Yes, the adult family members of health and care workers cost more than they pay in, by about £67,000 each. But even counting families, the people who came on skilled-worker visas in 2022/23 are expected to add about £143,000 each over their lives. So, as a group, skilled workers more than cover the cost of the families they bring.
 
 ### An ageing Britain needs workers from abroad
 

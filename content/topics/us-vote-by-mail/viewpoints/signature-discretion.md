@@ -42,6 +42,6 @@ But without it, a voter may never find out. In 2018 a federal court found that N
 
 Every state that compares signatures should tell voters about a problem in time to fix it, as 35 states and DC already must.
 
-Each state should also set one clear standard for comparing signatures, so that the answer doesn't depend on which county a voter lives in.
+Each state should also set one clear standard for comparing signatures, so that the answer depends less on which county a voter lives in.
 
 Yes, comparing signatures can help catch forged ballots. But states can keep that check and still give honest voters a chance to show that a signature is theirs.

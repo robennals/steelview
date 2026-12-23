@@ -52,7 +52,7 @@ The matching has to be done well. In 2013, Virginia used a faulty database to re
 
 ### So states should clean their lists early, carefully and together
 
-States should do four things:
+States can keep accurate voter lists without making every new voter find papers. They should do four things:
 
 - **Check first.** Check a flag against the newest records available before sending the voter a notice, and give them time and a simple way to answer.
 - **Work statewide.** Don't leave it to local precincts. In Chicago, the men later convicted helped run the precinct's own check of its list. It found people who had died or moved, and left them on.
@@ -61,6 +61,6 @@ States should do four things:
 
 The lists still won't be perfect. Federal law means a voter who moved can stay listed through two federal general elections. But that wait starts with a notice, so finding the move sooner gets the name off sooner.
 
-Records will miss some non-citizens too. But few non-citizen votes have been found, and we think that's better than making every new voter find papers.
+Records will miss some non-citizens too. But few non-citizen votes have been found, so we think careful checks are enough.
 
 An ID check at the polls can help, but only if the list it checks against is right. If states clean their lists well, they should find old names faster, and catch the non-citizens that their records show.

@@ -13,7 +13,7 @@ position:
       date: "2020-07-31"
       url: "https://www.aclu.org/press-releases/groups-sue-ohio-over-unconstitutional-signature-matching-procedures-mail-ballots"
       words: "But the patchwork of signature-matching processes across our state is incredibly subjective and fraught with error. On top of this, voters don’t get adequate notice or opportunity to fix their supposed mismatches."
-  textHash: "69efb73efb25"
+  textHash: "440b7da424a8"
 summary:
   verification:
     status: verified
@@ -177,10 +177,8 @@ cards:
             highlight: Thirty-five states and Washington, D.C., have ballot curing processes statewide requiring election officials to notify voters when there is a missing signature or a signature discrepancy—and requiring that voters must be given an opportunity to correct it.
     verification:
       status: verified
-      textHash: "7da253965b45"
+      textHash: "7f02cb24a8e8"
       checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-23): The editor agreed to ask only for telling voters and letting them fix problems. Dropped: moving to ID numbers, which the Dallas Morning News asks for but the voting-rights groups don't, and review by two parties, which no holder found asks for. The single standard is what the ACLU of Ohio sued for."
-        - 'Argue the point (2026-12-22): ends on the point. The doubts about ID numbers are in the card before.'
-        - 'Voice pass (2026-12-21): names ID numbers as the example of a check without judgment (card 5); "will be the ones who lose out" became "will probably be". No facts cut.'
-        - 'The 35 states include some that do not compare signatures, which can only cure missing ones; no source here says how many of the 32 states that compare signatures lack a statewide cure rule. Two-party review is offered for trust ("so that no voter need fear a partisan official"), a value; the Washington auditor found no bias in decisions, and nothing here shows two-party review narrows county differences. A single statewide standard applied centrally or by approved software would meet county variation more directly; that is an editor''s decision (see the report). "Train its staff" was cut in round one: all ten audited Washington counties trained staff and still differed several-fold.'
+        - 'The 35 states include some that do not compare signatures, which can only cure missing ones. Washington already has statewide criteria and its counties still differ, so the text says a clear standard makes the answer depend less on the county, not that it ends the gap.'

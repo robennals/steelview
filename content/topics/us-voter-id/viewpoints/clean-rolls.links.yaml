@@ -17,7 +17,7 @@ position:
       date: "2026"
       url: "https://static.heritage.org/solutions/2026/18_solutions_2026-election-integrity.pdf"
       words: "Require that each state enter into agreements with other states to compare voter registration lists to find people who are registered in more than one state."
-  textHash: "4227a99e7641"
+  textHash: "c876ad5394c4"
 summary:
   verification:
     status: verified
@@ -237,7 +237,7 @@ cards:
               - "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters"
     verification:
       status: verified
-      textHash: "8b1050a11e83"
+      textHash: "cd384f7b85b6"
       checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-22): Record sharing is well held; the rest is a blend. The Bipartisan Policy Center also wants the federal rules on removing movers changed so strong evidence allows faster action, plus online and automatic registration, and the card asks for neither. It urges caution on citizenship checks, where the card wants them at registration and afterwards. Heritage wants clean lists as well as proof of citizenship and photo ID, not instead of them. The editor agreed to drop published error rates, which no holder found asks for."

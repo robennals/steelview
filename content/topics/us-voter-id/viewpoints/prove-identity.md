@@ -40,11 +40,11 @@ Proving citizenship should be free and simple. About 21 million adult citizens c
 
 ### Kansas's rule failed partly because the state ran it badly
 
-Kansas shows what a badly run rule does. Most of the people it blocked had applied at the license office, which for a time didn't always accept the citizenship papers people offered. Kansas did have another way to prove citizenship, but the trial court found that it only added to the burden.
+Kansas's rule went wrong partly because of how the state ran it, and a better-run rule could avoid much of that. Most of the people it blocked had applied at the license office, which for a time didn't always accept the citizenship papers people offered.
 
-Yes, the result was bad. In about three years, Kansas's rule blocked 31,089 applicants and stopped 28 non-citizens, and a federal appeals court held that it unconstitutionally burdened the right to vote. Thousands of those blocked had applied in other ways, though Kansas had notified them repeatedly.
+Yes, the result was bad. In about three years, Kansas's rule blocked 31,089 applicants and stopped 28 non-citizens, and a federal appeals court held that it unconstitutionally burdened the right to vote.
 
-But we think a state could avoid most of that, by giving people clear notice and a chance to send in more papers.
+But that's a reason to run the rule well, not to give up on it. We think that means making the papers free, and accepting them wherever people register.
 
 ### Photo ID stops people from voting in someone else's name
 
@@ -64,10 +64,10 @@ Yes, earlier studies found no gain in confidence, and the new one rests on the f
 
 ### So new voters should prove citizenship, and voters at the polls should show photo ID
 
-Congress should pass the SAVE America Act. New voters would have to prove citizenship with a document, such as a passport or birth certificate. Everyone voting in person would show photo ID.
+Congress should pass the SAVE America Act's rules on citizenship and ID. New voters would have to prove citizenship, with a passport, say, or a birth certificate and photo ID. Voters at the polls would show photo ID, with proof of citizenship if the ID doesn't show it.
 
 Americans already have to prove who they are to start a job or board a plane. Choosing the government matters at least as much.
 
-The papers and ID that people need should be free, so that nobody has to pay to vote.
+States should make the papers and ID that people need free, so that nobody has to pay to vote.
 
-Yes, a rule like this may keep some citizens from voting by accident. But people without papers could show other evidence, and we think the cost is worth paying to make sure that only citizens vote. A sworn statement can't do that.
+Yes, a rule like this may accidentally keep some citizens from voting. But people without papers could show other evidence, and we think the cost is worth paying to make sure that only citizens vote. A sworn statement can't do that.

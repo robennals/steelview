@@ -120,7 +120,7 @@ cards:
             highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: "52c667aa75ab"
+      textHash: "e89df155b59e"
       checkedAt: 2026-12-23
       notes:
         - 'Argue the point (2026-12-22): gives the cost of families, and the total once they are counted.'
