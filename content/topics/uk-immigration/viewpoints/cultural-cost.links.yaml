@@ -23,9 +23,6 @@ cards:
         tabellini-2010-culture-causes-regional-development:
           - "Does culture have a causal effect on economic development? The data on European regions suggest that it does."
           - "strongly correlated with current regional economic development, after controlling for contemporaneous education, urbanization rates around 1850 and national effects"
-        putterman-weil-2010-ancestry-predicts-income:
-          - "much better predictive power for current GDP when one looks at the ancestors of the people who currently live in a country than when one considers the history on that country’s territory"
-          - "a question on which we can only speculate at this point"
     citations:
       - phrase: "why people want to come here"
         href: "#needed"
