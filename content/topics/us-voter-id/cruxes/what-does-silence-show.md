@@ -5,9 +5,9 @@ kind: assumption
 divides: [turned-away, clean-rolls, prove-identity]
 positions:
   - viewpoint: turned-away
-    holds: "Letters go astray or look like junk mail, and many people flagged were citizens, so silence doesn't show that someone isn't one."
+    holds: "Many people flagged by records were citizens, so not answering a notice doesn't prove that someone isn't one."
   - viewpoint: clean-rolls
     holds: "If each flag is checked against the newest records first, few citizens will get a letter, and a simple way to answer protects them."
   - viewpoint: prove-identity
-    holds: "A citizen given notice and time can answer with a document, so few who stay silent are likely to be citizens."
+    holds: "People who are flagged should get notice and time to answer, and it's fair to ask them for a document."
 ---

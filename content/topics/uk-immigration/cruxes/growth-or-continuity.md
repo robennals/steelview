@@ -5,7 +5,7 @@ kind: tradeoff
 divides: [cultural-cost, open-and-build]
 positions:
   - viewpoint: cultural-cost
-    holds: "Britain's culture made it prosperous; it is slow to build and cannot be bought back once lost, so it is worth some lost growth."
+    holds: "Britain's culture helped make it prosperous, safe and free, so keeping it is worth some lost tax."
   - viewpoint: open-and-build
-    holds: "People free to work together leave everyone better off, and cultures have always changed."
+    holds: "People who want to work here should be free to, and Britain gains overall when they come."
 ---

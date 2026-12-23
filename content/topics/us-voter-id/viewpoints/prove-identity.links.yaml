@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Congress should require documentary proof of citizenship from new registrants only, with many accepted papers, free copies, time and a fallback, plus any current government photo ID at the polls, free to those without one."
+  holders:
+    - who: "Sen. Mike Lee and Rep. Chip Roy, sponsors of the SAVE America Act"
+      date: "2026-01-30"
+      url: "https://www.lee.senate.gov/2026/1/senator-mike-lee-introduces-save-america-act-with-congressman-chip-roy"
+      words: "By requiring Voter ID and proof-of-citizenship, the SAVE America Act will ensure that our federal elections are decided by U.S. citizens—and U.S. citizens alone."
+    - who: "Heritage Foundation, Solutions 2026: Election Integrity"
+      date: "2026"
+      url: "https://static.heritage.org/solutions/2026/18_solutions_2026-election-integrity.pdf"
+      words: "Require all individuals who register to vote to provide proof of U.S. citizenship."
+    - who: "Don Palmer, Heritage Foundation Backgrounder 3986"
+      date: "2026-12-04"
+      url: "https://www.heritage.org/sites/default/files/2026-12/BG3986.pdf"
+      words: "An effective framework should combine these tools with clear notice and an opportunity for applicants to provide additional documentation."
+    - who: "Rep. Bryan Steil, on free ID (quoted by IVN)"
+      date: "2026-02-09"
+      url: "https://ivn.us/posts/republican-rep-says-voter-id-should-be-mandatory-and-free-2026-02-09"
+      words: "If there’s an individual who doesn’t have an ID, there 100 percent needs to be a mechanism for that person to get an ID without a charge"
+  textHash: "018eb4f38fd7"
 summary:
   verification:
     status: verified
@@ -253,6 +273,32 @@ cards:
         - The national study (2008–2018) cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; the card sets the two side by side.
         - "Voice pass (2026-12-21): cut the police suspicion under the plain-ID rule. \"Stop\" in the heading is what an ID check does at the polls, not a measured effect."
         - "Hostile review (2026-12-21): the national study's finding on fraud is now conceded and answered; the tendered-ballot figure was cut for room. Every viewpoint gives the same turnout range."
+  - heading: Showing ID may help people trust elections
+    visual:
+      cite: "#quote-milyo-2025-strict-id-raises-confidence,stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain"
+      kind: quotes
+      title: What the sources say
+    citations:
+      - phrase: strict voter ID rules made people more confident in elections. They raised the chance that someone had high confidence by 14 points
+        quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight:
+              - "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections"
+              - "strict voter ID increases the probability that an individual indicates high confidence by 14 percentage points"
+      - phrase: an earlier study found no gain in confidence
+        quotes:
+          - id: stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain
+            highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud"
+      - phrase: the new one rests on the few states that changed their rules
+        quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight: "the number of states that have adopted (or removed) strict voter ID requirements during the study period is limited"
+    verification:
+      status: verified
+      textHash: "1209112dca6f"
+      checkedAt: 2026-12-23
+      notes:
+        - 'Crux fit (2026-12-22): new card. The crux on confidence gave this viewpoint a position its text never stated, though its supporters argue it (Heritage says ID increases public confidence). The 2025 study is a working paper; the 2016 one covers ID laws in general, not only strict ones.'
   - heading: So new voters should prove citizenship, and voters at the polls should show photo ID
     citations:
       - phrase: 'it wants proof when people apply'
@@ -298,6 +344,7 @@ cards:
       textHash: "a656bd4b903f"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The core demand matches, and Heritage and Steil also want free photo ID. But the card is gentler than its main holders: Lee and Roy back the SAVE America Act as written, with proof given in person, while the card says that bill needs fixing first. No holder found asks for free birth or marriage certificates, or for papers to be accepted until polls close. The card also says nothing about ID for mail ballots, which Heritage asks for (a copy of the ID or an ID number)."
         - 'Argue the point (2026-12-22): the remedy now includes taking papers at the counter, which is what went wrong in Kansas, and says the bill wants proof up front.'
         - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar. The remedy now agrees with the bill that a licence must state citizenship to count at registration, and adds that the issuing office must keep a copy of the document; it departs from the bill at the polls, where any current government photo ID should do. The free copies and a paper-only review are this viewpoint's proposals; no source measures their cost or how well such a review works.
         - Arizona's grace period applies to proof of citizenship because §16-121.01(C) sends an application without it to the §16-134(B) notice, whose deadline covers information required by §16-121.01(C). In practice Arizona also registers applicants on the federal form without proof for federal races only; this viewpoint rejects that fallback.

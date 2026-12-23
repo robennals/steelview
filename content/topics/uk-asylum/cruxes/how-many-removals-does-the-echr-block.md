@@ -5,7 +5,7 @@ kind: assumption
 divides: [bar-and-remove, tighten-within-the-echr, refuge]
 positions:
   - viewpoint: bar-and-remove
-    holds: "Far more than the records show, because its arguments are made inside asylum claims and unremovable cases are never put forward."
+    holds: "Published counts are small, but the ECHR protects some people who shouldn't be here, and could hold up tighter rules in court."
   - viewpoint: tighten-within-the-echr
     holds: "A small share directly: late claims and slow appeals do most of the damage, and British law can reach those."
   - viewpoint: refuge

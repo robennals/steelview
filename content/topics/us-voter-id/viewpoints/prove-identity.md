@@ -58,6 +58,14 @@ Showing ID asks little of most people. In the US, just over 1% of adult citizens
 
 Yes, few cases are found in the US now. The same study found that strict ID laws had no effect on fraud, and a government study found falls of 2 to 3 points in turnout in two states. But someone who votes in another person's name may never be noticed. We think that makes it worth checking.
 
+### Showing ID may help people trust elections
+
+An election only works if the losing side accepts the result.
+
+One 2025 study found that strict voter ID rules made people more confident in elections. They raised the chance that someone had high confidence by 14 points.
+
+Yes, an earlier study found no gain in confidence, and the new one rests on the few states that changed their rules. But we think people are more likely to trust an election when they know that voters had to show who they are.
+
 ### So new voters should prove citizenship, and voters at the polls should show photo ID
 
 Congress should require every new registrant to prove citizenship with a document, as the SAVE America Act would. But it has to be a rule that citizens can meet:

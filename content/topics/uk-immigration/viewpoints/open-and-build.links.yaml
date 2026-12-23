@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Welcome people who come to work, set terms for groups that cost more than they pay in, and spend the gains on homes, transport and services."
+  holders:
+    - who: "Ben Ramanauskas, One Billion Brits"
+      date: "2023-05-18"
+      url: "https://opportunitylost.substack.com/p/one-billion-brits"
+      words: "We need to liberalise the planning system and get building and then move towards a policy of open borders."
+    - who: "Kaukab Stewart MSP, Scottish Government"
+      date: "2025-05-12"
+      url: "https://news.stv.tv/politics/john-swinney-uk-immigration-changes-will-damage-scottish-economy-and-nhs"
+      words: "deliver an immigration system which is reflective of Scotland’s needs, and avoids the harm to our economy, communities, and public services which the policy decisions in the white paper will lead to"
+    - who: "John Swinney, First Minister of Scotland (speech text released in advance)"
+      date: "2025-01-21"
+      url: "https://www.holyrood.com/news/view,uk-government-being-antigrowth-on-migration-john-swinney"
+      words: "We need a renewed focus on a migration policy that works for Scotland."
+  textHash: "2dc159272385"
 summary:
   verification:
     status: verified
@@ -217,6 +233,28 @@ cards:
         - The heading now says "earlier migrants", and the text says no British data yet follow the children of the recent arrivals, so the card argues from the record of earlier waves rather than claiming it for today's.
         - "Voice pass (2026-12-21): cut the two sentences on English among arrival groups."
         - "Hostile review (2026-12-21): national identity replaces the sentence about neighbours getting on, which is not about migrants; the nationalities convicted more and less often are named; 'the record of people who came earlier' now covers the school results only, since the convictions are recent."
+  - heading: "Newcomers haven't been shown to weaken a country's institutions"
+    visual:
+      cite: "#quote-nowrasteh-powell-2020-institutions-not-harmed"
+      kind: quotes
+      title: What the sources say
+    citations:
+      - phrase: "They didn't find it. Instead, they often found that immigration improved the institutions that help a country be productive"
+        quotes:
+          - id: nowrasteh-powell-2020-institutions-not-harmed
+            highlight:
+              - "We did not find it."
+              - "we have often found that immigration creates a positive externality that improves institutions related to productivity"
+      - phrase: "they can't rule out harm in some places"
+        quotes:
+          - id: nowrasteh-powell-2020-institutions-not-harmed
+            highlight: "We cannot rule out that, in some cases, in some places, from some particular immigrant flows, that a negative externality that undermines formal and informal institutions or norms related to productivity does exist."
+    verification:
+      status: verified
+      textHash: "99347c50f569"
+      checkedAt: 2026-12-23
+      notes:
+        - 'Crux fit (2026-12-22): new card. The crux on institutions gave this viewpoint a position its text never stated. The quote is the public summary of the book''s last chapter; the full chapter is paywalled and was not read. Both authors argue for freer immigration, so a second source would help. That newcomers take up institutions, and should be judged by their work, are the holder''s beliefs.'
   - heading: "So welcome workers, and spend the gains on homes and services"
     citations:
       - phrase: "England is adding fewer homes than the number of new households it expects"
@@ -254,6 +292,7 @@ cards:
       textHash: "891123c6f1ce"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Holders do not ask for terms for groups that cost more than they pay in; that is the card's own limit. Ramanauskas goes further (open borders) but wants planning reform and building first, and says it would be inappropriate to open up before then; the card welcomes workers now. The Scottish ministers ask for a system suited to Scotland, not a UK-wide welcome. No holder was found asking for the fiscal gains to be spent on homes and services."
         - "\"People who want to come and work here should be free to\" is a value; \"Britain gains when they do\" rests on the first two cards. \"Keep its doors open\" and \"choose with care\" are the editor's remedy; it does not yet say which of the 2025 changes (degree-level skill bar, care visa closed to new applicants) it would undo, which is left to the editor."
         - The OBR scenario is 200,000 more net migrants a year, of all kinds, to 2028-29. The text now says the gain comes early and later costs of ageing fall outside the forecast. Whether the gains should go first on things that last, such as homes and transport, is left to the editor, since it would change the remedy's wording.
         - 'The housing concession is now measured: the Migration Advisory Committee finds immigration''s effect on housing costs "positive but relatively small", and "unlikely to be a dominant driver" of their rise.'

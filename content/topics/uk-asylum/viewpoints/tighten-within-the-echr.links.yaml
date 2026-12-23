@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Decide claims fast, return people refused, change British law on appeals, family life and slavery referrals, use visa limits, remove families, keep 30-month protection, and stay in the ECHR."
+  holders:
+    - who: "Home Office (Shabana Mahmood, Home Secretary), Article 8 factsheet"
+      date: "2026-10-08"
+      url: "https://www.gov.uk/government/publications/immigration-and-asylum-bill-2026-factsheets/immigration-and-asylum-bill-article-8-reform"
+      words: "We remain committed to the ECHR and do not have to withdraw from it to meaningfully reform our current system and processes."
+    - who: "Home Office (Shabana Mahmood, Home Secretary), Restoring Order and Control"
+      date: "2025-11"
+      url: "https://www.gov.uk/government/publications/asylum-and-returns-policy-statement/restoring-order-and-control-a-statement-on-the-governments-asylum-and-returns-policy"
+      words: "We will act against countries who fail to co-operate with the return of their citizens, including through imposing visa penalties"
+    - who: "Anna Turley, Home Office minister, in the Commons"
+      date: "2026-10-14"
+      url: "https://www.theyworkforyou.com/debates/?id=2026-10-14c.373.1"
+      words: "It will cut the asylum backlog by making decisions faster and fairer, close loopholes so that those with no right to be here can be rapidly removed"
+    - who: "Ben Goldsborough, Labour MP, in the Commons"
+      date: "2026-10-14"
+      url: "https://www.theyworkforyou.com/debates/?id=2026-10-14c.373.1"
+      words: "They deserve an asylum system that makes decisions promptly, removes people who have no right to remain, tackles criminality and treats people fairly."
+  textHash: "86e787e4029c"
 summary:
   verification:
     status: verified
@@ -329,6 +349,7 @@ cards:
       textHash: "eb1c12e8dd49"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Everything the card asks for is government policy, but it leaves out parts the government treats as central: capped safe and legal routes (a whole part of its policy statement), a 20-year wait for settlement on core protection, no automatic family reunion, and repayment of asylum support. The government also wants other countries to help reform how Article 3 is read; the card mentions only British law. All the holders found are Labour ministers or MPs; none is independent of the government."
         - 'Argue the point (2026-12-22): a hostile reader found that the plan never said how returns would rise. These are the two steps the government set out in November 2025.'
         - 'Argue the point (2026-12-22): uses the same figure for small boats as the other viewpoints.'
         - 'Argue the point (2026-12-22): the limits took up most of the card. They are now one passage with an answer. Cut: why the Albania deal worked, which its own card covers.'

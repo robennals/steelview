@@ -7,5 +7,5 @@ positions:
   - viewpoint: nuclear
     holds: "An Iranian bomb would be a permanent danger to Americans and their allies, and even a large cost is small beside that."
   - viewpoint: america-first
-    holds: "The cost falls on American families and soldiers, for a risk intelligence did not judge imminent."
+    holds: "The cost falls on American families and soldiers, for a danger that didn't need a war."
 ---

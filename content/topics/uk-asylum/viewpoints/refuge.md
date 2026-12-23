@@ -62,7 +62,7 @@ Ministers say that letting people work would encourage more to come. But a study
 
 The queue has moved to appeals. Most people on asylum support are now waiting for an appeal or have been refused. An asylum appeal takes over a year on average.
 
-When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time. If more decisions were right first time, fewer people would need to appeal, and Britain would pay to support them for less time.
+When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time. If more decisions were right first time, fewer people would need to appeal, and Britain would pay to support them for less time. It matters for more than money, because a wrong refusal can send someone back to danger.
 
 ### So Britain should open safe routes, decide claims fairly, and let people work
 

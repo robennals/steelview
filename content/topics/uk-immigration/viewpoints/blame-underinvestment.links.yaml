@@ -2,6 +2,30 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Train more of Britain's own doctors, set a funded minimum wage for care workers in England above the legal minimum, and build enough homes for new households, instead of blaming migrants."
+  holders:
+    - who: "UNISON, backing the Fabian Society report Seizing the Opportunity (care pay)"
+      date: "2025-05-19"
+      url: "https://www.unison.org.uk/news/press-release/2025/05/give-care-workers-a-2000-pay-rise-to-help-tackle-workforce-crisis/"
+      words: "It calls for a higher minimum wage in care to be set at a rate that most healthcare assistants doing clinical tasks should be paid at in the NHS"
+    - who: "Dr Sarah Clarke, president of the Royal College of Physicians (doctors)"
+      date: "2022-10-18"
+      url: "https://www.rcp.ac.uk/news-and-media/news-and-opinion/rcp-responds-to-gmc-workforce-report"
+      words: "the NHS must be open and welcoming to international colleagues, but we must aim to train more doctors in the UK, which is why we have long called for the number of medical school places to be expanded to 15,000"
+    - who: "John Perry, policy advisor, Chartered Institute of Housing (homes)"
+      date: "2025-06-17"
+      url: "https://www.housingtoday.co.uk/comment/debunking-the-myths-about-migrants-and-housing/5136552.article"
+      words: "the housing crisis is due to a lack of new affordable homes being built and a lack of investment in housing over many years. It can’t be blamed on immigration."
+    - who: "Diane Abbott MP, Morning Star (the whole argument: investment, not migrants)"
+      date: "2025-05-17"
+      url: "https://www.morningstaronline.co.uk/node/237972"
+      words: "the idea that curbing migration will address the lack of quality jobs available, or the crises in public services or in housing, is completely false. These are a product of abysmally low investment."
+  approvedDeviations:
+    - date: "2026-12-22"
+      differs: "Says to build more homes, but not how or what held building back."
+      approved: "\"Just say we need to build more housing. Going into detail about how will take too much space.\""
+  textHash: "58306c0ba696"
 summary:
   verification:
     status: verified
@@ -290,6 +314,7 @@ cards:
       textHash: "75f089d7d995"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Each demand has a holder, but no one holder found asks for all three. Holders who defend migrants go further: Abbott says fewer migrants would make the pressures worse and care would lose staff, and UNISON also campaigns on migrant care workers' settlement and right to change employer. The card asks for nothing for migrants themselves. Housing holders ask for social and affordable homes, not just enough homes."
         - 'Argue the point (2026-12-22): says that care spending has risen lately, and that the route care still relied on is now closed.'
         - The NHS plan covers England. The pay remedy is what the Migration Advisory Committee recommended, a fully funded minimum rate for care workers above the legal minimum where care is publicly funded.
         - '"That needs new money" replaces the earlier claim that Britain already spends about as much as Germany or France, which contradicted "underfunded" and had no source for a wage floor redirecting existing money. The Health Foundation''s age-adjusted figure and the Homecare Association''s council rates are the baseline. The Homecare Association speaks for homecare providers, and its minimum price is its own calculation; the text says "homecare" and attributes the shortfall to what providers need.'

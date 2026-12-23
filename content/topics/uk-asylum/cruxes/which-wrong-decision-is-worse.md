@@ -7,7 +7,7 @@ positions:
   - viewpoint: refuge
     holds: "Sending someone back to persecution can cost a life, so hearings should be built to avoid that error first."
   - viewpoint: bar-and-remove
-    holds: "Every wrongful stay shows smugglers the route works, which draws more crossings and more deaths at sea."
+    holds: "Letting people stay after crossing illegally draws more people to cross; fewer come when they expect to be sent back."
   - viewpoint: tighten-within-the-echr
     holds: "Quick, careful decisions and a fast appeal cut both kinds of mistake together."
   - viewpoint: help-near-home

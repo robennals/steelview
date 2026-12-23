@@ -5,9 +5,9 @@ kind: prediction
 divides: [prove-identity, turned-away, id-plus-access]
 positions:
   - viewpoint: prove-identity
-    holds: "Voters who know every new registrant proved citizenship and every voter showed ID have a reason to trust the count."
+    holds: "People are more likely to trust an election when they know that voters had to show who they are."
   - viewpoint: turned-away
-    holds: "People mostly do not know their state's rule, and confidence moves with who won."
+    holds: "A national study found that strict ID laws didn't change how much fraud people thought there was."
   - viewpoint: id-plus-access
     holds: "Only if both sides accept it: voters trust results less under rules they oppose, and a bargain answering both doubts is untested."
 ---

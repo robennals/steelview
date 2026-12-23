@@ -67,7 +67,7 @@ In every Pew poll since 2020, fewer voters trusted the mail count than the in-pe
 
 In 2026, 84% of Republican voters and 81% of Democratic voters were confident that votes cast in person would be counted as intended. For mail ballots, it was only 42% of Republicans and 64% of Democrats. In none of Pew's four polls have more than 42% of Republican voters been confident in the mail count.
 
-So voting in person is the one method that most voters in both parties trust.
+So voting in person is the one method that most voters in both parties trust. We think more people would trust the result if more people voted that way.
 
 ### So most people should vote in person, and mail should be the exception
 

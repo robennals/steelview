@@ -7,9 +7,9 @@ positions:
   - viewpoint: bar-and-remove
     holds: "A treaty can be left lawfully, and who may stay should be decided by a Parliament voters can dismiss, not a court."
   - viewpoint: tighten-within-the-echr
-    holds: "Leaving is lawful but costly, and most of what goes wrong can be fixed in British law."
+    holds: "Leaving would risk a lot for little proven gain, and most of what goes wrong can be fixed in British law."
   - viewpoint: refuge
-    holds: "The promise not to return people to danger matters most when a government wants to break it."
+    holds: "Britain promised not to send refugees back to danger, and can only keep that promise by finding out who is a refugee."
   - viewpoint: help-near-home
-    holds: "Keep the promise never to return people to danger, but meet it by protecting refugees near home, not by hearing every claim here."
+    holds: "Nobody should be sent back to danger, but another safe country can keep that promise. It doesn't have to mean a home in Britain."
 ---

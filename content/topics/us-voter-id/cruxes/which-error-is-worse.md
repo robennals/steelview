@@ -9,7 +9,7 @@ positions:
   - viewpoint: turned-away
     holds: "Keeping an eligible citizen from voting falls on a real person with a right, and is the worse error."
   - viewpoint: clean-rolls
-    holds: "The choice is forced only by bad tools: records checks with notice and time to answer cut both errors."
+    holds: "Careful records checks, with notice and time to answer, cut both kinds of mistake."
   - viewpoint: id-plus-access
     holds: "Both errors matter, so check records first, and never block a citizen without notice, time and a way to answer."
 ---

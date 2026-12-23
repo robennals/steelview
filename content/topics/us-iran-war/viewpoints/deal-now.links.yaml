@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Lift the blockade as Iran reopens the strait, then lift sanctions in steps as inspectors confirm access to any suspect site, diluted 60% uranium and a pause in enrichment, with limits lasting longer than the 2015 deal's."
+  holders:
+    - who: "Max Boot, Council on Foreign Relations"
+      date: "2026-04-20"
+      url: "https://www.cfr.org/articles/an-open-for-open-hormuz-deal-could-break-the-iran-stalemate"
+      words: "An “open for open” formula, under which both sides end their blockades of the strait, could offer a way out of the negotiating stalemate"
+    - who: "Kelsey Davenport and Daryl Kimball, Arms Control Association"
+      date: "2026-06"
+      url: "https://www.armscontrol.org/node/15369"
+      words: "A verifiable suspension on enrichment, combined with the dilution of the HEU stockpile, and limits on remaining low-enriched uranium stockpiles, would provide much greater assurance that Tehran could not quickly dash for a bomb"
+    - who: "Jennifer Gavito, Atlantic Council"
+      date: "2026-11-25"
+      url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
+      words: "a mutual lifting of the blockade and restrictions on cargo transit through the Strait of Hormuz, accompanied by some sanctions relief and a gradual unfreezing of assets in exchange for moderate concessions on Iran’s nuclear program"
+  approvedDeviations:
+    - date: "2026-12-22"
+      differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
+      approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
+  textHash: "9c596b8b14cc"
 summary:
   verification:
     status: verified
@@ -270,6 +290,7 @@ cards:
       textHash: "c1e4ab5e3a91"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): No single holder found asks for the whole package: Boot supplies the first step, Davenport and Kimball the nuclear terms. The latter want a multi-year suspension (between Iran's 5 years and the 20 the US reportedly wants) and conditions on restarting; the card says only that Iran has paused enriching. Gavito gives some sanctions relief alongside the reopening rather than after it, wants only moderate nuclear concessions and a side commitment on missiles, and expects no lasting deal under this president."
         - 'Argue the point (2026-12-22): four concessions in a row became two. Cut: that Iran worked to rebuild its missiles after the April ceasefire.'
         - 'Hostile review (2026-12-22): the text now admits that June tried something similar and that the order is still disputed (ISW/CTP, 26 October 2026, "reportedly"), and it asks both sides to move together. The limits should outlast those of 2015, to match the card on past deals.'
         - 'Holder check (2026-12-22): the editor agreed to open the strait first and settle nuclear limits after. Max Boot (Council on Foreign Relations), 20 April 2026: "both sides end their blockades of the strait", to "buy time for the two sides to undertake the laborious and lengthy negotiations needed to reach a new nuclear deal". Diluting the uranium and pausing enrichment follow Kelsey Davenport (Arms Control Association), 15 June 2026: "A verifiable suspension on enrichment, combined with the dilution of the HEU stockpile". The length of the pause is left open.'

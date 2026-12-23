@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "States tell voters of signature problems in time to fix them, have two reviewers from different parties check apparent mismatches, use clear envelopes, and over time move to checks needing no judgment, such as an ID number."
+  holders:
+    - who: "The Dallas Morning News Editorial Board"
+      date: "2020-10-26"
+      url: "https://dallasnews.com/opinion/editorials/2020/10/23/signature-matching-is-an-electoral-joke-texas-should-remove-it"
+      words: "We call on the 2021 Legislature to amend the state election code and jettison signatures as a means of verifying voter identity."
+    - who: "Campaign Legal Center (asks for notice and cure; does not ask to end signature matching)"
+      date: "2020-09-16"
+      url: "https://campaignlegal.org/update/signature-matching-and-mail-ballots-safeguards-ensure-every-vote-counts"
+      words: "Thus, when a state relies on signature matching to verify mail ballots, it must provide voters notice of signature problems, and a meaningful opportunity to verify their identity and ensure their votes are counted."
+    - who: "Freda Levenson, legal director, ACLU of Ohio (suing to stop signature matching until there is a uniform, constitutional standard)"
+      date: "2020-07-31"
+      url: "https://www.aclu.org/press-releases/groups-sue-ohio-over-unconstitutional-signature-matching-procedures-mail-ballots"
+      words: "But the patchwork of signature-matching processes across our state is incredibly subjective and fraught with error. On top of this, voters don’t get adequate notice or opportunity to fix their supposed mismatches."
+  textHash: "694899010ec1"
 summary:
   verification:
     status: verified
@@ -209,6 +225,7 @@ cards:
       textHash: "3be44b3cd554"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The card joins two camps. The Dallas Morning News wants signatures dropped at once for objective checks such as a voter ID number, not 'over time'. The voting-rights groups ask for notice, cure and uniform standards; neither quoted page asks for ID numbers. No holder was found asking for the whole package, and none of the three asks for two-party review. The newspaper's page supports the ID-number half; it objects to rejection without notice but calls for ending signatures rather than a cure rule."
         - 'Argue the point (2026-12-22): ends on the point. The doubts about ID numbers are in the card before.'
         - 'Voice pass (2026-12-21): names ID numbers as the example of a check without judgment (card 5); "will be the ones who lose out" became "will probably be". No facts cut.'
         - 'The 35 states include some that do not compare signatures, which can only cure missing ones; no source here says how many of the 32 states that compare signatures lack a statewide cure rule. Two-party review is offered for trust ("so that no voter need fear a partisan official"), a value; the Washington auditor found no bias in decisions, and nothing here shows two-party review narrows county differences. A single statewide standard applied centrally or by approved software would meet county variation more directly; that is an editor''s decision (see the report). "Train its staff" was cut in round one: all ten audited Washington counties trained staff and still differed several-fold.'

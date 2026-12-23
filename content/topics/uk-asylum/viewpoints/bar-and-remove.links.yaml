@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Refuse asylum to anyone who enters illegally, send them home or to a safe third country, leave the ECHR and rewrite the Acts behind the Refugee Convention, while staying in that Convention."
+  holders:
+    - who: "Chris Philp, Conservative shadow home secretary"
+      date: "2025-10-05"
+      url: "https://www.conservatives.com/news/controlling-immigration"
+      words: "Enabled by ECHR exit, we will ban all asylum and other claims by illegal immigrants."
+    - who: "Joy Morrissey, Conservative shadow minister, in the Commons"
+      date: "2026-10-14"
+      url: "https://www.theyworkforyou.com/debates/?id=2026-10-14c.373.1"
+      words: "If people come here illegally, they cannot claim asylum, and they will be deported within a week. We will take Britain out of the ECHR, and we will establish a removal force to remove illegal immigrants."
+    - who: "Zia Yusuf, Reform UK home affairs spokesman (quoted by GB News)"
+      date: "2026-04-20"
+      url: "https://www.gbnews.com/politics/migrant-crisis-reform-uk-deport-400000-asylum-seekers-invasion-britain"
+      words: "Today we announce that a Reform government will review the previous five years of asylum grants, and anyone who broke into the country illegally or overstayed on another visa will be stripped of their status and deported."
+  textHash: "ea1fe408bc4f"
 summary:
   verification:
     status: verified
@@ -357,6 +373,7 @@ cards:
       textHash: "a2a947f97468"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The core matches the Conservative plan, but both parties go further. The Conservatives promise removal within a week, abolishing the immigration tribunal and ending Labour's resettlement routes; the card names none of these. Reform goes further still: as reported by the Irish News (11 and 12 October 2026), no asylum for anyone for five years, all pending claims rejected and resettlement ended except for Ukrainians; GB News (April 2026) reports it would also strip status already granted and abandon the 1951 Refugee Convention. The card bars only illegal entrants and keeps Britain bound by that Convention, so it is not Reform's position. No Conservative statement was found saying they would stay in the Refugee Convention."
         - 'Argue the point (2026-12-22): says why the Supreme Court stopped the Rwanda plan, and that sending people to a third country would cost far more than an ordinary return.'
         - 'Argue the point (2026-12-22): five paragraphs in a row gave reasons the plan could fail. What it needs is now stated as part of the remedy, and the doubts are in one passage with an answer. Cut: that a 2023 law put many claims on hold, and that it would be up to Parliament to keep to the ban on returning people to danger.'
         - "Hostile review (2026-12-21): \"laws that the courts can't overrule\" was wrong, because a British court cannot strike down an Act of Parliament."

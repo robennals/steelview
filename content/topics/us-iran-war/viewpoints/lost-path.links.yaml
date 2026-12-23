@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Hold off on new strikes and trade eased sanctions and an end to the blockade for enrichment limits that inspectors can check, keeping force in the background as a last resort."
+  holders:
+    - who: "Jeremy Ben-Ami, president of J Street"
+      date: "2026-06"
+      url: "https://jstreet.org/press-releases/j-street-responds-to-the-us-and-iran-reaching-an-agreement-to-end-the-war/"
+      words: "Durable constraints on Iran’s nuclear activities can only be achieved through pragmatic and sustained diplomacy."
+    - who: "Nicholas Hopton, Atlantic Council, former British ambassador to Iran"
+      date: "2026-11-25"
+      url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
+      words: "What’s needed is a Joint Comprehensive Plan of Action–Plus, which adds game-changing elements to the 2015 deal dismantled by Trump in his first term."
+    - who: "Sina Azodi, George Washington University, in Foreign Policy"
+      date: "2026-05-19"
+      url: "https://foreignpolicy.com/2026/05/19/iran-war-nuclear-deal-uranium-enrichment-negotiations-jcpoa-united-states/"
+      words: "Iran could agree to pause enrichment-related activities for a mutually defined period in exchange for sanctions relief, before resuming a limited, closely monitored program under the supervision of the IAEA."
+  approvedDeviations:
+    - date: "2026-12-21"
+      differs: "Keeps force in the background as a last resort, which none of the quoted holders says."
+      approved: "\"Ruling out strikes for good is maybe going too far. 'speak softly and carry a large stick'.\""
+  textHash: "14e5ae31a105"
 summary:
   verification:
     status: verified
@@ -226,6 +246,7 @@ cards:
       textHash: "7c205d8b81cb"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The card asks for the kind of trade that worked before. Holders want more than that: J Street says going back to the 2015 deal is impossible and that a new one must cover missiles and proxies, Hopton wants a JCPOA-Plus, and Azodi wants a pause in enrichment first. None of the quoted passages keeps force as a last resort, or names the blockade; those parts have no holder found here."
         - No source in the topic shows Iran offering or accepting inspections since June 2025; the text says the foreign minister's words are not that.
         - 'Editor''s decision (2026-12-21): the remedy no longer rules out strikes for good. It holds off on new ones and keeps force as a last resort, which fits the study it cites. The study is about countries in general, and the text says so. AP (29 October) reports no US strike since early September.'
         - 'Voice pass (2026-12-21): "plausibly worth enough" became "may be worth enough", since the growth figures do not separate sanctions from oil prices. No facts cut.'

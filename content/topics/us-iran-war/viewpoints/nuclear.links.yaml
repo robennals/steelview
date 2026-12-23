@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Keep the blockade until Iran hands over its 60% uranium, gives up enrichment for good and lets inspectors visit every site, then lift it; strike if it restarts, but do not try to overthrow the government."
+  holders:
+    - who: "Sen. Lindsey Graham (R-S.C.), who the same day called keeping the blockade a very smart decision"
+      date: "2026-04-21"
+      url: "https://www.iranintl.com/en/202604217710"
+      words: "Doing whatever it takes to get the highly enriched uranium out of Iran so they cannot make a dirty bomb - Ensuring the regime can never enrich uranium again"
+    - who: "AIPAC, policy memo"
+      date: "2026-06-30"
+      url: "https://aipac.org/memos/prevent-nuclear-iran"
+      words: "A final deal must permanently and verifiably end the regime’s nuclear program—including the removal of all enriched uranium from Iran and the dismantlement of all enrichment sites."
+    - who: "Andrew Peek, Atlantic Council"
+      date: "2026-11-25"
+      url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
+      words: "Trump should keep the maritime blockade in place. Iran will negotiate seriously when it starts to run out of money."
+  textHash: "68712208bc50"
 summary:
   verification:
     status: verified
@@ -303,6 +319,16 @@ cards:
         - 'Hostile review (2026-12-21): the study is about countries threatened with sanctions, and the 22 cases are programs already under way; the text now says both.'
   - heading: The risk of waiting justified the war
     citations:
+      - phrase: Congress never voted for the war
+        quotes:
+          - id: lawfare-2026-no-authorization-before-60-days
+            highlight: refusal to seek congressional authorization before the 60-day mark
+      - phrase: presidents have used force abroad hundreds of times without a declaration of war
+        quotes:
+          - id: crs-2023-hundreds-of-uses-of-force-abroad
+            highlight:
+              - hundreds of instances in which the United States has used military forces abroad in situations of military conflict or potential conflict
+              - Eleven times in its history, the United States has formally declared war against foreign nations.
       - phrase: Iran and the US were holding talks, with the head of the UN nuclear agency advising
         quotes:
           - id: iaea-2026-grossi-attended-geneva-talks
@@ -352,8 +378,8 @@ cards:
             highlight: 'At least one site held a post-June reconstituted capability that Israel somehow discovered.'
     verification:
       status: verified
-      textHash: "f513c4693c4c"
-      checkedAt: 2026-12-21
+      textHash: "c02fca08a81c"
+      checkedAt: 2026-12-23
       notes:
         - 'Hostile review (2026-12-22): split from the card below, so each heading makes one point. Cut: ships still being attacked. The older notes on this argument are on the next card.'
 
@@ -408,6 +434,7 @@ cards:
       textHash: "395fdc7a3795"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Holders ask for more. Graham's conditions also include capping missiles and drones and ending support for armed proxies; AIPAC says a deal should address both, and United Against Nuclear Iran lists missiles and drones among its red lines. The card is silent on missiles and proxies, and never asks Iran to reopen the strait, which blockade supporters treat as a main aim. AIPAC wants all enriched uranium out and the sites dismantled, not only the 60% stock. Some supporters want the blockade to bring the government down (Steven Calabresi, Matthew Kroenig), which the card rejects."
         - 'Argue the point (2026-12-22): the editor agreed that it should say the US would strike again. Lindsey Graham says so (December 2025), and Mark Dubowitz says the military campaign can be resumed if Iran refuses real terms (May 2026).'
         - 'Hostile review (2026-12-22): the war itself stopped inspections in February 2026 (IAEA), and the text now says so. It also says why the US can wait. For the editor: whether the US should strike again if Iran moves to build a bomb.'
         - 'Holder check (2026-12-22): the editor agreed that the blockade should stay until Iran gives up its 60% uranium and enrichment, which is what holders ask for. Lindsey Graham, 21 April 2026: "Doing whatever it takes to get the highly enriched uranium out of Iran" and "Ensuring the regime can never enrich uranium again". This replaces the older note that dropped enrichment as a condition. Michael Singh (Washington Institute) differs and would trade the blockade for the strait.'

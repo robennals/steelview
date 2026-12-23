@@ -5,9 +5,9 @@ kind: priority
 divides: [prove-identity, turned-away, clean-rolls]
 positions:
   - viewpoint: prove-identity
-    holds: "Stolen votes and non-citizen votes are real, and one rule asked of everyone, with free papers, gives officials no discretion to abuse."
+    holds: "Non-citizens have got onto voter lists, and asking every new registrant for the same proof is the fairest way to stop it."
   - viewpoint: turned-away
-    holds: "Exclusion ran statewide for most of the twentieth century, and officials' removals still sweep up eligible voters."
+    holds: "Rules in Kansas and Texas kept thousands of eligible people from voting, to stop fraud that is rarely found."
   - viewpoint: clean-rolls
-    holds: "Both dangers ran through the voter list, and accurate lists kept in the open answer both."
+    holds: "Careful records checks remove names that someone could misuse, without making every new voter find papers."
 ---

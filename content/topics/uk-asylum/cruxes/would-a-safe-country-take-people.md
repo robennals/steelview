@@ -9,5 +9,5 @@ positions:
   - viewpoint: bar-and-remove
     holds: "Rwanda agreed, and it was the courts that stopped the plan, so changing the law would let removals begin."
   - viewpoint: refuge
-    holds: "Rwanda took no asylum seekers and France took few, so barring claims would mostly leave people waiting."
+    holds: "Rwanda took no asylum seekers and France took back few, so few people would really be sent."
 ---

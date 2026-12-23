@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Stop new strikes, bring home troops from bases near Iran, offer Iran more (including an end to the blockade) for a deal that reopens the strait, and have Congress vote to make the withdrawal binding."
+  holders:
+    - who: "Nate Swanson, Atlantic Council, former National Security Council director for Iran"
+      date: "2026-12-10"
+      url: "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/"
+      words: "The time has come for Congress to end the war and blockade, with or without a deal."
+    - who: "Rep. Jason Crow (D-Colo.), on his House amendment"
+      date: "2026-12-14"
+      url: "https://www.jns.org/news/u-s-news/colorado-dem-calls-for-end-to-iran-war"
+      words: "cuts off funding and provides a framework to responsibly bring our men and women home"
+    - who: "David Vine, anthropologist and writer on US bases, in The Nation"
+      date: "2026-07-30"
+      url: "https://www.thenation.com/article/politics/us-military-bases-middle-east-iran-war-foreign-policy-withdrawal/"
+      words: "we should demand an end to US bases in the Middle East as part of ending the conflict"
+  approvedDeviations:
+    - date: "2026-12-22"
+      differs: "Asks for a deal that reopens the strait, and expects Iran to agree if offered more. Swanson would end the blockade with or without a deal."
+      approved: "\"I think the assumption is that, if we were willing to concede more, a deal would be made that re-opened the straight, and re-opening the straight is a requirement. Whether such a deal is possible is a crux, not a flaw in the viewpoint.\""
+  textHash: "9c870fc186ce"
 summary:
   verification:
     status: verified
@@ -322,6 +342,7 @@ cards:
       textHash: "c232ecd1e0f8"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The card offers to end the blockade in return for a deal that reopens the strait. Swanson would end it with or without a deal, calls a near-term deal highly unlikely, and accepts that problems will stay unsolved; the card expects Iran to agree. The holders' main tool in December 2026 is cutting off funds (Crow; the Duckworth-Merkley-Kaine amendment, which covers the blockade); the card mentions only a binding withdrawal vote that the President can veto. Closing bases is asked for by base critics such as Vine, not by every holder. Some Democrats (Rosen, Kelly, Gallego) resist giving up the blockade."
         - 'Holder check (2026-12-22): the editor says its holders treat an open strait as a requirement, and assume Iran would agree if offered more; whether it would is now a crux. Swanson (Foreign Policy) would end the blockade with or without a deal, and writers in The American Conservative and Responsible Statecraft name no condition for ending it.'
         - 'Hostile review (2026-12-21): a blockade that waits for a deal would keep the war going, which this side is against, so it now ends too. The editor should confirm this position.'
         - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched.

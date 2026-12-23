@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Limit immigration from the countries whose cultures differ most from Britain's to a pace Britain can integrate, with exceptional talent still welcome from anywhere and countries with close cultures not limited."
+  holders:
+    - who: "Matthew Goodwin, GB News"
+      date: "2025-04-17"
+      url: "https://www.gbnews.com/opinion/matthew-goodwin-immigration-opinion-economic"
+      words: "We should only be allowing in people who are genuinely highly skilled, working in high-wage sectors, and coming from culturally compatible nations."
+    - who: "Sam Bidwell, ConservativeHome"
+      date: "2025-02-21"
+      url: "https://conservativehome.com/2025/02/21/sam-bidwell-assimilation-not-integration-should-be-the-object-of-british-immigration-policy/"
+      words: "An assimilatory system should prefer migrants from culturally-compatible nations, and should preference those who come to Britain without bringing an existing family."
+    - who: "Nick Timothy, Telegraph column (selection by profile, not by a list of countries)"
+      date: "2023-11-26"
+      url: "https://news.yahoo.com/not-migrants-good-britain-only-200000947.html"
+      words: "So the profile of immigration matters as much as the numbers. Yet we act as though it does not. For economic and social reasons, we need to become radically selective."
+  approvedDeviations:
+    - date: "2026-12-22"
+      differs: "States its main point flatly, without \"probably\", though no source tests culture and institutions together as the main cause of success."
+      approved: "\"It should keep it. That's the main point. And drop the probably, since it's the main point. And don't even mention land. Just say the primary determinent of a country's success is it's culture and institutions (which are deeply interwoven with it's culture).\""
+  textHash: "712f7f4416d6"
 summary:
   verification:
     status: verified
@@ -343,6 +363,7 @@ cards:
       textHash: "1e74962f6b97"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The card is milder than its holders. Goodwin wants immigration cut to very small numbers and wants skill and a compatible culture together, so talent from anywhere is not his exception. Holders treat much lower numbers overall as essential; the card limits only some countries and leaves close cultures unlimited. Bidwell wants assimilation and explicitly rejects integration, the card's test. Kemi Badenoch (2024) says culture matters more than numbers, but asks for lower immigration and an integration strategy, not limits by country. No holder found asks for a pace set by what Britain can integrate, country by country."
         - 'Argue the point (2026-12-22): cut the finding on mixed origins. Putterman and Weil found that a mix of levels of early development predicts higher income, which is narrower, and they warn against drawing policy from it.'
         - 'Argue the point (2026-12-22): a blind reader found the list of costs longer than the case, so it is shorter.'
         - 'The remedy is the editor''s main reason, at the level its holders argue it: limits on immigration from countries whose cultures differ most, to a pace Britain can integrate; not no immigration; exceptional contributors still come. Which countries, and what limits, are left to the government in one sentence. Cut this round as policy machinery: which countries fall short on which measure, thresholds and weights, limits that rise as groups fare better, data-collection demands, and settlement rules.'

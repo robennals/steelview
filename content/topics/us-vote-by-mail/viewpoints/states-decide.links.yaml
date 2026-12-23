@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Each state sets its own mail voting rules; Congress acts only for voters away from home on Election Day; the President leaves election rules to lawmakers."
+  holders:
+    - who: "Senator Mitch McConnell (R-KY), Wall Street Journal op-ed against Executive Order 14248 (read as reposted from the senator's press office)"
+      date: "2025-04"
+      url: "https://capitolreleases.com/releases/3b3169ed-f8a3-4b8f-9201-9980ebafac1a"
+      words: "Elections may have national consequences but the power to conduct them rests in state capitols. No public mandate, real or perceived, lets Washington tamper with this authority, not even for a worthy cause like election integrity."
+    - who: "Senator Lisa Murkowski (R-AK), opposing the SAVE America and MEGA Acts"
+      date: "2026-02-10"
+      url: "https://www.foxnews.com/politics/murkowski-breaks-gop-voter-id-says-push-is-not-how-we-build-trust.amp"
+      words: "one-size-fits-all mandates from Washington, D.C., seldom work in places like Alaska"
+    - who: "Senator Thom Tillis (R-NC), on the proposed federal limits on mail voting"
+      date: "2026-03-20"
+      url: "https://www.ksl.com/article/51468585/sen-john-curtis-expresses-concerns-with-proposal-to-restrict-mail-in-voting-nationwide"
+      words: "we should not be completely upending how states already securely conduct their elections"
+  textHash: "f3b42823c605"
 summary:
   verification:
     status: verified
@@ -244,5 +260,6 @@ cards:
       textHash: "fb91e831749b"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The core matches. McConnell and Murkowski speak of election rules in general, not mail voting. None of the three states the card's exception for voters away from home, or says Congress should act only there; McConnell also welcomes federal money and expert help for states."
         - 'Voice pass (2026-12-21): no facts cut.'
         - '"Rules its own voters can change" and "only for voters who are away from home" are value judgments; the line now covers both of Congress''s mail laws. No source here says which of the 13 excuse states let citizens propose laws by initiative, so a voter there may have only their lawmakers to press. Federal elections decide offices every American lives under; the crux on national rules carries that disagreement.'

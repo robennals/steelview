@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Stop granting asylum to people who cross from safe countries, return them or have claims heard in another safe country, move the aid saved to countries near conflicts, and resettle many more refugees chosen with the UN."
+  holders:
+    - who: "David Goodhart, Policy Exchange"
+      date: "2023-10-21"
+      url: "https://policyexchange.org.uk/wp-content/uploads/The-future-is-safe-and-legal.pdf"
+      words: "Those arriving by irregular routes divert resources from those, many in greater need, who could be resettled from conflict zones."
+    - who: "Theresa May, then Home Secretary, conference speech"
+      date: "2015-10-06"
+      url: "https://www.ibtimes.co.uk/conservative-party-conference-2015-manchester-theresa-may-speech-full-1522692"
+      words: "I want us to work to reduce the asylum claims made in Britain, and as we do so increase the number of people we help in the most troubled regions."
+    - who: "Karl Williams, Centre for Policy Studies (report with Nick Timothy)"
+      date: "2022-12-06"
+      url: "https://conservativehome.com/2022/12/06/karl-williams-small-boats-we-must-ensure-that-it-is-impossible-to-claim-asylum-in-britain-after-travelling-from-a-safe-country/"
+      words: "Finally, all future grants of asylum should be handled exclusively through dedicated schemes – as in the Syrian crisis – so we can choose who comes here and how, with annual numbers capped by statute at a maximum of 20,000."
+  approvedDeviations:
+    - date: "2026-12-21"
+      differs: "Asks for many more resettled refugees, without the limit or the wait for crossings to fall that Goodhart and Williams want."
+      approved: "\"The new sentences seem good\", of new sentences that included asking Britain to resettle \"many more\" refugees than planned."
+  textHash: "c542c398b0f8"
 summary:
   verification:
     status: verified
@@ -335,6 +355,7 @@ cards:
       textHash: "1679b588e179"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Each holder wants part of this; none found asks for all of it, and none is a current politician or party. (1) Order: Goodhart would open the general resettlement route only once crossings fall below about 10,000 a year, and Williams says borders must be secured first; the card sets no such condition. (2) Cap: both stress a limit (about 20,000 a year); the card says 'a set number' and 'far more than the hundreds' but gives no figure. (3) Aid: May puts help in the region first and Goodhart objects to asylum costs taking the aid budget, but no holder was found asking for the exact switch of saved first-year costs to neighbouring countries; Williams does not mention it. (4) May did not propose ending asylum for all who cross: those who could not be returned would get a minimum stay. (5) Williams expects this to mean repealing the Human Rights Act and leaving the ECHR; the card says only that British courts must accept the agreement."
         - 'Argue the point (2026-12-22): states the belief that fewer people would cross, and admits that resettled refugees can count as aid too. Cut the £715 million and £56,000 figures.'
         - 'Argue the point (2026-12-22): half the card was a list of what makes the plan hard. It now says what the plan needs, and concedes once. Cut: that the 2023 law left many claims on hold, and that the first year of support for resettled refugees also counts as aid.'
         - 'Holder check (2026-12-22): no holder was found who would delay the bar until a country agrees, so that condition is gone. Whether one would agree is now a crux.'

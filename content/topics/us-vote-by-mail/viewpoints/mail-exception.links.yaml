@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Most people vote in person behind a privacy screen (early voting included); mail ballots only for voters who are disabled, frail, sick, away or abroad, with over-65s left to states; campaigners banned from handling ballots."
+  holders:
+    - who: "The White House (President Trump), SAVE America Act campaign page"
+      date: "2026"
+      url: "https://www.whitehouse.gov/saveamerica/"
+      words: "No Mail-in Ballots (Except for Illness, Disability, Military or Travel)"
+    - who: "Senator Eric Schmitt (R-MO), Senate floor speech for his substitute amendment"
+      date: "2026-03-17"
+      url: "https://www.govinfo.gov/content/pkg/CREC-2026-03-17/html/CREC-2026-03-17-pt1-PgS1066-5.htm"
+      words: "But accommodation should remain the exception, not the organizing principle of the whole system because voting is not a consumer transaction."
+    - who: "Senator Shelley Moore Capito (R-WV), Senate floor speech (goes less far: says the bill does not eliminate mail voting, but stops unrequested mailing)"
+      date: "2026-03-19"
+      url: "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm"
+      words: "The SAVE America Act vote puts guardrails in place to prevent those abuses while still preserving absentee voting for those who truly need it."
+  textHash: "c880b8c2bf1c"
 summary:
   verification:
     status: verified
@@ -271,8 +287,8 @@ cards:
         href: "#chart-pew-count-by-mode/mail-confidence-by-party"
     verification:
       status: verified
-      textHash: "ed39e9baa8b4"
-      checkedAt: 2026-12-21
+      textHash: "35969fd74f88"
+      checkedAt: 2026-12-23
       notes:
         - 'Voice pass (2026-12-21): no facts cut.'
         - '"Republican" and "Democratic" voters are Pew''s supporters of each party''s candidates. Republicans'' low confidence in the mail count may follow what their leaders have said about it, and voters trust results less under rules they oppose (Clinton, 2026); whether limiting mail would raise trust overall is the crux on confidence, so the card claims only which method most voters of both parties trust now. People who vote by mail trust the mail count most.'
@@ -307,6 +323,7 @@ cards:
       textHash: "840458dee462"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Trump and Schmitt want Congress to impose this on every state, together with photo ID and proof of citizenship; the card never says who should impose it and asks for neither. Their stated reasons are fraud, identity checks and public trust; the card's deciding reason is secrecy. Schmitt also exempts caregivers and other genuine hardships, which the card leaves out. None of the three quoted sources asks for the campaigner ban."
         - 'Holder check (2026-12-22): holders are split on age, so it is left to states. The White House list of exceptions leaves it out; Texas, Louisiana, Mississippi, South Carolina and Tennessee accept age as an excuse.'
         - 'Hostile review (2026-12-21): everyone over 65 no longer keeps a mail ballot by age alone (using mail more is not needing it), and the ban on campaigners handling ballots is new. Both are positions for the editor to check.'
         - 'Voice pass (2026-12-21): the closing line ("That makes the booth the default ...") repeated the heading; in its place the card now names the cost, convenience and possibly some turnout (card 7), and says why it is worth paying. That is a new sentence of argument for the editor to check.'

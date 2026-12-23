@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Open many more safe routes, restore family reunion, let asylum seekers work while they wait, fund right-first-time decisions and quick appeals, and send home people refused after a fair hearing."
+  holders:
+    - who: "Refugee Council"
+      date: "2024-01"
+      url: "https://www.refugeecouncil.org.uk/documents/334/Safe-routes-the-need-for-an-ambitious-approach-Refugee-Council-January-2024.pdf"
+      words: "The UK Government should introduce a “refugee visa” scheme, with a pilot of at least 10,000 visas per year focused on people who have fled Afghanistan, Eritrea, Iran, Sudan and Syria, which all have high asylum grant rates."
+    - who: "Liberal Democrats"
+      date: "2025-09-23"
+      url: "https://www.libdems.org.uk/news/article/building-a-fair-asylum-system"
+      words: "Lifting the ban on employment for asylum seekers who have waited more than three months for a decision."
+    - who: "Denisa Delić, International Rescue Committee UK"
+      date: "2026-07-02"
+      url: "https://www.rescue.org/uk/press-release/irc-uk-response-government-announcement-expanded-legal-routes-refugees"
+      words: "Expanding safe routes must go hand in hand with protecting the right to seek asylum."
+  textHash: "79ee24741e82"
 summary:
   verification:
     status: verified
@@ -308,8 +324,8 @@ cards:
             highlight: Around two fifths (38%) of the 7,500 cases determined at a hearing or on the papers were allowed/granted, although this varied by case type (39% of Asylum/Protection
     verification:
       status: verified
-      textHash: "51623d4d6b45"
-      checkedAt: 2026-12-21
+      textHash: "4b5e552d5026"
+      checkedAt: 2026-12-23
       notes:
         - 'Argue the point (2026-12-22): the heading now names what would change.'
         - 'Hostile review (2026-12-21): split from the work card, and gained the time an appeal takes, which is the evidence for the summary''s "fast". "Probably" marks an inference: the topic has no figure for the saving.'
@@ -381,6 +397,7 @@ cards:
       textHash: "869f459bf97e"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The main asks match, including returns: the Liberal Democrats want 'swiftly returning those who do not have a right to remain', and the Refugee Council would remove refused refugee-visa holders 'where safe to do so'. Three gaps. (1) The Refugee Council and Liberal Democrats want a visa to travel here and then claim asylum; the card has only resettlement-style routes and family reunion. (2) The Refugee Council's December 2026 report (as summarised by EIN) asks for five years' leave before settlement instead of 30-month reviews, no charge for asylum support, and appeal adjudicators with legal experience; the card names none of these. (3) Since 18 August 2026 the Liberal Democrats want to join the EU Migration and Asylum Pact and return small-boat arrivals to the first EU country they entered, which goes against the card's hearing here for people who cross."
         - 'Argue the point (2026-12-22): asks for faster appeals, and for a third country to be safe as well as willing.'
         - 'Argue the point (2026-12-22): shorter, with the doubt about the crossings answered in one place. Cut: that leaving the ECHR and rewriting other laws might make removal to another country easier, which "Bar and remove" argues.'
         - "Hostile review (2026-12-21): the text now answers removal to a safe third country, says that most refused people are not recorded as leaving, and says that Albanian crossings had fallen sharply, not begun to fall. \"Many more places than the hundreds\" replaced \"enough places to match the need\", which conflicted with a yearly cap. How many places is for the editor."
