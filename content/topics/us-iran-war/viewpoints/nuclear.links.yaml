@@ -17,7 +17,7 @@ position:
       date: "2026-11-25"
       url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
       words: "Trump should keep the maritime blockade in place. Iran will negotiate seriously when it starts to run out of money."
-  textHash: "68712208bc50"
+  textHash: "3eeb1bdcced1"
 summary:
   verification:
     status: verified
@@ -329,7 +329,7 @@ cards:
             highlight:
               - hundreds of instances in which the United States has used military forces abroad in situations of military conflict or potential conflict
               - Eleven times in its history, the United States has formally declared war against foreign nations.
-      - phrase: Iran and the US were holding talks, with the head of the UN nuclear agency advising
+      - phrase: Iran and the US were holding talks
         quotes:
           - id: iaea-2026-grossi-attended-geneva-talks
             highlight: The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva, in which he provided advice on issues relevant to the verification of Iran’s nuclear programme.
@@ -362,7 +362,11 @@ cards:
               - Weekly U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon)
               - 2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
               - 2026-Oct | 10/05 | 4.354 | 10/12 | 4.331 | 10/19 | 4.284 | 10/26 | 4.269 |  |
-      - phrase: Iran's new rulers are widely seen as keener on a bomb, though far less able to build one
+      - phrase: US intelligence reportedly found that the war didn't delay one, though some nuclear experts disagree
+        quotes:
+          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
+            highlight: "Recent media reports of the U.S. intelligence community finding that the second phase of the war did not set back timelines for Iran to build nuclear weapons do not accord with the visible damage of nuclear weaponization facilities and require both more explanation and scrutiny."
+      - phrase: Iran's new rulers are widely seen as keener on a bomb
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: While the new Iranian regime is widely perceived as more motivated to decide to make nuclear weapons, its means to do so are severely degraded as is its confidence in trying.
@@ -378,13 +382,17 @@ cards:
             highlight: 'At least one site held a post-June reconstituted capability that Israel somehow discovered.'
     verification:
       status: verified
-      textHash: "c02fca08a81c"
+      textHash: "72576ec8fb60"
       checkedAt: 2026-12-23
       notes:
         - 'Hostile review (2026-12-22): split from the card below, so each heading makes one point. Cut: ships still being attacked. The older notes on this argument are on the next card.'
 
   - heading: So the blockade should stay until Iran can't build a bomb
     citations:
+      - phrase: the war hit sites linked to weapons work
+        quotes:
+          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
+            highlight: for a total of four to seven sites
       - phrase: 'if there''s credible evidence that Iran is enriching again'
         quotes:
           - id: graham-2025-strike-again-if-iran-enriches
@@ -431,8 +439,8 @@ cards:
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "395fdc7a3795"
-      checkedAt: 2026-12-21
+      textHash: "6d30497e081d"
+      checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-22): Holders ask for more. Graham's conditions also include capping missiles and drones and ending support for armed proxies; AIPAC says a deal should address both, and United Against Nuclear Iran lists missiles and drones among its red lines. The card is silent on missiles and proxies, and never asks Iran to reopen the strait, which blockade supporters treat as a main aim. AIPAC wants all enriched uranium out and the sites dismantled, not only the 60% stock. Some supporters want the blockade to bring the government down (Steven Calabresi, Matthew Kroenig), which the card rejects."
         - 'Argue the point (2026-12-22): the editor agreed that it should say the US would strike again. Lindsey Graham says so (December 2025), and Mark Dubowitz says the military campaign can be resumed if Iran refuses real terms (May 2026).'

@@ -52,7 +52,7 @@ Some people worry that newcomers will weaken the laws and institutions that help
 
 Two researchers looked for that harm in several ways, for a book on immigration and institutions. They didn't find it. Instead, they often found that immigration improved the institutions that help a country be productive.
 
-Yes, they can't rule out harm in some places. But we think newcomers mostly take up the institutions of the country they join. So Britain should judge people by the work they come to do, not by the country they were born in.
+Yes, they can't rule out harm from some groups of migrants in some places. But we think newcomers mostly take up the institutions of the country they join. So Britain should judge people by the work they come to do, not by the country they were born in.
 
 ### So welcome workers, and spend the gains on homes and services
 

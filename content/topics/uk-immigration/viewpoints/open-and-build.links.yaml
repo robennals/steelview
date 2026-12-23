@@ -245,13 +245,13 @@ cards:
             highlight:
               - "We did not find it."
               - "we have often found that immigration creates a positive externality that improves institutions related to productivity"
-      - phrase: "they can't rule out harm in some places"
+      - phrase: "they can't rule out harm from some groups of migrants in some places"
         quotes:
           - id: nowrasteh-powell-2020-institutions-not-harmed
             highlight: "We cannot rule out that, in some cases, in some places, from some particular immigrant flows, that a negative externality that undermines formal and informal institutions or norms related to productivity does exist."
     verification:
       status: verified
-      textHash: "99347c50f569"
+      textHash: "6c5d62bad568"
       checkedAt: 2026-12-23
       notes:
         - 'Crux fit (2026-12-22): new card. The crux on institutions gave this viewpoint a position its text never stated. The quote is the public summary of the book''s last chapter; the full chapter is paywalled and was not read. Both authors argue for freer immigration, so a second source would help. That newcomers take up institutions, and should be judged by their work, are the holder''s beliefs.'

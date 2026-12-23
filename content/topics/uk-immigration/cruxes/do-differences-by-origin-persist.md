@@ -7,5 +7,5 @@ positions:
   - viewpoint: cultural-cost
     holds: "Cultures travel with people and part lasts for generations, so outlooks in the countries people come from show the direction of newcomers' differences."
   - viewpoint: open-and-build
-    holds: "Britain's own measures of earlier migrants' children show them catching up, and no British data yet show otherwise."
+    holds: "Earlier migrants' children did well, and we think recent arrivals' children can too, though no British data yet follow them."
 ---

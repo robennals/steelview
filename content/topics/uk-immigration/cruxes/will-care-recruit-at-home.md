@@ -7,5 +7,5 @@ positions:
   - viewpoint: contribute-and-earn
     holds: "Care vacancies haven't risen as recruitment abroad slowed, so care should recruit and train people at home."
   - viewpoint: blame-underinvestment
-    holds: "Care will recruit at home only if its pay rises; without a funded care wage, the posts recruits filled may go empty."
+    holds: "Low pay is an important reason fewer British people start in care, so recruiting at home needs a funded, higher minimum wage."
 ---

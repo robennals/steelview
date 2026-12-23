@@ -12,7 +12,7 @@ Checking ID at the polls stops one kind of fraud: voting in someone else's name.
 - Another found about 31 incidents between 2000 and 2014, out of more than 1 billion ballots.
 - A national study found that strict ID laws had no effect on fraud, or on how much fraud people thought there was.
 
-Yes, one 2025 study found that strict ID laws made people more confident in elections. But an earlier study found no such gain.
+Yes, one 2025 study found that strict ID laws made people more confident in elections. But earlier studies found no such gain.
 
 An ID check also misses most other kinds of fraud. Of 20 notable cases since 1878, it wouldn't have stopped 14. In those, officials changed ballots, ballots went by mail, or real voters sold their votes.
 

@@ -17,7 +17,7 @@ position:
       date: "2026-03-17"
       url: "https://campaignlegal.org/sites/default/files/2026-03/CLC%20Letter%20to%20Full%20Senate%20Opposing%20SAVE%20America%20Act%203-17-26.pdf"
       words: "Campaign Legal Center strongly urges you to vote NO on the SAVE America Act (S. 1383), and to oppose any other effort to revive or advance the SAVE Act."
-  textHash: "c3b0c1ef5587"
+  textHash: "8626134e181d"
 summary:
   verification:
     status: verified
@@ -50,15 +50,17 @@ cards:
         quotes:
           - id: milyo-2025-strict-id-raises-confidence
             highlight: "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections"
-      - phrase: an earlier study found no such gain
+      - phrase: earlier studies found no such gain
         quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight: In contrast to the findings of previous studies
           - id: stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain
             highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud"
       - phrase: Of 20 notable cases since 1878, it wouldn't have stopped 14. In those, officials changed ballots, ballots went by mail, or real voters sold their votes
         href: "#chart-case-methods/id-would-not-reach"
     verification:
       status: verified
-      textHash: "6db2df68d876"
+      textHash: "bfa0708f6622"
       checkedAt: 2026-12-23
       notes:
         - "Voice pass (2026-12-21): cut Indiana, one state's record. Every count here is of detected cases; whether undetected impersonation is large is the how-much-goes-undetected crux."
@@ -294,8 +296,8 @@ cards:
             highlight: "Safeguard American Voter Eligibility (SAVE) America Act, which requires individuals to present proof of citizenship to register to vote"
     verification:
       status: verified
-      textHash: "1132ef679efe"
-      checkedAt: 2026-12-21
+      textHash: "35ced09c1914"
+      checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-22): Each main demand has a holder, including that silence should not end a registration; no holder was sought for the mail-ballot number remedy. The card goes further than holders in asking states to check all registrations, new and old, against government records: these groups limit such checks and distrust the databases. It goes less far on ID: Veasey and Larsen want Congress to require the sworn-statement option in every state with an ID rule, while the card only says what states should do."
         - 'Argue the point (2026-12-22): the editor asked what supporters want when someone does not answer. The groups suing Texas (LULAC and Common Cause, for whom the Campaign Legal Center acts) want more investigation by the state, and voters kept or put back until it is proved that they are not citizens.'

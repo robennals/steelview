@@ -285,8 +285,10 @@ cards:
             highlight:
               - "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections"
               - "strict voter ID increases the probability that an individual indicates high confidence by 14 percentage points"
-      - phrase: an earlier study found no gain in confidence
+      - phrase: earlier studies found no gain in confidence
         quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight: In contrast to the findings of previous studies
           - id: stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain
             highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud"
       - phrase: the new one rests on the few states that changed their rules
@@ -295,7 +297,7 @@ cards:
             highlight: "the number of states that have adopted (or removed) strict voter ID requirements during the study period is limited"
     verification:
       status: verified
-      textHash: "1209112dca6f"
+      textHash: "5c906243a3a6"
       checkedAt: 2026-12-23
       notes:
         - 'Crux fit (2026-12-22): new card. The crux on confidence gave this viewpoint a position its text never stated, though its supporters argue it (Heritage says ID increases public confidence). The 2025 study is a working paper; the 2016 one covers ID laws in general, not only strict ones.'

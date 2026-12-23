@@ -5,7 +5,7 @@ kind: priority
 divides: [contribute-and-earn, keep-our-word]
 positions:
   - viewpoint: contribute-and-earn
-    holds: "A share of the welfare state should be earned by working and paying in."
+    holds: "Settling opens the door to most benefits, so people who pay in less should wait longer for it."
   - viewpoint: keep-our-word
     holds: "People who have worked and paid tax here for years should be able to get help in hard times."
 ---

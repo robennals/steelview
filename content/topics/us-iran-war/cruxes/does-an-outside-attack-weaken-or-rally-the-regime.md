@@ -5,7 +5,7 @@ kind: prediction
 divides: [regime-change, lost-path]
 positions:
   - viewpoint: regime-change
-    holds: "Most Iranians were glad to see the regime weakened, not rallied to it, but outside force cannot decide who wins."
+    holds: "In one survey, about three in five Iranians were glad the regime was weakened, but change has to come from Iranians."
   - viewpoint: lost-path
     holds: "Attacks can leave more dangerous rulers: Iran stepped up its enrichment after one, and its new leaders are seen as keener on a bomb."
 ---
