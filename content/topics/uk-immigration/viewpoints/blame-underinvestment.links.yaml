@@ -148,6 +148,11 @@ cards:
       cite: "#quote-migration-advisory-committee-2023-care-underfunding-root-cause,mac-2022-pay-premium-recommendation,kings-fund-2026-overseas-recruitment-filled-vacancies,mac-2022-immigration-not-excuse"
       kind: quotes
       title: Why did Britain recruit care workers from abroad?
+      highlights:
+        migration-advisory-committee-2023-care-underfunding-root-cause:
+          - "the underlying cause of these workforce difficulties is the underfunding of the social care sector"
+          - "the government has not responded to or implemented any of these other recommendations"
+        kings-fund-2026-overseas-recruitment-filled-vacancies: "around 185,000 people started direct care roles after arriving in the UK from abroad"
     citations:
       - phrase: "In the decade before the pandemic, public funding for care fell by 7%, while health spending per person rose by 16%"
         quotes:

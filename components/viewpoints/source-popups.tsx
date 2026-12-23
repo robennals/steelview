@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { QuotedSource } from '@/lib/content/walkthrough';
 import { InfoSheet } from '@/components/topic/info-sheet';
+import { formatDate } from '@/components/report/format';
+import { nestMarks } from '@/components/report/quoted-text';
 import { QuoteText } from '@/components/topic/quote-text';
 import { QUOTES_CHART } from '@/lib/content/quotes';
 
@@ -45,11 +47,11 @@ export function SourcePopups({ sources }: SourcePopupsProps) {
       {active.quoted.map(source => (
         <figure key={source.url + source.quote.map(part => part.text).join('')} className="sv-source">
           <blockquote cite={source.url} data-highlighted={source.quote.some(part => part.key) || undefined}>
-            <QuoteText parts={source.quote} />
+            <QuoteText parts={nestMarks(source.quote)} />
           </blockquote>
           <figcaption>
             <a href={source.url} target="_blank" rel="noreferrer noopener">{source.title}</a>
-            <span> · {source.publisher}, {source.date}</span>
+            <span> · {source.publisher}, {formatDate(source.date)}</span>
           </figcaption>
         </figure>
       ))}

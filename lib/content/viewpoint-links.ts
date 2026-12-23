@@ -9,6 +9,9 @@ import { z } from 'zod';
  * into the linked markdown the rest of the site reads.
  */
 
+/** Words picked out of a quote: one passage, or several. */
+const highlightSchema = z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]);
+
 /**
  * A quote a citation rests on, and the words of it that say what the claim
  * says: shown picked out in the claim's footnote, and checked to be in the
@@ -17,7 +20,7 @@ import { z } from 'zod';
  */
 export const citedQuoteSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
-  highlight: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]).optional(),
+  highlight: highlightSchema.optional(),
 }).strict();
 
 /**
@@ -77,11 +80,14 @@ const passageFields = {
  * further `,<observation>` marks), or `#quote-<id>,…`, the topic's chart of
  * quotes showing those quotes. `kind` and `title` say what that is to a reader
  * of this file, and are checked against the chart the target resolves to.
+ * `highlights` gives, by quote id, the words the card rests on in a quote that
+ * none of its citations picks words out of: a long quote is cut to them.
  */
 export const cardVisualSchema = z.object({
   cite: z.string().regex(/^(#chart-[a-z0-9-]+\/[a-z0-9-]+(,[a-z0-9-]+)*|#quote-[a-z0-9-]+(,[a-z0-9-]+)*)$/),
   kind: z.string().min(1),
   title: z.string().min(1),
+  highlights: z.record(z.string(), highlightSchema).optional(),
 });
 
 export const viewpointLinksSchema = z.object({

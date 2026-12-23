@@ -88,8 +88,8 @@ export function ChartThumb({ fact, chart, reading, preview = false, picked }: {
 
 /**
  * One silhouette per figure kind, from the kind's adapter (figure-props.ts)
- * and its component's layout helpers. A kind with no case — tables, quotes
- * and key figures, which are set as type — is plain rows.
+ * and its component's layout helpers. Quotes are a quotation mark over lines
+ * of text; the other kinds set as type, tables and key figures, are lines alone.
  */
 export function figureThumb(figure: ComponentFigure, fact: Fact, preview = false, picked?: string[]): ReactNode {
   const context = figureContext(fact);
@@ -117,8 +117,11 @@ export function figureThumb(figure: ComponentFigure, fact: Fact, preview = false
       return <SliceThumb {...sliceExplorerProps(figure, context)} />;
     case 'smallMultiples':
       return <PanelsThumb {...smallMultiplesProps(figure, context)} />;
+    case 'quotes':
+    case 'pullQuote':
+      return <QuotesThumb />;
     default:
-      return <RowsThumb />;
+      return <LinesThumb />;
   }
 }
 
@@ -139,11 +142,21 @@ function Dot({ x, y, size = 4, color }: { x: number; y: number; size?: number; c
   return <line className="sv-thumb__dot" x1={x} y1={y} x2={x} y2={y} stroke={color} strokeWidth={size} strokeLinecap="round" vectorEffect="non-scaling-stroke" />;
 }
 
-/** The rows of a table or a list of quotes: the shape of a figure set as type. */
-function RowsThumb() {
+/** Lines of type, in the grey of text rather than the blue of data, so words are not taken for a chart. */
+function LinesThumb() {
   return (
     <Thumb>
-      {[14, 38, 62, 86].map(y => <rect key={y} className="sv-thumb__column" x="8" width="84" y={y - 6} height="12" />)}
+      {[84, 70, 84, 48].map((width, i) => <rect key={i} className="sv-thumb__text" x="8" width={width} y={14 + i * 21} height="7" />)}
+    </Thumb>
+  );
+}
+
+/** A quotation: an opening mark over its lines. */
+function QuotesThumb() {
+  return (
+    <Thumb keepShape>
+      {[14, 32].map(x => <path key={x} className="sv-thumb__quote" d={`M${x + 12} 14c-7 3-12 9-12 17a6.5 6.5 0 1 0 6-6.5c.5-3 3-6 7-8z`} />)}
+      {[72, 60, 36].map((width, i) => <rect key={i} className="sv-thumb__text" x="14" width={width} y={50 + i * 16} height="6" />)}
     </Thumb>
   );
 }

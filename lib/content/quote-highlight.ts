@@ -102,6 +102,47 @@ export function markPassages(quote: string, passages: readonly string[]): QuoteP
   return parts.length > 0 ? parts : [{ text: quote, key: false }];
 }
 
+/** A quote longer than this, in characters, is cut to its key sentences on a card. */
+const CARD_QUOTE_LENGTH = 280;
+
+/**
+ * A long quote cut, for a card, to the sentences holding its key passages, in
+ * the source's own words, with `…` for each run of sentences left out. A quote
+ * short enough to read whole, or with no key passage, is returned as it is.
+ */
+export function quoteExcerpt(parts: QuotePart[]): QuotePart[] {
+  const quote = parts.map(part => part.text).join('');
+  if (quote.length <= CARD_QUOTE_LENGTH || !parts.some(part => part.key)) return parts;
+  const kept: QuotePart[] = [];
+  let skipped = false;
+  // The quote may mark a gap of its own there already.
+  const endsInGap = () => kept.at(-1)?.text.trimEnd().endsWith('…') ?? false;
+  let at = 0;
+  for (const sentence of sentences(quote)) {
+    const pieces = partsBetween(parts, at, at + sentence.length);
+    at += sentence.length;
+    if (!pieces.some(piece => piece.key)) {
+      skipped = true;
+      continue;
+    }
+    if (skipped && !endsInGap() && !sentence.startsWith('…')) kept.push({ text: '… ', key: false });
+    skipped = false;
+    kept.push(...pieces);
+  }
+  if (skipped && !endsInGap()) kept.push({ text: '…', key: false });
+  return merge(kept.map(({ text, key }) => ({ text: text.replace(/\s+/g, ' '), key })));
+}
+
+/** The runs of a quote that fall between two offsets in it. */
+function partsBetween(parts: QuotePart[], start: number, end: number): QuotePart[] {
+  let at = 0;
+  return parts.flatMap(({ text, key }) => {
+    const slice = text.slice(Math.max(0, start - at), Math.max(0, end - at));
+    at += text.length;
+    return slice ? [{ text: slice, key }] : [];
+  });
+}
+
 /** Whether a quote is a source's table: two or more rows of cells (`QuoteText`). */
 export function isTableQuote(quote: string): boolean {
   return quote.split('\n').filter(line => line.includes(' | ')).length >= 2;
