@@ -9,5 +9,5 @@ positions:
   - viewpoint: clean-rolls
     holds: "If each flag is checked against the newest records first, few citizens will get a letter, and a simple way to answer protects them."
   - viewpoint: prove-identity
-    holds: "People who are flagged should get notice and time to answer, and it's fair to ask them for a document."
+    holds: "A citizen given notice and time can usually answer, so it's fair to ask people who are flagged for a document."
 ---

@@ -328,16 +328,6 @@ cards:
         - 'Hostile review (2026-12-21): the study is about countries threatened with sanctions, and the 22 cases are programs already under way; the text now says both.'
   - heading: The risk of waiting justified the war
     citations:
-      - phrase: Congress never voted for the war
-        quotes:
-          - id: lawfare-2026-no-authorization-before-60-days
-            highlight: refusal to seek congressional authorization before the 60-day mark
-      - phrase: presidents have used force abroad hundreds of times without a declaration of war
-        quotes:
-          - id: crs-2023-hundreds-of-uses-of-force-abroad
-            highlight:
-              - hundreds of instances in which the United States has used military forces abroad in situations of military conflict or potential conflict
-              - Eleven times in its history, the United States has formally declared war against foreign nations.
       - phrase: Iran and the US were holding talks
         quotes:
           - id: iaea-2026-grossi-attended-geneva-talks
@@ -391,7 +381,7 @@ cards:
             highlight: 'At least one site held a post-June reconstituted capability that Israel somehow discovered.'
     verification:
       status: verified
-      textHash: "72576ec8fb60"
+      textHash: "afbafccd7acd"
       checkedAt: 2026-12-23
       notes:
         - 'Hostile review (2026-12-22): split from the card below, so each heading makes one point. Cut: ships still being attacked. The older notes on this argument are on the next card.'

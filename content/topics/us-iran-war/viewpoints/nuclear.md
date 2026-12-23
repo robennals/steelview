@@ -70,8 +70,6 @@ In February 2026, Iran and the US were holding talks. But Iran had ended its ins
 
 Waiting gave more time to a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. That risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
 
-Yes, Congress never voted for the war. But presidents have used force abroad hundreds of times without a declaration of war, and we think this danger couldn't wait.
-
 The war has had real costs. It has killed thousands of Iranians and 22 Americans, and the average US price of gas rose by about half after it began. Iran's new rulers are widely seen as keener on a bomb. US intelligence reportedly found that the war didn't delay one, though some nuclear experts disagree.
 
 But a bomb is very hard to undo. Of the ten countries that have built nuclear weapons, only one has given them up.

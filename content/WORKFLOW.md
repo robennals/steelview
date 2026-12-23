@@ -825,9 +825,9 @@ be.
   the summary and conclusion would no longer satisfy a holder of the main
   reason given in the topic's outline.
 - **Check the cruxes fit.** For each crux that names this viewpoint, its
-  position must be something the text says or implies, or an assumption the
-  viewpoint relies on, even if unstated. Report it only if the viewpoint
-  doesn't depend on it, or its holders don't believe it.
+  position must be compatible with the text and with the viewpoint's positions
+  on other cruxes. Report it only if it contradicts one of them, or its holders
+  don't believe it. Never ask for the text to state it.
 - **Don't ask for detail the holders leave open.** "Which countries, by what
   test?" is not a fault in a viewpoint whose holders leave that to the
   government. Report it only if the position cannot work without the
@@ -877,7 +877,7 @@ a viewpoint asks for. One agent can cover a topic.
   evidenced case than its holders do. What it asks for has to match.
 - **Note what they leave open or simply assume.** That tells the writer what the
   text can leave vague, and what belongs in a crux.
-- **Check the cruxes too.** List each crux position that its viewpoint
-  neither says, implies nor relies on, or that its holders don't believe.
+- **Check the cruxes too.** List each crux position that contradicts its
+  viewpoint's text or its other crux positions, or that its holders don't believe.
 - **Change no files.** Reply with, for each viewpoint: what it asks for in one
   sentence; each holder's name, date, link and words; and any difference.

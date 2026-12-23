@@ -9,5 +9,5 @@ positions:
   - viewpoint: election-day-receipt
     holds: "Close races could be settled sooner with an Election Day deadline, so more people would trust the result."
   - viewpoint: mail-works
-    holds: "Many voters don't trust the mail count, but the extra votes that mailed ballots bring in are worth that."
+    holds: "Nobody has shown that restricting mail would win back trust, and it would cost the votes that mailed ballots bring in."
 ---

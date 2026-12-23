@@ -7,5 +7,5 @@ positions:
   - viewpoint: cultural-cost
     holds: "Britain's culture helped make it prosperous, safe and free, so keeping it is worth some lost tax."
   - viewpoint: open-and-build
-    holds: "People who want to work here should be free to, and Britain gains overall from those on skilled-worker visas."
+    holds: "Britain gains overall when people come to work, and cultures have always changed."
 ---

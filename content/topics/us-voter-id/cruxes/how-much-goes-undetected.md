@@ -7,7 +7,7 @@ positions:
   - viewpoint: prove-identity
     holds: "Detected cases are a floor: records find only the non-citizens they already show, and a successful impersonation leaves no complaint."
   - viewpoint: turned-away
-    holds: "Nobody knows how many cases are missed, but a guess doesn't justify blocking citizens."
+    holds: "Repeated checks with better databases keep finding small numbers, which is not what a hidden problem looks like."
   - viewpoint: clean-rolls
     holds: "Records miss some non-citizens, but few non-citizen votes have been found, so careful checks are better than making everyone find papers."
 ---

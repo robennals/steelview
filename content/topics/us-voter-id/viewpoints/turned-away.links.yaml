@@ -46,21 +46,11 @@ cards:
         quotes:
           - id: nber-2019-strict-id-no-turnout-effect
             highlight: "Finally, strict ID requirements have no effect on fraud – actual or perceived."
-      - phrase: one 2025 study found that strict ID laws made people more confident in elections
-        quotes:
-          - id: milyo-2025-strict-id-raises-confidence
-            highlight: "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections"
-      - phrase: earlier studies found no such gain
-        quotes:
-          - id: milyo-2025-strict-id-raises-confidence
-            highlight: In contrast to the findings of previous studies
-          - id: stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain
-            highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud"
       - phrase: Of 20 notable cases since 1878, it wouldn't have stopped 14. In those, officials changed ballots, ballots went by mail, or real voters sold their votes
         href: "#chart-case-methods/id-would-not-reach"
     verification:
       status: verified
-      textHash: "bfa0708f6622"
+      textHash: "2445bf207d64"
       checkedAt: 2026-12-23
       notes:
         - "Voice pass (2026-12-21): cut Indiana, one state's record. Every count here is of detected cases; whether undetected impersonation is large is the how-much-goes-undetected crux."

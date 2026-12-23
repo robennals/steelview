@@ -46,14 +46,6 @@ Foreign nationals make up about as large a share of people cautioned or convicte
 
 Yes, no British data yet follow the children of recent arrivals. But the children of earlier migrants did well, and we think theirs can too.
 
-### Newcomers haven't been shown to weaken a country's institutions
-
-Some people worry that newcomers will weaken the laws and institutions that help Britain succeed.
-
-Two researchers looked for that harm in several ways, for a book on immigration and institutions. They didn't find it. Instead, they often found that immigration improved the institutions that help a country be productive.
-
-Yes, they can't rule out harm from some groups of migrants in some places. But we think newcomers mostly take up the institutions of the country they join. So Britain should judge people by the work they come to do, not by the country they were born in.
-
 ### So welcome workers, and spend the gains on homes and services
 
 We think people who want to come and work here should be free to. And Britain gains overall from the people who come on skilled-worker visas. So Britain should welcome people who come to work, and set terms for groups that cost more than they pay in.

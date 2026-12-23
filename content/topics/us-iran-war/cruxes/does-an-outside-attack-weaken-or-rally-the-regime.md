@@ -7,5 +7,5 @@ positions:
   - viewpoint: regime-change
     holds: "In one survey, about three in five Iranians were glad the regime was weakened, but change has to come from Iranians."
   - viewpoint: lost-path
-    holds: "Attacks can leave more dangerous rulers: Iran stepped up its enrichment after one, and its new leaders are seen as keener on a bomb."
+    holds: "Attacks give the regime an enemy to rally against and cover for crushing dissent."
 ---

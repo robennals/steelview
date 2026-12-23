@@ -2543,12 +2543,13 @@ framing, and its position says so: "Income per head turns on who comes, so the
 number alone decides little." Each position is headed by its viewpoint's
 `name`.
 
-**Each position fits its viewpoint.** It is something the viewpoint's text says
-or implies, or something the viewpoint assumes without saying: that a step would
-go well, or that an uncertain fact holds. The text doesn't have to spell out
-every assumption; the crux can do that. The position doesn't fit if the
-viewpoint would stand just as well without it, or if its holders don't believe
-it. Check again whenever a viewpoint's text changes.
+**Each position is compatible with its viewpoint.** It must not contradict the
+viewpoint's text or its positions on other cruxes, and its holders must really
+believe it. The text doesn't have to state it. Never add a step, sentence or
+concession to a viewpoint just so that it matches a crux: ticking every box
+scatters the argument, and clarity and simplicity matter more. The position
+should still answer the question the crux asks. Check again whenever a
+viewpoint's text changes.
 
 **A prediction or missing-data crux still does not argue the facts.** Say why the
 doubt matters to people, and name what is unknown without weighing the evidence.
@@ -2887,7 +2888,8 @@ Run this before opening a pull request.
 - [ ] `kind` is right: prediction, assumption, tradeoff or priority.
 - [ ] Each position is written as that viewpoint would state it, in 25 words
       or fewer, including rejecting the framing where that is the honest answer.
-- [ ] Each position is something its viewpoint says, implies or relies on.
+- [ ] Each position is compatible with its viewpoint's text and its other crux
+      positions, and is something its holders believe.
 - [ ] The topic has cruxes of all three kinds, or a reason it does not.
 
 **Whole topic**
