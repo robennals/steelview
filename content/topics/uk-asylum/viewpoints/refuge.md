@@ -70,13 +70,7 @@ Britain should open more safe routes, with many more places than the hundreds th
 
 It should let people work while they wait, and spend what it takes to get decisions right first time and hear appeals quickly.
 
-People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now. But returns probably help where claims are weak. Once Britain refused nearly all Albanian claims and sent people home, the number of Albanians crossing stayed low. It had already fallen sharply before that.
-
-Most Sudanese and Eritrean claims are strong, and those people need protection.
-
-Leaving the European Convention on Human Rights wouldn't change that, because the Refugee Convention would still bar sending them back to danger. It could also cost Britain its police cooperation with the EU.
-
-Sending them to another country only works if one agrees and is safe. France took back only about 4% of the people who crossed, under a deal that has since ended.
+People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now, and that needs to improve.
 
 Yes, safe routes won't end the crossings while most people who need protection can't get a place on one. But people who cross and turn out to be refugees are still owed protection.
 

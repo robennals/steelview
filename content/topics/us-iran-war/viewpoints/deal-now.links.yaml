@@ -21,7 +21,7 @@ position:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
       approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
-  textHash: "9c596b8b14cc"
+  textHash: "196e524bd0be"
 summary:
   verification:
     status: verified
@@ -260,35 +260,15 @@ cards:
         - 'Hostile review (2026-12-21): the timeline of attacks and strikes replaces the oil-price chart, which showed cost, not the risk of war. The deal now covers the strait, so it meets the attacks this card counts.'
   - heading: So trade the blockade for an open strait, then sanctions relief for nuclear limits
     citations:
-      - phrase: 'The June agreement also called for safe passage for ships'
-        quotes:
-          - id: white-house-2026-war-powers-letter-june-26-28
-            highlight:
-              - 'The MOU requires the Government of the Islamic Republic of Iran to make arrangements using its best efforts for the safe passage of commercial vessels'
-      - phrase: 'The two sides still disagree over who goes first'
-        quotes:
-          - id: isw-2026-mecca-pact-seeks-new-ceasefire
-            highlight:
-              - 'The United States and Iran reportedly continue to disagree on the sequencing of the agreement.'
       - phrase: 'the 2015 deal''s'
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight:
               - 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
-      - phrase: it broke down within a month, after Iran attacked ships and the US struck back
-        quotes:
-          - id: white-house-2026-war-powers-letter-june-26-28
-            highlight:
-              - These efforts led to my signing a Memorandum of Understanding (MOU) with the Government of the Islamic Republic of Iran on June 17, 2026.
-              - Despite this commitment, Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
-          - id: white-house-2026-war-powers-letter-july-7
-            highlight: I write to apprise you of military action commenced on July 7, 2026, against the Government of the Islamic Republic of Iran.
-          - id: isw-2026-ceasefire-effectively-ended
-            highlight: The US-Iran ceasefire has effectively ended
     verification:
       status: verified
-      textHash: "c1e4ab5e3a91"
-      checkedAt: 2026-12-21
+      textHash: "71e31e643b73"
+      checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-22): No single holder found asks for the whole package: Boot supplies the first step, Davenport and Kimball the nuclear terms. The latter want a multi-year suspension (between Iran's 5 years and the 20 the US reportedly wants) and conditions on restarting; the card says only that Iran has paused enriching. Gavito gives some sanctions relief alongside the reopening rather than after it, wants only moderate nuclear concessions and a side commitment on missiles, and expects no lasting deal under this president."
         - 'Argue the point (2026-12-22): four concessions in a row became two. Cut: that Iran worked to rebuild its missiles after the April ceasefire.'

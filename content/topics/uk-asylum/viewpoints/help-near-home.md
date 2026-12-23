@@ -70,6 +70,4 @@ For this to work, Britain needs three things.
 - **Money that follows refugees.** Money is only saved once people stop crossing. Whatever is saved should go to refugees abroad, and not be lost as Britain cuts its aid budget.
 - **Many more resettled refugees.** Britain should bring in far more than the hundreds the government expects at first. Their first year here can count as aid too, but we think these are the right people to spend it on.
 
-Yes, no country has shown that sending people to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back, which is rarely safe in the Channel.
-
-But we think Britain's places should still go to the refugees who need them most, and not to those who could pay a smuggler.
+Yes, no country has shown that sending people to a third country stops the boats on its own. But we think Britain's places should still go to the refugees who need them most, and not to those who could pay a smuggler.

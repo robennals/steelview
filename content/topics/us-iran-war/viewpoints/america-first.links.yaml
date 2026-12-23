@@ -242,20 +242,14 @@ cards:
         quotes:
           - id: cbo-2026-war-cost-dod-38-billion
             highlight: if the level of violence remained as low as it was in May and June, an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.
-      - phrase: far less than the Iraq war cost
-        quotes:
-          - id: ap-2026-war-cost-47-billion
-            highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
-          - id: crs-2014-war-on-terror-cost-1-6-trillion
-            highlight: $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
       - phrase: In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war
         quotes:
           - id: cbo-2026-war-cost-dod-38-billion
             highlight: This past June, the Administration requested $87.6 billion in supplemental appropriations, of which $67.1 billion was for DoD to pay for the conflict.
     verification:
       status: verified
-      textHash: "4e47e00d5afe"
-      checkedAt: 2026-12-21
+      textHash: "b1924c19a2be"
+      checkedAt: 2026-12-23
       notes:
         - The Pentagon figures are running totals at two dates, not forecasts. CBO's monthly figure is a projection that depends on how intense the fighting is. Most of the Pentagon's September figure is replacing munitions.
         - The topic does not say whether Congress has passed the June request.
@@ -271,8 +265,8 @@ cards:
         href: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
     verification:
       status: verified
-      textHash: "ac0d23af82da"
-      checkedAt: 2026-12-21
+      textHash: "ae13fae0c485"
+      checkedAt: 2026-12-23
       notes:
         - $2.94 before the war, $4.50 at the May peak and $4.27 in the latest week, so "more than a dollar a gallon more" holds; the chart shows the 2022 record above today's price.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
@@ -296,20 +290,14 @@ cards:
         quotes:
           - id: task-purpose-2026-865-us-wounded
             highlight: Since Feb. 28, 865 service members have been wounded in the war
-      - phrase: Far more Americans died in Iraq
-        quotes:
-          - id: crs-2020-iraq-war-us-casualties
-            highlight:
-              - "Table 12. Operation Iraqi Freedom: Casualty Summary by Casualty Category (as of July 16, 2020)"
-              - Total Deaths 4,418
       - phrase: 'The President told Congress that the US was also defending its allies in the region, including Israel'
         quotes:
           - id: white-house-2026-war-powers-letter-march
             highlight: 'in collective self-defense of our regional allies, including Israel.'
     verification:
       status: verified
-      textHash: "bf67eedeb7f8"
-      checkedAt: 2026-12-21
+      textHash: "7d0e0722aa08"
+      checkedAt: 2026-12-23
       notes:
         - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths. Eleven in enemy attacks is total deaths less non-hostile deaths (15 − 8 + 7 − 3)."
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'

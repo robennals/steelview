@@ -83,10 +83,6 @@ The limits should be tightest for countries whose cultures differ most from Brit
 
 People with exceptional talent, such as leading scientists, doctors and founders of businesses, could still come from anywhere.
 
-The limits would have costs:
+The limits would go by outlook, not by race or religion. In Nigeria, for example, Christians and Muslims alike seldom accept homosexuality.
 
-- **Less tax.** In the budget watchdog's 2024 scenario where net migration settles at 115,000 a year, borrowing is £13 billion to £20 billion higher in 2028-29 than in its main forecast. Still welcoming the most able would keep some of that money.
-- **Unfairness to some people.** Some who would have done well here would be turned away, because a country's polls don't describe everyone in it.
-- **Some regions hit hardest.** These would include Eastern Europe, the Middle East, sub-Saharan Africa and South Asia, so many Muslims would be affected. The test would be outlook, not race or religion: in Nigeria, Christians and Muslims alike seldom accept homosexuality.
-
-Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.
+Yes, this has real costs. Britain would collect less tax, and some people who would have done well here would be turned away. But we think Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.

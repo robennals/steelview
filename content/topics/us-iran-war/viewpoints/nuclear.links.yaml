@@ -3,7 +3,7 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Keep the blockade until Iran reopens the Strait of Hormuz, hands over its 60% uranium, gives up enrichment for good and lets inspectors visit every site, then lift it; strike if it restarts, but do not try to overthrow the government."
+  asks: "Keep the blockade until Iran hands over its 60% uranium, gives up enrichment for good and lets inspectors visit every site, then lift it; strike if it restarts."
   holders:
     - who: "Marco Rubio, Secretary of State (goes less far: he also said the blockade would lift once Iran opens the strait)"
       date: "2026-06-02"
@@ -21,11 +21,15 @@ position:
       date: "2026-11-25"
       url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
       words: "Trump should keep the maritime blockade in place. Iran will negotiate seriously when it starts to run out of money."
-  textHash: "4c3b35bfa94b"
+  approvedDeviations:
+    - date: "2026-12-23"
+      differs: "Doesn't make reopening the Strait of Hormuz a condition, though blockade supporters treat it as a main aim, and doesn't say whether to overthrow the government."
+      approved: "\"In 'no iranian bomb' the bomb is the primary thing being argued for, so I'm not sure the straight matters that much. Where possible arguments should be simple and focused on the core point being made, and not wander out into related opinions that the same people might also hold.\""
+  textHash: "7ac897e86fa4"
 summary:
   verification:
     status: verified
-    textHash: "ff4bdeae06b8"
+    textHash: "cd6b7ba040b3"
     checkedAt: 2026-12-23
 cards:
   - heading: In 2025, Iran was very close to enough uranium for a bomb
@@ -361,14 +365,10 @@ cards:
               - Weekly U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon)
               - 2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
               - 2026-Oct | 10/05 | 4.354 | 10/12 | 4.331 | 10/19 | 4.284 | 10/26 | 4.269 |  |
-      - phrase: US intelligence reportedly found that the war didn't delay one, though some nuclear experts disagree
+      - phrase: US intelligence reportedly found that the war didn't delay a bomb, though some nuclear experts disagree
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
             highlight: "Recent media reports of the U.S. intelligence community finding that the second phase of the war did not set back timelines for Iran to build nuclear weapons do not accord with the visible damage of nuclear weaponization facilities and require both more explanation and scrutiny."
-      - phrase: Iran's new rulers are widely seen as keener on a bomb
-        quotes:
-          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
-            highlight: While the new Iranian regime is widely perceived as more motivated to decide to make nuclear weapons, its means to do so are severely degraded as is its confidence in trying.
       - phrase: Of the ten countries that have built nuclear weapons, only one has given them up
         quotes:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
@@ -381,12 +381,12 @@ cards:
             highlight: 'At least one site held a post-June reconstituted capability that Israel somehow discovered.'
     verification:
       status: verified
-      textHash: "afbafccd7acd"
+      textHash: "93c48c06315a"
       checkedAt: 2026-12-23
       notes:
         - 'Hostile review (2026-12-22): split from the card below, so each heading makes one point. Cut: ships still being attacked. The older notes on this argument are on the next card.'
 
-  - heading: So the blockade should stay until Iran opens the strait and can't build a bomb
+  - heading: So the blockade should stay until Iran can't build a bomb
     citations:
       - phrase: 'if there''s credible evidence that Iran is enriching again'
         quotes:
@@ -408,27 +408,15 @@ cards:
         quotes:
           - id: isw-2026-blockade-resumes-helped-secure-mou
             highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-      - phrase: When outsiders impose a new government, the risk of civil war more than doubles
-        quotes:
-          - id: h-diplo-2025-regime-change-often-civil-war
-            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
-      - phrase: about a fifth of the world's oil went through it in 2024
-        quotes:
-          - id: eia-2025-hormuz-carries-20-percent-of-oil
-            highlight: In 2024, oil flow through the strait averaged 20 million barrels per day (b/d), or the equivalent of about 20% of global petroleum liquids consumption.
-      - phrase: Iran has been attacking ships there to push the US to meet its demands
-        quotes:
-          - id: isw-2026-ship-attacks-pressure-on-us
-            highlight: The increase in Iranian attacks on vessels is part of the ongoing Iranian campaign to pressure the United States to meet Iranian demands, including control over the strait, by driving up global prices.
       - phrase: The 2015 deal did hold Iran back until the US left it
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "e95179a458ee"
+      textHash: "929b66c9c99f"
       checkedAt: 2026-12-23
       notes:
         - 'Simplified (2026-12-23): cut what earlier cards already say: that the war hit weapons sites, that no inspector has seen the uranium since June 2025, and why enrichment matters. That the war stopped inspections moved to the card on inspectors.'
-        - "Compared with its holders (2026-12-23): The editor agreed to add reopening the strait, which blockade supporters treat as a main aim. Rubio would lift the blockade for the strait alone; Graham and AIPAC hold out for the uranium and enrichment. Some ask for more: Graham and AIPAC also want limits on missiles and proxies, and AIPAC wants all enriched uranium out and the sites dismantled. Some supporters want the blockade to bring the government down (Steven Calabresi, Matthew Kroenig), which the card rejects."
+        - "Compared with its holders (2026-12-23): The editor chose to leave out reopening the strait, which blockade supporters treat as a main aim, to keep to the bomb. Rubio would lift the blockade for the strait alone; Graham and AIPAC hold out for the uranium and enrichment. Some ask for more: Graham and AIPAC also want limits on missiles and proxies, and AIPAC wants all enriched uranium out and the sites dismantled. Some supporters want the blockade to bring the government down (Steven Calabresi, Matthew Kroenig); the card doesn't take that up."
         - 'Argue the point (2026-12-22): the editor agreed that it should say the US would strike again. Lindsey Graham says so (December 2025), and Mark Dubowitz says the military campaign can be resumed if Iran refuses real terms (May 2026).'
         - 'Hostile review (2026-12-22): the war itself stopped inspections in February 2026 (IAEA), and the text now says so. It also says why the US can wait. For the editor: whether the US should strike again if Iran moves to build a bomb.'
         - 'Holder check (2026-12-22): the editor agreed that the blockade should stay until Iran gives up its 60% uranium and enrichment, which is what holders ask for. Lindsey Graham, 21 April 2026: "Doing whatever it takes to get the highly enriched uranium out of Iran" and "Ensuring the regime can never enrich uranium again". This replaces the older note that dropped enrichment as a condition. Michael Singh (Washington Institute) differs and would trade the blockade for the strait.'

@@ -28,7 +28,7 @@ position:
     - date: "2026-12-22"
       differs: "Gives trust as the main reason for photo ID, though a study it cites found that strict ID laws had no effect on fraud."
       approved: "\"Yes. Trust\", asked whether trust is the right main reason for including photo ID."
-  textHash: "e16a227f5b75"
+  textHash: "3e50475194d5"
 summary:
   verification:
     status: verified
@@ -317,32 +317,10 @@ cards:
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
-      - phrase: Both parties passed the Help America Vote Act in 2002
-        quotes:
-          - id: clerk-house-2002-hava-conference-report-vote
-            highlight:
-              - "Republican | 172 | 37 | 0 | 13"
-              - "Democratic | 184 | 11 | 0 | 13"
-          - id: senate-2002-hava-conference-report-vote
-            highlight:
-              - "YEAs 92"
-              - "NAYs 2"
-      - phrase: asked some voters for ID
-        quotes:
-          - id: lii-2002-hava-first-time-mail-id
-            highlight:
-              - "presents to the appropriate State or local election official a current and valid photo identification; or"
-              - "presents to the appropriate State or local election official a copy of a current utility bill, bank statement, government check, paycheck, or other government document that shows the name and address of the voter"
-      - phrase: Republicans' trust in the national count still collapsed after 2020
-        quotes:
-          - id: mit-election-lab-2025-confidence-gap-narrowed
-            highlight:
-              - "In 2016, 80% of Republicans stated they were very or somewhat confident that votes across the country were counted as intended (nationwide confidence)"
-              - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
     verification:
       status: verified
-      textHash: "994087ff7f16"
-      checkedAt: 2026-12-21
+      textHash: "bc61dd7ef4f7"
+      checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-23): No holder found asks for this exact three-part deal. Brownstein and Kilgore trade voter ID for access; Nevins offers the records-based citizenship check as a compromise. Brownstein's list has automatic and same-day registration, which the card leaves out. Carter-Baker paired ID with free cards, but wanted states to obtain proof of citizenship before registration, and did not ask for guaranteed early voting."
         - 'Argue the point (2026-12-22): states the belief the deal rests on, and says flagged people get notice first. The disagreement between studies is in the crux on ID and confidence.'

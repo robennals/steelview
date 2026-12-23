@@ -1620,9 +1620,16 @@ nobody holds is not a steelman, however easy it is to defend.
   one supporters usually make, where that makes it stronger and easier to defend.
 - **Never claim more than we can back up** at the confidence the text states. If
   the usual argument can't be backed up, find a better one for the same request.
-- **Leave out what isn't core.** The conclusion doesn't have to list everything
-  supporters ask for. Keep what the viewpoint's point needs, and keep it easy to
-  scan.
+- **Aim for the most common position that the facts can support.** Usually one
+  position is both. Where the most widely held one is hard to back up, or
+  supporters of each part can be found but nobody asks for the whole, the editor
+  decides what to do. An agent never settles it alone.
+- **Moderate a position only when the facts clearly tip against it,** never
+  because the other side finds it wrong or immoral, and only once the editor has
+  agreed. Record the decision in `approvedDeviations`, in the editor's words.
+- **Stay on the core point.** A viewpoint about stopping an Iranian bomb doesn't
+  need its supporters' views on shipping. Leave out related opinions that the
+  same people hold; a crux may be broader.
 
 The links file records this in `position`: what the viewpoint asks for, two or
 three real holders with their own words, and any departure the editor has
@@ -2171,13 +2178,22 @@ should be able to say what the heading was. So:
 
 - **Open with the point,** and the best evidence for it, never with the case
   against it.
-- **Concede briefly.** One short passage, usually a sentence or two, with the
-  strongest evidence against the point. If more of the step is concession than
-  argument, cut the weaker concessions. The rival viewpoints make them.
+- **Concede what readers will already have in mind.** Concede a fact when it is
+  well known, often cited against this very point, and would make the point look
+  weak or ignorant if left out. A step on arrest rates by race has to
+  acknowledge differences in crime rates. "Iran was close to a bomb" has to
+  acknowledge that US intelligence judged it wasn't building one.
+- **Leave out the other side's separate arguments.** An objection to something
+  the step isn't arguing belongs in a crux or a rival viewpoint. A step on the
+  danger of an Iranian bomb needn't mention that Congress never voted for the
+  war. When in doubt, be brief and leave the disagreement to a crux.
+- **Concede briefly.** Usually a sentence or two: say that the contrary fact is
+  real, then give a reason why it isn't enough to change the point.
 - **End on the point,** not on a doubt.
-- **The conclusion follows the same rule.** It argues for the remedy. Gather
-  its costs into one passage and answer them, rather than giving each its own
-  paragraph.
+- **The conclusion follows the same rule.** It argues for the remedy. Name the
+  real costs that its supporters accept, in a sentence or two, and say what
+  outweighs them. Leaving them out looks evasive; setting them out in detail is
+  the rival viewpoints' job.
 
 Cutting concessions is not a license to mislead. Everything the step says must
 still be true, backed by its evidence, and what holders of the view really

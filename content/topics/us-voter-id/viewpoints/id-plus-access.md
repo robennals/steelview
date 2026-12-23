@@ -74,6 +74,6 @@ Yes, the deal has costs. Getting a free ID card still means proving who you are 
 
 We think most people who want papers would accept a records check instead.
 
-Nor is trust guaranteed. Both parties passed the Help America Vote Act in 2002, which asked some voters for ID, and Republicans' trust in the national count still collapsed after 2020. The deal will only work if the losing side's leaders stand by rules their own party voted for.
+Nor is trust guaranteed. The deal will only work if the losing side's leaders stand by rules their own party voted for.
 
 But it answers what each side is most worried about, and we think that gives it the best chance of being trusted.

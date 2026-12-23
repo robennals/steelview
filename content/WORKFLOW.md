@@ -622,6 +622,11 @@ holder of that view would find it better argued than their own version
     what they expect only where it is core to the point.
   - **When holders leave the gap open,** the text may leave it open too
     ([The remedy answers the first practical question](AUTHORING.md#the-remedy-answers-the-first-practical-question)).
+  - **Flag tensions; don't settle them alone.** When two goals pull against each
+    other (what supporters want against what the facts support, brevity against
+    a fair concession), tell the editor, with examples from the text and which
+    way you lean. Where it affects what a viewpoint asks for, wait for the
+    editor's decision.
   - **Record what the editor approves.** Where the editor chooses to depart
     from what holders say, or from a writing rule, add it to
     `approvedDeviations` in `position`, with the date, how it differs and the
@@ -800,12 +805,15 @@ be.
     disputed study needs "could" or "may");
   - a slogan, or a sentence so squeezed that a reader has to unpack it
     ([The voice](AUTHORING.md#the-voice));
-  - evidence against the card's point that the text leaves out. If the card
-    already concedes something, say which is the stronger concession, and swap
+  - well-known evidence, often cited against the card's own point, that the text
+    leaves out. An objection to something the card isn't arguing is not a fault.
+    If the card already concedes something, say which is the stronger concession, and swap
     them rather than adding a second;
   - events and causes in the order they happened;
   - each step answering the question the last one raised, including "why is
     that bad?";
+  - a concession or list of costs longer than a sentence or two, or an opinion
+    its supporters hold that the core point doesn't need: say what to cut;
   - a source named in the sentence where the citation could carry it;
   - a claim the cited quotes or the card's chart do not show;
   - a card with a visual over 120 words: say where to split it or what its

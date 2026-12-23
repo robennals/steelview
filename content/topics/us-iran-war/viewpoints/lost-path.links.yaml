@@ -201,14 +201,10 @@ cards:
             highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
       - phrase: They haven't seen it since the 2025 strikes
         href: "#chart-inspections/stock-unaccounted-for"
-      - phrase: 'Iran kept material from its old secret program at one site until 2018'
-        quotes:
-          - id: iaea-2025-undeclared-programme-until-2000s
-            highlight: 'Iran retained unknown nuclear material and/or heavily contaminated equipment, and other assets, arising from the former undeclared structured nuclear programme, at Turquzabad in the period 2009 until 2018'
     verification:
       status: verified
-      textHash: "ec7e7fc7ea57"
-      checkedAt: 2026-12-21
+      textHash: "aea2ebde3e36"
+      checkedAt: 2026-12-23
       notes:
         - 'Argue the point (2026-12-22): opens on the loss of inspections, not on what the strikes achieved.'
         - The card says who kept inspectors out between the two rounds of strikes, and that it happened with no bombing. Inspectors left for their safety in June 2025, then Iran's law, its refusal of access (US intelligence's account) and its ending of the Cairo agreement kept them out. Whether a deal would bring them back is the crux on force and a deal.

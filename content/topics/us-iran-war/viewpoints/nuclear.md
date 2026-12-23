@@ -2,7 +2,7 @@
 name: No Iranian bomb
 draft: ai
 ---
-Iran must never get a nuclear weapon. In February 2026, inspectors were shut out of the bombed sites and couldn't see its uranium, and that risk justified a war. The US should keep its blockade until Iran reopens the Strait of Hormuz, gives up that uranium, stops enriching for good, and lets inspectors check. Then it should lift it.
+Iran must never get a nuclear weapon. In February 2026, inspectors were shut out of the bombed sites and couldn't see its uranium, and that risk justified a war. The US should keep its blockade until Iran gives up that uranium, stops enriching for good, and lets inspectors check. Then it should lift it.
 
 ### In 2025, Iran was very close to enough uranium for a bomb
 
@@ -70,25 +70,20 @@ In February 2026, Iran and the US were holding talks. But Iran had ended its ins
 
 Waiting gave more time to a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. That risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
 
-The war has had real costs. It has killed thousands of Iranians and 22 Americans, and the average US price of gas rose by about half after it began. Iran's new rulers are widely seen as keener on a bomb. US intelligence reportedly found that the war didn't delay one, though some nuclear experts disagree.
+Yes, the war has had real costs. It has killed thousands of Iranians and 22 Americans, and the average US price of gas rose by about half after it began. US intelligence reportedly found that the war didn't delay a bomb, though some nuclear experts disagree.
 
 But a bomb is very hard to undo. Of the ten countries that have built nuclear weapons, only one has given them up.
 
-### So the blockade should stay until Iran opens the strait and can't build a bomb
+### So the blockade should stay until Iran can't build a bomb
 
-The US should keep the blockade until Iran does four things:
+The US should keep the blockade until Iran does three things:
 
 - hands over its 60% uranium
 - gives up enrichment for good
 - lets inspectors visit every site they need to see
-- reopens the Strait of Hormuz and stops attacking ships
 
-The strait matters because about a fifth of the world's oil went through it in 2024. Iran has been attacking ships there to push the US to meet its demands.
-
-The 2015 deal did hold Iran back until the US left it, but its cap on enrichment was set to end after 15 years. This time, the nuclear terms should have no end date.
+The 2015 deal did hold Iran back until the US left it, but its cap on enrichment was set to end after 15 years. This time, the terms should have no end date.
 
 Once Iran does all this, the US should lift the blockade. If Iran then shuts inspectors out, the blockade should come back. And if there's credible evidence that Iran is enriching again or building a bomb, the US should strike before it can finish.
-
-The US shouldn't try to overthrow Iran's government. When outsiders impose a new government, the risk of civil war more than doubles.
 
 This might not work. Pressure has taken years before. We are betting that Iran will want to sell its oil again before Americans tire of the cost. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.

@@ -21,7 +21,7 @@ position:
       date: "2026-04-24"
       url: "https://london.unison.org.uk/2026/04/24/care-services-across-london-are-at-risk-of-collapse-if-ministers-proceed-with-changes-to-visa-system-says-unison/"
       words: "Applying these changes retrospectively to workers who are already here is morally wrong, says UNISON"
-  textHash: "3b9888aedb5c"
+  textHash: "d36a89b0c4ba"
 summary:
   verification:
     status: verified
@@ -249,14 +249,6 @@ cards:
         quotes:
           - id: home-affairs-committee-2026-transitional-protection-is-common
             highlight: It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules—so that immigrants are covered by the rules that were in place at the time they received their visa, with regards to both settlement and other aspects of immigration policy—but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
-      - phrase: "It found it hard to see a justification for changing the terms of people who came before 2021"
-        quotes:
-          - id: home-affairs-committee-2026-pre-2021-arrivals-need-not-change
-            highlight: it is difficult to see a justification for applying the changes to this cohort
-      - phrase: "accepted that some people already here must wait longer if the government is to reduce the impact of recent high immigration"
-        quotes:
-          - id: home-affairs-committee-2026-weigh-fairness-to-british-people
-            highlight: understand that extending routes to settlement for at least some people already in the UK is essential for the Government to be able to meet its objective of reducing the impact of the large number of immigrants who arrived to the UK in recent years
       - phrase: "because people pay the health charge and can claim few benefits for longer"
         quotes:
           - id: migration-observatory-2026-skilled-worker-fees-9900
@@ -269,8 +261,8 @@ cards:
             highlight: "These arrangements apply to clearly defined cohorts who were already in the UK before publication of the Immigration White Paper in May 2025. They do not create a wider exemption for everyone already living in the UK."
     verification:
       status: verified
-      textHash: "687f01bc9a7d"
-      checkedAt: 2026-12-21
+      textHash: "9e0f287924ba"
+      checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-22): The main ask matches. But the card says Parliament can set whatever terms it likes for future arrivals, while Free Movement calls the longer wait for future migrants even worse, and UNISON opposes extending the wait at all. No holder was seen naming May 2025 as the cut-off; they say people already here or already on a route."
         - The remedy's cut-off is May 2025, when the White Paper announced the change. The text no longer says the government "already accepts this for some", since it says its protections for named groups "do not create a wider exemption"; it rests the point on the government's own reason for the May 2025 date, that later arrivals would have been aware of the change, which applies to everyone who came before it.
