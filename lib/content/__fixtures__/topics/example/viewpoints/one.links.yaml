@@ -1,6 +1,14 @@
 # The agent's half of this viewpoint, in the format of every real one
 # (lib/content/viewpoint-links.ts): the quotes it cites, its card's chart, and the
 # check of each passage, against the text in one.md.
+position:
+  asks: Act on alpha now.
+  holders:
+    - who: Alpha Society
+      date: "2025"
+      url: https://example.com/one
+      words: Act on alpha now.
+  textHash: "78c393744774"
 summary:
   verification:
     status: verified

@@ -14,6 +14,9 @@
     "test:e2e": "playwright test",
     "check:integrity": "tsx scripts/check-integrity.ts",
     "check:figures": "tsx scripts/check-figures.ts",
+    "blind-test": "tsx scripts/blind-heading-test.ts",
+    "show:card": "tsx scripts/show-card.ts",
+    "stamp:viewpoint": "tsx scripts/stamp-viewpoint.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "check": "pnpm lint && pnpm test:unit && pnpm check:integrity && pnpm check:figures && pnpm build:if-changed --force"

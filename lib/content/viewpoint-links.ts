@@ -84,7 +84,40 @@ export const cardVisualSchema = z.object({
   title: z.string().min(1),
 });
 
+/** A real advocate of the viewpoint, and their own words on what they want done. */
+export const holderSchema = z.object({
+  who: z.string().min(1),
+  /** When they said it: a year, a month or a day. */
+  date: z.string().regex(/^\d{4}(-\d{2}){0,2}$/, 'a date such as "2026", "2026-05" or "2026-05-14"'),
+  url: z.url(),
+  words: z.string().min(1),
+}).strict();
+
+/** Where the viewpoint knowingly departs from what its holders say, and the human decision that allows it. */
+export const approvedDeviationSchema = z.object({
+  /** The day the editor approved it. */
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'a day such as "2026-05-14"'),
+  /** How the text differs from what holders say, or from the usual writing rules. */
+  differs: z.string().min(1),
+  /** What the editor said, in their words where possible. */
+  approved: z.string().min(1),
+}).strict();
+
+/**
+ * What the viewpoint asks for, checked against people who really hold it. A
+ * review may improve the case for this, but only the editor may change it.
+ */
+export const positionSchema = z.object({
+  asks: z.string().min(1),
+  holders: z.array(holderSchema).min(1),
+  approvedDeviations: z.array(approvedDeviationSchema).min(1).optional(),
+  /** The `positionHash` of the text this was last compared with, so a changed conclusion is compared again. */
+  textHash: z.string(),
+}).strict();
+
 export const viewpointLinksSchema = z.object({
+  /** Optional while a viewpoint is being drafted; `pnpm check:integrity` requires it. */
+  position: positionSchema.optional(),
   /**
    * The summary is shown as plain text under the viewpoint's name, in a row
    * head a reader clicks to open, so it carries no citations: the cards cite
@@ -104,6 +137,7 @@ export const viewpointLinksSchema = z.object({
 export type Citation = z.infer<typeof citationSchema>;
 export type Verification = z.infer<typeof verificationSchema>;
 export type CardVisualRef = z.infer<typeof cardVisualSchema>;
+export type Position = z.infer<typeof positionSchema>;
 export type ViewpointLinks = z.infer<typeof viewpointLinksSchema>;
 
 /** A short hash of a passage's text, which a verification is recorded against. */
@@ -139,6 +173,19 @@ export function joinPassages({ summary, cards }: Passages): string {
 /** The text a card's verification is recorded against: its heading and its text. */
 export function cardText(card: { heading: string; text: string }): string {
   return `${card.heading}\n${card.text.trim()}`;
+}
+
+/** The hash a position is recorded against: the summary and the last card, which say what the viewpoint asks for. */
+export function positionHash({ summary, cards }: Passages): string {
+  const conclusion = cards.at(-1);
+  return passageHash(`${summary.trim()}\n${conclusion ? cardText(conclusion) : ''}`);
+}
+
+/** Why what the viewpoint asks for is not known to be what its holders want, or nothing when it has been compared as it stands. */
+export function positionProblem(position: Position | undefined, passages: Passages): string | undefined {
+  if (!position) return 'has no `position`: record what it asks for, and real holders saying they want it';
+  if (position.textHash !== positionHash(passages)) return 'has a new summary or conclusion since its `position` was checked: compare what it asks for with its holders\' words, and take any change to the editor';
+  return undefined;
 }
 
 const LINK = /\[([^\]]+)\]\((#[^)\s]+)\)/g;
@@ -221,6 +268,8 @@ export type JoinedViewpoint = {
   linkErrors: string[];
   /** Passages not yet verified as they stand, each with why. */
   unverified: string[];
+  /** Why the position is not yet checked against its holders' words, if it is not. */
+  positionProblem?: string;
   /** What each quote citation picks out of the quotes it names, by `citationKey`. */
   highlights: Map<string, Highlights>;
 };
@@ -270,5 +319,5 @@ export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpo
   });
   for (const heading of entries.keys()) linkErrors.push(`the links file has an entry for "${heading}", which is no card's heading`);
 
-  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified, highlights };
+  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified, positionProblem: positionProblem(links.position, passages), highlights };
 }

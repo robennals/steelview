@@ -94,6 +94,8 @@ export type Viewpoint = Item<z.infer<typeof viewpointFrontmatterSchema>> & {
   linkErrors?: string[];
   /** Passages the agent has not checked against their evidence as they now stand. */
   unverified?: string[];
+  /** Why what it asks for is not yet checked against real holders' words, if it is not. */
+  positionProblem?: string;
 };
 export type Crux = Item<z.infer<typeof cruxFrontmatterSchema>>;
 

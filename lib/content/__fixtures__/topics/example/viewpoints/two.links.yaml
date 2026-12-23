@@ -1,4 +1,12 @@
 # The agent's half of this viewpoint; see one.links.yaml.
+position:
+  asks: Wait for the second group to grow.
+  holders:
+    - who: Alpha Society
+      date: "2025"
+      url: https://example.com/two
+      words: Wait for the second group to grow.
+  textHash: "b638158f1d67"
 summary:
   verification:
     status: verified

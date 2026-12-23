@@ -24,6 +24,18 @@ finished content, `AUTHORING.md` wins.
 `content/topics/`, so drafts never break the build. They stay after
 publication as the record of what was considered and dropped.
 
+**Save the tools you need.** If you write a script or a subagent brief that the
+next topic would need too, add it here: a script goes in `scripts/` with a test
+and a `package.json` command, and a brief goes at the end of this document. The
+ones so far:
+
+| Tool | What it does |
+| --- | --- |
+| `pnpm show:card <topic>/<viewpoint> ["<heading>"]` | Prints each claim on a card beside the quotes that back it |
+| `pnpm stamp:viewpoint <topic>/<viewpoint> "<heading>"` | Records that you have checked a passage as it now reads |
+| `pnpm blind-test <topic> [--since <ref>]` | Writes the shuffled, unheaded steps for the blind heading test |
+| `pnpm check:integrity`, `pnpm check:figures` | Check that everything is cited, checked and consistent |
+
 ---
 
 ## 1. Choose the topic
@@ -90,6 +102,12 @@ For each viewpoint, the outline gives:
   people who will contribute exceptionally." The human approves this line
   with the outline. Every later rewrite and fix is checked against it, and
   any change to it goes to the human.
+- **Two or three real holders**, each with a link, a date and their own words
+  on what they want done, found with the
+  [Brief for a holder check](#brief-for-a-holder-check). The remedy is what they
+  ask for. If they differ, the outline says how, and takes the most common
+  position. In stage 6 these go in the links file's `position`
+  ([Ask for what real people want](AUTHORING.md#ask-for-what-real-people-want)).
 - **Its arguments**, usually four to six, each as its holder would make it, in a
   sentence or two. Each opens with a one-line claim that becomes a section
   heading in stage 6, so the claims read alone should add up to the summary
@@ -245,7 +263,9 @@ evidence than the outline asked for. Because every viewpoint is a steelman,
 **each one now gets rebuilt so that everything it asserts is well supported**:
 
 - **Drop or narrow** arguments the evidence does not support, rather than
-  keeping them in weakened form.
+  keeping them in weakened form. Change the case, not what it asks for: the
+  remedy stays what its real holders want
+  ([Ask for what real people want](AUTHORING.md#ask-for-what-real-people-want)).
 - **Turn decisive open questions into cruxes.** A gap in 3d becomes a crux
   candidate only if it sits on a real tension between viewpoints — if one
   answer would leave a viewpoint standing and the other would knock out an
@@ -509,7 +529,8 @@ holder of that view would find it better argued than their own version
   style](AUTHORING.md#prose-style), looking only at how it reads: slogans,
   squeezed sentences, missing steps, certainty words that don't match the
   evidence, facts too weak to keep. Reread each changed sentence against its
-  quotes, because simpler wording often claims slightly more. When restyling
+  quotes (`pnpm show:card <topic>/<viewpoint> "<heading>"` prints a card's claims
+  beside them), because simpler wording often claims slightly more. When restyling
   several viewpoints, show the editor a few before-and-after cards first.
 - **Check that each step argues its own point.** Read each step without its
   heading and mark every sentence as for or against the point. If the step
@@ -526,7 +547,9 @@ holder of that view would find it better argued than their own version
   words on it. Compare its sentences with the headings. Where they differ,
   rewrite the step, or change the heading if the evidence supports a different
   point. Run it last, after the hostile-reader fixes. One agent can test a whole
-  topic.
+  topic. `pnpm blind-test <topic>` writes the shuffled steps with the tester's
+  instructions, and a separate key; `--since origin/main` keeps only the steps
+  you changed. Give the tester `steps.md` alone.
 - **Review each card's visual.** Step through each viewpoint on the topic page.
   A visual that does not show its card's point means choosing another
   observation or chart, or going back to stage 5 for the graph it needs. No two
@@ -537,8 +560,8 @@ holder of that view would find it better argued than their own version
   about it. Open each footnote: its quotes must say what the pill says. A pill
   to data the card already shows is clutter; take it out.
 - **Research a premise before calling it a value.** Where a premise sounds
-  like belief but a body of work bears on it ("a country's culture, not its
-  land, explains its success"), find that work and cite it. Only what no
+  like belief but a body of work bears on it ("a country's culture shapes
+  how rich it becomes"), find that work and cite it. Only what no
   evidence can settle is the viewpoint's value.
 - **Check that two figures measure the same people before setting one
   against the other.** Convictions by nationality count only foreign
@@ -577,13 +600,29 @@ holder of that view would find it better argued than their own version
   shown before and after, the changes that alter the argument first. The editor decides
   those; fixes needing new evidence go back to stage 5.
   Review a viewpoint again after its argument changes.
-- **Never fill a gap with a position its holders don't hold.** Before a review
-  finding changes what a viewpoint asks for, find what two or three real
-  advocates say they want, and give the editor their words with the change. If
-  they differ, take the most common position or leave the point open. If the
-  gap is something they assume ("Iran would reopen the strait if America
-  offered more"), say in the text what they expect, and send the disagreement
-  to a crux.
+- **A review changes the case, never what it is a case for.** A fix may bring
+  better evidence, better reasoning or clearer words. It may not change what
+  the viewpoint asks for, or its main reason, to something its real holders
+  don't argue. Only the editor can approve that.
+  - **Compare before and after.** After each round of fixes, read the summary
+    and the last card against `position` in the links file: what the viewpoint
+    asks for, and its holders' words. `check:integrity` fails until you have
+    done this for any new summary or conclusion. If they still match, run
+    `pnpm stamp:viewpoint <topic>/<viewpoint> --position`. If they don't, undo
+    the change or take it to the editor. Never stamp to clear the error.
+  - **When a finding seems to need a new position,** run the
+    [Brief for a holder check](#brief-for-a-holder-check) first, and give the
+    editor the holders' words with the proposed change.
+  - **When the gap is something holders assume** ("Iran would reopen the strait
+    if America offered more"), say in the text what they expect, and send the
+    disagreement to a crux.
+  - **When holders leave the gap open,** the text may leave it open too
+    ([The remedy answers the first practical question](AUTHORING.md#the-remedy-answers-the-first-practical-question)).
+  - **Record what the editor approves.** Where the editor chooses to depart
+    from what holders say, or from a writing rule, add it to
+    `approvedDeviations` in `position`, with the date, how it differs and the
+    editor's words. Later reviews don't reopen it. An agent never adds one
+    on its own judgment.
 - **Leave definitions to the legend.** Where a step would define a term its
   chart draws, give the chart's line a `glossary` entry instead.
 - **The agent proposes; the human decides** on every change of argument.
@@ -722,6 +761,12 @@ be.
   make room. If a missing premise will not fit, say where to split the card. If
   the only fix is another caveat, do not report the finding: a card that hedges
   everything persuades nobody. Do not rewrite the whole viewpoint.
+- **Never ask for a different position.** Your findings may change the evidence,
+  the reasoning or the wording. They may not change what the viewpoint asks for
+  or its main reason. `position` in the links file gives both what it asks for
+  and real holders' words. If the text asks for something they don't, report
+  that as a fault: the fix is to go back to what they want. Anything under
+  `approvedDeviations` is the editor's decision, so don't report it.
 - **A moral objection is not a defect.** A viewpoint must survive attacks on
   its evidence and its logic: every factual claim is backed by its sources,
   and the conclusion follows. A reader who rejects the viewpoint's values has
@@ -775,6 +820,9 @@ be.
   "breaks the argument": the steelman has missed its own side. Likewise if
   the summary and conclusion would no longer satisfy a holder of the main
   reason given in the topic's outline.
+- **Check the cruxes fit.** For each crux that names this viewpoint, its
+  position must be something the text says or plainly implies. If it isn't,
+  report which of the two is wrong.
 - **Don't ask for detail the holders leave open.** "Which countries, by what
   test?" is not a fault in a viewpoint whose holders leave that to the
   government. Report it only if the position cannot work without the
@@ -800,3 +848,30 @@ be.
 
   End with the strongest attack the viewpoint still cannot answer once every
   fix is made. That is a candidate crux, not a fault.
+
+---
+
+## Brief for a holder check
+
+What the subagent is told that finds what real people with a viewpoint want.
+Use it for the outline in stage 2, and again whenever a change would alter what
+a viewpoint asks for. One agent can cover a topic.
+
+- **Find two or three real advocates for each viewpoint:** politicians, campaign
+  groups, think tanks or columnists, by name. Prefer their own pages, bills and
+  articles. Look for how most supporters put it, not for someone who happens to
+  match the draft.
+- **Quote what they want done,** in at most 40 of their own words, with the link
+  and date. Copy only from a page you have opened, never from a search result
+  or memory.
+- **Compare it with the viewpoint's last card.** Does the card ask for something
+  they don't, leave out something they treat as essential, or go further or less
+  far? Say so plainly. Don't smooth over a mismatch.
+- **Their reasons don't have to match.** A viewpoint may make a stronger, better
+  evidenced case than its holders do. What it asks for has to match.
+- **Note what they leave open or simply assume.** That tells the writer what the
+  text can leave vague, and what belongs in a crux.
+- **Check the cruxes too.** List each crux position that its viewpoint's text
+  neither says nor plainly implies.
+- **Change no files.** Reply with, for each viewpoint: what it asks for in one
+  sentence; each holder's name, date, link and words; and any difference.

@@ -1606,6 +1606,36 @@ argumentative force. If every viewpoint on the page sounds equally reasonable
 and equally mild, nothing has been steelmanned; the page has just been
 sanded.
 
+### Ask for what real people want
+
+**A viewpoint argues for what its real holders argue for, with a better case
+than they usually make.** The evidence can be stronger, the reasoning tighter
+and the claims easier to defend. What it asks for stays theirs. A position
+nobody holds is not a steelman, however easy it is to defend.
+
+The links file records this in `position`: what the viewpoint asks for, two or
+three real holders with their own words, and any departure the editor has
+approved.
+
+```yaml
+position:
+  asks: "<what its last card asks for, in one sentence>"
+  holders:
+    - who: "<a named person or group>"
+      date: "2026-04-20"
+      url: "https://…"
+      words: "<their exact words on what they want done>"
+  approvedDeviations: # only where the editor has approved one
+    - date: "2026-05-14"
+      differs: "<how the text departs from its holders, or from a rule here>"
+      approved: "<what the editor said>"
+  textHash: "…" # set by pnpm stamp:viewpoint <topic>/<viewpoint> --position
+```
+
+`check:integrity` fails when the summary or last card changes until someone has
+compared it with the holders' words again. Only the editor can approve a
+departure, and an agent records one only after the editor has.
+
 ### Lead with the data
 
 A viewpoint is read as a slideshow of cards, one per section, each making one
@@ -2101,6 +2131,18 @@ rate in ten years. Nor is a fix that would apply to any problem enough:
 raising pay everywhere only raises prices. Say why this remedy fits this
 problem.
 
+#### The remedy answers the first practical question
+
+If a doubter would ask "but how?" or "then what?", the conclusion answers, as
+long as its holders have an answer. "Speed up returns" needs a word on how.
+"Don't remove voters who stay silent" needs a word on what happens to them.
+Look up what holders say; don't make up an answer for them.
+
+If holders leave it vague, or simply expect it to work out, the text can too.
+Say what they expect ("we think Iran would agree"), and put the doubt in a
+crux. Leave out detail that belongs to another topic: a case about immigration
+can say "build more homes" without saying how.
+
 **A concession goes in the text.** Readers see the text and its sources, not
 the links file's notes. If a fair reader who learned of a weakness would feel
 misled about the card's main point, answer it in the text or narrow the claim.
@@ -2280,7 +2322,9 @@ A viewpoint is two files beside each other in `viewpoints/`:
   its frontmatter has `draft: ai`, and the topic page labels it "AI draft".
   The editor takes a viewpoint over by rewriting the text and deleting that
   line. **Any agent edit to the text, however small, puts `draft: ai` back.**
-- **`<id>.links.yaml` is the agent's**: for each card (matched by its
+- **`<id>.links.yaml` is the agent's**: `position`, what the viewpoint asks for
+  and who really wants it
+  ([Ask for what real people want](#ask-for-what-real-people-want)); for each card (matched by its
   heading), the citations, each a phrase of the text and the quotes it links
   to; each card's `visual`, the graph or quotes it is made with
   (`#chart-<id>/<observation>` or `#quote-<id>,…`), with its `kind` and
@@ -2483,6 +2527,11 @@ framing, and its position says so: "Income per head turns on who comes, so the
 number alone decides little." Each position is headed by its viewpoint's
 `name`.
 
+**Each position fits its viewpoint.** It is something the viewpoint's text says
+or plainly implies. If the text never mentions it, either the crux has given the
+viewpoint a belief it doesn't argue from, or the text is missing a step. Fix
+whichever is wrong, and check again whenever a viewpoint's text changes.
+
 **A prediction or missing-data crux still does not argue the facts.** Say why the
 doubt matters to people, and name what is unknown without weighing the evidence.
 A gap in the data on which nothing depends is not a crux; record it in the
@@ -2665,6 +2714,7 @@ them.
 | Card length (advisory): a card made with a graph or quotes is at most 120 words | `lib/content/walkthrough.ts` (`longCardWarnings`), run by `pnpm check:integrity` |
 | A card's `visual` in the links file resolves to a graph or quotes, and its `kind` and `title` are that chart's | `lib/content/walkthrough.ts` (`cardVisualErrors`), run by `pnpm check:integrity` |
 | A viewpoint's cards and its links-file entries match one to one by heading, no heading used twice; every cited phrase is in the text, and every passage is verified as it now reads | `lib/content/viewpoint-links.ts` (`joinViewpoint`), run by `pnpm check:integrity` |
+| A viewpoint names at least one real holder with their words, and its `position` was compared with its summary and last card as they now read | `lib/content/viewpoint-links.ts` (`positionProblem`), run by `pnpm check:integrity` |
 
 **Everything else in this document is editorial judgement with no safety net.**
 Nothing checks that a verdict is correct under the 90% test, that a claim is
@@ -2750,6 +2800,9 @@ Run this before opening a pull request.
 - [ ] A partisan would find it better argued than their own version, and
       would recognise themselves in it.
 - [ ] It has real argumentative force. It is not merely inoffensive.
+- [ ] It asks for what its real holders ask for, by their own words in
+      `position`, and any departure is one the editor approved and is recorded
+      there ([Ask for what real people want](#ask-for-what-real-people-want)).
 - [ ] A one-sentence summary, then usually four to six `###` sections, and more
       only where each is a step the argument needs; the headings alone add up
       to the summary, and the last states the conclusion.
@@ -2816,6 +2869,7 @@ Run this before opening a pull request.
 - [ ] `kind` is right: prediction, assumption, tradeoff or priority.
 - [ ] Each position is written as that viewpoint would state it, in 25 words
       or fewer, including rejecting the framing where that is the honest answer.
+- [ ] Each position is something its viewpoint's text says or plainly implies.
 - [ ] The topic has cruxes of all three kinds, or a reason it does not.
 
 **Whole topic**

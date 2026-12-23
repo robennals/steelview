@@ -134,6 +134,7 @@ test('a viewpoint with no links file loads unlinked, and only the publication ch
   assert.equal(one.visuals?.size, 0);
   assert.deepEqual(one.linkErrors, ['card "The argument" has no entry in the links file']);
   assert.deepEqual(one.unverified, ['the summary has not been checked against its evidence', 'card "The argument" has not been checked against its evidence']);
+  assert.match(one.positionProblem ?? '', /has no `position`/);
   await assert.rejects(() => loadTopic('example', root, { validateIntegrity: true }), ContentError);
 });
 
