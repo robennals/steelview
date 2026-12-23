@@ -38,22 +38,10 @@ Yes, this doesn't make the checks equal. Washington does this, and its gaps betw
 
 But without it, a voter may never find out. In 2018 a federal court found that New Hampshire didn't even tell voters their ballot had been rejected for a mismatch, and struck the practice down. Telling voters is the quickest way to save good ballots.
 
-### Checking an ID number doesn't depend on an official's opinion
+### So states should tell voters about signature problems, and let them fix them
 
-Some states check an ID number, either instead of a signature or as well as one. A number either matches the record or it doesn't.
+Every state that compares signatures should tell voters about a problem in time to fix it, as 35 states and DC already must.
 
-It needn't mean more rejections. Georgia replaced signature matching with an ID number in 2021. Its rejection rate was already falling, and has since stayed below its 2018 level.
+Each state should also set one clear standard for comparing signatures, so that the answer doesn't depend on which county a voter lives in.
 
-Yes, a badly run change can reject more ballots. Texas added an ID number on top of signatures, and at first many voters missed the new field on the envelope. In 2024 its rate was still about twice what it was in 2018. Nor has anyone measured which check catches more forged ballots.
-
-But we think the fairer check is the one whose answer can't depend on who makes it.
-
-### So states should let voters fix problems, and move away from judging signatures
-
-Every state that compares signatures should tell voters of a problem in time to fix it, as 35 states and DC already must for signature problems.
-
-When a signature doesn't seem to match, two reviewers from different parties should check it, as Colorado requires. Then no ballot is rejected on one official's judgment.
-
-Envelopes should be clear, so that voters make fewer mistakes.
-
-Over time, states should move to checks that don't need a judgment, such as an ID number. We think that would treat voters more equally. Whether a ballot counts would depend on what the voter did, not on who checked it.
+Yes, comparing signatures can help catch forged ballots. But states can keep that check and still give honest voters a chance to show that a signature is theirs.

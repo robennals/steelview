@@ -3,7 +3,7 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "States should check flags against the newest records before giving notice and time to answer, publish error rates, work statewide, finish before the 90-day limit, and share records through ERIC or something as broad."
+  asks: "States should check flags against the newest records before giving notice and time to answer, work statewide, finish before the 90-day limit, and share records through ERIC or something as broad."
   holders:
     - who: "Bipartisan Policy Center (Michael Morse, Rachel Orey, Joann Bautista)"
       date: "2025-09"
@@ -17,7 +17,7 @@ position:
       date: "2026"
       url: "https://static.heritage.org/solutions/2026/18_solutions_2026-election-integrity.pdf"
       words: "Require that each state enter into agreements with other states to compare voter registration lists to find people who are registered in more than one state."
-  textHash: "1ad270ffcb75"
+  textHash: "4227a99e7641"
 summary:
   verification:
     status: verified
@@ -237,10 +237,10 @@ cards:
               - "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters"
     verification:
       status: verified
-      textHash: "c1e65ece4dc7"
-      checkedAt: 2026-12-21
+      textHash: "8b1050a11e83"
+      checkedAt: 2026-12-23
       notes:
-        - "Compared with its holders (2026-12-22): Record sharing is well held; the rest is a blend. The Bipartisan Policy Center also wants the federal rules on removing movers changed so strong evidence allows faster action, plus online and automatic registration, and the card asks for neither. It urges caution on citizenship checks, where the card wants them at registration and afterwards. Heritage wants clean lists as well as proof of citizenship and photo ID, not instead of them. No holder found asks for published error rates."
+        - "Compared with its holders (2026-12-22): Record sharing is well held; the rest is a blend. The Bipartisan Policy Center also wants the federal rules on removing movers changed so strong evidence allows faster action, plus online and automatic registration, and the card asks for neither. It urges caution on citizenship checks, where the card wants them at registration and afterwards. Heritage wants clean lists as well as proof of citizenship and photo ID, not instead of them. The editor agreed to drop published error rates, which no holder found asks for."
         - Who acts on a match after it is made is left to the states; nothing in the topic shows whether states track ERIC leads to an outcome. That is listed for the editor.
         - "Voice pass (2026-12-21): cut the repeated point that stale names carry little known fraud; card 1 makes it."
         - "Hostile review (2026-12-21): the text now concedes that records miss some non-citizens, and says where an ID check fits. \"Some late ones\", because the Supreme Court let Virginia's 2024 removals go ahead. Whether states should also require ID is for the editor."

@@ -54,7 +54,7 @@ The matching has to be done well. In 2013, Virginia used a faulty database to re
 
 States should do four things:
 
-- **Check first.** Check a flag against the newest records available before sending the voter a notice, and give them time and a simple way to answer. Publish how often each program gets it wrong.
+- **Check first.** Check a flag against the newest records available before sending the voter a notice, and give them time and a simple way to answer.
 - **Work statewide.** Don't leave it to local precincts. In Chicago, the men later convicted helped run the precinct's own check of its list. It found people who had died or moved, and left them on.
 - **Finish early.** Federal law bars large clean-ups in the 90 days before a federal election, and courts have stopped some late ones.
 - **Share records.** Rejoin ERIC, or build something that covers as many states.

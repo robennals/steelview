@@ -9,5 +9,5 @@ positions:
   - viewpoint: id-plus-access
     holds: "Records should come first, with a document or other evidence asked only of people they can't clear, and free help to get one."
   - viewpoint: clean-rolls
-    holds: "Records are good enough if checked against the newest data before anyone is noticed, and each program publishes its error rate."
+    holds: "Records are good enough if checked against the newest data before anyone is contacted, and voters get time to answer."
 ---

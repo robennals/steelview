@@ -3,8 +3,12 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Welcome people who come to work, set terms for groups that cost more than they pay in, and spend the gains on homes, transport and services."
+  asks: "Welcome people who come to work, and spend the gains on homes, transport and services."
   holders:
+    - who: "Trades Union Congress, A fairer deal on migration (on spending the gains)"
+      date: "2016-11"
+      url: "https://www.tuc.org.uk/sites/default/files/TUC%20-%20A%20fairer%20deal%20on%20migration.pdf"
+      words: "A Migration Impacts Fund would allow the net benefits of migration to be redirected to the areas which need it most, providing more hospital beds, more GPs, more school classes and teachers."
     - who: "Ben Ramanauskas, One Billion Brits"
       date: "2023-05-18"
       url: "https://opportunitylost.substack.com/p/one-billion-brits"
@@ -17,7 +21,7 @@ position:
       date: "2025-01-21"
       url: "https://www.holyrood.com/news/view,uk-government-being-antigrowth-on-migration-john-swinney"
       words: "We need a renewed focus on a migration policy that works for Scotland."
-  textHash: "2dc159272385"
+  textHash: "41b3f458c83b"
 summary:
   verification:
     status: verified
@@ -116,8 +120,8 @@ cards:
             highlight: Care Workers are therefore fiscally negative over their lifetimes and broadly similar to the UK median for the age group.
     verification:
       status: verified
-      textHash: "ccec9a603d09"
-      checkedAt: 2026-12-21
+      textHash: "52c667aa75ab"
+      checkedAt: 2026-12-23
       notes:
         - 'Argue the point (2026-12-22): gives the cost of families, and the total once they are counted.'
         - All figures are the Migration Advisory Committee's lifetime present values for the 2022/23 Skilled Worker cohort, at a 3% discount rate. The £690,000 is a mean; the top tenth of earners provide 39% of it.
@@ -267,10 +271,10 @@ cards:
             highlight: "It projected that higher net migration would reduce debt as a share of GDP by 30 percentage points by 2072/73, but would not prevent debt from rising from around 100 to 300 percent of GDP."
     verification:
       status: verified
-      textHash: "891123c6f1ce"
-      checkedAt: 2026-12-21
+      textHash: "3212bf0e7a30"
+      checkedAt: 2026-12-23
       notes:
-        - "Compared with its holders (2026-12-22): Holders do not ask for terms for groups that cost more than they pay in; that is the card's own limit. Ramanauskas goes further (open borders) but wants planning reform and building first, and says it would be inappropriate to open up before then; the card welcomes workers now. The Scottish ministers ask for a system suited to Scotland, not a UK-wide welcome. No holder was found asking for the fiscal gains to be spent on homes and services."
+        - "Compared with its holders (2026-12-23): The editor agreed to drop terms for groups that cost more than they pay in, which no holder asks for; the cost is now a crux. The TUC asks for migration's gains to be spent on services and housing where they are needed most. Ramanauskas goes further (open borders) but wants planning reform and building first; the card welcomes workers now. The Scottish ministers ask for a system suited to Scotland, not a UK-wide welcome."
         - "\"People who want to come and work here should be free to\" is a value; \"Britain gains when they do\" rests on the first two cards. \"Keep its doors open\" and \"choose with care\" are the editor's remedy; it does not yet say which of the 2025 changes (degree-level skill bar, care visa closed to new applicants) it would undo, which is left to the editor."
         - The OBR scenario is 200,000 more net migrants a year, of all kinds, to 2028-29. The text now says the gain comes early and later costs of ageing fall outside the forecast. Whether the gains should go first on things that last, such as homes and transport, is left to the editor, since it would change the remedy's wording.
         - 'The housing concession is now measured: the Migration Advisory Committee finds immigration''s effect on housing costs "positive but relatively small", and "unlikely to be a dominant driver" of their rise.'

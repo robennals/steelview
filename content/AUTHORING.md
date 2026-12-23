@@ -320,7 +320,6 @@ quote file: never copy a quote. `#source-<chart>-<n>` opens the row.
 list of the chart's observations and Subtleties that goes straight to any of
 them, its More text, and About this data.
 
-
 **Graphs provide the context.** Show change over time and comparisons between
 countries wherever these are meaningful. Missing comparisons need a specific,
 defensible reason, documented in the chart note or an addressable Subtlety:
@@ -1107,7 +1106,6 @@ else its latest. Text figures — `dataTable`, `quotes` (and `quoteComparison`),
 `claimCheck`, `caveatList` — have no graph, and the build rejects them. Each kind's thumbnail on a closed row is drawn from the
 same layout; kinds set as type, such as `keyFigures`, thumbnail as plain rows.
 
-
 ### Figures
 
 A chart file's `figure:` can be any component from the component library —
@@ -1620,13 +1618,16 @@ nobody holds is not a steelman, however easy it is to defend.
   one supporters usually make, where that makes it stronger and easier to defend.
 - **Never claim more than we can back up** at the confidence the text states. If
   the usual argument can't be backed up, find a better one for the same request.
-- **Aim for the most common position that the facts can support.** Usually one
-  position is both. Where the most widely held one is hard to back up, or
-  supporters of each part can be found but nobody asks for the whole, the editor
-  decides what to do. An agent never settles it alone.
-- **Moderate a position only when the facts clearly tip against it,** never
-  because the other side finds it wrong or immoral, and only once the editor has
-  agreed. Record the decision in `approvedDeviations`, in the editor's words.
+- **Go with what real supporters want, by default.** That covers what they ask
+  for and the core moral reason they give. If nobody asks for something, the
+  viewpoint doesn't either, however sensible it sounds.
+- **Moderate only when it is clearly needed,** because the facts cut hard against
+  the usual position, never because the other side finds it wrong or immoral.
+  Then take a position that real, more moderate supporters hold. Go beyond that
+  only when the editor asks for it.
+- **The editor approves every such change,** and it is recorded in
+  `approvedDeviations`, in the editor's words. If the usual position has a cost,
+  first try conceding it briefly and saying why it is worth paying.
 - **Stay on the core point.** A viewpoint about stopping an Iranian bomb doesn't
   need its supporters' views on shipping. Leave out related opinions that the
   same people hold; a crux may be broader.

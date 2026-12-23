@@ -7,5 +7,5 @@ positions:
   - viewpoint: mail-works
     holds: "Few mail ballots are rejected, and most flagged ones get fixed, so every state should give voters that chance."
   - viewpoint: signature-discretion
-    holds: "Signature comparison varies with who checks. Checks without judgment treat voters alike, though they also reject ballots and none is proven safer."
+    holds: "Results vary with who checks the signature, so voters need notice and a chance to fix problems. That saves good ballots without dropping the check."
 ---
