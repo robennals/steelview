@@ -2,11 +2,35 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Keep the blockade until Iran hands over its 60% uranium, gives up enrichment for good and lets inspectors visit every site, then lift it; strike if it restarts."
+  holders:
+    - who: "Marco Rubio, Secretary of State (goes less far: he also said the blockade would lift once Iran opens the strait)"
+      date: "2026-06-02"
+      url: "https://rudaw.net/english/categories/middleeast/958861"
+      words: "If they're gonna shut down the Strait for everybody, we're gonna shut the Strait for them"
+    - who: "Sen. Lindsey Graham (R-S.C.), who the same day called keeping the blockade a very smart decision"
+      date: "2026-04-21"
+      url: "https://www.iranintl.com/en/202604217710"
+      words: "Doing whatever it takes to get the highly enriched uranium out of Iran so they cannot make a dirty bomb - Ensuring the regime can never enrich uranium again"
+    - who: "AIPAC, policy memo"
+      date: "2026-06-30"
+      url: "https://aipac.org/memos/prevent-nuclear-iran"
+      words: "A final deal must permanently and verifiably end the regime’s nuclear program—including the removal of all enriched uranium from Iran and the dismantlement of all enrichment sites."
+    - who: "Andrew Peek, Atlantic Council"
+      date: "2026-11-25"
+      url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
+      words: "Trump should keep the maritime blockade in place. Iran will negotiate seriously when it starts to run out of money."
+  approvedDeviations:
+    - date: "2026-12-23"
+      differs: "Doesn't make reopening the Strait of Hormuz a condition, though blockade supporters treat it as a main aim, and doesn't say whether to overthrow the government."
+      approved: "\"In 'no iranian bomb' the bomb is the primary thing being argued for, so I'm not sure the straight matters that much. Where possible arguments should be simple and focused on the core point being made, and not wander out into related opinions that the same people might also hold.\""
+  textHash: "51061b657529"
 summary:
   verification:
     status: verified
     textHash: "cd6b7ba040b3"
-    checkedAt: 2026-12-21
+    checkedAt: 2026-12-23
 cards:
   - heading: In 2025, Iran was very close to enough uranium for a bomb
     visual:
@@ -180,7 +204,7 @@ cards:
       kind: timeline
       title: What IAEA inspectors could see in Iran
     citations:
-      - phrase: Iran held 440.9 kg of uranium enriched to 60%
+      - phrase: Iran held 440.9 kg of it in June 2025
         quotes:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight:
@@ -198,6 +222,11 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Iran, in a letter of 20 November 2025, informed the Director General that the Cairo agreement was “no longer valid and shall henceforth be regarded as terminated”.
+      - phrase: 'The 2026 war then stopped the inspections that had resumed at other sites'
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight:
+              - 'On 28 February 2026, the United States of America and Israel launched further military attacks on Iran, including on the sites of some nuclear facilities. Consequently, the Agency stopped conducting verification activities in Iran.'
       - phrase: the head of the UN nuclear agency said the agency believed most of the uranium, but less than 70% of it, was in tunnels at Isfahan
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
@@ -206,14 +235,14 @@ cards:
         quotes:
           - id: hegseth-2026-uranium-buried-and-watched
             highlight: it's buried and we're watching it. We know exactly what they have
-      - phrase: the agency says it can't tell how much is left or where it is
+      - phrase: uranium is left, or where it is
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
     verification:
       status: verified
-      textHash: "72b144d9d341"
-      checkedAt: 2026-12-21
+      textHash: "af0ff04a3330"
+      checkedAt: 2026-12-23
       notes:
         - 440.9 kg is the IAEA's estimate for 13 June 2025, of which it had verified 432.9 kg. The card now says inspectors first left for their safety, then gives Iran's own steps; "by February 2026 they had seen none of the bombed sites" is the chart's February 2026 row.
         - The missile-rebuilding sentence was cut, because the remedy is about the uranium and the text never tied missiles to it. Grossi's estimate shows that "buried at Isfahan" may not cover all of the stock, which answers the US claim to be watching it; the Institute's May 2026 report says the tunnels "were sealed by Iran before the war and have yet to be opened".
@@ -303,7 +332,7 @@ cards:
         - 'Hostile review (2026-12-21): the study is about countries threatened with sanctions, and the 22 cases are programs already under way; the text now says both.'
   - heading: The risk of waiting justified the war
     citations:
-      - phrase: Iran and the US were holding talks, with the head of the UN nuclear agency advising
+      - phrase: Iran and the US were holding talks
         quotes:
           - id: iaea-2026-grossi-attended-geneva-talks
             highlight: The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva, in which he provided advice on issues relevant to the verification of Iran’s nuclear programme.
@@ -336,10 +365,10 @@ cards:
               - Weekly U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon)
               - 2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
               - 2026-Oct | 10/05 | 4.354 | 10/12 | 4.331 | 10/19 | 4.284 | 10/26 | 4.269 |  |
-      - phrase: Iran's new rulers are widely seen as keener on a bomb, though far less able to build one
+      - phrase: US intelligence reportedly found that the war didn't delay a bomb, though some nuclear experts disagree
         quotes:
           - id: science-security-institute-2026-second-phase-hit-weaponization-sites
-            highlight: While the new Iranian regime is widely perceived as more motivated to decide to make nuclear weapons, its means to do so are severely degraded as is its confidence in trying.
+            highlight: "Recent media reports of the U.S. intelligence community finding that the second phase of the war did not set back timelines for Iran to build nuclear weapons do not accord with the visible damage of nuclear weaponization facilities and require both more explanation and scrutiny."
       - phrase: Of the ten countries that have built nuclear weapons, only one has given them up
         quotes:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
@@ -352,8 +381,8 @@ cards:
             highlight: 'At least one site held a post-June reconstituted capability that Israel somehow discovered.'
     verification:
       status: verified
-      textHash: "f513c4693c4c"
-      checkedAt: 2026-12-21
+      textHash: "93c48c06315a"
+      checkedAt: 2026-12-23
       notes:
         - 'Hostile review (2026-12-22): split from the card below, so each heading makes one point. Cut: ships still being attacked. The older notes on this argument are on the next card.'
 
@@ -365,19 +394,7 @@ cards:
             highlight:
               - 'If there’s credible evidence that Iran is going back into the enrichment business at other sites'
               - 'that we hit them before they can do that'
-      - phrase: 'The war stopped the inspections that had resumed'
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight:
-              - 'On 28 February 2026, the United States of America and Israel launched further military attacks on Iran, including on the sites of some nuclear facilities. Consequently, the Agency stopped conducting verification activities in Iran.'
-      - phrase: 'no inspector has seen the 60% uranium since June 2025'
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
-          - id: iaea-2026-last-estimate-of-60-percent-stock
-            highlight:
-              - '440.9 kg of HEU – uranium enriched up to 60% U-235.'
-      - phrase: lets inspectors visit every site they need to see, as it did in 2018, under the 2015 deal
+      - phrase: lets inspectors visit every site they need to see
         quotes:
           - id: iaea-2018-within-jcpoa-limits
             highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
@@ -387,27 +404,19 @@ cards:
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight: For 15 years level of uranium enrichment capped at 3.67 percent uranium-235
-      - phrase: let ships carry Iran's oil again
-        quotes:
-          - id: centcom-2026-blockade-135-ships-turned-back
-            highlight: CENTCOM forces resumed America’s blockade against all ships entering or departing Iranian ports on July 14.
-          - id: reuters-2026-blockade-cuts-iran-oil-exports
-            highlight: Iran's exports averaged about 209,000 bpd in May, Vortexa data shows, down sharply from 1.34 million bpd in April and nearly 1.9 million bpd in March.
       - phrase: the pressure that helped get Iran to sign the June agreement
         quotes:
           - id: isw-2026-blockade-resumes-helped-secure-mou
             highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-      - phrase: When outsiders impose a new government, the risk of civil war more than doubles
-        quotes:
-          - id: h-diplo-2025-regime-change-often-civil-war
-            highlight: Foreign-imposed regime change more than doubles the likelihood of civil war in the decade that follows (94-96).
-      - phrase: That deal did hold Iran back until the US left it
+      - phrase: The 2015 deal did hold Iran back until the US left it
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "395fdc7a3795"
-      checkedAt: 2026-12-21
+      textHash: "a2d9e3926f89"
+      checkedAt: 2026-12-23
       notes:
+        - 'Simplified (2026-12-23): cut what earlier cards already say: that the war hit weapons sites, that no inspector has seen the uranium since June 2025, and why enrichment matters. That the war stopped inspections moved to the card on inspectors.'
+        - "Compared with its holders (2026-12-23): The editor chose to leave out reopening the strait, which blockade supporters treat as a main aim, to keep to the bomb. Rubio would lift the blockade for the strait alone; Graham and AIPAC hold out for the uranium and enrichment. Some ask for more: Graham and AIPAC also want limits on missiles and proxies, and AIPAC wants all enriched uranium out and the sites dismantled. Some supporters want the blockade to bring the government down (Steven Calabresi, Matthew Kroenig); the card doesn't take that up."
         - 'Argue the point (2026-12-22): the editor agreed that it should say the US would strike again. Lindsey Graham says so (December 2025), and Mark Dubowitz says the military campaign can be resumed if Iran refuses real terms (May 2026).'
         - 'Hostile review (2026-12-22): the war itself stopped inspections in February 2026 (IAEA), and the text now says so. It also says why the US can wait. For the editor: whether the US should strike again if Iran moves to build a bomb.'
         - 'Holder check (2026-12-22): the editor agreed that the blockade should stay until Iran gives up its 60% uranium and enrichment, which is what holders ask for. Lindsey Graham, 21 April 2026: "Doing whatever it takes to get the highly enriched uranium out of Iran" and "Ensuring the regime can never enrich uranium again". This replaces the older note that dropped enrichment as a condition. Michael Singh (Washington Institute) differs and would trade the blockade for the strait.'

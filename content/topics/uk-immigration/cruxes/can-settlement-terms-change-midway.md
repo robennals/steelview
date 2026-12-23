@@ -7,5 +7,5 @@ positions:
   - viewpoint: keep-our-word
     holds: "Everyone who was on a five-year path before the change was announced should settle on the terms they were given."
   - viewpoint: contribute-and-earn
-    holds: "Terms can change for people not yet settled, but settlement already granted should stand."
+    holds: "Terms can change for people who haven't settled yet, because settling should be earned. Anyone already settled should keep that right."
 ---

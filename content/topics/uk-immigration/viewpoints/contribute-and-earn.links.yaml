@@ -2,6 +2,30 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Keep the skill bar high enough that a worker's family pays its way, check employers and visa use properly, grow the routes for the most talented, and make people who pay in less wait longer to settle, including people already here who haven't settled."
+  holders:
+    - who: "Shabana Mahmood, Home Secretary (settled status itself would not change)"
+      date: "2025-11-20"
+      url: "https://www.gov.uk/government/speeches/a-fairer-pathway-to-settlement"
+      words: "we propose these changes apply to everyone in the country today, who has not yet received indefinite leave to remain"
+    - who: "UK Government, immigration white paper (talent routes)"
+      date: "2025-05"
+      url: "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible"
+      words: "increasing the number of people arriving on our very high talent routes, alongside faster routes for bringing people to the UK who have the right skills and experience to supercharge UK growth in strategic industries"
+    - who: "UK Government, same white paper (settlement)"
+      date: "2025-05"
+      url: "https://www.gov.uk/government/publications/restoring-control-over-the-immigration-system-white-paper/restoring-control-over-the-immigration-system-accessible"
+      words: "individuals should earn their right to privileged immigration status in the UK through the long- term contribution they bring to our country"
+    - who: "Katie Lam, Conservative MP"
+      date: "2025-08-05"
+      url: "https://www.yahoo.com/news/articles/come-britain-t-support-yourself-083156825.html"
+      words: "Those who come to Britain from abroad must be able to support themselves, and must be earning enough to contribute more in tax than they will cost over their lifetime."
+    - who: "Miriam Cates, then a Conservative MP (families)"
+      date: "2023-11-23"
+      url: "https://miriamcates.org.uk/node/285"
+      words: "We must increase the salary threshold for work visas, stop people bringing family members they can’t support and consider an Australian-style overall cap."
+  textHash: "c03b80dac56e"
 summary:
   verification:
     status: verified
@@ -287,17 +311,23 @@ cards:
     citations:
       - phrase: "They are only a small slice of work visas"
         href: "#chart-uk-work-visas-issued/talent-routes-are-small"
+      - phrase: "The government has confirmed this, though some groups keep the five-year wait"
+        quotes:
+          - id: home-office-2026-transitional-cohorts-only
+            highlight: They do not create a wider exemption for everyone already living in the UK.
+          - id: home-office-2026-care-workers-keep-five-years
+            highlight: will retain the existing five-year qualifying period for settlement where they meet the applicable salary (£25,000 a year), sponsorship and employment requirements.
       - phrase: "it opens the door to most benefits"
         quotes:
           - id: home-affairs-committee-2026-ilr-opens-most-benefits
             highlight: "Once an immigrant is granted Indefinite Leave to Remain, they become eligible for accessing benefits on the same terms as British citizens."
     verification:
       status: verified
-      textHash: "1b7d7b9fa766"
-      checkedAt: 2026-12-21
+      textHash: "60bf2080ee9a"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-23): The editor agreed that the longer wait should cover people already here who haven't settled, as the Government proposed in November 2025. Its November 2026 response keeps that but gives a few defined groups transitional terms, which the card leaves out. The Government also wants net migration to come down, which the card does not say. The Conservative holders go much further: a hard cap on visas, no state support with settlement, and (Lam) no visa renewal for people who will not contribute enough."
         - The source says a temporary stay beats a permanent one for lower-earning skilled workers; a longer wait before settling is a partial step towards that, not what the source tests. Left as the editor wrote it, narrowed to lower-paid skilled workers, pending the editor's decision (B8).
-        - The sentence does not say whether the longer wait applies to people already on a path to settlement.
         - No card argues why the talent routes should grow; the top-tenth evidence covers Skilled Worker main applicants, not the talent routes. Kept as the editor wrote it, pending his decision (B10).
         - "Voice pass (2026-12-21): cut 'the task is to tell them apart'; no fact cut."
         - "Hostile review (2026-12-21): the longer wait now rests on earning the benefits that settling opens, not on a source that compares temporary with permanent migration. That the talent routes should grow is marked as a belief, since no card argues it. Both for the editor to confirm."

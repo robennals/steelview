@@ -60,23 +60,19 @@ Ministers say that letting people work would encourage more to come. But a study
 
 ### Better first decisions and faster appeals would probably save money
 
-The queue has moved to appeals. Most people on asylum support are now waiting for an appeal or have been refused. An asylum appeal takes over a year on average.
+Putting money into better decisions and faster appeals would probably pay off. The queue has moved to appeals. Most people on asylum support are now waiting for an appeal or have been refused. An asylum appeal takes over a year on average.
 
-When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time. If more decisions were right first time, fewer people would need to appeal, and Britain would pay to support them for less time.
+When a judge decided an asylum appeal in April to June 2026, the asylum seeker won 39% of the time. If more decisions were right first time and appeals were quicker, Britain would support fewer people, for less time. It matters for more than money, because a wrong refusal can send someone back to danger.
 
 ### So Britain should open safe routes, decide claims fairly, and let people work
 
-Britain should open more safe routes, with many more places than the hundreds the government now expects at first. It has done this before, for Ukrainians and Hong Kongers. It also ran a smaller scheme that resettled 22,157 people from 2014 to 2021, most of them Syrians. And it should let refugees bring their husbands, wives and children again.
+Britain should give refugees a safe way here, and give everyone who claims asylum a fair hearing.
+
+It should open more safe routes, with many more places than the hundreds the government now expects at first. It has done this before, for Ukrainians and Hong Kongers. It also ran a smaller scheme that resettled 22,157 people from 2014 to 2021, most of them Syrians. And it should let refugees bring their husbands, wives and children again.
 
 It should let people work while they wait, and spend what it takes to get decisions right first time and hear appeals quickly.
 
-People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now. But returns probably help where claims are weak. Once Britain refused nearly all Albanian claims and sent people home, the number of Albanians crossing stayed low. It had already fallen sharply before that.
-
-Most Sudanese and Eritrean claims are strong, and those people need protection.
-
-Leaving the European Convention on Human Rights wouldn't change that, because the Refugee Convention would still bar sending them back to danger. It could also cost Britain its police cooperation with the EU.
-
-Sending them to another country only works if one agrees and is safe. France took back only about 4% of the people who crossed, under a deal that has since ended.
+People who are refused after a fair hearing should be sent home. Most aren't recorded as leaving now, and that needs to improve.
 
 Yes, safe routes won't end the crossings while most people who need protection can't get a place on one. But people who cross and turn out to be refugees are still owed protection.
 

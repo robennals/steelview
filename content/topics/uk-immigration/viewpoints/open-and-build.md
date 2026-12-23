@@ -18,7 +18,7 @@ The average skilled worker outside health and care adds about £690,000 to the p
 
 Health and care workers as a whole pay in more than they take out too, by about £54,000 each. Care workers alone cost about £36,000 each, which is about the same as a typical UK resident of their age.
 
-Yes, the adult family members of health and care workers cost more than they pay in, by about £67,000 each. But even counting families, the people who came on skilled-worker visas in 2022/23 are expected to add about £143,000 each over their lives. So Britain can set terms for families without turning away the workers.
+Yes, the adult family members of health and care workers cost more than they pay in, by about £67,000 each. But even counting families, the people who came on skilled-worker visas in 2022/23 are expected to add about £143,000 each over their lives. So, as a group, skilled workers more than cover the cost of the families they bring.
 
 ### An ageing Britain needs workers from abroad
 
@@ -48,7 +48,7 @@ Yes, no British data yet follow the children of recent arrivals. But the childre
 
 ### So welcome workers, and spend the gains on homes and services
 
-We think people who want to come and work here should be free to. And Britain gains overall from the people who come on skilled-worker visas. So Britain should welcome people who come to work, and set terms for groups that cost more than they pay in.
+We think people who want to come and work here should be free to. And Britain gains overall from the people who come on skilled-worker visas. So Britain should welcome people who come to work.
 
 More people do need more homes and services, and England is adding fewer homes than the number of new households it expects. Migration accounts for about half of those new households. But Britain can build for them, and that's no reason to turn workers away.
 

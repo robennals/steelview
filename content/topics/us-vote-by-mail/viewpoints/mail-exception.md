@@ -67,16 +67,17 @@ In every Pew poll since 2020, fewer voters trusted the mail count than the in-pe
 
 In 2026, 84% of Republican voters and 81% of Democratic voters were confident that votes cast in person would be counted as intended. For mail ballots, it was only 42% of Republicans and 64% of Democrats. In none of Pew's four polls have more than 42% of Republican voters been confident in the mail count.
 
-So voting in person is the one method that most voters in both parties trust.
+So voting in person is the one method that most voters in both parties trust. We think more people would trust the result if more people voted that way.
 
 ### So most people should vote in person, and mail should be the exception
 
-Some people really do need to vote by mail. Voters with disabilities who vote by mail report far less difficulty than those who go to a polling place. They should keep it, and so should anyone who is too frail or sick to get to the polls, away from home or serving abroad.
+Most people should vote in person, behind a privacy screen. They wouldn't all have to do it on one day. Over a third of voters used early in-person voting in 2024.
 
-States could let everyone over 65 keep it too, as Texas does.
+Mail ballots should be for people who need them:
 
-Campaigners should be banned from handling their ballots, as they are in Britain.
+- **Voters with disabilities.** Those who vote by mail report far less difficulty than those who go to a polling place.
+- **People who can't get to the polls,** because they are frail, sick, away from home or serving abroad.
 
-Everyone else should vote in person, behind a privacy screen. They don't all have to do it on one day. Over a third of voters used early in-person voting in 2024.
+Congress should set this rule for federal elections, because voters in every state should have a secret ballot. It could let states include everyone over 65, as Texas does.
 
 This would be less convenient for many people, and turnout may fall by a few points, perhaps more among young voters. We think a secret vote is worth that.

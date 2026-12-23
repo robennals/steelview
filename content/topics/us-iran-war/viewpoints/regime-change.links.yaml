@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Stop the strikes; lift sanctions only if Iran frees political prisoners, stops executions in protest cases and guarantees no more nationwide internet shutdowns; protect critics abroad and help Iranians get online."
+  holders:
+    - who: "Freedom House"
+      date: "2026-06-30"
+      url: "https://freedomhouse.org/article/dont-leave-iranian-people-behind"
+      words: "make any relief conditional on five things: the release of Iran’s political prisoners, an end to the executions handed down in protest cases, a binding guarantee against another nationwide internet shutdown"
+    - who: "Rep. Yassamin Ansari (D-Ariz.) and other Iranian American women in political leadership, open letter"
+      date: "2026-04-07"
+      url: "https://theintercept.com/document/letter-from-iranian-american-elected-officials-opposing-war/"
+      words: "insist that the Islamic Republic release all political prisoners and immediately cease all executions in Iran to demonstrate good faith"
+  approvedDeviations:
+    - date: "2026-12-22"
+      differs: "Joins two asks no single holder was found making together: stop the strikes, and lift sanctions only on human-rights conditions."
+      approved: "\"Yes to all\", to the proposal that it accept sanctions relief if Iran meets human-rights conditions, instead of refusing any deal that lifts sanctions."
+  textHash: "e5813c924786"
 summary:
   verification:
     status: verified
@@ -252,6 +268,7 @@ cards:
       textHash: "36d951bd8803"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Only Freedom House was found tying sanctions relief to these terms. Its other two conditions, the return of Americans held in Iran and an account of Bob Levinson, are left out, and its article does not ask for strikes to stop. The Ansari letter does ask for that, but wants all executions ended and does not mention sanctions. Reza Pahlavi's supporters, a large part of the people who want the government gone, reject any deal that keeps it, so they would not accept these terms."
         - 'Argue the point (2026-12-22): three paragraphs of costs became one, followed by the answer. Cut: that executions fell during the last deal and stayed low for three years after sanctions returned.'
         - 'Hostile review (2026-12-22): the heading and summary now promise no more than the three terms listed. Cut: the 2017 drug law, that sanctions will not bring the government down, and that outside help can look illegitimate. US officials say they watch the uranium, so the text says inspectors may not see it. No holder we found takes a position on the blockade, so the text does not give one.'
         - 'Holder check (2026-12-22): the editor agreed to replace refusing any deal with human-rights conditions, which are three of those Freedom House set out in June 2026. Its others concern Americans held in Iran. Holders are split: Freedom House takes no position on the strikes, and Iranians abroad who oppose both the government and the war mostly want sanctions ended or say they hurt ordinary people. None that we found takes a position on the blockade.'

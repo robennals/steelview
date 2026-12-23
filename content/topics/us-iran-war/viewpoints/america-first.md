@@ -41,19 +41,19 @@ Iran has threatened Americans in other ways, but we don't think any of those thr
 
 By the Pentagon's latest count, the war has cost $47 billion. That's nearly twice the figure it gave in April. Congress's budget office estimates that each further month of fighting would add $2–3 billion.
 
-Yes, that's far less than the Iraq war cost. But the bill is still growing. In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war.
+In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war.
 
 ### Families are paying for the war at the gas pump
 
 The average price of a gallon of regular gas rose by about half after the war began, and it has fallen only a little since.
 
-Gas cost even more at its peak in 2022. But families are now paying over a dollar a gallon more than they were before the war.
+Families are now paying over a dollar a gallon more than they were before the war.
 
 ### Twenty-two Americans have died in a war we didn't need
 
 The heaviest cost falls on soldiers and their families. Twenty-two US service members have died in the war, eleven of them in enemy attacks, and 865 have been wounded.
 
-Far more Americans died in Iraq. But we don't think these Americans had to die. The President told Congress that the US was also defending its allies in the region, including Israel. We don't think American soldiers should die in other countries' wars.
+We don't think these Americans had to die. The President told Congress that the US was also defending its allies in the region, including Israel. We don't think American soldiers should die in other countries' wars.
 
 ### So Congress should end the war and bring the troops home
 

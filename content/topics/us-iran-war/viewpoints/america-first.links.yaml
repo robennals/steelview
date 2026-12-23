@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Stop new strikes, bring home troops from bases near Iran, offer Iran more (including an end to the blockade) for a deal that reopens the strait, and have Congress vote to make the withdrawal binding."
+  holders:
+    - who: "Nate Swanson, Atlantic Council, former National Security Council director for Iran"
+      date: "2026-12-10"
+      url: "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/"
+      words: "The time has come for Congress to end the war and blockade, with or without a deal."
+    - who: "Rep. Jason Crow (D-Colo.), on his House amendment"
+      date: "2026-12-14"
+      url: "https://www.jns.org/news/u-s-news/colorado-dem-calls-for-end-to-iran-war"
+      words: "cuts off funding and provides a framework to responsibly bring our men and women home"
+    - who: "David Vine, anthropologist and writer on US bases, in The Nation"
+      date: "2026-07-30"
+      url: "https://www.thenation.com/article/politics/us-military-bases-middle-east-iran-war-foreign-policy-withdrawal/"
+      words: "we should demand an end to US bases in the Middle East as part of ending the conflict"
+  approvedDeviations:
+    - date: "2026-12-22"
+      differs: "Asks for a deal that reopens the strait, and expects Iran to agree if offered more. Swanson would end the blockade with or without a deal."
+      approved: "\"I think the assumption is that, if we were willing to concede more, a deal would be made that re-opened the straight, and re-opening the straight is a requirement. Whether such a deal is possible is a crux, not a flaw in the viewpoint.\""
+  textHash: "9c870fc186ce"
 summary:
   verification:
     status: verified
@@ -222,20 +242,14 @@ cards:
         quotes:
           - id: cbo-2026-war-cost-dod-38-billion
             highlight: if the level of violence remained as low as it was in May and June, an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.
-      - phrase: far less than the Iraq war cost
-        quotes:
-          - id: ap-2026-war-cost-47-billion
-            highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
-          - id: crs-2014-war-on-terror-cost-1-6-trillion
-            highlight: $815 billion (51%) for Operation Iraqi Freedom (OIF)/Operation New Dawn (OND)
       - phrase: In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war
         quotes:
           - id: cbo-2026-war-cost-dod-38-billion
             highlight: This past June, the Administration requested $87.6 billion in supplemental appropriations, of which $67.1 billion was for DoD to pay for the conflict.
     verification:
       status: verified
-      textHash: "4e47e00d5afe"
-      checkedAt: 2026-12-21
+      textHash: "03fa9b16fab2"
+      checkedAt: 2026-12-23
       notes:
         - The Pentagon figures are running totals at two dates, not forecasts. CBO's monthly figure is a projection that depends on how intense the fighting is. Most of the Pentagon's September figure is replacing munitions.
         - The topic does not say whether Congress has passed the June request.
@@ -251,8 +265,8 @@ cards:
         href: "#chart-gasoline-monthly-series/pump-prices-up-by-half"
     verification:
       status: verified
-      textHash: "ac0d23af82da"
-      checkedAt: 2026-12-21
+      textHash: "ae13fae0c485"
+      checkedAt: 2026-12-23
       notes:
         - $2.94 before the war, $4.50 at the May peak and $4.27 in the latest week, so "more than a dollar a gallon more" holds; the chart shows the 2022 record above today's price.
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
@@ -276,20 +290,14 @@ cards:
         quotes:
           - id: task-purpose-2026-865-us-wounded
             highlight: Since Feb. 28, 865 service members have been wounded in the war
-      - phrase: Far more Americans died in Iraq
-        quotes:
-          - id: crs-2020-iraq-war-us-casualties
-            highlight:
-              - "Table 12. Operation Iraqi Freedom: Casualty Summary by Casualty Category (as of July 16, 2020)"
-              - Total Deaths 4,418
       - phrase: 'The President told Congress that the US was also defending its allies in the region, including Israel'
         quotes:
           - id: white-house-2026-war-powers-letter-march
             highlight: 'in collective self-defense of our regional allies, including Israel.'
     verification:
       status: verified
-      textHash: "bf67eedeb7f8"
-      checkedAt: 2026-12-21
+      textHash: "7d0e0722aa08"
+      checkedAt: 2026-12-23
       notes:
         - "DCAS records to 28 October: 11 hostile and 11 non-hostile deaths. Eleven in enemy attacks is total deaths less non-hostile deaths (15 − 8 + 7 − 3)."
         - 'Voice pass (2026-12-21): reworded only; no facts cut.'
@@ -322,6 +330,7 @@ cards:
       textHash: "c232ecd1e0f8"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): The card offers to end the blockade in return for a deal that reopens the strait. Swanson would end it with or without a deal, calls a near-term deal highly unlikely, and accepts that problems will stay unsolved; the card expects Iran to agree. The holders' main tool in December 2026 is cutting off funds (Crow; the Duckworth-Merkley-Kaine amendment, which covers the blockade); the card mentions only a binding withdrawal vote that the President can veto. Closing bases is asked for by base critics such as Vine, not by every holder. Some Democrats (Rosen, Kelly, Gallego) resist giving up the blockade."
         - 'Holder check (2026-12-22): the editor says its holders treat an open strait as a requirement, and assume Iran would agree if offered more; whether it would is now a crux. Swanson (Foreign Policy) would end the blockade with or without a deal, and writers in The American Conservative and Responsible Statecraft name no condition for ending it.'
         - 'Hostile review (2026-12-21): a blockade that waits for a deal would keep the war going, which this side is against, so it now ends too. The editor should confirm this position.'
         - The topic has no count of US troops near Iran. The troop withdrawal rests on the intelligence chief's October warning as ISW/CTP reports it; the memo itself was not fetched.

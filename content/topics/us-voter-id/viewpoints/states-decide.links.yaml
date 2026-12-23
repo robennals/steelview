@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Congress should protect the right to vote but set no national ID rule, each state should choose what ID its voters show, and no president should set the rules by order."
+  holders:
+    - who: "Sen. Lisa Murkowski, op-ed in the Anchorage Daily News"
+      date: "2026-02-23"
+      url: "https://www.murkowski.senate.gov/press/release/murkowski-i-support-voter-id_but-oppose-the-save-america-act"
+      words: "I agree that voters should verify who they are and strongly support voter ID, as we already require in Alaska, but states are best positioned to know how their residents can do that."
+    - who: "Sen. Mitch McConnell, op-ed in The Wall Street Journal (read on a press-release mirror)"
+      date: "2025-04-08"
+      url: "https://capitolreleases.com/releases/3b3169ed-f8a3-4b8f-9201-9980ebafac1a"
+      words: "Elections may have national consequences but the power to conduct them rests in state capitols. No public mandate, real or perceived, lets Washington tamper with this authority, not even for a worthy cause like election integrity."
+    - who: "Sen. Lisa Murkowski, statement on voting against the Freedom to Vote Act"
+      date: "2021-10-20"
+      url: "https://www.murkowski.senate.gov/press/release/murkowski-on-voting-rights-reform"
+      words: "We also aren’t going to achieve that by micromanaging or federalizing state elections systems—which is the direction the Freedom to Vote Act takes."
+  textHash: "78816c0541ab"
 summary:
   verification:
     status: verified
@@ -263,6 +279,7 @@ cards:
       textHash: "de582fa4afd9"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): Both holders support voter ID and want states to have it; the card is neutral on whether ID is a good idea. They differ on Congress's role: McConnell warns against even targeted federal mandates and does not state the card's voting-rights exception in this op-ed, while Murkowski worked on the John Lewis Voting Rights Advancement Act, going further than the card, which rests on the existing Act. Only two distinct holders were verified."
         - The same appeals court also held, in Fish, that the 1993 voter registration law (NVRA) pre-empted Kansas's rule for applicants at motor-vehicle offices. The text now gives both holdings. The viewpoint does not say whether the NVRA's limit on what a state may ask of federal-form applicants should stay; that is listed for the editor.
         - HAVA also requires a licence number or the last four digits of a Social Security number on a registration form; that is a registration detail, not ID shown to vote.
         - "Voice pass (2026-12-21): cut the closing point about a president sending states information, which card 2 covers."

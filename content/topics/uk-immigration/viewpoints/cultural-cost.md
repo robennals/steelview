@@ -2,7 +2,7 @@
 name: Protect shared culture
 draft: ai
 ---
-A country succeeds mainly because of its culture and institutions, which are deeply interwoven. Record numbers of people have come to Britain, many from countries with very different outlooks, and part of a culture lasts for generations. So Britain should limit immigration from those countries to a pace it can integrate, while still welcoming people with exceptional talent.
+A country succeeds mainly because of its culture and institutions, which are deeply interwoven. Record numbers of people have come to Britain, many from countries with very different outlooks, and part of a culture lasts for generations. So Britain should cut immigration a lot, and limit it most from those countries, while still welcoming people with exceptional talent.
 
 ### A country's success comes mainly from its culture and institutions
 
@@ -75,18 +75,14 @@ Yes, integration does happen. Pakistani and Bangladeshi employment rose from 44%
 
 But the faster people arrive from very different cultures, the more are still settling in at any time. About four in five adults say people from different backgrounds get on well where they live. But we think getting on isn't the same as sharing a way of life.
 
-### So limit immigration from very different cultures to a pace Britain can integrate
+### So cut immigration, and limit it most from very different cultures
 
-A people should be able to keep its culture and choose who joins it. So Britain should limit immigration from the countries whose cultures differ most from its own, so that people arrive no faster than Britain can integrate them. The government would decide which countries, and what the limits are.
+A people should be able to keep its culture and choose who joins it. So Britain should cut immigration a lot, even from its lower level in 2025. We think everyone who comes takes time to settle in, so total numbers matter.
 
-The Equality Act allows for this: it lets ministers, and people they authorise, treat people differently by nationality or by ethnic or national origin in immigration.
+The limits should be tightest for countries whose cultures differ most from Britain's, so that people arrive no faster than Britain can integrate them. The Equality Act lets ministers treat people differently by nationality in immigration.
 
-Britain would still have immigration. People with exceptional talent, such as leading scientists, doctors and founders of businesses, could come from anywhere. People from countries with cultures close to Britain's wouldn't face these limits.
+People with exceptional talent, such as leading scientists, doctors and founders of businesses, could still come from anywhere.
 
-The limits would have costs.
+Many Muslims would be affected, but the limits would go by outlook, not by race or religion. In Nigeria, for example, Christians and Muslims alike seldom accept homosexuality.
 
-- **Less tax.** In the budget watchdog's 2024 scenario where net migration settles at 115,000 a year, borrowing is £13 billion to £20 billion higher in 2028-29 than in its main forecast. Still welcoming the most able would keep some of that money.
-- **Some people would lose out unfairly.** Some who would have done well here would be turned away, because a country's polls don't describe everyone in it.
-- **Some regions would be hit hardest.** These would be the regions whose outlooks differ most from Britain's, such as Eastern Europe, the Middle East, sub-Saharan Africa and South Asia, and so many Muslims would be affected. The limits would be based on outlook, not on race or religion: in Nigeria, Christians and Muslims alike seldom accept homosexuality.
-
-Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.
+The limits do have real costs. Britain would collect less tax, and some people who would have done well here would be turned away. But we think Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.

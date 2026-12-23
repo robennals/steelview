@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cardText, citationKey, joinViewpoint, linkify, passageHash, splitPassages, unlinkify, verificationProblem, viewpointLinksSchema } from './viewpoint-links';
+import { cardText, citationKey, joinViewpoint, linkify, passageHash, positionHash, splitPassages, unlinkify, verificationProblem, viewpointLinksSchema } from './viewpoint-links';
 
 test('unlinkify and linkify round-trip a passage, counting which appearance of a phrase is cited', () => {
   const linked = 'ID is common. [ID](#quote-x) laws vary, and [laws vary](#quote-y) widely.';
@@ -114,4 +114,28 @@ test('a citation names quotes or an href, not both, and its highlights are kept 
   const links = viewpointLinksSchema.parse({ cards: [{ ...card, citations: [{ phrase: 'One in eight', quotes: [{ id: 'x', highlight: ['one in', 'eight'] }, { id: 'y' }] }] }] });
   const joined = joinViewpoint('Summary.\n\n### First\n\nOne in eight records.', links);
   assert.deepEqual([...joined.highlights.get(citationKey(['x', 'y'], 'One in eight'))!], [['x', ['one in', 'eight']], ['y', []]]);
+});
+
+test('a position holds only for the summary and conclusion it was compared with', () => {
+  const body = 'Summary.\n\n### First\n\nOne.\n\n### So do it\n\nTwo.';
+  const position = {
+    asks: 'Do it.',
+    holders: [{ who: 'Someone', date: '2026-05', url: 'https://example.com/a', words: 'Do it.' }],
+    approvedDeviations: [{ date: '2026-05-14', differs: 'Says when.', approved: 'Yes, say when.' }],
+    textHash: positionHash(splitPassages(body)),
+  };
+  const links = viewpointLinksSchema.parse({ position });
+  assert.equal(joinViewpoint(body, links).positionProblem, undefined);
+  // A step may be argued differently without touching what the viewpoint asks for.
+  assert.equal(joinViewpoint(body.replace('One.', 'Better evidence.'), links).positionProblem, undefined);
+  assert.match(joinViewpoint(body.replace('Two.', 'Do less.'), links).positionProblem ?? '', /new summary or conclusion/);
+  assert.match(joinViewpoint(body.replace('Summary.', 'Do less.'), links).positionProblem ?? '', /new summary or conclusion/);
+  assert.match(joinViewpoint(body, viewpointLinksSchema.parse({})).positionProblem ?? '', /has no `position`/);
+});
+
+test('a position needs a real holder, and a deviation needs the day it was approved', () => {
+  const position = { asks: 'Do it.', holders: [{ who: 'Someone', date: '2026', url: 'https://example.com/a', words: 'Do it.' }], textHash: 'x' };
+  assert.equal(viewpointLinksSchema.safeParse({ position }).success, true);
+  assert.equal(viewpointLinksSchema.safeParse({ position: { ...position, holders: [] } }).success, false);
+  assert.equal(viewpointLinksSchema.safeParse({ position: { ...position, approvedDeviations: [{ date: '2026', differs: 'a', approved: 'b' }] } }).success, false);
 });

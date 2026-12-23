@@ -56,14 +56,12 @@ Yes, some of the people flagged aren't citizens. Where reviews give a reason, no
 
 ### So keep the sworn statement, and check records fairly
 
-States should keep the federal form's sworn statement of citizenship, which people sign under penalty of perjury.
+No rule should keep eligible citizens from voting. So states should keep the federal form's sworn statement of citizenship, which people sign under penalty of perjury.
 
-They should also check registrations, new and old, against government records, including passport records, before writing to anyone.
-
-If someone is still flagged after that, the state should ask them about it. If they don't answer, it should keep checking records, and leave them registered until it can prove they aren't a citizen. Anyone removed by mistake should be able to prove their citizenship at the polls, and vote.
+If a record suggests that someone isn't a citizen, the state should ask them about it. If they don't answer, it should leave them registered until it can prove they aren't a citizen. Anyone removed by mistake should be able to prove their citizenship at the polls, and vote.
 
 Where states ask for ID at the polls, voters without it should be able to sign a sworn statement instead. Tennessee already allows this for voters who are too poor to pay for ID.
 
-Where states ask for an ID number on a mail ballot, the space for it should be easy to see, and any of the voter's ID numbers should count. Officials should contact voters about a missing or mismatched number while there's time to fix it.
+No state should throw out an eligible voter's mail ballot because an ID number is missing or doesn't match.
 
 And Congress should not pass the SAVE America Act, which would require proof of citizenship to register. Kansas showed how many citizens that can block.

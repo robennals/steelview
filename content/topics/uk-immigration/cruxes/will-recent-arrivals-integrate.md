@@ -7,5 +7,5 @@ positions:
   - viewpoint: cultural-cost
     holds: "Integration takes decades and goes further for some groups than others, so people should arrive no faster than Britain can integrate them."
   - viewpoint: open-and-build
-    holds: "Earlier migrants' children have done well, and a country that builds the homes and services integration needs can expect the same."
+    holds: "The children of earlier migrants did well, and we think the children of people arriving now can too."
 ---

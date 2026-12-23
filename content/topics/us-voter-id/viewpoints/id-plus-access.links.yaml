@@ -2,6 +2,33 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Congress should pass, with votes from both parties, free photo ID at the polls with a provisional ballot, a records-based citizenship check with notice and time to answer, and at least two weeks of early voting."
+  holders:
+    - who: "David L. Nevins, publisher of The Fulcrum (lists it among possible compromises)"
+      date: "2026-04-01"
+      url: "https://thefulcrum.us/elections/just-the-facts-save-act-voter-id-citizenship-verification"
+      words: "Instead of requiring voters to gather documents, the government could verify citizenship through existing databases"
+    - who: "Ronald Brownstein, Bloomberg Opinion column"
+      date: "2026-07-30"
+      url: "https://www.newstribune.com/news/2026/jul/30/commentary-forget-the-save-act-theres-a-better/"
+      words: "with voter ID as the sweetener, there might be some Republicans willing to accept other widely popular 2021 ideas such as nationwide automatic and same-day registration, guaranteed early voting and rights restoration for the formerly incarcerated"
+    - who: "Ed Kilgore, The Democratic Strategist"
+      date: "2026-07-30"
+      url: "https://thedemocraticstrategist.org/2026/07/democrats-need-not-fight-voter-id-to-fight-the-save-america-act/"
+      words: "a deal that includes a modest voter ID requirement without onerous proof of citizenship could outflank Republicans on their most popular election-reform idea"
+    - who: "Carter-Baker Commission on Federal Election Reform"
+      date: "2005-09"
+      url: "https://eac.gov/sites/default/files/eac_assets/1/6/Exhibit%20M.PDF"
+      words: "States should play an affirmative role in reaching out to non-drivers by providing more offices, including mobile ones, to register voters and provide photo IDs free of charge."
+  approvedDeviations:
+    - date: "2026-12-23"
+      differs: "Keeps the records-based citizenship check in the deal, though no one holder found asks for all three parts together. It answers Republicans' main worry."
+      approved: "\"Yes. Make the updates to those positions to match what real supporters want.\", asked whether to keep the check as an approved exception."
+    - date: "2026-12-22"
+      differs: "Gives trust as the main reason for photo ID, though a study it cites found that strict ID laws had no effect on fraud."
+      approved: "\"Yes. Trust\", asked whether trust is the right main reason for including photo ID."
+  textHash: "3e50475194d5"
 summary:
   verification:
     status: verified
@@ -290,33 +317,12 @@ cards:
         quotes:
           - id: umd-cdce-2024-21-million-lack-dpoc
             highlight: "Over 9% of voting-age citizens, or 21.3 million people, cannot readily access documentary proof of citizenship (DPOC)"
-      - phrase: Both parties passed the Help America Vote Act in 2002
-        quotes:
-          - id: clerk-house-2002-hava-conference-report-vote
-            highlight:
-              - "Republican | 172 | 37 | 0 | 13"
-              - "Democratic | 184 | 11 | 0 | 13"
-          - id: senate-2002-hava-conference-report-vote
-            highlight:
-              - "YEAs 92"
-              - "NAYs 2"
-      - phrase: asked some voters for ID
-        quotes:
-          - id: lii-2002-hava-first-time-mail-id
-            highlight:
-              - "presents to the appropriate State or local election official a current and valid photo identification; or"
-              - "presents to the appropriate State or local election official a copy of a current utility bill, bank statement, government check, paycheck, or other government document that shows the name and address of the voter"
-      - phrase: Republicans' trust in the national count still collapsed after 2020
-        quotes:
-          - id: mit-election-lab-2025-confidence-gap-narrowed
-            highlight:
-              - "In 2016, 80% of Republicans stated they were very or somewhat confident that votes across the country were counted as intended (nationwide confidence)"
-              - "In 2024, 88% of Republicans and 79% of Democrats expressed confidence in the nationwide vote count, compared to 22% and 93% in 2020, respectively."
     verification:
       status: verified
-      textHash: "994087ff7f16"
-      checkedAt: 2026-12-21
+      textHash: "bc61dd7ef4f7"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-23): No holder found asks for this exact three-part deal. Brownstein and Kilgore trade voter ID for access; Nevins offers the records-based citizenship check as a compromise. Brownstein's list has automatic and same-day registration, which the card leaves out. Carter-Baker paired ID with free cards, but wanted states to obtain proof of citizenship before registration, and did not ask for guaranteed early voting."
         - 'Argue the point (2026-12-22): states the belief the deal rests on, and says flagged people get notice first. The disagreement between studies is in the crux on ID and confidence.'
         - 'Argue the point (2026-12-22): two passages of costs, each answered, replace five paragraphs. Cut: that most Americans back proof of citizenship (an earlier card says so), that the federal records check already runs in 26 states without reassuring most Republican backers, and that photo ID alone fell short in the Senate in 2026.'
         - The bargain "answers each side's main doubt", not the safeguard each side asked for - most Republican voters asked for papers (card 7), and the bargain gives a records check instead. The costs paragraph rests its case on the 21 million alone; the finding that voters trust results less under rules they oppose is card 3's, and here it would cut both ways, since most voters back papers.

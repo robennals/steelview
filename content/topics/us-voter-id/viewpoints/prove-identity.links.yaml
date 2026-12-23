@@ -2,11 +2,39 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Congress should pass the SAVE America Act's rules on citizenship and ID: documentary proof of citizenship from new registrants and photo ID at the polls. States should make the papers and ID free."
+  holders:
+    - who: "Senator John Thune, Senate majority leader"
+      date: "2026-03-20"
+      url: "https://www.thune.senate.gov/news/opinion-editorials/the-save-america-act-is-just-common-sense/"
+      words: "This bill should be an easy “yes” vote for every member of Congress"
+    - who: "Gregory Lyakhov, The Patriot Post (backs the Act, with free documents)"
+      date: "2026-03-05"
+      url: "https://patriotpost.us/articles/125607-the-save-act-is-common-sense-but-it-needs-one-change-2026-03-05"
+      words: "government agencies should ensure that the necessary documents are available to eligible citizens at no cost"
+    - who: "Sen. Mike Lee and Rep. Chip Roy, sponsors of the SAVE America Act"
+      date: "2026-01-30"
+      url: "https://www.lee.senate.gov/2026/1/senator-mike-lee-introduces-save-america-act-with-congressman-chip-roy"
+      words: "By requiring Voter ID and proof-of-citizenship, the SAVE America Act will ensure that our federal elections are decided by U.S. citizens—and U.S. citizens alone."
+    - who: "Heritage Foundation, Solutions 2026: Election Integrity"
+      date: "2026"
+      url: "https://static.heritage.org/solutions/2026/18_solutions_2026-election-integrity.pdf"
+      words: "Require all individuals who register to vote to provide proof of U.S. citizenship."
+    - who: "Don Palmer, Heritage Foundation Backgrounder 3986"
+      date: "2026-12-04"
+      url: "https://www.heritage.org/sites/default/files/2026-12/BG3986.pdf"
+      words: "An effective framework should combine these tools with clear notice and an opportunity for applicants to provide additional documentation."
+    - who: "Rep. Bryan Steil, on free ID (quoted by IVN)"
+      date: "2026-02-09"
+      url: "https://ivn.us/posts/republican-rep-says-voter-id-should-be-mandatory-and-free-2026-02-09"
+      words: "If there’s an individual who doesn’t have an ID, there 100 percent needs to be a mechanism for that person to get an ID without a charge"
+  textHash: "776bac633bee"
 summary:
   verification:
     status: verified
-    textHash: "d40a1430de84"
-    checkedAt: 2026-12-21
+    textHash: "6eaa324c7a58"
+    checkedAt: 2026-12-23
     notes:
       - The summary's design (free copies of papers, time to get them) is the remedy the conclusion sets out; cards 4 and 5 give the evidence for why it is needed. "So that citizens can meet the rule" is the aim of that design, not a measured result.
 cards:
@@ -119,26 +147,18 @@ cards:
     citations:
       - phrase: About 21 million adult citizens can't easily get to a birth certificate, passport or naturalization papers, and 3.8 million don't have any of these at all
         href: "#chart-documents-held/dpoc-not-readily-available"
-      - phrase: Arizona does this, so voters already on the list only have to prove citizenship if they register somewhere new
+      - phrase: "Arizona doesn't ask voters who are already on the list, unless they register somewhere new"
         quotes:
           - id: arizona-ars-16-166-evidence-of-citizenship
             highlight: "any person who is registered in this state on the effective date of this amendment to this section is deemed to have provided satisfactory evidence of citizenship and shall not be required to resubmit evidence of citizenship unless the person is changing voter registration from one county to another."
-      - phrase: Accept tribal ID
+      - phrase: people without papers could show officials other evidence that they are citizens
         quotes:
-          - id: arizona-ars-16-166-evidence-of-citizenship
-            highlight: "The applicant's bureau of Indian affairs card number, tribal treaty card number or tribal enrollment number."
-      - phrase: driver's licenses that state citizenship, as a handful of states' licenses do
-        quotes:
-          - id: ncsl-2026-save-america-act-nine-things
-            highlight: "A handful of states denote citizenship status directly on driver’s licenses"
-      - phrase: it has the same gold star for a lawfully present non-citizen
-        quotes:
-          - id: ncsl-2026-save-america-act-nine-things
-            highlight: "the cards display the same gold star insignia for a citizen as for a lawfully present noncitizen."
+          - id: govinfo-2026-save-america-act-text
+            highlight: "each State shall establish a process under which an applicant who cannot provide documentary proof of United States citizenship under paragraph (1) may, if the applicant signs an attestation under penalty of perjury that the applicant is a citizen of the United States and eligible to vote in elections for Federal office, submit such other evidence to the appropriate State or local official demonstrating that the applicant is a citizen of the United States"
     verification:
       status: verified
-      textHash: "83856fb99227"
-      checkedAt: 2026-12-21
+      textHash: "071f2b18167b"
+      checkedAt: 2026-12-23
       notes:
         - The survey was commissioned by voting-access groups (chart's who-ran-the-survey observation). No source says how many of the 21 million are already registered or hold a licence that states citizenship, so the card claims only that the rule asks as few as it can, not how far the 21 million would shrink. That count is evidence still needed.
         - In Arizona, "somewhere new" is another county; under a federal rule it would be another state. Movers are asked again each time. The free copies are this viewpoint's proposal; no source says what it would cost.
@@ -168,23 +188,10 @@ cards:
             highlight:
               - "Of the 30,732 applicants whose applications were, as of March 31, 2016, suspended or canceled due to failure to provide DPOC, approximately 75% were motor-voter applicants."
               - "at least for some period the DOV did not accept DPOC offered by applicants if it was unnecessary to fulfill the proof of residency requirement to obtain a driver’s license."
-      - phrase: 'Kansas had notified them repeatedly'
-        quotes:
-          - id: kansas-district-court-2018-little-evidence-on-dpoc
-            highlight:
-              - "There is no evidence about how many canceled and suspended applicants in fact lack DPOC"
-              - "these applicants lack immediate access to such documents because they were repeatedly notified of the need to produce DPOC in order to register, yet they did not complete the registration process"
-              - "these applicants were otherwise unable or unwilling to go through the steps to produce DPOC."
-              - "these applicants were not well enough informed about the DPOC requirement to locate their DPOC and provide it to the county election office in order to become registered"
-      - phrase: 'the trial court found that it only added to the burden'
-        quotes:
-          - id: kansas-district-court-2018-most-blocked-at-licence-office
-            highlight:
-              - 'this alternative procedure adds, not subtracts, from the burdensomeness of the law'
     verification:
       status: verified
-      textHash: "d69bd65c6091"
-      checkedAt: 2026-12-21
+      textHash: "02594e6a0919"
+      checkedAt: 2026-12-23
       notes:
         - 'Argue the point (2026-12-22): a second blind reader could not tell its side until the end. It now opens on how the state ran the rule.'
         - 'Argue the point (2026-12-22): adds that the state fallback only made things harder, and concedes once that others were blocked too.'
@@ -253,51 +260,64 @@ cards:
         - The national study (2008–2018) cannot rule out a fall of up to about 3 points (its interval), the size GAO found in Kansas and Tennessee; the card sets the two side by side.
         - "Voice pass (2026-12-21): cut the police suspicion under the plain-ID rule. \"Stop\" in the heading is what an ID check does at the polls, not a measured effect."
         - "Hostile review (2026-12-21): the national study's finding on fraud is now conceded and answered; the tendered-ballot figure was cut for room. Every viewpoint gives the same turnout range."
+  - heading: Showing ID may help people trust elections
+    visual:
+      cite: "#quote-milyo-2025-strict-id-raises-confidence,stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain"
+      kind: quotes
+      title: What the sources say
+    citations:
+      - phrase: strict voter ID rules made people more confident in elections. They raised the chance that someone had high confidence by 14 points
+        quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight:
+              - "strict voter ID requirements are shown to have a substantively large and statistically significant impact on the probability that citizens express confidence (and especially high confidence) in the integrity of elections"
+              - "strict voter ID increases the probability that an individual indicates high confidence by 14 percentage points"
+      - phrase: earlier studies found no gain in confidence
+        quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight: In contrast to the findings of previous studies
+          - id: stewart-ansolabehere-persily-2016-id-laws-no-confidence-gain
+            highlight: "people who live in states with voter identification laws do not have greater confidence in elections or perceive lower rates of voter impersonation fraud"
+      - phrase: the new one rests on the few states that changed their rules
+        quotes:
+          - id: milyo-2025-strict-id-raises-confidence
+            highlight: "the number of states that have adopted (or removed) strict voter ID requirements during the study period is limited"
+    verification:
+      status: verified
+      textHash: "5c906243a3a6"
+      checkedAt: 2026-12-23
+      notes:
+        - 'Crux fit (2026-12-22): new card. The crux on confidence gave this viewpoint a position its text never stated, though its supporters argue it (Heritage says ID increases public confidence). The 2025 study is a working paper; the 2016 one covers ID laws in general, not only strict ones.'
   - heading: So new voters should prove citizenship, and voters at the polls should show photo ID
     citations:
-      - phrase: 'it wants proof when people apply'
-        quotes:
-          - id: govinfo-2026-save-america-act-text
-            highlight:
-              - 'at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship'
-      - phrase: as the SAVE America Act would
+      - phrase: New voters would have to prove citizenship
         quotes:
           - id: govinfo-2026-save-america-act-text
             highlight: "a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship."
-      - phrase: let them supply it until polls close on election day, as Arizona does
-        quotes:
-          - id: arizona-ars-16-121-01-proof-notice
-            highlight:
-              - "any application for registration shall be accompanied by satisfactory evidence of citizenship as prescribed in section 16-166, subsection F"
-              - "The county recorder or other officer in charge of elections shall send a notice to the applicant as prescribed in section 16-134, subsection B."
-          - id: arizona-ars-16-134-time-to-supply-proof
-            highlight:
-              - "if the missing or illegible information includes any of the information prescribed by section 16-121.01, subsection A or C, shall state that the registration cannot be completed until the information is supplied."
-              - "If the missing or illegible information is supplied before 7:00 p.m. on election day, that person is deemed to have been registered on the date the registration was first received."
-      - phrase: let an official weigh other evidence, as the SAVE America Act provides
+      - phrase: people without papers could show other evidence
         quotes:
           - id: govinfo-2026-save-america-act-text
             highlight: "each State shall establish a process under which an applicant who cannot provide documentary proof of United States citizenship under paragraph (1) may, if the applicant signs an attestation under penalty of perjury that the applicant is a citizen of the United States and eligible to vote in elections for Federal office, submit such other evidence to the appropriate State or local official demonstrating that the applicant is a citizen of the United States"
-      - phrase: At the polls, it requires an ID that shows citizenship, which most licenses don't. It also gives states no money and no time to prepare
+      - phrase: Americans already have to prove who they are to start a job or board a plane
         quotes:
-          - id: ncsl-2026-save-america-act-nine-things
+          - id: thune-2026-proof-already-part-of-daily-life
             highlight:
-              - "The bill’s identification requirements also specify that a voter ID document must indicate that the individual is a U.S. citizen. A handful of states denote citizenship status directly on driver’s licenses"
-              - "The bill does not authorize federal funding for the new state responsibilities it creates, and it includes no phase-in period."
-      - phrase: a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow
+              - "eligible to work before they can start a job in this country"
+              - "before getting on a plane"
+      - phrase: a birth certificate and photo ID
         quotes:
-          - id: ncsl-2026-id-laws-by-state
-            highlight: "Strict: Voters without acceptable identification must vote on a provisional ballot and also take additional steps after Election Day for it to be counted. For instance, the voter may be required to return to an election office within a few days after the election and present an acceptable ID to have the provisional ballot counted."
-      - phrase: "A federal appeals court struck down Kansas's rule because of the burden it put on citizens"
+          - id: govinfo-2026-save-america-act-accepted-documents
+            highlight: "but only if presented together with one or more of the following: “(A) A certified birth certificate"
+      - phrase: with proof of citizenship if the ID doesn't show it
         quotes:
-          - id: tenth-circuit-2020-kansas-dpoc-unconstitutional
-            highlight:
-              - "we conclude the DPOC requirement unconstitutionally burdens the right to vote and thus AFFIRM the district court’s … injunction."
+          - id: govinfo-2026-save-america-act-accepted-documents
+            highlight: "if the document is presented together with another identification document that indicates the individual is a United States citizen."
     verification:
       status: verified
-      textHash: "a656bd4b903f"
-      checkedAt: 2026-12-21
+      textHash: "f09d7cc393d6"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-23): The editor chose to back the SAVE America Act as its main supporters do, with a brief concession, and not to say that it needs fixing. No supporter found says it must be fixed before it can pass. Free papers are asked for by Gregory Lyakhov, a conservative columnist who backs the Act (his Patriot Post and Townhall columns); Steil asks for free ID. Dropped, because no holder asks for them: accepting papers until polls close, accepting any government photo ID, and provisional ballots. The card backs the Act's citizenship and ID rules, not every part: the version the House passed in July 2026 reportedly also ends universal mail voting, which belongs to the mail topic. The bill text cited is the January version. The card says nothing about ID for mail ballots, which the Act and Heritage also ask for."
         - 'Argue the point (2026-12-22): the remedy now includes taking papers at the counter, which is what went wrong in Kansas, and says the bill wants proof up front.'
         - The bill text quoted is H.R. 7296 as introduced; NCSL (March 2026) says the Senate version, S. 1383, is largely similar. The remedy now agrees with the bill that a licence must state citizenship to count at registration, and adds that the issuing office must keep a copy of the document; it departs from the bill at the polls, where any current government photo ID should do. The free copies and a paper-only review are this viewpoint's proposals; no source measures their cost or how well such a review works.
         - Arizona's grace period applies to proof of citizenship because §16-121.01(C) sends an application without it to the §16-134(B) notice, whose deadline covers information required by §16-121.01(C). In practice Arizona also registers applicants on the federal form without proof for federal races only; this viewpoint rejects that fallback.

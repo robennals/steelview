@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Keep the sworn statement, ask people a record flags but cancel no one without proof they are not a citizen, allow a sworn statement instead of ID, stop rejecting mail ballots over ID numbers, and reject the SAVE America Act."
+  holders:
+    - who: "OCA plaintiffs with the League of Women Voters of Texas, court filing asking for the matching-number rule to be blocked for good"
+      date: "2023-05-26"
+      url: "https://www.lwv.org/sites/default/files/2023-08/0611-2023-05-26_WDTx_lwvtx-msj.pdf"
+      words: "Providing a number that happens to match the number in their voter file is totally unrelated to determining a voter’s qualifications to vote."
+    - who: "Democracy North Carolina, comment to the State Board of Elections"
+      date: "2026-03-11"
+      url: "https://democracync.org/wp-content/uploads/2026/03/NCSBE-Letter_-Proposed-Rule-on-Presumptive-Noncitizens-03.11.26.pdf"
+      words: "Prohibit the sustaining of any challenge, including by default, absent independent confirmation that the challenged voter is not currently a citizen"
+    - who: "Reps. Marc Veasey and Rick Larsen, release on their America Votes Act"
+      date: "2023-02-27"
+      url: "https://veasey.house.gov/media-center/press-releases/veasey-larsen-reintroduce-bill-to-fight-discriminatory-voter-id-laws"
+      words: "The America Votes Act establishes new federal protections for registered voters to affirm their identity by submitting a sworn, written statement, even if they do not have a government-issued ID."
+    - who: "Campaign Legal Center, letter to the Senate"
+      date: "2026-03-17"
+      url: "https://campaignlegal.org/sites/default/files/2026-03/CLC%20Letter%20to%20Full%20Senate%20Opposing%20SAVE%20America%20Act%203-17-26.pdf"
+      words: "Campaign Legal Center strongly urges you to vote NO on the SAVE America Act (S. 1383), and to oppose any other effort to revive or advance the SAVE Act."
+  textHash: "6a10b8899e52"
 summary:
   verification:
     status: verified
@@ -35,7 +55,7 @@ cards:
     verification:
       status: verified
       textHash: "2445bf207d64"
-      checkedAt: 2026-12-21
+      checkedAt: 2026-12-23
       notes:
         - "Voice pass (2026-12-21): cut Indiana, one state's record. Every count here is of detected cases; whether undetected impersonation is large is the how-much-goes-undetected crux."
         - "Hostile review (2026-12-21): dated both counts, and \"best documented\" became \"notable\", because the 20 cases are this report's own list. The 14 are the ones an ID check would not reach; two more cases by officials are \"partly\"."
@@ -270,9 +290,10 @@ cards:
             highlight: "Safeguard American Voter Eligibility (SAVE) America Act, which requires individuals to present proof of citizenship to register to vote"
     verification:
       status: verified
-      textHash: "1132ef679efe"
-      checkedAt: 2026-12-21
+      textHash: "4b1fc4eae289"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-23): The editor agreed to drop checking every registration against government records, which these groups distrust. The mail-ballot demand is now the one Texas voting groups make in court: end ID-number matching, not redesign the envelope. It goes less far on ID: Veasey and Larsen want Congress to require the sworn-statement option in every state with an ID rule, while the card only says what states should do."
         - 'Argue the point (2026-12-22): the editor asked what supporters want when someone does not answer. The groups suing Texas (LULAC and Common Cause, for whom the Campaign Legal Center acts) want more investigation by the state, and voters kept or put back until it is proved that they are not citizens.'
         - 'Argue the point (2026-12-22): ends on the evidence in the Kansas card.'
         - 'Holder check (2026-12-22): voting-rights groups accept removing confirmed non-citizens; they object to treating silence as proof (joint comment on North Carolina rules, January 2026; Campaign Legal Center and others, letter to Texas, August 2024). Michigan, under a Democratic secretary of state, does cancel people who do not answer, after its own review of their records.'

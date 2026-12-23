@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "States should check flags against the newest records before giving notice and time to answer, work statewide, finish before the 90-day limit, and share records through ERIC or something as broad."
+  holders:
+    - who: "Bipartisan Policy Center (Michael Morse, Rachel Orey, Joann Bautista)"
+      date: "2025-09"
+      url: "https://bipartisanpolicy.org/wp-content/uploads/2025/11/BPC_Modernizing-Voter-List-Maintenance_WEB_R02.pdf"
+      words: "States should join, and federal law should incentivize participation in, an interstate data-sharing program that meets minimum standards for privacy."
+    - who: "Ryan Williamson and Matt Germer, R Street Institute"
+      date: "2023-04-04"
+      url: "https://rstreet.org/?p=64347"
+      words: "a national, voluntary, state-based organization like ERIC is one that Republicans should be looking to expand and empower, not shrink and weaken"
+    - who: "Heritage Foundation, Solutions 2026: Election Integrity"
+      date: "2026"
+      url: "https://static.heritage.org/solutions/2026/18_solutions_2026-election-integrity.pdf"
+      words: "Require that each state enter into agreements with other states to compare voter registration lists to find people who are registered in more than one state."
+  textHash: "c876ad5394c4"
 summary:
   verification:
     status: verified
@@ -221,9 +237,10 @@ cards:
               - "found 35 people who are not U.S. citizens were among more than 1.6 million Iowa voters"
     verification:
       status: verified
-      textHash: "c1e65ece4dc7"
-      checkedAt: 2026-12-21
+      textHash: "cd384f7b85b6"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-22): Record sharing is well held; the rest is a blend. The Bipartisan Policy Center also wants the federal rules on removing movers changed so strong evidence allows faster action, plus online and automatic registration, and the card asks for neither. It urges caution on citizenship checks, where the card wants them at registration and afterwards. Heritage wants clean lists as well as proof of citizenship and photo ID, not instead of them. The editor agreed to drop published error rates, which no holder found asks for."
         - Who acts on a match after it is made is left to the states; nothing in the topic shows whether states track ERIC leads to an outcome. That is listed for the editor.
         - "Voice pass (2026-12-21): cut the repeated point that stale names carry little known fraud; card 1 makes it."
         - "Hostile review (2026-12-21): the text now concedes that records miss some non-citizens, and says where an ID check fits. \"Some late ones\", because the Supreme Court let Virginia's 2024 removals go ahead. Whether states should also require ID is for the editor."

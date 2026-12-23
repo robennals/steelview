@@ -56,7 +56,7 @@ Yes, claims and crossings had both already fallen sharply before the deal. But i
 
 We think a government's first duty is to its own people, and that includes deciding who can come and live among them. Britain should refuse asylum to anyone who enters illegally. It should send them home if that's safe, and to a safe country if it isn't.
 
-If crossing always ended in removal, we think people would stop crossing, and few would ever need to be removed. That matters, because removals are expensive. An enforced return cost about £48,800 in 2024/25, and Rwanda would have been paid up to £150,874 for each person, on top of fixed payments.
+Yes, removals are expensive. But if crossing always ended in removal, we think people would stop crossing, and few would ever need to be removed.
 
 Two things have to change to make that possible.
 
@@ -65,8 +65,6 @@ Two things have to change to make that possible.
 
 Parliament would then decide which countries are safe, instead of judges. Britain would still be bound by the Refugee Convention's ban on sending refugees back to danger.
 
-Yes, no country has shown that removal to a third country stops the boats on its own. Australia's offshore camps didn't, until it also turned boats back at sea, which is rarely safe in the Channel. France took back only about 4% of the people who crossed between September 2025 and June 2026, under a deal that has since ended.
-
-But Britain has never tried removing everyone who crosses. Rwanda took no asylum seekers, so that plan was never tested.
+Yes, no country has shown that removal to a third country stops the boats on its own. But Britain has never tried removing everyone who crosses. Rwanda took no asylum seekers, so that plan was never tested.
 
 Leaving has a price. The EU could end police cooperation with Britain, and people disagree about whether leaving would breach the Good Friday Agreement. We think it's worth it, so that a Parliament voters can dismiss decides who stays.

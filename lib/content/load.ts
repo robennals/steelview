@@ -192,6 +192,7 @@ async function readViewpoints(dir: string): Promise<Viewpoint[]> {
         highlights: joined.highlights,
         linkErrors: [...inText, ...joined.linkErrors],
         unverified: joined.unverified,
+        positionProblem: joined.positionProblem,
       };
     })
   );
@@ -289,7 +290,7 @@ export async function loadTopic(
  * must be cited, and checked, as written.
  */
 function viewpointLinkErrors(topic: Topic): string[] {
-  return topic.viewpoints.flatMap((v) => [...(v.linkErrors ?? []), ...(v.unverified ?? [])].map((e) => `viewpoint ${v.id}: ${e}`));
+  return topic.viewpoints.flatMap((v) => [...(v.linkErrors ?? []), ...(v.unverified ?? []), ...(v.positionProblem ? [v.positionProblem] : [])].map((e) => `viewpoint ${v.id}: ${e}`));
 }
 
 export async function listTopicSlugs(root: string = CONTENT_ROOT): Promise<string[]> {

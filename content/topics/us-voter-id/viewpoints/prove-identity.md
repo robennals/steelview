@@ -2,7 +2,7 @@
 name: Prove citizenship, show ID
 draft: ai
 ---
-Everyone registering to vote should prove with a document that they are a citizen, and everyone voting in person should show photo ID. States should make that easy, with free copies of the papers people need and enough time to get them.
+Everyone registering to vote should prove with a document that they are a citizen, and everyone voting in person should show photo ID. The papers people need should be free.
 
 ### A sworn statement hasn't kept non-citizens off voter lists
 
@@ -32,23 +32,19 @@ Yes, a records check asks far fewer people for papers. But it picks them by the 
 
 ### States must help citizens get the papers they need
 
-About 21 million adult citizens can't easily get to a birth certificate, passport or naturalization papers, and 3.8 million don't have any of these at all.
+Proving citizenship should be free and simple. About 21 million adult citizens can't easily get to a birth certificate, passport or naturalization papers, and 3.8 million don't have any of these at all.
 
-So the rule should leave alone people who are already registered, and help everyone else:
-
-- Only ask people who are newly registering. Arizona does this, so voters already on the list only have to prove citizenship if they register somewhere new.
-- Give people free copies of the papers they need, such as birth and marriage certificates.
-- Accept tribal ID, and driver's licenses that state citizenship, as a handful of states' licenses do.
-
-A REAL ID license isn't enough on its own, because it has the same gold star for a lawfully present non-citizen.
+- **Free papers.** Nobody should have to pay for a document they need in order to register.
+- **Another way to prove it.** Under the SAVE America Act, people without papers could show officials other evidence that they are citizens.
+- **Only when registering.** Arizona doesn't ask voters who are already on the list, unless they register somewhere new.
 
 ### Kansas's rule failed partly because the state ran it badly
 
-Kansas shows what a badly run rule does. Most of the people it blocked had applied at the license office, which for a time didn't always accept the citizenship papers people offered. Kansas did have another way to prove citizenship, but the trial court found that it only added to the burden.
+Kansas's rule went wrong partly because of how the state ran it, and a better-run rule could avoid much of that. Most of the people it blocked had applied at the license office, which for a time didn't always accept the citizenship papers people offered.
 
-Yes, the result was bad. In about three years, Kansas's rule blocked 31,089 applicants and stopped 28 non-citizens, and a federal appeals court held that it unconstitutionally burdened the right to vote. Thousands of those blocked had applied in other ways, though Kansas had notified them repeatedly.
+Yes, the result was bad. In about three years, Kansas's rule blocked 31,089 applicants and stopped 28 non-citizens, and a federal appeals court held that it unconstitutionally burdened the right to vote.
 
-But we think a state could avoid most of that. A better rule would take people's papers once, at the counter, and help them get any they lack.
+But that's a reason to run the rule well, not to give up on it. We think that means making the papers free, and accepting them wherever people register.
 
 ### Photo ID stops people from voting in someone else's name
 
@@ -58,21 +54,20 @@ Showing ID asks little of most people. In the US, just over 1% of adult citizens
 
 Yes, few cases are found in the US now. The same study found that strict ID laws had no effect on fraud, and a government study found falls of 2 to 3 points in turnout in two states. But someone who votes in another person's name may never be noticed. We think that makes it worth checking.
 
+### Showing ID may help people trust elections
+
+An election only works if the losing side accepts the result.
+
+One 2025 study found that strict voter ID rules made people more confident in elections. They raised the chance that someone had high confidence by 14 points.
+
+Yes, earlier studies found no gain in confidence, and the new one rests on the few states that changed their rules. But we think people are more likely to trust an election when they know that voters had to show who they are.
+
 ### So new voters should prove citizenship, and voters at the polls should show photo ID
 
-Congress should require every new registrant to prove citizenship with a document, as the SAVE America Act would. But it has to be a rule that citizens can meet:
+Congress should pass the SAVE America Act's rules on citizenship and ID. New voters would have to prove citizenship, with a passport, say, or a birth certificate and photo ID. Voters at the polls would show photo ID, with proof of citizenship if the ID doesn't show it.
 
-- **Accept several kinds of proof**: a passport, a birth certificate, naturalization papers, tribal ID, or a license that states citizenship, from an office that saw the proof and kept a copy.
-- **Only ask new registrants**, and give them free copies of the papers they need.
-- **Take papers at the counter, and give people time.** Tell them at once what is missing, and let them supply it until polls close on election day, as Arizona does.
-- **Have a fallback.** If a citizen can't get any document, let an official weigh other evidence, as the SAVE America Act provides.
+Americans already have to prove who they are to start a job or board a plane. Choosing the government matters at least as much.
 
-A federal appeals court struck down Kansas's rule because of the burden it put on citizens. We think a rule with free papers and more time would be a much lighter one.
+States should make the papers and ID that people need free, so that nobody has to pay to vote.
 
-This won't reach non-citizens who are already on the lists. For them, states should keep checking records. They should ask for a document only from people who are flagged, and give them notice and time to answer.
-
-The SAVE America Act needs fixing before it can work like this. At the polls, it requires an ID that shows citizenship, which most licenses don't. It also gives states no money and no time to prepare, and it wants proof when people apply.
-
-Any current government photo ID should be enough at the polls, and it should be free for anyone who doesn't have one. A voter without ID should be able to cast a provisional ballot that counts once they show ID within a few days, as strict-ID states already allow.
-
-This asks something of every new voter, but it asks the same of all of them. And it could stop some non-citizens that a sworn statement and a records check would both miss, before they vote.
+Yes, a rule like this may accidentally keep some citizens from voting. But people without papers could show other evidence, and we think the cost is worth paying to make sure that only citizens vote. A sworn statement can't do that.

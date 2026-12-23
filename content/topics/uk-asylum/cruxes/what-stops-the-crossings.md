@@ -5,9 +5,9 @@ kind: prediction
 divides: [bar-and-remove, refuge, tighten-within-the-echr, help-near-home]
 positions:
   - viewpoint: bar-and-remove
-    holds: "Once crossing reliably ends in removal, home or to a safe third country, people stop paying smugglers to cross, as Albanians did."
+    holds: "If crossing always ended in removal, home or to a safe country, people would stop crossing."
   - viewpoint: refuge
-    holds: "Removal to third countries has failed and turnbacks are unsafe; routes let Britain choose who comes, and those found to be refugees are owed protection."
+    holds: "Nobody knows if Rwanda would have deterred anyone, and turnbacks are unsafe. Routes let Britain choose who comes, but won't end crossings."
   - viewpoint: tighten-within-the-echr
     holds: "Fast refusals and returns deter people whose claims are weak and who can be sent home; they do not reach those mostly granted protection."
   - viewpoint: help-near-home

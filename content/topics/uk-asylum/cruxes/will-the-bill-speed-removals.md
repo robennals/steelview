@@ -5,9 +5,9 @@ kind: prediction
 divides: [tighten-within-the-echr, bar-and-remove, refuge]
 positions:
   - viewpoint: tighten-within-the-echr
-    holds: "Yes, if carried through: a larger appeals body clears the queue, and fewer refused people win the right to stay."
+    holds: "It could: a new appeals body should cut delays, and judges would weigh family life differently, though the Bill is untested."
   - viewpoint: bar-and-remove
-    holds: "Not for long: the 2014 reforms were undone within three years, and judges will read new limits against Strasbourg's case law."
+    holds: "Probably not: tighter rules inside the ECHR could get stuck in court."
   - viewpoint: refuge
     holds: "Perhaps faster, but at the cost of fair hearings, because adjudicators who need not be lawyers will get more wrong."
 ---

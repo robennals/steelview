@@ -7,5 +7,5 @@ positions:
   - viewpoint: america-first
     holds: "A real threat is a reason to ask Congress, not to skip it."
   - viewpoint: nuclear
-    holds: "The danger of an Iranian bomb did not wait on a vote, and presidents of both parties have acted first."
+    holds: "This danger couldn't wait, and presidents have used force abroad hundreds of times without a declaration of war."
 ---

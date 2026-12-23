@@ -2,6 +2,26 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Let everyone who was on a five-year path before May 2025 settle after five years if they meet the conditions they were given; longer waits only for people who joined later."
+  holders:
+    - who: "Tony Vaughan, Labour MP, Westminster Hall debate (as reported by EIN)"
+      date: "2026-02-02"
+      url: "https://www.ein.org.uk/node/792819"
+      words: "We cannot talk about earning settlement if we keep moving the goalposts after the game has started. In my view, retrospectivity is un-British and undermines our sense of fair play."
+    - who: "Marley Morris, IPPR"
+      date: "2026-02-09"
+      url: "https://www.ippr.org/media-office/300-000-children-already-welcomed-to-uk-face-living-in-limbo-for-a-decade-under-home-office-immigration-plan"
+      words: "Families who were welcomed to the UK under one set of rules should not have the goalposts moved part way through their journey. It’s simply unfair to apply these rules retrospectively."
+    - who: "Free Movement (immigration law site)"
+      date: "2026-04-07"
+      url: "https://freemovement.org.uk/earned-settlement-prospective-change-worse/"
+      words: "Moving the goalposts midway through their journey is a breach of faith, and the government should not do it."
+    - who: "UNISON London"
+      date: "2026-04-24"
+      url: "https://london.unison.org.uk/2026/04/24/care-services-across-london-are-at-risk-of-collapse-if-ministers-proceed-with-changes-to-visa-system-says-unison/"
+      words: "Applying these changes retrospectively to workers who are already here is morally wrong, says UNISON"
+  textHash: "d36a89b0c4ba"
 summary:
   verification:
     status: verified
@@ -229,14 +249,6 @@ cards:
         quotes:
           - id: home-affairs-committee-2026-transitional-protection-is-common
             highlight: It is common for the Home Office to apply transitional protections when making changes to the Immigration Rules—so that immigrants are covered by the rules that were in place at the time they received their visa, with regards to both settlement and other aspects of immigration policy—but there is also precedent for changes to Immigration Rules being applied to people already in the UK.
-      - phrase: "It found it hard to see a justification for changing the terms of people who came before 2021"
-        quotes:
-          - id: home-affairs-committee-2026-pre-2021-arrivals-need-not-change
-            highlight: it is difficult to see a justification for applying the changes to this cohort
-      - phrase: "accepted that some people already here must wait longer if the government is to reduce the impact of recent high immigration"
-        quotes:
-          - id: home-affairs-committee-2026-weigh-fairness-to-british-people
-            highlight: understand that extending routes to settlement for at least some people already in the UK is essential for the Government to be able to meet its objective of reducing the impact of the large number of immigrants who arrived to the UK in recent years
       - phrase: "because people pay the health charge and can claim few benefits for longer"
         quotes:
           - id: migration-observatory-2026-skilled-worker-fees-9900
@@ -249,9 +261,10 @@ cards:
             highlight: "These arrangements apply to clearly defined cohorts who were already in the UK before publication of the Immigration White Paper in May 2025. They do not create a wider exemption for everyone already living in the UK."
     verification:
       status: verified
-      textHash: "687f01bc9a7d"
-      checkedAt: 2026-12-21
+      textHash: "9e0f287924ba"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-22): The main ask matches. But the card says Parliament can set whatever terms it likes for future arrivals, while Free Movement calls the longer wait for future migrants even worse, and UNISON opposes extending the wait at all. No holder was seen naming May 2025 as the cut-off; they say people already here or already on a route."
         - The remedy's cut-off is May 2025, when the White Paper announced the change. The text no longer says the government "already accepts this for some", since it says its protections for named groups "do not create a wider exemption"; it rests the point on the government's own reason for the May 2025 date, that later arrivals would have been aware of the change, which applies to everyone who came before it.
         - The Home Affairs Committee drew its line at people who arrived before 2021, and accepted that some later arrivals must wait longer. The text now says both, quotes the "precedent" half of the "common" finding, and answers with the viewpoint's value judgement. It grants the cost of the remedy, more settlements in the next few years than the government wants; no source gives how many of the 2.2 million the new rules move to ten years.
         - The last paragraph answers the rival's fiscal case for a longer wait as a value, not a fact. "Rules must mean what they say, in the sense people reasonably took them" is the editor's wording and a value statement; no source shows how migrants understood the rules.

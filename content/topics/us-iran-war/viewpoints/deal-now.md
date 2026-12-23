@@ -52,6 +52,6 @@ Then they should settle the nuclear limits. The US would lift sanctions in steps
 
 Yes, lifting the blockade first gives up some pressure. But the sanctions would still be there, and the blockade can come back if Iran cheats.
 
-Getting there will be hard. The June agreement also called for safe passage for ships, but it broke down within a month, after Iran attacked ships and the US struck back. The two sides still disagree over who goes first. So they should move together, in steps that each can see the other keep.
+The June agreement also called for safe passage for ships, but it broke down within a month, after Iran attacked ships and the US struck back. This time, the two sides should move in steps that each can see the other keep.
 
 Yes, a nuclear deal won't stop Iran's missiles, and it would let Iran's rulers sell oil again. But a missile without a nuclear bomb is far less dangerous than a missile with one. And we think a richer government with inspectors inside is less dangerous than a poorer one whose uranium nobody can see.

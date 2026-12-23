@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "State lawmakers require mail ballots to arrive by the time polls close, tell voters when to mail, and let officials prepare ballots early; troops and citizens abroad keep extra time."
+  holders:
+    - who: "R Street Institute, 'Improving Vote-by-Mail Elections'"
+      date: "2026-02-11"
+      url: "https://www.rstreet.org/commentary/improving-vote-by-mail-elections/"
+      words: "States should ensure that ballots are received by Election Day and empower their election officials to process them in advance."
+    - who: "J. Christian Adams, president, Public Interest Legal Foundation"
+      date: "2023-08-31"
+      url: "https://www.carolinajournal.com/opinion/fighting-to-restore-the-day-in-election-day/"
+      words: "Your lawmakers can do their part to save Election Day by requiring all mail ballots to arrive by Election Day."
+    - who: "Senator Mike Lee (R-UT), on the federal Ballots by Election Day Act with Senator Lankford"
+      date: "2026-08-07"
+      url: "https://foxnews.com/politics/senate-republicans-push-election-day-deadline-californias-marathon-ballot-counts"
+      words: "Our bill will clarify protocol and restore trust by counting only ballots received before the polls close on Election Day."
+  textHash: "6291dda9dd10"
 summary:
   verification:
     status: verified
@@ -233,6 +249,7 @@ cards:
       textHash: "29ea2a6ce21e"
       checkedAt: 2026-12-21
       notes:
+        - "Compared with its holders (2026-12-22): R Street matches the card almost point for point, though its article does not mention troops and citizens abroad. Others go further: Lee and Lankford want a federal deadline binding every state, and Adams's group sued to have late-ballot laws declared illegal, while the card leaves it to state lawmakers. Lee also says late counting invites fraud, which the card does not argue."
         - 'Argue the point (2026-12-22): ends on the reason for the rule.'
         - 'Hostile review (2026-12-21): added the exemption for military and overseas ballots, which about 30 states accept late; a position for the editor to check. How many such ballots arrive late is not in this topic.'
         - 'Voice pass (2026-12-21): added "We think that''s a fair thing to ask", the weighing the card implied; cut the closing sentence on election-night results, which repeated the first paragraph.'

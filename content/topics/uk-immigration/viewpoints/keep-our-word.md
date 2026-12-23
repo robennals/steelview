@@ -48,8 +48,6 @@ The government protects only some groups. But it chose May 2025 as the cut-off b
 
 A committee of MPs found it "common" for the Home Office to protect people already on a route, though there is precedent for changing the rules for them too.
 
-It found it hard to see a justification for changing the terms of people who came before 2021. But it accepted that some people already here must wait longer if the government is to reduce the impact of recent high immigration.
-
 Keeping our word has a cost. More people would settle in the next few years than the government wants, and a longer wait would save public money, because people pay the health charge and can claim few benefits for longer.
 
 But Britain set that price when it gave people their terms, and it's wrong to raise it afterwards for people who came in good faith.

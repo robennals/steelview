@@ -2,6 +2,22 @@
 # data, the chart each card shows, and whether each passage has been checked
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Refuse asylum to anyone who enters illegally, send them home or to a safe third country, leave the ECHR and rewrite the Acts behind the Refugee Convention, while staying in that Convention."
+  holders:
+    - who: "Chris Philp, Conservative shadow home secretary"
+      date: "2025-10-05"
+      url: "https://www.conservatives.com/news/controlling-immigration"
+      words: "Enabled by ECHR exit, we will ban all asylum and other claims by illegal immigrants."
+    - who: "Joy Morrissey, Conservative shadow minister, in the Commons"
+      date: "2026-10-14"
+      url: "https://www.theyworkforyou.com/debates/?id=2026-10-14c.373.1"
+      words: "If people come here illegally, they cannot claim asylum, and they will be deported within a week. We will take Britain out of the ECHR, and we will establish a removal force to remove illegal immigrants."
+    - who: "Zia Yusuf, Reform UK home affairs spokesman (quoted by GB News)"
+      date: "2026-04-20"
+      url: "https://www.gbnews.com/politics/migrant-crisis-reform-uk-deport-400000-asylum-seekers-invasion-britain"
+      words: "Today we announce that a Reform government will review the previous five years of asylum grants, and anyone who broke into the country illegally or overstayed on another visa will be stripped of their status and deported."
+  textHash: "26a711bf61be"
 summary:
   verification:
     status: verified
@@ -281,11 +297,6 @@ cards:
         - The Supreme Court stopped the Rwanda plan because of the risk that Rwanda would send people on to danger. The card says only which laws it relied on; whether a third-country scheme outside those laws would deter crossings is the crux "What would stop the Channel crossings".
   - heading: So Britain should bar these claims, remove those who come, and leave the ECHR
     citations:
-      - phrase: 'up to £150,874 for each person'
-        quotes:
-          - id: nao-2024-rwanda-150874-per-person
-            highlight:
-              - 'up to £150,874 per individual for processing and operational costs'
       - phrase: 'the Supreme Court relied on those too'
         quotes:
           - id: uk-supreme-court-2023-refoulement-barred-by-statute
@@ -306,28 +317,6 @@ cards:
             highlight:
               - "Table 1: Small boat arrivals claiming asylum and initial decision outcomes on their claims, by arrival date, January 2018 to December 2025"
               - granted refugee status or other leave (grant rate) | 79,589 | 72,236(60%)
-      - phrase: France took back only about 4% of the people who crossed between September 2025 and June 2026, under a deal that has since ended
-        quotes:
-          - id: migration-observatory-2026-1100-returned-to-france-4pc
-            highlight: Around 1,100 people were returned to France between September 2025 and June 2026, equivalent to 4% of those who arrived by small boat during this period.
-          - id: euronews-2026-france-pilot-no-new-cases
-            highlight: "\"The government's pilot with France to remove asylum seekers in exchange for an equal number of legal migrants is no longer processing new cases,\" the Home Office said"
-      - phrase: Australia's offshore camps didn't, until it also turned boats back at sea
-        quotes:
-          - id: kaldor-centre-2021-first-phase-offshore-processing
-            highlight: During the first phase (13 August 2012–18 July 2013), when offshore processing was implemented with the possibility of (deferred) settlement in Australia for people found to be refugees, more than 24,000 asylum seekers arrived in Australia by boat.
-          - id: kaldor-centre-2021-boats-kept-arriving-after-rudd
-            highlight: boats continued to arrive even after Prime Minister Rudd announced the new bar on settlement in Australia. More than 1,500 people on at least 21 boats arrived in the first 16 days of the policy change.
-          - id: kaldor-centre-2021-arrivals-fell-after-interceptions
-            highlight: the number of boat arrivals dropped dramatically after Australia began maritime interceptions
-      - phrase: 'which is rarely safe in the Channel'
-        quotes:
-          - id: home-office-2022-boat-turnaround-policy-withdrawn
-            highlight: However, there are limited circumstances in which small boats can be turned around safely in the English Channel. In view of this, the policy is currently withdrawn
-      - phrase: An enforced return cost about £48,800 in 2024/25
-        quotes:
-          - id: migration-observatory-2026-enforced-return-48800
-            highlight: Enforced returns cost an average of £48,800 in the 2024/25 financial year
       - phrase: 'Britain can lawfully do that while staying in the Refugee Convention'
         quotes:
           - id: lord-wolfson-2025-uk-can-leave-echr-legally
@@ -352,11 +341,16 @@ cards:
             highlight: while remaining within the Refugee Convention
           - id: lord-wolfson-2025-refugee-convention-non-refoulement
             highlight: no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
+      - phrase: removals are expensive
+        quotes:
+          - id: migration-observatory-2026-enforced-return-48800
+            highlight: Enforced returns cost an average of £48,800 in the 2024/25 financial year
     verification:
       status: verified
-      textHash: "a2a947f97468"
-      checkedAt: 2026-12-21
+      textHash: "a47a29f5aa5d"
+      checkedAt: 2026-12-23
       notes:
+        - "Compared with its holders (2026-12-22): The core matches the Conservative plan, but both parties go further. The Conservatives promise removal within a week, abolishing the immigration tribunal and ending Labour's resettlement routes; the card names none of these. Reform goes further still: as reported by the Irish News (11 and 12 October 2026), no asylum for anyone for five years, all pending claims rejected and resettlement ended except for Ukrainians; GB News (April 2026) reports it would also strip status already granted and abandon the 1951 Refugee Convention. The card bars only illegal entrants and keeps Britain bound by that Convention, so it is not Reform's position. No Conservative statement was found saying they would stay in the Refugee Convention."
         - 'Argue the point (2026-12-22): says why the Supreme Court stopped the Rwanda plan, and that sending people to a third country would cost far more than an ordinary return.'
         - 'Argue the point (2026-12-22): five paragraphs in a row gave reasons the plan could fail. What it needs is now stated as part of the remedy, and the doubts are in one passage with an answer. Cut: that a 2023 law put many claims on hold, and that it would be up to Parliament to keep to the ban on returning people to danger.'
         - "Hostile review (2026-12-21): \"laws that the courts can't overrule\" was wrong, because a British court cannot strike down an Act of Parliament."

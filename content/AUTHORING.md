@@ -320,7 +320,6 @@ quote file: never copy a quote. `#source-<chart>-<n>` opens the row.
 list of the chart's observations and Subtleties that goes straight to any of
 them, its More text, and About this data.
 
-
 **Graphs provide the context.** Show change over time and comparisons between
 countries wherever these are meaningful. Missing comparisons need a specific,
 defensible reason, documented in the chart note or an addressable Subtlety:
@@ -1107,7 +1106,6 @@ else its latest. Text figures — `dataTable`, `quotes` (and `quoteComparison`),
 `claimCheck`, `caveatList` — have no graph, and the build rejects them. Each kind's thumbnail on a closed row is drawn from the
 same layout; kinds set as type, such as `keyFigures`, thumbnail as plain rows.
 
-
 ### Figures
 
 A chart file's `figure:` can be any component from the component library —
@@ -1606,6 +1604,57 @@ argumentative force. If every viewpoint on the page sounds equally reasonable
 and equally mild, nothing has been steelmanned; the page has just been
 sanded.
 
+### Ask for what real people want
+
+**A viewpoint argues for what its real holders argue for, with a better case
+than they usually make.** The evidence can be stronger, the reasoning tighter
+and the claims easier to defend. What it asks for stays theirs. A position
+nobody holds is not a steelman, however easy it is to defend.
+
+- **Match what a real share of supporters want.** They won't all want the same
+  thing, so pick a version that a good number of them ask for, not a blend that
+  none of them would sign.
+- **The freedom is in the facts and sources.** The argument may differ from the
+  one supporters usually make, where that makes it stronger and easier to defend.
+- **Never claim more than we can back up** at the confidence the text states. If
+  the usual argument can't be backed up, find a better one for the same request.
+- **Go with what real supporters want, by default.** That covers what they ask
+  for and the core moral reason they give. If nobody asks for something, the
+  viewpoint doesn't either, however sensible it sounds.
+- **Moderate only when it is clearly needed,** because the facts cut hard against
+  the usual position, never because the other side finds it wrong or immoral.
+  Then take a position that real, more moderate supporters hold. Go beyond that
+  only when the editor asks for it.
+- **The editor approves every such change,** and it is recorded in
+  `approvedDeviations`, in the editor's words. If the usual position has a cost,
+  first try conceding it briefly and saying why it is worth paying.
+- **Stay on the core point.** A viewpoint about stopping an Iranian bomb doesn't
+  need its supporters' views on shipping. Leave out related opinions that the
+  same people hold; a crux may be broader.
+
+The links file records this in `position`: what the viewpoint asks for, two or
+three real holders with their own words, and any departure the editor has
+approved.
+
+```yaml
+position:
+  asks: "<what its last card asks for, in one sentence>"
+  holders:
+    - who: "<a named person or group>"
+      date: "2026-04-20"
+      url: "https://…"
+      words: "<their exact words on what they want done>"
+  approvedDeviations: # only where the editor has approved one
+    - date: "2026-05-14"
+      differs: "<how the text departs from its holders, or from a rule here>"
+      approved: "<what the editor said>"
+  textHash: "…" # set by pnpm stamp:viewpoint <topic>/<viewpoint> --position
+```
+
+`check:integrity` fails when the summary or last card changes until someone has
+compared it with the holders' words again. Only the editor can approve a
+departure, and an agent records one only after the editor has.
+
 ### Lead with the data
 
 A viewpoint is read as a slideshow of cards, one per section, each making one
@@ -1977,9 +2026,9 @@ in the same sentence
 ([Concessions and an independent voice](#concessions-and-an-independent-voice)).
 If the viewpoint has no honest reply, the caveat is a real weakness: say so
 once, in the conclusion, with what would have to be true for the case to hold.
-If it comes down to a hopeful prediction or assumption, state what the
-viewpoint expects ("We think Iran would take that trade, because…") and put
-the doubt in a crux.
+If it comes down to a hopeful prediction or assumption, put the doubt in a crux.
+Where the assumption is core to the point, also state what the viewpoint expects
+("We think Iran would take that trade, because…").
 "The government plans a few hundred places at first. At that scale, 'help them
 there' is only a polite way of saying no."
 
@@ -2101,6 +2150,18 @@ rate in ten years. Nor is a fix that would apply to any problem enough:
 raising pay everywhere only raises prices. Say why this remedy fits this
 problem.
 
+#### The remedy answers the first practical question
+
+If a doubter would ask "but how?" or "then what?", the conclusion answers, as
+long as its holders have an answer. "Speed up returns" needs a word on how.
+"Don't remove voters who stay silent" needs a word on what happens to them.
+Look up what holders say; don't make up an answer for them.
+
+If holders leave it vague, or simply expect it to work out, the text can too.
+Say what they expect ("we think Iran would agree"), and put the doubt in a
+crux. Leave out detail that belongs to another topic: a case about immigration
+can say "build more homes" without saying how.
+
 **A concession goes in the text.** Readers see the text and its sources, not
 the links file's notes. If a fair reader who learned of a weakness would feel
 misled about the card's main point, answer it in the text or narrow the claim.
@@ -2118,13 +2179,22 @@ should be able to say what the heading was. So:
 
 - **Open with the point,** and the best evidence for it, never with the case
   against it.
-- **Concede briefly.** One short passage, usually a sentence or two, with the
-  strongest evidence against the point. If more of the step is concession than
-  argument, cut the weaker concessions. The rival viewpoints make them.
+- **Concede what readers will already have in mind.** Concede a fact when it is
+  well known, often cited against this very point, and would make the point look
+  weak or ignorant if left out. A step on arrest rates by race has to
+  acknowledge differences in crime rates. "Iran was close to a bomb" has to
+  acknowledge that US intelligence judged it wasn't building one.
+- **Leave out the other side's separate arguments.** An objection to something
+  the step isn't arguing belongs in a crux or a rival viewpoint. A step on the
+  danger of an Iranian bomb needn't mention that Congress never voted for the
+  war. When in doubt, be brief and leave the disagreement to a crux.
+- **Concede briefly.** Usually a sentence or two: say that the contrary fact is
+  real, then give a reason why it isn't enough to change the point.
 - **End on the point,** not on a doubt.
-- **The conclusion follows the same rule.** It argues for the remedy. Gather
-  its costs into one passage and answer them, rather than giving each its own
-  paragraph.
+- **The conclusion follows the same rule.** It argues for the remedy. Name the
+  real costs that its supporters accept, in a sentence or two, and say what
+  outweighs them. Leaving them out looks evasive; setting them out in detail is
+  the rival viewpoints' job.
 
 Cutting concessions is not a license to mislead. Everything the step says must
 still be true, backed by its evidence, and what holders of the view really
@@ -2280,7 +2350,9 @@ A viewpoint is two files beside each other in `viewpoints/`:
   its frontmatter has `draft: ai`, and the topic page labels it "AI draft".
   The editor takes a viewpoint over by rewriting the text and deleting that
   line. **Any agent edit to the text, however small, puts `draft: ai` back.**
-- **`<id>.links.yaml` is the agent's**: for each card (matched by its
+- **`<id>.links.yaml` is the agent's**: `position`, what the viewpoint asks for
+  and who really wants it
+  ([Ask for what real people want](#ask-for-what-real-people-want)); for each card (matched by its
   heading), the citations, each a phrase of the text and the quotes it links
   to; each card's `visual`, the graph or quotes it is made with
   (`#chart-<id>/<observation>` or `#quote-<id>,…`), with its `kind` and
@@ -2488,6 +2560,14 @@ framing, and its position says so: "Income per head turns on who comes, so the
 number alone decides little." Each position is headed by its viewpoint's
 `name`.
 
+**Each position is compatible with its viewpoint.** It must not contradict the
+viewpoint's text or its positions on other cruxes, and its holders must really
+believe it. The text doesn't have to state it. Never add a step, sentence or
+concession to a viewpoint just so that it matches a crux: ticking every box
+scatters the argument, and clarity and simplicity matter more. The position
+should still answer the question the crux asks. Check again whenever a
+viewpoint's text changes.
+
 **A prediction or missing-data crux still does not argue the facts.** Say why the
 doubt matters to people, and name what is unknown without weighing the evidence.
 A gap in the data on which nothing depends is not a crux; record it in the
@@ -2670,6 +2750,7 @@ them.
 | Card length (advisory): a card made with a graph or quotes is at most 120 words | `lib/content/walkthrough.ts` (`longCardWarnings`), run by `pnpm check:integrity` |
 | A card's `visual` in the links file resolves to a graph or quotes, and its `kind` and `title` are that chart's | `lib/content/walkthrough.ts` (`cardVisualErrors`), run by `pnpm check:integrity` |
 | A viewpoint's cards and its links-file entries match one to one by heading, no heading used twice; every cited phrase is in the text, and every passage is verified as it now reads | `lib/content/viewpoint-links.ts` (`joinViewpoint`), run by `pnpm check:integrity` |
+| A viewpoint names at least one real holder with their words, and its `position` was compared with its summary and last card as they now read | `lib/content/viewpoint-links.ts` (`positionProblem`), run by `pnpm check:integrity` |
 
 **Everything else in this document is editorial judgement with no safety net.**
 Nothing checks that a verdict is correct under the 90% test, that a claim is
@@ -2755,6 +2836,9 @@ Run this before opening a pull request.
 - [ ] A partisan would find it better argued than their own version, and
       would recognise themselves in it.
 - [ ] It has real argumentative force. It is not merely inoffensive.
+- [ ] It asks for what its real holders ask for, by their own words in
+      `position`, and any departure is one the editor approved and is recorded
+      there ([Ask for what real people want](#ask-for-what-real-people-want)).
 - [ ] A one-sentence summary, then usually four to six `###` sections, and more
       only where each is a step the argument needs; the headings alone add up
       to the summary, and the last states the conclusion.
@@ -2821,6 +2905,8 @@ Run this before opening a pull request.
 - [ ] `kind` is right: prediction, assumption, tradeoff or priority.
 - [ ] Each position is written as that viewpoint would state it, in 25 words
       or fewer, including rejecting the framing where that is the honest answer.
+- [ ] Each position is compatible with its viewpoint's text and its other crux
+      positions, and is something its holders believe.
 - [ ] The topic has cruxes of all three kinds, or a reason it does not.
 
 **Whole topic**
