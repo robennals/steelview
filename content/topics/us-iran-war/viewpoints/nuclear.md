@@ -62,9 +62,11 @@ Another study found that countries are most likely to give up a program when the
 
 ### The risk of waiting justified the war
 
+We think that by February 2026, waiting had become too dangerous.
+
 In February 2026, Iran and the US were holding talks, with the head of the UN nuclear agency advising. But Iran had ended its inspection agreement in November. Inspectors had been back to about half the sites that weren't bombed, and to none of the ones that were.
 
-Waiting gave more time to a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. We think that risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
+Waiting gave more time to a government that had hidden weapons work before and meant to rebuild its nuclear sites, with 440.9 kg of 60% uranium out of sight. That risk justified the war. The war also hit sites linked to weapons work, including at least one that Iran had rebuilt since 2025.
 
 Yes, Congress never voted for the war. But presidents have used force abroad hundreds of times without a declaration of war, and we think this danger couldn't wait.
 

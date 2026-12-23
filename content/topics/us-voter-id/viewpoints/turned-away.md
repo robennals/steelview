@@ -58,7 +58,7 @@ Yes, some of the people flagged aren't citizens. Where reviews give a reason, no
 
 ### So keep the sworn statement, and check records fairly
 
-States should keep the federal form's sworn statement of citizenship, which people sign under penalty of perjury.
+No rule should keep eligible citizens from voting. So states should keep the federal form's sworn statement of citizenship, which people sign under penalty of perjury.
 
 They should also check registrations, new and old, against government records, including passport records, before writing to anyone.
 
