@@ -76,20 +76,25 @@ export function QuoteSpeaker({ quote }: { quote: Quote }) {
 
 /**
  * Where it was said, when, where to check it, and a link to the quote itself,
- * run together with middle dots. `date={false}` leaves the date to a caller
+ * run together with middle dots. A source that is the speaker's own is not
+ * named again: "Source [12]". `date={false}` leaves the date to a caller
  * that shows it elsewhere.
  */
 export function QuoteDetails({ quote, permalink = false, date = true }: { quote: Quote; permalink?: boolean; date?: boolean }) {
+  const ownSource = quote.sources?.length === 1 && quote.sources[0].label === quote.speaker ? quote.sources[0] : undefined;
   const details = [
     quote.context && <span key="context">{quote.context}</span>,
     date && quote.date && <time key="date" dateTime={quote.date}>{formatDate(quote.date)}</time>,
-    quote.sources && quote.sources.length > 0 && (
+    ownSource && (
+      <span key="source">{ownSource.href ? <a href={ownSource.href}>{numbered('Source', ownSource)}</a> : numbered('Source', ownSource)}</span>
+    ),
+    !ownSource && quote.sources && quote.sources.length > 0 && (
       <span key="source">
         {quote.sources.length > 1 ? 'Sources' : 'Source'}:{' '}
         {quote.sources.map((source, i) => (
           <span key={`${source.label}-${i}`}>
             {i > 0 && '; '}
-            {source.href ? <a href={source.href}>{sourceText(source)}</a> : sourceText(source)}
+            {source.href ? <a href={source.href}>{numbered(source.label, source)}</a> : numbered(source.label, source)}
           </span>
         ))}
       </span>
@@ -109,6 +114,6 @@ export function QuoteDetails({ quote, permalink = false, date = true }: { quote:
   );
 }
 
-function sourceText(source: SourceCredit): string {
-  return source.number ? `${source.label} [${source.number}]` : source.label;
+function numbered(name: string, source: SourceCredit): string {
+  return source.number ? `${name} [${source.number}]` : name;
 }

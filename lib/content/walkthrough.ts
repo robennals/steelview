@@ -6,7 +6,7 @@ import { chartCitations, footnotesIn } from './sources';
 import { componentFigure, figureLabel, isComponentFigure, topicPath } from './types';
 import type { Fact, ObservationMark, Source, Topic, Viewpoint } from './types';
 import { factSlides, isPreviewable, previewTarget, slideGroups, type PreviewSlide } from './preview';
-import { highlightQuote, markPassages, tableExcerpt, type QuotePart } from './quote-highlight';
+import { highlightQuote, markPassages, quoteExcerpt, tableExcerpt, type QuotePart } from './quote-highlight';
 
 /** One step of a viewpoint's walkthrough: one `###` section, beside the chart it leans on. */
 export type WalkthroughStep = {
@@ -382,6 +382,25 @@ export function citedSources(topic: Topic): Record<string, QuotedSource[]> {
     }
   }
   return sources;
+}
+
+/**
+ * What a card of quotes shows of each quote it names, by id: the quote with
+ * the passages the card's own citations chose picked out, or those its links
+ * file gives for the visual, and a long quote cut to them (`quoteExcerpt`). A
+ * quote with neither is shown whole: a guess could pick out the wrong
+ * sentence. So is one with a translation, since its translation is.
+ */
+export function cardExcerpts(topic: Topic, viewpoint: Viewpoint, { heading, markdown, cardVisual }: WalkthroughStep): Map<string, QuotePart[]> {
+  if (cardVisual?.chart.fact.id !== QUOTES_CHART) return new Map();
+  const cited = citedQuotes(markdown);
+  const given = viewpoint.visuals?.get(heading)?.highlights ?? {};
+  return new Map(
+    (topic.quotes ?? []).filter(q => cardVisual.picked.includes(q.id) && !q.translation).map(({ id, quote }) => {
+      const passages = cited.flatMap(({ ids, phrase }) => viewpoint.highlights?.get(citationKey(ids, phrase))?.get(id) ?? []);
+      return [id, quoteExcerpt(markPassages(quote, passages.length > 0 ? passages : [given[id] ?? []].flat()))];
+    }),
+  );
 }
 
 /**

@@ -1,6 +1,7 @@
 import { QuoteDetails, QuoteSpeaker, QuoteTranslation, type Quote } from './quote-attribution';
 import { formatDate } from './format';
 import { PassageText } from './source-passage';
+import { nestedText } from './quoted-text';
 
 export type QuoteCardProps = {
   quote: Quote;
@@ -31,7 +32,7 @@ export function QuoteCard({ quote, permalink = false }: QuoteCardProps) {
           </span>
         )}
         <blockquote className="sv-quote__text" cite={quote.sources?.[0]?.href} lang={quote.lang}>
-          <p>{quote.text}</p>
+          <p>{nestedText(quote.text)}</p>
         </blockquote>
         {passages.map((passage, i) => (
           <blockquote key={i} className="sv-quote-card__context" cite={passage.source.href} lang={quote.lang}>

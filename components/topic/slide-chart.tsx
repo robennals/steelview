@@ -1,3 +1,4 @@
+import type { QuotePart } from '@/lib/content/quote-highlight';
 import type { PreviewFit } from '@/lib/chart/series-chart';
 import { isPreviewable, previewTarget, type PreviewSlide } from '@/lib/content/preview';
 import { figureContext, quoteBrowserProps } from '@/lib/content/figure-props';
@@ -12,7 +13,7 @@ import { SeriesChart } from './series-chart';
  * graph-like figure draws its compact preview, as a chart does; a figure set as
  * type (a table, a quote) is drawn whole, which needs `page`.
  */
-export function SlideChart({ slide, fit, titleHref, page, picked }: {
+export function SlideChart({ slide, fit, titleHref, page, picked, excerpts }: {
   slide: PreviewSlide;
   fit?: PreviewFit;
   titleHref?: string;
@@ -22,6 +23,8 @@ export function SlideChart({ slide, fit, titleHref, page, picked }: {
    * quotes shows (`CardQuotes`), by id, the events a timeline gives cards to.
    */
   picked?: string[];
+  /** On a card of quotes, what to show of each quote, by id (`cardExcerpts`). */
+  excerpts?: ReadonlyMap<string, QuotePart[]>;
 }) {
   const { fact, chart } = slide;
   const preview = { href: titleHref, reading: slide.reading, fit };
@@ -38,7 +41,7 @@ export function SlideChart({ slide, fit, titleHref, page, picked }: {
       if (isPreviewable(target)) return <PreviewFigure figure={target.figure} context={context} preview={preview} picked={picked} />;
       // A card shows the quotes its point rests on; the whole collection is a click away.
       if (fit === 'card' && target.figure.kind === 'quotes') {
-        return <CardQuotes title={slide.label} quotes={quoteBrowserProps(target.figure, context).quotes} picked={picked} total={page?.quotes?.length} />;
+        return <CardQuotes title={slide.label} quotes={quoteBrowserProps(target.figure, context).quotes} picked={picked} excerpts={excerpts} total={page?.quotes?.length} />;
       }
       return page ? <div className="sv-slide__figure"><FactFigure figure={target.figure} context={context} page={page} /></div> : null;
     }

@@ -18,6 +18,31 @@ export function splitQuoted(text: string): TextPart[] {
   return parts;
 }
 
+/**
+ * A quote's runs of text as they are set inside quotation marks of our own: the
+ * marks within it become single, as a quotation inside a quotation is set, and
+ * a mark at either end whose partner the quote left out goes, so none is
+ * doubled. The words are untouched.
+ */
+export function nestMarks<Run extends { text: string }>(runs: Run[]): Run[] {
+  const whole = runs.map(run => run.text).join('');
+  const chars = whole.split('');
+  for (const match of whole.matchAll(/"[^"]+"|“[^“”]+”/g)) {
+    chars[match.index] = '‘';
+    chars[match.index + match[0].length - 1] = '’';
+  }
+  const last = chars.length - 1;
+  if (/["“]/.test(chars[0] ?? '')) chars[0] = '';
+  if (/["”]/.test(chars[last] ?? '')) chars[last] = '';
+  let at = 0;
+  return runs.map(run => ({ ...run, text: chars.slice(at, (at += run.text.length)).join('') }));
+}
+
+/** `nestMarks` for a quote in one run. */
+export function nestedText(text: string): string {
+  return nestMarks([{ text }])[0].text;
+}
+
 /** Whether the whole text is one quotation, give or take closing punctuation. */
 export function isWholeQuote(parts: TextPart[]): boolean {
   return parts[0]?.quoted === true && parts.slice(1).every(part => !part.quoted && /^[\s.,;:]*$/.test(part.text));

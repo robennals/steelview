@@ -2369,6 +2369,11 @@ citations:
   digit, but the rounding must not change the point. The highlights must say
   what the phrase says: its place, period, measure and scope. If no quote does, change the claim to what the evidence says, or find
   the quote that says it; never leave a claim the highlights do not back.
+- **A card of quotes shows the same words picked out**, and cuts a quote
+  longer than 280 characters to the sentences around them. For a quote the
+  card shows but no citation of it names, give the words under the visual's
+  `highlights`, by quote id; a long quote with neither is shown whole, which
+  buries the point.
 - **A chart citation** (`href: "#chart-<id>/<observation>"`) names a chart a
   card shows, at an observation whose marks pick out what the claim reads off
   it. Use it for a claim about data that chart draws, instead of citing the
