@@ -25,7 +25,7 @@ position:
     - date: "2026-12-23"
       differs: "Doesn't make reopening the Strait of Hormuz a condition, though blockade supporters treat it as a main aim, and doesn't say whether to overthrow the government."
       approved: "\"In 'no iranian bomb' the bomb is the primary thing being argued for, so I'm not sure the straight matters that much. Where possible arguments should be simple and focused on the core point being made, and not wander out into related opinions that the same people might also hold.\""
-  textHash: "7ac897e86fa4"
+  textHash: "51061b657529"
 summary:
   verification:
     status: verified
@@ -412,7 +412,7 @@ cards:
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
     verification:
       status: verified
-      textHash: "929b66c9c99f"
+      textHash: "a2d9e3926f89"
       checkedAt: 2026-12-23
       notes:
         - 'Simplified (2026-12-23): cut what earlier cards already say: that the war hit weapons sites, that no inspector has seen the uranium since June 2025, and why enrichment matters. That the war stopped inspections moved to the card on inspectors.'

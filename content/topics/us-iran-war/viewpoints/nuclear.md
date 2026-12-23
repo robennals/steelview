@@ -86,4 +86,4 @@ The 2015 deal did hold Iran back until the US left it, but its cap on enrichment
 
 Once Iran does all this, the US should lift the blockade. If Iran then shuts inspectors out, the blockade should come back. And if there's credible evidence that Iran is enriching again or building a bomb, the US should strike before it can finish.
 
-This might not work. Pressure has taken years before. We are betting that Iran will want to sell its oil again before Americans tire of the cost. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.
+This might not work. Pressure has taken years before. We are betting that Iran will want to sell its oil again before Americans tire of paying more for gas. But lifting the blockade now would give up the pressure that helped get Iran to sign the June agreement.

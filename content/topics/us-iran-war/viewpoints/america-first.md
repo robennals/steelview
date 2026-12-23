@@ -41,7 +41,7 @@ Iran has threatened Americans in other ways, but we don't think any of those thr
 
 By the Pentagon's latest count, the war has cost $47 billion. That's nearly twice the figure it gave in April. Congress's budget office estimates that each further month of fighting would add $2–3 billion.
 
-The bill is still growing. In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war.
+In June, the administration asked Congress for $67.1 billion to pay the Pentagon for this war.
 
 ### Families are paying for the war at the gas pump
 

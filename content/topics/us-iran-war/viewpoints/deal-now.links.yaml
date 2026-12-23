@@ -21,7 +21,7 @@ position:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
       approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
-  textHash: "196e524bd0be"
+  textHash: "34b6d102a8a1"
 summary:
   verification:
     status: verified
@@ -265,9 +265,24 @@ cards:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight:
               - 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
+      - phrase: 'The June agreement also called for safe passage for ships'
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - 'The MOU requires the Government of the Islamic Republic of Iran to make arrangements using its best efforts for the safe passage of commercial vessels'
+      - phrase: it broke down within a month, after Iran attacked ships and the US struck back
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - These efforts led to my signing a Memorandum of Understanding (MOU) with the Government of the Islamic Republic of Iran on June 17, 2026.
+              - Despite this commitment, Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
+          - id: white-house-2026-war-powers-letter-july-7
+            highlight: I write to apprise you of military action commenced on July 7, 2026, against the Government of the Islamic Republic of Iran.
+          - id: isw-2026-ceasefire-effectively-ended
+            highlight: The US-Iran ceasefire has effectively ended
     verification:
       status: verified
-      textHash: "71e31e643b73"
+      textHash: "7ce95fce8fe8"
       checkedAt: 2026-12-23
       notes:
         - "Compared with its holders (2026-12-22): No single holder found asks for the whole package: Boot supplies the first step, Davenport and Kimball the nuclear terms. The latter want a multi-year suspension (between Iran's 5 years and the 20 the US reportedly wants) and conditions on restarting; the card says only that Iran has paused enriching. Gavito gives some sanctions relief alongside the reopening rather than after it, wants only moderate nuclear concessions and a side commitment on missiles, and expects no lasting deal under this president."

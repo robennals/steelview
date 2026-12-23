@@ -42,7 +42,7 @@ Before the June 2025 strikes, inspectors had checked almost all of Iran's 60% ur
 
 Yes, the bombing slowed Iran down. One group of nuclear experts judges that Iran would now need more than a year to make a first bomb, up from months before the strikes.
 
-But under that deal, inspectors could visit every site they needed to, and check its uranium. They haven't seen it since the 2025 strikes.
+But under the 2015 deal, inspectors could visit every site they needed to, and check its uranium. They haven't seen it since the 2025 strikes.
 
 ### So the US should negotiate, and keep force as a last resort
 

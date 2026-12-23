@@ -25,7 +25,7 @@ position:
     - date: "2026-12-22"
       differs: "States its main point flatly, without \"probably\", though no source tests culture and institutions together as the main cause of success."
       approved: "\"It should keep it. That's the main point. And drop the probably, since it's the main point. And don't even mention land. Just say the primary determinent of a country's success is it's culture and institutions (which are deeply interwoven with it's culture).\""
-  textHash: "48a744160b39"
+  textHash: "6dbc76e6db04"
 summary:
   verification:
     status: verified
@@ -376,9 +376,11 @@ cards:
         quotes:
           - id: pew-2020-nigerian-christians-and-muslims-alike
             highlight: But in Nigeria, for example, acceptance of homosexuality is low among Christians and Muslims alike (6% and 8%, respectively).
+      - phrase: "Many Muslims would be affected"
+        href: "#chart-integration-by-country-of-birth/born-in-pakistan-bangladesh-mostly-muslim"
     verification:
       status: verified
-      textHash: "051fbc7c7e5c"
+      textHash: "e13b7c5eb77c"
       checkedAt: 2026-12-23
       notes:
         - 'Simplified (2026-12-23): cut that the government would set the limits, and that ministers can authorise others and use ethnic or national origin (Equality Act). Looser limits for close cultures are now implied by "tightest".'

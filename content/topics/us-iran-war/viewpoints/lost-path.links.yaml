@@ -195,7 +195,7 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: Iran, in a letter of 20 November 2025, informed the Director General that the Cairo agreement was “no longer valid and shall henceforth be regarded as terminated”.
-      - phrase: 'under that deal, inspectors could visit every site they needed to'
+      - phrase: 'under the 2015 deal, inspectors could visit every site they needed to'
         quotes:
           - id: iaea-2018-within-jcpoa-limits
             highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
@@ -203,7 +203,7 @@ cards:
         href: "#chart-inspections/stock-unaccounted-for"
     verification:
       status: verified
-      textHash: "aea2ebde3e36"
+      textHash: "432aa4ffb719"
       checkedAt: 2026-12-23
       notes:
         - 'Argue the point (2026-12-22): opens on the loss of inspections, not on what the strikes achieved.'

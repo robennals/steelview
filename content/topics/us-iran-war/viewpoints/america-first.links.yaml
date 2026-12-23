@@ -248,7 +248,7 @@ cards:
             highlight: This past June, the Administration requested $87.6 billion in supplemental appropriations, of which $67.1 billion was for DoD to pay for the conflict.
     verification:
       status: verified
-      textHash: "b1924c19a2be"
+      textHash: "03fa9b16fab2"
       checkedAt: 2026-12-23
       notes:
         - The Pentagon figures are running totals at two dates, not forecasts. CBO's monthly figure is a projection that depends on how intense the fighting is. Most of the Pentagon's September figure is replacing munitions.

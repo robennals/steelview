@@ -66,7 +66,9 @@ When a judge decided an asylum appeal in April to June 2026, the asylum seeker w
 
 ### So Britain should open safe routes, decide claims fairly, and let people work
 
-Britain should open more safe routes, with many more places than the hundreds the government now expects at first. It has done this before, for Ukrainians and Hong Kongers. It also ran a smaller scheme that resettled 22,157 people from 2014 to 2021, most of them Syrians. And it should let refugees bring their husbands, wives and children again.
+Britain should give refugees a safe way here, and give everyone who claims asylum a fair hearing.
+
+It should open more safe routes, with many more places than the hundreds the government now expects at first. It has done this before, for Ukrainians and Hong Kongers. It also ran a smaller scheme that resettled 22,157 people from 2014 to 2021, most of them Syrians. And it should let refugees bring their husbands, wives and children again.
 
 It should let people work while they wait, and spend what it takes to get decisions right first time and hear appeals quickly.
 

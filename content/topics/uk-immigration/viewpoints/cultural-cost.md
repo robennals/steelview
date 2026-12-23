@@ -83,6 +83,6 @@ The limits should be tightest for countries whose cultures differ most from Brit
 
 People with exceptional talent, such as leading scientists, doctors and founders of businesses, could still come from anywhere.
 
-The limits would go by outlook, not by race or religion. In Nigeria, for example, Christians and Muslims alike seldom accept homosexuality.
+Many Muslims would be affected, but the limits would go by outlook, not by race or religion. In Nigeria, for example, Christians and Muslims alike seldom accept homosexuality.
 
-Yes, this has real costs. Britain would collect less tax, and some people who would have done well here would be turned away. But we think Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.
+The limits do have real costs. Britain would collect less tax, and some people who would have done well here would be turned away. But we think Britain's culture is worth that price. Britain can still welcome people from everywhere, at a pace that gives them time to become part of it.

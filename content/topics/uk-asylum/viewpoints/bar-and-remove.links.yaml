@@ -341,6 +341,10 @@ cards:
             highlight: while remaining within the Refugee Convention
           - id: lord-wolfson-2025-refugee-convention-non-refoulement
             highlight: no contracting state may “expel or return (‘refouler’) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened
+      - phrase: removals are expensive
+        quotes:
+          - id: migration-observatory-2026-enforced-return-48800
+            highlight: Enforced returns cost an average of £48,800 in the 2024/25 financial year
     verification:
       status: verified
       textHash: "a47a29f5aa5d"
