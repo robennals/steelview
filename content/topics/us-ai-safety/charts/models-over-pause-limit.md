@@ -36,7 +36,7 @@ series:
             - {period: '2023', value: 4}
             - {period: '2024', value: 23}
             - {period: '2025', value: 33, status: provisional}
-        - name: With an estimate
+        - name: Models with a size estimate
           points:
             - {period: '2023', value: 4}
             - {period: '2024', value: 10}
@@ -57,7 +57,7 @@ series:
             - {period: '2023', value: 4}
             - {period: '2024', value: 19}
             - {period: '2025', value: 10, status: provisional}
-        - name: With an estimate
+        - name: Models with a size estimate
           points:
             - {period: '2023', value: 4}
             - {period: '2024', value: 6}
@@ -65,9 +65,9 @@ series:
             - {period: '2026', value: 8, status: provisional}
   source: epoch-2026-counts-limited-by-public-information
 observationMarks:
-  covers-models-already-out: {lines: ["Epoch's fuller list", With an estimate], from: '2023', to: '2026'}
+  covers-models-already-out: {lines: ["Epoch's fuller list", Models with a size estimate], from: '2023', to: '2026'}
   real-number-is-higher: {lines: ["Epoch's fuller list"], from: '2024', to: '2025'}
-  several-new-ones-a-year: {lines: [With an estimate], from: '2024', to: '2026'}
+  several-new-ones-a-year: {lines: [Models with a size estimate], from: '2024', to: '2026'}
 ---
 ## Observations {#models-over-pause-limit--observations-total-so-far}
 
