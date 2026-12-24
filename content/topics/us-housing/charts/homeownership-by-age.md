@@ -10,14 +10,10 @@ series:
   coverage:
     from: 1964-03
     to: 2026-09
-    note: The overall rate starts in 1964 and rates by age in 1994. Each quarter is placed at its last month. For the last three quarters of 2002 and 2003, overall rates in the age table look swapped against the main table, so rates by age may be too.
+    note: The overall rate starts in 1964 and rates by age in 1994. Each quarter is placed at its last month. For the last three quarters of 2002 and 2003, overall rates in the age table look swapped against the main table, so rates by age may be too. A lapse in federal funding stopped the October 2025 survey, so the last quarter of 2025 rests on November and December alone.
   focus:
     from: 1994-03
     label: Since 1994
-  breaks:
-  - period: 2025-12
-    label: October not surveyed
-    note: A lapse in federal funding stopped the October 2025 survey, so the last quarter of 2025 rests on November and December alone.
   source: census-2026-homeownership-by-age
   readings:
   - id: young-and-old
