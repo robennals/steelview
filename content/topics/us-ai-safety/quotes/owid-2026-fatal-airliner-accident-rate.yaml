@@ -1,0 +1,15 @@
+quote: |-
+  Fatal accidents, hijacking incidents and numbers of fatalities are based on airliners of 14+ passengers, and do not include corporate jet and military transport accidents. …
+
+  Calculated by dividing the number of fatal accidents, from the Aviation Safety Network, by the number of worldwide departures, from the World Bank's World Development Indicators, and multiplying by 1,000,000.
+
+  Entity | Year | Fatal accidents per million commercial flights
+  World | 1970 | 6.4561877
+  World | 2022 | 0.4779941
+stance: "supports"
+question: "What made other dangerous technologies safe?"
+title: "Fatal airliner accidents per million commercial flights (data from the Aviation Safety Network and the World Bank)"
+url: "https://ourworldindata.org/grapher/fatal-airliner-accidents-per-million-flights"
+fileUrl: "https://ourworldindata.org/grapher/fatal-airliner-accidents-per-million-flights.csv?v=1&csvType=full&useColumnShortNames=false"
+publisher: "Our World in Data"
+date: "2026"

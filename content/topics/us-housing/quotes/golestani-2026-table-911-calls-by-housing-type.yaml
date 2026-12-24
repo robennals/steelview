@@ -1,0 +1,14 @@
+quote: |-
+  Panel A: Point Estimates (Pct. Change) | 0.15 Miles | 0.25 Miles | 0.50 Miles
+  Supportive Housing | 30.26** | 16.99 | 13.41
+  S.E. | (11.15) | (9.06) | (8.23)
+  Non-Supportive Housing | 7.30** | 2.16 | 1.51
+  S.E. | (2.65) | (1.70) | (2.01)
+  Market-Rate MFH | 9.99*** | 3.76* | 2.08
+  S.E. | (2.49) | (1.56) | (1.79)
+stance: supports
+title: "Affordable Housing Construction and Local Public Safety: Evidence from Los Angeles, Table 2"
+url: "https://aria-golestani.github.io/pdfs/Housing_and_Crime.pdf"
+publisher: "Aria Golestani, Taylor Mackay and Matthew B. Ross (working paper)"
+date: '2026-06-09'
+quoteUnit: "%"

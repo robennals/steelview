@@ -1,0 +1,9 @@
+quote: |-
+  The explorer only shows models where we have estimates to visualize, e.g. for training compute, parameter count, or dataset size. While we do our best to collect as much information as possible about the models in our databases, this process is limited by the amount of publicly available information from companies, labs, researchers, and other organizations.
+stance: "complicates"
+title: "Data on AI Models (Notable AI models)"
+url: "https://epoch.ai/data/ai-models"
+fileUrl: "https://epoch.ai/data/notable_ai_models.csv"
+publisher: "Epoch AI"
+date: "2026-12-23"
+question: "Which AI would the ban bill pause?"

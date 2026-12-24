@@ -1,0 +1,178 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Cap rent increases across the country, build public homes whose rents stay at a quarter of income, and make big investors give up family houses."
+  holders:
+    - who: "Sen. Tina Smith and Rep. Alexandria Ocasio-Cortez, Homes Act"
+      date: "2024-09"
+      url: "https://ocasio-cortez.house.gov/media/press-releases/us-senator-tina-smith-and-congresswoman-ocasio-cortez-introduce-homes-act"
+      words: "Cap rents for units financed under the Act at 25% of a household's adjusted gross income"
+    - who: "Mark Paul, PERI, University of Massachusetts Amherst"
+      date: "2026"
+      url: "https://peri.umass.edu/publication/national-rent-control/"
+      words: "federal policymakers should work to advance national rent control"
+    - who: "Sen. Jeff Merkley, HOPE for Homeownership Act"
+      date: "2025-02-27"
+      url: "https://www.merkley.senate.gov/?p=21556"
+      words: "Houses should be homes for families, not profit centers for hedge funds"
+  textHash: "67f6dea2326a"
+summary:
+  verification:
+    status: verified
+    textHash: "3226386ab1f5"
+    checkedAt: 2026-12-24
+    notes:
+      - "That nobody can do without a home, and that a home is therefore a right, are values. The poorest renters are card 2, the power to charge more is card 1's reasoning, and the three remedies are the conclusion's."
+cards:
+  - heading: "Nearly half of renters pay more than they can afford"
+    visual:
+      cite: "#chart-renters-over-30-percent/half-pay-over-30"
+      kind: series
+      title: "Renters paying over 30% of income"
+    citations:
+      - phrase: "That's 22.7 million households over the line, the most ever recorded"
+        quotes:
+          - id: harvard-jchs-2026-record-number-of-burdened-renters
+            highlight:
+              - "The number of cost-burdened renters hit a record high for the fourth consecutive year in 2024 at 22.7 million renter households"
+      - phrase: "Among renters earning $45,000 to $75,000, nearly half are now over the line too"
+        quotes:
+          - id: harvard-jchs-2026-burdens-climb-the-income-scale
+            highlight:
+              - "The share of burdened renters earning between $45,000 and $74,999 increased by 9.5 percentage points to 49 percent between 2019 and 2024."
+    verification:
+      status: verified
+      textHash: "b7f6098af687"
+      checkedAt: 2026-12-24
+      notes:
+        - "A record number, not a record share: the text says the share was higher in 2011 (50.7% against 49.4%)."
+        - "The last paragraph is reasoning about what makes homes different from other goods, not a finding."
+  - heading: "Most of the poorest renters can't find a home they can afford"
+    visual:
+      cite: "#chart-affordable-homes-for-poorest-renters/every-state-short,gap-closes-up-the-scale"
+      kind: barChart
+      title: "Homes the poorest renters can afford"
+    citations:
+      - phrase: "What they can afford usually doesn't cover the cost of running a home, let alone building one"
+        quotes:
+          - id: nlihc-2026-private-market-cannot-house-the-poorest
+            highlight:
+              - "The private market on its own cannot produce or maintain housing at rents that extremely low-income renters can afford. Affordable rents for these households generally do not cover development costs and operating expenses."
+    verification:
+      status: verified
+      textHash: "08e3c043c82d"
+      checkedAt: 2026-12-24
+      notes:
+        - "At 35 homes for every 100 households, at most about a third can be housed at a rent they can afford. That many higher up still stretch is card 1's burden figures."
+        - "The coalition behind the figures campaigns for more housing spending. It also says new high-rent homes may help poorer renters indirectly, through a chain of moves; whether that reaches the poorest is a crux."
+        - "A shortfall at these rents could also be closed by raising incomes or paying part of the rent."
+  - heading: "Big investors own many of the houses for rent in some cities"
+    visual:
+      cite: "#chart-big-investors-share-of-rental-houses/large-in-some-metros,small-nationally"
+      kind: barChart
+      title: "Rental homes owned by big investors"
+    citations:
+      - phrase: "Counting apartments as well, that's 10% of all the homes for rent in Atlanta"
+        href: "#chart-big-investors-share-of-rental-houses/large-in-some-metros"
+      - phrase: "Across the whole country it's only 3 or 4% of rented houses"
+        quotes:
+          - id: urban-institute-2023-investors-own-3-8-percent-nationally
+            highlight:
+              - "the total institutional ownership share is 3.8 percent"
+      - phrase: "A government review found studies in which big investors may have pushed up prices and rents, though it said that data on tenants is limited"
+        quotes:
+          - id: gao-2024-investors-may-have-raised-prices-and-rents
+            highlight:
+              - "institutional investors may have contributed to increasing home prices and rents"
+              - "information on these investors’ effects on homeownership opportunities and tenants (e.g., eviction rates) was unclear because data are limited"
+      - phrase: "From January 2027, a new law will stop investors with 350 or more houses from buying most others. But it doesn't make them sell any that they already have"
+        quotes:
+          - id: latham-2026-road-act-stops-big-investors-buying-houses
+            highlight:
+              - "entities with investment control of 350 or more single-family homes — are prohibited from purchasing single-family homes (excluding manufactured homes) unless a purchase qualifies for a statutory exception"
+              - "The law does not include any requirement for large institutional investors to divest or sell single-family homes"
+              - "will take effect on January 7, 2027"
+    verification:
+      status: verified
+      textHash: "8d47241dc1d8"
+      checkedAt: 2026-12-24
+      notes:
+        - "The weakest step: the national share is small, and the same review says investors helped steady neighborhoods after the 2008 crisis. It stays because holders ask for it."
+        - "The chart shows 3.2% for the companies its metro rows count; every big owner together comes to 3.8%."
+  - heading: "Rent caps help people stay in their homes"
+    visual:
+      cite: "#chart-what-rent-control-studies-find/rents-fall-tenants-stay,supply-usually-falls,quality-falls"
+      kind: compositionBar
+      title: "What studies of rent control find"
+    citations:
+      - phrase: "The review's author says that's partly because they were more secure"
+        quotes:
+          - id: kholodilin-2022-tenants-stay-longer
+            highlight:
+              - "lower residential mobility can be explained by a higher tenure stability"
+              - "Hence, tenants remain longer in the same dwellings, which increases their satisfaction"
+    verification:
+      status: verified
+      textHash: "ed7bf5524a10"
+      checkedAt: 2026-12-24
+      notes:
+        - "The counts and the costs are on the chart. The review was published by a British free-market think tank, which makes its findings for tenants more telling; it counts studies without weighing them."
+        - "The author also says that staying put can partly mean being unable to move."
+  - heading: "Some rich countries keep far more homes out of the market"
+    visual:
+      cite: "#chart-social-housing-share/us-half-the-average,largest-in-europe"
+      kind: barChart
+      title: "Social housing by country"
+    citations:
+      - phrase: "In almost every country studied, tenants with subsidized rents are less likely to be overstretched than people who rent privately"
+        quotes:
+          - id: oecd-2025-subsidized-tenants-less-overburdened
+            highlight:
+              - "In almost all countries, people living in subsidised rental dwellings are less likely to be overburdened by housing costs than people living in privately rented dwellings, often by a significant margin."
+      - phrase: "Most have shrunk as a share of homes"
+        quotes:
+          - id: oecd-2025-social-housing-share-has-shrunk
+            highlight:
+              - "has decreased in 18 out of 25 OECD countries over the past decade"
+      - phrase: "England has 1.34 million households on its waiting lists"
+        quotes:
+          - id: mhclg-2025-1-34-million-on-england-waiting-lists
+            highlight:
+              - "There were 1.34 million households on local authority housing registers (commonly known as waiting lists) at 31 March 2025."
+    verification:
+      status: verified
+      textHash: "4384ca284ac0"
+      checkedAt: 2026-12-24
+      notes:
+        - "Fourteen of the countries on the chart have less than America, which is why the heading says 'some'. The share says nothing by itself about rents overall."
+        - "The answer on waiting lists is reasoning."
+  - heading: "So cap rents, build public homes and keep big investors out"
+    citations:
+      - phrase: "America's public housing has been underfunded for years, and needs billions of dollars of repairs"
+        quotes:
+          - id: nahro-2025-repair-backlog-about-90-billion
+            highlight:
+              - "these developments have suffered from chronic underfunding for years"
+              - "the Capital Fund backlog has grown to approximately $90 billion in 2024"
+      - phrase: "Montgomery County, Maryland is using a $100 million public loan fund to build more than 3,000 homes, with at least 30% kept for people on lower incomes"
+        quotes:
+          - id: naco-2026-montgomery-county-builds-3000-homes
+            highlight:
+              - "Montgomery County, Md. is using a $100 million revolving loan fund to develop more than 3,000 affordable housing units across the county."
+              - "At least 30% of units in projects the fund finances must be income-restricted"
+      - phrase: "It costs less because the county doesn't ask for the big profits that private investors want"
+        quotes:
+          - id: naco-2026-montgomery-county-builds-3000-homes
+            highlight:
+              - "Replacing high-cost private equity, which typically demands a 15% to 20% return, with public capital that only requires a 5% or lower return, saves millions of dollars during the construction phase."
+    verification:
+      status: verified
+      textHash: "1ee747ec7f84"
+      checkedAt: 2026-12-24
+      notes:
+        - "Compared with its holders: Paul asks for national rent control, the Homes Act for a public developer and rents at 25% of income, and Merkley's bill taxes funds that don't sell their houses within ten years."
+        - "Two published totals for public housing repairs conflict ($90 billion and $169 billion), so the text says 'billions'."
+        - "The HOPE Act's text says nothing about sitting tenants, and neither do its backers' statements we read, so the card says that the plan leaves it open. That Montgomery County's homes don't reach the poorest by themselves is reasoning from the 30% share for lower incomes."
+        - "The outline's suggestion D, leading with public building, is not adopted."

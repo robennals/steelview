@@ -1,0 +1,19 @@
+quote: |-
+  FHFA House Price Index, all-transactions, United States, not seasonally adjusted
+  Year | Quarter 1 | Quarter 2 | Quarter 3 | Quarter 4
+  1975 | 59.72 | 60.71 | 60.96 | 61.97
+  1976 | 62.64 | 65.14 | 66.21 | 66.89
+  1990 | 165.26 | 165.96 | 166.97 | 166.32
+  2006 | 368.59 | 372.38 | 375.43 | 379.29
+  2012 | 309.85 | 308.43 | 312.53 | 314.99
+  2021 | 483.12 | 509.93 | 538.29 | 556.63
+  2022 | 576.84 | 613.91 | 623.12 | 616.39
+  2025 | 688.12 | 698.28 | 702.65 | 707.39
+  2026 | 711.92 | 720.02 | 723.22 | 
+stance: supports
+title: FHFA House Price Index datasets
+url: https://www.fhfa.gov/data/hpi/datasets
+fileUrl: https://www.fhfa.gov/hpi/download/monthly/hpi_master.csv
+localFile: datasets/fhfa.gov/hpi_master.csv
+publisher: Federal Housing Finance Agency
+date: 2026-11

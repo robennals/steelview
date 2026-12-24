@@ -71,7 +71,7 @@ export type LabelPosition = 'right' | 'left' | 'above' | 'below' | 'above-right'
 /** In the order they are tried. */
 export const LABEL_POSITIONS: LabelPosition[] = ['right', 'left', 'above', 'below', 'above-right', 'above-left', 'below-right', 'below-left'];
 
-export type LabelInput = { id: string; label: string; cx: number; cy: number; highlight?: boolean };
+export type LabelInput = { id: string; /** Null for a point that is drawn but not labelled. */ label: string | null; cx: number; cy: number; highlight?: boolean };
 
 export type PlacedLabel = {
   id: string;
@@ -93,7 +93,7 @@ export function labelBox(label: string, labelSize: number): { width: number; hei
 /** The gap between a point's edge and its label. */
 const LABEL_GAP = 3;
 
-function candidate(point: LabelInput, position: LabelPosition, geometry: ScatterGeometry): Omit<PlacedLabel, 'id' | 'crowded'> {
+function candidate(point: LabelInput & { label: string }, position: LabelPosition, geometry: ScatterGeometry): Omit<PlacedLabel, 'id' | 'crowded'> {
   const { width, height } = labelBox(point.label, geometry.labelSize);
   const d = geometry.pointRadius + LABEL_GAP;
   // Diagonals sit on the corner of the point's square, so they clear it
@@ -145,7 +145,7 @@ function clampInto(box: Box, plot: Box): Box {
 }
 
 /**
- * A label for every point, beside it and clear of the others. Each point
+ * A label for every point that has one, beside it and clear of the others. Each point
  * tries right, left, above, below, then the four diagonals, and takes the
  * first that stays inside the plot and touches no placed label and no other
  * point. Highlighted points choose first, then the rest from left to right,
@@ -158,7 +158,8 @@ export function placeLabels(points: LabelInput[], geometry: ScatterGeometry): Pl
   const plot = plotBox(geometry);
   const r = geometry.pointRadius;
   const pointBoxes = new Map(points.map(point => [point.id, { x: point.cx - r, y: point.cy - r, width: 2 * r, height: 2 * r }]));
-  const order = [...points].sort((a, b) =>
+  const labelled = points.filter((point): point is LabelInput & { label: string } => point.label !== null);
+  const order = [...labelled].sort((a, b) =>
     Number(Boolean(b.highlight)) - Number(Boolean(a.highlight)) || a.cx - b.cx || a.id.localeCompare(b.id),
   );
   const placed = new Map<string, PlacedLabel>();
@@ -185,7 +186,7 @@ export function placeLabels(points: LabelInput[], geometry: ScatterGeometry): Pl
     placed.set(point.id, { id: point.id, ...best, crowded: true });
   }
 
-  return points.map(point => {
+  return labelled.map(point => {
     const label = placed.get(point.id);
     if (!label) throw new Error(`No label placed for ${point.id}`);
     return label;
@@ -194,7 +195,8 @@ export function placeLabels(points: LabelInput[], geometry: ScatterGeometry): Pl
 
 /* --------------------------------------------------------------- layout */
 
-export type ScatterLayoutPoint = { id: string; cx: number; cy: number; label: PlacedLabel };
+/** `label` is null for a point given no label to print. */
+export type ScatterLayoutPoint = { id: string; cx: number; cy: number; label: PlacedLabel | null };
 
 export type ScatterLayout = {
   geometry: ScatterGeometry;
@@ -216,7 +218,7 @@ export type ScatterLayoutAxis = ScatterScaleOptions & { format: (value: number) 
  * share them; only positions, label thinning and label placement differ.
  */
 export function layoutScatter(
-  points: Array<{ id: string; label: string; x: number; y: number; highlight?: boolean }>,
+  points: Array<{ id: string; label: string | null; x: number; y: number; highlight?: boolean }>,
   axes: { x: ScatterLayoutAxis; y: ScatterLayoutAxis },
   variant: SeriesVariant,
 ): ScatterLayout {
@@ -234,7 +236,7 @@ export function layoutScatter(
   const labelOffset = zeroIndex >= 0 ? zeroIndex % geometry.valueLabelEvery : 0;
 
   const plotted = points.map(point => ({ ...point, cx: toX(point.x), cy: toY(point.y) }));
-  const labels = placeLabels(plotted, geometry);
+  const labels = new Map(placeLabels(plotted, geometry).map(label => [label.id, label]));
 
   return {
     geometry,
@@ -248,6 +250,6 @@ export function layoutScatter(
     })),
     xZero: x0 < 0 && x1 > 0 ? toX(0) : null,
     yZero: y0 < 0 && y1 > 0 ? toY(0) : null,
-    points: plotted.map((point, i) => ({ id: point.id, cx: point.cx, cy: point.cy, label: labels[i] })),
+    points: plotted.map(point => ({ id: point.id, cx: point.cx, cy: point.cy, label: labels.get(point.id) ?? null })),
   };
 }

@@ -1,0 +1,12 @@
+quote: |-
+  A model may reach evaluation thresholds before mitigations at appropriate levels are ready. If this happens, we would put on hold further deployment or development, or implement additional protocols (such as the implementation of more precise early warning evaluations for a given CCL) to ensure models will not reach CCLs without appropriate security mitigations, and that models with CCLs will not be deployed without appropriate deployment mitigations.
+stance: "supports"
+position: "Earlier promise"
+context: "Its first safety policy. A “CCL” is a Critical Capability Level"
+title: "Frontier Safety Framework, Version 1.0"
+url: "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf"
+date: "2024-05"
+speaker: "Google DeepMind"
+role: "Maker of Gemini"
+question: "Have the AI companies kept their promises to pause?"
+publisher: "Google DeepMind"

@@ -1,0 +1,9 @@
+quote: |-
+  Air transport, registered carrier departures worldwide
+stance: "supports"
+question: "What made other dangerous technologies safe?"
+title: "Air transport, registered carrier departures worldwide (IS.AIR.DPRT), World Development Indicators"
+url: "https://data.worldbank.org/indicator/IS.AIR.DPRT"
+fileUrl: "https://api.worldbank.org/v2/country/WLD/indicator/IS.AIR.DPRT?format=json&per_page=100"
+publisher: "World Bank"
+date: "2026"

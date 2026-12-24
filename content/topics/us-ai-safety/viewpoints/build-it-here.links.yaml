@@ -1,0 +1,166 @@
+# The agent's half of this viewpoint: what backs each claim, the visual each card
+# shows, and whether each passage has been checked. The text is in the .md file.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Congress should set one light national standard for AI that overrides state AI laws that conflict with it."
+  holders:
+    - who: "Sen. Ted Cruz"
+      date: "2025-09-16"
+      url: "https://www.meritalk.com/articles/sen-cruz-pushes-federal-ai-law-warns-of-state-patchwork/"
+      words: "We need one clear federal standard, because having contradictory standards from every state and every city ensures failure"
+    - who: "President Trump, executive order"
+      date: "2025-12-11"
+      url: "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/"
+      words: "there is a minimally burdensome national standard — not 50 discordant State ones"
+    - who: "Zac Moffatt, Leading the Future"
+      date: "2026-04-06"
+      url: "https://www.foxnews.com/politics/ai-backed-super-pac-expands-multiple-gop-primaries-claiming-early-wins"
+      words: "pro-innovation candidates who understand the need for a national regulatory framework on AI"
+  textHash: "46633da08165"
+summary:
+  verification:
+    status: verified
+    textHash: "39357b783f45"
+    checkedAt: 2026-12-24
+    notes:
+      - "'Healthier' is card 1, 'richer' card 2, both as 'can'. 'A growing mix' is card 4's count of bills and laws."
+cards:
+  - heading: "AI is already helping hospitals save lives"
+    visual:
+      cite: "#chart-hospital-ai-alerts-deaths/us-trial-third-fewer,taiwan-trial-sixth-fewer"
+      kind: estimateRange
+      title: "Hospital deaths when AI warns the staff"
+    citations:
+      - phrase: "thanks to better medicine, public health and living standards"
+        quotes:
+          - id: our-world-in-data-2023-why-people-live-longer
+            highlight:
+              - "This remarkable shift results from advances in medicine, public health, and living standards."
+      - phrase: "One review covered ten trials of warning tools in intensive care, five of them with AI. Only two found fewer deaths"
+        quotes:
+          - id: icu-review-2026-most-trials-show-no-clear-benefit
+            highlight:
+              - "Ten RCTs were included"
+              - "Five trials evaluated AI-based interventions"
+              - "Two trials reported reductions in mortality"
+              - "most studies showed no consistent effects on clinical outcomes"
+    verification:
+      status: verified
+      textHash: "5f81025d8e2f"
+      checkedAt: 2026-12-24
+      notes:
+        - "The text says these are not chatbots. It does not claim that rules on the biggest models would have stopped them."
+  - heading: "AI helps people get more done at work"
+    visual:
+      cite: "#chart-ai-at-work-trials/most-trials-found-gains,support-15-percent"
+      kind: estimateRange
+      title: "What AI did to people's work in trials"
+    citations:
+      - phrase: "the least experienced gained the most"
+        quotes:
+          - id: brynjolfsson-2025-support-agents-15-percent
+            highlight:
+              - "Less experienced and lower-skilled workers improve both the speed and quality of their output"
+      - phrase: "the work was better"
+        quotes:
+          - id: noy-zhang-2023-writing-40-percent-faster
+            highlight:
+              - "output quality rose by 18%"
+      - phrase: "AI slowed down expert programmers in one early test"
+        quotes:
+          - id: metr-2025-ai-slowed-expert-developers
+            highlight:
+              - "allowing AI actually increases completion time by 19%"
+      - phrase: "another study found no effect so far on pay"
+        quotes:
+          - id: humlum-2025-no-effect-on-pay-or-hours
+            highlight:
+              - "we estimate precise null effects on earnings and recorded hours"
+      - phrase: "the length of the software tasks that AI can do has doubled about every four months"
+        quotes:
+          - id: metr-2026-task-length-doubling-131-days
+            highlight:
+              - "The post-2023 doubling-time is 131 days"
+    verification:
+      status: verified
+      textHash: "352cbbe296b0"
+      checkedAt: 2026-12-24
+      notes:
+        - "Cut: that new technology has always taken decades to show up in output. No quote supports it. The Kenyan trial with no average gain is on the chart."
+  - heading: "China is only months behind America in AI"
+    visual:
+      cite: "#chart-us-china-ai-gap/months-not-years,nearly-level-in-january-2025,gap-wider-by-end-of-2026"
+      kind: series
+      title: "How far China's best AI trails America's"
+    citations:
+      - phrase: "every model that set a new record since 2023 was American"
+        quotes:
+          - id: epoch-2026-china-trails-by-seven-months
+            highlight:
+              - "Since 2023, every model at the frontier of AI capabilities, as measured by the Epoch Capabilities Index, has been developed in the United States."
+    verification:
+      status: verified
+      textHash: "97745cab2bfb"
+      checkedAt: 2026-12-24
+      notes:
+        - "The yearly averages are on the chart. That rules could cost the lead is marked 'we think': the lead held while state laws rose, and a crux carries that."
+  - heading: "AI companies face a growing mix of state rules"
+    visual:
+      cite: "#chart-state-ai-bills/company-rules-doubled"
+      kind: series
+      title: "State AI bills and laws"
+    citations:
+      - phrase: "state lawmakers introduced 210 bills on how companies build or use AI. In 2026, they introduced 587. The number that became law rose from 25 to 47"
+        quotes:
+          - id: fpf-2026-narrower-count-of-state-ai-bills
+            highlight:
+              - "FPF tracked 587 AI-related bills, compared with 210 in 2025, while enactments rose from 25 to 47"
+              - "legislation with direct or indirect implications for private sector AI development and deployment"
+      - phrase: "Most bills fail"
+        quotes:
+          - id: fpf-2026-narrower-count-of-state-ai-bills
+            highlight:
+              - "approximately 8% of tracked bills becoming law"
+      - phrase: "only three states regulate the makers of the most powerful AI"
+        quotes:
+          - id: fpf-2026-three-states-regulate-frontier-builders
+            highlight:
+              - "Building on California’s SB 53 and New York’s RAISE Act from 2025"
+              - "with Illinois becoming the only state to enact a new frontier model law"
+      - phrase: "the number of new apps fell by almost half"
+        quotes:
+          - id: nber-2022-lost-apps-had-little-use-entry-halved
+            highlight:
+              - "Entry of new apps fell 47 percent after GDPR took effect."
+    verification:
+      status: verified
+      textHash: "6d70a0ea6b62"
+      checkedAt: 2026-12-24
+      notes:
+        - "Weakest card: no independent estimate of what state AI laws cost was found, so the harm to small firms is marked 'we think' and rests on a parallel from Europe. The text says Europe's was one law, not many."
+  - heading: "So set one light national standard for AI"
+    citations:
+      - phrase: "It should protect children and communities, as the president has asked"
+        quotes:
+          - id: trump-2025-one-national-standard
+            highlight:
+              - "children are protected, censorship is prevented, copyrights are respected, and communities are safeguarded"
+      - phrase: "one national standard for AI, and it should override state laws that conflict with it"
+        quotes:
+          - id: trump-2025-one-national-standard
+            highlight:
+              - "The resulting framework must forbid State laws that conflict with the policy set forth in this order."
+          - id: cruz-2025-one-clear-federal-standard
+            highlight:
+              - "We need one clear federal standard"
+      - phrase: "Most Americans worry more that government will do too little about AI than too much"
+        quotes:
+          - id: pew-2026-most-fear-too-little-ai-regulation
+            highlight:
+              - "2026 U.S. adults | 19 | 62 | 19"
+    verification:
+      status: verified
+      textHash: "9d5f302b9ca2"
+      checkedAt: 2026-12-24
+      notes:
+        - "Compared with its holders (2026-12-23): matches Cruz and the order. The Senate's 99-1 vote in July 2025 against blocking state AI laws is left out because no quote holds it; a hostile reader may raise it. 'Asks' was changed on 2026-12-23 from replacing the states' laws to overriding those that conflict, which is what the order says. The coordinator approved it provisionally: for the editor."

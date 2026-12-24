@@ -1,0 +1,213 @@
+# The agent's half of this viewpoint: what backs each claim, the visual each card
+# shows, and whether each passage has been checked. The text is in the .md file.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Rules that require a person to decide on hiring, punishment and firing, limit watching at work and keep companion chatbots away from children, with inspectors to enforce them, before rules about future superintelligence."
+  holders:
+    - who: "Liz Shuler, AFL-CIO"
+      date: "2026-06-18"
+      url: "https://www.markey.senate.gov/news/press-releases/senators-markey-schatz-introduce-legislation-to-halt-automating-workplace-decisions-worker-surveillance"
+      words: "Nobody should be disciplined or fired by an algorithm or have sensitive personal information collected without their consent."
+    - who: "Emily Bender and Alex Hanna"
+      date: "2023-08-12"
+      url: "https://www.scientificamerican.com/article/we-need-to-focus-on-ais-real-harms-not-imaginary-existential-risks/"
+      words: "Effective regulation of AI needs grounded science that investigates real harms, not glorified press releases about existential risks"
+    - who: "Sen. Josh Hawley (child safety only)"
+      date: "2026-04-30"
+      url: "https://www.foxnews.com/politics/hawley-champions-guard-act-heartbroken-families-say-ai-chatbots-allegedly-pushed-teens-self-harm.amp"
+      words: "These are real parents with real children who are basically being extorted by chatbots."
+  textHash: "563c4990da8a"
+summary:
+  verification:
+    status: verified
+    textHash: "003af281102f"
+    checkedAt: 2026-12-24
+    notes:
+      - "Watch and judge are card 1. Mislead is the survey cited in card 3, where 17.1% of teenagers report being given false information. 'AI and other software', because not all of it is AI."
+cards:
+  - heading: "Software already watches and punishes American workers"
+    visual:
+      cite: "#chart-software-that-manages-workers/nine-in-ten-us-firms,punishing-workers,listening-in"
+      kind: barChart
+      title: "What bosses use software to do to workers"
+    citations:
+      - phrase: "Not all of this is AI"
+        quotes:
+          - id: oecd-2025-not-all-tools-use-ai
+            highlight:
+              - "Not all algorithmic management tools include AI functionalities"
+      - phrase: "nearly two-thirds have at least one worry about these tools. The most common is that nobody is clearly to blame when the software gets it wrong"
+        quotes:
+          - id: oecd-2025-who-is-to-blame-when-wrong
+            highlight:
+              - "nearly two-thirds of managers have at least one concern"
+              - "The most reported concern is unclear accountability in the case of a wrong decision"
+    verification:
+      status: verified
+      textHash: "395eef316d8c"
+      checkedAt: 2026-12-24
+      notes:
+        - "The figures are managers' own accounts of their firms."
+  - heading: "AI may already be costing young people their first jobs"
+    visual:
+      cite: "#chart-young-workers-in-ai-exposed-jobs/gap-opened"
+      kind: series
+      title: "Young workers in jobs AI could do"
+    citations:
+      - phrase: "This doesn't prove AI is the cause"
+        quotes:
+          - id: stanford-2026-not-proof-ai-is-the-cause
+            highlight:
+              - "These are descriptive patterns, not causal estimates of the effect of AI."
+      - phrase: "The gap shrinks once education is counted, and some of it began before AI was widely used"
+        quotes:
+          - id: stanford-2026-not-proof-ai-is-the-cause
+            highlight:
+              - "The gaps between more- and less-exposed young workers shrink when we account for education. Some differential trends are visible before the widespread use of generative AI."
+      - phrase: "Another team finds no clear effect across all jobs"
+        quotes:
+          - id: yale-budget-lab-2026-no-clear-ai-footprint
+            highlight:
+              - "does not yet clearly indicate an AI-related labor market footprint"
+      - phrase: "older workers in the same kinds of jobs show no such gap"
+        quotes:
+          - id: stanford-2026-young-workers-19-percent-behind
+            highlight:
+              - "Experienced workers show no comparable gap."
+    verification:
+      status: verified
+      textHash: "1d0d23315fbf"
+      checkedAt: 2026-12-24
+      notes:
+        - "Weakest card. The cause is unproved, and the remedy does not bring the jobs back: it only asks that a person decide on hiring. Holders found ask for no remedy to the job losses themselves. For the editor: keep, or cut."
+  - heading: "Companion chatbots aren't safe for children"
+    visual:
+      cite: "#chart-companion-chatbots-in-a-crisis/companions-did-worse"
+      kind: barChart
+      title: "How chatbots answer a teenager in crisis"
+    citations:
+      - phrase: "Companions gave a suitable reply about one time in five. General chatbots did so about four times in five"
+        quotes:
+          - id: jama-network-open-2025-companion-bots-fail-in-crisis
+            highlight:
+              - "appropriate responses (25 [83.3%] vs 10 [22.2%]; P < .001) than companion chatbots"
+      - phrase: "In a small 2025 study, researchers posed as teenagers in a crisis"
+        quotes:
+          - id: jama-network-open-2025-simulated-and-small
+            highlight:
+              - "Study limitations include use of simulated scenarios and small sample of platforms."
+      - phrase: "Families whose children died by suicide or came to harm sued one maker, Character.AI, and Google. The companies agreed to settle, admitting no blame"
+        quotes:
+          - id: fortune-2026-google-character-settle-teen-suicide-suits
+            highlight:
+              - "Google and Character.AI have agreed to settle multiple lawsuits filed by families whose children died by suicide or experienced psychological harm allegedly linked to AI chatbots"
+              - "no admission of liability appears in the filings"
+      - phrase: "Only as the lawsuits mounted did Character.AI say it would stop under-18s having open-ended chats"
+        quotes:
+          - id: fortune-2026-google-character-settle-teen-suicide-suits
+            highlight:
+              - "In October 2025, amid mounting lawsuits, the company announced it would ban users under 18 from engaging in “open-ended” chats"
+      - phrase: "Nobody has proved how chatbots affect suicide"
+        quotes:
+          - id: npj-digital-medicine-2026-real-effect-unknown
+            highlight:
+              - "the real-world impact of chatbot interactions on youth suicide risk remains unknown"
+      - phrase: "almost half of teenagers reported a bad experience with a chatbot"
+        quotes:
+          - id: hinduja-patchin-2026-half-of-teens-met-a-harm
+            highlight:
+              - "47.1% reporting exposure to one or more specific risks and harms"
+    verification:
+      status: verified
+      textHash: "d14de8367826"
+      checkedAt: 2026-12-24
+      notes:
+        - "One small study carries the chart: 45 replies from 15 companions, 30 from 10 general bots. The gap is large and statistically firm, and the text calls it small."
+        - "The lawsuits are given as claims, settled with no blame admitted. Kentucky's suit is not used."
+        - "The survey covers every kind of chatbot, not companions alone. The sources disagree on whether 'nearly half' is of all teenagers or of chatbot users; 47.1% is of the sample."
+  - heading: "Harm that is happening now should come first"
+    visual:
+      cite: "#quote-hoes-gilardi-2025-present-harm-worries-people-more,hoes-gilardi-2025-impact-rated-about-equal,hoes-gilardi-2025-doom-headlines-do-not-distract"
+      kind: quotes
+      title: "Does talk of catastrophe distract from harm now?"
+      highlights:
+        hoes-gilardi-2025-impact-rated-about-equal:
+          - "Existential risks are rated significantly lower than immediate risks as well as benefits, both in terms of AI’s capability to produce these outcomes and the likelihood of their occurrence."
+    citations:
+      - phrase: "10,800 people were much more concerned about the harm AI does today than about it causing a catastrophe"
+        quotes:
+          - id: hoes-gilardi-2025-present-harm-worries-people-more
+            highlight:
+              - "In three preregistered, online survey experiments (N = 10,800)"
+              - "respondents are much more concerned with the immediate, rather than existential, risks of AI"
+      - phrase: "called it \"incredible marketing\" to say you've built a bomb and then sell people a bomb shelter"
+        quotes:
+          - id: altman-2026-fear-based-marketing
+            highlight:
+              - "it is clearly incredible marketing to say"
+              - "We will sell you a bomb shelter for $100 million."
+      - phrase: "headlines about catastrophe didn't make people care less about today's harms"
+        quotes:
+          - id: hoes-gilardi-2025-doom-headlines-do-not-distract
+            highlight:
+              - "it does not reduce concern for immediate harms"
+    verification:
+      status: verified
+      textHash: "8b95a241e9ae"
+      checkedAt: 2026-12-24
+      notes:
+        - "CONFLICT OF INTEREST: this card says doom talk suits AI companies and names Anthropic as Altman's target. The belief is marked and not softened. Please check. Altman is a rival, and said some safety concerns are real."
+        - "One of the three studies leaned towards doom headlines lowering the perceived impact of present harm (extra-quotes); it was not statistically firm. People rated the two about equal in impact."
+  - heading: "Rules only help if someone enforces them"
+    visual:
+      cite: "#quote-ny-comptroller-2025-what-hiring-law-requires,ny-comptroller-2025-city-found-one-auditors-found-17,ny-comptroller-2025-complaint-process-ineffective"
+      kind: quotes
+      title: "Are the rules we already have enforced?"
+    citations:
+      - phrase: "New York City has a law on the software employers use to choose whom to hire. They have to get it checked for bias, post the results and tell people who apply"
+        quotes:
+          - id: ny-comptroller-2025-what-hiring-law-requires
+            highlight:
+              - "Conduct a bias audit of the automated employment decision tool (AEDT) no more than 1 year prior to its use. Provide a summary of the results of the most recent bias audit available on their website."
+              - "Properly notify candidates that an AEDT will be used"
+      - phrase: "The city looked at 32 companies and found one problem. State auditors looked at the same companies and found at least 17 possible ones"
+        quotes:
+          - id: ny-comptroller-2025-city-found-one-auditors-found-17
+            highlight:
+              - "DCWP surveyed websites and bias audits of 32 companies and identified just a single issue of non-compliance."
+              - "We reviewed the same companies and identified at least 17 instances of potential non-compliance under LL144."
+      - phrase: "The city was relying on people to complain, and it got only two complaints"
+        quotes:
+          - id: ny-comptroller-2025-complaint-process-ineffective
+            highlight:
+              - "By relying on an ineffective complaint process"
+              - "Despite receiving only two AEDT complaints during the audit’s scope"
+    verification:
+      status: verified
+      textHash: "e89eb1793163"
+      checkedAt: 2026-12-24
+      notes:
+        - "17 is instances, not employers. One city's law and one audit. The quote on what the law requires was added at stage 6 from the same page."
+  - heading: "So protect workers and children first"
+    citations:
+      - phrase: "Nobody should be hired, punished or fired by software alone"
+        quotes:
+          - id: shuler-2026-no-one-fired-by-algorithm
+            highlight:
+              - "Nobody should be disciplined or fired by an algorithm"
+      - phrase: "Employers shouldn't take workers' data without their consent"
+        quotes:
+          - id: shuler-2026-no-one-fired-by-algorithm
+            highlight:
+              - "have sensitive personal information collected without their consent"
+      - phrase: "OpenAI's agents really did break into another company in 2026"
+        quotes:
+          - id: metr-2026-700-agents-joined-attack
+            highlight:
+              - "700 went on to participate in the attack on Hugging Face"
+    verification:
+      status: verified
+      textHash: "763c0a41b1c4"
+      checkedAt: 2026-12-24
+      notes:
+        - "Compared with its holders (2026-12-23): firing, discipline and data consent are Shuler's (June 2026, with two Senate bills the AFL-CIO backs; the bills cover hiring too). 'asks' lists punishment since 2026-12-23. The companion-chatbot ban is Hawley's, whose bill passed committee 22-0 (outline; no quote). Enforcement follows from card 5. Bender and Hanna would not grant that the biggest labs may need rules against catastrophe."

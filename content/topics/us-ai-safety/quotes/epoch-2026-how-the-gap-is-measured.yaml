@@ -1,0 +1,7 @@
+quote: |-
+  To quantify the gap on each day, we look at the ECI of the best Chinese model on that day, and then calculate how long it has been since the last time the leading US model was the same or worse than that score. We consider models to be the same performance if their scores are within 1 ECI point difference.
+stance: "complicates"
+title: "Chinese AI models have lagged the US frontier by 7 months on average since 2023"
+url: "https://epoch.ai/data-insights/us-vs-china-eci"
+publisher: "Epoch AI"
+date: "2026-01-02"

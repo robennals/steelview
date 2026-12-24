@@ -1,0 +1,50 @@
+quote: |-
+  Occupational Employment and Wage Statistics (OEWS) Tables
+
+  May 2025
+
+  - Occupation Profiles
+  - National (HTML) (XLSX)
+  - State (HTML) (XLSX)
+  - Metropolitan and nonmetropolitan area (HTML) (XLSX)
+
+  Annual median wage, May 2025 | Registered nurses | Police and sheriff’s patrol officers | Elementary school teachers
+  United States | $97,550 | $76,210 | $63,970
+  New York | $119,720 | $105,540 | $96,900
+  Los Angeles | $135,560 | $121,980 | $101,860
+  Chicago | $100,490 | $107,810 | $78,390
+  Dallas | $101,420 | $92,910 | $65,070
+  Houston | $99,830 | $74,570 | $64,500
+  Washington | $102,710 | $84,000 | $79,470
+  Philadelphia | $101,180 | $89,580 | $78,570
+  Miami | $91,380 | $79,840 | $58,300
+  Atlanta | $100,490 | $60,910 | $76,570
+  Boston | $106,180 | $78,180 | $98,060
+  Phoenix | $100,830 | $85,050 | $59,180
+  San Francisco | $186,610 | $132,000 | $101,860
+  Riverside | $133,940 | $101,870 | $98,520
+  Detroit | $97,280 | $78,450 | $65,210
+  Seattle | $128,260 | $115,120 | $102,920
+  Minneapolis | $103,040 | $97,190 | $79,730
+  San Diego | $139,520 | $110,400 | $97,000
+  Tampa | $85,470 | $75,710 | $60,120
+  Denver | $101,130 | $101,970 | $76,910
+  Baltimore | $99,550 | $76,530 | $76,400
+  St. Louis | $83,180 | $73,240 | $60,650
+  Orlando | $83,550 | $63,010 | $60,190
+  Charlotte | $90,620 | $63,190 | $58,680
+  San Antonio | $94,370 | $73,860 | $61,720
+  Portland | $130,310 | $97,200 | $82,330
+  Sacramento | $171,460 | $111,460 | $103,390
+  Pittsburgh | $82,370 | $83,190 | $76,550
+  Cincinnati | $83,650 | $80,410 | $64,740
+  Austin | $97,890 | $82,290 | $61,270
+  Las Vegas | $103,940 | $77,750 | $65,040
+context: "We laid out the rows from the Bureau’s data service, which gives one figure per area and occupation (codes 29-1141, 33-3051 and 25-2021)."
+stance: supports
+title: "Occupational Employment and Wage Statistics Tables, May 2025: annual median wage by metropolitan area"
+url: "https://www.bls.gov/oes/tables.htm"
+publisher: "US Bureau of Labor Statistics"
+date: '2026-05-15'
+fileUrl: "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+localFile: "datasets/api.bls.gov/oews-2025-median-wages-30-metros.json"

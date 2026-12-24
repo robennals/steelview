@@ -1,0 +1,205 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "States should override local bans on most kinds of housing: allow more homes in every neighborhood, legalize starter homes on small lots, and clear barriers to subsidized and market-rate homes alike."
+  holders:
+    - who: "YIMBY Action, Core Four platform (undated page)"
+      date: "2026"
+      url: "https://yimbyaction.org/core-four"
+      words: "Allow more housing in every neighborhood, especially historically affluent and exclusionary neighborhoods, removing barriers to both subsidized affordable and market rate housing"
+    - who: "Arthur Gailes, Brad Wilcox and Ed Pinto, AEI and the Institute for Family Studies"
+      date: "2026-08"
+      url: "https://ifstudies.org/report-brief/rings-to-roofs-part-i-one-million-homes-through-marriage"
+      words: "Legalizing starter homes is the single most important action local governments can take to improve housing affordability for young and working families."
+    - who: "Salim Furth, Emily Hamilton and Charles Gardner, Mercatus Center"
+      date: "2026-09-08"
+      url: "https://www.mercatus.org/research/policy-briefs/housing-reform-states-menu-options-2027"
+      words: "The fundamental cause of America’s housing shortage is restrictive local zoning that prevents builders from meeting housing demand. To counteract these restrictive tendencies, states can put guardrails around local zoning"
+  textHash: "19eec3c690a9"
+summary:
+  verification:
+    status: verified
+    textHash: "125b14b376a0"
+    checkedAt: 2026-12-24
+    notes:
+      - "That there are too few homes and that local rules are a big reason rest on cards 2 to 4; higher rents and homelessness on card 1; that lifting bans and building help on cards 5 to 7. Homelessness is the one other problem shown, so the summary names it: 'most problems are downstream' isn't supported."
+cards:
+  - heading: "High rents push more people into homelessness"
+    visual:
+      cite: "#chart-rents-and-homelessness-by-state/high-rent-more-homeless"
+      kind: scatterPlot
+      title: "Rent and homelessness, by state"
+    citations:
+      - phrase: "one study found that rising rents push it up a lot"
+        quotes:
+          - id: yun-2025-rising-rent-raises-homelessness
+            highlight:
+              - "I find that rent increases predict large increases in homelessness rates"
+      - phrase: "falling rents do little to reverse it"
+        quotes:
+          - id: yun-2025-rising-rent-raises-homelessness
+            highlight:
+              - "but decreases have little to no effect"
+    verification:
+      status: verified
+      textHash: "27d4771e9754"
+      checkedAt: 2026-12-24
+      notes:
+        - "The study is one author's working paper, so the text says 'one study'. The state pattern has a correlation of 0.58."
+        - "A disputed study of births was cut from this card: it was a second point, and ended on a doubt."
+        - "Left out as weaker: moving for work and wage inequality (Ganong and Shoag against Molloy, Smith and Wozniak)."
+  - heading: "America builds far fewer homes than it used to"
+    visual:
+      cite: "#chart-homes-completed-per-1000-people/low-since-2008,half-the-1970s-rate"
+      kind: series
+      title: "New homes completed in the US"
+    verification:
+      status: verified
+      textHash: "855f8a9dd655"
+      checkedAt: 2026-12-24
+      notes:
+        - "Every figure is on the chart: 9.9 in 1973, 4.4 in 2025, none from 2008 on at 5 or more, and six of 1968-2007 below 5 (1982, 1991, 1992, 1993, 1995 and 2007)."
+        - "The last sentence is reasoning. The chart can't say how many homes America is short."
+  - heading: "Most of the price rise came after two incomes became normal"
+    visual:
+      cite: "#chart-two-earner-families-and-home-prices/prices-rose-after-earners-peaked"
+      kind: series
+      title: "Two-earner families and home prices"
+    citations:
+      - phrase: "The one direct study we found saw no clear effect, but couldn't rule one out"
+        quotes:
+          - id: johnson-2014-no-clear-effect-of-two-earners-on-prices
+            highlight:
+              - "reveals no consistent significant causal effect of two earner households on housing prices, although the possibility of a positive effect cannot be ruled out"
+    verification:
+      status: verified
+      textHash: "04af589644d2"
+      checkedAt: 2026-12-24
+      notes:
+        - "The one popular theory this viewpoint answers, at the editor's request. The share peaked at 58.3% in 1989 and was 51.8% in 2025; real prices stood 22.1% above 1975 in 1989 and 125.7% in 2025, a rise of 85%. Part of the fall in the share is retirement, but leaving out families with no earner it has still slipped."
+        - "Prices rose about as fast a year before 1989 as since, and mostly after 1997, so the text claims only that most of the rise came later. That it isn't the main reason is marked 'we don't think'. 'May be part of the story' concedes what the study can't rule out."
+        - "Left out: an ageing population (older owners staying put is partly supported), big investors (partly supported, and argued by homes-not-profit), immigration and cheap credit (partial causes with their own viewpoints)."
+  - heading: "Local rules stop many homes being built"
+    visual:
+      cite: "#chart-ballot-votes-on-building-homes/voters-kept-limits,local-votes-split-evenly"
+      kind: barChart
+      title: "How people voted on building more homes"
+    citations:
+      - phrase: "it was illegal in many American cities to build anything but a detached house on 75% of the land set aside for homes"
+        quotes:
+          - id: new-york-times-2019-illegal-on-75-percent-of-residential-land
+            highlight:
+              - "It is illegal on 75 percent of the residential land in many American cities to build anything other than a detached single-family home."
+      - phrase: "One widely cited paper says they don't explain why home prices rose more in some cities than others"
+        quotes:
+          - id: nber-2025-supply-limits-do-not-explain-prices
+            highlight:
+              - "higher income growth predicts the same growth in house prices, housing quantity, and population regardless of a city’s estimated housing supply elasticity"
+      - phrase: "A 2026 Dallas Fed paper said those findings don't hold up"
+        quotes:
+          - id: dallas-fed-2026-supply-limits-do-explain-prices
+            highlight:
+              - "We show that their findings do not hold up— our evidence is that supply constraints do explain new housing supply and house prices across U.S. cities"
+    verification:
+      status: verified
+      textHash: "3ab3188600c7"
+      checkedAt: 2026-12-24
+      notes:
+        - "The 75% ran from 15% in New York to 94% in San Jose, so the text says some cities were much stricter. The quote was read in a full reprint, not on nytimes.com."
+        - "Coronado and Lakewood are on the chart, whose list leans to California. The 12 local votes split six each way; the two statewide ones are in the conclusion."
+  - heading: "When Auckland lifted its bans, it allowed far more homes"
+    visual:
+      cite: "#chart-auckland-homes-allowed-after-reform/doubled-after-reform"
+      kind: series
+      title: "New homes allowed in Auckland, before and after it lifted its bans"
+    citations:
+      - phrase: "made bigger buildings legal on about three-quarters of its land for homes"
+        quotes:
+          - id: greenaway-mcgrevy-2025-auckland-reform-doubled-permits
+            highlight:
+              - "Auckland, New Zealand upzoned approximately three-quarters of its residential land"
+      - phrase: "it was allowing about twice as many new homes as it would have without the change, one economist estimates"
+        quotes:
+          - id: greenaway-mcgrevy-2025-auckland-reform-doubled-permits
+            highlight:
+              - "the upzoning approximately doubled new dwelling permits per capita within five years of the reform becoming operational"
+      - phrase: "More than 90% of the homes allowed there get finished"
+        quotes:
+          - id: greenaway-mcgrevy-2025-over-90-percent-completed
+            highlight:
+              - "completions exceed 90%"
+      - phrase: "Two critics called an earlier study by the same economist flawed"
+        quotes:
+          - id: murray-helm-2023-the-auckland-myth
+            highlight:
+              - "The one study showing it did is methodologically flawed and contradicted by the data"
+      - phrase: "Others checked their case and found little in it"
+        quotes:
+          - id: donovan-maltman-2024-critics-have-little-merit
+            highlight:
+              - "we review these critiques and find them to have little to no merit"
+      - phrase: "the number of homes rose by only 0.8% in three to nine years"
+        quotes:
+          - id: stacy-2023-us-reforms-add-0-8-percent
+            highlight:
+              - "a statistically significant 0.8% increase in housing supply within three to nine years of reform passage"
+      - phrase: "Chicago loosened them only near train stations, and saw no extra homes in five years"
+        quotes:
+          - id: freemark-2019-chicago-no-new-building-in-five-years
+            highlight:
+              - "I find no impacts of the reforms, however, on the number of newly permitted dwellings over five years"
+    verification:
+      status: verified
+      textHash: "af8c249b8654"
+      checkedAt: 2026-12-24
+      notes:
+        - "The direct evidence that lifting bans gets homes built. The doubling is a comparison with a weighted blend of other New Zealand cities, in a 2025 working paper; the 2023 study the critics attacked is peer reviewed."
+        - "That wide reforms work and narrow ones don't is a reading of these cases, not a tested rule. Houston and Minneapolis were left out: the first has no comparison, and the Minneapolis authors credit something other than new supply."
+  - heading: "Rents leveled off in fast-growing areas that allowed more homes"
+    visual:
+      cite: "#chart-metro-building-and-rent-growth/more-building-smaller-rises,fast-builders-grew"
+      kind: scatterPlot
+      title: "New homes allowed and rent increases, by metro area"
+    citations:
+      - phrase: "Since then, rents and home prices have usually risen least there"
+        href: "#chart-metro-building-and-rent-growth/home-prices-too"
+      - phrase: "Rents rose about as much where most was built as where least was"
+        href: "#chart-metro-building-and-rent-growth/not-over-ten-years"
+    verification:
+      status: verified
+      textHash: "271ba6283201"
+      checkedAt: 2026-12-24
+      notes:
+        - "The equal ten-year rise is stated in full, and so is the end of the boom. The heading says where rents leveled off, not that building did it. Correlation -0.71 for rents and -0.68 for prices since June 2023; -0.07 and 0.16 over ten years; -0.42 for rents after allowing for the earlier jump and population growth."
+        - "The answer to the ten-year result is population: the 27 metros that allowed most grew 9.7% on average from 2020 to 2025, the 27 that allowed least 0.4%. What rents would have done otherwise is marked 'we think'."
+        - "The Austin figures count permits, not finished homes."
+  - heading: "New apartments usually lower rents next door"
+    visual:
+      cite: "#chart-new-buildings-and-nearby-rents/three-studies-find-falls,minneapolis-cheapest-rose"
+      kind: estimateRange
+      title: "What a new building does to rents next door"
+    verification:
+      status: verified
+      textHash: "bf296119312e"
+      checkedAt: 2026-12-24
+      notes:
+        - "Every figure is on the chart. Averaged over all buildings, the Minneapolis study found no effect. The studies compare the block with homes farther away, so they don't measure a citywide effect."
+  - heading: "So states should lift the bans and let people build"
+    citations:
+      - phrase: "voters in California and Massachusetts turned down statewide plans to make building easier"
+        quotes:
+          - id: ballotpedia-2026-california-prop-45-rejected
+            highlight:
+              - "No | 56.49%"
+          - id: ballotpedia-2026-massachusetts-small-lots-narrowly-rejected
+            highlight:
+              - "No | 50.34%"
+    verification:
+      status: verified
+      textHash: "a5047a33f9cd"
+      checkedAt: 2026-12-24
+      notes:
+        - "Compared with its holders: YIMBY Action asks for homes in every neighborhood and an end to barriers to subsidized and market-rate homes; AEI and IFS ask for small-lot starter homes; Mercatus asks states to act. YIMBY Action's subsidies and tenant protections are left out as not core."
+        - "California's Proposition 45 was about speeding up environmental reviews, not zoning. The bullets are the remedy, and why towns say no is reasoning, so neither is cited."

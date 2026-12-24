@@ -65,11 +65,13 @@ for (const variant of ['narrow', 'wide'] as const) {
     const { geometry: g, points } = layoutScatter(SEVEN, axes, variant);
     const r = g.pointRadius;
     for (const point of points) {
+      assert.ok(point.label, `${point.id} is labelled`);
       const { box } = point.label;
       assert.equal(point.label.crowded, false, `${point.id} found a free position`);
       assert.ok(box.x >= g.left && box.y >= g.top && box.x + box.width <= g.left + g.plotWidth && box.y + box.height <= g.top + g.plotHeight, `${point.id} label inside`);
       for (const other of points) {
         if (other === point) continue;
+        assert.ok(other.label, `${other.id} is labelled`);
         assert.ok(!overlaps(box, other.label.box), `${point.id} label clear of ${other.id} label`);
         assert.ok(!overlaps(box, { x: other.cx - r, y: other.cy - r, width: 2 * r, height: 2 * r }), `${point.id} label clear of ${other.id} point`);
       }

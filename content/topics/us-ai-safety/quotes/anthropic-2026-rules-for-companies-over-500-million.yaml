@@ -1,0 +1,13 @@
+quote: |-
+  When a model poses risks of this kind, the government should have the legal authority to block or deter its deployment—beyond what exists in current law or in existing proposals in Congress—with civil penalties tied to global annual revenue that escalate with repeated violations. Frontier AI developers should have to test these models, be transparent to the public about their findings, submit them to independent evaluation, and maintain a robust security program.
+  These rules should apply only to models trained using more than 10²⁵ floating-point operations (FLOPs), developed by companies earning more than $500M in AI-related revenue or spending more than $1 billion on AI R&D.
+speaker: "Anthropic"
+role: "Maker of Claude"
+context: "Its proposal for a national law"
+question: "Do AI companies talk up the danger to win rules that suit them?"
+position: "The answer"
+stance: "contests"
+title: "Policy on the AI Exponential: Advanced AI Framework"
+url: "https://www.anthropic.com/policy-on-the-ai-exponential/aaif"
+publisher: "Anthropic"
+date: "2026"

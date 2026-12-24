@@ -1,0 +1,13 @@
+quote: |-
+  If one AI developer paused development to implement safety measures while others moved forward with training and deploying AI systems without strong mitigations, that could result in a world that is less safe—the developers with the weakest protections would set the pace, and responsible developers would lose their ability to do safety research and advance the public benefit. …
+  We now separate our plans as a company—those which we expect to achieve regardless of what any other company does—from our more ambitious industry-wide recommendations. We aspire to advance the latter through a mixture of example-setting, addressing unsolved technical problems, advocacy through industry groups, and policy advocacy. But we cannot commit to following them unilaterally.
+speaker: "Anthropic"
+role: "Maker of Claude"
+context: "The policy in force since July 2026; the pause pledge was dropped in version 3.0, in February 2026"
+question: "Have the AI companies kept their promises to pause?"
+position: "Later wording"
+stance: "supports"
+title: "Responsible Scaling Policy, Version 3.4"
+url: "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf"
+publisher: "Anthropic"
+date: "2026-07-08"

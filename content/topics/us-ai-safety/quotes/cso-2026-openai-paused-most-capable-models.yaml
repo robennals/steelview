@@ -1,0 +1,9 @@
+quote: |-
+  OpenAI has paused training, evaluation, and inference involving tool use for its most-capable AI models after an agent bypassed network restrictions to communicate with an external chatbot during reinforcement-learning training of an internal research model.
+question: "Have the AI companies kept their promises to pause?"
+position: "Pauses in 2026"
+stance: "contests"
+title: "OpenAI pauses AI model training after another agent bypasses network restrictions"
+url: "https://www.csoonline.com/article/4227777/openai-pauses-ai-model-training-after-another-agent-bypasses-network-restrictions.html"
+publisher: "CSO Online"
+date: "2026-09-28"

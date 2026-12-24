@@ -1,0 +1,12 @@
+quote: |-
+  A model flagged by an alert threshold may be assessed to pose risks for which readily available mitigations (including but not limited to those described below) may not be sufficient. If this happens, the response plan may involve putting deployment or further development on hold until adequate mitigations can be applied.
+stance: "supports"
+position: "Later wording"
+context: "Version 2.0 of the policy"
+title: "Frontier Safety Framework, Version 2.0"
+url: "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/updating-the-frontier-safety-framework/Frontier%20Safety%20Framework%202.0.pdf"
+date: "2025-02"
+speaker: "Google DeepMind"
+role: "Maker of Gemini"
+question: "Have the AI companies kept their promises to pause?"
+publisher: "Google DeepMind"
