@@ -1628,9 +1628,14 @@ nobody holds is not a steelman, however easy it is to defend.
 - **The editor approves every such change,** and it is recorded in
   `approvedDeviations`, in the editor's words. If the usual position has a cost,
   first try conceding it briefly and saying why it is worth paying.
-- **Stay on the core point.** A viewpoint about stopping an Iranian bomb doesn't
-  need its supporters' views on shipping. Leave out related opinions that the
-  same people hold; a crux may be broader.
+- **Stay on this topic.** A viewpoint talks only about what its topic covers,
+  even if a bill it backs goes further or its supporters want other things too.
+  Back the part that belongs here: "Congress should pass the SAVE America Act's
+  rules on citizenship and ID", not its limits on mail voting, which have their
+  own topic.
+- **Stay on the core point.** Within the topic, leave out related opinions that
+  the same people hold. A viewpoint about stopping an Iranian bomb doesn't need
+  its supporters' views on shipping. A crux may be broader.
 
 The links file records this in `position`: what the viewpoint asks for, two or
 three real holders with their own words, and any departure the editor has
@@ -2195,6 +2200,15 @@ should be able to say what the heading was. So:
   real costs that its supporters accept, in a sentence or two, and say what
   outweighs them. Leaving them out looks evasive; setting them out in detail is
   the rival viewpoints' job.
+
+**When in doubt, choose the simpler text.** It has to pass two tests, and beyond
+them detail is a cost:
+
+1. Everything it says is true, or qualified as far as the evidence needs
+   ("probably", "may").
+2. Any obvious counter-argument that a reader from another side will likely know
+   is mentioned briefly, with a reasonable reason why it doesn't defeat the
+   point.
 
 Cutting concessions is not a license to mislead. Everything the step says must
 still be true, backed by its evidence, and what holders of the view really
