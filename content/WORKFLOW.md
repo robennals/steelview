@@ -814,6 +814,8 @@ be.
     that bad?";
   - a concession or list of costs longer than a sentence or two, or an opinion
     its supporters hold that the core point doesn't need: say what to cut;
+  - anything outside the topic, such as other parts of a bill the viewpoint
+    backs: say what to cut. Leaving those parts out is not a fault;
   - a source named in the sentence where the citation could carry it;
   - a claim the cited quotes or the card's chart do not show;
   - a card with a visual over 120 words: say where to split it or what its
