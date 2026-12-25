@@ -16,12 +16,12 @@ position:
       date: "2026-04-06"
       url: "https://www.foxnews.com/politics/ai-backed-super-pac-expands-multiple-gop-primaries-claiming-early-wins"
       words: "pro-innovation candidates who understand the need for a national regulatory framework on AI"
-  textHash: "46633da08165"
+  textHash: "26c0109a6d2c"
 summary:
   verification:
     status: verified
     textHash: "39357b783f45"
-    checkedAt: 2026-12-24
+    checkedAt: 2026-12-25
     notes:
       - "'Healthier' is card 1, 'richer' card 2, both as 'can'. 'A growing mix' is card 4's count of bills and laws."
 cards:
@@ -31,12 +31,7 @@ cards:
       kind: estimateRange
       title: "Hospital deaths when AI warns the staff"
     citations:
-      - phrase: "thanks to better medicine, public health and living standards"
-        quotes:
-          - id: our-world-in-data-2023-why-people-live-longer
-            highlight:
-              - "This remarkable shift results from advances in medicine, public health, and living standards."
-      - phrase: "One review covered ten trials of warning tools in intensive care, five of them with AI. Only two found fewer deaths"
+      - phrase: "Of ten trials in one review, five of them testing AI, only two found fewer deaths"
         quotes:
           - id: icu-review-2026-most-trials-show-no-clear-benefit
             highlight:
@@ -46,10 +41,11 @@ cards:
               - "most studies showed no consistent effects on clinical outcomes"
     verification:
       status: verified
-      textHash: "5f81025d8e2f"
-      checkedAt: 2026-12-24
+      textHash: "7deac02507d8"
+      checkedAt: 2026-12-25
       notes:
         - "The text says these are not chatbots. It does not claim that rules on the biggest models would have stopped them."
+        - "Cut for length (2026-12-24): why people live longer than they used to. The review covers warning tools in intensive care, which the chart's Subtleties say."
   - heading: "AI helps people get more done at work"
     visual:
       cite: "#chart-ai-at-work-trials/most-trials-found-gains,support-15-percent"
@@ -76,22 +72,23 @@ cards:
           - id: humlum-2025-no-effect-on-pay-or-hours
             highlight:
               - "we estimate precise null effects on earnings and recorded hours"
-      - phrase: "the length of the software tasks that AI can do has doubled about every four months"
+      - phrase: "it is improving fast"
         quotes:
           - id: metr-2026-task-length-doubling-131-days
             highlight:
               - "The post-2023 doubling-time is 131 days"
     verification:
       status: verified
-      textHash: "352cbbe296b0"
-      checkedAt: 2026-12-24
+      textHash: "0474ac82039e"
+      checkedAt: 2026-12-25
       notes:
         - "Cut: that new technology has always taken decades to show up in output. No quote supports it. The Kenyan trial with no average gain is on the chart."
+        - "'Improving fast' rests on METR's test: the length of software tasks AI can do has doubled about every four months since 2023."
   - heading: "China is only months behind America in AI"
     visual:
-      cite: "#chart-us-china-ai-gap/months-not-years,nearly-level-in-january-2025,gap-wider-by-end-of-2026"
+      cite: "#chart-chinese-and-open-ai-gap/months-not-years,gap-wider-by-end-of-2026"
       kind: series
-      title: "How far China's best AI trails America's"
+      title: "How far Chinese and open AI models trail the best"
     citations:
       - phrase: "every model that set a new record since 2023 was American"
         quotes:
@@ -100,28 +97,18 @@ cards:
               - "Since 2023, every model at the frontier of AI capabilities, as measured by the Epoch Capabilities Index, has been developed in the United States."
     verification:
       status: verified
-      textHash: "97745cab2bfb"
-      checkedAt: 2026-12-24
+      textHash: "28aa9039876e"
+      checkedAt: 2026-12-25
       notes:
         - "The yearly averages are on the chart. That rules could cost the lead is marked 'we think': the lead held while state laws rose, and a crux carries that."
+        - "Cut for length (2026-12-24): DeepSeek coming within two months in January 2025, on the latest scores. Epoch's own study put the smallest gap at four months."
   - heading: "AI companies face a growing mix of state rules"
     visual:
       cite: "#chart-state-ai-bills/company-rules-doubled"
       kind: series
       title: "State AI bills and laws"
     citations:
-      - phrase: "state lawmakers introduced 210 bills on how companies build or use AI. In 2026, they introduced 587. The number that became law rose from 25 to 47"
-        quotes:
-          - id: fpf-2026-narrower-count-of-state-ai-bills
-            highlight:
-              - "FPF tracked 587 AI-related bills, compared with 210 in 2025, while enactments rose from 25 to 47"
-              - "legislation with direct or indirect implications for private sector AI development and deployment"
-      - phrase: "Most bills fail"
-        quotes:
-          - id: fpf-2026-narrower-count-of-state-ai-bills
-            highlight:
-              - "approximately 8% of tracked bills becoming law"
-      - phrase: "only three states regulate the makers of the most powerful AI"
+      - phrase: "Only three states regulate the makers of the most powerful AI"
         quotes:
           - id: fpf-2026-three-states-regulate-frontier-builders
             highlight:
@@ -132,15 +119,22 @@ cards:
           - id: nber-2022-lost-apps-had-little-use-entry-halved
             highlight:
               - "Entry of new apps fell 47 percent after GDPR took effect."
+      - phrase: "States passed 25 laws on how companies build or use AI in 2025, and 47 in 2026"
+        quotes:
+          - id: fpf-2026-narrower-count-of-state-ai-bills
+            highlight:
+              - "while enactments rose from 25 to 47"
+              - "legislation with direct or indirect implications for private sector AI development and deployment"
     verification:
       status: verified
-      textHash: "6d70a0ea6b62"
-      checkedAt: 2026-12-24
+      textHash: "8e4452c23343"
+      checkedAt: 2026-12-25
       notes:
         - "Weakest card: no independent estimate of what state AI laws cost was found, so the harm to small firms is marked 'we think' and rests on a parallel from Europe. The text says Europe's was one law, not many."
+        - "Cut for length (2026-12-24): that bills rose from 210 to 587 and about 8% became law; the chart shows both counts. Also that many different laws could be worse than Europe's one."
   - heading: "So set one light national standard for AI"
     citations:
-      - phrase: "It should protect children and communities, as the president has asked"
+      - phrase: "should protect children and communities, as the president has asked"
         quotes:
           - id: trump-2025-one-national-standard
             highlight:
@@ -160,7 +154,8 @@ cards:
               - "2026 U.S. adults | 19 | 62 | 19"
     verification:
       status: verified
-      textHash: "9d5f302b9ca2"
-      checkedAt: 2026-12-24
+      textHash: "8811525fc0d9"
+      checkedAt: 2026-12-25
       notes:
         - "Compared with its holders (2026-12-23): matches Cruz and the order. The Senate's 99-1 vote in July 2025 against blocking state AI laws is left out because no quote holds it; a hostile reader may raise it. 'Asks' was changed on 2026-12-23 from replacing the states' laws to overriding those that conflict, which is what the order says. The coordinator approved it provisionally: for the editor."
+        - "Cut for length (2026-12-24): that a light standard may be weaker than some states would like."

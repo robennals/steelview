@@ -189,3 +189,47 @@ own figure, not a published table. They match every value the paper prints.
 8. **`build`, local rules.** The dispute is in the middle, shorter. The step ends on
    the votes, and says the side wanting more homes won six of the 12 local ones.
 9. **Links.** Phrases and visuals match; every changed passage was stamped again.
+
+## Rob's review of the pull request, 2026-12-24
+
+**Argument.** Every card is now 75 words or fewer, and every conclusion about 90.
+- `build`: seven cards, strongest first. "Local rules" and "Auckland" are one card,
+  on the Auckland chart. Homelessness moved from first to sixth.
+- `our-neighborhoods`: the two safety cards are one, on the safer-cities chart.
+- `homes-not-profit`: big investors moved to last before the conclusion, because
+  it is the weakest step.
+- `fewer-people`: same order.
+- `cheap-credit`: "Cheaper loans" and "Government backing" are one card, and so are
+  "Homeownership has barely risen" and "Rising prices reward owners".
+
+**Caveats moved, not lost.** Each is in its card's `notes:`, under "Moved here from
+the text". The ones that matter most:
+- `build`: the NBER and Dallas Fed papers disagree on whether limits explain prices;
+  part of the recent calm in rents is a boom ending; voters in California and
+  Massachusetts turned down statewide plans; the study of two incomes found no
+  clear effect but couldn't rule one out.
+- `our-neighborhoods`: among cities with similar incomes, crime has no clear link
+  to home prices; 41% of buyers insisted on neighbors who look like them.
+- `homes-not-profit`: public housing needs large repairs; nobody has said what
+  happens to tenants of funds made to sell; Germany, Canada and Japan have less.
+- `fewer-people`: rent growth slowed while arrivals peaked and rose after they fell.
+  The text still says that rents haven't followed arrivals closely.
+- `cheap-credit`: the Treasury staff's 28%; ownership might have been lower without help.
+
+**Charts merged.**
+- `homes-completed-per-1000-people` and `arrivals-and-new-homes` are now
+  `new-homes-and-arrivals`, with four views.
+- `homeownership-by-age` and `home-wealth-by-age` are now `homes-by-age-of-owner`,
+  with five views. New observation: the overall rate against 1964.
+- `what-home-buyers-will-not-give-up` moved to `extra-charts/`.
+
+**Merges refused.** A chart has one time axis for every view.
+- `rents-arrivals-and-apartments` starts in 2016. On an axis from 1968 its monthly
+  line would fill about a sixth of the plot.
+- `two-earner-families-and-home-prices` runs from 1947 by year, and
+  `fed-mortgage-bonds-and-home-prices` from 2000 by month. The Fed chart would be
+  squeezed into a third of the plot, and its eight Fed events would appear on the
+  earners' view. The two also use different price indexes.
+- `mortgage-rates-and-price-growth` is on no card, and has the same axis problem.
+
+- **After the restructure:** the zoning card's heading says lifting the bans "can work", not "works", since it rests mainly on one disputed estimate; `homes-not-profit`'s conclusion opens with a sentence, as a card of text must.

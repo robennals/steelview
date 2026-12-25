@@ -7,8 +7,9 @@ tags: [USA, Technology]
 # The first chart shows how big the issue is; together they represent every viewpoint.
 previewCharts:
   - chart: ai-task-length
-  - chart: ozone-with-and-without-treaty
-  - chart: us-china-ai-gap
-  - chart: open-closed-ai-gap
-  - chart: software-that-manages-workers
+  - chart: companion-chatbots-in-a-crisis
+  - chart: chinese-and-open-ai-gap
+    reading: months-behind
+  - chart: hospital-ai-alerts-deaths
+  - chart: fear-of-too-little-ai-regulation
 ---

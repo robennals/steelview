@@ -166,3 +166,47 @@ for the editor, with the default used meanwhile. Audit corrections come first.
 - **Crux candidate:** whether punishing misuse afterwards is enough when a
   released model can't be recalled.
   → **Done.** Merged into `few-hands-or-many`.
+
+## Rob's review of the pull request
+
+Rob asked for the strongest points first, fewer and combined charts, on-topic
+previews and much shorter cards. Every caveat cut from a card is in that card's
+`notes:` in its links file, under "Cut for length (2026-12-24)".
+
+**Changes to the argument**
+
+- `ban-superintelligence`: opens on the agents that broke the rules, then the
+  shutdown test, then longer jobs. Google DeepMind's changed promise left the
+  text; its quotes stay on the card's list. Anthropic's lapse still comes first.
+- `guardrails`: opens on dangerous skills. The breast-screening and flying cards
+  are now one, "Strict safety lets us keep the good AI can do". Self-copying
+  tests and models that spot tests left the text. Y2K is half a sentence.
+- `build-it-here`: same order, shorter.
+- `keep-it-open`: concentration now comes before heavy rules. Microsoft's request
+  for licenses, Altman's 2023 request and the companies' size limits left the text.
+- `harms-now`: the workplace-software card is gone and its chart is in
+  `extra-charts/`. Order: chatbots, first jobs, hiring software, priority. `asks`
+  no longer limits watching at work, so it asks for less than Shuler does. **For Rob.**
+- The hiring card says "software", not "AI". The auditors' page never says AI.
+
+**Caveats that left a card's text and matter most**
+
+- Today's AI isn't able to escape human control (`ban-superintelligence`).
+- The Institute found no AI copying itself unprompted (`guardrails`).
+- Yale finds no clear effect of AI across all jobs (`harms-now`).
+- Doom headlines didn't lower concern about present harm (`harms-now`), cut with
+  the belief it answered; the quote is the second on the card.
+- The gap for open models was wider in 2026 than in 2025 (`keep-it-open`).
+- Most Republicans' worry about too little regulation (`guardrails`), and that a
+  light standard may be weaker than some states want (`build-it-here`).
+
+**Charts**
+
+- `us-china-ai-gap` and `open-closed-ai-gap` → `chinese-and-open-ai-gap`. The best
+  US model and the best of any kind had the same score at all 40 shared dates, so
+  they are one line. The 7- and 6-month reference lines are now only in observations.
+- `countries-with-nuclear-weapons` and `nuclear-tests-by-year` →
+  `nuclear-weapons-since-1938`, four views.
+- To `extra-charts/`: `software-that-manages-workers`, `breast-screening-with-ai`.
+
+- **After the restructure:** the concession that today's AI can't escape human control is back in `ban-superintelligence`, card 3; the hiring card names AI, from the city's own rule (`dcwp-2023-hiring-rule-covers-ai`).
