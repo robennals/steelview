@@ -1,0 +1,8 @@
+quote: |-
+  Since January 2026, the most capable open-weight models have lagged frontier closed models by an average of four months in the Epoch Capabilities Index (ECI), our aggregate measure of model capability. The average ECI gap was 8 points, similar to the gap between GPT-5 and GPT-5.5.
+stance: "supports"
+title: "Open models lag state-of-the-art closed models by 4 months"
+url: "https://epoch.ai/data-insights/open-closed-eci-gap"
+fileUrl: "https://epoch.ai/data/benchmark_data.zip"
+publisher: "Epoch AI"
+date: "2026-05-29"

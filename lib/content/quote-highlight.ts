@@ -103,12 +103,13 @@ export function markPassages(quote: string, passages: readonly string[]): QuoteP
 }
 
 /** A quote longer than this, in characters, is cut to its key sentences on a card. */
-const CARD_QUOTE_LENGTH = 280;
+const CARD_QUOTE_LENGTH = 200;
 
 /**
  * A long quote cut, for a card, to the sentences holding its key passages, in
- * the source's own words, with `…` for each run of sentences left out. A quote
- * short enough to read whole, or with no key passage, is returned as it is.
+ * the source's own words, with `…` for each run of sentences left out. If those
+ * sentences are still long, only the passages themselves are kept. A quote short
+ * enough to read whole, or with no key passage, is returned as it is.
  */
 export function quoteExcerpt(parts: QuotePart[]): QuotePart[] {
   const quote = parts.map(part => part.text).join('');
@@ -130,7 +131,18 @@ export function quoteExcerpt(parts: QuotePart[]): QuotePart[] {
     kept.push(...pieces);
   }
   if (skipped && !endsInGap()) kept.push({ text: '…', key: false });
-  return merge(kept.map(({ text, key }) => ({ text: text.replace(/\s+/g, ' '), key })));
+  const tidy = merge(kept.map(({ text, key }) => ({ text: text.replace(/\s+/g, ' '), key })));
+  return tidy.reduce((length, part) => length + part.text.length, 0) > CARD_QUOTE_LENGTH ? keyPassages(tidy) : tidy;
+}
+
+/** A quote's key passages alone, with `…` for what is left out between and around them. */
+function keyPassages(parts: QuotePart[]): QuotePart[] {
+  const last = parts.length - 1;
+  return parts.map((part, i) => {
+    // Punctuation or a space between two passages leaves nothing out.
+    if (part.key || !/[\p{L}\p{N}…]/u.test(part.text)) return part;
+    return { text: i === 0 ? '… ' : i === last ? ' …' : ' … ', key: false };
+  });
 }
 
 /** The runs of a quote that fall between two offsets in it. */

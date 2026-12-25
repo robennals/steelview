@@ -8,8 +8,8 @@ tags: [USA, Voting]
 # viewpoint with a strong chart it relies on. See AUTHORING.md, "Home-page preview charts".
 previewCharts:
   - chart: registrants-found
-  - chart: documents-held
-  - chart: id-and-early-voting-2025
   - chart: us-rules-2026
+  - chart: id-and-early-voting-2025
+  - chart: documents-held
   - chart: pew-2011-baseline
 ---

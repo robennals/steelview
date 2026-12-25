@@ -1,0 +1,21 @@
+quote: |-
+  New privately owned housing units completed, annual, thousands of units
+  Year | Total | 1 unit | 2 to 4 units | 5 units or more
+  1968 | 1,319.8 | 858.6 | 77.4 | 383.6
+  1973 | 2,100.5 | 1,197.2 | 123.5 | 779.8
+  1991 | 1,090.8 | 837.6 | 36.8 | 216.6
+  2006 | 1,979.4 | 1,654.5 | 40.8 | 284.2
+  2011 | 584.9 | 446.6 | 8.4 | 129.9
+  2012 | 649.2 | 483.0 | 8.7 | 157.6
+  2019 | 1,255.1 | 903.2 | 9.0 | 342.9
+  2022 | 1,390.5 | 1,022.0 | 9.4 | 359.1
+  2023 | 1,448.8 | 998.9 | 11.7 | 438.3
+  2024 | 1,626.9 | 1,018.6 | 16.6 | 591.7
+  2025 | 1,488.5 | 1,004.8 | 16.0 | 467.7
+stance: supports
+title: 'New Residential Construction: housing units completed'
+url: https://www.census.gov/construction/nrc/data/series.html
+fileUrl: https://www.census.gov/construction/nrc/xls/comps_cust.xlsx
+localFile: datasets/census.gov/comps_cust.xlsx
+publisher: US Census Bureau and HUD
+date: '2026-12-17'

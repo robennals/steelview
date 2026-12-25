@@ -1,0 +1,34 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: building-and-rents
+  needed:
+    - measure: An estimate of what more building does to rents across a whole US metro, separated from the growth that draws builders there
+      why: Comparing metros gives a strong link since mid-2023 and none over ten years. The studies that isolate cause look only at the blocks around a new building, so none settles how far building lowers rents citywide.
+    - measure: The effect of building limits on home prices, on a method both sides of the dispute accept
+      why: Two Federal Reserve papers using similar data reach opposite answers, and neither has been through peer review.
+- area: neighborhoods-and-local-control
+  needed:
+    - measure: A published study of home values and crime across cities that allows for residents' incomes
+      why: Homes cost more in safer cities, but the gap disappears in this site's own calculation once incomes are allowed for. An outside study would show whether buyers pay for safety or for richer neighbors.
+    - measure: A national poll asking whether states or towns should decide what gets built
+      why: The five polls found cover single states or regions, and each used different words. The answers flip with the wording.
+    - measure: A full count of local votes on building homes, including those outside California
+      why: The votes charted lean heavily to California, so they cannot show how often US residents vote against more building.
+- area: renters-landlords-and-public-housing
+  needed:
+    - measure: Large investors' share of rental houses by metro, year by year
+      why: The figures found are for one date, so they cannot show whether rents or prices rose faster where investors were buying.
+    - measure: The current cost of the repairs US public housing needs, from one official survey
+      why: Published totals run from about $90 billion to $169 billion and count different things, so no single figure can be given for what saving these homes would cost.
+    - measure: Social housing as a share of all homes, by country and year, with one consistent US figure
+      why: The OECD gives two dates per country, and its own tables disagree on whether the US share rose or fell after 2010.
+    - measure: Homes affordable and available to the poorest renters, by state, over several years
+      why: The state table covers one year, so it cannot show which states are closing the gap.
+- area: people-households-and-credit
+  needed:
+    - measure: The effect of the fall in arrivals since 2025 on rents nationally
+      why: Arrivals fell in every large metro, so comparing metros cannot show what the nationwide fall did.
+    - measure: The effect of two-earner families on home prices, with a margin of error small enough to settle it
+      why: The one direct study finds no clear effect but cannot rule one out, and the share of two-earner families peaked before most of the price rise.
+    - measure: Whether older owners staying in their homes, or voting against building, raises prices
+      why: Older people hold a growing share of home value, but that does not show they make homes dearer for others.

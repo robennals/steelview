@@ -1,0 +1,17 @@
+quote: |-
+  Mortgage-backed securities held outright, week ending, millions of dollars
+
+  2009-12-30 | 908,257
+  2014-10-29 | 1,717,888
+  2020-02-26 | 1,371,843
+  2022-04-27 | 2,715,012
+  2025-11-26 | 2,053,665
+  2026-12-16 | 1,869,402
+context: "Rows picked from the weekly series RESPPALGASMO_N.WW"
+stance: "supports"
+title: "Factors Affecting Reserve Balances (H.4.1): mortgage-backed securities"
+url: "https://www.federalreserve.gov/releases/h41/current/"
+fileUrl: "https://www.federalreserve.gov/datadownload/Choose.aspx?rel=H41"
+localFile: "datasets/federalreserve.gov/FRB_H41.zip"
+publisher: "Federal Reserve Board"
+date: "2026-12-17"

@@ -1,0 +1,9 @@
+quote: |-
+  Approximately 21.8 people out of every 10,000 experienced homelessness nationwide in 2025, but the homelessness rate varies substantially by state. Mississippi had the lowest rate, at 4.2 people per 10,000, while New York’s rate was more than 17 times that — 72.8 per 10,000. … States with more expensive rent tend to have higher homelessness rates. Homeless population per 10,000 people (2025) and median gross rent (2024) for each state and Washington, DC Homelessness data reflects a point-in-time count conducted in January 2025.
+stance: supports
+title: Which states have the highest and lowest rates of homelessness?
+url: https://usafacts.org/articles/which-states-have-the-highest-and-lowest-rates-of-homelessness/
+fileUrl: https://datawrapper.dwcdn.net/PrREa/6/dataset.csv
+localFile: datasets/datawrapper.dwcdn.net/usafacts-homelessness-rent-by-state-2025.csv
+publisher: USAFacts, from HUD and Census Bureau data
+date: '2026-07-15'

@@ -1,0 +1,13 @@
+quote: |-
+  Intercensal estimates of the resident population, United States
+  July 1 | Population
+  2000 | 282,162,411
+  2005 | 295,516,599
+  2010 | 309,349,689
+stance: supports
+title: 'National Intercensal Tables: 2000–2010'
+url: https://www.census.gov/data/tables/time-series/demo/popest/intercensal-2000-2010-national.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/national/us-est00int-tot.csv
+localFile: datasets/www2.census.gov/us-est00int-tot.csv
+publisher: US Census Bureau
+date: 2011-09

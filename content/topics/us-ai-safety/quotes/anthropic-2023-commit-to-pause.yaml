@@ -1,0 +1,12 @@
+quote: |-
+  Anthropic’s commitment to follow the ASL scheme thus implies that we commit to pause the scaling and/or delay the deployment of new models whenever our scaling ability outstrips our ability to comply with the safety procedures for the corresponding ASL.
+speaker: "Anthropic"
+role: "Maker of Claude"
+context: "Its first safety policy. “ASL” is its AI Safety Levels"
+question: "Have the AI companies kept their promises to pause?"
+position: "Earlier promise"
+stance: "supports"
+title: "Anthropic’s Responsible Scaling Policy, Version 1.0"
+url: "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf"
+publisher: "Anthropic"
+date: "2023-09-19"

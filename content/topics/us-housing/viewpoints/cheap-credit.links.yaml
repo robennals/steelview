@@ -1,0 +1,130 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "The Federal Reserve should cut its mortgage bonds faster and for good, and the government should gradually back a smaller share of mortgages and stop backing loans for expensive homes."
+  holders:
+    - who: "John Gibbs, Heritage Foundation"
+      date: "2026-08-26"
+      url: "https://www.heritage.org/sites/default/files/2026-08/IB5417.pdf"
+      words: "The Federal Reserve should accelerate the reduction of its MBS holdings and make that reduction permanent."
+    - who: "Alex J. Pollock and Paul H. Kupiec, Mises Institute"
+      date: "2023-03-18"
+      url: "https://mises.org/wire/how-feds-2008-mortgage-experiment-fueled-todays-housing-crisis"
+      words: "the Fed should stop buying mortgages"
+    - who: "Robert Romano, Americans for Limited Government"
+      date: "2026-01-14"
+      url: "https://dailytorch.com/?p=89193"
+      words: "the Fed should keep dumping the mortgage securities"
+  textHash: "19f6c735eb29"
+summary:
+  verification:
+    status: verified
+    textHash: "a9c8b59e686b"
+    checkedAt: 2026-12-25
+    notes:
+      - "That cheap loans raise prices is cards 1 and 2. That the help has bought little ownership is card 3. The remedy is the conclusion's."
+cards:
+  - heading: "Home prices jumped while the Fed was buying mortgages"
+    visual:
+      cite: "#chart-fed-mortgage-bonds-and-home-prices/jumped-while-buying,slipped-after"
+      kind: series
+      title: "Home prices and Fed mortgage buying"
+    citations:
+      - phrase: "the Federal Reserve bought $1.33 trillion of mortgage bonds, which makes home loans cheaper"
+        quotes:
+          - id: brookings-2025-fed-buying-strongest-cause-of-2020-2022-jump
+            highlight:
+              - "undertaken by the Federal Reserve from 2020 to 2022, during which the Fed’s mortgage-backed securities (MBS) purchases ($1.33 trillion)"
+              - "The purchases depressed mortgage rates"
+      - phrase: "That doesn't prove the cause"
+        quotes:
+          - id: brookings-2025-fed-bought-90-percent-of-growth
+            highlight:
+              - "A causal link is difficult to prove with many factors involved"
+      - phrase: "prices have also fallen while it was buying"
+        href: "#chart-fed-mortgage-bonds-and-home-prices/earlier-round-fell"
+      - phrase: "risen when it wasn't"
+        href: "#chart-fed-mortgage-bonds-and-home-prices/rose-without-buying"
+      - phrase: "few homes had been built for over a decade"
+        href: "#chart-new-homes-and-arrivals/low-since-2008"
+    verification:
+      status: verified
+      textHash: "1e92b4c61264"
+      checkedAt: 2026-12-25
+      notes:
+        - "The chart cuts both ways outside 2020-22, and the card says so: prices fell during the first round of buying and rose from 2014 to 2020 without it. Since 2022 values have fallen a little after inflation while edging up in dollars of the day. That cheap money went into prices is marked 'we think': rates fell by about 0.7 points in 2020-21, which at under 5% a point explains little of the rise."
+        - "The Brookings paper weighed the two alternatives the Fed's chair had named."
+        - "Moved here from the text: the purchases were nearly 90% of the market's growth, and a Brookings paper calls them the strongest explanation for the 2020-22 jump. The housing crash was still dragging prices down in the first round."
+  - heading: "Cheaper loans push prices up, and Washington makes them cheaper"
+    visual:
+      cite: "#chart-prices-when-rates-fall/most-under-five,treasury-far-larger"
+      kind: estimateRange
+      title: "How far prices rise when rates fall"
+    citations:
+      - phrase: "The government also stands behind most new mortgages"
+        quotes:
+          - id: gibbs-2026-decades-of-support-ownership-unchanged
+            highlight:
+              - "Between 70 percent and 80 percent of new mortgage originations and the majority of outstanding mortgage credit ultimately carry some form of federal guarantee, insurance, or federally supported securitization."
+      - phrase: "homes that newly qualified for these cheaper loans sold for about half a percent more"
+        quotes:
+          - id: adelino-2012-cheaper-loans-raise-prices-slightly
+            highlight:
+              - "show an increase in house values of 1.1 dollars per square foot (for an average price per square foot of 224 dollars)"
+    verification:
+      status: verified
+      textHash: "df31d9cf8a7b"
+      checkedAt: 2026-12-25
+      notes:
+        - "Every row on the chart is above zero, but the review of 37 studies averages many estimates, a few of which go the other way, so the text says 'most studies'."
+        - "Nine rows come from a New York Fed table and weren't checked at source. The Treasury figure is an outlier and is left to the chart."
+        - "1.1 dollars on 224 is 0.5%. The study covers 10 metro areas from 1998 to 2006 and measures one loan limit, not the whole of federal backing, so it can't show what ending the backing would do. That rates would rise, in the conclusion, comes from a model, not an event."
+        - "Small and honest: this is what the holders' second and third asks rest on."
+        - "Merged from two cards. Moved here from the text: one study by Treasury staff puts the effect of a point at about 28% by 2022; another finds that prices react most where it is hardest to build; a model finds that charging more for the guarantee would lower home prices."
+  - heading: "Homeownership has barely risen, and price rises reward older owners"
+    visual:
+      cite: "#chart-homes-by-age-of-owner/little-higher-than-1964"
+      kind: series
+      title: "Who owns homes in the US, by age"
+    citations:
+      - phrase: "the share of households that own is only about two points higher than in 1964"
+        quotes:
+          - id: census-2026-homeownership-since-1964
+            highlight:
+              - "1st quarter 1964 | 63.1"
+              - "3rd quarter 2026 | 65.5"
+      - phrase: "People over 70 now hold about 30% of the value of America's homes, twice their share in 1989"
+        href: "#chart-homes-by-age-of-owner/oldest-share-doubled"
+      - phrase: "partly because there are more of them"
+        href: "#chart-homes-by-age-of-owner/more-older-households"
+    verification:
+      status: verified
+      textHash: "7fc32ff83ae6"
+      checkedAt: 2026-12-25
+      notes:
+        - "The overall line starts in 1964 on the chart, but it opens on 1994, so the earlier rates are cited. The text compares with 1964, because 1980 alone would hide a rise of about two points."
+        - "The figures count households, so young adults living with parents aren't in them. The record can't show what ownership would have been without the help."
+        - "Over-70s held 16.4% of value and headed 15.3% of households in early 2007, and 29.8% and 22.5% in late 2026."
+        - "This is where the ageing of owners comes in. The chart shows who gains when prices rise, not that older owners push prices up, and older owners have done nothing wrong."
+        - "Merged from two cards, with their two charts. Moved here from the text: households headed by someone under 35 own at about the same rate as in 1994; ownership peaked in 2004 and fell until 2016; people aged 35 to 44 own less than in 1994; people under 40 hold about 13% of the value, down from 22%; the rate might have been lower without the help, and there is no way to be sure."
+  - heading: "So Washington should stop subsidizing mortgages, slowly"
+    citations:
+      - phrase: "In January 2026, President Trump ordered the government to buy $200 billion of mortgage bonds"
+        quotes:
+          - id: cbs-2026-trump-200-billion-mortgage-bonds
+            highlight:
+              - "he is directing the federal government to buy $200 billion in mortgage bonds"
+      - phrase: "Mortgage rates would probably rise"
+        quotes:
+          - id: elenev-2016-charging-for-guarantees-lowers-prices
+            highlight:
+              - "raises mortgage and risk-free interest rates"
+    verification:
+      status: verified
+      textHash: "d1d676fd5618"
+      checkedAt: 2026-12-25
+      notes:
+        - "Compared with its holders: Gibbs asks for a faster, permanent cut in the Fed's bonds, a falling ceiling on the government-backed share, and lower loan limits; Pollock and Kupiec, and Romano, ask for the Fed part alone. The last sentence follows Romano's reason, that prices should stay flat while incomes catch up."
+        - "How much of the $200 billion was bought isn't known, so the text says 'ordered'. That rates would rise rests on a model; that some buyers could pay more each month follows from card 2, where a point on rates moves prices by less than 5%."

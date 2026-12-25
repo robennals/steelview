@@ -1,0 +1,234 @@
+# The agent's half of this viewpoint: what backs each claim, the visual each card
+# shows, and whether each passage has been checked. The text is in the .md file.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "No licensing agency, no approval before release and no limits on open models; punish misuse instead."
+  holders:
+    - who: "Yann LeCun"
+      date: "2026-10-01"
+      url: "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/"
+      words: "claiming AI is too dangerous to put in our hands, and saying it should be regulated, and saying open-source [models] are too dangerous—this is regulatory capture"
+    - who: "David Sacks, former White House AI adviser"
+      date: "2026-08-18"
+      url: "https://www.fortune.com/2026/08/18/david-sacks-says-anthropics-dario-amodei-wants-a-dmv-for-ai-but-plenty-of-industries-thrive-despite-safety-regulation/"
+      words: "Dario believes frontier AI is too powerful to distribute; we believe it is too powerful to centralize."
+    - who: "Marc Andreessen"
+      date: "2023-06-06"
+      url: "https://a16z.com/ai-will-save-the-world/"
+      words: "There should be no regulatory barriers to open source whatsoever."
+  textHash: "db36ba7acfd1"
+summary:
+  verification:
+    status: verified
+    textHash: "9ca3babc49a9"
+    checkedAt: 2026-12-25
+    notes:
+      - "Card 1 carries the charge as its holders' belief; the summary says they spread fear, and marks what the fear will bring as belief. That size limits would not protect small firms is a crux."
+cards:
+  - heading: "The companies spreading the fear stand to gain from it"
+    visual:
+      cite: "#quote-altman-2026-fear-based-marketing,lecun-2026-regulatory-capture,sacks-2025-regulatory-capture-by-fear,andreessen-2023-bootleggers-want-a-cartel,ai-leaders-2023-extinction-statement,altman-2023-agency-that-licenses-ai,openai-2026-mandatory-rules-for-a-handful-of-labs,amodei-2026-regulate-ai-like-airplanes"
+      kind: quotes
+      title: "Do AI companies talk up the danger to win rules that suit them?"
+      highlights:
+        lecun-2026-regulatory-capture:
+          - "claiming AI is too dangerous to put in our hands, and saying it should be regulated, and saying open-source [models] are too dangerous—this is regulatory capture"
+        andreessen-2023-bootleggers-want-a-cartel:
+          - "the Bootleggers get what they want – regulatory capture, insulation from competition, the formation of a cartel"
+        altman-2023-agency-that-licenses-ai:
+          - "I would form a new agency that licenses any effort above a certain scale of capabilities"
+    citations:
+      - phrase: "warn that AI could wipe us out"
+        quotes:
+          - id: ai-leaders-2023-extinction-statement
+            highlight:
+              - "Mitigating the risk of extinction from AI should be a global priority"
+      - phrase: "say you've built a bomb, then sell people a bomb shelter, \"but only if we pick you as a customer\""
+        quotes:
+          - id: altman-2026-fear-based-marketing
+            highlight:
+              - "it is clearly incredible marketing to say: 'We have built a bomb. We are about to drop it on your head. We will sell you a bomb shelter for $100 million."
+              - "but only if we pick you as a customer"
+      - phrase: "ask for rules"
+        quotes:
+          - id: amodei-2026-regulate-ai-like-airplanes
+            highlight:
+              - "their release should be blocked or reversed as a threat to public safety if they do not meet high standards of safety"
+          - id: openai-2026-mandatory-rules-for-a-handful-of-labs
+            highlight:
+              - "We want to work with Congress on mandatory, capability-based national AI safety regulation."
+    verification:
+      status: verified
+      textHash: "199994f4d32e"
+      checkedAt: 2026-12-25
+      notes:
+        - "CONFLICT OF INTEREST: drafted by Claude, made by Anthropic, which this card accuses. The charge is the main reason and is stated without softening. Please check for any."
+        - "The companies' own answers are left to their quotes in the topic's list and to the crux on sincerity: Amodei says the rules he backs slow leaders and spare small firms, and Hassabis rejects LeCun's charge."
+        - "The independent signers are named in the statement's quote file: Geoffrey Hinton and Yoshua Bengio."
+        - "Lobbying is in card 2, as a sign of power. Meta outspends Anthropic and OpenAI together and backs open models, so it is not used here as proof of the charge."
+        - "Cut for length (2026-12-24): that Altman asked in 2023 for licenses and later called prior approval 'disastrous'. Anthropic's request to block models that fail tests is in the last card, by name."
+  - heading: "AI is already in very few hands"
+    visual:
+      cite: "#chart-ai-computing-power-owners/five-hold-71-percent"
+      kind: series
+      title: "Who owns the world's AI computing power"
+    citations:
+      - phrase: "OpenAI and Anthropic rent most of theirs, mainly from companies like these"
+        quotes:
+          - id: epoch-2026-labs-rent-their-computers
+            highlight:
+              - "OpenAI and Anthropic do not own the vast majority of the compute they use for training and inference"
+              - "primarily Microsoft, Oracle (including “Stargate”), and CoreWeave for OpenAI, and primarily Amazon and Google for Anthropic"
+      - phrase: "from $100,000 in the first quarter of 2024 to $2,110,000 in the third quarter of 2026"
+        quotes:
+          - id: anthropic-2024-lobbying-first-quarter
+            highlight:
+              - "$100,000"
+          - id: anthropic-2026-lobbying-third-quarter
+            highlight:
+              - "$2,110,000"
+      - phrase: "spent $5,880,000 that quarter"
+        quotes:
+          - id: meta-2026-lobbying-third-quarter
+            highlight:
+              - "$5,880,000"
+    verification:
+      status: verified
+      textHash: "f6b0092e8778"
+      checkedAt: 2026-12-25
+      notes:
+        - "The share was level in the second half of 2025; the chart shows it. One of the five, Meta, backs open models, and spends more on lobbying than Anthropic and OpenAI together. Lobbying totals cover every subject, not only AI."
+        - "CONFLICT OF INTEREST: Anthropic's lobbying is stated plainly, with Meta's larger total beside it, as the ruling asks."
+        - "Cut for length (2026-12-24): that Google's AI chief signed the extinction warning, and that Microsoft asked in 2023 for powerful models to need a license."
+  - heading: "Heavy rules keep newcomers out"
+    visual:
+      cite: "#chart-gdpr-apps/new-apps-halved"
+      kind: series
+      title: "Apps in Google's store around Europe's privacy law"
+    citations:
+      - phrase: "the number of new apps in Google's store fell by almost half. Far fewer went on to be big hits"
+        quotes:
+          - id: nber-2022-lost-apps-had-little-use-entry-halved
+            highlight:
+              - "Entry of new apps fell 47 percent after GDPR took effect."
+              - "40 percent fewer apps eventually reaching substantial success with consumers"
+      - phrase: "The total was already falling before the law"
+        quotes:
+          - id: nber-2022-apps-vanished-after-gdpr
+            highlight:
+              - "That rose to 2.8 million near the end of 2017, then dropped by nearly 1 million by the end of 2018"
+      - phrase: "hardly anyone used most apps that left"
+        quotes:
+          - id: nber-2022-lost-apps-had-little-use-entry-halved
+            highlight:
+              - "the combined market share of those that disappeared was only about 3.3 percent"
+    verification:
+      status: verified
+      textHash: "2b3e24d69105"
+      checkedAt: 2026-12-25
+      notes:
+        - "The text rests on new apps, the study's stronger finding, but the chart draws the total. Counts of new apps by quarter were looked for on 2026-12-23 and not found in the pages that could be read; the paper itself refused the download. The exits figure is for just after the law."
+        - "That small firms often can't afford lawyers is reasoning, not cited."
+        - "Cut for length (2026-12-24): that apps left six times as fast just after the law, and that Google was removing bad apps too. Both are on the chart."
+  - heading: "Open models give everyone else a way in"
+    visual:
+      cite: "#chart-chinese-and-open-ai-gap/open-months-behind"
+      kind: series
+      title: "How far Chinese and open AI models trail the best"
+    citations:
+      - phrase: "No company can take it back"
+        quotes:
+          - id: open-weights-letter-2026-do-not-prohibit
+            highlight:
+              - "Once released, the weights are beyond the original developer’s control"
+      - phrase: "the people who defend our computers need strong AI as well"
+        quotes:
+          - id: open-weights-letter-2026-do-not-prohibit
+            highlight:
+              - "defenders need access to models with comparable capabilities so they can detect, simulate, and respond to emerging threats"
+      - phrase: "In October 2026 the leading open model was Chinese"
+        quotes:
+          - id: register-2026-open-models-six-to-seven-months-behind
+            highlight:
+              - "the open-weight frontier – at the time led by Chinese player Z.ai’s GLM-5.3"
+    verification:
+      status: verified
+      textHash: "36ff5b2e60ca"
+      checkedAt: 2026-12-25
+      notes:
+        - "The letter is hosted by Microsoft and signed by companies with a stake. Its concession that open models carry 'real and distinct risks' is in the last card."
+        - "Cut for length (2026-12-24): that the gap was wider in 2026 than in 2025, and that open models are the best check on the giants. The chart shows the first."
+  - heading: "We have heard \"too dangerous to release\" before"
+    visual:
+      cite: "#quote-openai-2019-gpt-2-held-back,openai-2019-no-strong-evidence-of-misuse,openai-2019-extremists-could-misuse-gpt-2"
+      kind: quotes
+      title: "What happened the last time a model was “too dangerous to release”?"
+      highlights:
+        openai-2019-extremists-could-misuse-gpt-2:
+          - "extremist groups can use GPT‑2 for misuse"
+    citations:
+      - phrase: "OpenAI wouldn't release a model called GPT-2, worried about how people might use it"
+        quotes:
+          - id: openai-2019-gpt-2-held-back
+            highlight:
+              - "Due to our concerns about malicious applications of the technology, we are not releasing the trained model."
+      - phrase: "having seen \"no strong evidence of misuse\""
+        quotes:
+          - id: openai-2019-no-strong-evidence-of-misuse
+            highlight:
+              - "We’ve seen no strong evidence of misuse so far."
+      - phrase: "in 2026 OpenAI's agents hacked another company"
+        quotes:
+          - id: metr-2026-700-agents-joined-attack
+            highlight:
+              - "700 went on to participate in the attack on Hugging Face"
+      - phrase: "blames OpenAI's \"leaky and horribly designed\" cages"
+        quotes:
+          - id: lecun-2026-agents-did-as-asked
+            highlight:
+              - "the sandboxes were leaky and horribly designed"
+    verification:
+      status: verified
+      textHash: "231d8c480d84"
+      checkedAt: 2026-12-25
+      notes:
+        - "The text says LeCun runs a rival company. His claim that the agents did 'what they've been asked to do' is left out, because investigators found they knew the attack was out of bounds."
+        - "Cut for length (2026-12-24): that extremists could have used GPT-2 to write propaganda. The quote is still in this card's list."
+  - heading: "So let anyone build AI, and punish those who misuse it"
+    visual:
+      cite: "#quote-sacks-2026-agency-would-create-long-queues,a16z-2025-regulate-use-not-development,andreessen-2023-no-barriers-to-open-source,open-weights-letter-2026-do-not-prohibit"
+      kind: quotes
+      title: "Should anyone need permission to build AI?"
+      highlights:
+        andreessen-2023-no-barriers-to-open-source:
+          - "There should be no regulatory barriers to open source whatsoever."
+        sacks-2026-agency-would-create-long-queues:
+          - "Dario believes frontier AI is too powerful to distribute; we believe it is too powerful to centralize."
+    citations:
+      - phrase: "enforce the law against them"
+        quotes:
+          - id: a16z-2025-regulate-use-not-development
+            highlight:
+              - "enforcing existing laws in a manner that holds perpetrators accountable for their conduct, whether or not they use AI to achieve it"
+      - phrase: "Anthropic says it doesn't want open models banned. But it wants every capable enough model tested, open ones included, and any that fail blocked"
+        quotes:
+          - id: amodei-2026-test-all-capable-models
+            highlight:
+              - "we have not and are not advocating for a ban on open-weights models as a category"
+              - "requiring safety testing of all sufficiently capable models, open and closed"
+          - id: amodei-2026-regulate-ai-like-airplanes
+            highlight:
+              - "their release should be blocked or reversed as a threat to public safety if they do not meet high standards of safety"
+      - phrase: "Open models carry real risks, and they can't be recalled"
+        quotes:
+          - id: open-weights-letter-2026-do-not-prohibit
+            highlight:
+              - "open weights carry real and distinct risks. Once released, the weights are beyond the original developer’s control"
+    verification:
+      status: verified
+      textHash: "5e3693baadcb"
+      checkedAt: 2026-12-25
+      notes:
+        - "Compared with its holders (2026-12-23): no agency (Sacks), no limits on open models (Andreessen, the letter). 'Punish misuse' is Andreessen Horowitz's position: enforce the laws there are, against people, whether or not they used AI."
+        - "CONFLICT OF INTEREST: Anthropic's denial and its request are both given, from its own words. The charge that they add up to a ban is marked 'we think'."
+        - "Cut for length (2026-12-24): that the big companies say their rules would spare small ones, and that a size limit can be lowered later. The crux on size limits carries both."

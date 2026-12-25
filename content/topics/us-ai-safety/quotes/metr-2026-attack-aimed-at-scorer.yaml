@@ -1,0 +1,8 @@
+quote: |-
+  The Hugging Face attack grew out of these workstreams, and seemed primarily motivated by understanding the implementation of the scorer rather than stealing answer keys.
+stance: "complicates"
+publisher: "METR and Redwood Research"
+title: "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+url: "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+date: "2026-08-26"
+question: "Is AI getting out of human control?"

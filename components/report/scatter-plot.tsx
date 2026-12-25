@@ -46,6 +46,8 @@ export type ScatterPlotProps = {
   groups?: ScatterGroup[];
   /** Point ids to outline and label in bold; never recoloured. */
   highlight?: string[];
+  /** `highlight` prints only the highlighted points' full names; the rest are named in the readout and table. */
+  labels?: 'all' | 'highlight';
   /** Table heading for the points: "State". */
   pointLabel: string;
   id?: string;
@@ -82,6 +84,7 @@ function Plot({
   slotOf,
   highlight,
   readouts,
+  printedLabel,
   label,
   descriptionId,
   interactive,
@@ -92,6 +95,8 @@ function Plot({
   slotOf: (point: ScatterPoint) => number;
   highlight: Set<string>;
   readouts: Map<string, string>;
+  /** The text drawn beside a point, or null for none. */
+  printedLabel: (point: ScatterPoint) => string | null;
   label: string;
   descriptionId: string;
   /** Points take focus and name themselves; off in a preview, whose full figure is a click away. */
@@ -163,29 +168,34 @@ function Plot({
       {/* Labels after every point, so no point is drawn over a label. Named by
           the point's aria-label, so hidden from assistive technology here. */}
       <g className="sv-scatter__labels" aria-hidden="true">
-        {layout.points.map(placed => (
-          <text
-            key={placed.id}
-            className="sv-scatter__label"
-            data-region={placed.id}
-            data-highlight={highlight.has(placed.id) ? 'true' : undefined}
-            data-crowded={placed.label.crowded ? 'true' : undefined}
-            x={placed.label.x}
-            y={placed.label.y}
-            fontSize={g.labelSize}
-            textAnchor={placed.label.anchor}
-            dominantBaseline="central"
-          >
-            {byId.get(placed.id)?.label}
-          </text>
-        ))}
+        {layout.points.map(placed => {
+          const point = byId.get(placed.id);
+          if (!point || !placed.label) return null;
+          return (
+            <text
+              key={placed.id}
+              className="sv-scatter__label"
+              data-region={placed.id}
+              data-highlight={highlight.has(placed.id) ? 'true' : undefined}
+              data-crowded={placed.label.crowded ? 'true' : undefined}
+              x={placed.label.x}
+              y={placed.label.y}
+              fontSize={g.labelSize}
+              textAnchor={placed.label.anchor}
+              dominantBaseline="central"
+            >
+              {printedLabel(point)}
+            </text>
+          );
+        })}
       </g>
     </svg>
   );
 }
 
 /**
- * Two measures per area plotted against each other, every point labelled, so
+ * Two measures per area plotted against each other, every point labelled (or,
+ * with `labels="highlight"`, only the highlighted ones, by full name), so
  * the reader sees a relationship — or its absence — instead of hunting for it
  * in a table. Groups differ by marker shape as well as colour; highlighted
  * points get an ink ring and a bold label, never a different colour.
@@ -200,6 +210,7 @@ export function ScatterPlot({
   y,
   groups,
   highlight = [],
+  labels = 'all',
   pointLabel,
   id,
   title,
@@ -237,8 +248,9 @@ export function ScatterPlot({
     }),
   );
 
+  const printedLabel = (point: ScatterPoint) => (labels === 'all' ? point.label : highlighted.has(point.id) ? point.name : null);
   const axes = { x: { ...x, format: fx }, y: { ...y, format: fy } };
-  const input = points.map(point => ({ id: point.id, label: point.label, x: pointValue(point.x), y: pointValue(point.y), highlight: highlighted.has(point.id) }));
+  const input = points.map(point => ({ id: point.id, label: printedLabel(point), x: pointValue(point.x), y: pointValue(point.y), highlight: highlighted.has(point.id) }));
   const variants: SeriesVariant[] = preview ? [...PREVIEW_VARIANTS[preview.fit ?? 'wide'], 'narrow'] : panel ? [...PREVIEW_VARIANTS.panel, 'narrow'] : ['narrow', 'wide'];
 
   const summary = [
@@ -264,6 +276,7 @@ export function ScatterPlot({
           slotOf={slotOf}
           highlight={highlighted}
           readouts={readouts}
+          printedLabel={printedLabel}
           label={label}
           descriptionId={descriptionId}
           interactive={!preview}

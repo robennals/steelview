@@ -1,0 +1,16 @@
+quote: |-
+  Table 19. Quarterly homeownership rates by age of householder, United States, percent
+  Quarter | United States | Under 35 | 35 to 44 | 45 to 54 | 55 to 64 | 65 and over
+  1st quarter 1994 | 63.8 | 37.1 | 64.4 | 75 | 79.3 | 77.4
+  2nd quarter 2004 | 69.2 | 43.6 | 69.4 | 77 | 82.4 | 81.1
+  2nd quarter 2016 | 62.9 | 34.1 | 58.3 | 69.1 | 74.7 | 77.9
+  3rd quarter 2025 | 65.3 | 37.5 | 61.1 | 70 | 76 | 77.9
+  3rd quarter 2026 | 65.5 | 36.6 | 60.1 | 70.4 | 75.4 | 79.1
+stance: supports
+title: 'Table 19. Quarterly Homeownership Rates by Age of Householder: 1994 to Present'
+url: https://www.census.gov/housing/hvs/data/histtabs.html
+fileUrl: https://www.census.gov/housing/hvs/data/histtab19.xlsx
+localFile: datasets/census.gov/histtab19.xlsx
+publisher: US Census Bureau
+date: '2026-10-28'
+quoteUnit: '%'

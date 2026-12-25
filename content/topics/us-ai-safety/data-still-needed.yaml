@@ -1,0 +1,40 @@
+# Measurements that would improve this topic's evidence but are not yet
+# published in a usable form, by area. An agent looking for new charts starts here.
+- area: what-ai-can-do-and-who-controls-it
+  needed:
+    - measure: How long a task the models released since April 2026 can do alone, from a test that stays reliable above 16 hours
+      why: METR calls its results above 16 hours unreliable and has stopped updating the page. Without a longer test, nobody can say whether the rapid growth has gone on, which is the main evidence for stopping now.
+    - measure: The shutdown test repeated by a lab with no stake in the answer, on models released since 2025
+      why: The only result here is one safety group's test of 13 older models. Whether newer ones still block a shutdown would show if the problem is being fixed or growing.
+    - measure: A survey of AI researchers' odds of disaster since 2023, with a higher response rate
+      why: The latest large survey is from autumn 2023 and 15% replied. Fear had fallen from the year before, so the current level could be higher or lower.
+    - measure: The training size of the newest Claude, Gemini and GPT models
+      why: Most companies no longer publish it, so the count of models above the ban bill's limit is only a minimum, and nobody outside can check who would be paused.
+    - measure: Any case of an AI company giving up a planned release or a lead over rivals because of its own safety promise
+      why: Both big labs paused some work in 2026, but for weeks. A record of what a pause cost would show whether promises hold when they hurt.
+- area: dangers-headed-off-before
+  needed:
+    - measure: An evaluation of whether the work on the Y2K computer bug prevented serious failures, comparing organizations or countries that did little with those that did much
+      why: Nobody did one, so Y2K cannot be used as proof that heeding a warning works, or that the warning was overblown.
+    - measure: How much of the fall in airliner accidents came from inspection and rules, rather than from better planes and training
+      why: The case for AI inspectors leans on aviation. The sources credit all three without dividing the gain between them.
+- area: work-children-and-opinion
+  needed:
+    - measure: How many employers use AI, as distinct from ordinary software, to watch, judge, hire or fire workers
+      why: The OECD survey counts any software, even a digital time clock, so it cannot show how much AI itself does.
+    - measure: The share of teenagers who have used a chatbot and report a bad experience, with the share of all teenagers beside it
+      why: The survey's summary and the university's news release differ on whether 47.1% is of all teenagers or only of users.
+    - measure: Whether chatbot use raises or lowers self-harm and suicide among young people
+      why: A 2026 review says the real effect is unknown. Lawsuits and staged tests cannot show how common serious harm is.
+    - measure: The effect of AI on young workers' jobs, separated from interest rates and other causes, in data that stand for the whole country
+      why: Stanford's payroll figures cover one company's clients and are described as patterns, not causes. Yale finds no clear effect so far.
+- area: gains-the-race-and-market-power
+  needed:
+    - measure: What state AI laws cost the companies that must follow them, estimated by someone independent
+      why: The case for one national rulebook says 50 sets of rules are costly, and no independent estimate was found.
+    - measure: Quarterly counts of apps in Google's store from the study of Europe's privacy law
+      why: Only three dates could be read, so the chart cannot show how much of the fall came after the law and how much before.
+    - measure: The effect of AI warnings on deaths in hospitals across all trials, pooled
+      why: Two large trials found fewer deaths, but a review of intensive-care trials found no consistent effect. A pooled figure would show which is typical.
+    - measure: Whether rules on AI safety have helped or hurt small AI companies
+      why: That rules protect the biggest companies is the core of the open-AI case, and the evidence here comes from privacy law instead.

@@ -1,0 +1,16 @@
+quote: |-
+  Table F-12. Families by number of earners, all races, number in thousands
+  Year | All families | No earners | One earner | Two earners | Three earners | Four earners or more
+  1947 | 37,240 | 2,236 | 21,890 | 9,855 | 3,300 | –
+  1975 | 56,250 | 6,788 | 19,470 | 21,380 | 5,348 | 2,455
+  1990 | 66,320 | 9,519 | 18,220 | 29,540 | 6,598 | 2,453
+  2000 | 73,780 | 9,676 | 21,970 | 32,930 | 6,793 | 2,410
+  2012 | 80,940 | 13,130 | 27,260 | 32,680 | 6,031 | 1,841
+  2025 | 88,010 | 15,460 | 26,990 | 35,940 | 7,101 | 2,513
+stance: supports
+title: Table F-12. Median and Mean Family Income of Families by Number of Earners
+url: https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-families.html
+fileUrl: https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-families/f12ar.xlsx
+localFile: datasets/www2.census.gov/f12ar.xlsx
+publisher: US Census Bureau
+date: '2026-09-15'

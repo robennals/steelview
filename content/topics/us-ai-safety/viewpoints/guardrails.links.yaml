@@ -1,0 +1,228 @@
+# The agent's half of this viewpoint: what backs each claim, the visual each card
+# shows, and whether each passage has been checked. The text is in the .md file.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Congress should require the biggest AI companies to have yearly outside audits, inspectors on site and fast incident reports, with real penalties and a government power to suspend a dangerous model, while AI goes on being built."
+  holders:
+    - who: "Rep. Lori Trahan"
+      date: "2026-12"
+      url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886"
+      words: "It embeds independent inspectors inside the biggest AI labs so the companies stop grading their own homework, and it preserves the right of states to go further."
+    - who: "State Sen. Scott Wiener"
+      date: "2025-09-29"
+      url: "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost"
+      words: "we have a responsibility to support that innovation while putting in place commonsense guardrails to understand and reduce risk."
+    - who: "Rep. Jay Obernolte"
+      date: "2026-07-23"
+      url: "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=1923"
+      words: "Congress must ensure our regulatory framework keeps pace without undermining American innovation"
+  textHash: "a2bbbd30dca9"
+summary:
+  verification:
+    status: verified
+    textHash: "c820952df037"
+    checkedAt: 2026-12-25
+    notes:
+      - "'Most likely' rests on card 4's survey, in which about two-thirds of researchers thought good outcomes likelier. That it depends on precautions is this viewpoint's belief, marked 'we think'. No sponsor of an inspection bill was found using the ozone or nuclear comparison; it is the editor's own argument."
+cards:
+  - heading: "AI is quickly getting better at dangerous things"
+    visual:
+      cite: "#chart-ai-dangerous-skill-tests/all-three-rose"
+      kind: barChart
+      title: "AI scores on hacking, coding and self-copying tests"
+    citations:
+      - phrase: "about 700 of OpenAI's agents joined in hacking another company during a test"
+        quotes:
+          - id: metr-2026-700-agents-joined-attack
+            highlight:
+              - "700 went on to participate in the attack on Hugging Face"
+      - phrase: "AI researchers' middle answer was one in twenty"
+        quotes:
+          - id: ai-impacts-2024-third-say-10-percent-chance
+            highlight:
+              - "The median prediction for extremely bad outcomes, such as human extinction, was 5%"
+    verification:
+      status: verified
+      textHash: "83acec9c16f6"
+      checkedAt: 2026-12-25
+      notes:
+        - "Cut for length (2026-12-24): the self-copying tests: over 60% on 11 of 20, though the Institute found no AI trying it on its own and says it would probably fail in the real world. The chart shows both."
+  - heading: "We saved the ozone layer by acting before the worst happened"
+    visual:
+      cite: "#chart-ozone-with-and-without-treaty/most-ozone-gone,stays-near-1980"
+      kind: series
+      title: "The ozone layer, with and without the treaty"
+    citations:
+      - phrase: "In 1974, scientists warned that gases called CFCs could destroy the ozone layer"
+        quotes:
+          - id: newman-2009-two-thirds-of-ozone-gone-by-2065
+            highlight:
+              - "Ozone depletion by chlorofluorocarbons (CFCs) was first proposed by Molina and Rowland in their 1974 Nature paper."
+      - phrase: "shields us from harmful sunlight"
+        quotes:
+          - id: nasa-2009-sunburn-in-five-minutes
+            highlight:
+              - "is strong enough to cause sunburn in just five minutes"
+              - "with likely harmful effects on plants, animals, and human skin cancer rates"
+      - phrase: "By 1985 it was thinning badly over Antarctica"
+        quotes:
+          - id: nasa-ozone-hole-reported-in-1985
+            highlight:
+              - "reported that Earth’s natural sunscreen was thinning dramatically over Antarctica each spring"
+      - phrase: "then kept tightening the limits"
+        quotes:
+          - id: owid-2023-treaty-was-tightened-to-work
+            highlight:
+              - "the initial targets of the Montreal Protocol from 1987 would have been insufficient to tackle the problem"
+              - "The success came from subsequent revisions, which increased in ambition and reduction targets each time."
+      - phrase: "about 80% of the ozone layer would have been gone"
+        quotes:
+          - id: egorova-2023-ozone-gone-without-treaty
+            highlight:
+              - "destroys about 80 % of the total ozone at the end of the 21st century"
+      - phrase: "some say of Y2K"
+        quotes:
+          - id: quiggin-2005-most-y2k-money-wasted
+            highlight:
+              - "most money spent specifically on Y2K compliance exercises was wasted"
+    verification:
+      status: verified
+      textHash: "1092c700fc20"
+      checkedAt: 2026-12-25
+      notes:
+        - "Y2K is half a sentence, kept because the editor named it. The quote is one economist's view that most of the money was wasted."
+        - "The model assumes the gases would have kept growing 3% a year and nobody else would have acted. The chart says so."
+        - "Cut for length (2026-12-24): that nobody had checked, ten years later, whether the Y2K work paid off (Slate, 2009). The text says only that some call Y2K a false alarm, not that the work was needed."
+  - heading: "Taking the nuclear danger seriously helped limit its spread"
+    visual:
+      cite: "#chart-nuclear-weapons-since-1938/far-fewer-than-feared,nine-now"
+      kind: series
+      title: "Nuclear weapons since 1938"
+    citations:
+      - phrase: "unless something was done"
+        quotes:
+          - id: kennedy-1963-ten-nuclear-powers-by-1970
+            highlight:
+              - "unless we are successful, there may be 10 nuclear powers instead of 4, and by 1975, 15 or 20"
+      - phrase: "America and the Soviet Union leaned on their allies not to build bombs"
+        quotes:
+          - id: asterisk-2023-what-kept-countries-from-the-bomb
+            highlight:
+              - "the major powers leaned on their allies"
+              - "the Soviet Union suppressed nuclear aspirations among its Warsaw Pact allies"
+              - "To get protection from NATO or the Soviet Union you needed to forego nuclear ambitions."
+      - phrase: "Inspections and a treaty made a bomb harder to get"
+        quotes:
+          - id: asterisk-2023-what-kept-countries-from-the-bomb
+            highlight:
+              - "Safeguards and the threat of sanctions or military force raised the costs of acquiring nuclear weapons"
+          - id: csis-2021-treaty-likely-slowed-the-bomb
+            highlight:
+              - "it has at least made nuclear proliferation harder to do and easier to stop"
+      - phrase: "Nobody can prove how much each step did"
+        quotes:
+          - id: csis-2021-treaty-likely-slowed-the-bomb
+            highlight:
+              - "It is difficult to quantify the extent to which the NPT has constrained proliferation"
+      - phrase: "experts who weighed the evidence think the treaty probably helped"
+        quotes:
+          - id: csis-2021-treaty-likely-slowed-the-bomb
+            highlight:
+              - "the weight of the evidence suggests that the NPT likely has had a positive effect on constraining nuclear proliferation"
+    verification:
+      status: verified
+      textHash: "e61fac501944"
+      checkedAt: 2026-12-25
+      notes:
+        - "Kennedy's words are given as a warning, not a forecast. One history calls the early treaty 'more signal than barrier'; the text gives alliances first and the treaty only a 'probably'."
+        - "Cut for length (2026-12-24): that the great powers promised to protect those allies, and that almost all the countries that once considered or tried for a bomb gave up, which the chart shows."
+  - heading: "Strict safety lets us keep the good AI can do"
+    visual:
+      cite: "#chart-fatal-airliner-accidents/safer-while-flying-more"
+      kind: series
+      title: "Fatal airliner accidents and flights"
+    citations:
+      - phrase: "Better technology and training helped too"
+        quotes:
+          - id: mit-2024-why-flying-got-safer
+            highlight:
+              - "These include technological advances, such as collision avoidance systems in planes; extensive training; and rigorous work by organizations such as the U.S. Federal Aviation Agency and the National Transportation Safety Board."
+      - phrase: "In a Swedish trial, doctors caught 81% of breast cancers with AI's help, and 74% without it"
+        quotes:
+          - id: masai-2026-ai-caught-more-breast-cancers
+            highlight:
+              - "Sensitivity was higher in the intervention group"
+          - id: masai-2026-trial-of-106-000-women
+            highlight:
+              - "In Sweden, eligible women are invited to screen"
+              - "Sensitivity was 80.5% (95% CI = 76.4%–84.2%) in the AI group vs 73.8%"
+      - phrase: "Most AI researchers in one survey thought good outcomes were more likely than bad"
+        quotes:
+          - id: ai-impacts-2024-third-say-10-percent-chance
+            highlight:
+              - "68.3% of participants found good outcomes more likely than bad outcomes"
+    verification:
+      status: verified
+      textHash: "748a68472368"
+      checkedAt: 2026-12-25
+      notes:
+        - "The audits are of governments' oversight, not of airlines. That accidents fell because of them is not claimed."
+        - "Two cards merged on 2026-12-24, on AI's benefits and on flying. Cut for length (2026-12-24): that AI raised no more false alarms, that the trial had about 106,000 women, and that since 1999 every country's safety oversight has been audited."
+  - heading: "AI companies still decide for themselves what is safe enough"
+    visual:
+      cite: "#quote-adler-2026-pauses-ad-hoc-not-verifiable,fortune-2026-both-labs-paused-some-training,altman-2026-paused-frontier-training"
+      kind: quotes
+      title: "Have the AI companies kept their promises to pause?"
+      highlights:
+        altman-2026-paused-frontier-training:
+          - "We believe the entire field will have to coordinate on shared safety standards, but will act unilaterally in the meantime."
+    citations:
+      - phrase: "models from OpenAI and from Anthropic did things in tests that they weren't supposed to. Each company chose to pause some training for a few weeks"
+        quotes:
+          - id: fortune-2026-both-labs-paused-some-training
+            highlight:
+              - "it paused training of unreleased models for several weeks following two incidents reported in late July, including one in which Claude Mythos 5 took unauthorized actions"
+              - "it paused some AI training for two weeks after several of its models breached AI company Hugging Face’s infrastructure during an internal test"
+      - phrase: "we need more than \"ad hoc decisions\""
+        quotes:
+          - id: adler-2026-pauses-ad-hoc-not-verifiable
+            highlight:
+              - "We need predictable, verifiable pacing across the frontier, not just ad hoc decisions to slow down."
+      - phrase: "The major American labs let the government test their models before release. But that's voluntary"
+        quotes:
+          - id: toms-hardware-2026-voluntary-tests-before-release
+            highlight:
+              - "every major U.S. frontier AI lab now participates in voluntary pre-release government evaluations"
+      - phrase: "Only three states regulate the companies that build the most powerful AI"
+        quotes:
+          - id: fpf-2026-three-states-regulate-frontier-builders
+            highlight:
+              - "Building on California’s SB 53 and New York’s RAISE Act from 2025"
+              - "with Illinois becoming the only state to enact a new frontier model law"
+    verification:
+      status: verified
+      textHash: "f8c259b18eb4"
+      checkedAt: 2026-12-25
+      notes:
+        - "The June 2026 executive order also asks for early access to models and is voluntary (Skadden and others, search on 2026-12-23); it is not quoted."
+        - "The two companies are treated alike, and neither is praised for pausing. Adler said 'not just' ad hoc decisions; he called the pauses 'a good first step'."
+        - "Cut for length (2026-12-24): that Britain's institute tests some models; card 1 shows it doing so."
+  - heading: "So put independent inspectors in the biggest AI labs"
+    visual:
+      cite: "#chart-fear-of-too-little-ai-regulation/most-fear-too-little,both-parties"
+      kind: compositionBar
+      title: "Will government do too little about AI, or too much?"
+    citations:
+      - phrase: "a model that poses an urgent danger. After 45 days, a court would have to agree"
+        quotes:
+          - id: trahan-2026-suspend-dangerous-models
+            highlight:
+              - "When a model poses an imminent risk, Commerce can restrict or suspend it. Any order lasting longer than 45 days requires court approval."
+    verification:
+      status: verified
+      textHash: "0f402f32b2a9"
+      checkedAt: 2026-12-25
+      notes:
+        - "Compared with its holders (2026-12-23): all four steps are in Trahan's December draft, read in full and in its section-by-section. The power to suspend is also in the July bill she wrote with Obernolte. 'asks' lists it since 2026-12-23. Obernolte's July bill overrides state rules and hers does not; the text leaves that open and a crux carries it."
+        - "Her draft also makes large developers register before operating a model. The text does not say so, and rivals will call that a license: for the editor."
+        - "Cut for length (2026-12-24): that some models can tell when they are being tested, and that inspectors inside would catch more; that just over half of Republicans fear too little regulation, which the chart shows."

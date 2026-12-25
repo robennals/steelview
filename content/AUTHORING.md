@@ -136,8 +136,8 @@ an observation, `#chart-<id>/<observation>`, and the chart opens at that
 observation with the rows it marks picked out. Name further observations,
 `#chart-<id>/<observation>,<observation>`, when the card's point rests on two
 findings of one chart, such as two cases on one timeline. A card made with
-quotes names them, `#quote-<id>,…`: the topic's chart of quotes, showing those
-quotes, headed with the question they share. The observation's own text is
+quotes names them, `#quote-<id>,…`: the topic's chart of quotes, showing the
+first two, headed with the question they share. The observation's own text is
 never shown beside the viewpoint.
 
 A point about the same plotted data belongs in that chart's observations, not in
@@ -728,7 +728,9 @@ definition, a source's limits or an unmeasured gap, goes in the chart's
 Subtleties or More.
 
 <a id="merge-charts"></a>
-**Merge charts that share a form and give each other context.** Two charts
+**Merge charts that share a form and give each other context.** Prefer fewer,
+combined charts to several similar ones: one chart with more lines, or with a
+choice of views, over two a reader has to hold side by side. Two charts
 are one chart when both hold: they are drawn the same way (two time series
 over overlapping years, or two bar charts of the same items), and one is
 context for the other, in any of the ways above. Merge them, in the first of
@@ -1131,7 +1133,7 @@ is the file's name.
 | `estimateRange` | estimates with ranges; omit `high` for "at least", `low` for "at most" or an upper confidence bound quoted alone (drawn as a short dashed tail, and not called "includes no effect" unless the bound settles it), `estimate` for range only; `nullValue: null` for costs; `itemLabel` heads the row column (default "Estimate"); a row prints its name, the plot and its central estimate (or its range, if that is all there is), and opens to show the `year`, full interval, `asPublished`, `note` and sources; with a fixed `domain`, marks past it sit at the edge with an arrowhead; an `about` estimate is drawn hollow. `axis: log` spaces multiples by ratio (needs a positive `nullValue`, 1 for ratios). With `switchGroups`, the rows' `group`s become a dropdown named `groupLabel` that shows one group at a time — several comparisons on one measure in one chart — while the table lists every row; `defaultGroup` picks the first shown, and `pointLabel` renames the dot in the key |
 | `sliceExplorer` | tidy `rows` × `dimensions` × `measures` that a reader breaks down, filters and splits (votes by roll call × party × position); a dimension that must never be added together — separate votes or polls — is `combinable: false`. Every row is also listed under "All N rows of the data" |
 | `smallMultiples` | one small line per item (`panels`, each a `name` and `points`), on one shared scale unless `independentScales`; every panel runs across the figure's `coverage`, or its own; `highlight` marks the panel the text is about, and a panel may cite its own `source` |
-| `scatterPlot` | two measures per area plotted against each other, every point labelled (`label`, one to four characters) and named; optional `groups` and `highlight` |
+| `scatterPlot` | two measures per area plotted against each other, every point labelled (`label`, one to four characters) and named; optional `groups` and `highlight`; with more points than the plot can label, `labels: highlight` names only the highlighted ones |
 | `quotes` | two or more quotes answering one `question`: up to four side by side in the order written, more as a list in date order a reader can filter by category and speaker. In a topic page's data panel, a collection of quotes lists every quote on the topic, filterable by question as well (every quote listed with JavaScript off). A quote may name a `stance` from the figure's `categories` (with `categoryLabel` naming the filter), and a quote not in English gives its `lang` and a `translation`, shown beside it. `quoteComparison`, the kind's earlier name, still parses as `quotes` |
 | `pullQuote` | one quote set apart |
 | `claimCheck` | a well-known claim, quoted, set against the evidence, with a link to the chart that sets it out |
@@ -1208,8 +1210,12 @@ quote's), deduplicated, in ascending order, each a link to the quoted
 reference. Every figure but a `caveatList` needs at least one citation.
 
 **A card shows a graph-like figure compactly.** A graph-like figure's card is
-its compact [preview](#home-page-preview-charts); a card of quotes shows the
-quotes it names. Its description and About this data wait in its full
+its compact [preview](#home-page-preview-charts), kept short: a chart with
+many rows draws at most eight (six when each row is a pair of bars or a named
+divided bar), keeping the highlighted ones and those the cited observations
+mark, then others evenly spaced from first to last, over a line such as "8 of
+52 rows · See all". A card of quotes shows the first two it names, so name the
+strongest two first, with a long one cut to its key sentences. Its description and About this data wait in its full
 version, opened over the page, with its sources row under it. Only graph-like
 figures can be home-page preview charts.
 
@@ -1682,6 +1688,8 @@ point of the argument with the evidence for it. A card is three things:
   uranium for a bomb" proves nothing without "enriching uranium is the hard
   part of making one". Brevity gives way to a complete argument, never the
   other way round.
+- **An opening sentence, on a card with no visual.** Bullets come after a line
+  saying what they are (`check:integrity` fails on one that opens with a list).
 - **One visual: a graph, or quotes.** The links file names it
   (`visual.cite`). It fills the rest of the card.
 

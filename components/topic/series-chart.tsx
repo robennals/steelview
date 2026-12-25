@@ -36,6 +36,7 @@ import {
   readingRows,
   bridgeMarkerAt,
   crossesBreak,
+  seriesInReading,
   seriesSlots,
   tickLabelWidth,
   unmeasuredSpan,
@@ -76,9 +77,6 @@ function readingName(series: Series, reading: SeriesReading): string {
   return partner ? `${reading.label} and ${midSentence(partner.label)}` : reading.label;
 }
 const FORECAST_LABEL = 'Forecast';
-
-/** The shape a card's plot takes on a phone, where the narrow plot does not fill the space. */
-const PHONE_PREVIEW = 'preview-portrait';
 
 /** A line's colour in the legend, where grey lines could not be told apart: it is kept for lines named at their ends. */
 function keyColor(line: SeriesLine, slots: Map<string, number>): string {
@@ -613,12 +611,12 @@ function Reading({
   const bridged = drawn.filter(({ line }) => crossesBreak(series, line));
   // Every shape a reader with room may be shown is named the same way, and a phone's is decided on its own.
   const views = window && !preview ? [window, undefined] : [undefined];
-  const roomy: SeriesVariant[] = preview ? PREVIEW_VARIANTS[preview.fit ?? 'wide'].filter(v => v !== PHONE_PREVIEW) : panel ? PREVIEW_VARIANTS.panel : ['wide'];
+  const roomy: SeriesVariant[] = preview ? PREVIEW_VARIANTS[preview.fit ?? 'wide'] : panel ? PREVIEW_VARIANTS.panel : ['wide'];
   const named = {
     roomy: namesFit(series, reading, roomy, views),
-    phone: namesFit(series, reading, preview?.fit === 'card' ? ['narrow', PHONE_PREVIEW] : ['narrow'], views),
+    phone: namesFit(series, reading, ['narrow'], views),
   };
-  const namesOn = (variant: SeriesVariant) => (variant === 'narrow' || variant === PHONE_PREVIEW ? named.phone : named.roomy);
+  const namesOn = (variant: SeriesVariant) => (variant === 'narrow' ? named.phone : named.roomy);
   const statusSentence = [
     estimates > 0 ? `${estimates} value${estimates === 1 ? ' is an estimate or provisional' : 's are estimates or provisional'}` : null,
     forecasts.length > 0 ? `${forecasts.length} ${forecasts.length === 1 ? 'is a forecast' : 'are forecasts'} from ${formatDate(firstForecast)}` : null,
@@ -819,7 +817,7 @@ export function SeriesChart({ factId, chartId = 'series', series, sourceOffset =
   /** The observations a data panel shows on this chart, by reading, with the part of it each picks out. */
   marks?: Record<string, MarkedObservation[]>;
 }) {
-  const markers = numberMarkers([...eventMarkers(series, factId, sources, panel), ...methodMarkers(series, sourceOffset + 1, factId, sources, panel)]);
+  const markersOf = (shown: Series) => numberMarkers([...eventMarkers(shown, factId, sources, panel), ...methodMarkers(shown, sourceOffset + 1, factId, sources, panel)]);
   // Each reading with a plot of its own is a view: a reading drawn alongside
   // another is on that one's plot. A panel shows every view behind a "Show as"
   // switch; a preview, which is clicked as a whole, draws the one plot it names.
@@ -848,9 +846,10 @@ export function SeriesChart({ factId, chartId = 'series', series, sourceOffset =
     ))}
     {notes}
   </>;
-  const readingSections = readings.map((reading, i) => (
-    <Reading intro={i === 0 && !switched ? series.description : undefined} observations={preview ? undefined : observations[reading.id]} markers={markers} preview={preview} panel={panel} marks={[reading, alongsideOf(series, reading)].flatMap(r => (r && marks?.[r.id]) ?? [])} switched={switched} key={reading.id} series={series} reading={reading} factId={factId} credits={[reading, alongsideOf(series, reading)].flatMap(r => (r ? readingCredits(series, series.readings.indexOf(r), sourceOffset, factId) : []))} />
-  ));
+  const readingSections = readings.map((reading, i) => {
+    const own = seriesInReading(series, reading);
+    return <Reading intro={i === 0 && !switched ? series.description : undefined} observations={preview ? undefined : observations[reading.id]} markers={markersOf(own)} preview={preview} panel={panel} marks={[reading, alongsideOf(series, reading)].flatMap(r => (r && marks?.[r.id]) ?? [])} switched={switched} key={reading.id} series={own} reading={reading} factId={factId} credits={[reading, alongsideOf(series, reading)].flatMap(r => (r ? readingCredits(series, series.readings.indexOf(r), sourceOffset, factId) : []))} />;
+  });
   return (
     <figure className="sv-chart" id={`${factId}--chart-${chartId}`} data-preview={preview ? true : undefined} data-panel-chart={panel ? true : undefined}>
       <figcaption className="sv-chart__caption">

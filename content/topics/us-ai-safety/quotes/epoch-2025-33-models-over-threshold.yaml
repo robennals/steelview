@@ -1,0 +1,10 @@
+quote: |-
+  As of June 2025, we have identified over 30 publicly announced AI models from 12 different AI developers that we believe to be over the 10²⁵ FLOP training compute threshold.
+  …
+  We have identified 33 publicly disclosed models estimated to have been trained with at least 10²⁵ FLOP. … For models without reported details, we instead estimate training compute based on benchmark performance.
+stance: "supports"
+title: "Over 30 AI models have been trained at the scale of GPT-4"
+url: "https://epoch.ai/data-insights/models-over-1e25-flop"
+publisher: "Epoch AI"
+date: "2025-06-06"
+question: "Which AI would the ban bill pause?"

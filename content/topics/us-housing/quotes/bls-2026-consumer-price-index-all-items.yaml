@@ -1,0 +1,15 @@
+quote: |-
+  Consumer Price Index for All Urban Consumers (CPI-U)
+  All items in U.S. city average, all urban consumers, not seasonally adjusted
+
+  2000-03 | 171.2
+  2012-02 | 227.663
+  2019-12 | 256.974
+  2022-06 | 296.311
+  2025-10 | -
+  2026-11 | 336.040
+stance: "supports"
+title: "Consumer Price Index for All Urban Consumers: all items (CUUR0000SA0)"
+url: "https://data.bls.gov/timeseries/CUUR0000SA0"
+publisher: "US Bureau of Labor Statistics"
+date: "2026-12"

@@ -1,0 +1,15 @@
+quote: |-
+  Net international migration and rate per 1,000 residents, United States, year ending July 1
+  Year | Net international migration | Rate per 1,000 | Population July 1
+  2021 | 376,026 | 1.13 | 332,100,166
+  2022 | 1,672,112 | 5.02 | 333,996,304
+  2023 | 2,264,137 | 6.75 | 336,755,052
+  2024 | 2,734,468 | 8.08 | 340,003,797
+  2025 | 1,262,202 | 3.70 | 341,784,857
+stance: supports
+title: 'State population totals and components of change: 2020–2025'
+url: https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv
+localFile: datasets/www2.census.gov/NST-EST2025-ALLDATA.csv
+publisher: US Census Bureau
+date: '2026-01-27'

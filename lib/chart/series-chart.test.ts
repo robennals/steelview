@@ -16,6 +16,7 @@ import {
   niceTicks,
   pathFor,
   readingRows,
+  seriesInReading,
   seriesSlots,
   bridgeMarkerAt,
   crossesBreak,
@@ -120,7 +121,6 @@ test('niceTicks does not degenerate on a flat series', () => {
 
 test('yearTickStep labels as finely as the plot has room for, up to eight labels', () => {
   // Thirteen financial years on a phone: every other year, so 2014 has a label, not just 2010 and 2020.
-  assert.equal(yearTickStep(2008, 2020, CHART_GEOMETRY['preview-portrait']), 2);
   assert.equal(yearTickStep(2008, 2020, CHART_GEOMETRY.narrow), 2);
   // A long series keeps its decades.
   assert.equal(yearTickStep(1964, 2025, CHART_GEOMETRY.wide), 10);
@@ -701,4 +701,15 @@ test('a reference line sits at its value, and stretches the scale to hold it', (
   assert.equal(reference?.label, 'Target');
   assert.ok(reference!.y >= geometry.top && reference!.y <= geometry.top + geometry.plotHeight);
   assert.ok(valueTicks.some(tick => tick.value >= 900));
+});
+
+test('a reading draws a measurement change only when it has a line the change applies to', () => {
+  const s = series();
+  const [first, ...rest] = s.readings;
+  const other = { ...first, id: 'other', lines: [{ ...first.lines[0], name: 'Something else' }] };
+  const everyLine = { period: '1992', label: 'All', note: 'applies to every line' };
+  const named = { period: '1993', label: 'One', note: 'applies to one line', lines: [first.lines[0].name] };
+  const both = { ...s, breaks: [everyLine, named], readings: [first, ...rest, other] };
+  assert.deepEqual(seriesInReading(both, first).breaks, [everyLine, named]);
+  assert.deepEqual(seriesInReading(both, other).breaks, [everyLine]);
 });

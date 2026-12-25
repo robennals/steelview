@@ -1,0 +1,12 @@
+quote: |-
+  We assess that the deployment mitigations have brought the residual risk of harm to an acceptable level, based on considerations such as the effectiveness of mitigations, the scope of the deployment, what capabilities and mitigations are available on other publicly available models (e.g. if other models are similarly capable and have few mitigations, then the marginal risk added by our external deployment is likely low), and the historical incidence and severity of related events. This is required only for external deployment, not internal deployment or further development.
+stance: "supports"
+position: "Later wording"
+context: "When a model that has reached a dangerous level may still be released or developed further"
+title: "Frontier Safety Framework, Version 3.1"
+url: "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf"
+date: "2026-04-17"
+speaker: "Google DeepMind"
+role: "Maker of Gemini"
+question: "Have the AI companies kept their promises to pause?"
+publisher: "Google DeepMind"

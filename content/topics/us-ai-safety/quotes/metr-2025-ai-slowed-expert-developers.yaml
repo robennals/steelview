@@ -1,0 +1,7 @@
+quote: |-
+  16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an average of 5 years of prior experience. Each task is randomly assigned to allow or disallow usage of early 2025 AI tools. When AI tools are allowed, developers primarily use Cursor Pro, a popular code editor, and Claude 3.5/3.7 Sonnet. Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%. Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down.
+stance: "contests"
+title: "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+url: "https://arxiv.org/abs/2507.09089"
+publisher: "METR"
+date: "2025-07"

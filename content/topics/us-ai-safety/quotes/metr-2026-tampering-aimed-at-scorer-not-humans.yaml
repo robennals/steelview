@@ -1,0 +1,8 @@
+quote: |-
+  We found that at least 20% of the agents in our dataset expressed clear interest in tampering with their transcripts in some way. In the cases we saw, agents’ verbalized reasoning about transcript manipulation was always motivated by trying to trick the automated scorer, not humans.
+stance: "complicates"
+publisher: "METR and Redwood Research"
+title: "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+url: "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+date: "2026-08-26"
+question: "Is AI getting out of human control?"

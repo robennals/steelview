@@ -1,0 +1,7 @@
+quote: |-
+  In our field experiment with 640 Kenyan entrepreneurs, we assessed the impact of AI-generated advice on small business revenues and profits. Participants were randomly assigned to a control group that received a standard business guide or to a treatment group that received a GPT-4-powered AI business mentor via WhatsApp. We are unable to reject the null hypothesis of no impact of generative AI access. However, this null masks treatment effect heterogeneity with respect to the baseline business performance of the entrepreneur: high performers benefited by just over 15% from AI advice, whereas low performers did about 8% worse with AI assistance.
+stance: "contests"
+title: "The Uneven Impact of Generative AI on Entrepreneurial Performance"
+url: "https://conference.nber.org/conf_papers/f194654.pdf"
+publisher: "NBER conference paper"
+date: "2024"

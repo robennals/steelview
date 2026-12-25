@@ -1,0 +1,129 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Deport people who are here illegally and cut immigration, legal as well as illegal."
+  holders:
+    - who: "Vice President JD Vance"
+      date: "2026-09-29"
+      url: "https://brusselssignal.eu/2026/09/vance-says-deporting-illegal-migrants-would-cut-rents-house-prices-and-violent-crime/"
+      words: "A lot of the problems that exist in American society would be solved…just by deporting illegal aliens. Lower housing prices, lower rent, lower violent crime."
+    - who: "Federation for American Immigration Reform, quoted by Breitbart"
+      date: "2025-11-11"
+      url: "https://www.breitbart.com/politics/2025/11/11/analysis-mass-immigration-pushes-u-s-housing-market-breaking-point/"
+      words: "Immigration, legal and illegal, is one of the most consequential factors affecting housing affordability"
+  textHash: "0b5c6ce3e631"
+summary:
+  verification:
+    status: verified
+    textHash: "feddc0ba859a"
+    checkedAt: 2026-12-25
+    notes:
+      - "'Millions in a few years' is card 1 (6.7 million net from mid-2021 to mid-2024), the effect on rents and prices card 2, and the poorest renters card 3. 'Pushed up' has no share here; card 2 gives it."
+      - "Holders blame immigration for far more than the studies support. The remedy is theirs; the size of the claim is the evidence's."
+cards:
+  - heading: "Arrivals surged much faster than home building"
+    visual:
+      cite: "#chart-new-homes-and-arrivals/arrivals-doubled,homes-barely-moved"
+      kind: series
+      title: "New homes in the US, and people arriving"
+    verification:
+      status: verified
+      textHash: "7f4a9f6ba13f"
+      checkedAt: 2026-12-25
+      notes:
+        - "All on the chart: 8.08 arrivals per 1,000 residents in 2024 against 4.23 in 2001, the highest of the years shown to 2020 (2010 is missing); completions 4.04 in 2021 and 4.78 in 2024. 'Sevenfold' is not used, because 2021 was the pandemic low."
+        - "Arrivals are net and count legal and illegal migrants and returning citizens."
+  - heading: "That pushed up rents and home prices"
+    visual:
+      cite: "#chart-immigration-housing-cost-estimates/most-find-rises,some-find-little-or-less"
+      kind: estimateRange
+      title: "How arrivals change housing costs"
+    citations:
+      - phrase: "Most studies find that arrivals push up rents and home prices"
+        quotes:
+          - id: uk-government-review-2026-immigration-housing-costs-modest
+            highlight:
+              - "Most estimates fall within a positive range, with the median effect at 0.36% and the mean at 0.8%."
+              - "As with house prices, estimated rent effects are generally positive but modest"
+      - phrase: "In the average metro area from 2021 to 2024, a Dallas Fed paper credits unauthorized immigration with about 20% of the rise in rents and 30% of the rise in prices"
+        quotes:
+          - id: dallas-fed-2026-unauthorized-arrivals-raised-prices
+            highlight:
+              - "for the average MSA, UIWF can explain approximately 30% of the total increase in house prices and 20% of the total increase in rents"
+      - phrase: "In the middle metro area, it raised rents by only about 2%"
+        quotes:
+          - id: dallas-fed-2026-unauthorized-arrivals-raised-prices
+            highlight:
+              - "yields implied effects of UIWF on house prices and rents of 2.9% and 1.9%, respectively. These effects amount to relatively modest contributions to the median MSA’s total increases in house prices and rents over this period."
+      - phrase: "immigration isn't the main cause"
+        quotes:
+          - id: bank-of-canada-2024-under-2-percent-from-1985-to-2019
+            highlight:
+              - "The overall impact of immigration on the rise in shelter prices is minimal"
+    verification:
+      status: verified
+      textHash: "100b9f718641"
+      checkedAt: 2026-12-25
+      notes:
+        - "No larger share is claimed than the Dallas Fed paper gives, and its small middle-metro effect stands beside the average. It covers 2021 to 2024, is a preliminary paper and measures arrivals against jobs."
+        - "The Bank of Canada paper covers 1985 to 2019. Its 'less than 2 percent' could be a share of the rise or two points on prices, so no figure is given."
+        - "Moved here from the text: prices in the middle metro area rose by about 3% because of it; before this surge, from 1985 to 2019, one study found that immigration mattered little."
+  - heading: "The poorest renters can least afford any rise"
+    visual:
+      cite: "#chart-renters-over-30-percent/poorest-always-strained"
+      kind: series
+      title: "Renters paying over 30% of income"
+    verification:
+      status: verified
+      textHash: "c842af67b12b"
+      checkedAt: 2026-12-25
+      notes:
+        - "The chart opens on the income split, which holds the 83%, 78% and 14%. It shows who is strained, not why, and the card says the strain came first."
+        - "That a country should put its own poorest renters first is a value."
+        - "Moved here from the text: two-thirds of those over the line pay more than half of their income, and 78% of the poorest were already over it in 2001."
+  - heading: "Arrivals can fall much faster than homes can be built"
+    visual:
+      cite: "#chart-rents-arrivals-and-apartments/arrivals-fell-in-a-year"
+      kind: series
+      title: "Rent growth, arrivals and new apartments"
+    citations:
+      - phrase: "the number of homes finished per person rose by less than a fifth"
+        href: "#chart-new-homes-and-arrivals/homes-barely-moved"
+      - phrase: "Rents haven't followed arrivals closely, because much else was changing too"
+        href: "#chart-rents-arrivals-and-apartments/national-lines-cannot-separate"
+      - phrase: "if arrivals push rents up, as most studies find"
+        quotes:
+          - id: uk-government-review-2026-immigration-housing-costs-modest
+            highlight:
+              - "estimated rent effects are generally positive but modest"
+    verification:
+      status: verified
+      textHash: "c39e73dfacde"
+      checkedAt: 2026-12-25
+      notes:
+        - "The claim about rents is a conditional, resting on card 2."
+        - "Completions per 1,000 residents went from 4.04 in 2021 to 4.78 in 2024, up 18%; net arrivals from 8.08 to 3.70."
+        - "The White House claim that rents are 'falling sharply' because of removals is not used: the national index is still rising."
+        - "In full: rent growth jumped before arrivals did, slowed while they peaked, and picked up in 2026 after they fell. The chart's observations say each."
+  - heading: "So deport people here illegally and cut immigration"
+    citations:
+      - phrase: "one study found that past deportations ended up raising home prices"
+        quotes:
+          - id: howard-wang-zhang-2024-deportations-cut-home-building
+            highlight:
+              - "any demand-side downward pressure on home prices linked to increased deportations is temporary and quickly dominated by the supply-side impact"
+              - "increases in home prices"
+      - phrase: "a fifth of it, in the average metro area"
+        quotes:
+          - id: dallas-fed-2026-unauthorized-arrivals-raised-prices
+            highlight:
+              - "for the average MSA, UIWF can explain approximately 30% of the total increase in house prices and 20% of the total increase in rents"
+    verification:
+      status: verified
+      textHash: "b363543721ef"
+      checkedAt: 2026-12-25
+      notes:
+        - "Compared with its holders: Vance asks for deportation; FAIR blames legal immigration too, which is why the card also asks to let in fewer people legally. The administration mostly talks about illegal immigration."
+        - "The deportation study is the strongest evidence against the remedy: it finds the loss of builders outweighs the fall in demand. The card gives its result in a sentence. That a lasting cut would differ is a belief, marked 'we think'; no study here tests it."

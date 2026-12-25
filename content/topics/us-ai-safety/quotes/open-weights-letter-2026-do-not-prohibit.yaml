@@ -1,0 +1,11 @@
+quote: |-
+  To be sure, open weights carry real and distinct risks. Once released, the weights are beyond the original developer’s control, and modified versions are difficult to trace or reverse. But the right response to this risk is not to prohibit open weights. In a world where cybersecurity attackers use advanced AI, defenders need access to models with comparable capabilities so they can detect, simulate, and respond to emerging threats. Open models broaden defensive capability, increase transparency, and allow vulnerabilities to be discovered and remediated across many teams.
+speaker: "More than 270 companies and organizations"
+role: "Signers of an open letter that Microsoft hosts"
+context: "“Open weights” means anyone can download the model"
+question: "Should anyone need permission to build AI?"
+stance: "supports"
+title: "Open Weights and American AI Leadership"
+url: "https://www.microsoft.com/en-us/corporate-responsibility/topics/open-weight/"
+publisher: "Microsoft"
+date: "2026-07-24"

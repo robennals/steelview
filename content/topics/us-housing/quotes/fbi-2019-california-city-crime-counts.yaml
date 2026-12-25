@@ -1,0 +1,11 @@
+quote: |-
+  City | Population | Violent crime
+  Compton | 96,638 | 1,104
+  Irvine | 292,673 | 188
+stance: supports
+title: "Crime in the United States 2019, Table 8: Offenses Known to Law Enforcement by State by City, California"
+url: "https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/table-8/table-8.xls/view"
+publisher: "Federal Bureau of Investigation"
+date: '2020-09'
+fileUrl: "https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/table-8/table-8-state-cuts/california.xls"
+localFile: "datasets/ucr.fbi.gov/table-8-2019-california.html"

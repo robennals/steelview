@@ -1,0 +1,12 @@
+quote: |-
+  GPT‑2 can be fine-tuned for misuse. Our partners at the Middlebury Institute of International Studies’ Center on Terrorism, Extremism, and Counterterrorism (CTEC) found that extremist groups can use GPT‑2 for misuse, specifically by fine-tuning GPT‑2 models on four ideological positions: white supremacy, Marxism, jihadist Islamism, and anarchism. CTEC demonstrated that it’s possible to create models that can generate synthetic propaganda for these ideologies.
+speaker: "OpenAI"
+role: "Maker of ChatGPT"
+context: "From the same post"
+question: "What happened the last time a model was “too dangerous to release”?"
+position: "November 2019: released"
+stance: "contests"
+title: "GPT-2: 1.5B release"
+url: "https://openai.com/index/gpt-2-1-5b-release/"
+publisher: "OpenAI"
+date: "2019-11-05"

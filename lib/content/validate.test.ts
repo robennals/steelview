@@ -1088,6 +1088,16 @@ test('scatter plot: highlight ids are point ids', () => {
   assert.ok(hasError(topic, 'figure count-speed: highlight "tx" is not a point'));
 });
 
+test('scatter plot: labelling only highlighted points needs a highlighted point', () => {
+  const { topic, fact } = figuresTopic();
+  const plot = figureOf(fact, 'scatterPlot');
+  plot.labels = 'highlight';
+  plot.highlight = [];
+  assert.ok(hasError(topic, 'figure count-speed: `labels: highlight` needs at least one highlighted point'));
+  plot.highlight = [plot.points[0].id];
+  assert.ok(!hasError(topic, 'figure count-speed:'));
+});
+
 test('a figure\'s replaced anchors are link targets, and may not clash with another id', () => {
   const { topic, fact } = figuresTopic();
   const body = fact.body;
