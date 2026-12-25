@@ -323,6 +323,16 @@ export function longParagraphErrors(topic: Topic): string[] {
   });
 }
 
+/**
+ * A card of text, with no visual, opens with a sentence, never a list: its
+ * first paragraph is set as a line of its own, which cannot hold a list.
+ */
+export function listOpeningErrors(topic: Topic): string[] {
+  return topic.viewpoints.flatMap(viewpoint => viewpointWalkthrough(topic, viewpoint).steps
+    .filter(({ markdown, cardVisual }) => !cardVisual && /^\s*(?:[-*]|\d+\.)\s/.test(markdown))
+    .map(({ heading }) => `viewpoint ${viewpoint.id}: "${heading}" opens with a list — start with a sentence that says what the points are`));
+}
+
 /** The most words a card made with a graph or quotes should carry. */
 export const CARD_WORD_LIMIT = 120;
 

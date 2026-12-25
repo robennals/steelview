@@ -2699,38 +2699,32 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
   .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="narrow"] { display: block; }
 }
 
-/* A slideshow card's graph (components/viewpoints/viewpoint-slides.tsx) has
-   most of the card, and on a phone most of the screen, which is taller than
-   it is wide. It shows the shape nearest its space as other previews do, with
-   a portrait shape for that. On a phone the wider shapes' type would shrink
-   too far, so there it is the narrow plot or the portrait one. Breakpoints sit
-   between the shapes' width-to-height ratios: 1.78, 1.33 and 0.67. */
+/* A slideshow card's graph (components/viewpoints/viewpoint-slides.tsx) is a
+   short preview, drawn at whichever of its shapes is nearest its space, as
+   other previews are: the breakpoint sits between their width-to-height ratios,
+   1.78 and 1.33. On a phone their type would shrink too far, so there it is the
+   narrow plot. */
 .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant { display: none; }
 .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="preview-medium"] { display: block; }
 @container (aspect-ratio < 1.54) {
   .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="preview-medium"] { display: none; }
   .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="preview-tall"] { display: block; }
 }
-@container (aspect-ratio < 0.95) {
-  .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="preview-tall"] { display: none; }
-  .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="preview-portrait"] { display: block; }
-}
 @media (max-width: 40rem) {
   .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant:not([data-variant="narrow"]) { display: none; }
   .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="narrow"] { display: block; }
-  @container (aspect-ratio < 0.95) {
-    .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="narrow"] { display: none; }
-    .sv-deck__card .sv-chart[data-preview] .sv-chart__plot .sv-chart__variant[data-variant="preview-portrait"] { display: block; }
-  }
 }
 /* Rows of bars keep their size and sit together in the middle of a card,
    rather than spreading apart to fill it. */
-.sv-deck__card .sv-chart__preview :is(.sv-bars__rows, .sv-composition__rows, .sv-estimates__rows, .sv-periods__rows) { flex: none; margin-block: auto; justify-content: flex-start; gap: 1rem; }
+.sv-deck__card .sv-chart__preview :is(.sv-bars__rows, .sv-composition__rows, .sv-estimates__rows, .sv-periods__rows) { flex: none; margin-block: auto; justify-content: flex-start; gap: .55rem; }
+.sv-deck__card .sv-chart__preview .sv-composition__rows:not([data-compact]) { row-gap: .3rem; }
+.sv-deck__card .sv-chart__preview .sv-composition__bar { height: 1.35rem; }
 .sv-deck__card .sv-chart__preview .sv-bars__row { font-size: .9rem; }
 /* A card's graph is drawn at its own height: a line graph's plot gets a set
-   one, tall on a phone, which the portrait shape fills; a map keeps its shape. */
-.sv-deck__card .sv-chart[data-preview] .sv-chart__plot { flex: none; height: clamp(15rem, 46svh, 24rem); }
-.sv-deck__card .sv-chart__preview .sv-geo-map__svg { flex: none; height: auto; max-height: 60svh; }
+   one, and a map keeps its shape. Both stay short: the card is a preview, and
+   the full version is a click away. */
+.sv-deck__card .sv-chart[data-preview] .sv-chart__plot { flex: none; height: clamp(12rem, 32svh, 16rem); }
+.sv-deck__card .sv-chart__preview .sv-geo-map__svg { flex: none; height: auto; max-height: 32svh; }
 /* A card's grouped graph switches between its groups with a row of small
    buttons; the card says what is being compared, so their legend is for a screen reader. */
 .sv-deck__card .sv-comparison-controls { margin: .2rem 0 .5rem; gap: 4px; }

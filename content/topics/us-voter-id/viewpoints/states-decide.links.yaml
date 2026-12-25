@@ -29,6 +29,9 @@ cards:
       cite: "#quote-lii-1788-elections-clause,lii-1788-presentment-clause,scotus-2013-itca-congress-cannot-set-who-votes,scotus-2013-itca-congress-power-paramount"
       kind: quotes
       title: Who does the Constitution let set the rules for federal elections?
+      highlights:
+        lii-1788-presentment-clause:
+          - "Every bill which shall have passed the House of Representatives and the Senate, shall, before it become a law, be presented to the President of the United States"
     citations:
       - phrase: Each state's legislature decides when, where and how those elections are run, and Congress may change those rules
         quotes:

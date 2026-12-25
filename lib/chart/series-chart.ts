@@ -34,19 +34,18 @@ export type ChartVariant = 'narrow' | 'wide';
  * shapes, from very wide to nearly square, and the page shows whichever best
  * fills the space it has, so the chart is never squeezed into a band.
  */
-export type PreviewVariant = 'preview-wide' | 'preview' | 'preview-broad' | 'preview-medium' | 'preview-tall' | 'preview-portrait';
+export type PreviewVariant = 'preview-wide' | 'preview' | 'preview-broad' | 'preview-medium' | 'preview-tall';
 export type SeriesVariant = ChartVariant | PreviewVariant;
 
 /**
  * Where a preview sits decides the shapes it is drawn at, widest first: a
- * carousel slide is wide, and a slideshow card, which on a phone is most of
- * the screen, can be taller than it is wide. Drawing only the shapes a place can use keeps a page of previews
+ * carousel slide is wide, and a slideshow card is nearer square. Drawing only the shapes a place can use keeps a page of previews
  * light. A data panel's full chart fills the space left around its controls.
  */
 export type PreviewFit = 'wide' | 'card' | 'panel';
 export const PREVIEW_VARIANTS: Record<PreviewFit, PreviewVariant[]> = {
   wide: ['preview-wide', 'preview'],
-  card: ['preview-medium', 'preview-tall', 'preview-portrait'],
+  card: ['preview-medium', 'preview-tall'],
   panel: ['preview-wide', 'preview', 'preview-broad'],
 };
 
@@ -87,7 +86,6 @@ export const CHART_GEOMETRY: Record<SeriesVariant, ChartGeometry> = {
   'preview-medium': previewGeometry(600, 338),
   'preview-tall': previewGeometry(520, 390),
   // A phone's width, so its type stays the size of the narrow chart's.
-  'preview-portrait': previewGeometry(360, 540),
   narrow: {
     width: 360,
     height: 250,
@@ -355,6 +353,12 @@ export function seriesSlots(series: Series): Map<string, number> {
 /** The breaks a line crosses: those naming it, and those naming no line, which apply to every line. */
 export function breaksFor(breaks: SeriesBreak[], lineName: string): SeriesBreak[] {
   return breaks.filter(gap => !gap.lines || gap.lines.includes(lineName));
+}
+
+/** A series as one of its readings draws it: without the breaks that name only lines this reading does not have. */
+export function seriesInReading(series: Series, reading: SeriesReading): Series {
+  const names = drawnLines(series, reading).map(({ line }) => line.name);
+  return { ...series, breaks: series.breaks.filter(gap => !gap.lines || gap.lines.some(name => names.includes(name))) };
 }
 
 /* ------------------------------------------------------------------ layout */

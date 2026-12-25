@@ -44,8 +44,9 @@ export type SourcePassage = {
  * title, linked to the full figure on `href` (the fact's page), and the graph
  * alone. The description, controls, Table view, keys that explain method,
  * source line, Observations and "About this data" all stay on the full
- * figure, a click away. Never a subset of the data: every item, area, event
- * and the full range are still drawn, clamped to fit when there are many.
+ * figure, a click away. It draws every item, area and event it is given,
+ * clamped to fit when there are many; a slideshow card gives a long chart
+ * fewer rows, and says so (`lib/content/card-rows.ts`).
  */
 export type FigurePreview = {
   /** Where the title leads, if anywhere. */
