@@ -1,0 +1,11 @@
+quote: |-
+  Company | Anthropic | Google DeepMind | OpenAI | Z.ai | Meta | Alibaba | Tencent | Mistral | Moonshot AI | DeepSeek | SpaceXSI
+  Grade Overall | C | D+ | D+ | D | D | D | D- | D- | D- | D- | F
+  Score | 2.20 | 1.66 | 1.58 | 1.28 | 1.12 | 1.02 | 0.90 | 0.90 | 0.85 | 0.72 | 0.59
+  Existential Safety | D- | D- | D- | F | F | F | D- | F | F | F | F
+stance: "supports"
+publisher: "Future of Life Institute"
+title: "AI Safety Index — Winter 2026"
+url: "https://futureoflife.org/ai-safety-index-winter-2026/"
+date: "2026-12"
+question: "Have the AI companies kept their safety promises?"

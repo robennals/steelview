@@ -1,0 +1,15 @@
+quote: |-
+  We read these values from the graph in Figure Q0-1, using the exact positions of its points and of its line of natural emissions, which the report’s PDF file stores. We keep only the values based on observations or industry data, and leave out the projections.
+
+  The graph at the bottom of Figure Q0-1 shows the history and near future of annual total emissions of ozone-depleting substances (ODSs) combined with natural emissions of halogen source gases. The emissions are weighted by their Ozone Depletion Potential (ODP), and measured in megatonnes of CFC-11-equivalent per year.
+
+  Entity | Year | Ozone-depleting substance emissions
+  Total emissions | 1987 | 1418000
+  Total emissions | 2020 | 311000
+stance: "supports"
+question: "Have we headed off a danger like this before?"
+title: "Ozone-depleting substance emissions (data from Salawitch and others, 2023)"
+url: "https://ourworldindata.org/grapher/ozone-depleting-substance-emissions"
+fileUrl: "https://ourworldindata.org/grapher/ozone-depleting-substance-emissions.csv?v=1&csvType=full&useColumnShortNames=false"
+publisher: "Our World in Data"
+date: "2026-12-16"

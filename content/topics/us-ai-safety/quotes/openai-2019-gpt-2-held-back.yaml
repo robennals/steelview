@@ -1,0 +1,11 @@
+quote: |-
+  Due to our concerns about malicious applications of the technology, we are not releasing the trained model. As an experiment in responsible disclosure, we are instead releasing a much smaller model for researchers to experiment with, as well as a technical paper.
+speaker: "OpenAI"
+role: "Maker of ChatGPT"
+question: "What happened the last time a model was “too dangerous to release”?"
+position: "February 2019: held back"
+stance: "supports"
+title: "Better language models and their implications"
+url: "https://openai.com/index/better-language-models/"
+publisher: "OpenAI"
+date: "2019-02-14"

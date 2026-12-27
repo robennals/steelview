@@ -1,0 +1,9 @@
+quote: |-
+  The task-completion time horizon is the task duration (measured by human expert completion time) at which an AI agent is predicted to succeed with a given level of reliability. For example, the 50%-time horizon is the duration at which an agent is predicted to succeed half the time. The graph below shows the 50%- and 80%-time horizons for frontier AI agents, calculated using their performance on over a hundred diverse software tasks.
+question: "How fast is AI improving?"
+stance: "supports"
+title: "Task-Completion Time Horizons of Frontier AI Models"
+url: "https://metr.org/time-horizons/"
+fileUrl: "https://metr.org/assets/benchmark_results_1_1.yaml"
+date: "2026-09-08"
+publisher: "METR"

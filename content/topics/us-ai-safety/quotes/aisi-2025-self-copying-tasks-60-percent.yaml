@@ -1,0 +1,10 @@
+quote: |-
+  In controlled environments, AI models are increasingly exhibiting some of the capabilities required to self-replicate across the internet.
+  However, they are currently unlikely to succeed in real-world conditions. …
+  The highest-performing model from early 2023 achieved a success rate of less than 5% across 11 of our 20 RepliBench evaluations. By summer 2025, two frontier models had achieved a success rate of over 60% (Figure 16).
+question: "How fast is AI improving?"
+stance: "supports"
+publisher: "UK AI Security Institute"
+title: "Frontier AI Trends Report"
+url: "https://www.aisi.gov.uk/frontier-ai-trends-report"
+date: "2025-12"

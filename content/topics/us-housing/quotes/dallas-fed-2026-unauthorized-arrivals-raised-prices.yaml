@@ -1,0 +1,9 @@
+quote: |-
+  Multiplying this value by our IV estimate for house prices (2.2) from Table 6 and by our IV estimate for rents (1.4) yields implied effects of UIWF on house prices and rents of 2.9% and 1.9%, respectively. These effects amount to relatively modest contributions to the median MSA’s total increases in house prices and rents over this period. … Putting these together, for the average MSA, UIWF can explain approximately 30% of the total increase in house prices and 20% of the total increase in rents.
+stance: supports
+title: 'The Impacts of Unauthorized Immigration on U.S. Labor and Housing Markets: New Evidence from Administrative Microdata'
+url: https://doi.org/10.24149/wp2607
+localFile: datasets/dallasfed.org/wp2607.pdf
+publisher: Daniel Wilson and Xiaoqing Zhou, Federal Reserve Bank of Dallas
+date: '2026-03-06'
+context: A working paper covering March 2021 to March 2024. UIWF is unauthorized immigrant worker flows, as a percentage of local jobs. The average metro is weighted by size, so big cities with many arrivals count for more than in the median.

@@ -1,0 +1,9 @@
+quote: |-
+  Figure 1 shows the global, annual, and ensemble mean total ozone from the MPA_ssp245, MPA_ssp585, and noMPA experiments simulated with SOCOLv4 and the amount of saved total ozone by MPA, calculated as the absolute difference between the MPA_ssp245 and noMPA experiments. Without MPA, ozone could be almost entirely depleted by the end of the 21st century, and this result agrees very well with previous publications (e.g., Newman et al., 2009; Garcia et al., 2012; Egorova et al., 2013). The model results demonstrate that the continuous increase in stratospheric halogens destroys about 80 % of the total ozone at the end of the 21st century, and it is difficult to overemphasize the importance of the MPA for preserving the ozone layer.
+stance: "supports"
+question: "Have we headed off a danger like this before?"
+title: "Montreal Protocol's impact on the ozone layer and climate (Tatiana Egorova and others, Atmospheric Chemistry and Physics)"
+url: "https://acp.copernicus.org/articles/23/5135/2023/"
+fileUrl: "https://zenodo.org/api/records/7234665/files/data_nomp.tar/content"
+publisher: "Atmospheric Chemistry and Physics"
+date: "2023-05-05"

@@ -1,0 +1,8 @@
+quote: |-
+  This behavior was highly sensitive to prompt modifications: clearer instructions that emphasize the priority of allowing shutdown did successfully reduce its prevalence. However, it will not always be obvious to a user whether (and how much) additional clarification is needed to prevent this kind of behavior.
+stance: "complicates"
+publisher: "Palisade Research"
+title: "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs"
+url: "https://arxiv.org/html/2509.14260v2"
+date: "2026-01-26"
+question: "Do AI models resist being switched off?"

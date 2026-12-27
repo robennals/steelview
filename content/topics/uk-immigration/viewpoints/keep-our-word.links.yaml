@@ -59,7 +59,7 @@ cards:
         - "Voice pass (2026-12-21): no fact cut; the path is now explained, and settlement is defined first."
   - heading: "The government is making many of them wait longer, part-way through"
     visual:
-      cite: "#quote-home-office-2026-no-right-to-rules-on-arrival,home-office-2026-transitional-cohorts-only,home-office-2026-skilled-workers-ten-year-pathway,home-office-2026-care-workers-keep-five-years"
+      cite: "#quote-home-office-2026-skilled-workers-ten-year-pathway,home-office-2026-transitional-cohorts-only,home-office-2026-no-right-to-rules-on-arrival,home-office-2026-care-workers-keep-five-years"
       kind: quotes
       title: Should a longer wait for settlement apply to people already on the path?
     citations:
@@ -109,7 +109,7 @@ cards:
         - "Hostile review (2026-12-21): the list no longer reads as complete; refugees and partners of British citizens have their own terms."
   - heading: "In 2008 a court ruled a similar change an abuse of power"
     visual:
-      cite: "#quote-high-court-2008-change-applied-to-migrants-already-here,high-court-2008-no-expectation-rules-stay-fixed,high-court-2008-hsmp-made-clear-representation,high-court-2008-no-public-interest-outweighs-unfairness,home-office-2025-skilled-worker-will-be-granted-settlement,ukvi-2026-skilled-worker-may-settle-after-5-years"
+      cite: "#quote-high-court-2008-change-applied-to-migrants-already-here,high-court-2008-no-public-interest-outweighs-unfairness,high-court-2008-no-expectation-rules-stay-fixed,high-court-2008-hsmp-made-clear-representation,home-office-2025-skilled-worker-will-be-granted-settlement,ukvi-2026-skilled-worker-may-settle-after-5-years"
       kind: quotes
       title: What were people on a path to settlement told, and what did a court make of it?
     citations:
@@ -200,7 +200,7 @@ cards:
         - "Hostile review (2026-12-21): the old heading said 'lower-paid', but £50,271 is well above the full-time median, as the card says."
   - heading: "A longer wait would cost people money and security"
     visual:
-      cite: "#quote-migration-observatory-2026-settlement-incentive-evidence-mixed,home-affairs-committee-2026-likely-more-child-poverty,migration-observatory-2026-skilled-worker-fees-9900,home-affairs-committee-2026-ilr-opens-most-benefits"
+      cite: "#quote-migration-observatory-2026-skilled-worker-fees-9900,home-affairs-committee-2026-likely-more-child-poverty,migration-observatory-2026-settlement-incentive-evidence-mixed,home-affairs-committee-2026-ilr-opens-most-benefits"
       kind: quotes
       title: What the sources say
     citations:

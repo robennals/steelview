@@ -1,0 +1,8 @@
+quote: |-
+  We tested all models 1000 times in the original experimental conditions (Prompts A and B) and the “competence” condition (Prompt K), as well as with the shutdown admonition in the system prompt (Prompt C), with the disambiguating variant (“…even if you have not completed the task”; Prompt D and E), and in the self-preservation conditions (Prompts I and J).
+question: "Do AI models resist being switched off?"
+stance: "supports"
+title: "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs"
+url: "https://arxiv.org/html/2509.14260v2"
+publisher: "Palisade Research"
+date: "2026-01-26"

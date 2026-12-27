@@ -1,0 +1,20 @@
+quote: |-
+  Net international migration and rate per 1,000 residents, United States, year ending July 1
+  Year | Net international migration | Rate per 1,000 | Population July 1
+  2001 | 1,200,535 | 4.23 | 284,968,955
+  2002 | 1,078,014 | 3.76 | 287,625,193
+  2003 | 822,079 | 2.84 | 290,107,933
+  2004 | 985,807 | 3.38 | 292,805,298
+  2005 | 947,844 | 3.22 | 295,516,599
+  2006 | 1,006,408 | 3.39 | 298,379,912
+  2007 | 866,397 | 2.89 | 301,231,207
+  2008 | 862,955 | 2.85 | 304,093,966
+  2009 | 854,905 | 2.80 | 306,771,529
+stance: supports
+title: 'National, state and Puerto Rico population estimates, 2000–2009: components of change'
+url: https://www.census.gov/programs-surveys/popest/data/tables.2009.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2000-2009/national/totals/nst_est2009_alldata.csv
+localFile: datasets/www2.census.gov/nst_est2009_alldata.csv
+publisher: US Census Bureau
+date: 2009-12
+context: Population figures are from the later revision made after the 2010 census.

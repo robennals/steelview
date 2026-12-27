@@ -1,0 +1,8 @@
+quote: |-
+  This study evaluated the ability of an artificial intelligence (AI)-enabled electrocardiogram (ECG) to identify hospitalized patients with a high risk of mortality in a multisite randomized controlled trial involving 39 physicians and 15,965 patients. The AI-ECG alert intervention included an AI report and warning messages delivered to the physicians, flagging patients predicted to be at high risk of mortality. The trial met its primary outcome, finding that implementation of the AI-ECG alert was associated with a significant reduction in all-cause mortality within 90 days: 3.6% patients in the intervention group died within 90 days, compared to 4.3% in the control group (4.3%) (hazard ratio (HR) = 0.83, 95% confidence interval (CI) = 0.70-0.99). A prespecified analysis showed that reduction in all-cause mortality associated with the AI-ECG alert was observed primarily in patients with high-risk ECGs (HR = 0.69, 95% CI = 0.53-0.90).
+context: "Trial in hospitals in Taiwan"
+stance: "supports"
+title: "AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial"
+url: "https://pubmed.ncbi.nlm.nih.gov/38684860/"
+publisher: "Nature Medicine"
+date: "2024-04-29"

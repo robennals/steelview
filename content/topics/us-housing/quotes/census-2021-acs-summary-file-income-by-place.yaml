@@ -1,0 +1,14 @@
+quote: |-
+  The American Community Survey (ACS) Summary File is a unique data product that includes all estimates and margins of error (MOE) from the Detailed Tables for all geographies published for the ACS.
+
+  GEO_ID | B19013_E001 | B19013_M001
+  1600000US0615044 | 62297 | 3557
+  1600000US0636770 | 114027 | 3537
+context: "The rows are Compton (0615044) and Irvine (0636770), California: median household income, then its margin of error."
+stance: supports
+title: "ACS Summary File, 2017–2021: Table B19013, median household income, by place"
+url: "https://www.census.gov/programs-surveys/acs/data/summary-file.2021.html"
+publisher: "US Census Bureau"
+date: '2022-12'
+fileUrl: "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b19013.dat"
+localFile: "datasets/www2.census.gov/acsdt5y2021-b19013.dat"

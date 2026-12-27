@@ -1,0 +1,14 @@
+quote: |-
+  Annual estimates of the resident population for metropolitan statistical areas
+  Name | July 1, 2019
+  Austin-Round Rock-Georgetown, TX | 2,227,083
+  San Antonio-New Braunfels, TX | 2,550,960
+  New York-Newark-Jersey City, NY-NJ-PA | 19,216,182
+  San Francisco-Oakland-Berkeley, CA | 4,731,803
+stance: supports
+title: 'Metropolitan and micropolitan statistical areas: population totals, 2010–2019'
+url: https://www.census.gov/programs-surveys/popest/data/tables.2019.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2010-2019/metro/totals/cbsa-est2019-alldata.csv
+localFile: datasets/www2.census.gov/cbsa-est2019-alldata.csv
+publisher: US Census Bureau
+date: '2020-03-26'

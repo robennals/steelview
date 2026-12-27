@@ -1,0 +1,13 @@
+quote: |-
+  Zillow Home Value Index (ZHVI): A smoothed, seasonally adjusted measure of the typical home value and market changes across a given region and housing type. It reflects the typical value for homes in the 35th to 65th percentile range.
+
+  RegionName | State | 2019-12-31
+  Compton | CA | 444007.54
+  Irvine | CA | 837145.00
+stance: supports
+title: "Housing Data: Zillow Home Value Index, by city and metro area"
+url: "https://web.archive.org/web/20210102185305/https://www.zillow.com/research/data/"
+publisher: "Zillow"
+date: '2021-01-02'
+fileUrl: "https://files.zillowstatic.com/research/public_csvs/zhvi/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"
+localFile: "datasets/files.zillowstatic.com/City_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"

@@ -984,6 +984,11 @@ export const scatterPlotFigureSchema = z.object({
   groups: z.array(categorySchema).optional(),
   /** Point ids to outline and label in bold; never recoloured. */
   highlight: z.array(slugId).default([]),
+  /**
+   * `highlight` prints only the highlighted points' full names, for a plot with
+   * too many points to label. Every point keeps its readout and table row.
+   */
+  labels: z.enum(['all', 'highlight']).optional(),
   points: z
     .array(
       z.object({

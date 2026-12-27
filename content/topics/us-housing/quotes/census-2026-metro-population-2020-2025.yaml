@@ -1,0 +1,21 @@
+quote: |-
+  Resident population, metropolitan statistical areas, July 1
+  Name | 2020 | 2025
+  Austin-Round Rock-San Marcos, TX | 2,300,172 | 2,620,945
+  North Port-Bradenton-Sarasota, FL | 837,884 | 948,158
+  Cape Coral-Fort Myers, FL | 765,575 | 875,607
+  Raleigh-Cary, NC | 1,417,382 | 1,595,720
+  Nashville-Davidson--Murfreesboro--Franklin, TN | 2,021,837 | 2,197,416
+  Los Angeles-Long Beach-Anaheim, CA | 13,182,677 | 12,844,441
+  Chicago-Naperville-Elgin, IL-IN | 9,435,971 | 9,434,123
+  Providence-Warwick, RI-MA | 1,673,210 | 1,708,161
+  Scranton--Wilkes-Barre, PA | 566,757 | 574,418
+  Syracuse, NY | 660,808 | 652,273
+stance: supports
+title: 'Metropolitan and micropolitan statistical areas: population totals, 2020–2025'
+url: https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/metro/totals/cbsa-est2025-alldata.csv
+localFile: datasets/www2.census.gov/cbsa-est2025-alldata.csv
+publisher: US Census Bureau
+date: '2026-03-26'
+context: A selection of rows from the file.

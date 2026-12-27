@@ -1,0 +1,9 @@
+quote: |-
+  SBUV and SBUV/2, however, provide 47 years of near continuous measurements of the ozone profile from a single instrumentation. The remarkably long record of the SBUV instrument is supplemented by that of the Ozone Mapping and Profiling Suite (OMPS) which uses a similar processing algorithm [Flynn, 2006]. … Total column ozone is provided in the layer files as the sum of the layer data. Monthly averages are an average of the daily files, with each day weighted evenly.
+stance: "supports"
+question: "Have we headed off a danger like this before?"
+title: "A Merged Ozone Profile Dataset from SBUV, SBUV/2, OMPS: 1978 to 2025 (technical note for the monthly layer files)"
+url: "https://www.star.nesdis.noaa.gov/data/smcd1/ozone/SBUV_OMPS_COH/COH_Tech_Note_v20260330.pdf"
+fileUrl: "https://www.star.nesdis.noaa.gov/data/smcd1/ozone/SBUV_OMPS_COH/monthly_layers/"
+publisher: "National Oceanic and Atmospheric Administration"
+date: "2026-03-30"

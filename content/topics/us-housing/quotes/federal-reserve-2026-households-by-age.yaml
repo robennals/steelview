@@ -1,0 +1,15 @@
+quote: |-
+  Distributional Financial Accounts: number of households, by age of head of household
+  Quarter | 70 and over | 55 to 69 | 40 to 54 | Under 40
+  1989:Q3 | 13,621,435 | 19,197,157 | 24,579,466 | 35,622,043
+  2007:Q1 | 17,723,186 | 25,967,127 | 36,225,466 | 35,794,301
+  2016:Q3 | 21,522,696 | 34,609,070 | 34,152,746 | 35,697,233
+  2026:Q3 | 30,321,258 | 34,179,034 | 32,037,952 | 37,948,187
+stance: supports
+title: 'Distributional Financial Accounts: distribution of household wealth by age'
+url: https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/
+fileUrl: https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip
+localFile: datasets/federalreserve.gov/dfa.zip
+publisher: Federal Reserve Board
+date: '2026-12-17'
+context: From dfa-age-levels-detail.csv.

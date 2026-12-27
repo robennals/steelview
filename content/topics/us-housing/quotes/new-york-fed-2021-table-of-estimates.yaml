@@ -1,0 +1,17 @@
+quote: |-
+  The (maximum) semi-elasticity of house prices to mortgage rates is -2 …
+
+  Del Negro and Otrok 2007 | U.S. | VAR | 0.8
+  Goodhart and Hofmann 2008 | International | VAR | 1.6
+  Jarocinski and Smets 2008 | U.S. | VAR | 2
+  Sa, Towbin, and Wieladek, 2011 | International | VAR | 1.2
+  Williams 2015 | International | Fixed exchange rate | 6.3
+  DeFusco and Paciorek 2017 | U.S. | Bunching around CLL | [1.5, 2]
+  Adelino, Schoar, and Severino 2020 | U.S. | Diff in diff around CLL | [1.3, 5.3]
+  Davis, Oliner, Peter, Pinto 2020 | U.S. | Cut in FHA insurance premium | 3.4
+  Fuster and Zafar 2021 | U.S. | Consumer survey | 2.5
+stance: "supports"
+title: "The Housing Boom and the Decline in Mortgage Rates"
+url: "https://libertystreeteconomics.newyorkfed.org/2021/09/the-housing-boom-and-the-decline-in-mortgage-rates/"
+publisher: "Federal Reserve Bank of New York"
+date: "2021-09-07"

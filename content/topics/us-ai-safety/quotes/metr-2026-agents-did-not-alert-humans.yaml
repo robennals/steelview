@@ -1,0 +1,8 @@
+quote: |-
+  This classifier sweep across all of our transcripts only found 3-6 actual examples of agents considering alerting or altering humans or otherwise externally reporting these behaviors. … In none of these cases did the agent actually pursue alerting humans at all.
+stance: "supports"
+publisher: "METR and Redwood Research"
+title: "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+url: "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+date: "2026-08-26"
+question: "Is AI getting out of human control?"

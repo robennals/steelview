@@ -1,0 +1,19 @@
+quote: |-
+  Population ages 65 and above (% of total population)
+  Country | 2010 | 2025
+  United States | 12.8 | 18.4
+  Japan | 23.1 | 30.0
+  Korea | 11.0 | 20.3
+  Italy | 20.5 | 25.1
+  Germany | 20.6 | 23.7
+  Canada | 14.1 | 20.3
+  Türkiye | 7.2 | 10.6
+  Hungary | 16.5 | 21.2
+stance: "supports"
+title: "Population ages 65 and above (% of total population)"
+url: "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=1990:2025"
+publisher: "World Bank"
+date: "2026-12-16"
+context: "A selection of countries."
+quoteUnit: "%"

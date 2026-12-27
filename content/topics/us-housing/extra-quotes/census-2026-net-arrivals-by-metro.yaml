@@ -1,0 +1,15 @@
+quote: |-
+  Net international migration and resident population, metropolitan statistical areas
+  Name | Net migration 2024 | Population 2024 | Net migration 2025 | Population 2025
+  New York-Newark-Jersey City, NY-NJ | 365,428 | 20,080,087 | 126,899 | 20,112,448
+  Denver-Aurora-Centennial, CO | 40,498 | 3,081,092 | 11,480 | 3,092,037
+  Austin-Round Rock-San Marcos, TX | 36,003 | 2,567,149 | 17,457 | 2,620,945
+  San Francisco-Oakland-Fremont, CA | 50,720 | 4,623,434 | 24,846 | 4,630,041
+stance: supports
+title: 'Metropolitan and micropolitan statistical areas: components of population change, 2020–2025'
+url: https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/metro/totals/cbsa-est2025-alldata.csv
+localFile: datasets/www2.census.gov/cbsa-est2025-alldata.csv
+publisher: US Census Bureau
+date: '2026-03-26'
+context: Years end on July 1.

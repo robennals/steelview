@@ -64,3 +64,10 @@ test('the table has one row per point, by name, with group and note columns', ()
 test('the summary gives the count and both ranges', () => {
   assert.match(html, /4 states\. Days before from 0 to 21; Hours to count from 5 to 147\./);
 });
+
+test('with labels="highlight" only highlighted points are labelled, by name, and every point keeps its readout', () => {
+  const few = renderToStaticMarkup(createElement(ScatterPlot, { ...props, labels: 'highlight' }));
+  const labels = [...few.matchAll(/<text[^>]*class="sv-scatter__label"[^>]*>([^<]*)<\/text>/g)].map(m => m[1]);
+  assert.deepEqual(new Set(labels), new Set(['Arizona']));
+  for (const point of props.points) assert.match(few, new RegExp(`<g[^>]*data-region="${point.id}"[^>]*aria-label="${point.name} `));
+});

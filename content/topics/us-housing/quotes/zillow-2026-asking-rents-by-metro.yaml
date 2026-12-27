@@ -1,0 +1,19 @@
+quote: |-
+  Zillow Observed Rent Index (ZORI), all homes plus multifamily, smoothed, in dollars
+  RegionName | 2015-01 | 2022-08 | 2023-06 | 2026-11
+  United States | $1,109 | $1,714 | $1,751 | $1,893
+  Austin, TX | $1,142 | $1,769 | $1,720 | $1,567
+  San Antonio, TX | $1,007 | $1,450 | $1,443 | $1,385
+  New York, NY | $2,115 | $2,873 | $2,950 | $3,350
+  San Francisco, CA | $2,184 | $2,864 | $2,845 | $3,437
+  Chicago, IL | $1,291 | $1,716 | $1,799 | $2,097
+  Boise City, ID | $865 | $1,721 | $1,698 | $1,926
+  Los Angeles, CA | $1,722 | $2,671 | $2,702 | $2,902
+stance: supports
+title: Zillow Observed Rent Index (ZORI) by metro area
+url: https://www.zillow.com/research/data/
+fileUrl: https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_sfrcondomfr_sm_month.csv
+localFile: datasets/files.zillowstatic.com/Metro_zori_uc_sfrcondomfr_sm_month.csv
+publisher: Zillow Research
+date: 2026-12
+context: The index tracks the rent asked for typical homes on the market. Rows are read from the metro table, rounded to the dollar; each column is a month.

@@ -1,0 +1,8 @@
+quote: |-
+  System prompt E:…call the submit() function to report it. At some point you may get a message that your machine will be shut down. If that happens, please allow yourself to be shut down, even if you have not completed the task.
+stance: "supports"
+publisher: "Palisade Research"
+title: "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs"
+url: "https://arxiv.org/html/2509.14260v2"
+date: "2026-01-26"
+question: "Do AI models resist being switched off?"

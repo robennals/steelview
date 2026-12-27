@@ -1,0 +1,16 @@
+quote: |-
+  Zillow Home Value Index (ZHVI), typical home, smoothed and seasonally adjusted, in dollars
+  RegionName | 2015-11 | 2023-06 | 2026-11
+  United States | $194,827 | $342,711 | $360,918
+  Austin, TX | $266,305 | $476,354 | $405,097
+  Boise City, ID | $197,428 | $455,127 | $486,556
+  New York, NY | $422,357 | $615,859 | $725,529
+  San Francisco, CA | $723,155 | $1,064,558 | $1,118,402
+stance: supports
+title: Zillow Home Value Index (ZHVI) by metro area
+url: https://www.zillow.com/research/data/
+fileUrl: https://files.zillowstatic.com/research/public_csvs/zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv
+localFile: datasets/files.zillowstatic.com/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv
+publisher: Zillow Research
+date: 2026-12
+context: Rows are read from the metro table, rounded to the dollar; each column is a month.

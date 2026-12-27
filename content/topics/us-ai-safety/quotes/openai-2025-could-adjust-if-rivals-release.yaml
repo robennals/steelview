@@ -1,0 +1,15 @@
+quote: |-
+  We recognize that another frontier AI model developer might develop or release a system with High or Critical capability in one of this Framework’s Tracked Categories and may do so without instituting comparable safeguards to the ones we have committed to. … If we are able to rigorously confirm that such a scenario has occurred, then we could adjust accordingly the level of safeguards that we require in that capability area, but only if:
+  - we assess that doing so does not meaningfully increase the overall risk of severe harm,
+  - we publicly acknowledge that we are making the adjustment,
+  - and, in order to avoid a race to the bottom on safety, we keep our safeguards at a level more protective than the other AI developer, and share information to validate this claim.
+stance: "supports"
+context: "Section 4.3, “Marginal risk”"
+speaker: "OpenAI"
+role: "Maker of ChatGPT"
+question: "Have the AI companies kept their promises to pause?"
+position: "Later wording"
+title: "Preparedness Framework, Version 2"
+url: "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+publisher: "OpenAI"
+date: "2025-04-15"

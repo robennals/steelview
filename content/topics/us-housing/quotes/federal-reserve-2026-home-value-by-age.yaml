@@ -1,0 +1,16 @@
+quote: |-
+  Distributional Financial Accounts: share of real estate held by households, by age of head of household, percent
+  Quarter | 70 and over | 55 to 69 | 40 to 54 | Under 40
+  1989:Q3 | 14.6 | 27.6 | 35.9 | 22.0
+  2007:Q1 | 16.4 | 31.5 | 35.2 | 16.9
+  2016:Q3 | 22.6 | 36.6 | 29.1 | 11.7
+  2026:Q3 | 29.8 | 32.1 | 25.4 | 12.7
+stance: supports
+title: 'Distributional Financial Accounts: distribution of household wealth by age'
+url: https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/
+fileUrl: https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip
+localFile: datasets/federalreserve.gov/dfa.zip
+publisher: Federal Reserve Board
+date: '2026-12-17'
+quoteUnit: '%'
+context: From dfa-age-shares.csv. Real estate is mostly homes that owners live in, before subtracting mortgages.

@@ -1,0 +1,8 @@
+quote: |-
+  Our randomized controlled trial with 96 full-time Google software engineers contributes to this literature by sharing an estimate of the impact of three AI features on the time developers spent on a complex, enterprise-grade task. We found that AI significantly shortened the time developers spent on task. Our best estimate of the size of this effect, controlling for factors known to influence developer time on task, stands at about 21%, although our confidence interval is large.
+context: "The authors worked at Google"
+stance: "supports"
+title: "How much does AI impact development speed? An enterprise-based randomized controlled trial"
+url: "https://arxiv.org/abs/2410.12944"
+publisher: "arXiv"
+date: "2024-10"

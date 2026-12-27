@@ -445,8 +445,8 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await deck.getByRole('button', { name: /Next/ }).click();
     const line = deck.locator('.sv-deck__card').nth(1);
     await expect(line).toBeInViewport();
-    // A line graph on a phone is drawn at its portrait shape.
-    await expect(line.locator('.sv-chart__variant[data-variant="preview-portrait"]')).toBeVisible();
+    // A line graph on a phone is drawn at its narrow shape, short enough to stay a preview.
+    await expect(line.locator('.sv-chart__variant[data-variant="narrow"]')).toBeVisible();
 
     // A numbered circle per point goes to it, and the one showing is marked.
     await expect(deck.getByRole('button', { name: /^Point 3:/ })).toHaveText('3');
@@ -533,7 +533,7 @@ test.describe('a slideshow viewpoint on a phone', () => {
     await expect(card.locator('.sv-deck__heading')).toContainText('refused asylum don\'t leave');
     await expect(card.locator('.sv-chart__caption')).toContainText('Asylum claims and later returns');
     // The share each year, as lines, from the first year of claims to the last.
-    const graph = card.locator('.sv-chart__variant[data-variant="preview-portrait"]');
+    const graph = card.locator('.sv-chart__variant[data-variant="narrow"]');
     await expect(graph).toBeVisible();
     await expect(card.locator('.sv-chart__legend')).toContainText('Returns as a share of refused and withdrawn');
     // Of everyone who claims, not only those refused.
@@ -688,10 +688,10 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(quotes.locator('.sv-card-quotes__item')).toHaveCount(2);
   await expect(quotes.locator('.sv-card-quotes__item').first()).toContainText('Home Office');
   await expect(quotes.locator('.sv-carousel__dot')).toHaveCount(0);
-  await expect(quotes.locator('.sv-card-quotes__more')).toHaveText(/^2 of \d+ quotes · See all$/);
-  const total = (await quotes.locator('.sv-card-quotes__more').innerText()).match(/of (\d+) quotes/)![1];
+  await expect(quotes.locator('.sv-card-more')).toHaveText(/^2 of \d+ quotes · See all$/);
+  const total = (await quotes.locator('.sv-card-more').innerText()).match(/of (\d+) quotes/)![1];
   // See all opens the topic's whole list of quotes, which a reader can filter.
-  await quotes.locator('.sv-card-quotes__all').click();
+  await quotes.locator('.sv-card-more__all').click();
   // The data, and only the data: not also a pop-up for the link that opens it.
   const sheet = page.locator('dialog[open]');
   await expect(sheet).toHaveCount(1);

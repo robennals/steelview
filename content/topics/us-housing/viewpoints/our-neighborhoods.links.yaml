@@ -1,0 +1,187 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "Zoning should stay with local residents: states should protect local control, in the constitution where needed, and neither states nor Washington should force density on towns."
+  holders:
+    - who: "Our Neighborhood Voices, California"
+      date: "2026-05-18"
+      url: "https://www.gofundme.com/f/support-our-neighborhood-voices-mission"
+      words: "There is only one permanent solution: a California State Constitutional Amendment that protects local zoning authority once and for all."
+    - who: "Robert Natelson, Independence Institute"
+      date: "2026-04-13"
+      url: "https://completecolorado.com/2026/04/13/significance-lakewood-anti-density-vote/"
+      words: "established single-family zoning creates de facto property rights, and destroying single-family zoning after people have relied on it destroys property rights."
+    - who: "Adam Chapdelaine, Massachusetts Municipal Association"
+      date: "2026-11-11"
+      url: "https://www.smartcitiesdive.com/news/6-state-housing-policies-were-on-the-ballot-heres-where-they-stand/874011/"
+      words: "Cities and towns have the right — and responsibility — to manage growth by taking into account its impact on local roads, schools, public safety and other essential services"
+  textHash: "d95d9d4ce87e"
+summary:
+  verification:
+    status: verified
+    textHash: "ec5cd0ef2d58"
+    checkedAt: 2026-12-25
+    notes:
+      - "The main reason, that price is one of the few protections left, is the editor's. Its published form is a diagnosis by writers, mostly not campaigners (Tahan, Smith); the holders above ask for the same remedy but don't give this reason. Flagged to the editor."
+      - "'Should' is a value. That price is one of the few ways left is marked as belief."
+cards:
+  - heading: "Buyers put safety first, and it usually costs more"
+    visual:
+      cite: "#chart-safer-cities-dearer-homes/dearer-in-every-metro,incomes-higher-too"
+      kind: barChart
+      title: "Home values in safer and less safe cities"
+    citations:
+      - phrase: "Almost eight in ten people planning to buy a home say they won't give up personal safety to afford one"
+        quotes:
+          - id: redfin-2025-safety-is-homebuyers-top-must-have
+            highlight:
+              - "personal safety is the top non-negotiable for homebuyers, with 78% calling it a “must have.”"
+      - phrase: "Much of that gap comes down to income"
+        href: "#chart-safer-cities-dearer-homes/income-accounts-for-it"
+    verification:
+      status: verified
+      textHash: "94946fba20bf"
+      checkedAt: 2026-12-25
+      notes:
+        - "The survey asked each feature separately; 78% is the highest of the 18."
+        - "Redfin sells homes, and the second survey's publisher campaigns on family policy. Schools rank 15th, so the card doesn't lean on them."
+        - "The income point is conceded: it takes away the claim that people pay for safety as such. What stands is that the safer cities are the dearer and better-off ones."
+        - "The regression behind 'no clear link' is our own, not a published study. Homes cost 185% more in the safest cities around Detroit and 184% more around St. Louis, so nearly three times as much."
+        - "Merged from two cards. Moved here from the text: among cities with similar incomes, crime has no clear link to home prices, so safety may not be what sets the price; a second survey also put safety first; similar neighbors came last of 18, though 41% insisted on them. The survey chart is in extra-charts."
+  - heading: "Price is one of the few barriers neighbors have left"
+    visual:
+      cite: "#quote-tahan-2019-income-is-the-only-exclusion-allowed,reeves-2017-buying-a-house-buys-schools-and-neighborhood,tahan-2019-direct-ways-are-legally-questionable-and-taboo"
+      kind: quotes
+      title: "Is price the barrier that is left?"
+      highlights:
+        reeves-2017-buying-a-house-buys-schools-and-neighborhood: "Wealthier Americans are incentivized to protect their neighborhoods as enclaves of affluence"
+    citations:
+      - phrase: "Many places once used that wish to keep people out by race"
+        quotes:
+          - id: supreme-court-1948-shelley-courts-may-not-enforce-covenants
+            highlight:
+              - "restrictive covenants, which have as their purpose the exclusion of persons of designated race or color from the ownership or occupancy of real property"
+          - id: supreme-court-1917-buchanan-racial-zoning-struck-down
+            highlight:
+              - "this attempt to prevent the alienation of the property in question to a person of color was not a legitimate exercise of the police power of the State"
+          - id: white-house-cea-2021-zoning-used-to-segregate-indirectly
+            highlight:
+              - "the United States Supreme Court banned the use of explicit race-based zoning in Buchanan v. Warley (1917)"
+      - phrase: "it's rightly illegal"
+        quotes:
+          - id: us-code-2023-fair-housing-act-bars-refusal-by-race-or-family
+            highlight:
+              - "To refuse to sell or rent"
+              - "because of race, color, religion, sex, familial status, or national origin"
+      - phrase: "What remains is mostly price"
+        quotes:
+          - id: tahan-2019-income-is-the-only-exclusion-allowed
+            highlight:
+              - "Income and other policy trivialities are currently the only dimensions liberalism allows community exclusion to be based on"
+    verification:
+      status: verified
+      textHash: "5d46c3d5e43e"
+      checkedAt: 2026-12-25
+      notes:
+        - "The main reason, at full strength. That price is what remains is Tahan's argument, and no study measures it; so motive is marked 'we think', and price is 'mostly' and 'one of the few'."
+        - "The card doesn't say that price replaced the racial bars: zoning by building type was upheld in 1926, long before the 1968 Act."
+        - "The two writers quoted on the card diagnose the motive. They don't share this viewpoint's remedy."
+        - "Moved here from the text: the law also bars refusing people for their religion or, mostly, for having children, and Tahan says that even wanting a way to choose neighbors is taboo."
+  - heading: "New buildings can change a neighborhood, for better or worse"
+    visual:
+      cite: "#chart-new-housing-effect-on-calls-and-prices/supportive-stands-out,prices-depend-on-area"
+      kind: estimateRange
+      title: "What new housing did to calls and prices nearby"
+    citations:
+      - phrase: "crime fell"
+        quotes:
+          - id: diamond-mcquade-2019-subsidized-housing-lifts-poorer-areas
+            highlight:
+              - "increasing house prices 6.5 percent, lowering crime rates"
+      - phrase: "housing for people leaving homelessness"
+        quotes:
+          - id: golestani-2026-supportive-housing-serves-people-leaving-homelessness
+            highlight:
+              - "supportive housing in Los Angeles is primarily targeted to people who have experienced homelessness"
+      - phrase: "The study can't say why"
+        quotes:
+          - id: golestani-2026-why-calls-rise-is-unclear
+            highlight:
+              - "the observed effects could reflect victimization of new residents, offending by new residents, changes in police enforcement, or changes in neighbors’ propensity to report disorder or call the police"
+    verification:
+      status: verified
+      textHash: "8b49c2d81fa8"
+      checkedAt: 2026-12-25
+      notes:
+        - "Los Angeles is one working paper; a Denver study in the 1990s found no rise in serious crime near supportive housing, and in New York prices rose after it opened. The chart new-housing-and-nearby-crime counts all the studies."
+        - "The evidence doesn't show that ordinary apartments bring crime, and the card says so. The bridge to the remedy is that effects differ and are local."
+        - "Moved here from the text: calls rose about 7% beside other affordable housing; half a mile away there was no clear rise; in richer areas nearby prices fell by 2.5%. All are on the chart."
+  - heading: "Price shuts out good neighbors, but don't remove it without a replacement"
+    visual:
+      cite: "#chart-homes-and-key-workers-pay/nurse-priced-out-of-most"
+      kind: barChart
+      title: "Home prices against key workers’ pay"
+    citations:
+      - phrase: "Zoning has also been used to keep out Black families"
+        quotes:
+          - id: white-house-cea-2021-zoning-used-to-segregate-indirectly
+            highlight:
+              - "city planners remained capable of segregating via indirect methods. For example, St. Louis’s 1919 zoning laws were designed to preserve homes in areas that were unaffordable to most Black families"
+    verification:
+      status: verified
+      textHash: "a211c9163137"
+      checkedAt: 2026-12-25
+      notes:
+        - "The trade-off as its own step. The counts are the metros above 3.8 years of pay on the chart: nurse 18, police officer 23, teacher 29. The 3.8 is our own rule of thumb and leaves out second earners, so the card says 'on one paycheck'."
+        - "The card doesn't say that price keeps crime out: no data here shows it."
+        - "Moved here from the text: a second earner may help; a police officer can't finance the typical home in 23 of the 30 and a teacher in 29; St. Louis is the named example."
+  - heading: "Local voters say yes to some homes and no to others"
+    visual:
+      cite: "#chart-ballot-votes-on-building-homes/split-votes,local-votes-split-evenly"
+      kind: barChart
+      title: "How people voted on building more homes"
+    verification:
+      status: verified
+      textHash: "a98289fc9918"
+      checkedAt: 2026-12-25
+      notes:
+        - "All read off the chart. Davis voted on June 2 and November 3. The list leans to California, and it holds two statewide votes, both lost by the side wanting more building; the card counts the 12 local ones."
+        - "Polls on who should decide flip with the wording (extra chart polls-on-state-or-local-control), so the card doesn't claim that most people want local control."
+  - heading: "So zoning should stay with the people who live there"
+    citations:
+      - phrase: "protect local zoning, in their constitutions if need be"
+        quotes:
+          - id: our-neighborhood-voices-2026-amend-constitution-for-local-zoning
+            highlight:
+              - "a California State Constitutional Amendment that protects local zoning authority once and for all"
+      - phrase: "States keep taking these decisions away"
+        quotes:
+          - id: our-neighborhood-voices-2026-amend-constitution-for-local-zoning
+            highlight:
+              - "There are now hundreds of state laws overriding local zoning"
+      - phrase: "People relied on the rules"
+        quotes:
+          - id: natelson-2026-single-family-zoning-is-a-property-right
+            highlight:
+              - "destroying single-family zoning after people have relied on it destroys property rights"
+      - phrase: "They provide the roads, schools and police that growth needs"
+        quotes:
+          - id: chapdelaine-2026-towns-have-right-to-manage-growth
+            highlight:
+              - "to manage growth by taking into account its impact on local roads, schools, public safety and other essential services"
+      - phrase: "it keeps some prices higher"
+        quotes:
+          - id: dallas-fed-2026-supply-limits-do-explain-prices
+            highlight:
+              - "supply constraints do explain new housing supply and house prices across U.S. cities"
+    verification:
+      status: verified
+      textHash: "9bcd5f1bc410"
+      checkedAt: 2026-12-25
+      notes:
+        - "Compared with its holders: Our Neighborhood Voices asks for the constitutional amendment, Natelson argues from reliance, and Chapdelaine from the services towns run. All want the choice kept local."
+        - "The outline's suggestion A, order first and then openness, is not adopted."
+        - "The price concession rests on one side of a dispute between two Fed papers; conceding it is the safer course."
+        - "Cut from the text: that towns should make room where they can, and that fair housing law must bind them. The trade-off card carries the point."

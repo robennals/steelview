@@ -412,8 +412,8 @@
   .sv-card-quotes__text p {
     margin: 0;
     font-family: var(--font-serif);
-    font-size: 1.0625rem;
-    line-height: 1.5;
+    font-size: 1rem;
+    line-height: 1.45;
     color: var(--ink);
     text-wrap: pretty;
   }
@@ -424,8 +424,9 @@
   .sv-card-quotes .sv-quote__attribution { display: block; margin-top: 0.35rem; }
   .sv-card-quotes .sv-quote__speaker { font-size: inherit; }
   .sv-card-quotes .sv-quote__details::before { content: " · "; }
-  .sv-card-quotes__more { margin: 0.9rem 0 0; font: 0.85rem/1.4 var(--font-sans); color: var(--ink-3); }
-  .sv-card-quotes__all { font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; }
+  /* Under a card that shows only some of its quotes or rows (card-more.tsx). */
+  .sv-card-more { margin: 0.9rem 0 0; font: 0.85rem/1.4 var(--font-sans); color: var(--ink-3); }
+  .sv-card-more__all { font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; }
 }
 
 @layer components {
@@ -495,8 +496,8 @@
     border: 0;
     font-style: normal;
     font-family: var(--font-serif);
-    font-size: 1.0625rem;
-    line-height: 1.5;
+    font-size: 1rem;
+    line-height: 1.45;
     color: var(--ink);
     text-wrap: pretty;
   }

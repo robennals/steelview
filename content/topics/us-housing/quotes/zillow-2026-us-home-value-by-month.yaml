@@ -1,0 +1,13 @@
+quote: |-
+  Zillow Home Value Index (ZHVI), typical home, smoothed and seasonally adjusted, in dollars
+
+  RegionName | 2000-03 | 2012-02 | 2019-12 | 2022-06 | 2022-08 | 2023-03 | 2026-11
+  United States | $121,473 | $156,950 | $244,047 | $341,892 | $344,696 | $338,191 | $360,918
+context: "The United States row of the metro table, rounded to the dollar; each column is a month."
+stance: "supports"
+title: "Zillow Home Value Index (ZHVI), United States by month"
+url: "https://www.zillow.com/research/data/"
+fileUrl: "https://files.zillowstatic.com/research/public_csvs/zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"
+localFile: "datasets/files.zillowstatic.com/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"
+publisher: "Zillow Research"
+date: "2026-12"

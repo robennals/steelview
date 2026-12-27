@@ -1,0 +1,21 @@
+quote: |-
+  Net international migration and rate per 1,000 residents, United States, year ending July 1
+  Year | Net international migration | Rate per 1,000 | Population July 1
+  2011 | 795,295 | 2.56 | 311,583,481
+  2012 | 858,736 | 2.75 | 313,877,662
+  2013 | 849,728 | 2.70 | 316,059,947
+  2014 | 945,635 | 2.98 | 318,386,329
+  2015 | 1,060,115 | 3.32 | 320,738,994
+  2016 | 1,065,017 | 3.31 | 323,071,755
+  2017 | 948,392 | 2.93 | 325,122,128
+  2018 | 719,871 | 2.21 | 326,838,199
+  2019 | 568,639 | 1.74 | 328,329,953
+  2020 | 477,029 | 1.45 | 331,578,104
+stance: supports
+title: 'State population totals and components of change: 2010–2020 evaluation estimates'
+url: https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html
+fileUrl: https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/state/totals/nst-est2020-alldata.csv
+localFile: datasets/www2.census.gov/nst-est2020-alldata.csv
+publisher: US Census Bureau
+date: 2021-05
+context: The 2020 population shown is from the newer estimates, which start from the 2020 census.

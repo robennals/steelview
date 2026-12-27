@@ -8,7 +8,7 @@ import { isComponentFigure } from './types';
 import type { Fact } from './types';
 import { QUOTES_CHART, QUOTES_TITLE, quotesChart } from './quotes';
 import { topicQuotes } from './figure-props';
-import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, longParagraphErrors, PARAGRAPH_WORD_LIMIT, slideCitations, viewpointWalkthrough } from './walkthrough';
+import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, listOpeningErrors, longParagraphErrors, PARAGRAPH_WORD_LIMIT, slideCitations, viewpointWalkthrough } from './walkthrough';
 
 test('resolvePreviews returns the UK slides in authored order, each linked to its chart on the topic page', async () => {
   const slides = resolvePreviews(await loadTopic('uk-immigration'));
@@ -293,6 +293,13 @@ test('no paragraph or bullet of a viewpoint, its summary included, runs past the
   const over = words(PARAGRAPH_WORD_LIMIT + 1);
   assert.equal(errors('Lead.', `### A step\n\n${fits}\n\n- ${fits}\n- ${over}\n`).length, 1);
   assert.match(errors(over, '### A step\n\nShort.')[0], new RegExp(`the summary has a paragraph of ${PARAGRAPH_WORD_LIMIT + 1} words`));
+});
+
+test('a card with no visual must open with a sentence, not a list', async () => {
+  const topic = await loadTopic('uk-asylum');
+  const errors = (body: string) => listOpeningErrors({ ...topic, viewpoints: [{ ...topic.viewpoints[0], body, visuals: new Map() }] });
+  assert.deepEqual(errors('### A step\n\nThree things would help:\n\n- **One.** First.\n- **Two.** Second.\n'), []);
+  assert.match(errors('### A step\n\n- **One.** First.\n- **Two.** Second.\n\nMore.\n')[0], /"A step" opens with a list/);
 });
 
 test('a card made with a graph is warned past the word limit, counting link text but not targets; a card of text is not', async () => {

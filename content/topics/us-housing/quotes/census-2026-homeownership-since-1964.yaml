@@ -1,0 +1,17 @@
+quote: |-
+  Table 14. Homeownership rates for the US, percent
+  Quarter | United States
+  1st quarter 1964 | 63.1
+  1st quarter 1980 | 65.5
+  1st quarter 1994 | 63.8
+  2nd quarter 2004 | 69.2
+  2nd quarter 2016 | 62.9
+  3rd quarter 2026 | 65.5
+stance: supports
+title: 'Table 14. Quarterly Homeownership Rates for the US and Regions: 1964 to Present'
+url: https://www.census.gov/housing/hvs/data/histtabs.html
+fileUrl: https://www.census.gov/housing/hvs/data/histtab14.xlsx
+localFile: datasets/census.gov/histtab14.xlsx
+publisher: US Census Bureau
+date: '2026-10-28'
+quoteUnit: '%'

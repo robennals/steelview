@@ -1,0 +1,16 @@
+quote: |-
+  Table F-7. Median income of families, all races
+  Year | Median, current dollars | Median, 2025 dollars
+  1975 | $13,720 | $69,850
+  1990 | $35,350 | $79,170
+  2000 | $50,730 | $88,880
+  2012 | $62,240 | $84,260
+  2025 | $110,500 | $110,500
+stance: supports
+title: Table F-7. Type of Family, All Races by Median and Mean Income
+url: https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-families.html
+fileUrl: https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-families/f07ar.xlsx
+localFile: datasets/www2.census.gov/f07ar.xlsx
+publisher: US Census Bureau
+date: '2026-09-15'
+context: The ratio of the two columns gives the inflation adjustment the chart uses.

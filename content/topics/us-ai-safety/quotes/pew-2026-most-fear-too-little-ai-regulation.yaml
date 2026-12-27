@@ -1,0 +1,21 @@
+quote: |-
+  % of U.S. adults who say that, thinking about the use of AI in the United States, they are more concerned that the U.S. government will __ regulating its use
+
+  Group | Go too far | Not go far enough | Not sure
+  2026 U.S. adults | 19 | 62 | 19
+  2024 U.S. adults | 21 | 58 | 21
+  2026 Rep/Lean Rep | 23 | 52 | 25
+  2024 Rep/Lean Rep | 25 | 55 | 20
+  2026 Dem/Lean Dem | 15 | 73 | 12
+  2024 Dem/Lean Dem | 17 | 64 | 19
+
+  Note: Respondents who did not give an answer are not shown.
+
+  Source: Survey of U.S. adults conducted Oct. 12-18, 2026.
+stance: "supports"
+question: "Do Americans want AI regulated?"
+quoteUnit: "%"
+title: "Large shares in both parties are more concerned about not enough AI regulation – a sentiment that has risen among Democrats"
+url: "https://www.pewresearch.org/chart/large-shares-in-both-parties-are-more-concerned-about-not-enough-ai-regulation-a-sentiment-that-has-risen-among-democrats/"
+publisher: "Pew Research Center"
+date: "2026-12-09"

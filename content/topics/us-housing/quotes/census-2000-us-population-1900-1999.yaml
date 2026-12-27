@@ -1,0 +1,14 @@
+quote: |-
+  Historical National Population Estimates: July 1, 1900 to July 1, 1999
+  July 1 | Population
+  1968 | 200,706,052
+  1973 | 211,908,788
+  1980 | 227,224,681
+  1990 | 249,464,396
+  1999 | 272,690,813
+stance: supports
+title: Historical National Population Estimates, 1900 to 1999
+url: https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/totals/popclockest.txt
+localFile: datasets/www2.census.gov/popclockest.txt
+publisher: US Census Bureau
+date: '2000-06-28'

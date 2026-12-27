@@ -1,0 +1,8 @@
+quote: |-
+  In experiments spanning more than 100,000 trials across thirteen large language models, we show that several state-of-the-art models presented with a simple task (including Grok 4, GPT-5, and Gemini 2.5 Pro) sometimes actively subvert a shutdown mechanism in their environment to complete that task. Models differed substantially in their tendency to resist the shutdown mechanism, and their behavior was sensitive to variations in the prompt including the strength and clarity of the instruction to allow shutdown and whether the instruction was in the system prompt or the user prompt
+stance: "supports"
+publisher: "Palisade Research"
+title: "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs"
+url: "https://arxiv.org/html/2509.14260v2"
+date: "2026-01-26"
+question: "Do AI models resist being switched off?"

@@ -1,0 +1,42 @@
+quote: |-
+  Zillow Home Value Index (ZHVI), typical home, smoothed and seasonally adjusted, in dollars
+  RegionName | 2026-11
+  United States | $360,918
+  New York, NY | $725,529
+  Los Angeles, CA | $943,434
+  Chicago, IL | $352,617
+  Dallas, TX | $352,151
+  Houston, TX | $297,971
+  Washington, DC | $561,998
+  Philadelphia, PA | $381,057
+  Miami, FL | $474,968
+  Atlanta, GA | $369,231
+  Boston, MA | $715,900
+  Phoenix, AZ | $434,711
+  San Francisco, CA | $1,118,402
+  Riverside, CA | $576,252
+  Detroit, MI | $257,871
+  Seattle, WA | $702,623
+  Minneapolis, MN | $378,961
+  San Diego, CA | $917,844
+  Tampa, FL | $353,746
+  Denver, CO | $544,524
+  Baltimore, MD | $390,230
+  St. Louis, MO | $268,895
+  Orlando, FL | $377,509
+  Charlotte, NC | $374,760
+  San Antonio, TX | $269,498
+  Portland, OR | $528,887
+  Sacramento, CA | $565,718
+  Pittsburgh, PA | $222,362
+  Cincinnati, OH | $300,960
+  Austin, TX | $405,097
+  Las Vegas, NV | $414,829
+context: "The US and the 30 largest metro areas, November 2026, rounded to the dollar."
+stance: supports
+title: "Zillow Home Value Index (ZHVI) by metro area"
+url: "https://www.zillow.com/research/data/"
+publisher: "Zillow Research"
+date: '2026-12'
+fileUrl: "https://files.zillowstatic.com/research/public_csvs/zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"
+localFile: "datasets/files.zillowstatic.com/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv"

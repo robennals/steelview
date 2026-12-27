@@ -243,6 +243,7 @@ export function scatterPlotProps(f: FigureOf<'scatterPlot'>, c: FigureContext): 
     y: axis(f.y),
     groups: f.groups,
     highlight: f.highlight,
+    labels: f.labels,
     points: f.points.map(p => ({ id: p.id, label: p.label, name: p.name, x: p.x, y: p.y, group: p.group, note: p.note })),
   };
 }

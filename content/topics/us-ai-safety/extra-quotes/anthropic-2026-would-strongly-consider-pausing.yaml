@@ -1,0 +1,12 @@
+quote: |-
+  Further, the commitments below do not preclude us from taking cautionary action, such as refraining from training or deploying models, in other circumstances. Mitigating the risks from our models is a top priority for us, and we would strongly consider pausing development and/or deployment to improve the safety profiles of our models even in cases not covered below.
+speaker: "Anthropic"
+role: "Maker of Claude"
+context: "Appendix A, on commitments that depend on competitors"
+question: "Have the AI companies kept their promises to pause?"
+position: "Later wording"
+stance: "complicates"
+title: "Responsible Scaling Policy, Version 3.1"
+url: "https://www-cdn.anthropic.com/files/4zrzovbb/website/bf04581e4f329735fd90634f6a1962c13c0bd351.pdf"
+publisher: "Anthropic"
+date: "2026-04-02"

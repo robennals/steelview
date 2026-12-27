@@ -730,6 +730,7 @@ function kindErrors(figure: ComponentFigure, where: string, f: Fact, topic: Topi
       if (new Set(groups).size !== groups.length) errors.push(`${where} group ids must be unique`);
       for (const p of figure.points) if (p.group !== undefined && !groups.includes(p.group)) errors.push(`${where} point "${p.id}" has unknown group "${p.group}"`);
       for (const id of figure.highlight) if (!ids.includes(id)) errors.push(`${where} highlight "${id}" is not a point`);
+      if (figure.labels === 'highlight' && figure.highlight.length === 0) errors.push(`${where} \`labels: highlight\` needs at least one highlighted point, or no point is named`);
       for (const axis of ['x', 'y'] as const) {
         const domain = figure[axis].domain;
         if (!domain) continue;

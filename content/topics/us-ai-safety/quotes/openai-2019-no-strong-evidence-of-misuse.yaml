@@ -1,0 +1,12 @@
+quote: |-
+  We’ve seen no strong evidence of misuse so far. While we’ve seen some discussion around GPT‑2’s potential to augment high-volume/low-yield operations like spam and phishing, we haven’t seen evidence of writing code, documentation, or instances of misuse. We think synthetic text generators have a higher chance of being misused if their outputs become more reliable and coherent. We acknowledge that we cannot be aware of all threats, and that motivated actors can replicate language models without model release.
+speaker: "OpenAI"
+role: "Maker of ChatGPT"
+context: "Published with the full model"
+question: "What happened the last time a model was “too dangerous to release”?"
+position: "November 2019: released"
+stance: "supports"
+title: "GPT-2: 1.5B release"
+url: "https://openai.com/index/gpt-2-1-5b-release/"
+publisher: "OpenAI"
+date: "2019-11-05"

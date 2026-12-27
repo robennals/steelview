@@ -1,0 +1,7 @@
+quote: |-
+  Our raw results show some evidence for speedup. Our early 2025 study found the use of AI causes tasks to take 19% longer, with a confidence interval between +2% and +39%. For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%. Among newly-recruited developers the estimated speedup is -4%, with a confidence interval between -15% and +9%. However the true speedup could be much higher among the developers and tasks which are selected out of the experiment. Some developers self-report very high speedups, though as we documented in our earlier study those estimates can be quite unreliable.
+stance: "complicates"
+title: "We are Changing our Developer Productivity Experiment Design"
+url: "https://metr.org/blog/2026-02-24-uplift-update/"
+publisher: "METR"
+date: "2026-02-24"

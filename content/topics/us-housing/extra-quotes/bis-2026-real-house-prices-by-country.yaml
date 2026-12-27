@@ -1,0 +1,18 @@
+quote: |-
+  Real residential property prices, index, 2010 = 100, yearly average
+  Country | 2010 | 2025
+  United States | 100.0 | 158.3
+  Japan | 100.0 | 122.5
+  Korea | 100.0 | 105.8
+  Italy | 100.0 | 74.6
+  Germany | 100.0 | 129.4
+  Canada | 100.0 | 147.0
+  Türkiye | 100.0 | 222.7
+  Hungary | 100.0 | 206.4
+stance: "supports"
+title: "Selected residential property prices"
+url: "https://data.bis.org/topics/RPP"
+fileUrl: "https://data.bis.org/static/bulk/WS_SPP_csv_flat.zip"
+publisher: "Bank for International Settlements"
+date: "2026-12"
+context: "A selection of countries. Each figure is the average of the four quarters."

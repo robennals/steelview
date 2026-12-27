@@ -1,0 +1,7 @@
+quote: |-
+  Before xAI was acquired by SpaceX, xAI was the only major pure-play AI developer that owned most of the compute it uses. By contrast, OpenAI and Anthropic do not own the vast majority of the compute they use for training and inference. For now, their compute is currently provided by cloud companies (companies that rent out compute)—primarily Microsoft, Oracle (including “Stargate”), and CoreWeave for OpenAI, and primarily Amazon and Google for Anthropic.
+stance: "complicates"
+title: "AI chip owners"
+url: "https://epoch.ai/data/ai-chip-owners"
+publisher: "Epoch AI"
+date: "2026-05-12"

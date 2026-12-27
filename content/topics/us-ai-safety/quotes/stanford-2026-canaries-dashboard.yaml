@@ -1,0 +1,16 @@
+quote: |-
+  Results use a five-year balanced sample of firms using ADP payroll services and include all workers matched to an occupation code.
+
+  We group employees by their age and AI exposure scores, comparing employment trends across these groups. You can select different age groups. For early-career workers (22-25), the two most exposed groups of occupations see noticeable declines since the introduction of ChatGPT, while the other three occupation groups see growth. These patterns become less stark, and ultimately disappear, as we consider older workers.
+
+  Employment index, ages 22-25, November 2022 = 100
+  Observation date | Quintile 1 (least exposed) | Quintile 5 (most exposed)
+  2022-11 | 100 | 100
+  2026-11 | 108.6 | 88.05
+stance: "supports"
+question: "Is AI taking young people's jobs?"
+title: "Canaries Dashboard"
+url: "https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/"
+fileUrl: "https://flo.uri.sh/visualisation/29266583/embed"
+publisher: "Stanford Digital Economy Lab"
+date: "2026-12-17"

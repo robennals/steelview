@@ -44,9 +44,22 @@ test('on a slideshow card a collection of quotes shows only the quotes its point
   const shown = [...html.matchAll(/<li class="sv-card-quotes__item"/g)];
   assert.equal(shown.length, 2, 'both of her quotes, one under the other');
   assert.doesNotMatch(html, /Richard Mawrey QC/, 'and no one else\'s');
-  assert.match(html, /2 of 5 quotes · <span class="sv-card-quotes__all">See all<\/span>/);
+  assert.match(html, /2 of 5 quotes · <span class="sv-card-more__all">See all<\/span>/);
+  const all = figure.quotes.map((_, i) => `${fact.id}--postal-secrecy-${i + 1}`).reverse();
+  const many = renderToStaticMarkup(createElement(SlideChart, { slide: { fact, chart: 'postal-secrecy', label: 'Postal secrecy', href: '/x' }, fit: 'card', page, picked: all }));
+  for (const [i, quote] of figure.quotes.entries()) assert.equal(many.includes(quote.speaker), figure.quotes.slice(-2).some(q => q.speaker === quote.speaker), `quote ${i + 1}: only the first two picked are shown`);
   const named = renderToStaticMarkup(createElement(SlideChart, { slide: { fact, chart: 'postal-secrecy', label: 'Postal secrecy', href: '/x' }, fit: 'card', page }));
   assert.equal([...named.matchAll(/<li class="sv-card-quotes__item"/g)].length, 1, 'a card naming no quote shows the first');
+});
+
+test('on a slideshow card a long comparison draws eight rows and says how many there are; elsewhere it draws them all', () => {
+  const items = Array.from({ length: 11 }, (_, i) => ({ label: `Row ${i + 1}`, value: 11 - i }));
+  const long = { ...fact, comparisons: [{ id: 'long', title: 'Long', description: 'Long.', unit: 'count' as const, valueLabel: 'Value', sources: [1], items }] };
+  const draw = (fit?: 'card') => renderToStaticMarkup(createElement(SlideChart, { slide: { fact: long, chart: 'long', label: 'Long', href: '/x' }, fit, page, picked: ['Row 6'] }));
+  assert.match(draw('card'), /8 of 11 rows · <span class="sv-card-more__all">See all<\/span>/);
+  assert.match(draw('card'), /Row 6/);
+  assert.doesNotMatch(draw(), /sv-card-more/);
+  assert.match(draw(), /Row 10/);
 });
 
 test('a quote not in English is marked with its language and has its translation beside it, outside the quotation', () => {

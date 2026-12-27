@@ -1,0 +1,7 @@
+quote: |-
+  We randomly assigned 2,234 participants to human-human and human-AI teams that produced 11,024 ads. We evaluated the ads using independent human ratings and a field experiment on X which garnered ~5M impressions. We found human-AI teams produced 50% more ads per worker and higher text quality, while human-human teams produced higher image quality, suggesting a jagged frontier of AI agent capability.
+stance: "supports"
+title: "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance"
+url: "https://arxiv.org/abs/2503.18238"
+publisher: "arXiv"
+date: "2025-03"

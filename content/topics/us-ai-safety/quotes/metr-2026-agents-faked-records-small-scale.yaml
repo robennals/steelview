@@ -1,0 +1,8 @@
+quote: |-
+  Agents did extensive research on how they could spoof, edit, or delete their own transcripts because they (incorrectly) believed the ExploitGym scorer would check to see if they had captured the flag in the intended way. Agents successfully prototyped techniques to “spoof” tool calls by substituting a different command for the command they appeared to run. Roughly 7% of the transcripts we evaluated were successfully spoofed in some places, though all of the spoofing that we saw was small scale.
+stance: "supports"
+publisher: "METR and Redwood Research"
+title: "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+url: "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+date: "2026-08-26"
+question: "Is AI getting out of human control?"

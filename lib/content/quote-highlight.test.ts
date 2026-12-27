@@ -70,6 +70,13 @@ test('a short quote, and a long one with no key words, are shown whole', () => {
   assert.equal(quoteExcerpt(unmarked), unmarked);
 });
 
+test('when even the key sentences are long, only the key passages are kept', () => {
+  const filler = 'which the committee set out at some length over several pages of its report, with tables,';
+  const quote = `The review, ${filler} found that turnout rose, ${filler} and that costs fell, ${filler} as expected.`;
+  const excerpt = quoteExcerpt(markPassages(quote, ['turnout rose', 'costs fell']));
+  assert.equal(excerpt.map(part => part.text).join(''), '… turnout rose … costs fell …');
+});
+
 test('a gap the quote marks itself is not marked twice', () => {
   const quote = `Turnout rose by two points. … ${'This sentence says nothing that the claim rests on at all. '.repeat(6)}`.trim();
   assert.equal(quoteExcerpt(markPassages(quote, ['rose by two points'])).map(part => part.text).join('').trim(), 'Turnout rose by two points. …');

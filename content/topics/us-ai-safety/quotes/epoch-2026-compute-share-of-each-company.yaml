@@ -1,0 +1,21 @@
+quote: |-
+  Quarter | Owner | Share of global AI compute
+  2024 Q1 | Top 5 hyperscalers combined | 62.5
+  2024 Q1 | Google | 20.8
+  2024 Q1 | Microsoft | 18.9
+  2024 Q1 | Meta | 10.5
+  2024 Q1 | Amazon | 8.4
+  2024 Q1 | Oracle | 3.9
+  …
+  2025 Q4 | Top 5 hyperscalers combined | 70.7
+  2025 Q4 | Google | 24.8
+  2025 Q4 | Microsoft | 16.8
+  2025 Q4 | Amazon | 12.1
+  2025 Q4 | Meta | 11.3
+  2025 Q4 | Oracle | 5.6
+quoteUnit: "%"
+stance: "supports"
+title: "Five hyperscalers now own over two-thirds of global AI compute"
+url: "https://epoch.ai/data-insights/hyperscalers-control-most-compute"
+publisher: "Epoch AI"
+date: "2026-04-14"
