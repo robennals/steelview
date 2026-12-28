@@ -293,6 +293,26 @@ function viewpointLinkErrors(topic: Topic): string[] {
   return topic.viewpoints.flatMap((v) => [...(v.linkErrors ?? []), ...(v.unverified ?? []), ...(v.positionProblem ? [v.positionProblem] : [])].map((e) => `viewpoint ${v.id}: ${e}`));
 }
 
+/** The topics on the home page, newest first. */
+export async function loadPublishedTopics(root: string = CONTENT_ROOT): Promise<Topic[]> {
+  const topics = await loadAllTopics(root);
+  return topics
+    .flatMap((topic) => (topic.firstPublished ? [{ topic, date: topic.firstPublished }] : []))
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map(({ topic }) => topic);
+}
+
+/** The topics not yet published, most recently updated first. */
+export async function loadDraftTopics(root: string = CONTENT_ROOT): Promise<Topic[]> {
+  const topics = await loadAllTopics(root);
+  return topics.filter((topic) => !topic.firstPublished).sort((a, b) => b.lastUpdated.localeCompare(a.lastUpdated));
+}
+
+async function loadAllTopics(root: string): Promise<Topic[]> {
+  return Promise.all((await listTopicSlugs(root)).map((slug) => loadTopic(slug, root)));
+}
+
+/** Every topic's slug, drafts included. */
 export async function listTopicSlugs(root: string = CONTENT_ROOT): Promise<string[]> {
   let entries;
   try {

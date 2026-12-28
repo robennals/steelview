@@ -1,16 +1,15 @@
 import type { MetadataRoute } from 'next';
-import { listTopicSlugs, loadTopic } from '@/lib/content/load';
+import { loadPublishedTopics } from '@/lib/content/load';
 import { topicPath } from '@/lib/content/types';
 import { absoluteUrl } from '@/lib/site';
 
 /**
- * Home, About and every topic: a fact has no page of its own. `lastModified`
- * comes from the topic's own `lastUpdated`, the only date the content model
- * has, so it says something true rather than "whenever this built".
+ * Home, About and every published topic: a fact has no page of its own, and
+ * a draft is not for search engines. `lastModified` comes from the topic's own
+ * `lastUpdated`, so it says something true rather than "whenever this built".
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const slugs = await listTopicSlugs();
-  const topics = await Promise.all(slugs.map((slug) => loadTopic(slug)));
+  const topics = await loadPublishedTopics();
 
   return [
     { url: absoluteUrl('/'), changeFrequency: 'weekly', priority: 1 },

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 import { mkdtemp, mkdir, writeFile, readFile, cp, rm } from 'node:fs/promises';
 import os from 'node:os';
-import { loadTopic, listTopicSlugs, ContentError, chartAsFact } from './load';
+import { loadTopic, loadDraftTopics, loadPublishedTopics, listTopicSlugs, ContentError, chartAsFact } from './load';
 
 const FIXTURES = path.join(import.meta.dirname, '__fixtures__', 'topics');
 
@@ -243,6 +243,20 @@ test('a viewpoint carrying a field the format has dropped is rejected', async ()
     assert.match(e.message, /order/);
     return true;
   });
+});
+
+test('a topic is published, newest first, once it has a firstPublished date, and a draft until then', async () => {
+  const root = await mkdtemp(path.join(os.tmpdir(), 'steelview-'));
+  const write = async (slug: string, dates: string) => {
+    await mkdir(path.join(root, slug));
+    await writeFile(path.join(root, slug, 'topic.md'), `---\ntitle: T\nsubtitle: s\ntags: [Example]\npreviewCharts: [{chart: a}]\n${dates}\n---\n`);
+  };
+  await write('a-old', 'lastUpdated: 2026-08-18\nfirstPublished: 2026-08-01');
+  await write('b-new', 'lastUpdated: 2026-08-18\nfirstPublished: 2026-08-10');
+  await write('c-stale-draft', 'lastUpdated: 2026-08-18');
+  await write('d-fresh-draft', 'lastUpdated: 2026-08-20');
+  assert.deepEqual((await loadPublishedTopics(root)).map(t => t.slug), ['b-new', 'a-old']);
+  assert.deepEqual((await loadDraftTopics(root)).map(t => t.slug), ['d-fresh-draft', 'c-stale-draft']);
 });
 
 test('listTopicSlugs returns directory names, sorted', async () => {

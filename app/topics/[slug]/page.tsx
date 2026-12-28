@@ -28,6 +28,7 @@ export async function generateMetadata({
     title: topic.title,
     description: topic.subtitle,
     alternates: { canonical: url },
+    ...(!topic.firstPublished && { robots: { index: false } }),
     openGraph: {
       type: 'article',
       title: topic.title,
@@ -99,6 +100,11 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
    */
   return (
     <main className="sv-wrap sv-wrap--wide">
+      {!topic.firstPublished && (
+        <p className="sv-draft-banner" role="note">
+          <strong>Draft.</strong> This topic is still being worked on and has not been published yet.
+        </p>
+      )}
       <header className="sv-pagehead">
         <h1 className="sv-title">{topic.title}</h1>
         <p className="sv-meta sv-pagehead__meta">Last updated {topic.lastUpdated}</p>

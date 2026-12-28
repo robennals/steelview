@@ -1047,13 +1047,20 @@ lags and incomplete effects when relevant. Do not manufacture a story for every
 small wiggle; if a major movement has no established explanation, say what is
 unknown. Mark measurement changes as `breaks` so readers do not mistake them for events.
 
-### Home-page order
+### Publishing, drafts and home-page order
+
+A topic is published when `topic.md` has a `firstPublished` date. Without one
+it is a draft: it keeps its address, but its page carries a "Draft" banner,
+search engines are told not to index it, and it is listed only on `/drafts`,
+which nothing links to. A draft still has to pass every check. To take a topic
+off the home page, remove the date.
 
 The home page lists topics newest first, by `firstPublished` in `topic.md`
 (`YYYY-MM-DD`), and the first row starts open. Topics published on the same day
-fall back to alphabetical order of their folder names. Set `firstPublished` once,
-when the topic first goes up, and leave it alone afterwards: unlike
-`lastUpdated`, it does not move when the topic is revised.
+fall back to alphabetical order of their folder names. Set `firstPublished` to
+the day the topic goes on the home page, and leave it alone while it stays
+there: unlike `lastUpdated`, it does not move when the topic is revised. A
+topic that was taken off gets a new date when it goes back on.
 
 ### Home-page preview charts
 

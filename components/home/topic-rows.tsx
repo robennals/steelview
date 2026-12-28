@@ -40,7 +40,7 @@ function RowPreview({ topic, slides }: { topic: Topic; slides: PreviewSlide[] })
   );
 }
 
-/** The home page's topics, each a row; the first starts open. */
+/** Topics as the home page and `/drafts` list them, each a row; the first starts open. */
 export function TopicRows({ topics }: { topics: Topic[] }) {
   if (topics.length === 0) return null;
   return (
