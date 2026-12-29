@@ -1,39 +1,141 @@
 ---
 formerly: oil-shipping-and-prices/iran-oil-exports-2026
 sources:
-  # 14
   - reuters-2026-blockade-cuts-iran-oil-exports
   - isw-2026-blockade-resumes-helped-secure-mou
+  - eia-2026-iran-crude-exports-2018-2025
+  - reuters-2026-iran-august-loadings-220-255k-bpd
+  - hengaw-2026-war-began-28-february
+  - white-house-2026-mou-signed-june-17
+  - ofac-2026-teapots-shadow-fleet-malaysian-blend
+  - crs-2024-enforcement-deprioritised-critics-say
+  - eia-2021-pandemic-and-sanctions-cut-iran-output-2020
+  - uani-2021-iran-oil-exports-dec-2020-to-may-2021
+  - uani-2021-iran-oil-exports-apr-to-jun-2021
+  - uani-2021-iran-oil-exports-may-to-jul-2021
+  - uani-2021-iran-oil-exports-jun-to-aug-2021
+  - uani-2021-iran-oil-exports-jul-to-sep-2021
+  - uani-2021-iran-oil-exports-aug-to-oct-2021
+  - uani-2021-iran-oil-exports-sep-to-nov-2021
+  - uani-2022-iran-oil-exports-oct-to-dec-2021
+  - uani-2022-iran-oil-exports-nov-2021-to-jan-2022
+  - uani-2022-iran-oil-exports-dec-2021-to-feb-2022
+  - uani-2022-iran-oil-exports-jan-to-mar-2022
+  - uani-2022-iran-oil-exports-feb-to-apr-2022
+  - uani-2022-iran-oil-exports-mar-to-may-2022
+  - uani-2022-iran-oil-exports-apr-to-jun-2022
+  - uani-2022-iran-oil-exports-may-to-jul-2022
+  - uani-2022-iran-oil-exports-jun-to-aug-2022
+  - uani-2022-iran-oil-exports-jul-to-sep-2022
+  - uani-2022-iran-oil-exports-aug-to-oct-2022
+  - uani-2022-iran-oil-exports-sep-to-nov-2022
+  - uani-2023-iran-oil-exports-oct-to-dec-2022
+  - uani-2023-iran-oil-exports-nov-2022-to-jan-2023
+  - uani-2023-iran-oil-exports-dec-2022-to-feb-2023
+  - uani-2023-iran-oil-exports-jan-to-mar-2023
+  - uani-2023-iran-oil-exports-feb-to-apr-2023
+  - uani-2023-iran-oil-exports-mar-to-may-2023
+  - uani-2023-iran-oil-exports-apr-to-jun-2023
+  - uani-2023-iran-oil-exports-may-to-jul-2023
+  - uani-2023-iran-oil-exports-jun-to-aug-2023
+  - uani-2023-iran-oil-exports-jul-to-sep-2023
+  - uani-2023-iran-oil-exports-aug-to-oct-2023
+  - uani-2023-iran-oil-exports-sep-to-nov-2023
+  - uani-2024-iran-oil-exports-nov-2023-to-jan-2024
+  - uani-2024-iran-oil-exports-dec-2023-to-feb-2024
+  - uani-2024-iran-oil-exports-jan-to-mar-2024
+  - uani-2024-iran-oil-exports-feb-to-apr-2024
+  - uani-2024-iran-oil-exports-mar-to-may-2024
+  - uani-2024-iran-oil-exports-apr-to-jun-2024
+  - uani-2024-iran-oil-exports-may-to-jul-2024
+  - uani-2024-iran-oil-exports-jun-to-aug-2024
+  - uani-2024-iran-oil-exports-jul-to-sep-2024
+  - uani-2024-iran-oil-exports-aug-to-oct-2024
+  - uani-2024-iran-oil-exports-sep-to-nov-2024
+  - uani-2025-iran-oil-exports-nov-2024-to-jan-2025
+  - uani-2025-iran-oil-exports-dec-2024-to-feb-2025
+  - uani-2025-iran-oil-exports-jan-to-mar-2025
+  - uani-2025-iran-oil-exports-feb-to-apr-2025
+  - uani-2025-iran-oil-exports-mar-to-may-2025
+  - uani-2025-iran-oil-exports-jun-to-aug-2025
+  - uani-2025-iran-oil-exports-jul-to-sep-2025
+  - uani-2025-iran-oil-exports-aug-to-oct-2025
+  - uani-2025-iran-oil-exports-sep-to-nov-2025
+  - uani-2026-iran-oil-exports-oct-to-dec-2025
+  - uani-2026-iran-oil-exports-nov-2025-to-jan-2026
+  - uani-2026-iran-oil-exports-dec-2025-to-feb-2026
+  - uani-2026-iran-oil-exports-march-1-136-million-bpd
+  - uani-2026-iran-oil-exports-april-982000-bpd
+  - uani-2026-iran-oil-exports-may-64921-bpd
+  - uani-2026-iran-oil-exports-june-1-76-million-bpd
+  - uani-2026-iran-oil-exports-july-967000-bpd
+  - uani-2026-iran-oil-exports-august-october-2026
+  - uani-2026-iran-exports-september-november
+  - eia-2026-sanctions-reimposed-waivers-expired-2019
+  - vortexa-2026-iran-february-exports-2-08-mbd
+  - gulf-news-2026-vortexa-kpler-may-exports
+  - reuters-2026-iran-june-exports-640000-bpd
+  - reuters-2026-iran-crude-exports-zero-october
 series:
   title: "Iran's oil exports"
-  subtitle: 'Million barrels a day, monthly, March–May 2026, Vortexa via Reuters'
-  description: 'Average barrels a day of Iranian oil exports in each month, from the tanker tracker Vortexa as reported by Reuters on 4 June 2026. The US blockade of Iranian ports, which began on 13 April, is marked under the chart.'
-  periodLabel: 'Month'
+  subtitle: 'Barrels a day, 2018 to November 2026, as two tanker trackers count them'
+  description: >-
+    Iran's oil exports as two tanker trackers count them. United Against Nuclear Iran (UANI), a US group that campaigns for pressure on Iran, publishes a figure for each month from December 2020. Vortexa, a shipping-data firm, gives a yearly average for 2018 to 2025, drawn at mid-year, and monthly figures for parts of 2026. UANI's counts run higher than Vortexa's, but the two rise and fall together. The turning points are marked under the chart.
+  periodLabel: Month
   coverage:
-    from: '2026-03'
-    to: '2026-05'
+    from: '2018-07'
+    to: '2026-11'
     note: >-
-      March is Reuters' "nearly 1.9 million"; May is 209,000 barrels a day (0.209 million). Vortexa's data are proprietary, so no longer series could be checked; no figure after May was confirmed at source.
+      Vortexa's figures for 2018 to 2025 are yearly averages, from the US Energy Information Administration's 2026 report, each drawn at July; its 2026 figures are monthly, as news reports quote them, and it published none we found for July to September. UANI began publishing its own monthly estimates with December 2020; it revises each month in the two posts after, and the latest figure is drawn. Its figures run above other trackers': for 2020 and 2021 Vortexa put Iran's exports at 343 and 808 thousand barrels a day. UANI counts a cargo when its tanker leaves Iranian waters, and since the blockade when it crosses the blockade line, not when it is loaded, which is why June 2026 jumps: tankers loaded during the first blockade all sailed when it lifted. From August 2026 the little that got out was LPG, methanol and other products, not crude.
+  focus:
+    from: '2025-07'
+    label: 'Since July 2025'
   events:
+    - period: '2018-11-05'
+      label: 'US sanctions return'
+      source: 71
+    - period: '2026-02-28'
+      label: 'War begins'
+      source: 5
     - period: '2026-04-13'
-      label: 'US blockade of Iranian ports begins'
+      label: 'US blockade begins'
       source: 1
-  source: reuters-2026-blockade-cuts-iran-oil-exports
+    - period: '2026-06-17'
+      label: 'June agreement'
+      source: 6
+    - period: '2026-07-14'
+      label: 'Blockade resumes'
+      source: 2
+  source: uani-2026-iran-exports-september-november
   readings:
     - id: iran-oil-exports-monthly
-      label: 'Million barrels a day'
+      label: 'Barrels a day'
       unit: count
-      valueLabel: 'Million barrels a day'
+      valueLabel: 'Barrels a day'
       lines:
-        - name: Iranian oil exports
-          points: [{period: '2026-03', value: 1.9}, {period: '2026-04', value: 1.34}, {period: '2026-05', value: 0.209}]
+        - name: UANI
+          coverage: {from: '2020-12', to: '2026-11'}
+          points: [{period: '2020-12', value: 973100}, {period: '2021-01', value: 1646787}, {period: '2021-02', value: 1486038}, {period: '2021-03', value: 1667764}, {period: '2021-04', value: 1268874}, {period: '2021-05', value: 834297}, {period: '2021-06', value: 1069921}, {period: '2021-07', value: 898132}, {period: '2021-08', value: 1142719}, {period: '2021-09', value: 1011622}, {period: '2021-10', value: 1357102}, {period: '2021-11', value: 1207072}, {period: '2021-12', value: 1457307}, {period: '2022-01', value: 1239263}, {period: '2022-02', value: 979745}, {period: '2022-03', value: 1336478}, {period: '2022-04', value: 1050785}, {period: '2022-05', value: 947062}, {period: '2022-06', value: 1150313}, {period: '2022-07', value: 1089815}, {period: '2022-08', value: 1248411}, {period: '2022-09', value: 1021586}, {period: '2022-10', value: 1211123}, {period: '2022-11', value: 1233414}, {period: '2022-12', value: 1411796}, {period: '2023-01', value: 1251537}, {period: '2023-02', value: 1225462}, {period: '2023-03', value: 1217070}, {period: '2023-04', value: 1401398}, {period: '2023-05', value: 1618228}, {period: '2023-06', value: 1485972}, {period: '2023-07', value: 1463176}, {period: '2023-08', value: 1965979}, {period: '2023-09', value: 1443471}, {period: '2023-10', value: 1463637}, {period: '2023-11', value: 1647407}, {period: '2023-12', value: 1311382}, {period: '2024-01', value: 1425910}, {period: '2024-02', value: 1313558}, {period: '2024-03', value: 1918795}, {period: '2024-04', value: 1534805}, {period: '2024-05', value: 1764176}, {period: '2024-06', value: 1699431}, {period: '2024-07', value: 1759869}, {period: '2024-08', value: 1359708}, {period: '2024-09', value: 1865028}, {period: '2024-10', value: 1451414}, {period: '2024-11', value: 1759082}, {period: '2024-12', value: 1468599}, {period: '2025-01', value: 1294511}, {period: '2025-02', value: 1681444}, {period: '2025-03', value: 1540540}, {period: '2025-04', value: 1597993}, {period: '2025-05', value: 1315101}, {period: '2025-06', value: 1647997}, {period: '2025-07', value: 1738187}, {period: '2025-08', value: 1510932}, {period: '2025-09', value: 2142335}, {period: '2025-10', value: 2351604}, {period: '2025-11', value: 2043155}, {period: '2025-12', value: 1558542}, {period: '2026-01', value: 1511457}, {period: '2026-02', value: 2168657}, {period: '2026-03', value: 1136000}, {period: '2026-04', value: 982000}, {period: '2026-05', value: 64921}, {period: '2026-06', value: 1758133}, {period: '2026-07', value: 967000}, {period: '2026-08', value: 49677}, {period: '2026-09', value: 52016}, {period: '2026-10', value: 15806}, {period: '2026-11', value: 11612}]
+        - name: Vortexa
+          coverage: {from: '2018-07', to: '2026-10'}
+          source: eia-2026-iran-crude-exports-2018-2025
+          points: [{period: '2018-07', value: 1976000}, {period: '2019-07', value: 651000}, {period: '2020-07', value: 343000}, {period: '2021-07', value: 808000}, {period: '2022-07', value: 923000}, {period: '2023-07', value: 1276000}, {period: '2024-07', value: 1445000}, {period: '2025-07', value: 1576000}, {period: '2026-02', value: 2080000}, {period: '2026-03', value: 1900000}, {period: '2026-04', value: 1340000}, {period: '2026-05', value: 209000}, {period: '2026-06', value: 640000}, {period: '2026-10', value: 0}]
 observationMarks:
-  iranian-exports-collapsed: {lines: ["Iranian oil exports"], from: "2026-04", to: "2026-05", at: "2026-05"}
+  iranian-exports-collapsed: {lines: ["UANI", "Vortexa"], from: "2026-04", to: "2026-11", at: "2026-05"}
+  sanctions-left-a-trickle: {lines: ["UANI", "Vortexa"], from: "2020-12", to: "2026-02", at: "2025-10"}
 ---
 ## Observations {#iran-oil-exports-2026--observations-iran-oil-exports-monthly}
 
-### Iran's exports collapsed after the first blockade began {#iran-oil-exports-2026--iranian-exports-collapsed}
+### The blockade cut Iran's exports to almost nothing, as sanctions never had {#iran-oil-exports-2026--iranian-exports-collapsed}
 
-Vortexa data put Iran's exports in May at about 209,000 barrels a day, the lowest since early 2020 (chart). [1](#source-iran-oil-exports-2026-1) The first blockade had begun in mid-April. [1](#source-iran-oil-exports-2026-1)
+In February 2026, before the war, UANI counted Iran's exports at 2,168,657 barrels a day. [63](#source-iran-oil-exports-2026-63) Under the first blockade they fell to 64,921 in May, then rebounded to 1,758,133 in June, when the blockade lifted after the June agreement and loaded tankers sailed. [66](#source-iran-oil-exports-2026-66) [67](#source-iran-oil-exports-2026-67)
 
-ISW/CTP judges the spring blockade had "a limited but notable effect" on Iran's willingness to keep fighting. [2](#source-iran-oil-exports-2026-2)
+Since the blockade resumed on 14 July, UANI has seen no Iranian crude get past it; in November only 11,612 barrels a day of other products did. [70](#source-iran-oil-exports-2026-70)
+
+Vortexa, a shipping-data firm, counts the same fall: about 2.08 million barrels a day in February, 209,000 in May, and none in October. [72](#source-iran-oil-exports-2026-72) [73](#source-iran-oil-exports-2026-73) [75](#source-iran-oil-exports-2026-75)
+
+### Under sanctions alone, Iran's exports climbed for five years {#iran-oil-exports-2026--sanctions-left-a-trickle}
+
+The pandemic's slump in demand, as well as sanctions, held Iran's oil down in 2020. [9](#source-iran-oil-exports-2026-9) From December 2020, with every US sanction still in place, UANI's count rose from 973,100 barrels a day to 2,351,604 in October 2025. [10](#source-iran-oil-exports-2026-10) [61](#source-iran-oil-exports-2026-61) Vortexa's yearly averages rose too, from 343 thousand barrels a day in 2020 to 1.58 million in 2025. [3](#source-iran-oil-exports-2026-3)
+
+The buyers were mostly small Chinese "teapot" refineries, supplied by a "shadow fleet" of tankers that switched cargoes at sea and relabelled the oil, most often as "Malaysian blend", the US Treasury says. [7](#source-iran-oil-exports-2026-7) Critics in Congress accused the Biden administration of not enforcing the sanctions, which it denied. [8](#source-iran-oil-exports-2026-8)

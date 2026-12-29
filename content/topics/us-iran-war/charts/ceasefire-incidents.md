@@ -1,38 +1,60 @@
 ---
 formerly: decisions-law-and-diplomacy/ceasefire-incidents
 sources:
-  # 14
   - white-house-2026-war-powers-letter-june-9
   - white-house-2026-war-powers-letter-june-26-28
   - white-house-2026-war-powers-letter-july-7
   - isw-2026-ceasefire-effectively-ended
   - crs-2026-mou-iran-shall-not-develop-weapons
   - centcom-2026-blockade-135-ships-turned-back
+  - hengaw-2026-war-began-28-february
+  - isw-2026-blockade-resumes-helped-secure-mou
+  - reuters-2026-blockade-cuts-iran-oil-exports
+  - cnn-2026-mou-gave-oil-waivers-and-frozen-funds
+  - vaez-2026-mou-unravelled-over-strait-routes
+  - isw-2026-23-attacks-on-hormuz-vessels
 figure:
-  kind: "timeline"
+  kind: periodTimeline
   title: The US–Iran ceasefire record
-  subtitle: April–July 2026
-  description: "Attacks, strikes and agreements during the ceasefire, from the President's letters and ISW/CTP. No Iranian or neutral record was found."
+  subtitle: From the war of February 2026 to the attacks of October
+  description: "The war, the ceasefire and the June agreement, the US blockade, and each Iranian attack and US strike reported during the ceasefire, one lane each, on one time axis. The attacks are from the President's letters to Congress, ISW/CTP and Ali Vaez, with October's count from shipping security officials; no Iranian or neutral record of them was found."
+  rowLabel: Lane
+  from: 2026-02
   categories:
-    - {id: "iran", label: "Iran acted"}
-    - {id: "us", label: "US acted"}
-    - {id: "both", label: "Both"}
-  sources: [6]
-  events:
-    - {date: "2026-04-07", endDate: "2026-04-08", title: "Two-week ceasefire ordered, then extended", category: "both", significance: "major", source: 1}
-    - {date: "2026-06-08", title: "Engaged a US Army Apache, \"forcing its crash landing\"", category: "iran", source: 1}
-    - {date: "2026-06-09", title: "Strikes on missile sites, mining, air defenses, command", category: "us", source: 1}
-    - {date: "2026-06-17", title: "Memorandum of understanding signed", category: "both", significance: "major", sources: [5, 2]}
-    - {date: "2026-06-25", endDate: "2026-06-27", title: "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", category: "iran", source: 2}
-    - {date: "2026-06-26", endDate: "2026-06-28", title: "Strikes on drone, missile and command sites, on 26 and 28 Jun", category: "us", source: 2}
-    - {date: "2026-07-06", endDate: "2026-07-07", title: "Attacks on several neutral-flagged vessels", category: "iran", source: 3}
-    - {date: "2026-07-07", title: "Strikes resume", category: "us", source: 3}
-    - {date: "2026-07-11", endDate: "2026-07-12", title: "IRGC Navy announced the strait closed and struck two vessels", category: "iran", source: 4}
-    - {date: "2026-07-12", title: "Struck \"dozens of Iranian military targets\"", category: "us", source: 4}
-    - {date: "2026-07-14", title: "Blockade reimposed", category: "us", sources: [4, 6]}
+    - {id: war, label: "Open war", color: grey}
+    - {id: agreement, label: "Agreement in force"}
+    - {id: blockade, label: "US blockade enforced"}
+    - {id: iran, label: "Iranian attack", color: red}
+    - {id: us, label: "US strike", color: blue}
+  rows:
+    - label: War
+      periods:
+        - {from: 2026-02-28, to: 2026-04-08, category: war, label: "War", sources: [7, 8]}
+    - label: Agreements
+      periods:
+        - {from: 2026-04-08, to: 2026-06-17, category: agreement, label: "Ceasefire", source: 8}
+        - {from: 2026-06-17, to: 2026-07-14, category: agreement, label: "June agreement", sources: [5, 4]}
+    - label: US blockade
+      periods:
+        - {from: 2026-04-13, to: 2026-06-17, category: blockade, label: "Blockade", sources: [9, 10]}
+        - {from: 2026-07-14, category: blockade, label: "Blockade resumed", source: 6}
+    - label: Iranian attacks
+      periods:
+        - {from: 2026-06-08, to: 2026-06-09, category: iran, label: "US Apache forced down", source: 1}
+        - {from: 2026-06-25, to: 2026-06-27, category: iran, label: "Ships attacked in Hormuz", sources: [2, 11]}
+        - {from: 2026-07-06, to: 2026-07-07, category: iran, label: "Tankers attacked", sources: [3, 11]}
+        - {from: 2026-07-11, to: 2026-07-12, category: iran, label: "Strait declared closed; two ships hit", source: 4}
+        - {from: 2026-10-01, to: 2026-10-14, category: iran, label: "23 attacks on ships in two weeks", source: 12}
+    - label: US strikes
+      periods:
+        - {from: 2026-06-09, to: 2026-06-10, category: us, label: "Missile sites, air defences", source: 1}
+        - {from: 2026-06-26, to: 2026-06-28, category: us, label: "Drone, missile and command sites", sources: [2, 11]}
+        - {from: 2026-07-07, to: 2026-07-08, category: us, label: "Strikes resume", source: 3}
+        - {from: 2026-07-12, to: 2026-07-13, category: us, label: "Dozens of military targets", source: 4}
 observationMarks:
-  both-sides-fired: {rows: ["Engaged a US Army Apache, \"forcing its crash landing\"", "Strikes on missile sites, mining, air defenses, command", "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", "Strikes on drone, missile and command sites, on 26 and 28 Jun"]}
-  mou-broke-down: {rows: ["Memorandum of understanding signed", "Attacks on neutral-flagged vessels in Hormuz, on 25 and 27 Jun", "Strikes on drone, missile and command sites, on 26 and 28 Jun", "Strikes resume", "Blockade reimposed"]}
+  both-sides-fired: {rows: ["Iranian attacks", "US strikes"]}
+  mou-broke-down: {rows: ["Agreements", "US blockade", "Iranian attacks", "US strikes"]}
+  attacks-go-on: {rows: ["US blockade", "Iranian attacks"]}
 ---
 ## Observations {#ceasefire-incidents--observations-ceasefire-incidents}
 
@@ -45,3 +67,7 @@ Every entry comes from the US government or ISW/CTP. No Iranian or neutral recor
 ### The memorandum broke down within three weeks {#ceasefire-incidents--mou-broke-down}
 
 Within nine days of the signing, the President reported Iranian attacks on shipping and US strikes in reply. [2](#source-ceasefire-incidents-2) Strikes resumed from early July, and ISW/CTP judged that they and the renewed blockade "mark the end of the ceasefire". [3](#source-ceasefire-incidents-3) [4](#source-ceasefire-incidents-4)
+
+### Since the blockade returned, the attacks on shipping have gone on {#ceasefire-incidents--attacks-go-on}
+
+ISW/CTP judged in mid-July that the ceasefire had effectively ended, and the blockade resumed on 14 July. [4](#source-ceasefire-incidents-4) [6](#source-ceasefire-incidents-6) In the first two weeks of October, shipping security officials counted 23 attacks on vessels in or near the Strait of Hormuz. [12](#source-ceasefire-incidents-12)
