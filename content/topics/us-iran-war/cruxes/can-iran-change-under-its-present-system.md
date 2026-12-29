@@ -1,13 +1,13 @@
 ---
-title: "Whether Iran's government was moderating"
-tension: "Whether a slower path had anything to wait for depends on what was changing inside Iran before the war. Little is known about how decisions are made there, so the same events are read in different ways."
+title: "Whether Iran can change under its present system"
+tension: "Whether anything short of new rulers can make Iran better depends on how far its system can bend. Little is known about how decisions are made there, so the same events are read in different ways."
 kind: assumption
-divides: [deal-now, regime-change, nuclear]
+divides: [nuclear, regime-change, stay-out]
 positions:
-  - viewpoint: deal-now
-    holds: "Whatever was changing inside Iran, a deal never needed it to become friendly, only to let inspectors watch."
-  - viewpoint: regime-change
-    holds: "Nothing changed for the better that lasted: executions stayed near record highs and protesters were killed, so relief should come only as prisoners go free."
   - viewpoint: nuclear
-    holds: "Domestic moderation is beside the point while the Leader controls the nuclear program and the Revolutionary Guards."
+    holds: "The nuclear program went on under reformist presidents because the Supreme Leader decides, and only new rulers will end it."
+  - viewpoint: regime-change
+    holds: "Iran was governed better and less harshly a decade ago under the same system, so its rulers can change course."
+  - viewpoint: stay-out
+    holds: "Iranians keep electing moderates and pressing their rulers, and that pressure has already eased enforcement of the hijab rules."
 ---
