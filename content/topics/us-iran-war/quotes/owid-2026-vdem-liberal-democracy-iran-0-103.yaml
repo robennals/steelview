@@ -1,0 +1,24 @@
+quote: |-
+  Data by V-Dem. Expert estimates of the extent of voting rights, the freedom and fairness of elections, freedoms of association and expression, civil liberties, and executive constraints. The index ranges from 0 to 1 (most democratic).
+
+  entity | code | year | libdem_vdem__estimate_best
+  Iran | IRN | 2025 | 0.103
+  Saudi Arabia | SAU | 2025 | 0.047
+  Egypt | EGY | 2025 | 0.115
+  Turkey | TUR | 2025 | 0.11
+  Pakistan | PAK | 2025 | 0.176
+  Russia | RUS | 2025 | 0.056
+  China | CHN | 2025 | 0.039
+  Venezuela | VEN | 2025 | 0.042
+  Cuba | CUB | 2025 | 0.057
+  North Korea | PRK | 2025 | 0.014
+  Eritrea | ERI | 2025 | 0.009
+  Belarus | BLR | 2025 | 0.038
+  United States | USA | 2025 | 0.571
+stance: complicates
+title: "Liberal Democracy Index (V-Dem, 2026)"
+url: https://ourworldindata.org/grapher/liberal-democracy-index
+fileUrl: https://ourworldindata.org/grapher/liberal-democracy-index.csv?v=1&csvType=full&useColumnShortNames=true
+localFile: datasets/ourworldindata.org/liberal-democracy-index.csv
+publisher: Our World in Data, from V-Dem
+date: "2026-03-17"

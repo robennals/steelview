@@ -1,0 +1,27 @@
+quote: |-
+  Oil rents (% of GDP) (NY.GDP.PETR.RT.ZS) … last updated 2026-12-16
+
+  Country | Year | Oil rents (% of GDP)
+  Iran, Islamic Rep. | 2021 | 18.2658980929233
+  Spain | 1978 | 0.0304238690484626
+  Portugal | 1976 | 0
+  Greece | 1975 | 0
+  Brazil | 1987 | 0.957379779624883
+  Korea, Rep. | 1988 | 0
+  Philippines | 1988 | 0.0486124862888635
+  Poland | 1990 | 0.0167916861938739
+  Chile | 1990 | 0.378183852893491
+  Mexico | 1996 | 3.72059342746973
+  Indonesia | 1999 | 3.7780928159414
+  Tunisia | 2012 | 5.06594682844413
+  Libya | 2013 | 45.8016137051651
+  Nigeria | 2012 | 13.0904727134596
+  Ecuador | 1980 | 10.5805004761534
+stance: "supports"
+title: "World Development Indicators: Oil rents (% of GDP) (NY.GDP.PETR.RT.ZS)"
+url: "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PETR.RT.ZS?format=json&per_page=20000"
+localFile: "datasets/api.worldbank.org/ny-gdp-petr-rt-zs-all.json"
+publisher: "World Bank"
+date: "2026-12-16"
+quoteUnit: '%'

@@ -1,0 +1,21 @@
+quote: |-
+  How Did the Autocratic Regime End? (How End) …
+
+  - Coded 1 if regime insiders changed the rules for choosing leaders and policies, or the executive was removed by elite actors other than the military …
+  - Coded 2 if the incumbent, or a party, coalition, or candidate supported by the incumbent, lost an election and allowed the candidate or party that won to take office.
+  - Coded 3 if a regime held a competitive election in which no major candidate or party supported by the incumbent ran, as a means of choosing the next government, and allowed the winner of the election to take office.
+  - Coded 4 if the regime was ousted by popular uprising. Popular uprising defined as widespread, mostly unarmed demonstrations, riots, and/or strikes
+  - Coded 5 if the regime was overthrown by military coup (defined as ouster by the military of the regime in power).
+  - Coded 6 if regime is ousted by insurgents, revolutionaries, or combatants fighting a civil war.
+  - Coded 7 if regime changed through foreign imposition or invasion
+  - Coded 8 if a new leader chosen in a regular autocratic succession changed the formal and informal rules defining the regime after his accession to power while himself remaining in power.
+  - Coded 9 if regime ends because the state’s existence ends or the government’s control of most of its territory ends
+
+  Type of Subsequent Regime (Subs Reg) … Coded 1 if the regime that follows the last year of the regime being coded is democratic.
+stance: "complicates"
+title: "Autocratic Regimes Code Book, Version 1.2"
+url: "https://sites.psu.edu/dictators/wp-content/uploads/sites/12570/2016/05/GWF-Codebook.pdf"
+publisher: "Barbara Geddes, Joseph Wright and Erica Frantz, Penn State"
+date: "2014"
+fileUrl: "https://sites.psu.edu/dictators/wp-content/uploads/sites/12570/2016/05/GWF-Autocratic-Regimes-1.2.zip"
+localFile: "datasets/sites.psu.edu/GWF-Autocratic-Regimes-1.2.zip"

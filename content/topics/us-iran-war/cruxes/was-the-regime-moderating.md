@@ -7,7 +7,7 @@ positions:
   - viewpoint: lost-path
     holds: "Whatever was changing inside Iran, a deal never needed it to become friendly, only to let inspectors watch."
   - viewpoint: regime-change
-    holds: "Nothing important changed: executions rose and protests met mass killing, so this government has to go."
+    holds: "Nothing changed for the better that lasted: executions stayed near record highs and protesters were killed, so relief should come only as prisoners go free."
   - viewpoint: nuclear
     holds: "Domestic moderation is beside the point while the Leader controls the nuclear program and the Revolutionary Guards."
 ---

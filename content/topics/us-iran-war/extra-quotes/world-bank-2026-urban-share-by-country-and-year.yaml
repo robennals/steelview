@@ -1,0 +1,24 @@
+quote: |-
+  Urban population (% of total population) (SP.URB.TOTL.IN.ZS) … last updated 2026-12-16
+
+  Country | Year | Urban population (% of total population)
+  Iran, Islamic Rep. | 2022 | 76.3342208862305
+  Spain | 1978 | 70.6197196721181
+  Portugal | 1976 | 38.71700958882
+  Greece | 1975 | 67.3084435360774
+  Brazil | 1987 | 72.9658265850064
+  Korea, Rep. | 1988 | 70.5877839860655
+  Philippines | 1988 | 35.5177715827083
+  Poland | 1990 | 61.3009151063249
+  Chile | 1990 | 83.1911973199111
+  Mexico | 1996 | 73.6269922663634
+  Indonesia | 1999 | 40.9953940804992
+  Tunisia | 2012 | 67.2098922729492
+stance: "supports"
+title: "World Development Indicators: Urban population (% of total population) (SP.URB.TOTL.IN.ZS)"
+url: "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000"
+localFile: "datasets/api.worldbank.org/sp-urb-totl-in-zs-all.json"
+publisher: "World Bank"
+date: "2026-12-16"
+quoteUnit: '%'

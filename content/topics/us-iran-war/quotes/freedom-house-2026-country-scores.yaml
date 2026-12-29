@@ -2,8 +2,23 @@ quote: |-
   Freedom House rates people’s access to political rights and civil liberties in 208 countries and territories through its annual Freedom in the World report. …
 
   Country or Territory | Freedom in the World Score | Political Rights | Civil Liberties | Freedom on the Net Score | Obstacles to Access | Limits on Content | Violations of User Rights
+  Belarus | 7/100 Not Free | 1 | 6 | 21/100 Not Free | 13 | 5 | 3
+  China | 9/100 Not Free | -2 | 11 | 9/100 Not Free | 7 | 2 | 0
+  Cuba | 9/100 Not Free | 0 | 9 | 19/100 Not Free | 5 | 9 | 5
+  Egypt | 18/100 Not Free | 6 | 12 | 28/100 Not Free | 14 | 9 | 5
+  Eritrea | 3/100 Not Free | 1 | 2 | Not covered | | |
   Iran | 10/100 Not Free | 4 | 6 | 9/100 Not Free | 5 | 3 | 1
+  Libya | 10/100 Not Free | 2 | 8 | Not covered | | |
+  Myanmar | 4/100 Not Free | -2 | 6 | 9/100 Not Free | 2 | 5 | 2
+  North Korea | 3/100 Not Free | 0 | 3 | Not covered | | |
+  Pakistan | 32/100 Partly Free | 12 | 20 | 27/100 Not Free | 7 | 13 | 7
+  Russia | 12/100 Not Free | 4 | 8 | 16/100 Not Free | 10 | 3 | 3
   Saudi Arabia | 9/100 Not Free | 1 | 8 | 25/100 Not Free | 13 | 7 | 5
+  Syria | 10/100 Not Free | -2 | 12 | Not covered | | |
+  Turkey | 32/100 Not Free | 16 | 16 | 31/100 Not Free | 14 | 10 | 7
+  United States | 81/100 Free | 32 | 49 | 73/100 Free | 20 | 28 | 25
+  Venezuela | 13/100 Not Free | 0 | 13 | 26/100 Not Free | 9 | 9 | 8
+  Yemen | 10/100 Not Free | 1 | 9 | Not covered | | |
 stance: complicates
 title: Countries and Territories (Freedom in the World scores)
 url: https://freedomhouse.org/country/scores

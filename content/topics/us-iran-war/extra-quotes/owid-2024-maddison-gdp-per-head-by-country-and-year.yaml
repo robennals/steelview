@@ -1,0 +1,25 @@
+quote: |-
+  GDP per capita is a country's gross domestic product divided by its population. This data is adjusted for inflation and differences in living costs between countries. … This data is expressed in international-$ at 2011 prices.
+
+  Entity | Year | GDP per capita
+  Iran | 2022 | 18473.066
+  Spain | 1978 | 13568.676
+  Portugal | 1976 | 10861
+  Greece | 1975 | 12309
+  Brazil | 1987 | 8402
+  South Korea | 1988 | 12039.945
+  Philippines | 1988 | 3355
+  Poland | 1990 | 8150
+  Chile | 1990 | 10203
+  Taiwan | 1996 | 22390.053
+  Mexico | 1996 | 10386.499
+  Indonesia | 1999 | 5186.7134
+  Tunisia | 2012 | 10750.85
+stance: "supports"
+title: "GDP per capita (Bolt and van Zanden – Maddison Project Database 2023)"
+url: "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database"
+fileUrl: "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database.csv"
+localFile: "datasets/ourworldindata.org/gdp-per-capita-maddison-project-database.csv"
+publisher: "Our World in Data, from the Maddison Project Database (Bolt and van Zanden)"
+date: "2024-04-26"
+quoteUnit: $

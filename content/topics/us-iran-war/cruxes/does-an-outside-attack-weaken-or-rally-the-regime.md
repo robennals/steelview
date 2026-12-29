@@ -5,7 +5,7 @@ kind: prediction
 divides: [regime-change, lost-path]
 positions:
   - viewpoint: regime-change
-    holds: "In one survey, about three in five Iranians were glad the regime was weakened, but change has to come from Iranians."
+    holds: "The 2026 strikes turned protest against the rulers into rallies for them, and support for a bomb reached a record."
   - viewpoint: lost-path
     holds: "Attacks give the regime an enemy to rally against and cover for crushing dissent."
 ---

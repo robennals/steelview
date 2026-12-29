@@ -11,5 +11,5 @@ positions:
   - viewpoint: lost-path
     holds: "Iran let inspectors in under the last deal, and shut them out of key sites after the strikes; easing sanctions could bring them back."
   - viewpoint: regime-change
-    holds: "Accounting for the uranium is not enough: a deal that asks nothing for Iranians leaves the same rulers in charge, and richer."
+    holds: "Accounting for the uranium is not enough: a deal that asks nothing for Iranians rewards rulers who killed thousands of protesters."
 ---

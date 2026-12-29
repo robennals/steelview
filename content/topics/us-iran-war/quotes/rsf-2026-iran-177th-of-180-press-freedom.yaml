@@ -1,0 +1,22 @@
+quote: |-
+  ISO | Score 2026 | Rank | Country_EN
+  USA | 62,61 | 64 | United States
+  PAK | 32,61 | 153 | Pakistan
+  VEN | 30,48 | 159 | Venezuela
+  CUB | 29,22 | 160 | Cuba
+  TUR | 27,94 | 163 | Türkiye
+  BLR | 27,72 | 165 | Belarus
+  EGY | 24,92 | 169 | Egypt
+  RUS | 23,15 | 172 | Russia
+  SAU | 19,11 | 176 | Saudi Arabia
+  IRN | 17,45 | 177 | Iran
+  CHN | 13,85 | 178 | China
+  PRK | 12,67 | 179 | North Korea
+  ERI | 10,24 | 180 | Eritrea
+stance: supports
+title: "World Press Freedom Index 2026: scores and ranks (2026.csv)"
+url: https://rsf.org/en/index
+fileUrl: https://rsf.org/sites/default/files/import_classement/2026.csv
+localFile: datasets/rsf.org/rsf-2026.csv
+publisher: Reporters Without Borders (RSF)
+date: "2026"

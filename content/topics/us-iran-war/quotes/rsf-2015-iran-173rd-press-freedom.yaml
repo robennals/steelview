@@ -1,0 +1,10 @@
+quote: |-
+  Year (N) | ISO | Rank N | Score N | … | EN_country
+  2015 | IRN | 173 | 27,68 | … | Islamic Republic of Iran
+stance: supports
+title: "World Press Freedom Index 2015: scores and ranks (2015.csv)"
+url: https://rsf.org/en/index
+fileUrl: https://rsf.org/sites/default/files/import_classement/2015.csv
+localFile: datasets/rsf.org/rsf-2015.csv
+publisher: Reporters Without Borders (RSF)
+date: "2015"
