@@ -3,10 +3,11 @@
 import { Fragment, type ReactNode } from 'react';
 import { listTopicSlugs, loadTopic } from './load';
 import { topicQuotes } from './figure-props';
-import { cardExcerpts, featuredSlides, slideCitations, viewpointWalkthrough } from './walkthrough';
+import { cardExcerpts, featuredSlides, quoteClaims, showsQuotes, slideCitations, viewpointWalkthrough } from './walkthrough';
 import { ChartSources } from '@/components/topic/chart-sources';
 import { panelCharts } from '@/components/topic/fact-figures';
 import { SlideChart } from '@/components/topic/slide-chart';
+import { cardClaimKey } from './claim-focus';
 
 /**
  * The charts of one row on a topic page, drawn here and fetched by
@@ -34,7 +35,7 @@ export async function rowCharts(slug: string, kind: 'viewpoint' | 'featured', id
       return (
         <Fragment key={i}>
           {/* A card picks out the rows its point rests on: the speakers of its quotes, the events of its timeline. */}
-          <SlideChart slide={chart} fit="card" page={page} picked={picked} excerpts={cardExcerpts(topic, viewpoint, step)} />
+          <SlideChart slide={chart} fit="card" page={page} picked={picked} excerpts={cardExcerpts(topic, viewpoint, step)} claim={cardClaimKey(viewpoint.id, step.heading)} />
           <ChartSources fact={chart.fact} numbers={slideCitations(chart.fact, chart)} />
         </Fragment>
       );
@@ -45,7 +46,8 @@ export async function rowCharts(slug: string, kind: 'viewpoint' | 'featured', id
     const slides = featuredSlides(topic).get(id);
     // Each chart is drawn in full, with its controls, and its list of quotes is
     // the topic's whole collection.
-    return fact && slides ? panelCharts(fact, page, slides) : [];
+    // A list of quotes in full is grouped by the statements they back, which takes the whole topic to work out.
+    return fact && slides ? panelCharts(fact, showsQuotes(fact) ? { ...page, claims: quoteClaims(topic) } : page, slides) : [];
   }
   return [];
 }

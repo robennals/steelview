@@ -629,11 +629,16 @@ export const periodTimelineFigureSchema = z.object({
   from: partialDate.optional(),
   /** Axis end. Defaults to the topic's `lastUpdated` when any period is open, else the component default. */
   to: partialDate.optional(),
-  categories: z.array(categorySchema).default([]),
+  /** Order fixes each category's colour, unless it names one whose colour means something: `red` for a failure, `grey` for an absence. */
+  categories: z.array(categorySchema.extend({ color: z.enum(NAMED_COLORS).optional() })).default([]),
   rows: z
     .array(
       z.object({
         label: z.string().min(1),
+        /** One line under the label: what the row's periods add up to. */
+        summary: z.string().min(1).optional(),
+        /** Opens under the row: what happened in each period and what came of it. Paragraphs split at blank lines. */
+        detail: z.string().min(1).optional(),
         periods: z
           .array(
             z.object({
@@ -909,6 +914,8 @@ export const estimateRangeFigureSchema = z.object({
   /** What one row is, heading the table's first column: "Study", "Source". Defaults to "Estimate". */
   itemLabel: z.string().min(1).optional(),
   format: valueFormatSchema.optional(),
+  /** The values' unit as a plural noun, printed after the axis's last figure and, where there is room, each row's: "months", "years". */
+  unit: z.string().min(1).optional(),
   intervalLabel: z.string().min(1).optional(),
   /** Names the dot in the key; defaults to "Central estimate". */
   pointLabel: z.string().min(1).optional(),

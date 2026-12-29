@@ -24,6 +24,7 @@ figure:
   valueLabel: 'Change in turnout, percentage points'
   itemLabel: Study
   format: {unit: number, decimals: 1}
+  unit: points
   intervalLabel: Range across the study's own estimates
   nullValue: 0
   nullLabel: No change

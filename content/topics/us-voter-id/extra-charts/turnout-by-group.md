@@ -14,6 +14,7 @@ figure:
   valueLabel: Difference in effect (percentage points)
   itemLabel: Study and groups compared
   format: {unit: number, decimals: 1, fixed: true}
+  unit: points
   intervalLabel: 95% confidence interval
   note: >-
     The national panel compares non-white with white voters across all strict-ID states. GAO's estimates are for Kansas and Tennessee in 2012 and compare Black with white registrants, 18-year-olds with 44–53-year-olds, and those registered under a year with those registered 20 years or more; GAO gives no interval for them. The campaign-contact row is the rise in the likelihood that a campaign contacted non-white voters, not a turnout effect; the study gives no interval for it here.

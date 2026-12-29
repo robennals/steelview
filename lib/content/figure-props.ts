@@ -167,6 +167,8 @@ export function periodTimelineProps(f: FigureOf<'periodTimeline'>, c: FigureCont
     categories: f.categories,
     rows: f.rows.map(row => ({
       label: row.label,
+      summary: row.summary,
+      detail: row.detail,
       periods: row.periods.map(period => ({ from: period.from, to: period.to, label: period.label, category: period.category, sources: period.sources.map(c.credit) })),
     })),
     events: eventMarkers(f, c.fact.id, c.sources, c.panel),
@@ -340,6 +342,7 @@ export function estimateRangeProps(f: FigureOf<'estimateRange'>, c: FigureContex
     valueLabel: f.valueLabel,
     itemLabel: f.itemLabel,
     format: toValueFormat(f.format),
+    unit: f.unit,
     intervalLabel: f.intervalLabel,
     pointLabel: f.pointLabel,
     nullValue: f.nullValue,

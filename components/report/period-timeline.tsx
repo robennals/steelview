@@ -5,9 +5,11 @@ import { ReportFigure, SourceCredits } from './figure';
 import { formatDate, slugify } from './format';
 import { MapReadout } from './geo/map-readout';
 import { placePeriodLabels } from './period-layout';
-import { seriesColor } from './scale';
+import { colorOf } from './scale';
+import type { NamedColor } from '@/lib/chart/colors';
 import { edgeOf, percentAlong, spanOf, timeTicks, toYear, type TimeSpan } from './time-axis';
 import { COMPACT_PREVIEW_ITEMS } from './ranked-columns';
+import { DetailRow, RowDetailHint } from './row-detail';
 import type { FigurePreview, PartialDate, SourceCredit } from './types';
 
 export type Period = {
@@ -21,9 +23,21 @@ export type Period = {
   sources?: SourceCredit[];
 };
 
-export type PeriodRow = { label: string; periods: Period[] };
+export type PeriodRow = {
+  label: string;
+  /** One line under the label saying what the row's periods add up to: "Found what was hidden, after it lost a war". */
+  summary?: string;
+  /** Opens under the row on the full figure: what happened in each period and what came of it. Paragraphs split at blank lines. */
+  detail?: string;
+  periods: Period[];
+};
 
-export type PeriodCategory = { id: string; label: string };
+export type PeriodCategory = {
+  id: string;
+  label: string;
+  /** A colour that means something (`red` for a failure, `grey` for an absence), in place of the category's slot colour. */
+  color?: NamedColor;
+};
 
 export type PeriodTimelineProps = {
   rows: PeriodRow[];
@@ -104,7 +118,8 @@ export function PeriodTimeline({
   const reactId = useId();
   const baseId = `sv-periods-${id ?? slugify(title ?? 'periods')}-${reactId.replace(/[^a-zA-Z0-9]/g, '')}`;
   const span = periodSpan({ rows, events, from, to });
-  const slotOf = new Map(categories.map((c, i) => [c.id, i + 1]));
+  const colorFor = new Map(categories.map((c, i) => [c.id, colorOf(i + 1, c.color)]));
+  const periodColor = (category: string | undefined) => colorFor.get(category ?? '') ?? colorOf(1);
   const ticks = timeTicks(span, preview ? PREVIEW_TICKS : undefined);
   const markers = numberMarkers(events);
   const markerAt = markers.map(m => percentAlong(toYear(m.event.date), span));
@@ -164,9 +179,12 @@ export function PeriodTimeline({
             return { period, left, width: Math.max(0.6, right - left), label: period.label ?? '' };
           });
           const placements = placePeriodLabels(bars.map(bar => ({ left: bar.left, right: bar.left + bar.width, label: bar.label })));
-          return (
-            <li key={`${row.label}-${r}`} className="sv-periods__line sv-periods__row" data-row={row.label}>
-              <p className="sv-periods__label-cell sv-periods__row-label">{row.label}</p>
+          const cells = (
+            <>
+              <p className="sv-periods__label-cell sv-periods__row-label">
+                <span className="sv-periods__row-name">{row.label}</span>
+                {row.summary && <span className="sv-periods__row-summary">{row.summary}</span>}
+              </p>
               <div className="sv-periods__track">
                 {gridlines}
                 {bars.map((bar, i) => {
@@ -182,7 +200,7 @@ export function PeriodTimeline({
                       data-region={preview ? undefined : `${baseId}-${r}-${i}`}
                       data-readout={preview ? undefined : readout}
                       data-open={bar.period.to ? undefined : 'true'}
-                      style={{ left: `${bar.left}%`, width: `${bar.width}%`, '--sv-period-color': seriesColor(slotOf.get(bar.period.category ?? '') ?? 1) }}
+                      style={{ left: `${bar.left}%`, width: `${bar.width}%`, '--sv-period-color': periodColor(bar.period.category) }}
                     >
                       {placements[i] === 'inside' && <span className="sv-periods__bar-label" aria-hidden="true">{bar.label}</span>}
                     </span>
@@ -194,7 +212,16 @@ export function PeriodTimeline({
                   </span>
                 ))}
               </div>
+            </>
+          );
+          return row.detail && !preview ? (
+            <li key={`${row.label}-${r}`} data-row={row.label}>
+              <DetailRow rowClass="sv-periods__line sv-periods__row" summary={cells}>
+                {row.detail.split(/\n\s*\n/).map((paragraph, i) => <p key={i}>{paragraph.trim()}</p>)}
+              </DetailRow>
             </li>
+          ) : (
+            <li key={`${row.label}-${r}`} className="sv-periods__line sv-periods__row" data-row={row.label}>{cells}</li>
           );
         })}
       </ol>
@@ -216,12 +243,13 @@ export function PeriodTimeline({
         <ul className="sv-chart__legend sv-periods__legend">
           {categories.map(c => (
             <li key={c.id} className="sv-periods__legend-key">
-              <i className="sv-periods__swatch" style={{ '--sv-period-color': seriesColor(slotOf.get(c.id) ?? 1) }} aria-hidden="true" />
+              <i className="sv-periods__swatch" style={{ '--sv-period-color': periodColor(c.id) }} aria-hidden="true" />
               {c.label}
             </li>
           ))}
         </ul>
       )}
+      {!preview && rows.some(row => row.detail) && <RowDetailHint />}
       {preview ? plot : <MapReadout hint="Hover over or tab to a bar to read its period and dates.">{plot}</MapReadout>}
       {hasOpen && !preview && (
         <p className="sv-periods__open-key">
@@ -254,7 +282,7 @@ export function PeriodTimeline({
           {rows.flatMap((row, r) =>
             row.periods.map((p, i) => (
               <tr key={`${r}-${i}`}>
-                <th scope="row">{row.label}</th>
+                <th scope="row">{row.label}{i === 0 && row.summary && <span className="sv-periods__table-summary">{row.summary}</span>}</th>
                 <td>
                   {p.label ?? '—'}
                   {p.sources && <SourceCredits sources={p.sources} />}

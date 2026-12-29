@@ -150,11 +150,11 @@ test('a measurement change dashes only the lines it changed, each dash ends in i
   await expect(chart.locator('.sv-marker-key').filter({ visible: true }).first()).toContainText('a line is dashed across one');
 });
 
-// Depends on authored us-iran-war content: Iran's oil exports are three monthly values.
+// Depends on authored us-vote-by-mail content: the late-ballot share is one line of five values.
 test('a sparse line has a dot on every value', async ({ page }) => {
-  const chart = await openChart(page, 'iran-oil-exports-2026', 'iran-oil-exports-monthly', '/topics/us-iran-war');
+  const chart = await openChart(page, 'late-share-series', 'late-share', '/topics/us-vote-by-mail');
   const plot = chart.locator('.sv-chart__svg:visible').first();
-  // Two dots, and the end marker on the third.
-  await expect(plot.locator('.sv-chart__dot')).toHaveCount(2);
+  // An end marker on the last value, and a dot on each of the four before it.
   await expect(plot.locator('.sv-chart__end')).toHaveCount(1);
+  await expect(plot.locator('.sv-chart__dot')).toHaveCount(4);
 });

@@ -21,275 +21,359 @@ position:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
       approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
-  textHash: "34b6d102a8a1"
+  textHash: "522e567c240b"
 summary:
   verification:
     status: verified
-    textHash: "cf7f7981ec8d"
-    checkedAt: 2026-12-21
+    textHash: "1a583e1bc395"
+    checkedAt: 2026-12-29
 cards:
-  - heading: The strikes set Iran back, but that probably won't last
+  - heading: An Iranian bomb would make the Middle East far more dangerous
     visual:
-      cite: "#quote-science-security-institute-2026-no-route-to-weapon-grade-uranium,us-iran-officials-2026-enrichment-not-resumed"
+      cite: "#quote-obama-2012-nuclear-iran-would-embolden-proxies,al-jazeera-2018-saudi-would-follow-iran-bomb"
       kind: quotes
-      title: What did the strikes do to Iran's enriched uranium and nuclear industry?
+      title: What would an Iranian bomb mean for the region?
+      highlights:
+        obama-2012-nuclear-iran-would-embolden-proxies:
+          - 'It would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia.'
+        al-jazeera-2018-saudi-would-follow-iran-bomb:
+          - 'if Iran developed a nuclear bomb, we will follow suit as soon as possible'
     citations:
-      - phrase: 'before the 2026 war, US intelligence judged that Iran meant to rebuild'
+      - phrase: "would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia"
+        claim: President Obama said in 2012 that a nuclear-armed Iran would embolden its government and the armed groups it backs.
         quotes:
-          - id: odni-2026-iran-intended-to-recover-nuclear
-            highlight:
-              - 'Prior to Operation Epic Fury, Iran was … intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War'
-      - phrase: no inspector has checked
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran or whether Iran has suspended all enrichment related activities, including R&D.
-      - phrase: Past strikes on nuclear sites have delayed programs only modestly
-        quotes:
-          - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
-            highlight: There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
-      - phrase: Iran could have made a first bomb within months
-        quotes:
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: While before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today
-      - phrase: 'more than a year'
-        quotes:
-          - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: it would need more than a year today
-      - phrase: 'estimates run from 9 months'
-        quotes:
-          - id: fdd-2026-iran-9-12-months-from-weapon
-            highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
-      - phrase: 'In May 2026 one group of nuclear experts saw no sign of rebuilding at the enrichment plants'
-        quotes:
-          - id: science-security-institute-2026-second-phase-hit-weaponization-sites
-            highlight: 'they have remained destroyed and no reconstruction efforts have been detected.'
+          - id: obama-2012-nuclear-iran-would-embolden-proxies
+            highlight: "It would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia."
     verification:
       status: verified
-      textHash: "b3e2d25d1988"
-      checkedAt: 2026-12-21
+      textHash: "cb002c00dd9b"
+      checkedAt: 2026-12-29
       notes:
-        - 'Argue the point (2026-12-22): shorter concession, with the two estimates given as a range.'
-        - 'Argue the point (2026-12-22): opens on why the gain will not last. Cut one critic of the US estimate.'
-        - 'Argue the point (2026-12-22): most of the card was about how far the strikes set Iran back. It now argues that the delay will not last. Cut: that the experts see no way to make bomb-grade uranium in the known plants, which the visual shows.'
-        - 'Hostile review (2026-12-22): reordered, so the estimates come together and the point about rebuilding comes last. Cut two filler sentences.'
-        - The three time estimates are all of time to a first weapon, so they are compared like with like. The Institute's "within months" is for a weapon that could not yet go on a missile. The May 2026 estimate is FDD's report of a Reuters story, hence "reportedly"; FDD itself argues the real figure is at least two and a half years. The Pentagon's July 2025 estimate of about two years measured the June 2025 strikes alone, so it is not set beside these.
-        - The Institute's analysis is dated 9 June 2026, after the 2026 war began, so "now" means after both rounds of strikes. Its "before the strikes" is a judgment made looking back in 2026, and the text now says so rather than dating it to before June 2025.
-        - 'Voice pass (2026-12-21): "only for a time" became "probably won''t last": past strikes point that way but do not settle it. No facts cut.'
-        - 'Hostile review (2026-12-21): the range of estimates is now shown, including FDD''s view that US intelligence''s figure is far too low, and that the Institute saw no rebuilding at the enrichment sites.'
-  - heading: The blockade gives the US something to trade
+        - 'Rebuilt (2026-12-28), at the editor''s request that the case state its stake: that an Iranian bomb would be very bad. Both claims are the quotes on the card. "Each new bomb in a region of rivals is one more that could be used" is the viewpoint''s own reasoning, not a sourced finding.'
+        - 'Obama''s words are a US president''s judgment from 2012, and the crown prince''s a 2018 statement of intent; neither is a forecast that has been tested.'
+  - heading: The strikes set Iran back, but it could rebuild within a few years
     visual:
-      cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed"
-      kind: series
-      title: Iran's oil exports
+      cite: "#chart-time-to-a-weapon/set-back-but-within-reach"
+      kind: estimateRange
+      title: How long Iran would need to build a nuclear weapon
     citations:
-      - phrase: 'It soon broke down'
+      - phrase: most of Iran's highly enriched uranium is in tunnels at Isfahan
         quotes:
-          - id: isw-2026-ceasefire-effectively-ended
-            highlight:
-              - 'The US-Iran ceasefire has effectively ended'
-      - phrase: After the US began its blockade in April, Iran's oil exports collapsed to their lowest level since early 2020
-        quotes:
-          - id: reuters-2026-blockade-cuts-iran-oil-exports
-            highlight:
-              - The US began enforcing the blockade on April 13, choking Iranian exports
-              - Iran's exports averaged about 209,000 bpd in May, Vortexa data shows, down sharply from 1.34 million bpd in April and nearly 1.9 million bpd in March. This marks their lowest level since late 2019 and early 2020
-      - phrase: A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement
-        quotes:
-          - id: isw-2026-blockade-resumes-helped-secure-mou
-            highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-      - phrase: it reaffirmed its promise never to make nuclear weapons
-        quotes:
-          - id: crs-2026-mou-iran-shall-not-develop-weapons
-            highlight: A June 2026 memorandum of understanding (MOU) between the United States and Iran states that 'Iran reaffirms that it shall not procure or develop nuclear weapons.'
-      - phrase: that agreement didn't get inspectors into any of Iran's enrichment plants
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
-      - phrase: the US reimposed the blockade in July
-        quotes:
-          - id: centcom-2026-blockade-135-ships-turned-back
-            highlight: CENTCOM forces resumed America’s blockade against all ships entering or departing Iranian ports on July 14.
-      - phrase: In late October, Qatar was pushing a plan in which Iran would reopen the Strait of Hormuz and the US would lift its blockade
-        quotes:
-          - id: isw-2026-mecca-pact-seeks-new-ceasefire
-            highlight:
-              - Two diplomats briefed on the ongoing talks told the New York Times on October 26 that Qatari mediators are trying to secure an agreement
-              - those concessions include Iran reopening the Strait of Hormuz in exchange for the United States lifting its naval blockade on Iranian ports
-    verification:
-      status: verified
-      textHash: "a5259a5c1f8f"
-      checkedAt: 2026-12-21
-      notes:
-        - 'Hostile review (2026-12-22): the text now says that its holders expect Iran to agree, and why. That is an assumption, and the crux on a better offer covers it.'
-        - Export figures are Vortexa's, for May, under the first blockade; there is no export figure for the blockade resumed in July. ISW/CTP's judgment is about the first blockade. The memorandum's other terms are unpublished. The IAEA's report of 1 September 2026, after the memorandum, still records no access to any enrichment plant.
-        - No source in the topic shows Iran offering inspections or enrichment limits for the blockade's end. "Limits that inspectors can check should be part of the price" is the viewpoint's policy; whether Iran will pay it is the crux on force and a deal.
-        - 'Voice pass (2026-12-21): reworded only; no facts cut.'
-        - 'Hostile review (2026-12-21): the two groups'' judgment is one joint report, and the text now says so.'
-  - heading: Only inspectors can find out what has happened to the uranium
-    visual:
-      cite: "#chart-inspections/stock-unaccounted-for,access-narrowed-in-steps"
-      kind: timeline
-      title: What IAEA inspectors could see in Iran
-    citations:
-      - phrase: No inspector has seen Iran's 60% uranium since June 2025
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
-          - id: iaea-2026-last-estimate-of-60-percent-stock
-            highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235.
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: had yet to conduct inspections/DIVs at any of the 8 affected facilities or at the Isfahan Fuel Enrichment Plant
-      - phrase: Bombs use uranium enriched to about 90%, and getting there from 60% takes relatively little more work
+            highlight: Director General Grossi stated after the June 2025 strikes that the IAEA believes that most of the HEU, but less than 70 percent of the stock, is located inside the Esfahan tunnel complex.
+      - phrase: its centrifuges could have made enough 90% uranium for a bomb in under a week
+        claim: Before the 2025 strikes, Iran could probably have made enough weapons-grade uranium for a bomb in under a week.
         quotes:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235.
           - id: crs-2026-status-of-nuclear-programme-unclear
             highlight:
               - HEU used in nuclear weapons typically contains about 90% u-235.
-              - relatively little additional effort would be necessary to produce weapons-grade HEU using UF6 containing these amounts of u-235
-      - phrase: Iran says the uranium is under rubble
+              - The Defense Intelligence Agency assessed in May 2025 that Iran would have needed “probably less than one week” to produce this amount of HEU.
+      - phrase: Since then, Iran has had no known way to make weapons-grade uranium
+        claim: Since the 2025 strikes, Iran has had no known way to make weapons-grade uranium.
         quotes:
-          - id: araghchi-2026-uranium-under-the-rubble
-            highlight: under the rubble
-      - phrase: US officials say they are watching it
+          - id: science-security-institute-2026-no-route-to-weapon-grade-uranium
+            highlight: Iran has no identifiable route to produce weapon-grade uranium
+    verification:
+      status: verified
+      textHash: "449fb06f99f0"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Rewritten (2026-12-29, third round) in plainer words, at the editor''s request. "Under a week" is the Defense Intelligence Agency''s May 2025 judgment, as CRS reports it, of the time to make enough 90% uranium for one bomb. "Iran has built centrifuge plants before" is uncited: the inspectors chart on a later card shows the 18 years of secret work, including Natanz, that inspectors missed.'
+        - 'Revised (2026-12-28, second round): the US intelligence judgment that Iran meant to rebuild moved to the card on more bombing, where it is the evidence. "So Iran would need to build new ones" follows from the Institute''s "no identifiable route" in its known plants; it is the step''s reasoning, not a sourced finding.'
+        - 'Rebuilt (2026-12-28). The card now argues only that the strikes delayed Iran but left it able to rebuild. The editor asked for a visual that shows that on its face: the new chart of published estimates of the time to a first weapon, before and after the strikes, replaces the two quotes.'
+        - 'The estimates are all of time to a weapon, compared like with like. "Within months" is the Institute''s judgment looking back; "9 months" is US intelligence as FDD reports Reuters; "two and a half years" is FDD''s own floor. "Within a few years" in the heading covers that range.'
+        - 'The Institute''s "no identifiable route" to weapons-grade uranium is the strongest evidence against the card, and is kept, answered by the intelligence judgment that Iran meant to rebuild. That judgment predates the 2026 war; CRS (October 2026) says neither the US nor the IAEA has described evidence of covert enrichment.'
+        - '"Was in tunnels at Isfahan" is the IAEA head''s belief after June 2025, as the Institute reports it, "most … but less than 70 percent".'
+  - heading: More bombing could delay Iran again, but not stop it
+    visual:
+      cite: "#quote-odni-2026-iran-intended-to-recover-nuclear,belfer-2011-strikes-on-nuclear-sites-mixed-record"
+      kind: quotes
+      title: What has bombing done to nuclear programs?
+      highlights:
+        odni-2026-iran-intended-to-recover-nuclear:
+          - 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
+        belfer-2011-strikes-on-nuclear-sites-mixed-record:
+          - There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
+          - In our concluding section we show that many of the conditions that were conducive to past success are not present in the contemporary Iran case.
+    citations:
+      - phrase: US intelligence judged that Iran set out to rebuild and kept inspectors out of key sites
+        claim: After the June 2025 strikes, US intelligence judged that Iran set out to rebuild its nuclear program and kept inspectors out.
         quotes:
-          - id: hegseth-2026-uranium-buried-and-watched
-            highlight: it's buried and we're watching it. We know exactly what they have
-      - phrase: it can't tell how much is left or where it is
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
-      - phrase: Iran then suspended its cooperation by law in July 2025
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight:
+              - 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
+      - phrase: Iran's president signed a law suspending its cooperation with the UN nuclear agency
+        claim: In July 2025 Iran's president signed a law suspending cooperation with the UN nuclear agency.
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
-      - phrase: 'Inspectors left during the 2025 strikes for their own safety'
+      - phrase: A study of 16 attacks on nuclear sites since 1942 found that they delayed programs only modestly
+        claim: A study of 16 attacks on nuclear sites from 1942 to 2007 found that they delayed nuclear programs only modestly.
         quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: 'by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.'
+          - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
+            highlight:
+              - an analysis of 16 attacks against nuclear facilities from 1942 to 2007
+              - There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
+      - phrase: many of the conditions behind past successes are missing in Iran
+        claim: Many of the conditions that made past attacks on nuclear programs succeed are missing in Iran.
+        quotes:
+          - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
+            highlight: many of the conditions that were conducive to past success are not present in the contemporary Iran case
     verification:
       status: verified
-      textHash: "86e02aa70fa1"
-      checkedAt: 2026-12-21
+      textHash: "8930157899b9"
+      checkedAt: 2026-12-29
       notes:
-        - "\"Inspectors saw none of the bombed sites\" between the two rounds is read off the chart's February 2026 row (7 of 13 unaffected facilities inspected, none of the 8 struck). Inspectors first left in June 2025 for their safety, as the IAEA says; the card does not say Iran expelled them."
-        - The Defense Secretary's claim was made in April 2026; the IAEA's report is from September 2026.
-        - 'Voice pass (2026-12-21): reworded only; no facts cut.'
-        - 'Hostile review (2026-12-21): the text now says why inspectors first left. Cut the agency head''s estimate of what is at Isfahan, for length.'
-  - heading: Deals with inspectors have worked before
+        - 'Rebuilt (2026-12-28, second round), at the editor''s request that every quote back the claim by itself. The Osirak quote (about Iraq) and the highlight of the study''s scope sentence are gone. The card now rests on Iran itself (US intelligence: after the June 2025 strikes Iran set out to recover and refused IAEA access to key sites; the IAEA: Iran''s president signed a law suspending cooperation) and on Kreps and Fuhrmann''s finding, with their line that the conditions behind past successes are missing in Iran.'
+        - 'ODNI''s judgment describes Iran before the 2026 war ("Prior to Operation Epic Fury"); the card says "after the strikes of June 2025", which is when it applies.'
+        - 'New card (2026-12-28). The editor asked why a deal, rather than whatever else the US might do, and this card answers for more strikes. The other alternatives are argued by the cards on inspectors and on the blockade.'
+        - '"When Israel bombed Iraq''s reactor in 1981" is Osirak, which the Braut-Hegghammer abstract names in its title; the abstract says the attack "triggered a covert nuclear weapons program that did not previously exist". Kreps and Fuhrmann also find that strikes worked best "well before a nuclear threat was imminent", which cuts for the viewpoint here.'
+  - heading: Only inspectors can account for Iran's uranium and watch for rebuilding
+    visual:
+      cite: "#chart-inspectors-record/inspectors-found-what-was-hidden,inspectors-missed-or-shut-out"
+      kind: periodTimeline
+      title: What nuclear inspectors have found, and missed
+    citations:
+      - phrase: Satellite images showed trucks at Isfahan and Fordow in the days before the 2025 strikes
+        claim: Satellite images showed trucks at Iran's nuclear sites at Isfahan and Fordow in the days before the 2025 strikes.
+        quotes:
+          - id: npr-2025-trucks-at-fordow-and-isfahan-before-strikes
+            highlight: The images show trucks at two key sites — Isfahan and Fordo.
+      - phrase: the UN agency's head says satellite images can only show so much
+        claim: The UN nuclear agency's head says satellite images can't confirm where Iran's uranium is, so inspectors must go back.
+        quotes:
+          - id: ap-2025-grossi-must-confirm-material-not-diverted
+            highlight:
+              - we need to go back there and to confirm that the material is there and it's not being diverted to any other use
+              - Without additional access, the U.N. has had to rely on satellite imagery, which can only show so much, he said.
+      - phrase: The agency had counted 432.9 kg of the 440.9 kg before the strikes
+        claim: Before the 2025 strikes, the UN nuclear agency had counted 432.9 kg of Iran's 440.9 kg of 60% uranium.
+        quotes:
+          - id: iaea-2026-last-estimate-of-60-percent-stock
+            highlight: The Agency has verified 432.9 kg of this 440.9 kg of uranium in the form of UF6 enriched up to 60% U-235.
+      - phrase: it found and removed what Iraq hid
+        claim: In the 1990s, UN inspectors found and dismantled Iraq's secret nuclear weapons program.
+        quotes:
+          - id: iaea-2004-iraq-inspectors-uncovered-and-dismantled-programme
+            highlight: Agency inspectors led the discovery and dismantlement of Iraq’s secret nuclear weapons programme in the 1990s
+      - phrase: found uranium at a site Israel had bombed in Syria
+        claim: UN inspectors found uranium at the site in Syria that Israel bombed in 2007.
+        quotes:
+          - id: iaea-2008-syria-uranium-particles-at-bombed-site
+            highlight:
+              - an installation destroyed by Israel in the Syrian Arab Republic (Syria) last September was a nuclear reactor
+              - Analysis of the environmental samples taken from the Dair Alzour site carried out by a number of the Agency’s Network of Analytical Laboratories revealed a significant number of natural uranium particles.
+      - phrase: inspectors could also watch where Iran makes centrifuges and mines uranium
+        claim: Under the 2015 deal, inspectors watched the sites where Iran made centrifuges and mined uranium.
+        quotes:
+          - id: aca-2025-jcpoa-continuous-monitoring
+            highlight:
+              - For 25 years continuous monitoring of lran’s uranium mines and mills
+              - For 20 years continuous monitoring of lran’s centrifuge production facilities
+      - phrase: Inspectors see much less of any work on the bomb itself
+        claim: The UN nuclear agency has little power to look into work on a bomb that doesn't involve nuclear material.
+        quotes:
+          - id: crs-2026-iaea-limited-authority-over-weaponization
+            highlight: The IAEA has limited authority to investigate nuclear weapons development activity that does not involve nuclear material.
+    verification:
+      status: verified
+      textHash: "6b39c8b7fc00"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Visual rebuilt (2026-12-28, second round): the timeline of events became a row per country, with a one-line verdict and an opening detail on what inspectors found, missed and what came of it. The start of the 2015 deal''s verified period (January 2016) and inspectors'' return to Iraq (November 2002) are dated from general record, not from a quote; each period''s finding is quoted.'
+        - 'Rebuilt (2026-12-28), on the editor''s questions: can inspectors find the uranium, is there another way, which steps to a bomb can they watch, and have they worked before? The card now argues both halves: that nothing from outside can confirm the stock, and that inspectors can. The timeline of what inspectors have found and missed replaces the timeline of access in Iran.'
+        - 'Strongest evidence against, for the editor: the CIA director said in 2025 that most of the uranium "most likely remains buried under the rubble at Isfahan and Fordo", and the IAEA''s own view is that the stocks were not moved off their sites, though perhaps within them. That is a judgment from imagery, which the IAEA head says cannot confirm the material is not diverted; the card says "can''t be sure", not that it was moved.'
+        - 'Limits the card does not hide but leaves to the timeline: inspectors missed Iraq''s and Iran''s secret programs when they could visit only declared sites, and North Korea expelled them. An Uppsala centre notes that renewed inspections alone may not "reconstruct what happened during the verification gap"; "account for" is meant as finding what is there now, and the editor may want that said.'
+        - '"Without the uranium there is no bomb" is the step''s reasoning, resting on the CRS line that the IAEA''s authority over weapon work is limited where no nuclear material is involved.'
+  - heading: Deals with inspectors have stopped nuclear programs before
     visual:
       cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
       kind: series
       title: Iran's enriched-uranium stock
     citations:
-      - phrase: Under the 2015 deal, Iran's uranium stock stayed under the agreed limit until about a year after the US left
+      - phrase: Its stock stayed under the agreed limit until about a year after the US left
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      - phrase: Iran kept material from its old secret program at one site until 2018
+      - phrase: They visited every site they needed to
+        claim: Under the 2015 deal, inspectors visited every site in Iran they needed to.
         quotes:
-          - id: iaea-2025-undeclared-programme-until-2000s
-            highlight: Iran retained unknown nuclear material and/or heavily contaminated equipment, and other assets, arising from the former undeclared structured nuclear programme, at Turquzabad in the period 2009 until 2018, after which items were removed from the location.
-      - phrase: Libya gave up its nuclear program in 2003 and let inspectors in
+          - id: iaea-2018-within-jcpoa-limits
+            highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
+      - phrase: Iraq's program ended when it had to accept intensive inspections
+        claim: "Iraq's nuclear weapons program ended in 1991, when it had to accept intensive inspections."
+        quotes:
+          - id: belfer-2017-few-states-acquired-nuclear-weapons
+            highlight: Iraq’s pursuit ended in 1991, when in the aftermath of the first Gulf War it was forced to give up its mass destruction capabilities and submit to an intensive verification regime.
+      - phrase: Libya gave up its weapons programs and let inspectors in
+        claim: "In 2003, Libya gave up its weapons programs and let inspectors in."
         quotes:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
             highlight: Libya returned to no activity in 2003, when Libya announced that it was abandoning its weapons of mass destruction programs and allowing international inspections.
-      - phrase: countries are most likely to give up a nuclear program when they are threatened with sanctions, with force in the background, and are offered a reward that lets their leaders save face
-        quotes:
-          - id: llnl-2020-incentives-drive-nuclear-reversal
-            highlight:
-              - especially when the threat to use force remains 'on the table'
-              - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards that help them withstand domestic political opposition. Underlying these negotiations is the shadow of military force.
-      - phrase: 'that took more than 20 years of sanctions'
-        quotes:
-          - id: piie-2008-sanctions-succeed-one-third
-            highlight: 'But only after 20+ years'
-      - phrase: the cap on enrichment was set to end after 15 years
-        quotes:
-          - id: aca-2025-jcpoa-limits-at-a-glance
-            highlight: 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
     verification:
       status: verified
-      textHash: "5c0bf8163efb"
-      checkedAt: 2026-12-21
+      textHash: "8e3f4f1c6c73"
+      checkedAt: 2026-12-29
       notes:
-        - Mehta's summary gives no figures, so the text says "most likely", as the source does. "Lifting the blockade can be that reward" is the viewpoint's policy.
-        - 'Voice pass (2026-12-21): reworded only. The Turquzabad finding is from the IAEA''s May 2025 report; "didn''t uncover everything" is the plain reading of material kept at an undeclared site through the deal years.'
-        - 'Hostile review (2026-12-21): visits to any suspected site replace "open every site", since the hidden site was undeclared. Added that the 2015 cap was set to end, and how long Libya took. The study is about countries threatened with sanctions, and the text now says so. For the editor: "should last longer" is a new position.'
+        - 'Rebuilt (2026-12-28). The editor found the old card off its point: it ended on Iran''s hidden material and a study of what makes countries give up. Both are cut, along with Libya''s 20 years of sanctions, so the card argues only that deals with inspectors have worked. Iraq is added from the same Bleek paper.'
+        - 'Cut, for the editor: Iran kept material from its old secret program at Turquzabad until 2018, which the inspectors of the time did not find. It is the strongest fact against this card, and the card on inspectors now carries the limits of inspection.'
+        - 'Iraq''s inspections followed a lost war, not a deal; the text says it "had to accept" them.'
+  - heading: The blockade gives the US something to trade
+    visual:
+      cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed,sanctions-left-a-trickle"
+      kind: series
+      title: Iran's oil exports
+    citations:
+      - phrase: Iran sold its oil to small Chinese refineries using a shadow fleet of tankers
+        claim: Under US sanctions, Iran sold most of its oil to small Chinese refineries using a "shadow fleet" of tankers.
+        quotes:
+          - id: ofac-2026-teapots-shadow-fleet-malaysian-blend
+            highlight:
+              - Teapot refineries purchase the majority of that oil.
+              - Iran relies on a “shadow fleet” of tankers to supply its oil to teapot refineries in China.
+      - phrase: Its exports climbed for five years, to 2.35 million barrels a day in October 2025
+        href: "#chart-iran-oil-exports-2026/sanctions-left-a-trickle"
+      - phrase: no Iranian crude has got past it
+        claim: Since the US blockade resumed in July 2026, no Iranian crude oil has got past it.
+        quotes:
+          - id: uani-2026-iran-exports-september-november
+            highlight: Since the blockade’s reinstatement in July 2026, the Iranian regime has been completely prevented from exporting crude oil, managing only limited shipments of LPG, naphtha, methanol, and other refined products.
+      - phrase: A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement
+        claim: Two US research groups judge that the US blockade was critical to getting Iran to sign the June 2026 agreement.
+        quotes:
+          - id: isw-2026-blockade-resumes-helped-secure-mou
+            highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
+    verification:
+      status: verified
+      textHash: "e3e92c15d719"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Rebuilt (2026-12-28, second round). The editor asked for one monthly line with no gap. The only monthly series we found runs from December 2020 to November 2026, from United Against Nuclear Iran (UANI), a group that campaigns for pressure on Iran; its figures run above Vortexa''s (for 2021, UANI about 1.2 million barrels a day against Vortexa''s 808,000). The chart says who UANI is. The editor may prefer a neutral tracker with a gap.'
+        - 'The editor asked why exports rose after 2020. The card now says: sales to Chinese teapot refineries on a shadow fleet (US Treasury), under every sanction. The 2020 low was partly the pandemic (EIA); that, and the dispute over Biden-era enforcement, are in the chart''s observation, not the card.'
+        - 'Rebuilt (2026-12-28). The editor found the chart''s three months too short to show what was normal. It now runs from 2018, yearly to 2025 and monthly in 2026, with sanctions, the war, the blockade and the June agreement marked. The text now says what the longer chart shows: sanctions never stopped Iran''s exports, and the blockade has.'
+        - 'The June agreement, the Qatari plan and the missing inspectors moved out: the first and last to the card on a deal each side can check, the plan to the conclusion''s first step.'
+        - '"No Iranian crude has got through … to China" is Reuters'' account, from early September, of Kpler, Vortexa and TankerTrackers; Vortexa still had exports at zero on 5 October. Later months rest on the IMF''s "effectively zero by December", not on the chart.'
+        - '"We think Iran would trade" is the viewpoint''s expectation; the crux on a better offer covers it.'
+  - heading: Iran has offered the nuclear steps this deal asks for
+    visual:
+      cite: "#quote-national-2026-iran-offers-to-dilute-and-ship-out-60-percent,jpost-2026-eslami-could-dilute-if-sanctions-lifted,cbs-2026-araghchi-offered-to-down-blend-60-percent"
+      kind: quotes
+      title: What has Iran offered to do with its 60% uranium?
+      highlights:
+        national-2026-iran-offers-to-dilute-and-ship-out-60-percent:
+          - Tehran was prepared to dilute its 60 per cent enriched uranium and submit the process to verification
+        jpost-2026-eslami-could-dilute-if-sanctions-lifted:
+          - Iran could agree to dilute its stockpile of 60% enriched uranium in exchange for the lifting of all sanctions imposed against its nuclear program
+        cbs-2026-araghchi-offered-to-down-blend-60-percent:
+          - I offered actually that we are ready to dilute those enriched material or down-blend them
+    citations:
+      - phrase: President Pezeshkian said Iran would dilute its 60% uranium and let inspectors verify it
+        claim: In September 2026, President Pezeshkian said Iran would dilute its 60% uranium under inspection.
+        quotes:
+          - id: national-2026-iran-offers-to-dilute-and-ship-out-60-percent
+            highlight: Tehran was prepared to dilute its 60 per cent enriched uranium and submit the process to verification
+      - phrase: Iran's nuclear chief has said Iran could do so if sanctions were lifted
+        claim: In February 2026, Iran's nuclear chief said Iran could dilute its 60% uranium if sanctions were lifted.
+        quotes:
+          - id: jpost-2026-eslami-could-dilute-if-sanctions-lifted
+            highlight: Iran could agree to dilute its stockpile of 60% enriched uranium in exchange for the lifting of all sanctions imposed against its nuclear program
+      - phrase: Iran wants the US to act before it reopens the strait, and the US wants the reverse
+        claim: Iran wants the US to act before it reopens the Strait of Hormuz, and the US wants Iran to reopen it first.
+        quotes:
+          - id: national-2026-iran-wants-us-to-act-first
+            highlight:
+              - Iran wants Washington to take concrete steps before Tehran fully reopens the Strait of Hormuz
+              - Washington, however, wants Iran to reopen the strategic waterway first
+      - phrase: Hardliners attack every such offer
+        claim: Iranian hardliners attacked Pezeshkian's offer to dilute Iran's uranium, and one moved to impeach the foreign minister.
+        quotes:
+          - id: iran-international-2026-hardliners-attack-pezeshkian-dilution-offer
+            highlight:
+              - the concessions involved in actually reaching an agreement with Washington are proving considerably more contentious
+              - hardline parliamentarian Amir-Hossein Sabeti said he had registered an impeachment motion against Araghchi
+      - phrase: the Supreme Leader has barred nuclear talks
+        claim: In June 2026, Iran's Supreme Leader barred negotiators from discussing the nuclear program with the US.
+        quotes:
+          - id: isw-2026-mojtaba-barred-nuclear-talks-frozen-funds-first
+            highlight: Mojtaba barred negotiators from discussing Iran’s nuclear program with the United States
+      - phrase: after sanctions cut its oil exports by more than half, it accepted the 2015 deal
+        claim: Iran accepted the 2015 nuclear deal after sanctions had cut its oil exports by more than half.
+        quotes:
+          - id: crs-2019-oil-exports-halved-before-iran-accepted-deal
+            highlight:
+              - Iran’s economy shrank as its crude oil exports fell by more than 50%
+              - Iran accepted the 2015 multilateral nuclear accord
+      - phrase: Today its exports are at zero and the IMF expects its economy to shrink 7.6% this year
+        claim: Under the US blockade, Iran's oil exports fell to zero and the IMF expects its economy to shrink 7.6% in 2026.
+        quotes:
+          - id: national-2026-imf-sees-iran-economy-shrink-7-6
+            highlight:
+              - Iranian crude exports falling to zero in September
+              - The International Monetary Fund has forecast that Iran's economy will contract by 7.6 per cent this year.
+      - phrase: The president's camp wants a deal because of that cost
+        claim: President Pezeshkian's camp wants a deal with the US, partly because of the war's cost to Iran's economy.
+        quotes:
+          - id: ap-2026-pragmatists-want-deal-over-economic-toll
+            highlight:
+              - see military pressure as a way to win a negotiated deal with the United States
+              - This camp is also spurred by concern over the economic toll Iran is suffering from the war
+    verification:
+      status: verified
+      textHash: "979ab602cd39"
+      checkedAt: 2026-12-29
+      notes:
+        - 'New (2026-12-29), at the editor''s request that the case say why Iran would accept. It replaces the card on deals that pay in steps, which the editor judged did not hold up. "In this deal, both move together" is the viewpoint''s design, from its conclusion. Iran also demands sanctions relief before nuclear talks, which this deal gives only in steps. That is the main gap, and is conceded only as "the Supreme Leader has barred nuclear talks".'
+        - 'Has this deal been offered and refused? Not as a whole. Iran''s September 2026 road map offered to dilute its 60% uranium and ship it abroad, and stalled over who moves first on the strait. In October Iran called Qatar''s ideas "unacceptable" and restated "no flexibility" on its nuclear program (Gulf News, in extra-quotes).'
+        - 'Against the card, for the editor: the Institute of International Finance judges hardship alone is unlikely to force concessions; CRS (2019) found maximum pressure brought escalation, not talks; Ali Vaez (Crisis Group) sees no serious division in Iran while a deal brings no benefits; and Araghchi says Iran is debating its stance against nuclear weapons. The quotes are in extra-quotes.'
+        - 'Sources: The National is UAE-owned; Iran International is Saudi-linked and opposition-leaning; the AP story is the Philadelphia Inquirer''s copy; the CRS report is its 2019 edition.'
   - heading: Every month of standoff risks a wider war
     visual:
-      cite: "#chart-ceasefire-incidents/mou-broke-down"
-      kind: timeline
+      cite: "#chart-ceasefire-incidents/mou-broke-down,attacks-go-on"
+      kind: periodTimeline
       title: The US–Iran ceasefire record
     citations:
-      - phrase: The Strait of Hormuz normally carries oil equal to about a fifth of what the world uses
+      - phrase: Shipping security officials counted 23 attacks in or near the Strait of Hormuz in the first two weeks of October
+        claim: Shipping security officials counted 23 attacks on ships in or near the Strait of Hormuz in the first two weeks of October 2026.
+        quotes:
+          - id: isw-2026-23-attacks-on-hormuz-vessels
+            highlight: the 23 recorded attacks on vessels in or near the Strait of Hormuz in the first two weeks of October
+      - phrase: The strait normally carries oil equal to about a fifth of what the world uses
+        claim: The Strait of Hormuz normally carries oil equal to about a fifth of what the world uses.
         quotes:
           - id: eia-2025-hormuz-carries-20-percent-of-oil
             highlight: In 2024, oil flow through the strait averaged 20 million barrels per day (b/d), or the equivalent of about 20% of global petroleum liquids consumption.
-      - phrase: Escorted ships are getting through
+      - phrase: US escorts are getting most ships through
+        claim: In late 2026, US naval escorts were getting most ships safely through the Strait of Hormuz.
         quotes:
           - id: centcom-2026-1-5-billion-barrels-escorted
             highlight:
-              - More than 3,000 commercial vessels have successfully transited the Strait of Hormuz with support from CENTCOM forces over the last six months.
               - In recent months, over 95% of ships navigating the Strait of Hormuz have sailed through safely
-      - phrase: in late October oil still cost nearly three-quarters more than before the war
-        quotes:
-          - id: eia-2026-brent-price-daily
-            highlight:
-              - Week Of | Mon | Tue | Wed | Thu | Fri
-              - 2026 Feb-23 to Feb-27 | 71.90 | 71.21 | 70.69 | 71.66 | 71.32
-              - 2026 Oct-26 to Oct-30 | 128.12 | 123.10 |  |  |
-      - phrase: Shipping security officials counted 23 attacks in or near the strait in the first two weeks of October
-        quotes:
-          - id: isw-2026-23-attacks-on-hormuz-vessels
-            highlight: Several shipping and maritime security officials told Bloomberg on October 20 that at least five of the 23 recorded attacks on vessels in or near the Strait of Hormuz in the first two weeks of October
-      - phrase: In late October, US officials told allies to prepare for possible new US strikes, and for Iran to strike back at them
+      - phrase: US officials told allies to prepare for possible new US strikes and for Iran to strike back at them
+        claim: In late October 2026, US officials told allies to prepare for possible new US strikes on Iran and Iranian retaliation.
         quotes:
           - id: ap-2026-allies-told-prepare-renewed-strikes
-            highlight:
-              - U.S. officials have told several Middle East countries and regional allies to be prepared for potential renewed military action against Iran after next week’s midterm elections in the United States — as well as the possibility that Iran will attempt to retaliate against them
-              - President Donald Trump has not made a final decision on whether to carry out new strikes against Iran
-      - phrase: Even after the June agreement, attacks on ships led to new US strikes on Iran
-        href: "#chart-ceasefire-incidents/mou-broke-down"
+            highlight: U.S. officials have told several Middle East countries and regional allies to be prepared for potential renewed military action against Iran after next week’s midterm elections in the United States — as well as the possibility that Iran will attempt to retaliate against them
     verification:
       status: verified
-      textHash: "a24c6b450a34"
-      checkedAt: 2026-12-21
+      textHash: "496586d90432"
+      checkedAt: 2026-12-29
       notes:
-        - 'Hostile review (2026-12-22): the strikes of June and July came after an agreement, not for want of one, and the text now says so.'
-        - Brent was $71.32 on 27 February and $123.10 on 27 October, 73% higher. AP's account (29 October) is of a warning before the midterms; whether the strikes took place is not in the topic's sources.
-        - 'Voice pass (2026-12-21): cut the 5 million barrels a day still shut down in September. The risk of war now comes before the cost. "We think it would make a wider war less likely" is a belief no source here tests; the editor should decide whether to keep it.'
-        - 'Hostile review (2026-12-21): the timeline of attacks and strikes replaces the oil-price chart, which showed cost, not the risk of war. The deal now covers the strait, so it meets the attacks this card counts.'
+        - 'Visual changed (2026-12-28, second round): the ceasefire record, now drawn as lanes (war, agreements, blockade, Iranian attacks, US strikes) and run on to October''s 23 attacks, replaces the two quotes, which stay as citations.'
+        - 'Rebuilt (2026-12-28). The editor asked that the card argue its point and nothing more: the price of oil (a cost, not a risk of war) and the belief that a deal would make war less likely are cut. The quotes on the attacks and the warning to allies replace the ceasefire timeline, which the card on a deal each side can check now shows.'
+        - 'AP''s account (29 October) is of a warning before the midterms; whether the strikes took place is not in the topic''s sources. "May be coming" matches the diplomats'' "has not made a final decision".'
   - heading: So trade the blockade for an open strait, then sanctions relief for nuclear limits
     citations:
       - phrase: 'the 2015 deal''s'
+        claim: The 2015 nuclear deal capped Iran's enrichment at 3.67% for 15 years.
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight:
               - 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
-      - phrase: 'The June agreement also called for safe passage for ships'
-        quotes:
-          - id: white-house-2026-war-powers-letter-june-26-28
-            highlight:
-              - 'The MOU requires the Government of the Islamic Republic of Iran to make arrangements using its best efforts for the safe passage of commercial vessels'
-      - phrase: it broke down within a month, after Iran attacked ships and the US struck back
-        quotes:
-          - id: white-house-2026-war-powers-letter-june-26-28
-            highlight:
-              - These efforts led to my signing a Memorandum of Understanding (MOU) with the Government of the Islamic Republic of Iran on June 17, 2026.
-              - Despite this commitment, Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against targets within Iran
-          - id: white-house-2026-war-powers-letter-july-7
-            highlight: I write to apprise you of military action commenced on July 7, 2026, against the Government of the Islamic Republic of Iran.
-          - id: isw-2026-ceasefire-effectively-ended
-            highlight: The US-Iran ceasefire has effectively ended
     verification:
       status: verified
-      textHash: "7ce95fce8fe8"
-      checkedAt: 2026-12-23
+      textHash: "2a2a8f2be1b6"
+      checkedAt: 2026-12-29
       notes:
-        - "Compared with its holders (2026-12-22): No single holder found asks for the whole package: Boot supplies the first step, Davenport and Kimball the nuclear terms. The latter want a multi-year suspension (between Iran's 5 years and the 20 the US reportedly wants) and conditions on restarting; the card says only that Iran has paused enriching. Gavito gives some sanctions relief alongside the reopening rather than after it, wants only moderate nuclear concessions and a side commitment on missiles, and expects no lasting deal under this president."
-        - 'Argue the point (2026-12-22): four concessions in a row became two. Cut: that Iran worked to rebuild its missiles after the April ceasefire.'
-        - 'Hostile review (2026-12-22): the text now admits that June tried something similar and that the order is still disputed (ISW/CTP, 26 October 2026, "reportedly"), and it asks both sides to move together. The limits should outlast those of 2015, to match the card on past deals.'
-        - 'Holder check (2026-12-22): the editor agreed to open the strait first and settle nuclear limits after. Max Boot (Council on Foreign Relations), 20 April 2026: "both sides end their blockades of the strait", to "buy time for the two sides to undertake the laborious and lengthy negotiations needed to reach a new nuclear deal". Diluting the uranium and pausing enrichment follow Kelsey Davenport (Arms Control Association), 15 June 2026: "A verifiable suspension on enrichment, combined with the dilution of the HEU stockpile". The length of the pause is left open.'
+        - 'Trimmed (2026-12-28): the paragraph on the June agreement moved to its own card. What the conclusion asks for is unchanged.'
+        - "That lifting the blockade lets Iran's rulers sell oil again is the plain reading of the export chart. That a missile without a bomb is the smaller danger, and that a government with inspectors at every site is the smaller danger, are the viewpoint's judgments."
         - The remedy does not limit missiles, and does not say how long the pause in enriching lasts.
-        - "That lifting the blockade lets Iran's rulers sell oil again is the plain reading of the export collapse. That a missile without a bomb is the smaller danger, and that a government with inspectors at every site is the smaller danger, are the viewpoint's judgments."
-        - 'Voice pass (2026-12-21): cut the closing line that this is not backing down. "We think" marks the judgment that inspectors matter more than money.'
-        - 'Hostile review (2026-12-21): the deal now includes reopening the strait and ending attacks on ships, which is how the June agreement broke down. The earlier text blamed that breakdown on unchecked promises. The sequence is the US account; no Iranian record is in the topic.'

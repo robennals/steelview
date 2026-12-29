@@ -16,6 +16,7 @@ figure:
   valueLabel: Effect (percentage points)
   itemLabel: Study and measure
   format: {unit: number, decimals: 1, fixed: true}
+  unit: points
   intervalLabel: 95% confidence interval (national panel); range across data sources (GAO)
   note: >-
     GAO reports a range across its three data sources rather than a central estimate or a confidence interval, so its rows show the range only.
