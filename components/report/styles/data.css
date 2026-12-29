@@ -1205,6 +1205,45 @@
     white-space: nowrap;
   }
 
+  /* A row's annotation ("177th of 180") under its figure, quieter. */
+  .sv-estimates__figure,
+  .sv-estimates__annotation {
+    display: block;
+  }
+
+  .sv-estimates__annotation {
+    font-size: 0.85em;
+    line-height: 1.25;
+    color: var(--ink-3);
+  }
+
+  /* Words under the axis's two ends ("Worst", "Best"), set at its edges. */
+  .sv-estimates__ticks.sv-estimates__ends {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    height: auto;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    color: var(--ink-3);
+  }
+
+  /* How many rows a preview shows of how many: the card opens onto them all. */
+  .sv-estimates__more {
+    margin: 0.5rem 0 0;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--ink-3);
+  }
+
+  .sv-estimates__all {
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
   .sv-estimates__track {
     grid-area: track;
     position: relative;

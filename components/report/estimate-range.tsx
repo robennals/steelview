@@ -1,6 +1,6 @@
 import { Fragment, type ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
-import { crossesNull, estimateScale, whiskerSpan, type EstimateAxis } from './estimate-layout';
+import { crossesNull, estimateScale, previewEstimateRows, whiskerSpan, type EstimateAxis } from './estimate-layout';
 import { EstimateGroupSwitch } from './estimate-group-switch';
 import { ReportFigure, SourceCredits } from './figure';
 import { formatValue } from './format';
@@ -34,6 +34,8 @@ export type Estimate = {
   asPublished?: string;
   /** This estimate's own sources, shown when the row is opened and in the table. */
   sources?: SourceCredit[];
+  /** A few words set beside the row's figure, and after it in the table: "177th of 180", "tied worst of 38". */
+  annotation?: string;
 };
 
 export type EstimateRangeProps = {
@@ -58,6 +60,8 @@ export type EstimateRangeProps = {
   domain?: [number, number];
   /** `log` spaces values by ratio, for multiples: 0.5 and 2 sit the same distance either side of 1. Every value must be above zero. */
   axis?: EstimateAxis;
+  /** Words under the two ends of the axis, low end first, saying which way is which: ["Worst", "Best"]. */
+  axisEnds?: [string, string];
   /**
    * Show one group at a time, picked from a dropdown named `groupLabel`
    * ("Compare"), instead of every group under its own subheading. For groups
@@ -82,8 +86,12 @@ export type EstimateRangeProps = {
   /**
    * Draw the compact preview: the linked title, every estimate and the axis.
    * The key, value label and each row's disclosure stay on the full figure.
+   * A long list is cut to the rows `previewEstimateRows` picks, with a line
+   * saying how many of how many it shows.
    */
   preview?: FigurePreview;
+  /** In a preview, the rows (by label) the card's point rests on: drawn whatever the cut. */
+  picked?: string[];
 };
 
 /**
@@ -109,6 +117,7 @@ export function EstimateRange({
   nullLabel = 'No effect',
   domain,
   axis = 'linear',
+  axisEnds,
   switchGroups = false,
   groupLabel = 'Show',
   defaultGroup,
@@ -121,11 +130,12 @@ export function EstimateRange({
   footer,
   panel,
   preview,
+  picked,
 }: EstimateRangeProps) {
   // Layout reads the central estimate's number; its qualifier is for the text.
   const bounds = (e: Estimate) => ({ low: e.low, high: e.high, estimate: e.estimate === undefined ? undefined : pointValue(e.estimate) });
-  // Signs say which side of "no effect" a value is on; with no such value — or on a ratio axis, where 1 is no effect and nothing is negative — they say nothing.
-  const signed: ValueFormat = nullValue === null || axis === 'log' ? format : { ...format, signed: true };
+  // Signs say which side of a zero "no effect" line a value is on. A reference line elsewhere (the middle of a 0–100 ranking, 1 on a ratio axis) isn't zero, so a "+" there would misread as a gain.
+  const signed: ValueFormat = nullValue === 0 && axis !== 'log' ? { ...format, signed: true } : format;
   const groups = [...new Set(estimates.map(e => e.group ?? ''))];
   // On a log axis the values are multiples, and say so: "1.69×".
   const times = axis === 'log' ? '×' : '';
@@ -152,12 +162,24 @@ export function EstimateRange({
   const nullText = nullLabel.toLowerCase();
   const shownFirst = switchGroups ? (groups.includes(defaultGroup ?? '') ? defaultGroup ?? '' : groups[0]) : undefined;
 
-  /** The plot of `rows`: every estimate, or with `switchGroups` one group's, on an axis fitted to them unless `domain` fixes it. */
-  const drawGraph = (rows: Estimate[]) => {
-    const scale = estimateScale(rows.map(bounds), nullValue, domain, axis);
+  /**
+   * The plot of `view`: every estimate, or with `switchGroups` one group's, on
+   * an axis fitted to them unless `domain` fixes it. A preview of a long list
+   * draws some of the rows (`previewEstimateRows`) on the same axis as the full chart.
+   */
+  const drawGraph = (view: Estimate[]) => {
+    const scale = estimateScale(view.map(bounds), nullValue, domain, axis);
+    const rows = preview ? previewEstimateRows(view, picked) : view;
     const hasDetail = !preview && rows.some(detailFor);
+    const annotated = rows.some(e => e.annotation);
     // In rem, not ch: the preview sets its rows and its axis in different sizes, and the two must share this column.
-    const widths = { '--sv-estimates-value': `${(Math.max(3, ...rows.map(e => rowValue(e).length)) + 1) * 0.5}rem` };
+    // An annotation sits under the figure, in smaller type; a compact preview shows it alone, in its own column.
+    const longest = (texts: string[]) => Math.max(0, ...texts.map(text => text.length));
+    const annotationChars = longest(rows.map(e => e.annotation ?? ''));
+    const widths = {
+      '--sv-estimates-value': `${(Math.max(3, longest(rows.map(rowValue)), annotationChars * 0.85) + 1) * 0.5}rem`,
+      ...(annotated && { '--sv-estimates-annotation': `${(annotationChars + 1) * 0.36}rem` }),
+    };
     const rangeOnly = rows.some(e => e.estimate === undefined);
     const approximate = rows.some(e => e.estimate !== undefined && qualificationOf(e.estimate) === 'approximate');
     const spans = rows.map(e => whiskerSpan(bounds(e), scale));
@@ -166,7 +188,17 @@ export function EstimateRange({
       || rows.some(e => { const central = bounds(e).estimate; return central !== undefined && scale.beyond(central) !== undefined; });
     const rowGroups = switchGroups ? [''] : [...new Set(rows.map(e => e.group ?? ''))];
     /** The tick labels, above the plot as well as below it, so a long list can be read without scrolling to its foot. */
+    const ends = axisEnds && (
+      <div className="sv-estimates__axis sv-estimates__axis-ends" aria-hidden="true">
+        <span className="sv-estimates__ticks sv-estimates__ends">
+          <span className="sv-estimates__end" data-edge="start">{axisEnds[0]}</span>
+          <span className="sv-estimates__end" data-edge="end">{axisEnds[1]}</span>
+        </span>
+      </div>
+    );
     const axisRow = (position: 'top' | 'bottom') => (
+      <>
+      {position === 'top' && ends}
       <div className="sv-estimates__axis" data-position={position} data-crowded={scale.ticks.length > 6 || undefined} aria-hidden="true">
         <span className="sv-estimates__ticks">
           {scale.ticks.map((tick, i) => (
@@ -183,9 +215,11 @@ export function EstimateRange({
           ))}
         </span>
       </div>
+      {position === 'bottom' && ends}
+      </>
     );
     return (
-      <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} style={widths}>
+      <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} data-annotated={annotated || undefined} style={widths}>
         {!preview && <p className="sv-estimates__key" aria-hidden="true">
           <span className="sv-estimates__key-item"><i className="sv-estimates__key-dot" />{pointLabel}</span>
           {spans.some(Boolean) && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" />{intervalLabel}{rangeOnly && ' (without a dot, only a range was published)'}</span>}
@@ -221,7 +255,10 @@ export function EstimateRange({
                     <>
                       <span className="sv-estimates__label">{e.label}</span>
                       <span className="sv-estimates__value">
-                        {rowValue(e)}
+                        {/* In a chart with annotations, the figure is set apart above its row's, and hidden in a compact preview. */}
+                        {annotated
+                          ? <><span className="sv-estimates__figure">{rowValue(e)}</span>{e.annotation && <span className="sv-estimates__annotation"><span className="sv-visually-hidden">, </span>{e.annotation}</span>}</>
+                          : rowValue(e)}
                         {crosses !== undefined && (
                           <span className="sv-visually-hidden">
                             {crosses ? `; interval includes ${nullText}` : `; interval excludes ${nullText}`}
@@ -259,6 +296,10 @@ export function EstimateRange({
           </Fragment>
         ))}
         {axisRow('bottom')}
+        {rows.length < view.length && (
+          // As a card of quotes says it (CardQuotes): a click on the card opens the full chart.
+          <p className="sv-estimates__more">{rows.length} of {view.length} shown · <span className="sv-estimates__all">See all</span></p>
+        )}
       </div>
     );
   };
@@ -292,7 +333,7 @@ export function EstimateRange({
                 {e.sources && <SourceCredits sources={e.sources} />}
               </th>
               <td>{e.year ?? '—'}</td>
-              <td>{e.asPublished ?? (e.estimate === undefined ? '—' : qualifiedText(e.estimate, signed))}</td>
+              <td>{e.asPublished ?? (e.estimate === undefined ? '—' : qualifiedText(e.estimate, signed))}{e.annotation && ` (${e.annotation})`}</td>
               <td>{show(e.low)}</td>
               <td>{show(e.high)}</td>
               {nullValue !== null && <td className="sv-data__td-text">{yesNo(crossesNull(bounds(e), nullValue))}</td>}

@@ -346,6 +346,7 @@ export function estimateRangeProps(f: FigureOf<'estimateRange'>, c: FigureContex
     nullLabel: f.nullLabel,
     domain: f.domain,
     axis: f.axis,
+    axisEnds: f.axisEnds,
     switchGroups: f.switchGroups,
     groupLabel: f.groupLabel,
     defaultGroup: f.defaultGroup,
@@ -358,6 +359,7 @@ export function estimateRangeProps(f: FigureOf<'estimateRange'>, c: FigureContex
       group: e.group,
       note: e.note,
       asPublished: e.asPublished,
+      annotation: e.annotation,
       sources: e.sources.map(c.credit),
     })),
   };

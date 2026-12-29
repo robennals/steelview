@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { OPEN_TAIL, crossesNull, estimateScale, logTicks, whiskerSpan } from './estimate-layout';
+import { OPEN_TAIL, PREVIEW_ESTIMATE_ROWS, crossesNull, estimateScale, logTicks, previewEstimateRows, whiskerSpan } from './estimate-layout';
 import { BarChart } from './bar-chart';
 import { EstimateRange } from './estimate-range';
 import { PairedBarChart } from './paired-bar-chart';
@@ -57,6 +57,45 @@ test('an estimate chart that switches groups draws only the group it opens on, a
   assert.doesNotMatch(plot, /data-row="Afghanistan"/);
   assert.match(html, /By nationality: Afghanistan/);
   assert.doesNotMatch(plot, /data-qualification="approximate"/);
+});
+
+test('a long estimate range\'s preview keeps every picked row, then the first rows, up to the limit, in their order', () => {
+  const rows = Array.from({ length: 20 }, (_, i) => ({ label: `Row ${i}` }));
+  assert.equal(previewEstimateRows(rows.slice(0, PREVIEW_ESTIMATE_ROWS)).length, PREVIEW_ESTIMATE_ROWS, 'a short list is whole');
+  assert.deepEqual(previewEstimateRows(rows).map(r => r.label), rows.slice(0, PREVIEW_ESTIMATE_ROWS).map(r => r.label));
+  assert.deepEqual(
+    previewEstimateRows(rows, ['Row 15', 'Row 3']).map(r => r.label),
+    ['Row 0', 'Row 1', 'Row 2', 'Row 3', 'Row 4', 'Row 5', 'Row 6', 'Row 15'],
+  );
+  const many = rows.slice(5, 15).map(r => r.label);
+  assert.deepEqual(previewEstimateRows(rows, many).map(r => r.label), many, 'every picked row, past the limit');
+});
+
+test('an estimate row\'s annotation sits under its figure and in the table, and the axis\'s ends are named', () => {
+  const html = renderToStaticMarkup(createElement(EstimateRange, {
+    valueLabel: 'Share of countries scoring worse',
+    nullValue: null,
+    domain: [0, 100],
+    axisEnds: ['Worst', 'Best'],
+    format: { unit: 'percent', decimals: 0 },
+    estimates: [{ label: 'Press freedom', estimate: 1.7, annotation: '177th of 180' }, { label: 'Internet freedom', low: 0, high: 5.4, annotation: 'tied worst of 38' }],
+  }));
+  assert.match(html, /class="sv-estimates" data-annotated="true"/);
+  assert.match(html, /<span class="sv-estimates__figure">2%<\/span><span class="sv-estimates__annotation"><span class="sv-visually-hidden">, <\/span>177th of 180<\/span>/);
+  assert.match(html, /<td>2% \(177th of 180\)<\/td>/);
+  assert.match(html, /<span class="sv-estimates__end" data-edge="start">Worst<\/span><span class="sv-estimates__end" data-edge="end">Best<\/span>/);
+});
+
+test('an estimate chart signs its values only around a zero line', () => {
+  const draw = (nullValue: number) => renderToStaticMarkup(createElement(EstimateRange, {
+    valueLabel: 'Share of countries scoring worse',
+    nullValue,
+    domain: [0, 100],
+    format: { unit: 'percent', decimals: 0 },
+    estimates: [{ label: 'Press freedom', estimate: 20 }, { label: 'Income', estimate: 60 }],
+  }));
+  assert.match(draw(0), /\+20%/, 'a zero "no effect" line: the sign says which side');
+  assert.doesNotMatch(draw(50), /\+\d/, 'the middle of a ranking is not zero, so "+20%" would misread as a gain');
 });
 
 test('an approximate central estimate is drawn hollow and keyed', () => {

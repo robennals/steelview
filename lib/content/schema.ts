@@ -918,6 +918,8 @@ export const estimateRangeFigureSchema = z.object({
   domain: z.tuple([z.number(), z.number()]).optional(),
   /** `log` spaces values by ratio, for multiples ("7× the British rate"): every value, and `nullValue`, must be above zero. */
   axis: z.enum(['linear', 'log']).optional(),
+  /** Words under the two ends of the axis, low end first, saying which way is which: `[Worst, Best]`. */
+  axisEnds: z.tuple([z.string().min(1), z.string().min(1)]).optional(),
   /** Show one `group` at a time, picked from a dropdown named `groupLabel`, instead of every group under its own subheading. */
   switchGroups: z.boolean().optional(),
   groupLabel: z.string().min(1).optional(),
@@ -937,6 +939,8 @@ export const estimateRangeFigureSchema = z.object({
         group: z.string().min(1).optional(),
         note: z.string().min(1).optional(),
         asPublished,
+        /** A few words beside the row's figure: "177th of 180", "tied worst of 38". */
+        annotation: z.string().min(1).max(24).optional(),
         ...citationFields,
       }).superRefine(citationRule({ required: true })).transform(toSources)
     )
