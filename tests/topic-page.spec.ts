@@ -355,7 +355,7 @@ test('a pop-up closes around its chart, a graph keeping a wide shape, in the mid
 
   // Rows that open fit whole too: the last row's tap target does not reach past the chart and make it scroll.
   await page.goto('/');
-  await page.goto('/topics/us-iran-war#iranian-deaths-by-counter--deaths-in-the-thousands');
+  await page.goto('/topics/us-iran-war#inspectors-record--inspectors-found-what-was-hidden');
   await settled();
   await expect(sheet.locator('.sv-row-detail').first()).toBeVisible();
   expect(await sheet.locator('.sv-slide').evaluate(slide => slide.scrollHeight - slide.clientHeight)).toBe(0);

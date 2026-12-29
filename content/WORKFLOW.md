@@ -65,6 +65,13 @@ conclusion is another's reason: "end automatic settlement" is what "protect
 the culture" concludes, so it is that viewpoint's last step, not a viewpoint
 of its own. A viewpoint whose case the others already make between them goes.
 
+**Partial overlap goes to the editor.** Where two viewpoints share much of
+their case but differ in places, such as a deal's terms or how hard to press,
+don't settle it alone. Set out where they agree and where they differ, and ask
+the editor which to do: merge them and stay vague about the difference; keep
+one viewpoint that says plainly it covers several variants; or keep both, each
+arguing only where it differs.
+
 **Don't merge away a position with a bill behind it.** A position held widely
 enough to have a significant bill behind it gets a viewpoint of its own,
 rather than being folded into a more moderate one with a similar aim. That
@@ -156,6 +163,8 @@ choices. The critique covers:
   significant bill behind it that the set has merged into a milder one is
   missing too.
 - **Viewpoints that are categories**, not views anyone would say aloud.
+- **Viewpoints that overlap**: two that ask for the same thing, to merge, and
+  two that share much of their case, to put to the editor.
 - **Weak arguments**: where a viewpoint's holders have a stronger argument
   than the one listed, name it.
 - **Wrong motivations**: where a viewpoint argues a reason its holders do not
@@ -554,6 +563,11 @@ holder of that view would find it better argued than their own version
   A visual that does not show its card's point means choosing another
   observation or chart, or going back to stage 5 for the graph it needs. No two
   cards show the same visual.
+- **Recheck that the viewpoints are distinct.** After any rewrite, write
+  what each viewpoint asks for in one line, side by side. Two that ask for the
+  same thing are merged ([stage 2](#2-outline-the-viewpoints)); two that
+  overlap in part go to the editor, as stage 2 says. Check too that the set
+  still covers the main positions people are arguing for.
 - **Review the quotes one by one.** For each citation, read the quote alone,
   with the claim it is tied to, as the list of every quote shows them. The
   quote must show that claim on its own, without the surrounding text, and the
