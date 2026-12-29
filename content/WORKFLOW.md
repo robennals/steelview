@@ -54,6 +54,23 @@ The top of `outline.md` records:
 
 ## 2. Outline the viewpoints
 
+**The editor's steps file.** A topic may have a `steps.md` beside its
+`topic.md`, written by the editor: each viewpoint's name, the file it lives
+in, and its steps in order, the last saying what it asks for. Where it exists,
+it replaces the agent's first draft of the viewpoints below:
+
+- **The agent vets it.** For each step, it reports whether the evidence holds
+  it up, whether real holders argue it that way, sharper wording, and the
+  chart or quotes that would make the case. It finds real holders for each
+  viewpoint and says how each one's view differs. It proposes changes; it
+  does not make them.
+- **The editor approves the names and steps**, and edits `steps.md`.
+- **The text follows the steps.** Each viewpoint's name and `###` headings
+  match its steps word for word. The agent writes the text and finds the
+  data, and changes no heading without the editor's agreement.
+  `check:integrity` lists each place a viewpoint does not yet follow
+  `steps.md`.
+
 **The agent writes the outline; the human critiques it.** An agent that has
 read how each side argues produces a fuller first draft than a blank page, and
 a human finds what is wrong with a draft faster than they write one.
