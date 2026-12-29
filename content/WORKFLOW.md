@@ -554,6 +554,12 @@ holder of that view would find it better argued than their own version
   A visual that does not show its card's point means choosing another
   observation or chart, or going back to stage 5 for the graph it needs. No two
   cards show the same visual.
+- **Review the quotes one by one.** For each citation, read the quote alone,
+  with the claim it is tied to, as the list of every quote shows them. The
+  quote must show that claim on its own, without the surrounding text, and the
+  claim must make sense without the viewpoint around it
+  ([Citations](AUTHORING.md#citations)). A quote that only states a study's
+  scope ("this article addresses…"), or is about a different case, fails.
 - **Check every claim against its evidence**, headings and lines included:
   each cites quotes that say it, is shown by the card's visual, is a value, or
   follows from what is cited, and a chart's whole range supports what is said

@@ -1687,7 +1687,8 @@ point of the argument with the evidence for it. A card is three things:
 
 That combination is the whole card: a reader who reads the headings and text,
 card after card, gets the whole argument, and sees on each card the data that
-backs it. What a doubting reader needs goes in the text, briefly, and the rest
+backs it. **A card's text and visual argue its heading and nothing else.** A
+sentence that argues the next step belongs in that step, or is cut. What a doubting reader needs goes in the text, briefly, and the rest
 goes. The quotes behind each claim's footnote marker, and the whole list of
 quotes they lead to, are the way on to more.
 `check:integrity` fails on a paragraph or bullet over 60 words, the summary's
@@ -1697,7 +1698,9 @@ the limit by dropping a premise or a concession. A card of text, with no
 visual, such as the conclusion, may run longer, in a few short paragraphs.
 
 **Choose the visual first.** For each step, pick the graph that shows the
-step's claim on its face, then write the text around it. A graph is the
+step's claim on its face, then write the text around it. A reader who sees
+only the heading and the visual should be mostly convinced, and curious
+enough to open the visual. A graph is the
 default, named by the observation that shows the point
 (`#chart-<id>/<observation>`). Quotes are for a point that rests on what people
 with standing have said, such as a government's own statement: the card names
@@ -1760,7 +1763,9 @@ belongs in a crux. In practice:
 period its data covers; never cut a range to the years that fit a claim. A
 claim that holds for only part of the range says which part and what the rest
 shows ("over half up to 2013, under a third every year since 2015"). If the
-whole range does not support it, the claim goes.
+whole range does not support it, the claim goes. A chart of an event's effect
+runs long enough to show what normal looked like before it, with the causes
+marked; where trackers disagree, draw each as its own line.
 
 **Every link is backed by the quotes it opens.** A reader sees the claim, the
 card's graph and the quotes behind its footnote marker, and nothing else of
@@ -1823,7 +1828,9 @@ carries the data. The last heading is the conclusion, and reads as one:
 **Complete the chain, and test every link.** The headings must cover, in
 order: what is happening, and why it is bad (or good and under threat); what
 causes it, where the remedy depends on the cause; and why the remedy would
-work. Showing only that a remedy is possible or lawful, without first showing
+work, better than the obvious alternatives. A remedy that needs another side
+to agree, such as a deal, says what it offers them and why they would accept
+it. Showing only that a remedy is possible or lawful, without first showing
 the problem it solves, leaves out the first link. Then put each link to the
 objection a doubting reader would raise first, and answer it in that step:
 
@@ -2420,6 +2427,13 @@ citations:
   card shows, at an observation whose marks pick out what the claim reads off
   it. Use it for a claim about data that chart draws, instead of citing the
   table it is drawn from.
+- **Each claim stands alone in the list of every quote.** That list shows a
+  quote under the sentence its phrase is in, without the sentences around it.
+  Where that sentence leans on them ("it", "the strikes", "They visited"), give
+  the citation a `claim:` that says the same thing on its own, with its place
+  and time: "Since the 2025 strikes, Iran has had no known way to make
+  weapons-grade uranium." The claim must say no more than the highlights
+  back, and stays short: one comma at most.
 
 A citation of a quote in `extra-quotes/` fails `check:integrity`: move the
 quote to `quotes/` when a viewpoint starts to cite it, and back when nothing
@@ -2596,7 +2610,7 @@ for Britain?" is the argument, not a crux of it.
 
 One failure mode has a name here: **LLM-speak**. It is prose that sounds
 like insight and carries none, and it is the fastest way to lose a reader who
-came to check numbers. Eight forms, each with the fix.
+came to check numbers. Nine forms, each with the fix.
 
 **1. Self-referential commentary about the page, or about a claim's own
 importance.**
@@ -2697,6 +2711,16 @@ paragraph. They assert the point again instead of supporting it.
   how many studies.
 - **Telegram style**: sentences with the small words squeezed out, or a figure
   dropped in after a comma or semicolon with no verb.
+
+**9. Stiff wording.** Roundabout phrases where everyday words would do.
+
+> Before: Getting from 60% to 90% takes relatively little more work.
+>
+> After: Its centrifuges could have made enough 90% uranium for a bomb in
+> under a week.
+
+Write tersely and plainly, as you would explain it to a friend. A sentence
+that needs more than one comma is usually two sentences, or a list: split it.
 
 **The general test.** Read the sentence and ask what a reader now knows that
 they did not know before. If the answer is "that the author finds this
