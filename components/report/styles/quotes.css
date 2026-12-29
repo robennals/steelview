@@ -418,8 +418,7 @@
     text-wrap: pretty;
   }
   /* The words the card rests on, in full ink; what surrounds them steps back. */
-  .sv-card-quotes__text:has(mark) p { color: var(--ink-3); }
-  .sv-card-quotes__text mark { background: none; color: var(--ink); }
+  .sv-card-quotes__text:has(mark) p { color: var(--ink-4); }
   /* Who said it and where to check it, on one line under the words. */
   .sv-card-quotes .sv-quote__attribution { display: block; margin-top: 0.35rem; }
   .sv-card-quotes .sv-quote__speaker { font-size: inherit; }
@@ -526,15 +525,7 @@
     margin: 0;
   }
 
-  .sv-quote-card__context mark,
-  .sv-passage__text mark {
-    color: var(--ink);
-    background: color-mix(in oklab, var(--ink) 9%, transparent);
-    border-radius: 2px;
-    padding-inline: 0.1em;
-    box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
-  }
+  /* Their marks are the shared highlighter (globals.css). */
 
   .sv-quote-card__who {
     display: flex;
@@ -607,4 +598,178 @@
   .sv-passage__text > p {
     margin: 0;
   }
+}
+
+@layer components {
+  /* ------------------------------------------- every quote, by statement */
+
+  /* The topic's list of every quote (components/topic/claim-quotes.tsx): each
+     statement a viewpoint makes, in the reading voice, then the quotes it
+     rests on under a rule, the words that back it picked out. */
+  .sv-claim-quotes__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  /* One viewpoint's statements, under its name. */
+  .sv-claim-quotes__groups {
+    list-style: none;
+    margin: 0.75rem 0 0.25rem 1.1rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .sv-claim-quotes__section + .sv-claim-quotes__section {
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .sv-claim-quotes__group {
+    scroll-margin-top: 1.5rem;
+  }
+
+  /* Opened from a card: that card's statements first, with a rule beside them. */
+  .sv-claim-quotes__group[data-highlighted] {
+    padding-left: 0.85rem;
+    border-left: 3px solid var(--ink-3);
+  }
+
+  /* A statement, closed: where it is made, the statement, and how many sources
+     it rests on, with a chevron that turns as it opens. */
+  /* A line a reader opens: its title, and under it what opening shows. */
+  .sv-claim-quotes__summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    padding-left: 1.1rem;
+    position: relative;
+  }
+
+  .sv-claim-quotes__summary > span { display: block; }
+
+  .sv-claim-quotes__summary::-webkit-details-marker { display: none; }
+
+  .sv-claim-quotes__summary::before {
+    content: "";
+    position: absolute;
+    left: 0.1rem;
+    top: 0.45em;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-right: 1.5px solid var(--ink-3);
+    border-bottom: 1.5px solid var(--ink-3);
+    transform: rotate(-45deg);
+    transition: transform 120ms ease;
+  }
+
+  details[open] > .sv-claim-quotes__summary::before { transform: rotate(45deg); }
+
+  .sv-claim-quotes__summary:hover :is(.sv-claim-quotes__claim, .sv-claim-quotes__viewpoint) { text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+
+  .sv-claim-quotes__summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+  .sv-claim-quotes__viewpoint {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+
+  .sv-claim-quotes__claim {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--ink);
+    text-wrap: pretty;
+  }
+
+  .sv-claim-quotes__count {
+    margin-top: 0.15rem;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    color: var(--ink-3);
+  }
+
+  /* Under the controls, when they hide something: what, and a way to see it all. */
+  .sv-claim-quotes__narrowed {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.6rem;
+    margin: 0.5rem 0 0.25rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    background: var(--accent-wash);
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+
+  .sv-claim-quotes__show-all {
+    font: inherit;
+    font-weight: 600;
+    color: var(--accent);
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .sv-claim-quotes__quotes {
+    list-style: none;
+    margin: 0.6rem 0 0 0.3rem;
+    padding: 0 0 0 0.85rem;
+    border-left: 1px solid var(--rule-strong);
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .sv-claim-quotes__quote {
+    scroll-margin-top: 1.5rem;
+  }
+
+  .sv-claim-quotes__quote:target {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+
+  .sv-claim-quotes__text {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-style: normal;
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--ink);
+    text-wrap: pretty;
+  }
+
+  /* The rest of a quote steps back, so the eye lands on the words picked out. */
+  .sv-claim-quotes__text[data-highlighted] {
+    color: var(--ink-4);
+  }
+
+  /* Its paragraphs, bullets and tables are laid out as a source pop-up's (globals.css). */
+
+  .sv-claim-quotes .sv-quote__attribution {
+    display: block;
+    margin-top: 0.3rem;
+  }
+
+  .sv-claim-quotes .sv-quote__speaker { font-size: inherit; }
+  .sv-claim-quotes .sv-quote__details::before { content: " · "; }
 }

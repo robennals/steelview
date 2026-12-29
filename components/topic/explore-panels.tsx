@@ -7,6 +7,7 @@ import type { PanelTarget } from '@/lib/content/markdown';
 import { showPanelStep } from '@/lib/content/evidence-target';
 import { wireModalExit } from '@/lib/modal/wire-modal-exit';
 import { decodeHash } from './open-details';
+import { claimFocus } from '@/lib/content/claim-focus';
 
 /** A chart open in a sheet, with the items the reader clicked on its card to open it, for the sheet to show first. */
 type Shown = PanelTarget & { highlight?: string[] };
@@ -97,20 +98,23 @@ export function ExplorePanels({ panels, children }: { panels: string[]; children
   return <ExploreContext.Provider value={explore}>{children}</ExploreContext.Provider>;
 }
 
-/** Opens the chart holding one observation in a sheet; null outside a topic page. */
-export function useOpenPanel(): ((target: PanelTarget) => void) | null {
+/** Opens the chart holding one observation in a sheet, with the items to show first; null outside a topic page. */
+export function useOpenPanel(): ((target: Shown) => void) | null {
   return useContext(ExploreContext)?.open ?? null;
 }
 
 /**
  * The items a click on a preview card asks the sheet to show first, by the
  * `data-explore-focus` each carries (a card quote's anchor): the one clicked,
- * or, for a click elsewhere on the card, every one it shows.
+ * or, for a click elsewhere on the card, every one it shows. A card of quotes
+ * also names the statement it makes (`data-explore-claim`), which the list of
+ * every quote opens at.
  */
 export function focusedItems(target: EventTarget | null, card: Element): string[] {
   const clicked = target instanceof Element ? target.closest<HTMLElement>('[data-explore-focus]') : null;
   const items = clicked && card.contains(clicked) ? [clicked] : [...card.querySelectorAll<HTMLElement>('[data-explore-focus]')];
-  return items.flatMap(item => (item.dataset.exploreFocus ? [item.dataset.exploreFocus] : []));
+  const claim = card.querySelector<HTMLElement>('[data-explore-claim]')?.dataset.exploreClaim;
+  return [...items.flatMap(item => (item.dataset.exploreFocus ? [item.dataset.exploreFocus] : [])), ...(claim ? [claimFocus(claim)] : [])];
 }
 
 /** What a click on an explorable chart picked out, handed to the "Explore this data" link it follows. */

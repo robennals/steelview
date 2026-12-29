@@ -35,6 +35,12 @@ export const citationSchema = z.object({
   href: z.string().regex(/^#(needed|chart-[a-z0-9-]+\/[a-z0-9-]+)$/).optional(),
   /** Which appearance of the phrase, counting every one in the passage; the first when absent. */
   occurrence: z.number().int().min(2).optional(),
+  /**
+   * The claim its quotes back, said so it stands alone: the list of every
+   * quote shows it in place of the sentence the phrase is in, which may lean
+   * on the sentences around it ("it", "the strikes"). The sentence when absent.
+   */
+  claim: z.string().min(1).optional(),
 }).strict().refine(citation => (citation.quotes === undefined) !== (citation.href === undefined), 'give `quotes` or `href`, not both');
 
 /** The link a citation becomes in the joined text: its quotes as `#quote-<id>,…`, or its `href`. */
@@ -278,6 +284,8 @@ export type JoinedViewpoint = {
   positionProblem?: string;
   /** What each quote citation picks out of the quotes it names, by `citationKey`. */
   highlights: Map<string, Highlights>;
+  /** The stand-alone claim a quote citation gives, by `citationKey`, where it gives one. */
+  claims: Map<string, string>;
 };
 
 /** Each value that appears more than once, once. */
@@ -291,9 +299,13 @@ export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpo
   const unverified: string[] = [];
   /** Link one passage's text, noting what does not line up and whether its check still holds for `checkedText`. */
   const highlights = new Map<string, Highlights>();
+  const claims = new Map<string, string>();
   const linkPassage = (where: string, passage: { citations: Citation[]; verification: Verification }, plain: string, checkedText = plain) => {
-    for (const { phrase, quotes } of passage.citations) {
-      if (quotes) highlights.set(citationKey(quotes.map(q => q.id), phrase), new Map(quotes.map(q => [q.id, q.highlight === undefined ? [] : [q.highlight].flat()])));
+    for (const { phrase, quotes, claim } of passage.citations) {
+      if (!quotes) continue;
+      const key = citationKey(quotes.map(q => q.id), phrase);
+      highlights.set(key, new Map(quotes.map(q => [q.id, q.highlight === undefined ? [] : [q.highlight].flat()])));
+      if (claim) claims.set(key, claim);
     }
     const { linked, errors } = linkify(plain, passage.citations);
     linkErrors.push(...errors.map((e) => `${where} ${e}`));
@@ -325,5 +337,5 @@ export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpo
   });
   for (const heading of entries.keys()) linkErrors.push(`the links file has an entry for "${heading}", which is no card's heading`);
 
-  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified, positionProblem: positionProblem(links.position, passages), highlights };
+  return { body: joinPassages({ summary: '', cards }).trim(), summary, visuals, linkErrors, unverified, positionProblem: positionProblem(links.position, passages), highlights, claims };
 }

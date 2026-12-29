@@ -190,6 +190,7 @@ async function readViewpoints(dir: string): Promise<Viewpoint[]> {
         researchNeeded: links.researchNeeded,
         visuals: joined.visuals,
         highlights: joined.highlights,
+        claims: joined.claims,
         linkErrors: [...inText, ...joined.linkErrors],
         unverified: joined.unverified,
         positionProblem: joined.positionProblem,

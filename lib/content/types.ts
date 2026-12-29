@@ -88,6 +88,8 @@ export type Viewpoint = Item<z.infer<typeof viewpointFrontmatterSchema>> & {
   researchNeeded?: string[];
   /** What each quote citation picks out of the quotes it names, by `citationKey` (`viewpoint-links.ts`). */
   highlights?: Map<string, Map<string, string[]>>;
+  /** The stand-alone claim a quote citation gives, by `citationKey`, where it gives one. */
+  claims?: Map<string, string>;
   /** Each card's graph or quotes, by heading, as the links file names it. A card without one is text. */
   visuals?: Map<string, CardVisualRef>;
   /** Where the text and its links file do not line up. */

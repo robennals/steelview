@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import { listTopicSlugs, loadTopic } from './load';
 import { topicQuotes } from './figure-props';
-import { featuredSlides, renderFeaturedCharts } from './walkthrough';
+import { featuredSlides, quoteClaims, renderFeaturedCharts, showsQuotes } from './walkthrough';
 import { FeaturedCharts } from '@/components/topic/featured-charts';
 import { panelCharts } from '@/components/topic/fact-figures';
 
@@ -22,6 +22,6 @@ export async function previewPanel(slug: string, factId: string): Promise<ReactN
   const slides = featuredSlides(topic).get(factId);
   if (!fact || !slides) return null;
   const steps = (await renderFeaturedCharts(topic)).get(fact.id) ?? [];
-  const page = { slug, asOf: topic.lastUpdated, quotes: topicQuotes(topic.facts, topic.lastUpdated) };
+  const page = { slug, asOf: topic.lastUpdated, quotes: topicQuotes(topic.facts, topic.lastUpdated), claims: showsQuotes(fact) ? quoteClaims(topic) : undefined };
   return <FeaturedCharts slug={slug} fact={fact} steps={steps} charts={panelCharts(fact, page, slides)} />;
 }

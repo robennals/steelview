@@ -1,3 +1,4 @@
+import { noteClaimKey } from './claim-focus';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { listTopicSlugs, loadTopic } from './load';
@@ -8,7 +9,7 @@ import { isComponentFigure } from './types';
 import type { Fact } from './types';
 import { QUOTES_CHART, QUOTES_TITLE, quotesChart } from './quotes';
 import { topicQuotes } from './figure-props';
-import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, longParagraphErrors, PARAGRAPH_WORD_LIMIT, slideCitations, viewpointWalkthrough } from './walkthrough';
+import { CARD_WORD_LIMIT, cardVisualErrors, chartMore, chartSteps, citationKey, citedSources, longCardWarnings, observationGroups, observationsByChart, quoteClaims, CHART_CLAIMS, renderFeaturedCharts, renderWalkthroughs, repeatedCardVisualErrors, longParagraphErrors, PARAGRAPH_WORD_LIMIT, slideCitations, viewpointWalkthrough } from './walkthrough';
 
 test('resolvePreviews returns the UK slides in authored order, each linked to its chart on the topic page', async () => {
   const slides = resolvePreviews(await loadTopic('uk-immigration'));
@@ -341,6 +342,36 @@ test('a card\'s visual in its links file must be a graph or quotes, of the kind 
   assert.deepEqual(named('#chart-figure-examples/nothing-here', 'barChart', title), [
     'viewpoint one: "A step" names visual #chart-figure-examples/nothing-here, which is no chart',
   ]);
+});
+
+test('the list of every quote groups each under the sentence that cites it, then the chart findings that cite the rest', async () => {
+  const topic = await loadTopic('uk-asylum');
+  const quote = (id: string, words: string) => ({ id, stance: 'supports' as const, quote: words, title: 't', url: `https://example.org/${id}`, publisher: 'p', date: '2026' });
+  const quotes = [quote('a', 'Nothing here. Arrivals rose to 46,000 in 2026. Nothing there either.'), quote('b', 'Most came by boat.'), quote('c', 'Nobody cites this.')];
+  const body = '### Arrivals rose\n\nIn 2026 [arrivals rose to 46,000](#quote-a), and [most came by boat](#quote-b). Another sentence follows.\n\n- **A bullet.** It [cites a again](#quote-a) here.';
+  const viewpoint = { ...topic.viewpoints[0], body, visuals: new Map() };
+  const claims = quoteClaims({ ...topic, quotes, viewpoints: [viewpoint], facts: topic.facts.filter(f => f.id === 'quotes') });
+  // One sentence citing two quotes is one statement resting on both; a sentence elsewhere citing one again is its own.
+  assert.deepEqual(claims.map(c => [c.claim, c.quotes.map(q => q.id)]), [
+    ['In 2026 arrivals rose to 46,000, and most came by boat.', ['a', 'b']],
+    ['It cites a again here.', ['a']],
+  ]);
+  assert.equal(claims[0].viewpoint, viewpoint.name);
+  assert.equal(claims[0].heading, 'Arrivals rose');
+  // A statement is named by each footnote in it, the key its pop-up opens the list at.
+  assert.deepEqual(claims[0].keys, [noteClaimKey(viewpoint.id, citationKey(['a'], 'arrivals rose to 46,000')), noteClaimKey(viewpoint.id, citationKey(['b'], 'most came by boat'))]);
+  // The words each claim rests on are picked out.
+  assert.ok(claims[0].quotes[0].parts.some(part => part.key));
+  // A citation that says its claim on its own is listed under that, not under its sentence, which leans on the one before.
+  const standalone = 'In 2026, 46,000 people crossed the Channel in small boats.';
+  const own = quoteClaims({ ...topic, quotes, viewpoints: [{ ...viewpoint, claims: new Map([[citationKey(['a'], 'cites a again'), standalone]]) }], facts: topic.facts.filter(f => f.id === 'quotes') });
+  assert.deepEqual(own.map(c => c.claim), ['In 2026 arrivals rose to 46,000, and most came by boat.', standalone]);
+  // On the real topic, every quote some chart finding cites, and no viewpoint does, is under that finding.
+  const real = quoteClaims(topic);
+  const byViewpoint = new Set(real.filter(c => c.viewpoint !== CHART_CLAIMS).flatMap(c => c.quotes.map(q => q.id)));
+  for (const claim of real.filter(c => c.viewpoint === CHART_CLAIMS)) {
+    for (const { id } of claim.quotes) assert.ok(!byViewpoint.has(id), `${id} is shown under a viewpoint's statement already`);
+  }
 });
 
 test('a cited claim\'s pop-up holds the quotes it names, each whole, picked out where it says what the claim says', async () => {

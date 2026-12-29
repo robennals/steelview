@@ -1,8 +1,9 @@
+import { cardClaimKey, noteClaimKey } from './claim-focus';
 import { QUOTES_CHART, sharedQuestion } from './quotes';
 import { citationKey } from './viewpoint-links';
 import { citedQuotes, renderMarkdown, type CitationTarget, type PanelTarget } from './markdown';
 import { alongsideOf, plotReadingId, plottedReadings } from '@/lib/chart/series-chart';
-import { chartCitations, footnotesIn } from './sources';
+import { chartCitations, factSources, footnotesIn } from './sources';
 import { componentFigure, figureLabel, isComponentFigure, topicPath } from './types';
 import type { Fact, ObservationMark, Source, Topic, Viewpoint } from './types';
 import { factSlides, isPreviewable, previewTarget, slideGroups, type PreviewSlide } from './preview';
@@ -587,5 +588,109 @@ export async function chartSteps(topic: Topic, fact: Fact, slides: PreviewSlide[
         };
       })),
     };
+  }));
+}
+
+/**
+ * One statement a viewpoint makes, with the quotes it rests on: a sentence of
+ * a card that cites quotes, or the heading of a card made with quotes. The
+ * topic's list of every quote groups them under these, so a reader sees, for
+ * each quote, what we think it shows.
+ */
+export type QuoteClaim = {
+  /** The viewpoint's id and name: what the list can be narrowed to. */
+  viewpointId: string;
+  viewpoint: string;
+  /** The heading of the card the statement is on: the step of the argument it serves. */
+  heading: string;
+  /** The statement itself, as plain text: the cited sentence, or the card's heading. */
+  claim: string;
+  /**
+   * What names the statement where a reader opens the list from it: the
+   * `noteClaimKey` of each footnote in its sentence, or the card's
+   * `cardClaimKey`. The list opens at the statement a reader came from.
+   */
+  keys: string[];
+  /** Each quote it rests on, by id, with the words it rests on picked out (`citedSources`), cut to them when long. */
+  quotes: Array<{ id: string; parts: QuotePart[] }>;
+};
+
+/** A passage's text as a reader sees it: links reduced to their words, emphasis dropped. */
+function plainProse(markdown: string): string {
+  return markdown.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\*\*|__/g, '').replace(/^\s*[-*]\s+/gm, '');
+}
+
+/** A paragraph's sentences: split after a full stop, question or exclamation mark followed by a capital or a quotation mark. */
+function sentences(text: string): string[] {
+  return text.split(/(?<=[.!?][”"’)]?)\s+(?=[A-Z“"‘(])/).map(s => s.trim()).filter(Boolean);
+}
+
+/**
+ * Every statement the viewpoints back with quotes, in each viewpoint's order,
+ * card by card (`QuoteClaim`). A sentence citing several quotes, through one
+ * phrase or several, is one statement resting on all of them.
+ */
+export function quoteClaims(topic: Topic): QuoteClaim[] {
+  const claims = viewpointQuoteClaims(topic);
+  const cited = new Set(claims.flatMap(claim => claim.quotes.map(q => q.id)));
+  return [...claims, ...chartQuoteClaims(topic, cited)];
+}
+
+/** Whether a chart, opened in full, shows a list of quotes: the only charts that need `quoteClaims`. */
+export function showsQuotes(fact: Fact): boolean {
+  return (fact.figures ?? []).some(figure => figure.kind === 'quotes');
+}
+
+/** What the list of every quote calls the findings of the charts, in place of a viewpoint's name. */
+export const CHART_CLAIMS = 'Charts';
+
+/**
+ * The quotes no viewpoint cites, under the chart findings that do: each an
+ * observation's heading, which says what its quotes show, on the chart it
+ * reads. A quote is shown whole, since an observation picks out no words.
+ */
+function chartQuoteClaims(topic: Topic, cited: ReadonlySet<string>): QuoteClaim[] {
+  const byId = new Map((topic.quotes ?? []).map(q => [q.id, q]));
+  const placed = new Set(cited);
+  return topic.facts.filter(fact => fact.id !== QUOTES_CHART).flatMap(fact => {
+    const sources = factSources(fact);
+    const label = factSlides(topic.slug, fact)[0]?.label ?? fact.id;
+    return [...observationsByChart(fact).values()].flat().flatMap(observation => {
+      const ids = [...new Set(footnotesIn(observation.markdown, fact.id).flatMap(n => sources[n - 1]?.id ?? []))].filter(id => byId.has(id) && !placed.has(id));
+      if (ids.length === 0) return [];
+      ids.forEach(id => placed.add(id));
+      return [{ viewpointId: '', viewpoint: CHART_CLAIMS, heading: label, claim: observation.heading, keys: [], quotes: ids.map(id => ({ id, parts: [{ text: byId.get(id)!.quote, key: false }] })) }];
+    });
+  });
+}
+
+function viewpointQuoteClaims(topic: Topic): QuoteClaim[] {
+  const sources = citedSources(topic);
+  const byId = new Map((topic.quotes ?? []).map(q => [q.id, q]));
+  return topic.viewpoints.flatMap(viewpoint => viewpointWalkthrough(topic, viewpoint).steps.flatMap(step => {
+    const claims: QuoteClaim[] = [];
+    const add = (claim: string, key: string, quotes: QuoteClaim['quotes']) => {
+      if (quotes.length === 0) return;
+      const same = claims.find(c => c.claim === claim);
+      const target = same ?? { viewpointId: viewpoint.id, viewpoint: viewpoint.name, heading: step.heading, claim, keys: [], quotes: [] };
+      if (!target.keys.includes(key)) target.keys.push(key);
+      for (const quote of quotes) if (!target.quotes.some(q => q.id === quote.id)) target.quotes.push(quote);
+      if (!same) claims.push(target);
+    };
+    // A card made with quotes: its heading is what they show.
+    if (step.cardVisual?.chart.fact.id === QUOTES_CHART) {
+      const excerpts = cardExcerpts(topic, viewpoint, step);
+      add(step.heading, cardClaimKey(viewpoint.id, step.heading), step.cardVisual.picked.flatMap(id => (byId.has(id) ? [{ id, parts: excerpts.get(id) ?? [{ text: byId.get(id)!.quote, key: false }] }] : [])));
+    }
+    for (const block of textBlocks(step.markdown)) {
+      const said = sentences(plainProse(block));
+      for (const { ids, phrase } of citedQuotes(block)) {
+        const key = citationKey(ids, phrase);
+        const quoted = sources[key] ?? [];
+        const claim = viewpoint.claims?.get(key) ?? said.find(sentence => sentence.includes(phrase)) ?? phrase;
+        add(claim, noteClaimKey(viewpoint.id, key), quoted.flatMap(source => (source.id ? [{ id: source.id, parts: quoteExcerpt(source.quote) }] : [])));
+      }
+    }
+    return claims;
   }));
 }

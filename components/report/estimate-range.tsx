@@ -43,6 +43,12 @@ export type EstimateRangeProps = {
   valueLabel: string;
   /** What one row is, heading the table's first column: "Study", "Source". Defaults to "Estimate". */
   itemLabel?: string;
+  /**
+   * The values' unit as a plural noun: "months". Printed after each row's
+   * figure where the row has room. The axis's figures stay bare, with
+   * `valueLabel` under them as its title.
+   */
+  unit?: string;
   /** Which interval the whiskers show: "95% confidence interval". Said on the figure, because 90% and 95% intervals are not interchangeable. */
   intervalLabel?: string;
   /** What the dot is, in the key: "Central estimate" (the default), or "Rate multiple" where there is no interval to be central in. */
@@ -103,6 +109,7 @@ export function EstimateRange({
   format = { unit: 'number', decimals: 2 },
   valueLabel,
   itemLabel = 'Estimate',
+  unit,
   intervalLabel = 'Interval',
   pointLabel = 'Central estimate',
   nullValue = 0,
@@ -157,7 +164,12 @@ export function EstimateRange({
     const scale = estimateScale(rows.map(bounds), nullValue, domain, axis);
     const hasDetail = !preview && rows.some(detailFor);
     // In rem, not ch: the preview sets its rows and its axis in different sizes, and the two must share this column.
-    const widths = { '--sv-estimates-value': `${(Math.max(3, ...rows.map(e => rowValue(e).length)) + 1) * 0.5}rem` };
+    const longest = Math.max(3, ...rows.map(e => rowValue(e).length));
+    // The figure's column, without and with the unit after it (data.css picks one by the room there is).
+    const widths = {
+      '--sv-estimates-value': `${(longest + 1) * 0.5}rem`,
+      ...(unit && { '--sv-estimates-value-unit': `${(longest + unit.length + 2) * 0.5}rem` }),
+    };
     const rangeOnly = rows.some(e => e.estimate === undefined);
     const approximate = rows.some(e => e.estimate !== undefined && qualificationOf(e.estimate) === 'approximate');
     const spans = rows.map(e => whiskerSpan(bounds(e), scale));
@@ -185,7 +197,7 @@ export function EstimateRange({
       </div>
     );
     return (
-      <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} style={widths}>
+      <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} data-unit={unit ? '' : undefined} style={widths}>
         {!preview && <p className="sv-estimates__key" aria-hidden="true">
           <span className="sv-estimates__key-item"><i className="sv-estimates__key-dot" />{pointLabel}</span>
           {spans.some(Boolean) && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" />{intervalLabel}{rangeOnly && ' (without a dot, only a range was published)'}</span>}
@@ -222,6 +234,7 @@ export function EstimateRange({
                       <span className="sv-estimates__label">{e.label}</span>
                       <span className="sv-estimates__value">
                         {rowValue(e)}
+                        {unit && rowValue(e) && <span className="sv-estimates__unit"> {unit}</span>}
                         {crosses !== undefined && (
                           <span className="sv-visually-hidden">
                             {crosses ? `; interval includes ${nullText}` : `; interval excludes ${nullText}`}
@@ -259,6 +272,8 @@ export function EstimateRange({
           </Fragment>
         ))}
         {axisRow('bottom')}
+        {/* The axis's title, under its figures, as every chart's measure is: the unit is read off the scale, not the subtitle. */}
+        <p className="sv-estimates__axis-title" aria-hidden="true"><span>{valueLabel}</span></p>
       </div>
     );
   };
