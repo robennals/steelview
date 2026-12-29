@@ -245,41 +245,40 @@ test('a malformed hash does not break the page', async ({ page }) => {
 // of quotes opens at its address over the topic page.
 const quotesId = 'quotes--chart-quotes';
 const asylumQuotes = `/topics/uk-asylum#${quotesId}`;
-const status = /^Showing (\d+) of (\d+) quotes$/;
+// The list groups every quote under the statement it supports, and counts statements.
+const status = /^Showing (\d+) of (\d+) statements/;
 const shownOf = async (quotes: Locator) => {
   const [, shown, total] = (await quotes.locator('.sv-control__status').innerText()).match(status)!;
   return { shown: Number(shown), total: Number(total) };
 };
 
-test('on a phone, a quote list\'s filters are one line of dropdowns, and ticking one keeps every name in its list', async ({ page }) => {
+test('on a phone, a quote list\'s filters are one line of dropdowns, and narrowing it says so, with a way back to every quote', async ({ page }) => {
   await page.setViewportSize({ width: 380, height: 800 });
   await page.goto(asylumQuotes);
   const quotes = page.locator(`dialog.sv-modal [id="${quotesId}"]`);
   const row = quotes.locator('.sv-bar__row');
   const buttons = row.locator(':scope > .sv-bar__button');
-  // Search, Speaker and Order, side by side: one row.
-  await expect(buttons).toHaveCount(3);
+  // Search and Show, side by side: one row.
+  await expect(buttons).toHaveCount(2);
   const tops = await buttons.evaluateAll(all => all.map(b => Math.round(b.getBoundingClientRect().top)));
   expect(new Set(tops).size).toBe(1);
-  await expect(buttons.first()).toHaveAccessibleName('Search quotes and speakers');
+  await expect(buttons.first()).toHaveAccessibleName('Search statements and quotes');
+  // Opened at its address, the list shows every statement, and says nothing is hidden.
+  await expect(quotes.locator('.sv-claim-quotes__narrowed')).toHaveCount(0);
 
-  await quotes.getByRole('button', { name: 'Speaker: All' }).click();
-  const speakers = quotes.locator('.sv-bar__pop:popover-open');
-  const nameButtons = speakers.getByRole('button').filter({ hasNotText: /^Show all$/ });
-  const names = await nameButtons.count();
-  const library = speakers.getByRole('button', { name: /^House of Commons Library/ });
-  await library.click();
-  // Ticking a speaker ticks it; the list stays open with every name in it.
-  await expect(library).toHaveAttribute('aria-pressed', 'true');
-  await expect(nameButtons).toHaveCount(names);
-  await expect(speakers.getByRole('button', { name: 'Show all' })).toBeVisible();
-  await expect(quotes.locator('.sv-control__status')).toHaveText(status);
+  await quotes.getByRole('button', { name: 'Show: All viewpoints' }).click();
+  await quotes.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /^Offer refuge/ }).click();
   const { shown, total } = await shownOf(quotes);
   expect(shown).toBeGreaterThan(0);
   expect(shown).toBeLessThan(total);
-  // The button says what is set, cut short rather than pushing Order into "More".
-  await expect(quotes.getByRole('button', { name: 'Speaker: House of Commons Library' })).toBeVisible();
-  await expect(quotes.getByRole('button', { name: 'Order: Oldest first' })).toBeVisible();
+  // Every statement left is that viewpoint's, and a line under the filters says so.
+  await expect(quotes.locator('.sv-claim-quotes__viewpoint').filter({ hasNotText: 'Offer refuge' })).toHaveCount(0);
+  await expect(quotes.getByRole('button', { name: /^Show: Offer refuge/ })).toBeVisible();
+  const narrowed = quotes.locator('.sv-claim-quotes__narrowed');
+  await expect(narrowed).toContainText('Offer refuge');
+  await narrowed.getByRole('button', { name: 'Show all quotes' }).click();
+  await expect(quotes.locator('.sv-control__status')).toHaveText(new RegExp(`^Showing ${total} of ${total} statements`));
+  await expect(narrowed).toHaveCount(0);
 });
 
 test('a quote list\'s search opens as a row of its own, under filters that stay put', async ({ page }) => {
@@ -287,33 +286,22 @@ test('a quote list\'s search opens as a row of its own, under filters that stay 
   const quotes = page.locator(`dialog.sv-modal [id="${quotesId}"]`);
   await expect(quotes.getByRole('searchbox')).toHaveCount(0);
   const before = await shownOf(quotes);
-  await quotes.getByRole('button', { name: 'Search quotes and speakers' }).click();
-  const search = quotes.getByRole('searchbox', { name: 'Search quotes and speakers' });
+  await quotes.getByRole('button', { name: 'Search statements and quotes' }).click();
+  const search = quotes.getByRole('searchbox', { name: 'Search statements and quotes' });
   await expect(search).toBeFocused();
   await search.fill('Article 3');
-  await expect(quotes.locator('.sv-control__status')).not.toHaveText(`Showing ${before.total} of ${before.total} quotes`);
+  await expect(quotes.locator('.sv-control__status')).not.toHaveText(new RegExp(`^Showing ${before.total} of ${before.total} statements`));
   const found = await shownOf(quotes);
   expect(found.shown).toBeGreaterThan(0);
   expect(found.shown).toBeLessThan(found.total);
-  const speaker = quotes.getByRole('button', { name: 'Speaker: All' });
-  await expect(speaker).toBeVisible();
-  expect((await search.boundingBox())!.y).toBeGreaterThan((await speaker.boundingBox())!.y);
+  await expect(quotes.locator('.sv-claim-quotes__narrowed')).toContainText('Article 3');
+  const viewpoint = quotes.getByRole('button', { name: 'Show: All viewpoints' });
+  await expect(viewpoint).toBeVisible();
+  expect((await search.boundingBox())!.y).toBeGreaterThan((await viewpoint.boundingBox())!.y);
   // Closing the search clears it, so no hidden search keeps filtering.
   await quotes.getByRole('button', { name: 'Close search' }).click();
   await expect(quotes.getByRole('searchbox')).toHaveCount(0);
-  await expect(quotes.locator('.sv-control__status')).toHaveText(`Showing ${before.total} of ${before.total} quotes`);
-});
-
-test('dropdowns that do not fit move into "More"', async ({ page }) => {
-  await page.setViewportSize({ width: 250, height: 800 });
-  await page.goto(asylumQuotes);
-  const quotes = page.locator(`dialog.sv-modal [id="${quotesId}"]`);
-  await expect(quotes.getByRole('button', { name: /^Speaker:/ })).toHaveCount(0);
-  await quotes.getByRole('button', { name: 'More' }).click();
-  const more = quotes.locator('.sv-bar__pop:popover-open');
-  await expect(more.getByRole('heading')).toHaveText(['Speaker', 'Order']);
-  await more.getByRole('button', { name: /^Home Office/ }).first().click();
-  await expect(quotes.getByRole('button', { name: 'More: 1 set' })).toBeVisible();
+  await expect(quotes.locator('.sv-control__status')).toHaveText(new RegExp(`^Showing ${before.total} of ${before.total} statements`));
 });
 
 test('a ticked timeline category keeps its name readable', async ({ page }) => {

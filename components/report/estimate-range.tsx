@@ -45,6 +45,12 @@ export type EstimateRangeProps = {
   valueLabel: string;
   /** What one row is, heading the table's first column: "Study", "Source". Defaults to "Estimate". */
   itemLabel?: string;
+  /**
+   * The values' unit as a plural noun: "months". Printed after each row's
+   * figure where the row has room. The axis's figures stay bare, with
+   * `valueLabel` under them as its title.
+   */
+  unit?: string;
   /** Which interval the whiskers show: "95% confidence interval". Said on the figure, because 90% and 95% intervals are not interchangeable. */
   intervalLabel?: string;
   /** What the dot is, in the key: "Central estimate" (the default), or "Rate multiple" where there is no interval to be central in. */
@@ -111,6 +117,7 @@ export function EstimateRange({
   format = { unit: 'number', decimals: 2 },
   valueLabel,
   itemLabel = 'Estimate',
+  unit,
   intervalLabel = 'Interval',
   pointLabel = 'Central estimate',
   nullValue = 0,
@@ -174,10 +181,13 @@ export function EstimateRange({
     const annotated = rows.some(e => e.annotation);
     // In rem, not ch: the preview sets its rows and its axis in different sizes, and the two must share this column.
     // An annotation sits under the figure, in smaller type; a compact preview shows it alone, in its own column.
-    const longest = (texts: string[]) => Math.max(0, ...texts.map(text => text.length));
-    const annotationChars = longest(rows.map(e => e.annotation ?? ''));
+    const longestText = (texts: string[]) => Math.max(0, ...texts.map(text => text.length));
+    const longest = Math.max(3, longestText(rows.map(rowValue)));
+    const annotationChars = longestText(rows.map(e => e.annotation ?? ''));
+    // The figure's column, without and with the unit after it (data.css picks one by the room there is).
     const widths = {
-      '--sv-estimates-value': `${(Math.max(3, longest(rows.map(rowValue)), annotationChars * 0.85) + 1) * 0.5}rem`,
+      '--sv-estimates-value': `${(Math.max(longest, annotationChars * 0.85) + 1) * 0.5}rem`,
+      ...(unit && { '--sv-estimates-value-unit': `${(Math.max(longest + unit.length + 1, annotationChars * 0.85) + 1) * 0.5}rem` }),
       ...(annotated && { '--sv-estimates-annotation': `${(annotationChars + 1) * 0.36}rem` }),
     };
     const rangeOnly = rows.some(e => e.estimate === undefined);
@@ -219,7 +229,7 @@ export function EstimateRange({
       </>
     );
     return (
-      <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} data-annotated={annotated || undefined} style={widths}>
+      <div className="sv-estimates" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined} data-unit={unit ? '' : undefined} data-annotated={annotated || undefined} style={widths}>
         {!preview && <p className="sv-estimates__key" aria-hidden="true">
           <span className="sv-estimates__key-item"><i className="sv-estimates__key-dot" />{pointLabel}</span>
           {spans.some(Boolean) && <span className="sv-estimates__key-item"><i className="sv-estimates__key-line" />{intervalLabel}{rangeOnly && ' (without a dot, only a range was published)'}</span>}
@@ -257,8 +267,8 @@ export function EstimateRange({
                       <span className="sv-estimates__value">
                         {/* In a chart with annotations, the figure is set apart above its row's, and hidden in a compact preview. */}
                         {annotated
-                          ? <><span className="sv-estimates__figure">{rowValue(e)}</span>{e.annotation && <span className="sv-estimates__annotation"><span className="sv-visually-hidden">, </span>{e.annotation}</span>}</>
-                          : rowValue(e)}
+                          ? <><span className="sv-estimates__figure">{rowValue(e)}{unit && rowValue(e) && <span className="sv-estimates__unit"> {unit}</span>}</span>{e.annotation && <span className="sv-estimates__annotation"><span className="sv-visually-hidden">, </span>{e.annotation}</span>}</>
+                          : <>{rowValue(e)}{unit && rowValue(e) && <span className="sv-estimates__unit"> {unit}</span>}</>}
                         {crosses !== undefined && (
                           <span className="sv-visually-hidden">
                             {crosses ? `; interval includes ${nullText}` : `; interval excludes ${nullText}`}
@@ -296,6 +306,8 @@ export function EstimateRange({
           </Fragment>
         ))}
         {axisRow('bottom')}
+        {/* The axis's title, under its figures, as every chart's measure is: the unit is read off the scale, not the subtitle. */}
+        <p className="sv-estimates__axis-title" aria-hidden="true"><span>{valueLabel}</span></p>
         {rows.length < view.length && (
           // As a card of quotes says it (CardQuotes): a click on the card opens the full chart.
           <p className="sv-estimates__more">{rows.length} of {view.length} shown · <span className="sv-estimates__all">See all</span></p>

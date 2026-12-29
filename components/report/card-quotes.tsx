@@ -15,6 +15,8 @@ export type CardQuotesProps = {
   excerpts?: ReadonlyMap<string, QuotePart[]>;
   /** How many quotes "See all" opens: the topic's whole list. The collection's own count when omitted. */
   total?: number;
+  /** The key of the statement the card makes (`cardClaimKey`), so "See all" opens at it (`data-explore-claim`, read by `focusedItems`). */
+  claim?: string;
 };
 
 /**
@@ -23,20 +25,21 @@ export type CardQuotesProps = {
  * to. The card is a slide already, so the quotes are not a slideshow of their
  * own; every quote on the topic, which a reader can filter, is in the expanded
  * view, which a click anywhere on the card opens (ExplorableChart). The
- * expanded list puts the quotes shown here first, outlined, or just the one
- * clicked (`data-explore-focus`, read by `focusedItems`).
+ * expanded list opens at the statement the card makes (`claim`), with the
+ * quotes shown here, or just the one clicked (`data-explore-focus`, read by
+ * `focusedItems`).
  *
  * The quotes shown keep the collection's date order, undated last, as
  * QuoteBrowser does, and are set in the same type whoever is speaking. A card
  * that names no quote shows the first. A long quote is cut to the words the
  * card rests on (`excerpts`); the expanded view has it whole.
  */
-export function CardQuotes({ title, quotes, picked = [], excerpts, total = quotes.length }: CardQuotesProps) {
+export function CardQuotes({ title, quotes, picked = [], excerpts, total = quotes.length, claim }: CardQuotesProps) {
   const ordered = [...quotes].sort((a, b) => (a.date && b.date ? compareDates(a.date, b.date) : a.date ? -1 : b.date ? 1 : 0));
   const named = ordered.filter(quote => quote.id !== undefined && picked.includes(quote.id));
   const shown = named.length > 0 ? named : ordered.slice(0, 1);
   return (
-    <figure className="sv-chart sv-card-quotes" data-preview>
+    <figure className="sv-chart sv-card-quotes" data-preview data-explore-claim={claim}>
       <figcaption className="sv-chart__caption">
         <h3 className="sv-graph-heading">{title}</h3>
       </figcaption>

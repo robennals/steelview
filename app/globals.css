@@ -45,6 +45,10 @@
      an argument, and never a fact status. */
   --accent: #b3350a;
   --accent-wash: #fdf2ec;
+  /* A highlighter's wash, for the words of a quote a claim rests on. Warm and
+     pale, so the words on it keep the ink's contrast; it marks evidence, not
+     a link or a side. */
+  --mark-wash: #fbeeb0;
 
   /* Chart series, in fixed slot order. Neighbouring slots stay apart in both
      themes, in full colour and to a reader who cannot tell red from green
@@ -98,6 +102,7 @@
 
     --accent: #ff8a4c;
     --accent-wash: #241812;
+    --mark-wash: #4a3f12;
 
     /* The shared series palette, re-stepped for the dark paper. */
     --sv-series-1: #4a90e8;
@@ -439,21 +444,17 @@
 
   /* A quote with its key passages picked out: the rest stays readable, but
      steps back, so the passages a claim rests on are what the eye lands on. */
-  .sv-source blockquote[data-highlighted] { color: var(--ink-3); }
-  .sv-source blockquote mark {
-    background: none;
-    color: var(--ink);
-  }
+  .sv-source blockquote[data-highlighted] { color: var(--ink-4); }
 
-  /* A quote is laid out as its source sets it (quote-text.tsx): paragraphs,
+  /* A quote, in a pop-up or the list of every quote, is laid out as its source sets it (quote-text.tsx): paragraphs,
      bullets and tables. Its quotation marks open its first paragraph and close
      its last. */
-  .sv-source blockquote > p:first-child::before { content: "\201C"; }
-  .sv-source blockquote > p:last-child::after { content: "\201D"; }
-  .sv-source blockquote > :is(p, ul, .sv-quote-table) { margin: 0; }
-  .sv-source blockquote > * + * { margin-top: 0.6em; }
-  .sv-source blockquote ul { padding-left: 1.2em; list-style: disc; }
-  .sv-source blockquote li + li { margin-top: 0.25em; }
+  :is(.sv-source blockquote, .sv-claim-quotes__text) > p:first-child::before { content: "\201C"; }
+  :is(.sv-source blockquote, .sv-claim-quotes__text) > p:last-child::after { content: "\201D"; }
+  :is(.sv-source blockquote, .sv-claim-quotes__text) > :is(p, ul, .sv-quote-table) { margin: 0; }
+  :is(.sv-source blockquote, .sv-claim-quotes__text) > * + * { margin-top: 0.6em; }
+  :is(.sv-source blockquote, .sv-claim-quotes__text) ul { padding-left: 1.2em; list-style: disc; }
+  :is(.sv-source blockquote, .sv-claim-quotes__text) li + li { margin-top: 0.25em; }
   .sv-quote-table { overflow-x: auto; }
   .sv-quote-table table { border-collapse: collapse; font-family: var(--font-sans); font-size: 0.8em; font-variant-numeric: tabular-nums; }
   .sv-quote-table :is(th, td) { padding: 0.25em 0.7em 0.25em 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
@@ -2402,6 +2403,24 @@
   }
 }
 .sv-footnote { vertical-align: super; font-size: .72em; white-space: nowrap; margin-inline: .15em; }
+/* The words of a quote a claim rests on, wherever a quote is shown with them
+   picked out: bold, in full ink, on a highlighter's wash, so a reader sees at
+   a glance which sentence the claim stands on. The rest of the quote steps
+   back (each component sets its own colour for that). */
+.sv-source blockquote mark,
+.sv-card-quotes__text mark,
+.sv-quote-card__context mark,
+.sv-passage__text mark,
+.sv-claim-quotes__text mark {
+  color: var(--ink);
+  font-weight: 600;
+  background: var(--mark-wash);
+  border-radius: 2px;
+  padding-inline: 0.12em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
 /* A claim's footnote marker on a viewpoint card, which opens its sources' own words. */
 .sv-source-marker { vertical-align: super; margin-left: .1em; padding-inline: .15em; font-family: var(--font-sans); font-size: .68em; font-weight: 600; line-height: 1; color: var(--accent); text-decoration: none; white-space: nowrap; }
 .sv-source-marker:hover, .sv-source-marker:focus-visible { text-decoration: underline; }
@@ -2893,6 +2912,9 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart__preview .sv-periods__legend { margin-bottom: .3rem; }
 /* Label beside track at every width: stacked, a phone slide holds two rows. */
 .sv-chart__preview .sv-periods { --sv-periods-label: 7rem; }
+/* A preview's label column is narrow: a row's name and verdict keep to one line each, and say they were cut. */
+.sv-chart__preview .sv-periods__row-label { min-width: 0; }
+.sv-chart__preview :is(.sv-periods__row-name, .sv-periods__row-summary) { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 @media (width > 47.5rem) {
   .sv-chart__preview .sv-periods { --sv-periods-label: 11rem; }
 }

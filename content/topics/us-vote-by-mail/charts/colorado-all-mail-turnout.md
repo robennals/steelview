@@ -11,6 +11,7 @@ figure:
   valueLabel: 'Estimated rise in turnout, percentage points'
   itemLabel: Voters
   format: {unit: number, decimals: 1}
+  unit: points
   nullValue: 0
   nullLabel: No effect
   note: >-

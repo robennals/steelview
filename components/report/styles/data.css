@@ -76,7 +76,7 @@
 
   /* The marker follows the label, joined to its last word by a no-break
      space so it never wraps onto a line of its own. */
-  .sv-row-detail > summary :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label)::after {
+  .sv-row-detail > summary :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label, .sv-periods__row-name)::after {
     content: "\00a0\25B8";
     color: var(--ink-3);
     font-size: 1.4em;
@@ -84,7 +84,7 @@
     line-height: 0;
   }
 
-  .sv-row-detail[open] > summary :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label)::after {
+  .sv-row-detail[open] > summary :is(.sv-bars__label:not(:has(.sv-bars__subtitle)), .sv-bars__subtitle, .sv-estimates__label, .sv-composition__label, .sv-periods__row-name)::after {
     content: "\00a0\25BE";
   }
 
@@ -1328,6 +1328,21 @@
     color: var(--ink-2);
   }
 
+  /* The axis's title: centred under the plot's track, in the label column's grid. */
+  .sv-estimates__axis-title {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "track";
+    column-gap: 0.85rem;
+    margin: 0.35rem 0 0;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    color: var(--ink-2);
+    text-align: center;
+  }
+
+  .sv-estimates__axis-title > span { grid-area: track; }
+
   /* A narrow screen has no room for every label on a crowded log axis: the
      in-between ticks keep their gridlines but drop their labels. */
   @container (max-width: 32rem) {
@@ -1450,18 +1465,36 @@
 
   @container (min-width: 32rem) {
     .sv-estimates__row,
-    .sv-estimates__axis {
+    .sv-estimates__axis,
+    .sv-estimates__axis-title {
       grid-template-columns: var(--sv-estimates-label) minmax(0, 1fr) var(--sv-estimates-value, 6ch);
       grid-template-areas: "label track value";
       align-items: center;
     }
 
-    .sv-estimates__axis {
+    .sv-estimates__axis,
+    .sv-estimates__axis-title {
       grid-template-areas: ". track .";
     }
 
     .sv-estimates__row {
       padding-block: 0.5rem;
+    }
+
+    /* Beside the plot, the figure's column is narrow: its unit is left to the axis title. */
+    .sv-estimates__unit {
+      display: none;
+    }
+  }
+
+  /* With room, the unit follows each figure too. */
+  @container (min-width: 44rem) {
+    .sv-estimates[data-unit] :is(.sv-estimates__row, .sv-estimates__axis, .sv-estimates__axis-title) {
+      grid-template-columns: var(--sv-estimates-label) minmax(0, 1fr) var(--sv-estimates-value-unit, var(--sv-estimates-value, 6ch));
+    }
+
+    .sv-estimates__unit {
+      display: inline;
     }
   }
 

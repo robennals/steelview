@@ -355,7 +355,7 @@ test('a pop-up closes around its chart, a graph keeping a wide shape, in the mid
 
   // Rows that open fit whole too: the last row's tap target does not reach past the chart and make it scroll.
   await page.goto('/');
-  await page.goto('/topics/us-iran-war#iranian-deaths-by-counter--deaths-in-the-thousands');
+  await page.goto('/topics/us-iran-war#inspectors-record--inspectors-found-what-was-hidden');
   await settled();
   await expect(sheet.locator('.sv-row-detail').first()).toBeVisible();
   expect(await sheet.locator('.sv-slide').evaluate(slide => slide.scrollHeight - slide.clientHeight)).toBe(0);
@@ -418,11 +418,19 @@ test('a claim\'s footnote shows only the quotes it cites, and "See all quotes" o
   await expect(popup.locator('figure.sv-source')).toHaveCount(2);
   await expect(popup.locator('figure.sv-source figcaption').first()).toContainText('Migration Observatory');
   await popup.getByRole('link', { name: 'See all quotes' }).click();
-  // The pop-up gives way to the list: one dialog, the quotes chart, in full.
+  // The pop-up gives way to the list: one dialog, the quotes chart, open at the claim it came from.
   const sheet = page.locator('dialog[open]');
   await expect(sheet).toHaveCount(1);
-  await expect(sheet.locator('.sv-quote-browser .sv-graph-heading')).toHaveText('Every quote on this topic');
-  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText(/^Showing (\d+) of \1 quotes$/);
+  const list = sheet.locator('.sv-claim-quotes');
+  await expect(list.locator('.sv-graph-heading')).toHaveText('Every quote on this topic');
+  await expect(list.locator('.sv-control__status')).toHaveText(/^Showing 1 of \d+ statements/);
+  const group = list.locator('.sv-claim-quotes__group');
+  await expect(group.locator('.sv-claim-quotes__claim')).toContainText('set off from France and Belgium');
+  await expect(group.locator('.sv-claim-quotes__quote')).toHaveCount(2);
+  await expect(group.locator('.sv-claim-quotes__quote').first()).toBeVisible();
+  // A line under the filters says the list is narrowed, and widens it to every quote.
+  await list.locator('.sv-claim-quotes__narrowed').getByRole('button', { name: 'Show all quotes' }).click();
+  await expect(list.locator('.sv-control__status')).toHaveText(/^Showing (\d+) of \1 statements/);
 });
 
 test.describe('a slideshow viewpoint on a phone', () => {
@@ -689,42 +697,56 @@ test('a slideshow card can be made with quotes: those its point rests on, and th
   await expect(quotes.locator('.sv-card-quotes__item').first()).toContainText('Home Office');
   await expect(quotes.locator('.sv-carousel__dot')).toHaveCount(0);
   await expect(quotes.locator('.sv-card-quotes__more')).toHaveText(/^2 of \d+ quotes · See all$/);
-  const total = (await quotes.locator('.sv-card-quotes__more').innerText()).match(/of (\d+) quotes/)![1];
-  // See all opens the topic's whole list of quotes, which a reader can filter.
+  // See all opens the topic's whole list of quotes, grouped by the statement each supports.
   await quotes.locator('.sv-card-quotes__all').click();
   // The data, and only the data: not also a pop-up for the link that opens it.
   const sheet = page.locator('dialog[open]');
   await expect(sheet).toHaveCount(1);
-  await expect(sheet.locator('.sv-quote-browser .sv-control__status')).toHaveText(`Showing ${total} of ${total} quotes`);
-  await expect(sheet.locator('.sv-quote-browser').getByRole('button', { name: 'Search quotes and speakers' })).toHaveCount(1);
-  // Opened from See all, the card's two quotes come first, outlined, in the card's order.
-  const items = sheet.locator('.sv-quote-browser__item');
-  // The card may cut a long quote, so the two are matched by the quote's address, not its words.
+  // Opened from See all, the list shows only the statement the card makes, open: the card's heading.
+  await expect(sheet.locator('.sv-claim-quotes .sv-control__status')).toHaveText(/^Showing 1 of \d+ statements/);
+  await expect(sheet.locator('.sv-claim-quotes').getByRole('button', { name: 'Search statements and quotes' })).toHaveCount(1);
+  await expect(sheet.locator('.sv-claim-quotes').getByRole('button', { name: 'Show: This statement' })).toBeVisible();
+  const groups = sheet.locator('.sv-claim-quotes__group');
   const [first, second] = await quotes.locator('.sv-card-quotes__item').evaluateAll(found => found.map(item => item.getAttribute('data-explore-focus') ?? ''));
-  await expect(sheet.getByRole('button', { name: /Order: Highlighted first/ })).toHaveCount(1);
-  await expect(items.nth(0)).toHaveAttribute('id', first);
-  await expect(items.nth(1)).toHaveAttribute('id', second);
-  await expect(sheet.locator('.sv-quote-browser__item[data-highlighted]')).toHaveCount(2);
-  // Clicking one quote on the card puts that one first, and outlines it alone.
+  await expect(groups.nth(0)).toHaveAttribute('data-highlighted', 'true');
+  await expect(groups.nth(0).locator('.sv-claim-quotes__claim')).toContainText('The ECHR stops Britain from removing');
+  await expect(groups.nth(0).locator(`[id="${first}"]`)).toHaveCount(1);
+  await expect(groups.nth(0).locator(`[id="${second}"]`)).toHaveCount(1);
+  // Each quote's key words are picked out, under the statement.
+  await expect(groups.nth(0).locator('.sv-claim-quotes__text mark').first()).toBeVisible();
+  // Clicking one quote on the card puts the statements resting on that one first.
   await page.keyboard.press('Escape');
   await expect(sheet).toHaveCount(0);
   await quotes.locator('.sv-card-quotes__item').nth(1).click();
-  await expect(items.nth(0)).toHaveAttribute('id', second);
-  await expect(sheet.locator('.sv-quote-browser__item[data-highlighted]')).toHaveCount(1);
+  await expect(groups.nth(0).locator(`[id="${second}"]`)).toHaveCount(1);
+  await expect(sheet.locator(`.sv-claim-quotes__group:not([data-highlighted]) [id="${second}"]`)).toHaveCount(0);
 });
 
-// us-vote-by-mail's quotes include the Supreme Court in Watson v. RNC, why the
-// secret ballot was brought in, and the Constitution on who sets election
-// rules, each answering a question of its own. The Watson quotes are the
-// `election-day-receipt` viewpoint's first card.
-test('the topic\'s one chart of quotes lists every quote on it, which a reader can narrow to one question', async ({ page }) => {
+// The topic's list of every quote is grouped by the statement each supports,
+// and narrows to one viewpoint's statements.
+test('the topic\'s one chart of quotes lists every quote under the statement it supports, which a reader can narrow to one viewpoint', async ({ page }) => {
   await openChart(page, 'quotes', 'quotes', '/topics/us-vote-by-mail');
-  const quotes = page.locator('dialog[open] .sv-quote-browser');
+  const quotes = page.locator('dialog[open] .sv-claim-quotes');
   await expect(quotes.locator('.sv-graph-heading')).toHaveText('Every quote on this topic');
-  await expect(quotes.locator('.sv-control__status')).toHaveText(/^Showing (\d+) of \1 quotes$/);
-  const total = (await quotes.locator('.sv-control__status').innerText()).match(/of (\d+)/)![1];
-  // Each question is a line of the Question dropdown.
-  await quotes.getByRole('button', { name: 'Question: All' }).click();
-  await quotes.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /Watson v\. RNC/ }).click();
-  await expect(quotes.locator('.sv-control__status')).toHaveText(`Showing 3 of ${total} quotes`);
+  await expect(quotes.locator('.sv-control__status')).toHaveText(/^Showing (\d+) of \1 statements/);
+  const total = Number((await quotes.locator('.sv-control__status').innerText()).match(/of (\d+)/)![1]);
+  // Each viewpoint is its name and a count of its statements, which opens to them.
+  const section = quotes.locator('.sv-claim-quotes__section').first();
+  await expect(section.locator('.sv-claim-quotes__viewpoint')).not.toBeEmpty();
+  await expect(section.locator('.sv-claim-quotes__count').first()).toHaveText(/^\d+ statements? supported by quotes$/);
+  const group = section.locator('.sv-claim-quotes__group').first();
+  await expect(group).toBeHidden();
+  await section.locator('.sv-claim-quotes__summary').first().click();
+  // Each statement is a sentence and a count of its quotes, which opens to the quotes themselves.
+  await expect(group.locator('.sv-claim-quotes__claim')).not.toBeEmpty();
+  await expect(group.locator('.sv-claim-quotes__count')).toHaveText(/^\d+ quotes? in support$/);
+  await expect(group.locator('.sv-claim-quotes__quote').first()).toBeHidden();
+  await group.locator('.sv-claim-quotes__summary').click();
+  await expect(group.locator('.sv-claim-quotes__quote').first()).toBeVisible();
+  await quotes.getByRole('button', { name: 'Show: All viewpoints' }).click();
+  await quotes.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /^Ballots in by Election Day/ }).click();
+  const shown = Number((await quotes.locator('.sv-control__status').innerText()).match(/^Showing (\d+)/)![1]);
+  expect(shown).toBeGreaterThan(0);
+  expect(shown).toBeLessThan(total);
+  await expect(quotes.locator('.sv-claim-quotes__viewpoint').filter({ hasNotText: 'Ballots in by Election Day' })).toHaveCount(0);
 });

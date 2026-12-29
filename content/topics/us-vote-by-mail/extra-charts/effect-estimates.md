@@ -16,6 +16,7 @@ figure:
     Estimates from two studies, in percentage points, against no effect: universal mail ballots in California, Utah and Washington counties, 1996–2018, and no-excuse eligibility at age 65 in Texas in 2020.
   valueLabel: 'Estimated effect, percentage points'
   format: {unit: number, decimals: 2}
+  unit: points
   intervalLabel: Range across the study's models, or upper 95% confidence bound
   nullValue: 0
   nullLabel: No effect

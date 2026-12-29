@@ -1,15 +1,17 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useState, type MouseEvent as ReactMouseEvent } from 'react';
 import type { QuotedSource } from '@/lib/content/walkthrough';
 import { InfoSheet } from '@/components/topic/info-sheet';
 import { formatDate } from '@/components/report/format';
 import { nestMarks } from '@/components/report/quoted-text';
 import { QuoteText } from '@/components/topic/quote-text';
 import { QUOTES_CHART } from '@/lib/content/quotes';
+import { useOpenPanel } from '@/components/topic/explore-panels';
+import { claimFocus, noteClaimKey } from '@/lib/content/claim-focus';
 
 /** Where the topic's whole list of quotes opens over the page. */
-const ALL_QUOTES = `#${QUOTES_CHART}--chart-${QUOTES_CHART}`;
+const ALL_QUOTES = `${QUOTES_CHART}--chart-${QUOTES_CHART}`;
 
 type SourcePopupsProps = {
   /** The quotes behind each cited claim, keyed by `citationKey`, the key its marker carries. */
@@ -24,23 +26,34 @@ type SourcePopupsProps = {
  * on the document rather than wrapping the slideshows, so they stay server-rendered as they were.
  */
 export function SourcePopups({ sources }: SourcePopupsProps) {
-  const [active, setActive] = useState<{ quoted: QuotedSource[]; trigger: HTMLElement } | null>(null);
+  const [active, setActive] = useState<{ key: string; quoted: QuotedSource[]; trigger: HTMLElement } | null>(null);
+  const openPanel = useOpenPanel();
   const close = useCallback(() => setActive(null), []);
 
   useEffect(() => {
     const onClick = (event: MouseEvent) => {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const marker = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[data-sources]') : null;
-      const quoted = marker?.dataset.sources && sources[marker.dataset.sources];
-      if (!marker || !quoted) return;
+      const key = marker?.dataset.sources;
+      const quoted = key && sources[key];
+      if (!marker || !key || !quoted) return;
       event.preventDefault();
-      setActive({ quoted, trigger: marker });
+      // The viewpoint the footnote is in: two can cite the same phrase.
+      const viewpoint = marker.closest('article.sv-row--viewpoint')?.id.replace(/^viewpoint-/, '') ?? '';
+      setActive({ key: noteClaimKey(viewpoint, key), quoted, trigger: marker });
     };
     document.addEventListener('click', onClick, true);
     return () => document.removeEventListener('click', onClick, true);
   }, [sources]);
 
   if (!active) return null;
+  // On a topic page the list opens at this claim, with its quotes; the link alone opens it whole.
+  const seeAll = (event: ReactMouseEvent) => {
+    close();
+    if (!openPanel || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openPanel({ fact: QUOTES_CHART, observation: ALL_QUOTES, highlight: [claimFocus(active.key)] });
+  };
   return (
     <InfoSheet compact eyebrow={active.quoted.length === 1 ? 'Source' : 'Sources'} labelledBy="sv-sources-title" trigger={active.trigger} onClose={close}>
       <h2 id="sv-sources-title" className="sv-visually-hidden">What the sources say</h2>
@@ -55,7 +68,7 @@ export function SourcePopups({ sources }: SourcePopupsProps) {
           </figcaption>
         </figure>
       ))}
-      <p className="sv-source__all"><a href={ALL_QUOTES} onClick={close}>See all quotes</a></p>
+      <p className="sv-source__all"><a href={`#${ALL_QUOTES}`} onClick={seeAll}>See all quotes</a></p>
     </InfoSheet>
   );
 }

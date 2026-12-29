@@ -1,4 +1,5 @@
 import { QUOTES_CHART } from '@/lib/content/quotes';
+import { ClaimQuotes, type ClaimQuotesGroup } from './claim-quotes';
 import type { ReactNode } from 'react';
 import {
   type FigurePreview,
@@ -66,6 +67,8 @@ export type FigurePage = {
   asOf?: string;
   /** Every quote in the topic (`topicQuotes`): a list of quotes is the topic's whole collection, not one report's. */
   quotes?: Quote[];
+  /** Each statement the viewpoints back with quotes (`quoteClaims`): what the list of every quote is grouped by. */
+  claims?: ClaimQuotesGroup[];
 };
 
 /**
@@ -128,13 +131,17 @@ export function FactFigure({ figure, context, page }: { figure: ComponentFigure;
     case 'quotes':
       // The topic's chart of quotes is the whole list, as is any collection opened in full beside it.
       if (page.quotes && (context.fact.id === QUOTES_CHART || page.quotes.length > figure.quotes.length)) {
+        const { id, sources, panel, footer } = quoteBrowserProps(figure, context);
         return (
-          <QuoteBrowser
-            {...quoteBrowserProps(figure, context)}
+          <ClaimQuotes
+            id={id}
+            sources={sources}
+            panel={panel}
+            footer={footer}
             title="Every quote on this topic"
-            description="Every quote collected for this topic, in date order. Pick a question to see the quotes that answer it."
+            description="Each viewpoint's statements that rest on quotes. Open a viewpoint to see its statements, and a statement to read its quotes, with the words that back it picked out."
+            claims={page.claims ?? []}
             quotes={page.quotes}
-            tagLabel="Question"
           />
         );
       }
