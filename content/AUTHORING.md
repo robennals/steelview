@@ -1097,12 +1097,15 @@ is drawn in its `default` view, with no Map / Tiles switch. Each is drawn by its
 component in a compact form — the title, linked to the full figure, and the
 graph: every item, area, event and period, with the key where colours or
 shapes need one, but no description, Graph/Table switch, filters, method
-key, notes or sources. Long figures are clamped to the slide's fixed height,
-never cut: over six rows become thin one-line rows, a bar chart of more than
+key, notes or sources. Long figures are clamped to the slide's fixed height: over six rows become thin one-line rows, a bar chart of more than
 twelve exact values becomes ranked columns (as a long comparison does), and a
 timeline draws every event as a marker on its time axis, with cards for at
 most three: the events the slide's claim picks out, else its major events,
-else its latest. Text figures — `dataTable`, `quotes` (and `quoteComparison`), `pullQuote`,
+else its latest. Only an estimate range is cut: with more than eight rows in
+its view, it shows the rows the card's observations mark, then its first
+rows, up to eight in all (every marked row, if there are more), and says
+"8 of 34 shown · See all" under them; the full chart has them all. So keep a
+long estimate range's rows in a meaningful order, such as largest first. Text figures — `dataTable`, `quotes` (and `quoteComparison`), `pullQuote`,
 `claimCheck`, `caveatList` — have no graph, and the build rejects them. Each kind's thumbnail on a closed row is drawn from the
 same layout; kinds set as type, such as `keyFigures`, thumbnail as plain rows.
 
@@ -1128,7 +1131,7 @@ is the file's name.
 | `tileMap`, `geoMap` | older spellings of `map`, still accepted: `tileMap` with `map: us-states`, `europe-countries` or `uk-regions` is a `map` with `default: tiles`; `geoMap` with `regions: world`, `europe` or `uk-itl1` is a `map` with `default: map` (`uk-itl1` is `uk-regions`). New figures use `map` |
 | `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail` |
 | `compositionBar` | the parts of a whole, one bar per row; a row from another counter cites its own `source` (or `sources`); the parts must add up (`unit: percent`, or a row `total`) |
-| `estimateRange` | estimates with ranges; omit `high` for "at least", `low` for "at most" or an upper confidence bound quoted alone (drawn as a short dashed tail, and not called "includes no effect" unless the bound settles it), `estimate` for range only; `nullValue: null` for costs; `itemLabel` heads the row column (default "Estimate"); a row prints its name, the plot and its central estimate (or its range, if that is all there is), and opens to show the `year`, full interval, `asPublished`, `note` and sources; with a fixed `domain`, marks past it sit at the edge with an arrowhead; an `about` estimate is drawn hollow. `axis: log` spaces multiples by ratio (needs a positive `nullValue`, 1 for ratios). With `switchGroups`, the rows' `group`s become a dropdown named `groupLabel` that shows one group at a time — several comparisons on one measure in one chart — while the table lists every row; `defaultGroup` picks the first shown, and `pointLabel` renames the dot in the key |
+| `estimateRange` | estimates with ranges; omit `high` for "at least", `low` for "at most" or an upper confidence bound quoted alone (drawn as a short dashed tail, and not called "includes no effect" unless the bound settles it), `estimate` for range only; `nullValue: null` for costs; `itemLabel` heads the row column (default "Estimate"); a row prints its name, the plot and its central estimate (or its range, if that is all there is), and opens to show the `year`, full interval, `asPublished`, `note` and sources; with a fixed `domain`, marks past it sit at the edge with an arrowhead; an `about` estimate is drawn hollow. `axis: log` spaces multiples by ratio (needs a positive `nullValue`, 1 for ratios). With `switchGroups`, the rows' `group`s become a dropdown named `groupLabel` that shows one group at a time — several comparisons on one measure in one chart — while the table lists every row; `defaultGroup` picks the first shown, and `pointLabel` renames the dot in the key. A row's `annotation` is a few words (at most 24 characters) set under its figure and after it in the table — "177th of 180", "tied worst of 38" — and stays in a compact preview, where the figure does not. `axisEnds: [Worst, Best]` names the axis's low and high ends, under them, where the direction is not obvious from the numbers |
 | `sliceExplorer` | tidy `rows` × `dimensions` × `measures` that a reader breaks down, filters and splits (votes by roll call × party × position); a dimension that must never be added together — separate votes or polls — is `combinable: false`. Every row is also listed under "All N rows of the data" |
 | `smallMultiples` | one small line per item (`panels`, each a `name` and `points`), on one shared scale unless `independentScales`; every panel runs across the figure's `coverage`, or its own; `highlight` marks the panel the text is about, and a panel may cite its own `source` |
 | `scatterPlot` | two measures per area plotted against each other, every point labelled (`label`, one to four characters) and named; optional `groups` and `highlight` |
@@ -1636,6 +1639,12 @@ nobody holds is not a steelman, however easy it is to defend.
 - **Stay on the core point.** Within the topic, leave out related opinions that
   the same people hold. A viewpoint about stopping an Iranian bomb doesn't need
   its supporters' views on shipping. A crux may be broader.
+- **Don't make another viewpoint's case.** Some overlap is fine, but a card
+  that largely repeats another viewpoint's argument (Iran's plots abroad in a
+  case about how Iran treats its own people, when the case against an Iranian
+  bomb already makes it) usually means the viewpoint has drifted off its own
+  point, or that the viewpoints are not cleanly divided. Cut the card, or raise
+  the overlap with the editor if it seems to be in the division itself.
 
 The links file records this in `position`: what the viewpoint asks for, two or
 three real holders with their own words, and any departure the editor has
@@ -2099,6 +2108,18 @@ shortfall, drop the word and say what the evidence does show.
 **Compare fairly.** A comparison has to be fair to a reader who wants it to
 fail:
 
+- **Show every judging number against something.** A figure used to say that
+  something is bad, large, rising or unusual means nothing alone. "Iran's
+  government kills people who protest" is true of many governments. Show it
+  against other countries, per head, and against the same country's own past,
+  and let the step's claim be only what that comparison shows. Where there are
+  several fair ways to measure it (formal executions, killings of protesters
+  in the street, all civilians killed by the state), the card's chart shows
+  them all, and the text claims only what holds across them, or says which
+  measure it rests on.
+- **Say why anything is left out.** An exclusion such as "not counting China"
+  reads as a trick unless the text says why, and shows that the point survives
+  putting the excluded case back at a fair estimate.
 - **Is this country unusual?** If most comparable countries do the same
   thing, it is probably a shared, structural cause, not one country's policy
   choice. Check before blaming a national decision. The same goes for one
@@ -2141,7 +2162,14 @@ viewpoint about underinvestment, goes elsewhere, or is cut. So does a point
 the conclusion does not depend on, such as how long settlement takes, in a
 viewpoint about whom to admit.
 
-**The facts in a step must agree, and must help it.** Read each step's facts
+**The facts in a viewpoint must agree, and must help it.** Every factual claim
+in a viewpoint should read as compatible with every other, across cards as well
+as within one: "at least 7,000 killed" on one card and "35 executed" on the
+next look contradictory unless the text says the first is people shot in the
+street and the second people hanged after trials. Where there are several
+measures of one thing (two groups' counts, a government's figure and a rights
+group's), one chart shows them together and one card states them, rather than
+each turning up in a different place. Read each step's facts
 together. Two facts that seem to contradict each other ("spends more than
 average" and "spends less than others") must be reconciled in the text. A fact
 that undercuts the step ("spending kept pace") must be answered or cut. Where
@@ -2878,6 +2906,12 @@ Run this before opening a pull request.
       them.
 - [ ] A hostile-reader review has run, and the editor has settled each of its
       findings ([Survive a hostile reader](#survive-a-hostile-reader)).
+- [ ] An argument review has passed since the last change: the headings make
+      the conclusion hold with no spare or missing step, each step's text
+      establishes its heading from cited facts shown in context, and each
+      visual shows its heading's claim. Anything it found with no honest fix
+      went to the editor
+      ([Brief for an argument reviewer](WORKFLOW.md#brief-for-an-argument-reviewer)).
 - [ ] A fresh agent, shown each step without its heading, names the same point
       the heading makes (the blind heading test in
       [`WORKFLOW.md`](WORKFLOW.md#6-write-the-viewpoints)).

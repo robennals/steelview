@@ -632,6 +632,21 @@ holder of that view would find it better argued than their own version
     `approvedDeviations` in `position`, with the date, how it differs and the
     editor's words. Later reviews don't reopen it. An agent never adds one
     on its own judgment.
+- **Run an argument review.** After the hostile-reader fixes, and again after
+  any change to a step's heading, text or visual, give a fresh agent the
+  viewpoint with the [Brief for an argument reviewer](#brief-for-an-argument-reviewer).
+  It checks the chain (the headings together make the conclusion hold, with
+  no step the conclusion doesn't need and no step missing) and then each step
+  (its text, from cited facts, is enough to establish its heading, says
+  nothing off its point, and its visual plainly shows the heading's claim).
+  Fix what it finds. **If you can't fix a finding honestly, stop and take it
+  to the editor**, with the finding, what the evidence does show and the
+  options you see. Never pass a step by softening it into weasel words that
+  half-defend the heading without establishing it, by adding caveats until it
+  claims nothing, or by keeping a card whose evidence argues against the
+  remedy. A viewpoint whose chain the evidence can't carry needs a different
+  argument or a different position, and only the editor can choose between
+  those.
 - **Leave definitions to the legend.** Where a step would define a term its
   chart draws, give the chart's line a `glossary` entry instead.
 - **The agent proposes; the human decides** on every change of argument.
@@ -662,8 +677,8 @@ opening each card's chart in full to check it carries its own context
 no page shows the topic's other charts. Check readability as for charts: look at each viewpoint rendered, and read it
 aloud for sentences that need a second reading. Each viewpoint's
 hostile-reader findings are settled: fixed, sent back to stage 5, or set
-aside by the editor. Its steps have passed the blind heading test since the
-last change to their text. And `pnpm check:integrity`
+aside by the editor. It has passed the argument review, and its steps the
+blind heading test, since the last change to their text. And `pnpm check:integrity`
 passes, so every passage is cited and verified as it now reads, and every
 chart and quote is in the folder its use calls for.
 
@@ -891,3 +906,55 @@ a viewpoint asks for. One agent can cover a topic.
   viewpoint's text or its other crux positions, or that its holders don't believe.
 - **Change no files.** Reply with, for each viewpoint: what it asks for in one
   sentence; each holder's name, date, link and words; and any difference.
+
+---
+
+## Brief for an argument reviewer
+
+What the stage 6 argument reviewer is told. It is a fresh agent, one per
+viewpoint, given the viewpoint's id and the topic's slug and nothing about how
+the draft came to be. The hostile reader looks for holes a rival would find;
+this reviewer checks that the argument is built to hold at all.
+
+- **Read first:** in `AUTHORING.md`, [Lead with the data](AUTHORING.md#lead-with-the-data),
+  [Write an argument someone can follow](AUTHORING.md#write-an-argument-someone-can-follow),
+  [Make it read as one argument](AUTHORING.md#make-it-read-as-one-argument) and
+  [Survive a hostile reader](AUTHORING.md#survive-a-hostile-reader). Then the
+  viewpoint's `<id>.md` and `<id>.links.yaml`, the charts and quotes it names
+  (`pnpm show:card <topic>/<viewpoint>` prints each card's claims beside them),
+  and the headings of the topic's other viewpoints.
+- **Check the chain, from the headings alone.** Write the headings out in
+  order, then the summary and the last card's conclusion. Report:
+  - **a gap:** someone who accepted every heading would still not have to
+    accept the conclusion. Say what premise is missing. A remedy needs a
+    heading that shows it would work, not only that the problem is real;
+  - **a spare step:** a heading the conclusion doesn't need. Say what to cut;
+  - **a step that argues against the conclusion:** a heading or its evidence
+    that undercuts the remedy (a card showing that sanctions don't work, in
+    a case that relies on them).
+- **Then check each step, against its heading only.**
+  - **Sufficient:** do the step's cited facts, read at face value, establish
+    the heading at the confidence it states? If the heading claims more than
+    the facts show, say so, and say what heading the facts would support.
+  - **In context:** is every judging number shown against something (other
+    countries per head, the same place's past)? Is anything left out of a
+    comparison without a reason given?
+  - **On point:** does every sentence serve this heading? Name any that argue
+    a different point, belong to the topic's other viewpoints, or could be
+    cut without weakening the step.
+  - **Visual:** does the card's chart, at the observations it names, plainly
+    show the heading's claim, rather than something next to it?
+  - **Consistent:** does any figure here look as if it contradicts a figure
+    on another card? Each pair must be reconciled in the text, and several
+    measures of one thing belong on one chart and one card.
+- **Flag fudges.** A weasel word, a caveat that leaves the heading
+  unestablished, or a sentence that gestures at the heading without stating
+  the fact that supports it is a failure of the step, not a fix for it.
+- **Do not research or edit.** Change no files. Where a step needs evidence
+  the topic lacks, say what evidence would settle it.
+- **Reply** with chain findings first, then step findings by card, each with
+  the heading, the exact sentence, what is wrong, and the fix if there is an
+  honest one: the replacement sentence or heading, what to cut, or the
+  evidence needed. Mark any finding for which you see no honest fix. End by
+  saying whether the conclusion holds as written, holds with the fixes, or
+  cannot be reached from the evidence the topic has.
