@@ -1,0 +1,29 @@
+quote: |-
+  Regulatory Quality - Governance score (0-100) (GOV_WGI_RQ.SC) … last updated 2026-09-25
+
+  Country | Year | Regulatory Quality - Governance score (0-100)
+  Iran, Islamic Rep. | 2025 | 29.2358807
+  Singapore | 2025 | 91.8674234
+  Korea, Rep. | 2025 | 72.7594617
+  United States | 2025 | 72.8150032
+  United Arab Emirates | 2025 | 75.7111549
+  Qatar | 2025 | 72.6729079
+  Saudi Arabia | 2025 | 67.0206618
+  China | 2025 | 53.5889642
+  Viet Nam | 2025 | 53.0824715
+  Jordan | 2025 | 61.2006566
+  Turkiye | 2025 | 52.537788
+  South Africa | 2025 | 54.3217993
+  Brazil | 2025 | 47.8892296
+  Egypt, Arab Rep. | 2025 | 47.5913395
+  Armenia | 2025 | 59.2439217
+  Russian Federation | 2025 | 34.9176552
+  Pakistan | 2025 | 39.6947644
+  Iraq | 2025 | 38.04164
+stance: "supports"
+title: "Worldwide Governance Indicators: Regulatory Quality - Governance score (0-100) (GOV_WGI_RQ.SC)"
+url: "https://www.worldbank.org/en/publication/worldwide-governance-indicators/interactive-data-access"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ.SC?format=json&per_page=20000&date=1996:2025&source=3"
+localFile: "datasets/api.worldbank.org/gov-wgi-rq-sc-all.json"
+publisher: "World Bank"
+date: "2026-09-25"

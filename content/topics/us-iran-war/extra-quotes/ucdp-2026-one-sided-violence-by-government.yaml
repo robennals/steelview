@@ -1,0 +1,19 @@
+quote: |-
+  actor_name | year | best_fatality_estimate | low_fatality_estimate | high_fatality_estimate | location
+  Government of Iran | 2019 | 252 | 119 | 380 | Iran
+  Government of Iran | 2020 | 27 | 2 | 53 | Iran
+  Government of Iran | 2021 | 26 | 12 | 38 | Iran
+  Government of Iran | 2022 | 211 | 203 | 321 | Iran
+  Government of Syria | 2025 | 1721 | 1415 | 1993 | Syria
+  Government of Burkina Faso | 2025 | 784 | 784 | 863 | Burkina Faso, Mali
+  Government of Tanzania | 2025 | 1009 | 408 | 2692 | Tanzania
+  Government of Bangladesh | 2024 | 26 | 23 | 26 | Bangladesh
+  Government of Venezuela | 2018 | 87 | 87 | 120 | Venezuela
+  Government of Venezuela | 2019 | 78 | 78 | 96 | Venezuela
+stance: "complicates"
+title: "UCDP One-sided Violence Dataset, version 26.1"
+url: "https://ucdp.uu.se/downloads/"
+fileUrl: "https://ucdp.uu.se/downloads/nsos/ucdp-onesided-261-csv.zip"
+localFile: "datasets/ucdp.uu.se/OneSided_v26_1.csv"
+publisher: "Uppsala Conflict Data Program (UCDP)"
+date: "2026"

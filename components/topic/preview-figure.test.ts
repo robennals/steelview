@@ -151,6 +151,19 @@ test('an estimate range preview draws a lone bound as an open tail, and a value 
   assert.match(html, /class="sv-estimates__whisker"[^>]*data-end="clipped"/);
 });
 
+test('a long estimate range preview draws the picked rows and the first ones, up to eight, on the full chart\'s axis, and says how many it shows', () => {
+  const estimates = Array.from({ length: 12 }, (_, i) => ({ label: `Row ${i}`, estimate: i === 11 ? -40 : 12 - i, annotation: `${i + 1}th of 12`, sources: [14] }));
+  const long = variant('cost-estimates', f => (f.kind === 'estimateRange' ? { ...f, estimates } : f));
+  const html = renderToStaticMarkup(createElement(PreviewFigure, { figure: figure('cost-estimates', long), context: figureContext(long, '2026-10-29'), preview: { href }, picked: ['Row 10'] }));
+  const rows = [...html.matchAll(/data-row="([^"]+)"/g)].map(m => m[1]);
+  assert.deepEqual(rows, ['Row 0', 'Row 1', 'Row 2', 'Row 3', 'Row 4', 'Row 5', 'Row 6', 'Row 10']);
+  assert.match(html, /8 of 12 shown · <span class="sv-estimates__all">See all<\/span>/);
+  // The axis still reaches the last row's value, which the preview leaves out, as the full chart's does.
+  assert.match(html, /class="sv-bars__tick" data-edge="start"[^>]*>[^<]*40</);
+  assert.match(html, /data-compact="true" data-annotated="true"/);
+  assert.match(html, /11th of 12/);
+});
+
 test('a scatter preview draws every point at its fit\'s shapes and the narrow plot, with both axis labels and no focus stops', () => {
   const html = preview('count-speed');
   assertCompact(html, 'count-speed', 'When mail processing may begin and how long the count took, 2024');
