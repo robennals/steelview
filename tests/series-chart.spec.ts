@@ -122,7 +122,7 @@ test('markers that would collide are one marker, offering a choice, in a single 
 });
 
 test('a focus-window chart keeps its plot, with its markers under it', async ({ page }) => {
-  const chart = await openChart(page, 'gasoline-monthly-series', 'gasoline-monthly-series', '/topics/us-iran-war');
+  const chart = await openChart(page, 'iran-oil-exports-2026', 'iran-oil-exports-2026', '/topics/us-iran-war');
   const frame = chart.locator('[data-focus-view="window"] .sv-chart__frame:visible').first();
   await expect(frame).toBeVisible();
   expect((await frame.boundingBox())!.width).toBeGreaterThan(400);

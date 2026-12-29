@@ -305,17 +305,16 @@ test('a quote list\'s search opens as a row of its own, under filters that stay 
 });
 
 test('a ticked timeline category keeps its name readable', async ({ page }) => {
-  const nuclear = 'iran-nuclear-programme';
-  const statements = 'official-statements-on-weapons-work';
-  await page.goto(`/topics/us-iran-war/facts/${nuclear}#${nuclear}--chart-statements`);
-  const timeline = page.locator(`[id="${statements}--chart-${statements}"]`);
+  const thaw = 'us-iran-thaw-1997-2003';
+  await page.goto(`/topics/us-iran-war#${thaw}--chart-${thaw}`);
+  const timeline = page.locator(`dialog.sv-modal [id="${thaw}--chart-${thaw}"]`);
   await timeline.getByRole('button', { name: 'Category: All' }).click();
-  const iaea = timeline.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /IAEA/ });
-  await iaea.click();
-  await expect(iaea).toHaveAttribute('aria-pressed', 'true');
+  const turnsAway = timeline.locator('.sv-bar__pop:popover-open').getByRole('button', { name: /US turns away/ });
+  await turnsAway.click();
+  await expect(turnsAway).toHaveAttribute('aria-pressed', 'true');
   // The old chip turned its name paper-coloured on an ink fill; a ticked line stays on paper.
-  const text = await iaea.locator('.sv-timeline__chip-text').evaluate(name => getComputedStyle(name).color);
+  const text = await turnsAway.locator('.sv-timeline__chip-text').evaluate(name => getComputedStyle(name).color);
   const ground = await timeline.locator('.sv-bar__pop:popover-open').evaluate(list => getComputedStyle(list).backgroundColor);
   expect(text).not.toBe(ground);
-  await expect(timeline.getByRole('button', { name: 'Category: IAEA' })).toBeVisible();
+  await expect(timeline.getByRole('button', { name: 'Category: US turns away' })).toBeVisible();
 });
