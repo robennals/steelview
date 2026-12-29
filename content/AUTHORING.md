@@ -1645,16 +1645,24 @@ approved.
 position:
   asks: "<what its last card asks for, in one sentence>"
   holders:
-    - who: "<a named person or group>"
+    - who: "<a named person or group, with their role and where they said it>"
+      name: "<their name alone, for the line under the summary>"
       date: "2026-04-20"
       url: "https://…"
       words: "<their exact words on what they want done>"
+      differs: "<how their view differs from the viewpoint's, if it does>" # optional
   approvedDeviations: # only where the editor has approved one
     - date: "2026-05-14"
       differs: "<how the text departs from its holders, or from a rule here>"
       approved: "<what the editor said>"
   textHash: "…" # set by pnpm stamp:viewpoint <topic>/<viewpoint> --position
 ```
+
+Readers see the holders. A "Held by" line under the summary names the first
+two (each name once) and counts the rest, and opens each holder's words, with
+how their view differs and a link to where they said it. So list the holders
+best known to readers first, and give every holder whose view differs a
+`differs` note rather than burying it in `who`.
 
 `check:integrity` fails when the summary or last card changes until someone has
 compared it with the holders' words again. Only the editor can approve a

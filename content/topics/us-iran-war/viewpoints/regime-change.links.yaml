@@ -6,10 +6,12 @@ position:
   asks: "Stop the strikes; lift sanctions only if Iran frees political prisoners, stops executions in protest cases and guarantees no more nationwide internet shutdowns; protect critics abroad and help Iranians get online."
   holders:
     - who: "Freedom House"
+      name: "Freedom House"
       date: "2026-06-30"
       url: "https://freedomhouse.org/article/dont-leave-iranian-people-behind"
       words: "make any relief conditional on five things: the release of Iran’s political prisoners, an end to the executions handed down in protest cases, a binding guarantee against another nationwide internet shutdown"
     - who: "Rep. Yassamin Ansari (D-Ariz.) and other Iranian American women in political leadership, open letter"
+      name: "Rep. Yassamin Ansari"
       date: "2026-04-07"
       url: "https://theintercept.com/document/letter-from-iranian-american-elected-officials-opposing-war/"
       words: "insist that the Islamic Republic release all political prisoners and immediately cease all executions in Iran to demonstrate good faith"

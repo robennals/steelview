@@ -120,7 +120,7 @@ test('a position holds only for the summary and conclusion it was compared with'
   const body = 'Summary.\n\n### First\n\nOne.\n\n### So do it\n\nTwo.';
   const position = {
     asks: 'Do it.',
-    holders: [{ who: 'Someone', date: '2026-05', url: 'https://example.com/a', words: 'Do it.' }],
+    holders: [{ who: 'Someone', name: 'Someone', date: '2026-05', url: 'https://example.com/a', words: 'Do it.' }],
     approvedDeviations: [{ date: '2026-05-14', differs: 'Says when.', approved: 'Yes, say when.' }],
     textHash: positionHash(splitPassages(body)),
   };
@@ -134,7 +134,7 @@ test('a position holds only for the summary and conclusion it was compared with'
 });
 
 test('a position needs a real holder, and a deviation needs the day it was approved', () => {
-  const position = { asks: 'Do it.', holders: [{ who: 'Someone', date: '2026', url: 'https://example.com/a', words: 'Do it.' }], textHash: 'x' };
+  const position = { asks: 'Do it.', holders: [{ who: 'Someone', name: 'Someone', date: '2026', url: 'https://example.com/a', words: 'Do it.' }], textHash: 'x' };
   assert.equal(viewpointLinksSchema.safeParse({ position }).success, true);
   assert.equal(viewpointLinksSchema.safeParse({ position: { ...position, holders: [] } }).success, false);
   assert.equal(viewpointLinksSchema.safeParse({ position: { ...position, approvedDeviations: [{ date: '2026', differs: 'a', approved: 'b' }] } }).success, false);

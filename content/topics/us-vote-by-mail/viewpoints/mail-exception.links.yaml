@@ -6,17 +6,21 @@ position:
   asks: "Congress makes in-person voting behind a privacy screen (early voting included) the rule for federal elections in every state; mail ballots only for voters who are disabled, frail, sick, away or abroad, with over-65s left to states."
   holders:
     - who: "The White House (President Trump), SAVE America Act campaign page"
+      name: "The White House"
       date: "2026"
       url: "https://www.whitehouse.gov/saveamerica/"
       words: "No Mail-in Ballots (Except for Illness, Disability, Military or Travel)"
     - who: "Senator Eric Schmitt (R-MO), Senate floor speech for his substitute amendment"
+      name: "Senator Eric Schmitt"
       date: "2026-03-17"
       url: "https://www.govinfo.gov/content/pkg/CREC-2026-03-17/html/CREC-2026-03-17-pt1-PgS1066-5.htm"
       words: "But accommodation should remain the exception, not the organizing principle of the whole system because voting is not a consumer transaction."
-    - who: "Senator Shelley Moore Capito (R-WV), Senate floor speech (goes less far: says the bill does not eliminate mail voting, but stops unrequested mailing)"
+    - who: "Senator Shelley Moore Capito (R-WV), Senate floor speech"
+      name: "Senator Shelley Moore Capito"
       date: "2026-03-19"
       url: "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm"
       words: "The SAVE America Act vote puts guardrails in place to prevent those abuses while still preserving absentee voting for those who truly need it."
+      differs: "Goes less far: says the bill does not eliminate mail voting, but stops unrequested mailing."
   textHash: "630532d311eb"
 summary:
   verification:

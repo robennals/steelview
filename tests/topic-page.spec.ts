@@ -86,6 +86,20 @@ test('a link to a viewpoint loaded cold brings up the viewpoint, opened', async 
   await expect(viewpoint).toBeInViewport();
 });
 
+test('a viewpoint names who holds it, and the line opens their words without opening the viewpoint', async ({ page }) => {
+  await page.goto(TOPIC);
+  const viewpoint = page.locator('#viewpoint-open-and-build');
+  const byline = viewpoint.locator('.sv-row__byline');
+  await expect(byline).toHaveText(/^Held by /);
+  await byline.click();
+  const sheet = page.getByRole('dialog', { name: await viewpoint.locator('.sv-row__title').innerText() });
+  await expect(sheet.locator('.sv-source').first()).toBeVisible();
+  await expect(sheet.getByRole('link', { name: 'Read where they said it' }).first()).toHaveAttribute('href', /^https:/);
+  await page.keyboard.press('Escape');
+  await expect(sheet).toBeHidden();
+  await expect(viewpoint).not.toHaveAttribute('data-open', 'true');
+});
+
 test('a link to a crux loaded cold brings up the crux, opened', async ({ page }) => {
   await page.goto(TOPIC);
   const id = await page.locator('.sv-row--crux').first().getAttribute('id');

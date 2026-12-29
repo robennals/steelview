@@ -5,11 +5,14 @@
 position:
   asks: "States that compare signatures tell voters about problems in time to fix them, and set one clear standard for comparing signatures."
   holders:
-    - who: "Campaign Legal Center (asks for notice and cure; does not ask to end signature matching)"
+    - who: "Campaign Legal Center"
+      name: "Campaign Legal Center"
       date: "2020-09-16"
       url: "https://campaignlegal.org/update/signature-matching-and-mail-ballots-safeguards-ensure-every-vote-counts"
       words: "Thus, when a state relies on signature matching to verify mail ballots, it must provide voters notice of signature problems, and a meaningful opportunity to verify their identity and ensure their votes are counted."
+      differs: "Asks for notice and cure, and does not ask to end signature matching."
     - who: "Freda Levenson, legal director, ACLU of Ohio (suing to stop signature matching until there is a uniform, constitutional standard)"
+      name: "Freda Levenson"
       date: "2020-07-31"
       url: "https://www.aclu.org/press-releases/groups-sue-ohio-over-unconstitutional-signature-matching-procedures-mail-ballots"
       words: "But the patchwork of signature-matching processes across our state is incredibly subjective and fraught with error. On top of this, voters don’t get adequate notice or opportunity to fix their supposed mismatches."

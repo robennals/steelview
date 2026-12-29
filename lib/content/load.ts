@@ -17,7 +17,7 @@ import { joinViewpoint, viewpointLinksSchema, type ViewpointLinks } from './view
 import type { Topic, Item, Fact, Source, TopicQuote, Viewpoint } from './types';
 import { quotesChart } from './quotes';
 
-const CONTENT_ROOT = path.join(process.cwd(), 'content', 'topics');
+export const CONTENT_ROOT = path.join(process.cwd(), 'content', 'topics');
 
 /**
  * Thrown for any content problem: a missing file, frontmatter that does not
@@ -194,6 +194,7 @@ async function readViewpoints(dir: string): Promise<Viewpoint[]> {
         linkErrors: [...inText, ...joined.linkErrors],
         unverified: joined.unverified,
         positionProblem: joined.positionProblem,
+        holders: links.position?.holders,
       };
     })
   );

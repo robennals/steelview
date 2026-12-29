@@ -1,4 +1,4 @@
-import type { CardVisualRef } from './viewpoint-links';
+import type { CardVisualRef, Holder } from './viewpoint-links';
 import { z } from 'zod';
 import {
   sourceSchema,
@@ -98,6 +98,8 @@ export type Viewpoint = Item<z.infer<typeof viewpointFrontmatterSchema>> & {
   unverified?: string[];
   /** Why what it asks for is not yet checked against real holders' words, if it is not. */
   positionProblem?: string;
+  /** Real people who hold it, in their own words (the links file's `position`). */
+  holders?: Holder[];
 };
 export type Crux = Item<z.infer<typeof cruxFrontmatterSchema>>;
 
