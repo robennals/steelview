@@ -1,0 +1,35 @@
+quote: |-
+  Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate) (SL.TLF.CACT.FE.ZS) … last updated 2026-12-16
+
+  Country | Year | Labor force participation rate, female (% of female population ages 15+)
+  Iran, Islamic Rep. | 2025 | 14.013
+  Algeria | 2025 | 14.142
+  Jordan | 2025 | 16.029
+  Egypt, Arab Rep. | 2025 | 18.455
+  Middle East, North Africa, Afghanistan & Pakistan | 2025 | 19.7278794508775
+  Morocco | 2025 | 19.696
+  Tunisia | 2025 | 26.497
+  Pakistan | 2025 | 24.046
+  Saudi Arabia | 2025 | 33.573
+  Turkiye | 2025 | 37.145
+  World | 2025 | 48.9390289365479
+  Malaysia | 2025 | 51.643
+  United Arab Emirates | 2025 | 53.027
+  Indonesia | 2025 | 53.72
+  Russian Federation | 2025 | 54.546
+  United States | 2025 | 56.343
+  Korea, Rep. | 2025 | 56.782
+  China | 2025 | 59.148
+  Iraq | 2025 | 10.937
+  Syrian Arab Republic | 2025 | 12.727
+  Yemen, Rep. | 2025 | 4.663
+
+  Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate) (SL.TLF.CACT.MA.ZS)
+  Iran, Islamic Rep. | 2025 | 67.239
+stance: "supports"
+title: "World Development Indicators: Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate) (SL.TLF.CACT.FE.ZS)"
+url: "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?format=json&per_page=20000&date=2010:2025"
+localFile: "datasets/api.worldbank.org/sl-tlf-cact-fe-zs-all.json"
+publisher: "World Bank (from the International Labour Organization)"
+date: "2026-12-16"

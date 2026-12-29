@@ -3,92 +3,66 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Don't bomb Iran or fight a war to overthrow its government; aim for it to change, not fall. Lift economic sanctions in steps, only as Iran frees all its political prisoners and stops executing people over protests; keep sanctioning named abusers with allies; back the UN's investigation and prosecutions abroad; help Iranians get online."
+  asks: "Don't try to topple Iran's rulers by force; reward them for each checkable step toward treating Iranians better: lift economic sanctions in steps only as Iran frees its political prisoners, stops executing people over protests and promises no more nationwide internet shutdowns; keep sanctioning named abusers with allies; back the UN's investigation and prosecutions abroad; help Iranians get online."
+  textHash: "e00484630350"
   holders:
-    - who: "Freedom House"
+    - who: "Mohammad Khatami, president of Iran 1997–2005, speaking to the Reform Front (reported by Al Jazeera)"
+      name: "Mohammad Khatami"
+      date: "2026-12-15"
+      url: "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change"
+      words: "mechanisms governing the system of supreme leadership, known as velayat-e faqih, or the guardianship of Islamic jurist, needed to be reformed. But he explicitly rejected the notion of overthrowing the Islamic Republic."
+      differs: "Reported words, not his own. He asks for reform from inside Iran, including of the supreme leader's powers, and asks nothing of America."
+    - who: "Freedom House (Jamie Fly, Katie LaRoque and Mark Palmer), a US democracy-advocacy group largely funded by the US government"
       name: "Freedom House"
       date: "2026-06-30"
       url: "https://freedomhouse.org/article/dont-leave-iranian-people-behind"
-      words: "make any relief conditional on five things: the release of Iran’s political prisoners, an end to the executions handed down in protest cases, a binding guarantee against another nationwide internet shutdown … continue identifying and sanctioning human rights abusers while working with allied governments … preserve evidence for future accountability"
+      words: "the United States should make any relief conditional on five things: the release of Iran’s political prisoners, an end to the executions handed down in protest cases, a binding guarantee against another nationwide internet shutdown … Washington should continue identifying and sanctioning human rights abusers while working with allied governments to harmonize sanctions regimes"
+      differs: "Its aim is \"supporting the Iranian people and increasing the costs of repression\", not a reformed government. It also asks for the Americans held in Iran to be freed, and says nothing about overthrow."
+    - who: "Richard Youngs, senior fellow at Carnegie Europe, writing on Carnegie's Strategic Europe blog"
+      name: "Richard Youngs"
+      date: "2026-03-10"
+      url: "https://carnegieendowment.org/europe/strategic-europe/2026/03/the-eu-needs-a-third-way-in-iran"
+      words: "stand back from an illegitimate war, yet also help nudge Iran toward a more open and less repressive political system … Europe needs to map out a third way in Iran, between opposing illegal military attacks on the one hand, and disengagement from concerns over political rights on the other."
+      differs: "He writes to the European Union, not America, and proposes support for political opening rather than sanctions and relief."
+    - who: "Elizabeth Kennedy Trudeau, managing director for global policy at the George W. Bush Institute, a Republican-aligned policy institute"
+      name: "Elizabeth Kennedy Trudeau"
+      date: "2026-06-25"
+      url: "https://www.bushcenter.org/publications/put-the-iranian-people-back-in-the-center-of-negotiations-with-the-regime"
+      words: "ensure that these provisions are on the table in future agreements in exchange for things the regime desperately wants, such as sanctions relief and asset unfreezing … the United States could condition specific sanctions relief on this verified provision"
+      differs: "She asks for rights of assembly, speech and due process, and a free flow of information, in any deal; she says nothing about overthrow or about prisoners and executions in particular."
     - who: "Rep. Yassamin Ansari (D-Ariz.) and other Iranian American women in political leadership, open letter"
       name: "Rep. Yassamin Ansari"
       date: "2026-04-07"
       url: "https://theintercept.com/document/letter-from-iranian-american-elected-officials-opposing-war/"
-      words: "insist that the Islamic Republic release all political prisoners and immediately cease all executions in Iran to demonstrate good faith"
+      words: "insist that the Islamic Republic release all political prisoners and immediately cease all executions in Iran"
+      differs: "The letter opposes the war, and backs \"democratic change led peacefully by the Iranian people themselves, without foreign intervention\" rather than a reformed government."
     - who: "Human Rights Watch and the Abdorrahman Boroumand Center"
       name: "Human Rights Watch"
       date: "2026-09-10"
       url: "https://www.hrw.org/news/2026/09/10/iran-ongoing-unlawful-execution-campaign-against-protesters"
       words: "judicial authorities in other countries should carry out investigations under the principle of universal jurisdiction"
+      differs: "Asks for prosecutions abroad; takes no view here on sanctions relief."
     - who: "Sens. McCormick, Rosen, Collins, Schiff, Kaine and 13 other sponsors, S. 3900 (Iran Human Rights, Internet Freedom, and Accountability Act of 2026)"
       name: "Sens. McCormick, Rosen and 16 others"
       date: "2026-07-27"
       url: "https://www.govinfo.gov/content/pkg/BILLS-119s3900rs/html/BILLS-119s3900rs.htm"
       words: "to facilitate the immediate expansion of open, uncensored internet access … to fully enforce sanctions against regime violators of internationally recognized human rights and their family members"
-    - who: "Richard Youngs, Carnegie Europe"
-      name: "Richard Youngs"
-      date: "2026-03"
-      url: "https://carnegieendowment.org/europe/strategic-europe/2026/03/the-eu-needs-a-third-way-in-iran"
-      words: "stand back from an illegitimate war, yet also help nudge Iran toward a more open and less repressive political system … how best to entice security forces into so-called pacted processes of political liberalization"
-    - who: "Mohammad Khatami, president of Iran 1997–2005 (reported by Al Jazeera)"
-      name: "Mohammad Khatami"
-      date: "2026-12-15"
-      url: "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change"
-      words: "mechanisms governing the system of supreme leadership … needed to be reformed. But he explicitly rejected the notion of overthrowing the Islamic Republic."
-  textHash: "468608a34d44"
+      differs: "The bill covers internet access and sanctions on abusers; it says nothing about rewarding steps with relief."
 summary:
   verification:
     status: verified
-    textHash: "2a127a5e93fe"
+    textHash: "863eb62a5a5c"
     checkedAt: 2026-12-29
     notes:
-      - 'Round 4 rewrite (2026-12-29), from the editor''s direction: say up front that the viewpoint opposes strikes, and aims for the government to change, not fall. Each clause is a card: strikes turned protest into rallies (card 3); harshest (card 1); governs badly (card 4); the asks (card 7).'
+      - 'Rewrite (2026-12-29) to the editor''s steps in steps.md. The summary names the harshness (card 1), the case against force (card 4) and the ask (card 6). The rally-after-strikes claim is gone: that evidence now belongs to the "leave now" viewpoint.'
 cards:
-  - heading: Iran's rulers are among the world's harshest to their critics and to women
+  - heading: Iran's rulers are among the world's harshest, and govern badly even for a dictatorship
     visual:
-      cite: "#chart-iran-rankings/rights-near-worst,living-standards-middling,freedom-bad-but-not-alone"
+      cite: "#chart-protest-crackdown-deaths/iran-2026-among-deadliest,iran-highest-execution-rate,iran-executions-half-for-drugs,ucdp-iran-below-governments-at-war"
       kind: estimateRange
-      title: How Iran ranks among countries
+      title: Killings by governments, per head
     citations:
-      - phrase: It is 177th of 180 on press freedom
-        quotes:
-          - id: rsf-2026-iran-177th-of-180-press-freedom
-            highlight: IRN | 17,45 | 177 | Iran
-      - phrase: 145th of 148 on equality for women
-        quotes:
-          - id: wef-2025-iran-145th-of-148-gender-gap
-            highlight:
-              - The report this year covers 148 economies.
-              - Islamic Republic of Iran (58.3%,145th)
-      - phrase: scores 9 of 100 on internet freedom, level with China and Myanmar
-        quotes:
-          - id: freedom-house-2026-country-scores
-            highlight:
-              - Iran | 10/100 Not Free | 4 | 6 | 9/100 Not Free | 5 | 3 | 1
-              - China | 9/100 Not Free | -2 | 11 | 9/100 Not Free | 7 | 2 | 0
-              - Myanmar | 4/100 Not Free | -2 | 6 | 9/100 Not Free | 2 | 5 | 2
-      - phrase: Iran ranks 80th of 193
-        quotes:
-          - id: undp-2026-iran-hdi-80th-life-expectancy-78
-            highlight: IRN | Iran (Islamic Republic of) | 80 | 0.786 | 0.804 | 78.051
-    verification:
-      status: verified
-      textHash: "e433010ee8b8"
-      checkedAt: 2026-12-29
-      notes:
-        - 'Round 4 fact check: "tied for last of 38" rested on a table showing 13 of the 38 countries, so the text now says Iran scores 9 of 100, level with China and Myanmar. "Not because Iranians are poor" claimed a cause one rank can''t show; it now says only that they are not poor.'
-        - 'Review (2026-12-29), both reviewers: the heading no longer joins two claims with ", though"; "not poor" stays in the text as the concession. The all-crimes execution rate (about half for drug crimes) is no longer in the text, since it does not measure how critics are treated; it stays on the chart. "Equality for women" names what the WEF gender gap measures; internet freedom says it covers 38 countries.'
-        - 'Rewrite (2026-12-29), from the editor''s direction that the case needs broad measures showing Iran''s situation is bad in general, with a "while…" concession if Iran is not bad on them. The chart ranks Iran against all countries on 11 measures: near the bottom on press freedom (2%), internet freedom (0–5%, of 38 countries covered), the gender gap (2%), women in the labour force (1%) and executions per head (0%); mid-table on income (48%), HDI (59%) and life expectancy (70%). Life satisfaction is lower (35%), so the text says "not among the world''s poorest or sickest", not "happy".'
-        - Executions per head rests on Amnesty's 2,159 for Iran against each country's count and population; China and North Korea have no count. The chart says so.
-        - 'Overall political freedom (Freedom House 10/100, worst tenth) is on the chart with Saudi Arabia, a US partner, as low. The card does not claim Iran is the most repressive government.'
-        - Most measures describe 2025 or earlier, so they predate the January 2026 crackdown (a subtlety on the chart).
-  - heading: Iranians keep rising up against rulers who kill protesters on a scale few governments match
-    visual:
-      cite: "#chart-protest-crackdown-deaths/iran-2026-among-deadliest,deadlier-cases-mostly-civil-wars,iran-each-crackdown-deadlier,counts-differ"
-      kind: estimateRange
-      title: Deaths in crackdowns on protests, per head
-    citations:
-      - phrase: 3,117 people died as Iran's government crushed protests, by its own count, its own forces among them
+      - phrase: killed 3,117 people by its own count
         quotes:
           - id: un-hrc-2026-official-protest-toll-3117
             highlight: On 21 January, the Foundation of Martyrs and Veterans Affairs announced that 3,117 individuals had been killed, including members of the security forces, and 690 'rioters'.
@@ -100,132 +74,135 @@ cards:
         quotes:
           - id: un-news-2005-togo-400-to-500-killed
             highlight: About 400 to 500 people were slain and thousands were wounded in Togo
-      - phrase: crackdowns in 2019 and 2022 had killed hundreds
+      - phrase: About half are for drug crimes
         quotes:
-          - id: amnesty-2022-iran-321-killed-november-2019
-            highlight: This document contains the details of 321 men, women and children documented by Amnesty International as having been killed by Iran’s security forces
-          - id: un-ffm-2024-iran-551-killed-in-2022-protests
-            highlight: As of September 2023, a credible figure was of 551 people killed
-      - phrase: during an internet shutdown that lasted for months
-        quotes:
-          - id: freedom-house-2026-months-long-internet-shutdown
-            highlight: The regime also imposed a near-total internet shutdown that lasted for months
-      - phrase: arrested more than 50,000 people
-        quotes:
-          - id: hrana-2026-protest-crackdown-deaths
-            highlight: "Total arrests: 53,777"
-      - phrase: executed 41 over the protests
-        quotes:
-          - id: iran-international-2026-hrana-1303-executions-41-protest
-            highlight: including 41 in connection with January’s nationwide protests
-    verification:
-      status: verified
-      textHash: "c78d2d346779"
-      checkedAt: 2026-12-29
-      notes:
-        - 'Round 4: merged the killing of protesters with the evidence that Iranians want change. The 34% approval figure was dropped: the editor found it unremarkable (the US president is at 36%). What is unusual is rising up again after crackdowns that killed hundreds.'
-        - 'Fact check: "of the crackdowns since 1989 that we found" because the chart''s set is our own search, not a ranking any source makes. "Executed", as the source says, not "hanged".'
-  - heading: Strikes turned protest into rallies for Iran's government, and raised support for a bomb
-    visual:
-      cite: "#chart-rally-after-strikes/arms-support-jumped,bomb-support-was-already-rising,regime-views-barely-moved"
-      kind: series
-      title: Iranian views on arms and the regime, before and after the strikes
-    citations:
-      - phrase: Protest against the government had already fallen sharply under repression, as officials branded the uprising foreign-backed
-        quotes:
-          - id: nber-2026-strikes-turned-protest-pro-government
-            highlight: Anti-government protest was widespread before the strikes and receded sharply amid domestic repression and an intensifying “foreign-agent” narrative.
-      - phrase: what protest remained turned sharply to rallies for the government
-        quotes:
-          - id: nber-2026-strikes-turned-protest-pro-government
-            highlight: a sharp reorientation from anti-government to pro-government mobilization
-      - phrase: a phone poll found record support for Iran's missiles
-        quotes:
-          - id: cissm-2025-security-views-hardened-after-the-war
-            highlight: support for Iran’s missile program was the highest recorded over the last seven years
-      - phrase: for the first time a slim majority wanted atomic bombs as well as nuclear power, up from 36% in 2022
-        quotes:
-          - id: cissm-2025-security-views-hardened-after-the-war
+          - id: ihrngo-2026-executions-by-year-2008-2025
             highlight:
-              - For the first time, a slim majority wanted to “develop both atomic bombs and nuclear power.”
-              - which was only 36% as recently as 2022, went above 50% for the first time
-          - id: cissm-2025-trend-arms-punishment-and-the-bomb
-            highlight: To develop both atomic bombs and nuclear power | 36.1 | 37.5 | 41.2 | 46.5 | 51.4
-      - phrase: Two-thirds of that rise came before those strikes, as attacks between Iran and Israel grew
-        quotes:
-          - id: cissm-2025-trend-arms-punishment-and-the-bomb
-            highlight: To develop both atomic bombs and nuclear power | 36.1 | 37.5 | 41.2 | 46.5 | 51.4
-          - id: cissm-2024-bomb-support-rose-as-attacks-grew
-            highlight: Those who prefer having both atomic weapons and nuclear energy rose again in October after Israel and Iran intensified their attacks on each other
-      - phrase: Views of the rulers themselves barely moved
-        quotes:
-          - id: cissm-2025-only-a-mild-uptick-toward-officials
-            highlight: a mild uptick in attitudes toward government officials during this period
-    verification:
-      status: verified
-      textHash: "1d644a09d5d2"
-      checkedAt: 2026-12-29
-      notes:
-        - 'New card (round 4), from the editor''s point that strikes rally Iranians round the flag. The NBER working paper (not yet peer-reviewed) finds that after the 2026 strikes the protest that remained turned pro-government; anti-government protest had already receded under repression, and the text says so. CISSM''s landline phone poll gives the record missile and bomb support.'
-        - 'Fact check: two-thirds of the rise in bomb support (36.1 to 46.5 of 51.4) came before June 2025, so the card says so. Views of officials moved only slightly (CISSM: "a mild uptick"), the concession.'
-        - 'The editor''s claim that strikes weaken moderates is not in the card: the only source (Ostovar) ties the Guards'' rise to Khamenei''s death, not to the strikes.'
-  - heading: Iran is governed worse than most dictatorships, and far worse than its richest neighbours
-    visual:
-      cite: "#chart-governance-by-regime-type/iran-low-even-among-autocracies,democracies-better-on-average,some-autocracies-beat-democracies,iran-best-in-2016-17"
-      kind: estimateRange
-      title: How well countries are governed, by type of government
-    citations:
-      - phrase: Iran ranks 58th of 88 dictatorships, below the typical one and far below Saudi Arabia, the UAE, Qatar and China
+              - At least 1,639 people were executed
+              - to at least 795 in 2025
+      - phrase: Iran came 58th. Saudi Arabia and China came 5th and 6th
+        claim: "Ranked by the World Bank's 2025 scores, Iran came 58th of the 88 countries V-Dem classes as dictatorships."
         quotes:
           - id: world-bank-2026-government-effectiveness-by-country-and-year
             highlight:
               - Iran, Islamic Rep. | 2025 | 34.8030675
-              - United Arab Emirates | 2025 | 75.4452228
-              - Qatar | 2025 | 72.7286741
               - Saudi Arabia | 2025 | 67.4807038
               - China | 2025 | 65.1127866
           - id: owid-2026-vdem-regime-types-of-comparators-in-2025
             highlight: Iran | 2025 | Electoral autocracy
-      - phrase: Iran itself scored 47 in 2017, around the nuclear deal, against 35 now
-        quotes:
-          - id: world-bank-2026-government-effectiveness-by-country-and-year
-            highlight:
-              - Iran, Islamic Rep. | 2017 | 47.4257349
-              - Iran, Islamic Rep. | 2025 | 34.8030675
-      - phrase: Its score is now the lowest on record, which begins in 1996
-        quotes:
-          - id: world-bank-2026-government-effectiveness-by-country-and-year
-            highlight: Iran, Islamic Rep. | 1996 | 44.7281706
     verification:
       status: verified
-      textHash: "6af94dbf40c8"
+      textHash: "0bd192503446"
       checkedAt: 2026-12-29
       notes:
-        - 'New card (round 4), from the editor''s question whether Iran needs democracy or a government that serves its people. World Bank government effectiveness: Iran 34.8 in 2025, 58th of 88 autocracies (V-Dem types), below the median autocracy (40.0); its own 2017 score was 47.4.'
-        - 'The Gulf monarchies are richer, so the card also compares Iran with the typical autocracy and with its own past. The chart says it doesn''t adjust for income, oil or history. The 2017 peak is not claimed as caused by the deal.'
-  - heading: Dictatorships brought down by coups, wars or invasions rarely become democracies
+        - 'Rewrite: led by killings of protesters, as the editor asked in PR #138; executions come second with the drug-crime caveat (795 of 1,639 in 2025, IHRNGO), and UCDP''s count of civilians killed outside the courts is the concession. All three are views of the card''s chart.'
+        - '"58th of 88" is our ranking from the World Bank''s 2025 scores joined to V-Dem''s regime types (the two quoted datasets), and the text says so. Review (2026-12-29) recomputed it from the local datasets: 88 closed or electoral autocracies with a 2025 score, Iran 58th at 34.8 (median 40.0), Saudi Arabia 5th and China 6th. The card''s visual does not show the governance half of the heading: the estimateRange type has one value label per chart, so a governance view cannot join the killings chart.'
+        - 'Quote review: the Amnesty totals and UCDP rows did not show per-head claims alone, so those two sentences now rest on the chart''s views instead of pills.'
+  - heading: Iranians are well educated, but their rulers waste their talents
     visual:
-      cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,negotiated-endings-did-best,uprisings-in-between,two-measures-differ"
+      cite: "#chart-women-university-and-work/iran-women-study-but-few-work,low-across-the-region"
+      kind: barChart
+      title: Women at university and women in work
+    citations:
+      - phrase: Adults average 11 years in school, more than in China, Turkey or Egypt
+        claim: "By the UN's estimate, Iranian adults averaged 11 years of schooling in 2023, more than adults in China, Turkey or Egypt."
+        quotes:
+          - id: undp-2026-schooling-and-life-expectancy-1990-2025
+            highlight:
+              - "IRN | Iran (Islamic Republic of) | 5.738566289 | 8.458265952 | 9.711139679 | 11.08221239"
+              - "TUR | Türkiye | 4.455356985 | 5.448714723 | 7.09209013 | 9.368078699"
+              - "EGY | Egypt | 5.305645579 | 6.367091942 | 7.026079305 | 9.024163248"
+              - "CHN | China | 4.143789768 | 6.115839958 | 7.001289845 | 8.250828919"
+      - phrase: Iranian women enrol at university as much as Iranian men, and more than the world's women on average
+        quotes:
+          - id: world-bank-2026-women-university-enrolment-by-country
+            highlight:
+              - Iran, Islamic Rep. | 2022 | 59.131290435791
+              - World | 2025 | 46.9807205200195
+              - Iran, Islamic Rep. | 2022 | 58.2584190368652
+      - phrase: only one Iranian woman in seven is in the labour force, against two men in three
+        quotes:
+          - id: world-bank-2026-women-labour-force-by-country
+            highlight:
+              - Iran, Islamic Rep. | 2025 | 14.013
+              - Iran, Islamic Rep. | 2025 | 67.239
+      - phrase: The World Economic Forum ranks Iran last of 148 countries on this gap
+        quotes:
+          - id: wef-2025-iran-women-at-university-but-last-in-work
+            highlight: Labour-force participation rate % | 148th | 0.210 | -53.52 | 14.21 | 67.73
+          - id: wef-2025-iran-145th-of-148-gender-gap
+            highlight: The report this year covers 148 economies.
+      - phrase: Iran's laws are partly to blame, says Human Rights Watch. They limit the jobs women can do. A husband can also stop his wife from taking some jobs
+        quotes:
+          - id: hrw-2017-iranian-law-bars-women-from-jobs
+            highlight:
+              - Iranian law is likely a culprit in creating this unequal economic reality.
+              - restricting the professions women can enter
+              - a husband has the right to prevent his wife from working in particular occupations under certain circumstances
+      - phrase: Few women work in Algeria, Jordan and Egypt either
+        quotes:
+          - id: world-bank-2026-women-labour-force-by-country
+            highlight:
+              - Algeria | 2025 | 14.142
+              - Jordan | 2025 | 16.029
+              - Egypt, Arab Rep. | 2025 | 18.455
+          - id: hrw-2017-iranian-law-bars-women-from-jobs
+            highlight: MENA already has the lowest female participation compared to other regions at around 20 percent.
+    verification:
+      status: verified
+      textHash: "9f6fc453312c"
+      checkedAt: 2026-12-29
+      notes:
+        - 'New card. Chart: women''s university enrolment against women''s labour-force participation (World Bank), Iran beside its neighbours and the world. WEF ranks Iran last of 148 on women''s labour-force participation against men''s.'
+        - 'Concession: Algeria, Jordan and Egypt are as low, and HRW calls Iran''s laws only "likely a culprit", so the text says the laws are partly to blame.'
+        - 'Review (2026-12-29): "well educated" now rests on adults'' years of schooling (UNDP, 11.1 years in 2023, the same figure the stay-out viewpoint cites) as well as university enrolment. "Waste their talents" is shown for women only.'
+  - heading: Iran was governed better a decade ago, under the same system
+    visual:
+      cite: "#chart-iran-governance-over-time/iran-best-in-2015-17,iran-now-below-typical,same-system-throughout,timing-not-cause"
+      kind: series
+      title: How well Iran is governed, 1996–2025
+    citations:
+      - phrase: In 2017 Iran scored 47 out of 100 on the World Bank's measure of how well governments work
+        quotes:
+          - id: world-bank-2026-government-effectiveness-by-country-and-year
+            highlight: Iran, Islamic Rep. | 2017 | 47.4257349
+      - phrase: By 2025 it had fallen to 35, its worst
+        quotes:
+          - id: world-bank-2026-government-effectiveness-by-country-and-year
+            highlight: Iran, Islamic Rep. | 2025 | 34.8030675
+      - phrase: classes Iran's government as the same kind in both years
+        quotes:
+          - id: owid-2026-vdem-regime-type-by-country-and-year
+            highlight:
+              - Iran | 2025 | Electoral autocracy
+              - Iran | 2017 | Electoral autocracy
+              - In electoral autocracies, citizens have the right to choose the chief executive and the legislature through multi-party elections; but they lack some freedoms, such as the freedoms of association or expression, that make the elections meaningful, free, and fair.
+      - phrase: Executions fell from 972 in 2015 to 273 in 2018. In 2025 there were 1,639
+        quotes:
+          - id: ihrngo-2026-executions-by-year-2008-2025
+            highlight: 350 402 546 676 580 687 753 972 530 517 273 280 267 333 582 834 975 1639
+      - phrase: around the nuclear deal
+        quotes:
+          - id: aca-2025-jcpoa-implementation-day
+            highlight: January 16, 2016, Implementation Day
+    verification:
+      status: verified
+      textHash: "5210734c9a01"
+      checkedAt: 2026-12-29
+      notes:
+        - 'New card. Chart: Iran''s World Bank government-effectiveness score 1996–2025 against the median dictatorship (V-Dem types each year), Saudi Arabia and Turkey. Iran''s best was 47.4 in 2017; 34.8 in 2025 is its lowest. V-Dem classes Iran an electoral autocracy in both years.'
+        - 'Hostile-reader point: the high came around the nuclear deal and its relief, which "stay out of the way" also claims. The text says the timing does not show the cause.'
+  - heading: Dictatorships toppled by force rarely give way to anything better
+    visual:
+      cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,uprisings-in-between"
       kind: barChart
       title: What followed the fall of a dictatorship
     citations:
-      - phrase: fewer than one in ten toppled by a coup were followed by a democracy, and fewer than one in five ended by civil war. Only four of the ten ended by an outside invasion were
-        quotes:
-          - id: gwf-2014-coerced-breakdowns-rarely-bring-democracy
-            highlight: fewer than one in five coerced regime breakdowns result in democracy, while nearly three-quarters of non-coerced collapses do
-      - phrase: Endings through elections or deals among insiders were followed by democracy far more often
-        quotes:
-          - id: gwf-2014-coerced-breakdowns-rarely-bring-democracy
-            highlight: fewer than one in five coerced regime breakdowns result in democracy, while nearly three-quarters of non-coerced collapses do
-      - phrase: only about a third were clearly more democratic ten years later
-        quotes:
-          - id: gwf-2014-coerced-breakdowns-rarely-bring-democracy
-            highlight: popular uprisings are less likely to result in democratization than are opposition election victories
-      - phrase: the Shah's fall in 1979 brought a new dictatorship
+      - phrase: The Shah's fall in 1979 brought a new dictatorship
         quotes:
           - id: gwf-2014-coerced-breakdowns-rarely-bring-democracy
             highlight: the Shah of Iran’s ouster by similar protests in 1979 resulted in the seizure and consolidation of power by a radically different autocratic regime led by Muslim clerics
-      - phrase: if the Islamic Republic fell now, autocrats, most likely the Revolutionary Guards, would be better placed than democrats to take power
+      - phrase: analysts think autocrats such as the Revolutionary Guards would be better placed than democrats to take power
         quotes:
           - id: sadjadpour-2025-autocrats-better-placed-than-democrats
             highlight: the autocratic alternative would be better positioned to take power than the democratic alternative
@@ -233,30 +210,24 @@ cards:
             highlight: Iran’s most likely future is thus a military-controlled authoritarian state with a theocratic figurehead.
     verification:
       status: verified
-      textHash: "2370cf915bed"
+      textHash: "e8b5eb72eaa2"
       checkedAt: 2026-12-29
       notes:
-        - 'Fact check (round 4): the old card compared negotiated endings on GWF''s measure with uprisings on V-Dem''s stricter one. It now compares coups (7 of 77), insurgencies (3 of 17) and invasions (4 of 10) with elections and insiders'' deals, all on GWF''s measure, and states that on V-Dem''s measure uprisings (13 of 38) did as well as election endings (25–29%). The figures are the chart''s rows; GWF''s published one-in-five and three-in-four are the study''s own totals.'
-        - 'Iraq, Afghanistan and Libya are no longer named: Libya is outside the 1946–2010 data and no source was cited.'
-        - 'Sadjadpour supports "autocrats better placed if the regime fell"; Ostovar names the Guards as the likely rulers.'
-  - heading: Pressure and rewards for specific steps have freed prisoners and saved lives, in Iran too
+        - 'Like with like (PR #138 decision 5): every count is on V-Dem''s "clearly better ten years on" measure, read from the chart''s rows: coups 4 of 74 scored, civil wars 1 of 17, invasions 2 of 10, so 7 of 101 (104 toppled); uprisings 13 of 38; election endings 16 of 59.'
+        - 'Not answered: research that reform from within also usually fails (Wilson et al. 2023) is in no quote yet. The measure is democracy; the editor prefers "better government". Review (2026-12-29): the text now says the counts measure only democracy, and that uprisings beat election endings only on the V-Dem measure.'
+  - heading: Pressure and rewards for checkable steps have saved lives, in Iran too
     visual:
-      cite: "#quote-ap-2025-belarus-frees-123-as-us-lifts-potash-sanctions,al-jazeera-2025-cuba-frees-553-for-terror-list-removal,ihrngo-2023-drug-law-change-came-from-international-pressure,kyiv-post-2026-belarus-jailed-490-new-political-prisoners"
-      kind: quotes
-      title: What the sources say
-      highlights:
-        ap-2025-belarus-frees-123-as-us-lifts-potash-sanctions: the number of prisoners freed by Belarus since July 2024 exceeded 430
-        al-jazeera-2025-cuba-frees-553-for-terror-list-removal: in return for being removed from the US terrorism blacklist
-        ihrngo-2023-drug-law-change-came-from-international-pressure: The Amendment which was the result of international pressure
-        kyiv-post-2026-belarus-jailed-490-new-political-prisoners: Human rights activists identified 490 new political prisoners
+      cite: "#chart-ihrngo-executions-series/drug-law-fall-reversed"
+      kind: series
+      title: Executions per year in Iran
     citations:
-      - phrase: Belarus has freed more than 430 prisoners since mid-2024, including 123 in one day as America lifted sanctions on its potash
+      - phrase: Belarus has freed more than 430 prisoners since mid-2024. They include 123 freed in one day as America lifted sanctions on its potash
         quotes:
           - id: ap-2025-belarus-frees-123-as-us-lifts-potash-sanctions
             highlight:
               - In exchange, Lukashenko pardoned a total of 123 prisoners
               - the number of prisoners freed by Belarus since July 2024 exceeded 430
-      - phrase: Cuba freed 553 prisoners in 2025 under a deal to ease sanctions, and finished even after President Trump reversed it
+      - phrase: Cuba freed 553 prisoners in 2025 under a deal to ease sanctions. It finished even after President Trump reversed the deal
         quotes:
           - id: al-jazeera-2025-cuba-frees-553-for-terror-list-removal
             highlight:
@@ -266,12 +237,10 @@ cards:
         quotes:
           - id: ihrngo-2023-drug-law-change-came-from-international-pressure
             highlight: The Amendment which was the result of international pressure
-      - phrase: Its drug executions fell to about 26 a year until 2021, and all its executions fell from 972 in 2015 to 273 in 2018
+      - phrase: Its drug executions fell to about 26 a year until 2021
         quotes:
           - id: ihrngo-2023-drug-law-change-came-from-international-pressure
             highlight: average of 26 annually between 2018-2020
-          - id: ihrngo-2026-executions-by-year-2008-2025
-            highlight: 350 402 546 676 580 687 753 972 530 517 273 280 267 333 582 834 975 1639
       - phrase: Iran's drug executions rose again from 2021, to at least 795 in 2025
         quotes:
           - id: ihrngo-2026-executions-by-year-2008-2025
@@ -284,26 +253,27 @@ cards:
             highlight: Human rights activists identified 490 new political prisoners
     verification:
       status: verified
-      textHash: "78800d214ec8"
+      textHash: "a58708226452"
       checkedAt: 2026-12-29
       notes:
-        - 'Round 4: Myanmar replaced by Iran''s own 2017 drug-law change, which IHRNGO says came from international pressure. Drug executions averaged 26 a year in 2018–20; total executions fell from 972 (2015) to 273 (2018), the comparator.'
-        - 'Fact check: Belarus''s 430 run from July 2024, before the US eased sanctions in September 2025, so the text names the 123 freed as potash sanctions were lifted. Cuba''s release was completed after Trump reversed the deal, which the text now says.'
-  - heading: So press Iran's rulers to change, not to fall
+        - 'Carried over from PR #138''s card 6; the visual is now IHRNGO''s executions by year, with the 2017 drug-law change marked and the reversal after 2021 visible.'
+  - heading: So reward Iran's rulers for each step toward treating their people better
     citations:
-      - phrase: lift economic sanctions in steps, only as Iran frees all its political prisoners and stops executing people over protests
+      - phrase: lift economic sanctions in steps as Iran frees its political prisoners and stops executing people over protests
         quotes:
           - id: freedom-house-2026-relief-conditional-on-five-things
             highlight:
               - the release of Iran’s political prisoners
               - an end to the executions handed down in protest cases
-      - phrase: so that people can reach each other and the world can see what is done to them
+      - phrase: a binding promise of no more nationwide internet shutdowns
         quotes:
-          - id: senate-2026-s3900-internet-access-and-sanctions-on-abusers
-            highlight: to facilitate the immediate expansion of open, uncensored internet access and civilian lines of communication for the people of Iran to communicate domestically and with the outside world
-          - id: rydzak-2020-shutdowns-cloak-abuses
-            highlight: shutdowns often act as invisibility cloaks for abuses by street-level security forces
-      - phrase: back the UN's investigation of the crackdown
+          - id: freedom-house-2026-relief-conditional-on-five-things
+            highlight: a binding guarantee against another nationwide internet shutdown
+      - phrase: Keep sanctioning named abusers
+        quotes:
+          - id: freedom-house-2026-keep-sanctioning-abusers
+            highlight: Washington should continue identifying and sanctioning human rights abusers while working with allied governments to harmonize sanctions regimes
+      - phrase: Back the UN's investigation of the crackdown
         quotes:
           - id: un-geneva-2026-fact-finding-mission-extended-two-years
             highlight: including for potential future legal proceedings
@@ -311,15 +281,17 @@ cards:
         quotes:
           - id: hrw-2026-prosecute-iranian-officials-abroad
             highlight: judicial authorities in other countries should carry out investigations under the principle of universal jurisdiction
-      - phrase: Keep sanctioning named abusers
+      - phrase: so that people can reach each other and the world can see what is done to them
         quotes:
-          - id: freedom-house-2026-keep-sanctioning-abusers
-            highlight: Washington should continue identifying and sanctioning human rights abusers while working with allied governments to harmonize sanctions regimes
-      - phrase: most of whom want relief
+          - id: senate-2026-s3900-internet-access-and-sanctions-on-abusers
+            highlight: to facilitate the immediate expansion of open, uncensored internet access and civilian lines of communication for the people of Iran to communicate domestically and with the outside world
+          - id: rydzak-2020-shutdowns-cloak-abuses
+            highlight: shutdowns often act as invisibility cloaks for abuses by street-level security forces
+      - phrase: the relief most of them want
         quotes:
           - id: cissm-2025-sanctions-relief-required-in-any-deal
             highlight: with 83% saying it must be part of an agreement
-      - phrase: one study found that sanctions tend to make repression worse
+      - phrase: One study found that sanctions tend to make repression worse
         quotes:
           - id: peksen-2009-sanctions-worsen-human-rights
             highlight: economic sanctions worsen government respect for physical integrity rights, including freedom from disappearances, extra-judicial killings, torture, and political imprisonment
@@ -327,19 +299,10 @@ cards:
         quotes:
           - id: iaea-2026-cannot-verify-enriched-stock
             highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks
-      - phrase: dictatorships toppled by coups or invasions rarely become democracies
-        quotes:
-          - id: gwf-2014-coerced-breakdowns-rarely-bring-democracy
-            highlight: fewer than one in five coerced regime breakdowns result in democracy, while nearly three-quarters of non-coerced collapses do
-      - phrase: killed thousands of protesters
-        quotes:
-          - id: hrana-2026-protest-crackdown-deaths
-            highlight: "Protesters killed: 6,488"
     verification:
       status: verified
-      textHash: "512ba4340bb9"
+      textHash: "573fcd1d84f4"
       checkedAt: 2026-12-29
       notes:
-        - 'Round 4: the asks follow the holders'' words (Freedom House, the Ansari letter, HRW, S. 3900); the aim of change rather than collapse follows Youngs (Carnegie Europe) and Khatami. No single holder takes all of it: see the PR''s decisions.'
-        - 'Blind test: the three paragraphs of doubts are now one, with the uranium delay, the risk of refusal, the cost to ordinary Iranians and Peksen.'
-        - 'Argument review: no case was found of a government giving up a policy such as executing protesters for relief, and the text says so; the drug-law change came from pressure, not relief.'
+        - 'Asks follow Freedom House (prisoners, protest executions, no more internet shutdowns, sanctions on abusers), the Ansari letter, HRW and S. 3900; "treat other countries better" is dropped, as no holder conditions on it. The text says the main ask has no exact precedent.'
+        - 'Bombing is no longer argued; the conclusion argues only against toppling the government by force.'

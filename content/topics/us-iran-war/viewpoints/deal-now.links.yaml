@@ -10,31 +10,43 @@ position:
       date: "2026-04-20"
       url: "https://www.cfr.org/articles/an-open-for-open-hormuz-deal-could-break-the-iran-stalemate"
       words: "An “open for open” formula, under which both sides end their blockades of the strait, could offer a way out of the negotiating stalemate"
+      differs: "Asks only for the strait trade, and sets no nuclear terms."
     - who: "Kelsey Davenport and Daryl Kimball, Arms Control Association"
       name: "Arms Control Association"
       date: "2026-06"
       url: "https://www.armscontrol.org/node/15369"
       words: "A verifiable suspension on enrichment, combined with the dilution of the HEU stockpile, and limits on remaining low-enriched uranium stockpiles, would provide much greater assurance that Tehran could not quickly dash for a bomb"
+      differs: "Sets the nuclear terms but not the strait trade that comes first here."
     - who: "Jennifer Gavito, Atlantic Council"
       name: "Jennifer Gavito"
       date: "2026-11-25"
       url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
       words: "a mutual lifting of the blockade and restrictions on cargo transit through the Strait of Hormuz, accompanied by some sanctions relief and a gradual unfreezing of assets in exchange for moderate concessions on Iran’s nuclear program"
+      differs: "Asks only for \"moderate concessions\" on the nuclear program, less than this viewpoint's three conditions."
     - who: "Jeremy Ben-Ami, president of J Street"
       name: "Jeremy Ben-Ami"
       date: "2026-06"
       url: "https://jstreet.org/press-releases/j-street-responds-to-the-us-and-iran-reaching-an-agreement-to-end-the-war/"
       words: "Durable constraints on Iran’s nuclear activities can only be achieved through pragmatic and sustained diplomacy."
+      differs: "Calls for diplomacy but names no terms or sequence."
     - who: "Nicholas Hopton, Atlantic Council, former British ambassador to Iran"
       name: "Nicholas Hopton"
       date: "2026-11-25"
       url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
       words: "What’s needed is a Joint Comprehensive Plan of Action–Plus, which adds game-changing elements to the 2015 deal dismantled by Trump in his first term."
+      differs: "Asks for a stronger version of the 2015 deal, without the strait trade."
     - who: "Sina Azodi, George Washington University, in Foreign Policy"
       name: "Sina Azodi"
       date: "2026-05-19"
       url: "https://foreignpolicy.com/2026/05/19/iran-war-nuclear-deal-uranium-enrichment-negotiations-jcpoa-united-states/"
       words: "Iran could agree to pause enrichment-related activities for a mutually defined period in exchange for sanctions relief, before resuming a limited, closely monitored program under the supervision of the IAEA."
+      differs: "Lets Iran resume limited enrichment after the pause, and makes no strait trade."
+    - who: "Daisaku Higashi, Sophia University, Tokyo, in Al Jazeera"
+      name: "Daisaku Higashi"
+      date: "2026-12-01"
+      url: "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible"
+      words: "Iran would open the Strait of Hormuz immediately, allow IAEA inspectors to inspect its nuclear sites, and downgrade the highly enriched uranium over the course of several months or a year."
+      differs: "Lifts oil sanctions at once along with the blockade, and all sanctions within a year, with no limits lasting longer than the 2015 deal's."
   approvedDeviations:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
@@ -72,16 +84,25 @@ cards:
       notes:
         - 'Rebuilt (2026-12-28), at the editor''s request that the case state its stake: that an Iranian bomb would be very bad. Both claims are the quotes on the card. "Each new bomb in a region of rivals is one more that could be used" is the viewpoint''s own reasoning, not a sourced finding.'
         - 'Obama''s words are a US president''s judgment from 2012, and the crown prince''s a 2018 statement of intent; neither is a forecast that has been tested.'
-  - heading: The strikes set Iran back, but it could rebuild within a few years
+  - heading: The strikes held Iran back, but made a bomb more tempting
     visual:
-      cite: "#chart-time-to-a-weapon/set-back-but-within-reach"
-      kind: estimateRange
-      title: How long Iran would need to build a nuclear weapon
+      cite: "#quote-science-security-institute-2026-iaea-inspected-only-unaffected-sites,dawn-2026-araghchi-strikes-fuel-debate-on-treaty,cissm-2025-security-views-hardened-after-the-war"
+      kind: quotes
+      title: "What did the strikes do to Iran's path to a bomb?"
+      highlights:
+        science-security-institute-2026-iaea-inspected-only-unaffected-sites:
+          - before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months, it would need more than a year today
+        dawn-2026-araghchi-strikes-fuel-debate-on-treaty:
+          - two factors fuel domestic debate
+          - The attack on our nuclear sites in the recent war and Western silence over it, questioning membership;
+        cissm-2025-security-views-hardened-after-the-war:
+          - For the first time, a slim majority wanted to “develop both atomic bombs and nuclear power.”
     citations:
-      - phrase: most of Iran's highly enriched uranium is in tunnels at Isfahan
+      - phrase: experts thought Iran could build a bomb within months
+        claim: Before the 2025 strikes, Iran could have made its first nuclear weapon within months.
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
-            highlight: Director General Grossi stated after the June 2025 strikes that the IAEA believes that most of the HEU, but less than 70 percent of the stock, is located inside the Esfahan tunnel complex.
+            highlight: before the strikes, Iran could have made its first non-missile deliverable nuclear weapon within months
       - phrase: its centrifuges could have made enough 90% uranium for a bomb in under a week
         claim: Before the 2025 strikes, Iran could probably have made enough weapons-grade uranium for a bomb in under a week.
         quotes:
@@ -96,40 +117,51 @@ cards:
         quotes:
           - id: science-security-institute-2026-no-route-to-weapon-grade-uranium
             highlight: Iran has no identifiable route to produce weapon-grade uranium
+      - phrase: Estimates of how long it would now need to build a bomb run from 9 months to two and a half years
+        claim: "Since the 2026 strikes, published estimates of the time Iran would need to build a nuclear weapon run from 9 months to two and a half years."
+        quotes:
+          - id: fdd-2026-iran-9-12-months-from-weapon
+            highlight:
+              - U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
+              - Any realistic assessment accounting for all these setbacks would place the timeline at two and a half years at least, absent foreign assistance.
+      - phrase: Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons
+        claim: "In December 2026 Iran's foreign minister said the attack on Iran's nuclear sites fuels a debate inside Iran about leaving the treaty against the spread of nuclear weapons."
+        quotes:
+          - id: dawn-2026-araghchi-strikes-fuel-debate-on-treaty
+            highlight:
+              - two factors fuel domestic debate
+              - The attack on our nuclear sites in the recent war and Western silence over it, questioning membership;
+      - phrase: the killing of the Supreme Leader, who had banned nuclear weapons
+        claim: "Iran's foreign minister named the killing of the Supreme Leader, who had banned nuclear weapons, as the other cause of the debate."
+        quotes:
+          - id: dawn-2026-araghchi-strikes-fuel-debate-on-treaty
+            highlight: The martyrdom of our Leader, who had banned nuclear weapons by fatwa.
+      - phrase: 51.4% wanted atomic bombs as well as nuclear power
+        href: "#chart-rally-after-strikes/arms-support-jumped"
+      - phrase: That was up from 36.1% in 2022
+        href: "#chart-rally-after-strikes/bomb-support-was-already-rising"
+      - phrase: Most of that rise came before the strikes, as Iran and Israel attacked each other in 2024
+        href: "#chart-rally-after-strikes/bomb-support-was-already-rising"
+      - phrase: Iran's government says it remains committed to the treaty
+        claim: "Iran's foreign minister said in December 2026 that Iran remains committed to the treaty against the spread of nuclear weapons."
+        quotes:
+          - id: dawn-2026-araghchi-strikes-fuel-debate-on-treaty
+            highlight: We remain committed to the NPT
     verification:
       status: verified
-      textHash: "449fb06f99f0"
+      textHash: "405057f5ef50"
       checkedAt: 2026-12-29
       notes:
-        - 'Rewritten (2026-12-29, third round) in plainer words, at the editor''s request. "Under a week" is the Defense Intelligence Agency''s May 2025 judgment, as CRS reports it, of the time to make enough 90% uranium for one bomb. "Iran has built centrifuge plants before" is uncited: the inspectors chart on a later card shows the 18 years of secret work, including Natanz, that inspectors missed.'
-        - 'Revised (2026-12-28, second round): the US intelligence judgment that Iran meant to rebuild moved to the card on more bombing, where it is the evidence. "So Iran would need to build new ones" follows from the Institute''s "no identifiable route" in its known plants; it is the step''s reasoning, not a sourced finding.'
-        - 'Rebuilt (2026-12-28). The card now argues only that the strikes delayed Iran but left it able to rebuild. The editor asked for a visual that shows that on its face: the new chart of published estimates of the time to a first weapon, before and after the strikes, replaces the two quotes.'
-        - 'The estimates are all of time to a weapon, compared like with like. "Within months" is the Institute''s judgment looking back; "9 months" is US intelligence as FDD reports Reuters; "two and a half years" is FDD''s own floor. "Within a few years" in the heading covers that range.'
-        - 'The Institute''s "no identifiable route" to weapons-grade uranium is the strongest evidence against the card, and is kept, answered by the intelligence judgment that Iran meant to rebuild. That judgment predates the 2026 war; CRS (October 2026) says neither the US nor the IAEA has described evidence of covert enrichment.'
-        - '"Was in tunnels at Isfahan" is the IAEA head''s belief after June 2025, as the Institute reports it, "most … but less than 70 percent".'
-  - heading: More bombing could delay Iran again, but not stop it
+        - 'New (2026-12-29), from the editor''s new step. It merges the "held back" half of the old card "The strikes set Iran back, but it could rebuild within a few years" with evidence that a bomb is now more tempting. The tunnels-at-Isfahan sentence is cut: where the uranium is belongs to the next card.'
+        - 'Visual changed (2026-12-29, review): three quotes replace the rally-after-strikes chart, which showed only the "more tempting" half and itself marks that most of the rise in support came before the strikes. The quotes show both halves: the Institute (months to a weapon before the strikes, over a year now), the foreign minister (the attack fuels debate about leaving the treaty) and CISSM (a majority wanting the bomb for the first time). The poll numbers in the text still link to the chart.'
+        - 'Fairness: the text says most of the rise in support came before the strikes, and that Iran''s government still says it is committed to the treaty. It does not say Iran will build a bomb. "It may never decide to build a bomb" is the viewpoint''s own hedge, not a sourced finding.'
+        - 'Araghchi''s words come from the state broadcaster''s post as Dawn embeds it. "Questioning membership" is of the treaty, not a call for a bomb; the card says "a debate about staying in the treaty".'
+  - heading: Bombing can only delay a bomb, and only inspectors can show there isn't one
     visual:
-      cite: "#quote-odni-2026-iran-intended-to-recover-nuclear,belfer-2011-strikes-on-nuclear-sites-mixed-record"
-      kind: quotes
-      title: What has bombing done to nuclear programs?
-      highlights:
-        odni-2026-iran-intended-to-recover-nuclear:
-          - 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
-        belfer-2011-strikes-on-nuclear-sites-mixed-record:
-          - There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
-          - In our concluding section we show that many of the conditions that were conducive to past success are not present in the contemporary Iran case.
+      cite: "#chart-inspectors-record/inspectors-found-what-was-hidden,inspectors-missed-or-shut-out"
+      kind: periodTimeline
+      title: What nuclear inspectors have found, and missed
     citations:
-      - phrase: US intelligence judged that Iran set out to rebuild and kept inspectors out of key sites
-        claim: After the June 2025 strikes, US intelligence judged that Iran set out to rebuild its nuclear program and kept inspectors out.
-        quotes:
-          - id: odni-2026-iran-intended-to-recover-nuclear
-            highlight:
-              - 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
-      - phrase: Iran's president signed a law suspending its cooperation with the UN nuclear agency
-        claim: In July 2025 Iran's president signed a law suspending cooperation with the UN nuclear agency.
-        quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
-            highlight: On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
       - phrase: A study of 16 attacks on nuclear sites since 1942 found that they delayed programs only modestly
         claim: A study of 16 attacks on nuclear sites from 1942 to 2007 found that they delayed nuclear programs only modestly.
         quotes:
@@ -142,27 +174,33 @@ cards:
         quotes:
           - id: belfer-2011-strikes-on-nuclear-sites-mixed-record
             highlight: many of the conditions that were conducive to past success are not present in the contemporary Iran case
-    verification:
-      status: verified
-      textHash: "8930157899b9"
-      checkedAt: 2026-12-29
-      notes:
-        - 'Rebuilt (2026-12-28, second round), at the editor''s request that every quote back the claim by itself. The Osirak quote (about Iraq) and the highlight of the study''s scope sentence are gone. The card now rests on Iran itself (US intelligence: after the June 2025 strikes Iran set out to recover and refused IAEA access to key sites; the IAEA: Iran''s president signed a law suspending cooperation) and on Kreps and Fuhrmann''s finding, with their line that the conditions behind past successes are missing in Iran.'
-        - 'ODNI''s judgment describes Iran before the 2026 war ("Prior to Operation Epic Fury"); the card says "after the strikes of June 2025", which is when it applies.'
-        - 'New card (2026-12-28). The editor asked why a deal, rather than whatever else the US might do, and this card answers for more strikes. The other alternatives are argued by the cards on inspectors and on the blockade.'
-        - '"When Israel bombed Iraq''s reactor in 1981" is Osirak, which the Braut-Hegghammer abstract names in its title; the abstract says the attack "triggered a covert nuclear weapons program that did not previously exist". Kreps and Fuhrmann also find that strikes worked best "well before a nuclear threat was imminent", which cuts for the viewpoint here.'
-  - heading: Only inspectors can account for Iran's uranium and watch for rebuilding
-    visual:
-      cite: "#chart-inspectors-record/inspectors-found-what-was-hidden,inspectors-missed-or-shut-out"
-      kind: periodTimeline
-      title: What nuclear inspectors have found, and missed
-    citations:
+      - phrase: air wars alone cannot counter proliferation or eliminate a nuclear program
+        claim: A nuclear expert at the Council on Foreign Relations judges that air wars alone cannot end a nuclear program.
+        quotes:
+          - id: cfr-2026-air-wars-alone-cannot-end-programme
+            highlight: air wars alone cannot counter proliferation or eliminate a nuclear program
+      - phrase: Iran's president signed a law suspending cooperation with the UN nuclear agency
+        claim: In July 2025 Iran's president signed a law suspending cooperation with the UN nuclear agency.
+        quotes:
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: On 2 July 2025, the President of Iran signed into force a law suspending cooperation with the Agency.
+      - phrase: US intelligence judged that Iran meant to recover and kept inspectors out of key sites
+        claim: US intelligence judged that after the June 2025 strikes Iran intended to recover its nuclear program and refused inspectors access to key sites.
+        quotes:
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight:
+              - 'intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
+      - phrase: the US intelligence chief told Congress that Iran had made no effort to rebuild its enrichment since the strikes
+        claim: In March 2026 the US intelligence chief told Congress in writing that Iran had made no effort to rebuild its uranium enrichment since the June 2025 strikes.
+        quotes:
+          - id: al-jazeera-2026-gabbard-no-effort-to-rebuild-enrichment
+            highlight: There have been no efforts since then to try to rebuild their enrichment capability
       - phrase: Satellite images showed trucks at Isfahan and Fordow in the days before the 2025 strikes
         claim: Satellite images showed trucks at Iran's nuclear sites at Isfahan and Fordow in the days before the 2025 strikes.
         quotes:
           - id: npr-2025-trucks-at-fordow-and-isfahan-before-strikes
             highlight: The images show trucks at two key sites — Isfahan and Fordo.
-      - phrase: the UN agency's head says satellite images can only show so much
+      - phrase: The UN agency's head says satellite images can only show so much
         claim: The UN nuclear agency's head says satellite images can't confirm where Iran's uranium is, so inspectors must go back.
         quotes:
           - id: ap-2025-grossi-must-confirm-material-not-diverted
@@ -174,7 +212,7 @@ cards:
         quotes:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: The Agency has verified 432.9 kg of this 440.9 kg of uranium in the form of UF6 enriched up to 60% U-235.
-      - phrase: it found and removed what Iraq hid
+      - phrase: It found and removed what Iraq hid
         claim: In the 1990s, UN inspectors found and dismantled Iraq's secret nuclear weapons program.
         quotes:
           - id: iaea-2004-iraq-inspectors-uncovered-and-dismantled-programme
@@ -186,59 +224,49 @@ cards:
             highlight:
               - an installation destroyed by Israel in the Syrian Arab Republic (Syria) last September was a nuclear reactor
               - Analysis of the environmental samples taken from the Dair Alzour site carried out by a number of the Agency’s Network of Analytical Laboratories revealed a significant number of natural uranium particles.
-      - phrase: inspectors could also watch where Iran makes centrifuges and mines uranium
-        claim: Under the 2015 deal, inspectors watched the sites where Iran made centrifuges and mined uranium.
-        quotes:
-          - id: aca-2025-jcpoa-continuous-monitoring
-            highlight:
-              - For 25 years continuous monitoring of lran’s uranium mines and mills
-              - For 20 years continuous monitoring of lran’s centrifuge production facilities
-      - phrase: Inspectors see much less of any work on the bomb itself
-        claim: The UN nuclear agency has little power to look into work on a bomb that doesn't involve nuclear material.
-        quotes:
-          - id: crs-2026-iaea-limited-authority-over-weaponization
-            highlight: The IAEA has limited authority to investigate nuclear weapons development activity that does not involve nuclear material.
-    verification:
-      status: verified
-      textHash: "6b39c8b7fc00"
-      checkedAt: 2026-12-29
-      notes:
-        - 'Visual rebuilt (2026-12-28, second round): the timeline of events became a row per country, with a one-line verdict and an opening detail on what inspectors found, missed and what came of it. The start of the 2015 deal''s verified period (January 2016) and inspectors'' return to Iraq (November 2002) are dated from general record, not from a quote; each period''s finding is quoted.'
-        - 'Rebuilt (2026-12-28), on the editor''s questions: can inspectors find the uranium, is there another way, which steps to a bomb can they watch, and have they worked before? The card now argues both halves: that nothing from outside can confirm the stock, and that inspectors can. The timeline of what inspectors have found and missed replaces the timeline of access in Iran.'
-        - 'Strongest evidence against, for the editor: the CIA director said in 2025 that most of the uranium "most likely remains buried under the rubble at Isfahan and Fordo", and the IAEA''s own view is that the stocks were not moved off their sites, though perhaps within them. That is a judgment from imagery, which the IAEA head says cannot confirm the material is not diverted; the card says "can''t be sure", not that it was moved.'
-        - 'Limits the card does not hide but leaves to the timeline: inspectors missed Iraq''s and Iran''s secret programs when they could visit only declared sites, and North Korea expelled them. An Uppsala centre notes that renewed inspections alone may not "reconstruct what happened during the verification gap"; "account for" is meant as finding what is there now, and the editor may want that said.'
-        - '"Without the uranium there is no bomb" is the step''s reasoning, resting on the CRS line that the IAEA''s authority over weapon work is limited where no nuclear material is involved.'
-  - heading: Deals with inspectors have stopped nuclear programs before
-    visual:
-      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      kind: series
-      title: Iran's enriched-uranium stock
-    citations:
-      - phrase: Its stock stayed under the agreed limit until about a year after the US left
-        href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      - phrase: They visited every site they needed to
-        claim: Under the 2015 deal, inspectors visited every site in Iran they needed to.
-        quotes:
-          - id: iaea-2018-within-jcpoa-limits
-            highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
-      - phrase: Iraq's program ended when it had to accept intensive inspections
+      - phrase: Iraq's program ended in 1991 when it had to accept intensive inspections
         claim: "Iraq's nuclear weapons program ended in 1991, when it had to accept intensive inspections."
         quotes:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
             highlight: Iraq’s pursuit ended in 1991, when in the aftermath of the first Gulf War it was forced to give up its mass destruction capabilities and submit to an intensive verification regime.
-      - phrase: Libya gave up its weapons programs and let inspectors in
+      - phrase: Libya gave up its weapons programs in 2003 and let inspectors in
         claim: "In 2003, Libya gave up its weapons programs and let inspectors in."
         quotes:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
             highlight: Libya returned to no activity in 2003, when Libya announced that it was abandoning its weapons of mass destruction programs and allowing international inspections.
+      - phrase: Under the 2015 deal, inspectors visited every site in Iran they needed to
+        claim: Under the 2015 deal, inspectors visited every site in Iran they needed to.
+        quotes:
+          - id: iaea-2018-within-jcpoa-limits
+            highlight: has conducted complementary accesses under the Additional Protocol to all the sites and locations in Iran which it needed to visit.
+      - phrase: They missed Iraq's and Iran's secret work when they could visit only declared sites
+        href: "#chart-inspectors-record/inspectors-missed-or-shut-out"
+      - phrase: They see much less of any work on the bomb itself
+        claim: The UN nuclear agency has little power to look into work on a bomb that doesn't involve nuclear material.
+        quotes:
+          - id: crs-2026-iaea-limited-authority-over-weaponization
+            highlight: The IAEA has limited authority to investigate nuclear weapons development activity that does not involve nuclear material.
+      - phrase: it has survived one change in regime, it can survive another
+        claim: "A British defence institute warns that Iran's nuclear program began before the Islamic Republic and could survive a change of government."
+        quotes:
+          - id: rusi-2026-programme-survived-one-regime-change
+            highlight:
+              - Iran’s nuclear programme predates the Islamic Republic by some time, having been initially pursued by Imperial Iran
+              - it has survived one change in regime, it can survive another
+      - phrase: Saudi Arabia has said it would follow as soon as possible
+        claim: Saudi Arabia's crown prince said in 2018 that if Iran built a nuclear bomb Saudi Arabia would follow as soon as possible.
+        quotes:
+          - id: al-jazeera-2018-saudi-would-follow-iran-bomb
+            highlight: if Iran developed a nuclear bomb, we will follow suit as soon as possible
     verification:
       status: verified
-      textHash: "8e3f4f1c6c73"
+      textHash: "80da2713e696"
       checkedAt: 2026-12-29
       notes:
-        - 'Rebuilt (2026-12-28). The editor found the old card off its point: it ended on Iran''s hidden material and a study of what makes countries give up. Both are cut, along with Libya''s 20 years of sanctions, so the card argues only that deals with inspectors have worked. Iraq is added from the same Bleek paper.'
-        - 'Cut, for the editor: Iran kept material from its old secret program at Turquzabad until 2018, which the inspectors of the time did not find. It is the strongest fact against this card, and the card on inspectors now carries the limits of inspection.'
-        - 'Iraq''s inspections followed a lost war, not a deal; the text says it "had to accept" them.'
+        - 'New (2026-12-29), from the editor''s new step. It merges the old cards "More bombing could delay Iran again, but not stop it", "Only inspectors can account for Iran''s uranium and watch for rebuilding" and "Deals with inspectors have stopped nuclear programs before". It answers each alternative: more strikes (Kreps and Fuhrmann; Dumbacher), regime change (RUSI), and living with a bomb (the Saudi pledge, from the first card).'
+        - 'Conflict fixed: the old card said US intelligence judged Iran "set out to rebuild". The 2026 threat assessment says Iran was "intending to try to recover", while Gabbard''s written testimony that month says there were "no efforts since then to try to rebuild their enrichment capability". The card now states both: intent to recover, no effort yet to rebuild enrichment.'
+        - 'Strongest evidence against, for the editor: inspectors missed Iraq''s and Iran''s secret work when limited to declared sites (conceded in the text and shown on the chart); Carnegie (May 2026) doubts Iran will ever give the access it gave under the 2015 deal. The regime-change answer rests on one institute''s judgment and on the poll in the previous card; no source shows a successor government would build a bomb.'
+        - 'Iraq''s inspections followed a lost war, not a deal; the text says it "had to accept" them. "Without enriched uranium Iran can''t build one" is the step''s reasoning.'
   - heading: The blockade gives the US something to trade
     visual:
       cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed,sanctions-left-a-trickle"

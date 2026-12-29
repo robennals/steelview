@@ -7,6 +7,7 @@ quote: |-
   Iran, Islamic Rep. | 2017 | 3.02685468694025
   Iran, Islamic Rep. | 2016 | 8.8150866425182
   Iran, Islamic Rep. | 2015 | -1.42488493937503
+quoteUnit: '%'
 stance: supports
 title: "World Development Indicators: GDP growth (annual %), Iran"
 url: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IR

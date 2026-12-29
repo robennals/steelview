@@ -1,0 +1,440 @@
+# The agent's half of this viewpoint: which phrase of the text cites which
+# data, the chart each card shows, and whether each passage has been checked
+# against its evidence. The text itself is in the .md file beside this one.
+# Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
+position:
+  asks: "End the war now: stop the strikes and lift the blockade of Iran's ports without waiting for a deal, then seek a deal that brings inspectors back."
+  holders:
+    - who: "Sen. Tim Kaine (D-Va.), statement on the day the war began"
+      name: "Sen. Tim Kaine"
+      date: "2026-02-28"
+      url: "https://www.kaine.senate.gov/press-releases/kaine-statement-on-trumps-illegal-war-with-iran"
+      words: "we had a diplomatic agreement with Iran that was keeping its nuclear program in check, until he ripped it up during his first term? … These strikes are a colossal mistake"
+      differs: "Spoke on the first day of the war and asked the Senate to vote on his War Powers Resolution, not for a plan to end it. He says nothing about the blockade, which came later."
+    - who: "Rep. Thomas Massie (R-Ky.), in posts on X reported by Newsweek"
+      name: "Rep. Thomas Massie"
+      date: "2026-08-08"
+      url: "https://www.newsweek.com/thomas-massie-iran-war-trump-biggest-most-costly-blunder-12301765"
+      words: "starting a war in the Middle East will prove to be the biggest and most costly blunder … those insults and injuries pale in comparison to the diminished standing of our great country among the world. We should walk away from this now."
+      differs: "Argues from the war's cost and America's standing, not from what the war did inside Iran."
+    - who: "Rep. Ro Khanna (D-Calif.), letter to the President"
+      name: "Rep. Ro Khanna"
+      date: "2026-07-29"
+      url: "https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/ranking-member-khanna-warns-renewed-iran-war-weakens-us-national-security"
+      words: "This war of choice has been a self-inflicted disaster … This conflict must end through tough diplomacy backed by a global coalition of allies and partners, not extortion and blunt force."
+      differs: "Wants the war ended through diplomacy with allies, and does not say whether to lift the blockade without a deal."
+    - who: "Stephen M. Walt, Harvard Kennedy School, in Foreign Policy"
+      name: "Stephen Walt"
+      date: "2026-05-28"
+      url: "https://foreignpolicy.com/2026/05/28/trump-iran-war-mistake-admit/"
+      words: "Israel and the United States made a colossal blunder when they started the war. … It would be better for everyone if he'd just admit that he screwed up and move on."
+      differs: "Asks the President to admit the war was a mistake; he sets out no plan for the blockade."
+    - who: "Rep. Jason Crow (D-Colo.), on his amendment to cut off funds for the war, including the naval blockade"
+      name: "Rep. Jason Crow"
+      date: "2026-12-14"
+      url: "https://www.jns.org/news/u-s-news/colorado-dem-calls-for-end-to-iran-war"
+      words: "cuts off funding and provides a framework to responsibly bring our men and women home, to counter Iranian aggression, to make sure we set ourselves on an enduring path to prevent Iran from having a nuclear weapon"
+    - who: "Nate Swanson, Atlantic Council, former National Security Council director for Iran, in Foreign Policy"
+      name: "Nate Swanson"
+      date: "2026-12-10"
+      url: "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/"
+      words: "The time has come for Congress to end the war and blockade, with or without a deal."
+    - who: "Trita Parsi, Quincy Institute for Responsible Statecraft, on Democracy Now!"
+      name: "Trita Parsi"
+      date: "2026-07-09"
+      url: "https://democracynow.org/2026/7/9/iran_trita_parsi"
+      words: "both countries are in dire need of an end to this war. … That type of an effort of isolating Iran only leads to a war."
+      differs: "Hopes the talks lead to a broad settlement and \"a completely different relationship\" with Iran; he does not say to lift the blockade without a deal."
+    - who: "Adam Gallagher, Defense Priorities"
+      name: "Adam Gallagher"
+      date: "2026-07-15"
+      url: "https://www.defensepriorities.org/opinion/its-time-to-walk-away-from-the-iran-war/"
+      words: "If the ceasefire is dead and negotiations are at an impasse, then the U.S. should walk away from this pointless war, not double down on it. Trump should declare victory and be done with it."
+      differs: "Opposed bringing back the blockade in July. He frames leaving as declaring victory."
+    - who: "David Vine, anthropologist and writer on US bases, in The Nation"
+      name: "David Vine"
+      date: "2026-07-30"
+      url: "https://www.thenation.com/article/politics/us-military-bases-middle-east-iran-war-foreign-policy-withdrawal/"
+      words: "we should demand an end to US bases in the Middle East as part of ending the conflict"
+      differs: "Also wants US bases in the Middle East closed."
+  textHash: "eccf696440d0"
+summary:
+  verification:
+    status: verified
+    textHash: "05baff742e4f"
+    checkedAt: 2026-12-29
+    notes:
+      - 'Each claim is carried by a card: the program (card 1), harder men (card 3), the strait (card 5), lives and money (card 6), the ask (card 8).'
+cards:
+  - heading: Iran's programme grew after each attack, and stayed in check under the 2015 deal
+    visual:
+      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance,enrichment-stepped-up-after-attacks"
+      kind: series
+      title: "Iran's enriched-uranium stock"
+    citations:
+      - phrase: It stayed under the deal's limit until about a year after the US left in 2018
+        href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
+      - phrase: After sabotage at its Natanz plant, Iran built a larger centrifuge hall
+        claim: After sabotage at Natanz in 2020, Iran built a larger centrifuge hall.
+        quotes:
+          - id: aca-2023-attacks-and-enrichment-steps
+            highlight:
+              - "July 2, 2020: An explosion is reported at the Natanz enrichment facility."
+              - "“due to the sabotage, it was decided to build a more modern, larger and more comprehensive hall.”"
+      - phrase: After its top nuclear scientist was killed, it passed a law to enrich to 20%
+        claim: After its top nuclear scientist was killed in 2020, Iran passed a law to enrich uranium to 20%.
+        quotes:
+          - id: aca-2023-attacks-and-enrichment-steps
+            highlight:
+              - "November 27, 2020: Iranian nuclear scientist Mohsen Fakhrizadeh is assassinated near Tehran."
+              - "December 2, 2020: Iran's Guardian Council approves legislation mandating the Atomic Energy Organization of Iran to increase enrichment levels to 20 percent"
+      - phrase: Two days after another attack on Natanz, Iran began moving to 60% "in response"
+        claim: Two days after the April 2021 attack on Natanz, Iran began moving to 60% enrichment in response.
+        quotes:
+          - id: aca-2023-attacks-and-enrichment-steps
+            highlight:
+              - "April 11, 2021: An act of sabotage damages the power supply for Iran’s primary uranium enrichment facility at Natanz."
+              - "April 13, 2021: Iran notifies the International Atomic Energy Agency that it has begun to boost enrichment levels to 60 percent uranium-235 at the Natanz facility using IR-6 centrifuges in response to the April 11 attack."
+      - phrase: After the strikes, Iran kept inspectors out of key sites. US intelligence judged it meant to rebuild
+        claim: After the 2025 strikes, US intelligence judged that Iran meant to rebuild and kept inspectors out of key sites.
+        quotes:
+          - id: odni-2026-iran-intended-to-recover-nuclear
+            highlight: intending to try to recover from the devastation of its nuclear infrastructure sustained during the 12-Day War, and refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities
+      - phrase: the deal's limits were temporary
+        claim: The 2015 deal's limits on Iran's enrichment ran for 10 to 15 years.
+        quotes:
+          - id: aca-2025-jcpoa-centrifuge-enrichment-stockpile-caps
+            highlight:
+              - For 10 years operating centrifuges reduced to 5,060 IR-1 machines
+              - For 15 years the stockpile is kept under 300 kilograms of 3.67 percent enriched uranium
+    verification:
+      status: verified
+      textHash: "68c2c8411fe9"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Visual: the IAEA stock series, with four events added for this card (the 2020 Natanz sabotage, the Fakhrizadeh killing, 20% enrichment, the April 2021 Natanz attack) and an observation, enrichment-stepped-up-after-attacks.'
+        - '"Each attack" holds for 2020 and 2021, where Iran named or answered each attack with a step up. For 2025 the evidence is weaker: the stock has not been measured since June 2025, so the card says only that Iran kept inspectors out and meant to rebuild (US intelligence). The editor may prefer "after attacks" to "after each attack".'
+        - 'The chart shows the stock rising fast from mid-2019, after the US left the deal and before the 2020 attacks. The card does not hide that: the heading''s second half is the deal, and the stock stayed under the limit while it held.'
+        - 'Concession kept short: the limits were temporary (10 years on centrifuges, 15 on the stock).'
+        - 'US spelling: the editor''s heading has "programme"; the topic uses US English ("program") elsewhere, including this card''s text.'
+  - heading: The bombs fell just as the mediator said a deal was within reach
+    visual:
+      cite: "#quote-middle-east-eye-2026-busaidi-dismayed-deal-within-reach,al-jazeera-2026-peace-within-reach-zero-stockpile,iaea-2026-grossi-attended-geneva-talks"
+      kind: quotes
+      title: What the sources say
+      highlights:
+        iaea-2026-grossi-attended-geneva-talks:
+          - The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva
+          - On 28 February 2026, the United States of America and Israel launched further military attacks on Iran
+    citations:
+      - phrase: Oman's foreign minister was the go-between in the US–Iran talks
+        claim: Oman's foreign minister was a main mediator in the 2026 US–Iran talks.
+        quotes:
+          - id: middle-east-eye-2026-busaidi-dismayed-deal-within-reach
+            highlight: Busaidi was one of the main mediators in the talks between Iran and the Trump administration.
+      - phrase: On the evening of 27 February 2026, he said "a peace deal is within our reach". The US and Israel began bombing the next morning
+        claim: Hours after Oman's mediator said a peace deal was within reach, the US and Israel attacked Iran.
+        quotes:
+          - id: middle-east-eye-2026-busaidi-dismayed-deal-within-reach
+            highlight:
+              - On Friday evening, he told CBS news that he was confident “a peace deal is within our reach".
+              - Hours later, the US and Israel launched their joint attacks.
+          - id: hengaw-2026-war-began-28-february
+            highlight: The war began on the morning of Saturday, February 28, 2026
+      - phrase: He said Iran had agreed it "will never ever have nuclear material that will create a bomb"
+        claim: Oman's mediator said in February 2026 that Iran had agreed never to have nuclear material for a bomb.
+        quotes:
+          - id: al-jazeera-2026-peace-within-reach-zero-stockpile
+            highlight: “The single most important achievement, I believe, is the agreement that Iran will never ever have nuclear material that will create a bomb,” he said.
+      - phrase: There would be "full and comprehensive verification" by the UN's nuclear agency, whose head had advised at the talks
+        claim: The deal Oman described included full verification by the UN nuclear agency, whose head advised at the talks.
+        quotes:
+          - id: al-jazeera-2026-peace-within-reach-zero-stockpile
+            highlight: There would also be “full and comprehensive verification by the IAEA [International Atomic Energy Agency]”, he said
+          - id: iaea-2026-grossi-attended-geneva-talks
+            highlight: The Director General was in attendance at the indirect negotiations between the United States of America and Iran that took place on 17 and 26 February 2026 in Geneva, in which he provided advice on issues relevant to the verification of Iran’s nuclear programme.
+      - phrase: the President said that day he was "not exactly happy" with how Iran was negotiating
+        claim: The day before the strikes, the President said he was not happy with how Iran was negotiating.
+        quotes:
+          - id: al-jazeera-2026-peace-within-reach-zero-stockpile
+            highlight: “We’re not exactly happy with the way they’re negotiating,” Trump told reporters in Washington
+      - phrase: Asked whether the talks had done enough to stop an attack, the minister said only "I hope so"
+        claim: Asked whether the talks had done enough to stop a US attack, Oman's mediator said only that he hoped so.
+        quotes:
+          - id: al-jazeera-2026-peace-within-reach-zero-stockpile
+            highlight: Asked if he thought enough ground was covered in the most recent talks in Geneva to hold off a US attack on Iran, the minister said, “I hope so.”
+    verification:
+      status: verified
+      textHash: "5bffcdee2c3b"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Visual: a card of quotes. The mediator''s words and their timing are the evidence, and no chart can show them. The IAEA quote shows the agency''s head at the Geneva talks and the attacks two days later.'
+        - 'The mediator spoke on Friday 27 February (CBS, "Face the Nation" interview, reported by Al Jazeera and Middle East Eye); the war began on the morning of Saturday 28 February.'
+        - 'Concessions in the text: the President''s doubts about the talks, and the mediator''s own hedge ("I hope so"). Left out: that diplomacy went on after the strikes (the June memorandum), which belongs to the conclusion''s argument that a deal is still possible.'
+        - 'That Iran''s offer "answered the main fear about its uranium" is the viewpoint''s reading of the mediator''s account. Iran''s side of the offer is known only through him.'
+  - heading: The war handed power to Iran's generals and hardest-line clerics
+    visual:
+      cite: "#chart-rally-after-strikes/arms-support-jumped,bomb-support-was-already-rising"
+      kind: series
+      title: Iranian views on arms and the regime, before and after the strikes
+    citations:
+      - phrase: The strikes of February 2026 killed Iran's Supreme Leader and much of its leadership
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: Khamenei’s father and much of the highest echelons were killed in the bombing campaign launched by the U.S. and Israel on Feb. 28.
+      - phrase: His son took his place and a general now heads the Revolutionary Guards
+        claim: After the 2026 strikes, Ali Khamenei's son became Supreme Leader and General Ahmad Vahidi was confirmed as head of the Revolutionary Guards.
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight:
+              - the supreme leader, Ayatollah Mojtaba Khamenei
+              - Brig. Gen. Ahmad Vahidi, 68, was confirmed as head of the Guard
+      - phrase: A cleric who led the 2009 crackdown on protests runs the Guards' street militia
+        claim: Since August 2026 Iran's Basij militia has been led by a hard-line cleric who led a 2009 crackdown on protests.
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: That post went to Hossein Taeb, a hard-line cleric and longtime intelligence chief who led one of the first major crackdowns on protests, in 2009.
+      - phrase: AP found the leadership had "coalesced around a hard core of military generals and clerics"
+        claim: In August 2026 AP reported that Iran's leadership had coalesced around generals and clerics.
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
+      - phrase: After the 2025 strikes, a phone poll found record support for Iran's missiles
+        href: "#chart-rally-after-strikes/arms-support-jumped"
+      - phrase: For the first time a slim majority wanted the bomb, up from 36% in 2022
+        claim: In October 2025 a slim majority of Iranians wanted atomic bombs as well as nuclear power, up from 36% in 2022.
+        quotes:
+          - id: cissm-2025-security-views-hardened-after-the-war
+            highlight:
+              - For the first time, a slim majority wanted to “develop both atomic bombs and nuclear power.”
+              - which was only 36% as recently as 2022, went above 50% for the first time
+      - phrase: After the 2026 strikes, an unreviewed study found that protest turned toward rallies for the government
+        claim: A study not yet peer-reviewed found that protest in Iran turned toward pro-government rallies after the 2026 strikes.
+        quotes:
+          - id: nber-2026-strikes-turned-protest-pro-government
+            highlight:
+              - Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
+              - a sharp reorientation from anti-government to pro-government mobilization
+      - phrase: President Pezeshkian still argues for a deal
+        claim: In August 2026 President Pezeshkian was still calling for a negotiated end to the war.
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: President Masoud Pezeshkian is one of the most prominent voices still calling for a negotiated solution.
+      - phrase: the posts that command force have gone to hard-liners
+        claim: By August 2026 Iran's top military posts had gone to hard-liners.
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight:
+              - formally set Iran’s new senior leadership, including top military posts
+              - That post went to Hossein Taeb, a hard-line cleric
+    verification:
+      status: verified
+      textHash: "8c955be9c5d1"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Visual: the CISSM phone-poll chart (rally-after-strikes), as the editor asked. It shows public support for missiles and the bomb at record highs after the 2025 strikes, with the bomb line already rising from 2022. The leadership change itself has no chart: it rests on the AP report.'
+        - 'Hostile reader: Gallup found approval of Iran''s leadership at a record-low 34% in August 2026, after the crackdown and the second war (on the same chart''s other reading). The card does not claim the rulers became more popular, only that power went to harder men and that Iranians backed arms.'
+        - 'The NBER study is a working paper, and the text says it has not been reviewed. GAMAAN''s online polls are left out, as the editor asked.'
+        - 'Cut: the IISS analyst''s "hard core people are being pulled into the inner circle"; Kpler''s "greater influence for officials associated with a tougher stance". The AP sentence makes the same point.'
+  - heading: The war gave Iran's rulers cover to crush dissent
+    visual:
+      cite: "#chart-hrana-monthly-series/political-executions-peaked-april-may,january-protest-executions"
+      kind: series
+      title: Executions per month in Iran
+    citations:
+      - phrase: Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death
+        claim: After the June 2025 war, Iran's head of the judiciary said people who "had cooperated with Israel" faced heavy punishment, including death.
+        quotes:
+          - id: amnesty-2025-20000-arrested-after-june-war
+            highlight: Gholamhossein Mohseni Eje’i, the Head of the Judiciary, announced on 22 July that heavy punishments, including the death penalty, awaited people who he said “had cooperated with Israel.”
+      - phrase: Police said they had arrested about 21,000 people
+        claim: Iran's police said about 21,000 people were arrested after the June 2025 war.
+        quotes:
+          - id: amnesty-2025-20000-arrested-after-june-war
+            highlight: In an 12 August statement, Saeed Montazer Al-Mahdi, spokesperson for the police, announced that about 21,000 people had been arrested.
+      - phrase: Before the 2026 strikes such executions ran at 0 to 4 a month. After them they rose sharply. They peaked in April and May
+        href: "#chart-hrana-monthly-series/political-executions-peaked-april-may"
+      - phrase: In the year to October 2026 there were 69, up from 43 the year before
+        claim: HRANA recorded 69 executions on political and security charges in Iran in the year to October 2026, up from 43 the year before.
+        quotes:
+          - id: hrana-2026-executions-by-month
+            highlight: Political and security-related executions | 69 | 43
+      - phrase: Executions for other crimes fell for a time when the bombing began
+        href: "#chart-hrana-monthly-series/executions-fell-in-first-war-months"
+      - phrase: Half were tied to the January protests
+        claim: Half of Iran's political executions from October 2025 to October 2026 were tied to the January 2026 protests.
+        quotes:
+          - id: hrana-2026-executions-by-month
+            highlight: 35 people (51% of all political and security-related executions) were executed in connection with the January 2026 (Dey 1404) protests.
+      - phrase: Security forces killed thousands of protesters in January 2026
+        claim: Iran's security forces killed thousands of protesters in the crackdown of December 2025 to February 2026.
+        quotes:
+          - id: hrana-2026-protest-crackdown-deaths
+            highlight: "Protesters killed: 6,488"
+      - phrase: nearly all the executions of those protesters came after the war began
+        claim: Nearly all executions tied to Iran's January 2026 protests came after the war began on 28 February.
+        quotes:
+          - id: hrana-2026-executions-by-month
+            highlight:
+              - 35 people (51% of all political and security-related executions) were executed in connection with the January 2026 (Dey 1404) protests.
+              - January 2026 | 4
+              - February 2026 | 0
+    verification:
+      status: verified
+      textHash: "bce645e45921"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Review 2026-12-29: the card now leads with political executions, the strongest sign that the war gave cover to repression. They are not the drug cases the editor sees as a weak measure. Context over time: 0–4 a month before the war against 8–15 after, and HRANA''s yearly count of 69 against 43 the year before (from its summary table, added to the quote). No longer yearly series of political executions was found: HRANA''s site refused fetches and IHRNGO''s report is too large to fetch.'
+        - 'Visual: HRANA''s monthly series, opened at its political-executions reading: 0–4 a month before the war, 8 in March, 14 in April, 15 in May. It covers only HRANA''s latest reporting year (from October 2025), so it shows five months before the war; no longer monthly series of political executions was found in the topic. HRANA''s earlier annual reports may give yearly political counts: a gap to fill.'
+        - '"Nearly all" is derived: of the 35 executions HRANA ties to the January protests, at most 4 can have come before the war (4 political executions in January, none in February; October to December 2025 came before the protests).'
+        - 'Concessions: the January 2026 crackdown, the deadliest, came before this war (HRANA: 6,488 protesters killed). The chart''s other reading shows total executions, mostly not political, fell sharply when the bombing began; the text does not claim executions overall rose.'
+        - 'Cut: the 2025 executions on spying charges (at least nine), and NPR''s Ghaemi on dissent treated as a capital crime, not fetched. The 21,000 arrests are the police''s own figure; Amnesty and HRW counted over 20,000.'
+  - heading: Iran closed the Strait of Hormuz only once the war began
+    visual:
+      cite: "#chart-hormuz-transits-series/traffic-held-through-2025-strikes,hormuz-traffic-near-zero"
+      kind: series
+      title: Ships passing through the Strait of Hormuz
+    citations:
+      - phrase: About a fifth of the world's oil passes through it
+        claim: Oil equal to about a fifth of world consumption passed through the Strait of Hormuz in 2024.
+        quotes:
+          - id: eia-2025-hormuz-carries-20-percent-of-oil
+            highlight: In 2024, oil flow through the strait averaged 20 million barrels per day (b/d), or the equivalent of about 20% of global petroleum liquids consumption.
+      - phrase: Ships kept sailing through the strikes of June 2025
+        href: "#chart-hormuz-transits-series/traffic-held-through-2025-strikes"
+      - phrase: Iran's parliament voted to close the strait then, but left the final decision to the country's security council
+        claim: In June 2025 Iran's parliament voted to close the Strait of Hormuz but left the decision to the security council.
+        quotes:
+          - id: gulf-news-2025-parliament-backs-hormuz-closure
+            highlight:
+              - Iran’s parliament voted on Sunday to approve a motion calling for the closure of the Strait of Hormuz
+              - The Supreme National Security Council must make the final decision on whether to close the Strait of Hormuz after the parliament approved the measure.
+      - phrase: it was Iran that chose to attack neutral ships
+        claim: Iran attacked neutral ships in the Strait of Hormuz in 2026.
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - Iran attacked a neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026.
+              - Following another Iranian attack against a neutral-flagged commercial vessel on June 27, 2026
+      - phrase: Iran's security council says the strait will stay closed until the US "corrects its behavior"
+        claim: In August 2026 Iran's security council said the strait would stay closed until the US "corrects its behavior".
+        quotes:
+          - id: newsweek-2026-iran-strait-closed-until-us-corrects
+            highlight: Mohammad Bagher Zolghadr, secretary of Iran’s Supreme National Security Council, said Saturday the strategically important waterway would remain closed until Washington "corrects its behavior."
+    verification:
+      status: verified
+      textHash: "ef180abf7bf2"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Visual: the PortWatch series, moved to charts/, with two events added (the June 2025 strikes and the parliament vote) and an observation, traffic-held-through-2025-strikes. The monthly average was about 102 ships a day in June 2025, much as in April and May, and 3 in March 2026.'
+        - 'Concession: Iran, not the US, chose to attack ships, and the card says so. It answers that Iran itself ties the strait to the war. Left out: US escorts have got some ships through (CENTCOM), which the chart''s own observation covers, and that ship-tracking undercounts since February 2026.'
+        - 'The vetting report warned that "excuse" would undercut the case; the editor''s heading avoids it, and so does the text.'
+  - heading: The war has cost 25 American lives and $47 billion so far
+    visual:
+      cite: "#chart-war-costs-to-americans/lives-and-billions"
+      kind: keyFigures
+      title: "The Iran war's cost to Americans"
+    citations:
+      - phrase: By the Pentagon's count in late December, 25 US service members have died in the war. Eleven of them died in hostile action
+        claim: By 21 December 2026 the Defense Department recorded 25 US deaths in the Iran war, 11 of them hostile.
+        quotes:
+          - id: dod-2026-us-casualties-by-category-december
+            highlight:
+              - '"total":"15", "casualty_CATEGORIES":"TOTAL DEATHS"'
+              - '"total":"8", "casualty_CATEGORIES":"TOTAL NON-HOSTILE DEATHS"'
+              - '"total":"10", "casualty_CATEGORIES":"TOTAL DEATHS"'
+              - '"total":"4", "casualty_CATEGORIES":"TOTAL HOSTILE DEATHS"'
+              - '"extractionDate":"December 21, 2026"'
+          - id: task-purpose-2026-865-us-wounded
+            highlight: "This summer the Pentagon split deaths and injuries in the war into two separate categories: one for Operation Epic Fury and one listed as 'overseas operations,' covering casualties since July."
+      - phrase: The Pentagon puts the war's cost at $47.1 billion, nearly twice its figure in April
+        claim: The Pentagon's estimate of the war's cost rose from $25 billion in April 2026 to $47.1 billion in October.
+        quotes:
+          - id: ap-2026-war-cost-47-billion
+            highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.
+          - id: npr-2026-war-cost-25-billion
+            highlight: Twenty-five billion dollars - that's how much the Pentagon estimates the war with Iran is costing.
+      - phrase: Congress's budget office expects each further month of fighting to add $2–3 billion
+        claim: CBO estimates each further month of the Iran war would cost $2 billion to $3 billion.
+        quotes:
+          - id: cbo-2026-war-cost-dod-38-billion
+            highlight: if the level of violence remained as low as it was in May and June, an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.
+      - phrase: The price of gas rose by about half by May. It has fallen back since, but is still higher than before the war
+        claim: US gas prices rose by about half from February to May 2026 and in December were still above their prewar level.
+        quotes:
+          - id: eia-2026-gasoline-price-weekly-december
+            highlight:
+              - 2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
+              - 2026-May | 05/04 | 4.452 | 05/11 | 4.500 | 05/18 | 4.490 | 05/25 | 4.475 |  |
+              - 2026-Dec | 12/07 | 3.464 | 12/14 | 3.393 | 12/21 | 3.324 | 12/28 | 3.318 |  |
+    verification:
+      status: verified
+      textHash: "c65d91b78948"
+      checkedAt: 2026-12-29
+      notes:
+        - 'The Defense Department''s casualty database, extracted 21 December 2026, records 25 deaths (15 under Epic Fury, 10 under Overseas Operations; 11 hostile, 14 non-hostile) and 888 wounded. Heading, text and chart all give 25. Review 2026-12-29: the two death totals (15 and 10) re-checked live against the DCAS API.'
+        - '$47.1 billion is still the latest Pentagon figure (to 16 October, reported 28–29 October); no later one was found.'
+        - 'Visual: a new keyFigures chart (war-costs-to-americans) with the four costs side by side: deaths, wounded, the Pentagon''s cost and the pump price, each with its comparison. It replaces three cards of "Not our war" (cost, gas, deaths), which each had a chart of its own.'
+        - 'Gas has fallen back a long way: $2.94 before the war, $4.50 at the May peak, $3.32 in the week to 28 December. The text says it is "still higher", which is true but small; it no longer says over a dollar more.'
+        - 'Left out: these costs are a small fraction of Iraq''s (extra chart war-costs-for-scale); and the US casualty series in charts/ still stops at 28 October.'
+  - heading: Bombing a country has rarely left it freer or friendlier
+    visual:
+      cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,negotiated-endings-did-best"
+      kind: barChart
+      title: What followed the fall of a dictatorship
+    citations:
+      - phrase: The President hoped this war would topple Iran's rulers
+        claim: The President's early hope in the 2026 war was to topple Iran's government.
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: U.S. President Donald Trump’s initial hopes of toppling the Islamic Republic
+      - phrase: One study found that changing a country's government from outside damages relations with the country that did it more often than it improves them
+        claim: A study found that regime change imposed from outside damages relations with the intervener more often than it improves them.
+        quotes:
+          - id: belfer-2016-regime-change-damages-relations
+            highlight: FIRC damages relations between intervener and target state more often than it improves them.
+    verification:
+      status: verified
+      textHash: "5312cc4d123c"
+      checkedAt: 2026-12-29
+      notes:
+        - 'Visual: the how-autocracies-ended bar chart (also on "Guide Iran to reform"). Its bars show the three bullets: foreign invasion or imposition 2 of 10 clearly better on V-Dem (row detail), coups and civil wars lower, insiders'' reforms and elections highest on GWF''s measure.'
+        - 'The evidence is about governments brought down by force, not bombing as such. The heading says "bombing"; the text applies it to this war through the President''s aim of toppling Iran''s rulers. The editor may prefer "Using force on a country has rarely left it freer or friendlier".'
+        - 'Concession: ten cases is a small group (the chart''s own subtlety). Left out: Germany and Japan, which fall before the data begin in 1946, and air power''s coercion record (extra chart air-power), which is about a different question.'
+  - heading: So the US should end the war and lift the blockade, deal or no deal
+    citations:
+      - phrase: Only inspectors can find Iran's 60% uranium, and none has checked it since June 2025
+        claim: No UN inspector has verified Iran's 60% enriched uranium since June 2025.
+        quotes:
+          - id: iaea-2026-last-estimate-of-60-percent-stock
+            highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235.
+          - id: iaea-2026-cannot-verify-enriched-stock
+            highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks and, by the end of June 2025, had decided to withdraw all of its inspectors from Iran for safety reasons.
+      - phrase: the mediator said Iran had agreed to let inspectors verify that it would hold no bomb-making uranium
+        claim: Before the 2026 war, Oman's mediator said Iran had agreed to zero stockpiling with full verification by the UN nuclear agency.
+        quotes:
+          - id: al-jazeera-2026-peace-within-reach-zero-stockpile
+            highlight:
+              - Iran agreed during indirect talks with the United States never to stockpile enriched uranium
+              - There would also be “full and comprehensive verification by the IAEA [International Atomic Energy Agency]”, he said
+      - phrase: It cut Iran's oil exports to their lowest in six years
+        claim: The US blockade cut Iran's oil exports in May 2026 to their lowest since late 2019.
+        quotes:
+          - id: reuters-2026-blockade-cuts-iran-oil-exports
+            highlight:
+              - Iran's exports averaged about 209,000 bpd in May, Vortexa data shows, down sharply from 1.34 million bpd in April and nearly 1.9 million bpd in March.
+              - This marks their lowest level since late 2019 and early 2020
+      - phrase: Its leaders have demanded more than an end to the war, including sanctions relief and compensation
+        claim: In August 2026 Iran demanded sanctions relief and compensation, among other things, before reopening the strait.
+        quotes:
+          - id: newsweek-2026-iran-strait-closed-until-us-corrects
+            highlight: Iran warned that it will not reopen the Strait of Hormuz unless the U.S. meets six sweeping demands, including lifting sanctions, withdrawing military forces from around the country and paying compensation for two wars.
+    verification:
+      status: verified
+      textHash: "4723747ec40d"
+      checkedAt: 2026-12-29
+      notes:
+        - 'The ask matches Swanson, Crow (whose amendment cuts funds for the blockade), Gallagher and Massie. Kaine, Khanna, Walt and Parsi want the war ended but say nothing about lifting the blockade without a deal; their differs notes say so.'
+        - 'Concessions, as the editor asked: lifting the blockade gives up real pressure (Iran''s exports at a six-year low), and nobody knows whether Iran would reopen the strait, since its leaders have demanded more than an end to the war. That is the crux would-a-better-offer-reopen-the-strait.'
+        - 'The uranium is answered twice: card 1 (pressure pushed the program forward; the deal held it) and here (only a deal brings inspectors back, and Iran offered verification before the war).'
+        - 'Not in the text: Walt''s "admit a mistake". It is one holder''s frame, and the card states the mistake through the steps instead.'

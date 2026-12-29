@@ -5,6 +5,9 @@ sources:
   - belfer-2011-osirak-triggered-covert-programme
   - belfer-2017-few-states-acquired-nuclear-weapons
   - piie-2008-sanctions-succeed-one-third
+  - carnegie-2013-iran-programme-halted-1979-restarted-1984
+  - aca-2006-democracy-ended-brazil-argentina-programmes
+  - cfr-2017-south-africa-gave-up-bomb-as-apartheid-ended
 figure:
   kind: periodTimeline
   title: States that explored nuclear weapons
@@ -147,6 +150,11 @@ figure:
       periods:
         - {from: '1983', to: '1991', category: explore, label: Explore}
   events:
+    - {period: '1979-07', label: "Iran's revolution halts the Shah's nuclear program", source: 4}
+    - {period: '1984', label: "Iran's new rulers restart the program", source: 4}
+    - {period: '1985', label: "Brazil's military government loses power", source: 5}
+    - {period: '1989-09', label: "F. W. de Klerk takes power in South Africa", source: 6}
+    - {period: '1991-07', label: "Brazil and Argentina, now led by civilians, agree to ban nuclear weapons", source: 5}
     - {period: '1991', label: 'Iraq forced to give up its program after the Gulf War and "submit to an intensive verification regime"', source: 2}
     - {period: '2003', label: Libya abandons its programs and allows inspections, source: 2}
     - {period: '2007-09-06', label: Israel destroys Syria's Al-Kibar facility, source: 2}
@@ -159,6 +167,7 @@ observationMarks:
   syria-returned-to-exploring: {rows: ["Syria"]}
   osirak-coding-dispute: {rows: ["Iraq"]}
   iran-coding: {rows: ["Iran"]}
+  programmes-ended-with-new-rulers: {rows: ["Iran", "Brazil", "Argentina", "South Africa", "Libya", "Iraq"]}
 ---
 ## Observations {#nuclear-programmes--observations-nuclear-programmes}
 
@@ -187,6 +196,12 @@ Other datasets disagree: Jo and Gartzke date Iraq's pursuit from 1973, and Bleek
 ### Bleek codes Iran as pursuing a weapon since 1989, with two alternative codings {#nuclear-programmes--iran-coding}
 
 Bleek codes Iran's pursuit as open-ended from 1989, but adds that one could "reasonably" code Iran as dropping back to exploration after 2003 or in 2015, when it accepted the nuclear deal's limits. [2](#source-nuclear-programmes-2)
+
+### Some programs ended with new rulers, others under the same ones {#nuclear-programmes--programmes-ended-with-new-rulers}
+
+Iran's program began under the Shah, stopped when the 1979 revolution halted building, and restarted in 1984 under the new rulers. [4](#source-nuclear-programmes-4) Brazil's military government kept the option of a bomb open until it lost power in 1985; civilian governments in Brazil and Argentina then agreed in 1991 to ban nuclear weapons. [5](#source-nuclear-programmes-5)
+
+Others ended under the same rulers. Iraq gave up its program in 1991 under Saddam Hussein, after the Gulf War and under intensive inspection. [2](#source-nuclear-programmes-2) Libya gave up its program in 2003 under Muammar Gaddafi, after more than 20 years of sanctions. [2](#source-nuclear-programmes-2) [3](#source-nuclear-programmes-3) South Africa's enrichment plant was shut in 1991 by the apartheid government itself, which the Council on Foreign Relations suggests feared a democratic Black government would inherit its bombs. [6](#source-nuclear-programmes-6)
 
 ## More {#nuclear-programmes--more-nuclear-programmes}
 

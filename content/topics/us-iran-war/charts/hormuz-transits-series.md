@@ -13,6 +13,8 @@ sources:
   - white-house-2026-september-strikes-on-tankers
   - ap-2026-trump-no-strikes-before-midterms
   - eia-2026-hormuz-flows-by-quarter
+  - iaea-2026-cannot-verify-enriched-stock
+  - gulf-news-2025-parliament-backs-hormuz-closure
 series:
   title: 'Ships passing through the Strait of Hormuz'
   subtitle: 'Ships a day, monthly average, January 2019 – October 2026'
@@ -30,6 +32,13 @@ series:
       note: >-
         EIA: "Since the end of February 2026, AIS signal data for ships transiting the Strait of Hormuz have become especially unreliable." PortWatch counts are built from the same AIS signals.
   events:
+    - period: '2025-06-13'
+      label: 'Israeli and US strikes on Iran (13–24 June 2025)'
+      source: 12
+    - period: '2025-06-22'
+      label: "Iran's parliament backs closing the strait"
+      note: 'The vote left the decision to the Supreme National Security Council. Traffic stayed at its usual level.'
+      source: 13
     - period: '2026-02-28'
       label: 'US and Israeli strikes on Iran begin'
       source: 6
@@ -69,6 +78,7 @@ observationMarks:
   june-reopening-brief: {lines: ["All ships"], from: "2026-06", to: "2026-08"}
   tracking-versus-other-reports: {lines: ["All ships", "Tankers"], from: "2026-03", to: "2026-10"}
   tanker-war-disrupted-little: {lines: ["All ships"], from: "2026-02", to: "2026-10"}
+  traffic-held-through-2025-strikes: {lines: ["All ships"], from: "2025-03", to: "2026-03", at: "2025-06"}
 movedAnchors:
   tanker-war: hormuz-transits
 ---
@@ -76,15 +86,19 @@ movedAnchors:
 
 ### Tracked traffic through Hormuz fell to almost nothing within days, and has stayed far below normal {#hormuz-transits-series--hormuz-traffic-near-zero}
 
-PortWatch counted 57 ships on the day of the first strikes and none four days later. [12](#source-hormuz-transits-series-12)
+PortWatch counted 57 ships on the day of the first strikes and none four days later. [14](#source-hormuz-transits-series-14)
 
 Monthly averages have stayed far below any earlier month since PortWatch's records began in 2019 (chart).
 
 The strait normally carries oil equal to about 20% of world consumption. [1](#source-hormuz-transits-series-1)
 
+### Traffic held through the 2025 strikes, and collapsed only in 2026 {#hormuz-transits-series--traffic-held-through-2025-strikes}
+
+In June 2025, the month Israel and the US struck Iran's nuclear sites, as many ships passed each day as in the months before (chart). [12](#source-hormuz-transits-series-12) Iran's parliament backed closing the strait, but left the decision to its security council, and traffic carried on. [13](#source-hormuz-transits-series-13) It fell to almost nothing only after the strikes of February 2026 (chart).
+
 ### The June reopening was brief {#hormuz-transits-series--june-reopening-brief}
 
-Traffic picked up after the June memorandum, peaking at 51 ships on 24 June, then fell back after the blockade resumed in July (chart). [12](#source-hormuz-transits-series-12) [8](#source-hormuz-transits-series-8)
+Traffic picked up after the June memorandum, peaking at 51 ships on 24 June, then fell back after the blockade resumed in July (chart). [14](#source-hormuz-transits-series-14) [8](#source-hormuz-transits-series-8)
 
 ### Other sources report much more traffic than the tracking counts {#hormuz-transits-series--tracking-versus-other-reports}
 
@@ -98,4 +112,4 @@ EIA warns that ship-tracking signals in the strait have been "especially unrelia
 
 The Strauss Center says the 1980s Tanker War "failed to disrupt more than two percent of ships" in the Gulf even at its height, and real oil prices fell through the decade. [5](#source-hormuz-transits-series-5)
 
-Tracked Hormuz traffic in 2026 has fallen much further than that. [12](#source-hormuz-transits-series-12)
+Tracked Hormuz traffic in 2026 has fallen much further than that. [14](#source-hormuz-transits-series-14)

@@ -67,7 +67,7 @@ The monthly total recovered after the ceasefire but stayed well below its pre-wa
 
 ### Political executions peaked around the April ceasefire {#hrana-monthly-series--political-executions-peaked-april-may}
 
-Executions on political and security charges ran the other way: HRANA's peak months were April and May 2026, with 29 between them (chart). [6](#source-hrana-monthly-series-6)
+Executions on political and security charges ran the other way. They ran at 0 to 4 a month before the war. HRANA's peak months were April and May 2026, with 29 between them (chart). Over the whole year HRANA counted 69, up from 43 the year before. [6](#source-hrana-monthly-series-6)
 
 ### Half the political executions were tied to the January protests {#hrana-monthly-series--january-protest-executions}
 

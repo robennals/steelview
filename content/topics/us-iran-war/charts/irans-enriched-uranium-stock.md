@@ -12,6 +12,7 @@ sources:
   - iaea-2020-stockpile-1020-kg
   - iaea-2021-cannot-verify-stockpile
   - iaea-2021-stockpile-2441-kg
+  - aca-2023-attacks-and-enrichment-steps
 series:
   title: "Iran's enriched-uranium stock"
   subtitle: 'All enrichment levels, from under 2% to 60%, February 2017 – 13 June 2025'
@@ -48,14 +49,29 @@ series:
       label: Enrichment above 3.67% begins
       note: The IAEA's monitors show Iran enriching above the deal's 3.67% cap.
       source: 4
+    - period: '2020-07-02'
+      label: Natanz centrifuge plant hit by sabotage
+      note: An explosion damages a centrifuge assembly building at Natanz. In September Iran announces a "more modern, larger and more comprehensive hall" to replace it.
+      source: 12
+    - period: '2020-11-27'
+      label: Nuclear scientist Fakhrizadeh assassinated
+      note: Within a week Iran's Guardian Council approves a law ordering enrichment to 20%.
+      source: 12
+    - period: '2021-01-04'
+      label: 20% enrichment begins
+      source: 12
     - period: '2021-02-23'
       label: IAEA loses monitoring data
       note: >-
         Iran stops applying the Additional Protocol; the IAEA loses access to its monitoring data and to complementary access visits.
       source: 10
+    - period: '2021-04-11'
+      label: Natanz power supply hit by sabotage
+      source: 12
     - period: '2021-04-17'
       label: 60% enrichment begins
-      source: 10
+      note: Iran tells the IAEA on 13 April that it is moving to 60% "in response to the April 11 attack".
+      sources: [10, 12]
     - period: '2025-06-13'
       label: Israeli strikes begin; US strikes 22 June
       note: >-
@@ -80,6 +96,7 @@ observationMarks:
   breaches-after-us-exit: {lines: ["Enriched stock (IAEA)"], from: "2018-05-14", to: "2019-07-01", at: "2019-07-01"}
   total-stock-dips: {lines: ["Enriched stock (IAEA)"], from: "2021-05-22", to: "2024-08-17", at: "2021-08-30"}
   estimates-after-2021: {lines: ["Enriched stock (IAEA)"], from: "2021-02-16", to: "2025-06-13"}
+  enrichment-stepped-up-after-attacks: {lines: ["Enriched stock (IAEA)"], from: "2020-05-20", to: "2021-05-22"}
 ---
 ## Observations {#irans-enriched-uranium-stock--observations-total-stock}
 
@@ -97,13 +114,17 @@ The US left the deal in May 2018. A year later Iran said it would no longer be b
 
 From there the stock rose in almost every quarter. [8](#source-irans-enriched-uranium-stock-8) [9](#source-irans-enriched-uranium-stock-9)
 
+### Iran stepped up enrichment after the attacks of 2020 and 2021 {#irans-enriched-uranium-stock--enrichment-stepped-up-after-attacks}
+
+After the July 2020 sabotage at Natanz, Iran announced a larger centrifuge hall. After the November 2020 assassination it passed a law ordering 20% enrichment, which began in January. Two days after the April 2021 attack it said it was moving to 60% "in response". [12](#source-irans-enriched-uranium-stock-12) [10](#source-irans-enriched-uranium-stock-10)
+
 ### The total dips when low-enriched uranium is fed into further enrichment {#irans-enriched-uranium-stock--total-stock-dips}
 
 The total fell in four reports between 2021 and 2024. For August 2021 the IAEA gives the reason: uranium enriched to 2% was used "to produce uranium enriched up to 5%". [11](#source-irans-enriched-uranium-stock-11) The other reports record the falls without explaining them, so a dip in this line is not, on its own, a sign that Iran slowed down.
 
 ### Totals after February 2021 are IAEA estimates {#irans-enriched-uranium-stock--estimates-after-2021}
 
-From February 2021 the IAEA lost access to its monitoring data, and from May 2021 it could no longer verify the total; each later figure is its estimate from Iran's declarations and partial checks. [10](#source-irans-enriched-uranium-stock-10) The final figure, for 13 June 2025, also rests on "the past operating records" of Iran's facilities. [12](#source-irans-enriched-uranium-stock-12)
+From February 2021 the IAEA lost access to its monitoring data, and from May 2021 it could no longer verify the total; each later figure is its estimate from Iran's declarations and partial checks. [10](#source-irans-enriched-uranium-stock-10) The final figure, for 13 June 2025, also rests on "the past operating records" of Iran's facilities. [13](#source-irans-enriched-uranium-stock-13)
 
 ## More {#irans-enriched-uranium-stock--more-total-stock}
 

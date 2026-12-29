@@ -43,9 +43,14 @@ series:
           points: [{period: '2021-05-22', value: 2.4}, {period: '2021-08-30', value: 10.0}, {period: '2021-11-06', value: 17.7}, {period: '2022-02-19', value: 33.2}, {period: '2022-05-15', value: 43.1}, {period: '2022-08-21', value: 55.6}, {period: '2022-10-22', value: 62.3}, {period: '2023-02-12', value: 87.5}, {period: '2023-05-13', value: 114.1}, {period: '2023-08-19', value: 121.6}, {period: '2023-10-28', value: 128.3}, {period: '2024-02-10', value: 121.5}, {period: '2024-05-11', value: 142.1}, {period: '2024-08-17', value: 164.7}, {period: '2024-10-26', value: 182.3}, {period: '2025-02-08', value: 274.8}, {period: '2025-05-17', value: 408.6}, {period: '2025-06-13', value: 440.9}]
 observationMarks:
   sixty-percent-growth: {lines: ["60% stock (IAEA estimate)"], from: "2021-05-22", to: "2025-06-13"}
+  sixty-percent-unaccounted-for: {lines: ["60% stock (IAEA estimate)"], from: "2025-02-08", to: "2025-06-13", at: "2025-06-13"}
 ---
 ## Observations {#sixty-percent-stock--observations-sixty-percent}
 
 ### Iran built its 60% stock slowly for three years, then more than doubled it before the 2025 strikes {#sixty-percent-stock--sixty-percent-growth}
 
 Iran began enriching to 60% in April 2021 and built the stock slowly for three years. [2](#source-sixty-percent-stock-2) It then more than doubled, from 182.3 kg in October 2024 to 440.9 kg on the day the strikes began. [3](#source-sixty-percent-stock-3) [4](#source-sixty-percent-stock-4)
+
+### Since the 2025 strikes, inspectors cannot say where the 440.9 kg is {#sixty-percent-stock--sixty-percent-unaccounted-for}
+
+The IAEA's last estimate is 440.9 kg, for 13 June 2025, the day the strikes began. [4](#source-sixty-percent-stock-4) Its September 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran". [1](#source-sixty-percent-stock-1)

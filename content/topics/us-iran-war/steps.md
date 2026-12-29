@@ -26,7 +26,7 @@ File: `viewpoints/leave-now.md` (replaces `america-first.md`, "Not our war")
 3. The war handed power to Iran's generals and hardest-line clerics.
 4. The war gave Iran's rulers cover to crush dissent.
 5. Iran closed the Strait of Hormuz only once the war began.
-6. The war has cost 22 American lives and $47 billion so far.
+6. The war has cost 25 American lives and $47 billion so far.
 7. Bombing a country has rarely left it freer or friendlier.
 8. So the US should end the war and lift the blockade, deal or no deal.
 

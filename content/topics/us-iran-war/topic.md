@@ -7,9 +7,9 @@ tags: [USA, Foreign policy]
 # The first chart shows how big the issue is; together they represent every
 # viewpoint with a strong chart it relies on. See AUTHORING.md, "Home-page preview charts".
 previewCharts:
-  - chart: cost-estimates
-  - chart: sixty-percent-stock
+  - chart: breakout-time-over-time
+  - chart: hormuz-transits-series
+  - chart: inspectors-record
+  - chart: freedom-scores-and-us-pressure
   - chart: protest-crackdown-deaths
-  - chart: house-votes-to-end-the-war
-  - chart: inspections
 ---

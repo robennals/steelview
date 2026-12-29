@@ -40,12 +40,22 @@ sources:
   - hrw-2019-iran-21-killed-2017-18-protests              # 38
   - hrw-2000-iran-four-students-killed                    # 39
   - hrw-2023-sri-lanka-one-killed-rambukkana              # 40
+  - amnesty-2026-executions-highest-since-1981            # 41
+  - amnesty-2026-iran-count-compiled-with-boroumand-center # 42
+  - ihrngo-2026-executions-by-year-2008-2025              # 43
+  - dui-hua-2019-china-executed-2000-in-2018              # 44
+  - dui-hua-2011-china-executed-8000-in-2006              # 45
+  - amnesty-2017-viet-nam-executed-429                    # 46
+  - amnesty-2026-china-figures-state-secret               # 47
+  - un-sr-2026-hrana-2063-executions-in-2025              # 48
+  - ucdp-2026-one-sided-violence-definition               # 49
+  - ucdp-2026-one-sided-violence-by-government            # 50
 figure:
   kind: estimateRange
-  title: Deaths in crackdowns on protests, per head
-  subtitle: Per million residents, 1989–2026, between the lowest and highest count
+  title: Killings by governments, per head
+  subtitle: Per million residents, in crackdowns on protests, executions and other killings of civilians
   description: >-
-    People killed when governments put down protests, per million residents of the country, for each crackdown found since 1989. Choose to compare Iran's 2025–26 crackdown with other countries' crackdowns, or with Iran's own earlier ones. Where the government and a rights group or the UN give different counts, the line runs between them.
+    People killed by governments, per million residents of the country, three ways. The chart opens on crackdowns on protests since 1989; choose Iran's own crackdowns over time, executions in 2025, or civilians killed outside the courts in 2018–2025 as counted by the Uppsala Conflict Data Program (UCDP). Where counters or estimates differ, the line runs between them.
   valueLabel: Deaths per million residents
   itemLabel: Crackdown
   pointLabel: Single count
@@ -55,11 +65,13 @@ figure:
   switchGroups: true
   groupLabel: Compare
   defaultGroup: "Against other countries' crackdowns"
-  sources: [1, 2, 3, 5]
+  sources: [1, 2, 3, 5, 41, 50]
   valuesFrom: >-
     Calculated here: each row's count, from the quote it cites, divided by the country's population in the year the crackdown began (World Bank SP.POP.TOTL, December 2026 release; 2025's for Iran's 2025–26 crackdown) and multiplied by one million. "Became civil war" is from the UCDP/PRIO Armed Conflict Dataset 26.1: a war (at least 1,000 battle deaths in a year) between the government and rebels in the crackdown's year or the next.
   note: >-
-    Every crackdown on protests since 1989 found in this research with a published death toll from a UN body, a court, a commission of inquiry, a rights group, a monitoring group or the government. The selection is ours, since no source ranks crackdowns. Rows are in order of the higher count. Each rate is the whole crackdown's toll, however long it lasted, over the population of its first year. Some tolls include members of the security forces, or every death in the unrest. Tiananmen is over all of China's population, though the killings counted were in Beijing. Togo's own commission of inquiry, Amnesty's later count for Eswatini and Mozambique's police count are left out, because their sources could not be read. Iran's over-time view shows the same counts as the comparison, one row per crackdown.
+    Crackdowns: every crackdown on protests since 1989 found in this research with a published death toll from a UN body, a court, a commission of inquiry, a rights group, a monitoring group or the government. The selection is ours, since no source ranks crackdowns. Rows are in order of the higher count. Each rate is the whole crackdown's toll, however long it lasted, over the population of its first year. Some tolls include members of the security forces, or every death in the unrest. Tiananmen is over all of China's population, though the killings counted were in Beijing. Togo's own commission of inquiry, Amnesty's later count for Eswatini and Mozambique's police count are left out, because their sources could not be read. Iran's over-time view shows the same counts as the comparison, one row per crackdown.
+    Executions: Amnesty International's recorded executions in 2025, every country it gives a number for, over the country's 2025 population; Iran also on IHRNGO's count. Amnesty gives no number for China, Iraq, North Korea or Viet Nam, so China is shown at two Dui Hua Foundation estimates, and Viet Nam at the yearly average of the 429 executions its ministry disclosed for August 2013 to June 2016. Taiwan is left out because the World Bank publishes no population for it.
+    Civilians killed outside the courts: UCDP's "one-sided violence" by governments, the deliberate killing of civilians with armed force, in the government's own territory (UCDP One-sided Violence Dataset 26.1). A government enters only in a year it killed at least 25 civilians, so countries with no row are not shown. 2018–2025 is the eight years' best estimates summed, over the sum of each year's population. "At war" means UCDP recorded a war (at least 1,000 battle deaths in a year) between the government and rebels in the country in the period; "armed conflict" a smaller one (25 to 999). Executions, deaths in custody and Iran's January 2026 crackdown are not in it.
   estimates:
     # Against other countries' crackdowns
     - {label: "Syria 2011 (became civil war)", group: "Against other countries' crackdowns", estimate: {value: 218.55, qualifier: more than}, year: "Mar – Dec 2011", note: "More than 5,000 dead by 12 December 2011 (UN High Commissioner for Human Rights), including defecting soldiers but not serving forces.", sources: [7, 1, 5]}
@@ -103,12 +115,62 @@ figure:
     - {label: "Iran, November 2019", group: "Iran's crackdowns over time", low: 2.64, high: 3.69, year: "Nov 2019", note: "Low: the government's 230, including six members of the forces. High: Amnesty's 321 named dead (2022 update).", sources: [28, 27, 1]}
     - {label: "Iran, Sep 2022 – Sep 2023", group: "Iran's crackdowns over time", estimate: 6.15, year: "Sep 2022 – Sep 2023", note: "551 killed (UN fact-finding mission); the government published no total.", sources: [23, 1]}
     - {label: "Iran, Dec 2025 – Feb 2026", group: "Iran's crackdowns over time", low: 33.73, high: 75.82, year: "Dec 2025 – Feb 2026", note: "Low: the government's 3,117, including members of the security forces and 690 it called rioters. High: HRANA's 7,007 confirmed deaths, with 11,744 more under review, so a minimum.", sources: [3, 2, 1]}
+    # Executions, 2025
+    - {label: "Iran (Amnesty count)", group: "Executions, 2025", estimate: {value: 23.36, qualifier: at least}, year: "2025", note: "At least 2,159 executions recorded by Amnesty International.", sources: [41, 42, 1]}
+    - {label: "Iran (IHRNGO count)", group: "Executions, 2025", estimate: {value: 17.73, qualifier: at least}, year: "2025", note: "At least 1,639 executions confirmed by Iran Human Rights from two independent sources each.", sources: [43, 1, 48]}
+    - {label: "Saudi Arabia", group: "Executions, 2025", estimate: {value: 9.63, qualifier: at least}, year: "2025", note: "At least 356 executions (Amnesty).", sources: [41, 1]}
+    - {label: "China (Dui Hua's 2006 estimate)", group: "Executions, 2025", estimate: {value: 5.69, qualifier: about}, year: "2006 estimate", note: "Estimate, not an Amnesty figure: Dui Hua's 8,000 for 2006, over China's 2025 population. Dui Hua has since said executions fell by about half.", sources: [45, 1, 47]}
+    - {label: "Kuwait", group: "Executions, 2025", estimate: 3.49, year: "2025", note: "17 executions (Amnesty).", sources: [41, 1]}
+    - {label: "Singapore", group: "Executions, 2025", estimate: 2.78, year: "2025", note: "17 executions (Amnesty).", sources: [41, 1]}
+    - {label: "Viet Nam (2013–16 average)", group: "Executions, 2025", estimate: 1.59, year: "Aug 2013 – Jun 2016", note: "Not a 2025 figure: 429 executions disclosed by Viet Nam's Ministry of Public Security for August 2013 to June 2016, per year. Amnesty has no figure for 2025.", sources: [46, 1]}
+    - {label: "China (Dui Hua's 2018 estimate)", group: "Executions, 2025", estimate: {value: 1.42, qualifier: about}, year: "2018 estimate", note: "Estimate, not an Amnesty figure: Dui Hua's 2,000 for 2018, its latest found, over China's 2025 population.", sources: [44, 1, 47]}
+    - {label: "Yemen", group: "Executions, 2025", estimate: {value: 1.22, qualifier: at least}, year: "2025", note: "At least 51 executions (Amnesty).", sources: [41, 1]}
+    - {label: "Somalia", group: "Executions, 2025", estimate: {value: 0.86, qualifier: at least}, year: "2025", note: "At least 17 executions (Amnesty).", sources: [41, 1]}
+    - {label: "United Arab Emirates", group: "Executions, 2025", estimate: 0.26, year: "2025", note: "3 executions (Amnesty).", sources: [41, 1]}
+    - {label: "Egypt", group: "Executions, 2025", estimate: 0.19, year: "2025", note: "23 executions (Amnesty).", sources: [41, 1]}
+    - {label: "USA", group: "Executions, 2025", estimate: 0.14, year: "2025", note: "47 executions (Amnesty).", sources: [41, 1]}
+    - {label: "Afghanistan", group: "Executions, 2025", estimate: 0.14, year: "2025", note: "6 executions (Amnesty).", sources: [41, 1]}
+    - {label: "South Sudan", group: "Executions, 2025", estimate: 0.08, year: "2025", note: "1 execution (Amnesty).", sources: [41, 1]}
+    - {label: "Japan", group: "Executions, 2025", estimate: 0.01, year: "2025", note: "1 execution (Amnesty).", sources: [41, 1]}
+    # Civilians killed outside the courts, 2018–25 (UCDP)
+    - {label: "Burkina Faso (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 14.73, low: 13.64, high: 17.88, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Syria (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 9.75, low: 8.0, high: 11.3, year: "2018–2025", note: "Almost all in 2025, after the change of government.", sources: [50, 6, 1]}
+    - {label: "Mali (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 8.76, low: 8.01, high: 12.97, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Ethiopia (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 6.04, low: 4.67, high: 8.49, year: "2018–2025", note: "Includes killings UCDP attributes to Ethiopia and Eritrea jointly.", sources: [50, 6, 1]}
+    - {label: "Myanmar (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 5.69, low: 5.68, high: 5.82, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "South Sudan (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 5.6, low: 4.25, high: 6.16, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Eswatini", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 4.95, low: 2.27, high: 8.56, year: "2018–2025", note: "All in 2021.", sources: [50, 6, 1]}
+    - {label: "Burundi (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 4.31, low: 3.48, high: 4.71, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Sudan (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 3.63, low: 2.58, high: 3.79, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Israel (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 2.5, low: 2.45, high: 2.6, year: "2018–2025", note: "UCDP's location \"Israel\" includes the Palestinian territories; the rate is over Israel's population.", sources: [50, 6, 1]}
+    - {label: "Haiti (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 2.19, low: 2.19, high: 2.24, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Cameroon (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 1.98, low: 1.89, high: 2.7, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Tanzania (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 1.98, low: 0.8, high: 5.27, year: "2018–2025", note: "All in 2025; the armed conflict was in 2020.", sources: [50, 6, 1]}
+    - {label: "Mozambique (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 1.96, low: 1.45, high: 2.74, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Central African Rep. (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 1.95, low: 1.95, high: 2.17, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "DR Congo (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 1.52, low: 0.99, high: 1.65, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Afghanistan (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 1.28, low: 0.74, high: 2.58, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Iran (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.72, low: 0.47, high: 1.11, year: "2018–2025", note: "UCDP rows for 2019 to 2022 only; the armed conflicts were with small Kurdish and Baluch armed groups.", sources: [50, 6, 1]}
+    - {label: "Venezuela", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.72, low: 0.72, high: 0.94, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Niger (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.71, low: 0.7, high: 1.06, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Yemen (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.61, low: 0.33, high: 0.71, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Iraq (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.5, low: 0.28, high: 0.69, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Colombia (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.28, low: 0.28, high: 0.28, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Nigeria (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.13, low: 0.12, high: 0.22, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Russia (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.09, low: 0.08, high: 0.09, year: "2018–2025", note: "Only 2025, whose row also covers killings in four other countries.", sources: [50, 6, 1]}
+    - {label: "Kenya (armed conflict)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.07, low: 0.07, high: 0.07, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Mexico", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.03, low: 0.03, high: 0.03, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Pakistan (at war)", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.02, low: 0.02, high: 0.03, year: "2018–2025", sources: [50, 6, 1]}
+    - {label: "Bangladesh", group: "Civilians killed outside the courts, 2018–25 (UCDP)", estimate: 0.02, low: 0.02, high: 0.02, year: "2018–2025", note: "UCDP's 2024 figure is far below the UN's count for the July 2024 crackdown (see Crackdowns).", sources: [50, 6, 1]}
 observationMarks:
   iran-2026-among-deadliest: {rows: ["Iran 2025–26", "Syria 2011 (became civil war)", "Libya 2011 (became civil war)", "Togo 2005", "Nicaragua 2018", "Eswatini 2021"]}
   deadlier-cases-mostly-civil-wars: {rows: ["Syria 2011 (became civil war)", "Libya 2011 (became civil war)", "Togo 2005", "Iran 2025–26"]}
   iran-each-crackdown-deadlier: {rows: ["Iran, July 1999", "Iran, June 2009", "Iran, Dec 2017 – Jan 2018", "Iran, November 2019", "Iran, Sep 2022 – Sep 2023", "Iran, Dec 2025 – Feb 2026"]}
   counts-differ: {rows: ["Iran, Dec 2025 – Feb 2026", "Iran 2025–26"]}
   rates-per-crackdown-not-per-year: {rows: ["Syria 2011 (became civil war)", "Togo 2005", "Iran 2025–26", "Andijan, Uzbekistan 2005"]}
+  iran-highest-execution-rate: {rows: ["Iran (Amnesty count)", "Iran (IHRNGO count)", "Saudi Arabia", "China (Dui Hua's 2006 estimate)", "China (Dui Hua's 2018 estimate)"]}
+  iran-executions-half-for-drugs: {rows: ["Iran (Amnesty count)", "Iran (IHRNGO count)"]}
+  ucdp-iran-below-governments-at-war: {rows: ["Iran (armed conflict)", "Burkina Faso (at war)", "Syria (at war)", "Myanmar (at war)", "Venezuela"]}
   some-tolls-include-forces: {rows: ["Iran 2025–26", "Bahrain 2011", "Kazakhstan 2022", "Mozambique 2024–25", "Eswatini 2021"]}
 ---
 ## Observations {#protest-crackdown-deaths--observations-protest-crackdown-deaths}
@@ -135,6 +197,16 @@ The government's figure, announced on 21 January, includes members of the securi
 
 A near-total internet shutdown hid the scale of the killing. [4](#source-protest-crackdown-deaths-4)
 
+### Iran executes more people for its size than any other country with a count or estimate {#protest-crackdown-deaths--iran-highest-execution-rate}
+
+On Amnesty's count, Iran's rate in 2025 was more than double Saudi Arabia's, the next highest; on IHRNGO's lower count it is still the highest (pick "Executions, 2025"). [41](#source-protest-crackdown-deaths-41) [43](#source-protest-crackdown-deaths-43)
+
+China, whose executions are a state secret, is below Iran even at the higher of the Dui Hua Foundation's estimates; North Korea has no count at all. [47](#source-protest-crackdown-deaths-47) [44](#source-protest-crackdown-deaths-44) [45](#source-protest-crackdown-deaths-45)
+
+### Outside protests and the courts, governments at war kill far more civilians per head than Iran's {#protest-crackdown-deaths--ucdp-iran-below-governments-at-war}
+
+Over 2018–2025, 17 of the 29 governments UCDP records killed more civilians per head than Iran's, almost all of them at war or in armed conflict with rebels (pick "Civilians killed outside the courts"). [50](#source-protest-crackdown-deaths-50) [6](#source-protest-crackdown-deaths-6) UCDP leaves out executions and deaths in custody, and records a government only in a year it kills at least 25 civilians. [49](#source-protest-crackdown-deaths-49)
+
 ## Subtleties {#protest-crackdown-deaths--subtleties-protest-crackdown-deaths}
 
 ### A crackdown's rate is for the whole crackdown, however long it lasted {#protest-crackdown-deaths--rates-per-crackdown-not-per-year}
@@ -147,8 +219,12 @@ Iran's, Bahrain's, Kazakhstan's and Mozambique's totals include members of the s
 
 Eswatini's is every death in protests that HRW calls violent, and the UN's report on Togo criticised violations by the opposition as well as the government. [11](#source-protest-crackdown-deaths-11) [9](#source-protest-crackdown-deaths-9)
 
+### About half of Iran's executions are for drug crimes {#protest-crackdown-deaths--iran-executions-half-for-drugs}
+
+IHRNGO counted at least 795 executions for drug crimes in 2025, of at least 1,639 in all, so the execution rate measures a harsh justice system more than the treatment of critics. [43](#source-protest-crackdown-deaths-43) It says under 7% of the executions it recorded were announced by official sources, so Iran's high count is not a product of openness. [43](#source-protest-crackdown-deaths-43)
+
 ## More {#protest-crackdown-deaths--more-protest-crackdown-deaths}
 
-Every row counts people killed when a government put down protests, as counted by the body named in the row; most counts are minimums. Executions after the protests, and killings in armed conflicts, are not included.
+Every row counts people killed when a government put down protests, as counted by the body named in the row; most counts are minimums. In the crackdown views, executions after the protests and killings in armed conflicts are not included; executions have their own view.
 
 Population is the World Bank's, for the year the crackdown began. Rows found in this research but not shown are those whose source could not be read; see the chart's note.
