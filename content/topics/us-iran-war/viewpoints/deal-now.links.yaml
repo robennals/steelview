@@ -3,7 +3,7 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Lift the blockade as Iran reopens the strait, then lift sanctions in steps as inspectors confirm access to any suspect site, diluted 60% uranium and a pause in enrichment, with limits lasting longer than the 2015 deal's."
+  asks: "Lift the blockade as Iran reopens the strait, then lift sanctions in steps as inspectors confirm access to any suspect site, diluted 60% uranium and a pause in enrichment, with limits lasting longer than the 2015 deal's; keep force in the background as a last resort."
   holders:
     - who: "Max Boot, Council on Foreign Relations"
       date: "2026-04-20"
@@ -17,11 +17,26 @@ position:
       date: "2026-11-25"
       url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
       words: "a mutual lifting of the blockade and restrictions on cargo transit through the Strait of Hormuz, accompanied by some sanctions relief and a gradual unfreezing of assets in exchange for moderate concessions on Iran’s nuclear program"
+    - who: "Jeremy Ben-Ami, president of J Street"
+      date: "2026-06"
+      url: "https://jstreet.org/press-releases/j-street-responds-to-the-us-and-iran-reaching-an-agreement-to-end-the-war/"
+      words: "Durable constraints on Iran’s nuclear activities can only be achieved through pragmatic and sustained diplomacy."
+    - who: "Nicholas Hopton, Atlantic Council, former British ambassador to Iran"
+      date: "2026-11-25"
+      url: "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/"
+      words: "What’s needed is a Joint Comprehensive Plan of Action–Plus, which adds game-changing elements to the 2015 deal dismantled by Trump in his first term."
+    - who: "Sina Azodi, George Washington University, in Foreign Policy"
+      date: "2026-05-19"
+      url: "https://foreignpolicy.com/2026/05/19/iran-war-nuclear-deal-uranium-enrichment-negotiations-jcpoa-united-states/"
+      words: "Iran could agree to pause enrichment-related activities for a mutually defined period in exchange for sanctions relief, before resuming a limited, closely monitored program under the supervision of the IAEA."
   approvedDeviations:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
       approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
-  textHash: "522e567c240b"
+    - date: "2026-12-21"
+      differs: "Keeps force in the background as a last resort, which none of the quoted holders says. Carried over from \"The slower path\", merged into this viewpoint on 2026-12-29."
+      approved: "\"Ruling out strikes for good is maybe going too far. 'speak softly and carry a large stick'.\""
+  textHash: "ae71a451e307"
 summary:
   verification:
     status: verified
@@ -319,7 +334,7 @@ cards:
               - This camp is also spurred by concern over the economic toll Iran is suffering from the war
     verification:
       status: verified
-      textHash: "979ab602cd39"
+      textHash: "291502575aef"
       checkedAt: 2026-12-29
       notes:
         - 'New (2026-12-29), at the editor''s request that the case say why Iran would accept. It replaces the card on deals that pay in steps, which the editor judged did not hold up. "In this deal, both move together" is the viewpoint''s design, from its conclusion. Iran also demands sanctions relief before nuclear talks, which this deal gives only in steps. That is the main gap, and is conceded only as "the Supreme Leader has barred nuclear talks".'
@@ -337,6 +352,11 @@ cards:
         quotes:
           - id: isw-2026-23-attacks-on-hormuz-vessels
             highlight: the 23 recorded attacks on vessels in or near the Strait of Hormuz in the first two weeks of October
+      - phrase: the war's first 39 days killed at least 1,701 Iranian civilians
+        claim: The rights group HRANA counted at least 1,701 Iranian civilians killed in the war's first 39 days.
+        quotes:
+          - id: hrana-2026-war-deaths-by-day-39
+            highlight: "Civilian fatalities: 1,701 people (including at least 254 children)"
       - phrase: The strait normally carries oil equal to about a fifth of what the world uses
         claim: The Strait of Hormuz normally carries oil equal to about a fifth of what the world uses.
         quotes:
@@ -355,14 +375,22 @@ cards:
             highlight: U.S. officials have told several Middle East countries and regional allies to be prepared for potential renewed military action against Iran after next week’s midterm elections in the United States — as well as the possibility that Iran will attempt to retaliate against them
     verification:
       status: verified
-      textHash: "496586d90432"
+      textHash: "519179c1bdbc"
       checkedAt: 2026-12-29
       notes:
+        - 'Merged (2026-12-29): the civilian toll comes from "The slower path", merged into this viewpoint. HRANA counts incident by incident, takes minimums and warns of undercounting; its count stops at day 39, before US strikes resumed in June.'
         - 'Visual changed (2026-12-28, second round): the ceasefire record, now drawn as lanes (war, agreements, blockade, Iranian attacks, US strikes) and run on to October''s 23 attacks, replaces the two quotes, which stay as citations.'
         - 'Rebuilt (2026-12-28). The editor asked that the card argue its point and nothing more: the price of oil (a cost, not a risk of war) and the belief that a deal would make war less likely are cut. The quotes on the attacks and the warning to allies replace the ceasefire timeline, which the card on a deal each side can check now shows.'
         - 'AP''s account (29 October) is of a warning before the midterms; whether the strikes took place is not in the topic''s sources. "May be coming" matches the diplomats'' "has not made a final decision".'
   - heading: So trade the blockade for an open strait, then sanctions relief for nuclear limits
     citations:
+      - phrase: Countries are more likely to give up nuclear programs when force stays in the background
+        claim: Countries are more likely to give up nuclear programs when the threat of force stays in the background.
+        quotes:
+          - id: llnl-2020-incentives-drive-nuclear-reversal
+            highlight:
+              - especially when the threat to use force remains 'on the table'
+              - nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
       - phrase: 'the 2015 deal''s'
         claim: The 2015 nuclear deal capped Iran's enrichment at 3.67% for 15 years.
         quotes:
@@ -371,9 +399,10 @@ cards:
               - 'For 15 years level of uranium enrichment capped at 3.67 percent uranium-235'
     verification:
       status: verified
-      textHash: "2a2a8f2be1b6"
+      textHash: "40b68b065461"
       checkedAt: 2026-12-29
       notes:
+        - 'Merged (2026-12-29): keeping force in the background as a last resort comes from "The slower path", where the editor approved it. The study finds reversal most likely when sanctions and face-saving rewards come with the threat of force kept on the table.'
         - 'Trimmed (2026-12-28): the paragraph on the June agreement moved to its own card. What the conclusion asks for is unchanged.'
         - "That lifting the blockade lets Iran's rulers sell oil again is the plain reading of the export chart. That a missile without a bomb is the smaller danger, and that a government with inspectors at every site is the smaller danger, are the viewpoint's judgments."
         - The remedy does not limit missiles, and does not say how long the pause in enriching lasts.

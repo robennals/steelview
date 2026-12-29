@@ -54,7 +54,7 @@ The blockade has already brought Iran to sign one deal. A joint report by two US
 
 In September, President Pezeshkian said Iran would dilute its 60% uranium and let inspectors verify it. Iran's nuclear chief has said Iran could do so if sanctions were lifted.
 
-The two sides are stuck on who moves first. Iran wants the US to act before it reopens the strait, and the US wants the reverse. In this deal, both move together.
+Iran wants the US to act before it reopens the strait, and the US wants the reverse. In this deal, both move together.
 
 Hardliners attack every such offer, and the Supreme Leader has barred nuclear talks. But Iran has given ground under pressure before: after sanctions cut its oil exports by more than half, it accepted the 2015 deal.
 
@@ -68,6 +68,8 @@ The strait normally carries oil equal to about a fifth of what the world uses. U
 
 In late October, US officials told allies to prepare for possible new US strikes and for Iran to strike back at them.
 
+A wider war would add to a toll that is already high. By one rights group's count, the war's first 39 days killed at least 1,701 Iranian civilians.
+
 ### So trade the blockade for an open strait, then sanctions relief for nuclear limits
 
 First, both sides should let ships through. Iran would reopen the Strait of Hormuz and stop attacking ships, and the US would lift its blockade.
@@ -79,6 +81,8 @@ Then they should settle the nuclear limits. The US would lift sanctions in steps
 - Iran has paused enriching.
 
 These limits should last longer than the 2015 deal's.
+
+The US doesn't have to rule out force. Countries are more likely to give up nuclear programs when force stays in the background. But that is where it should stay unless talks have clearly failed.
 
 Lifting the blockade first gives up some pressure. But the sanctions would still be there, and the blockade can come back if Iran cheats.
 
