@@ -38,10 +38,15 @@ cards:
           - 'It would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia.'
         al-jazeera-2018-saudi-would-follow-iran-bomb:
           - 'if Iran developed a nuclear bomb, we will follow suit as soon as possible'
-    citations: []
+    citations:
+      - phrase: "would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia"
+        claim: President Obama said in 2012 that a nuclear-armed Iran would embolden its government and the armed groups it backs.
+        quotes:
+          - id: obama-2012-nuclear-iran-would-embolden-proxies
+            highlight: "It would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia."
     verification:
       status: verified
-      textHash: "bbe8f7194176"
+      textHash: "cb002c00dd9b"
       checkedAt: 2026-12-29
       notes:
         - 'Rebuilt (2026-12-28), at the editor''s request that the case state its stake: that an Iranian bomb would be very bad. Both claims are the quotes on the card. "Each new bomb in a region of rivals is one more that could be used" is the viewpoint''s own reasoning, not a sourced finding.'
