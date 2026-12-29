@@ -2721,6 +2721,7 @@ paragraph. They assert the point again instead of supporting it.
 
 Write tersely and plainly, as you would explain it to a friend. A sentence
 that needs more than one comma is usually two sentences, or a list: split it.
+A quotation, or a close paraphrase of one, keeps the speaker's commas.
 
 **The general test.** Read the sentence and ask what a reader now knows that
 they did not know before. If the answer is "that the author finds this

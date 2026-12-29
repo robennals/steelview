@@ -6,7 +6,7 @@ The US should lift its blockade of Iran's oil as Iran reopens the Strait of Horm
 
 ### An Iranian bomb would make the Middle East far more dangerous
 
-A bomb would make Iran's rulers bolder. As President Obama put it, it would embolden a government that has brutalized its own people. It would also embolden the armed groups Iran backs, which have carried out attacks across the region.
+A bomb would make Iran's rulers bolder. As President Obama put it, it would embolden a government that has brutalized its own people, and the armed groups it backs, which have carried out attacks across the region.
 
 It would also spread. Saudi Arabia's crown prince has said that if Iran built a bomb, his country would follow as soon as possible. Each new bomb in a region of rivals is one more that could be used.
 
