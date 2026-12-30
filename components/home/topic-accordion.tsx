@@ -102,7 +102,7 @@ export function TopicAccordion({ initial, children }: { initial: string; childre
  * Given an `anchor`, the row is that link target: a URL hash naming it, or a
  * click on an in-page link to it, opens the row and scrolls it into view.
  */
-export function TopicRow({ slug, anchor, title, href, meta, subtitle, thumbs, className, children }: {
+export function TopicRow({ slug, anchor, title, href, meta, subtitle, byline, thumbs, className, children }: {
   slug: string;
   /** The row's id, so a link to `#<anchor>` opens it. */
   anchor?: string;
@@ -111,6 +111,8 @@ export function TopicRow({ slug, anchor, title, href, meta, subtitle, thumbs, cl
   /** Tags and last-updated date, above the title. */
   meta: ReactNode;
   subtitle: string;
+  /** A control under the subtitle, such as who holds a viewpoint, which a reader can use without opening the row. */
+  byline?: ReactNode;
   /** Silhouettes of the first few preview charts, shown while the row is closed. */
   thumbs: ReactNode;
   /** Added to the row's own class, for rows laid out differently from a topic's. */
@@ -184,6 +186,7 @@ export function TopicRow({ slug, anchor, title, href, meta, subtitle, thumbs, cl
               {href ? <Link href={href} className="sv-row__link">{title}</Link> : title}
             </h2>
             <p className="sv-row__subtitle">{subtitle}</p>
+            {byline}
           </div>
           {thumbs}
           <span className="sv-row__chevron" aria-hidden="true" />

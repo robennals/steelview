@@ -9,7 +9,7 @@ const LINKS = `# A comment that must survive.
 position:
   asks: Do it.
   holders:
-    - { who: Someone, date: "2026", url: "https://example.com/a", words: "Do it." }
+    - { who: Someone, name: Someone, date: "2026", url: "https://example.com/a", words: "Do it." }
   textHash: "old"
 summary:
   verification:

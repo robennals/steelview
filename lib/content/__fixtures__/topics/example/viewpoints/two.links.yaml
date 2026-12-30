@@ -3,6 +3,7 @@ position:
   asks: Wait for the second group to grow.
   holders:
     - who: Alpha Society
+      name: Alpha Society
       date: "2025"
       url: https://example.com/two
       words: Wait for the second group to grow.

@@ -13,6 +13,7 @@ import { SuggestViewpoint } from '@/components/feedback/suggest-viewpoint';
 import { ShuffledViewpoints } from './shuffled-viewpoints';
 import { Slideshow } from './slideshow';
 import { SourcePopups } from './source-popups';
+import { HoldersByline } from './holders-byline';
 
 type StepCardProps = { step: RenderedStep; index: number };
 
@@ -83,6 +84,7 @@ export function ViewpointSlides({ slug, viewpoints, walkthroughs, sources }: Vie
               className="sv-row--walk sv-row--deck sv-row--viewpoint"
               title={viewpoint.name}
               subtitle={viewpoint.summary}
+              byline={viewpoint.holders && <HoldersByline key="byline" name={viewpoint.name} holders={viewpoint.holders} />}
               meta={viewpoint.draft === 'ai' ? <p key="meta" className="sv-row__meta"><span className="sv-tag">AI draft</span></p> : null}
               thumbs={
                 // Without a key, React's development build reports this strip as an

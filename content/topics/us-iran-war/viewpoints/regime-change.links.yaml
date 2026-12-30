@@ -6,10 +6,12 @@ position:
   asks: "Don't bomb Iran or fight a war to overthrow its government; aim for it to change, not fall. Lift economic sanctions in steps, only as Iran frees all its political prisoners and stops executing people over protests; keep sanctioning named abusers with allies; back the UN's investigation and prosecutions abroad; help Iranians get online."
   holders:
     - who: "Freedom House"
+      name: "Freedom House"
       date: "2026-06-30"
       url: "https://freedomhouse.org/article/dont-leave-iranian-people-behind"
       words: "make any relief conditional on five things: the release of Iran’s political prisoners, an end to the executions handed down in protest cases, a binding guarantee against another nationwide internet shutdown … continue identifying and sanctioning human rights abusers while working with allied governments … preserve evidence for future accountability"
     - who: "Rep. Yassamin Ansari (D-Ariz.) and other Iranian American women in political leadership, open letter"
+      name: "Rep. Yassamin Ansari"
       date: "2026-04-07"
       url: "https://theintercept.com/document/letter-from-iranian-american-elected-officials-opposing-war/"
       words: "insist that the Islamic Republic release all political prisoners and immediately cease all executions in Iran to demonstrate good faith"

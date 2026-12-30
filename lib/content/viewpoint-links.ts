@@ -98,11 +98,16 @@ export const cardVisualSchema = z.object({
 
 /** A real advocate of the viewpoint, and their own words on what they want done. */
 export const holderSchema = z.object({
+  /** Who they are and where they said it, in full: shown with their words. */
   who: z.string().min(1),
+  /** Their name alone, as the "Held by" line under the viewpoint's summary lists it. */
+  name: z.string().min(1),
   /** When they said it: a year, a month or a day. */
   date: z.string().regex(/^\d{4}(-\d{2}){0,2}$/, 'a date such as "2026", "2026-05" or "2026-05-14"'),
   url: z.url(),
   words: z.string().min(1),
+  /** How their view differs from the viewpoint's, where it does, shown with their words. */
+  differs: z.string().min(1).optional(),
 }).strict();
 
 /** Where the viewpoint knowingly departs from what its holders say, and the human decision that allows it. */
@@ -150,6 +155,7 @@ export type Citation = z.infer<typeof citationSchema>;
 export type Verification = z.infer<typeof verificationSchema>;
 export type CardVisualRef = z.infer<typeof cardVisualSchema>;
 export type Position = z.infer<typeof positionSchema>;
+export type Holder = z.infer<typeof holderSchema>;
 export type ViewpointLinks = z.infer<typeof viewpointLinksSchema>;
 
 /** A short hash of a passage's text, which a verification is recorded against. */

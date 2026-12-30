@@ -5,6 +5,7 @@ position:
   asks: Act on alpha now.
   holders:
     - who: Alpha Society
+      name: Alpha Society
       date: "2025"
       url: https://example.com/one
       words: Act on alpha now.
