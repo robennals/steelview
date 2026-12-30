@@ -2,6 +2,7 @@ import { Fragment, type ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { crossesNull, estimateScale, previewEstimateRows, whiskerSpan, type EstimateAxis } from './estimate-layout';
 import { EstimateGroupSwitch } from './estimate-group-switch';
+import { ChartTable } from './chart-table';
 import { ReportFigure, SourceCredits } from './figure';
 import { formatValue } from './format';
 import { pointValue, qualificationOf, qualifiedLabel, qualifiedText, type QualifiedPoint } from './qualified';
@@ -321,40 +322,37 @@ export function EstimateRange({
   if (preview) return <ReportFigure id={id} title={title} subtitle={subtitle} preview={preview} className="sv-estimate-range">{graph}</ReportFigure>;
 
   const hasNote = estimates.some(e => e.note);
+  const hasGroups = estimates.some(e => e.group);
   const table = (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table">
-        <caption>{valueLabel}</caption>
-        <thead>
-          <tr>
-            <th scope="col" className="sv-data__th-text">{itemLabel}</th>
-            <th scope="col">Year</th>
-            <th scope="col">Value</th>
-            <th scope="col">Low</th>
-            <th scope="col">High</th>
-            {nullValue !== null && <th scope="col" className="sv-data__th-text">Includes {nullText}?</th>}
-            {hasNote && <th scope="col" className="sv-data__th-text">Note</th>}
-          </tr>
-        </thead>
-        <tbody>
-          {estimates.map((e, i) => (
-            <tr key={`${e.label}-${i}`}>
-              <th scope="row">
-                {e.group ? `${e.group}: ` : ''}
-                {e.label}
-                {e.sources && <SourceCredits sources={e.sources} />}
-              </th>
-              <td>{e.year ?? '—'}</td>
-              <td>{e.asPublished ?? (e.estimate === undefined ? '—' : qualifiedText(e.estimate, signed))}{e.annotation && ` (${e.annotation})`}</td>
-              <td>{show(e.low)}</td>
-              <td>{show(e.high)}</td>
-              {nullValue !== null && <td className="sv-data__td-text">{yesNo(crossesNull(bounds(e), nullValue))}</td>}
-              {hasNote && <td className="sv-data__td-text sv-data__td-long">{e.note ?? '—'}</td>}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      caption={valueLabel}
+      columns={[
+        // The figures first, so a phone keeps them when it has room for few columns.
+        { key: 'item', label: itemLabel },
+        { key: 'value', label: 'Value' },
+        { key: 'low', label: 'Low' },
+        { key: 'high', label: 'High' },
+        { key: 'year', label: 'Year' },
+        ...(nullValue !== null ? [{ key: 'null', label: `Includes ${nullText}?`, kind: 'text' as const }] : []),
+        ...(hasGroups ? [{ key: 'group', label: 'Group', kind: 'text' as const }] : []),
+        ...(hasNote ? [{ key: 'note', label: 'Note', kind: 'text' as const }] : []),
+      ]}
+      rows={estimates.map((e, i) => ({
+        key: `${e.label}-${i}`,
+        // The study's own name leads, so a cut line still tells the rows apart; its group has a column.
+        name: e.label,
+        nameExtra: e.sources && <>{e.sources.length > 1 ? 'Sources' : 'Source'}: <SourceCredits sources={e.sources} /></>,
+        cells: [
+          <>{e.asPublished ?? (e.estimate === undefined ? '—' : qualifiedText(e.estimate, signed))}{e.annotation && ` (${e.annotation})`}</>,
+          show(e.low),
+          show(e.high),
+          e.year ?? '—',
+          ...(nullValue !== null ? [yesNo(crossesNull(bounds(e), nullValue))] : []),
+          ...(hasGroups ? [e.group ?? '—'] : []),
+          ...(hasNote ? [e.note ?? '—'] : []),
+        ],
+      }))}
+    />
   );
 
   return (

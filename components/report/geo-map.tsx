@@ -1,5 +1,6 @@
 import { useId, type ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
+import { ChartTable } from './chart-table';
 import { ReportFigure } from './figure';
 import { formatValue, slugify } from './format';
 import type { MapEncoding } from './geo/categorical';
@@ -145,27 +146,23 @@ export function GeoMap(props: GeoMapProps) {
     <>
       {shading.table}
       {markers.length > 0 && (
-        <div className="sv-chart__table-scroll sv-geo-map__marker-table">
-          <table className="sv-chart__table">
-            <caption>Marked locations</caption>
-            <thead>
-              <tr>
-                <th scope="col">Location</th>
-                {kinds.some(Boolean) && <th scope="col">Kind</th>}
-                {markerMax > 0 && <th scope="col">{markerValueLabel ?? 'Value'}</th>}
-              </tr>
-            </thead>
-            <tbody>
-              {markers.map((marker, i) => (
-                <tr key={i}>
-                  <th scope="row">{marker.label}</th>
-                  {kinds.some(Boolean) && <td>{marker.kind ?? '—'}</td>}
-                  {markerMax > 0 && <td>{marker.value === undefined ? '—' : formatValue(marker.value, markerFormat)}</td>}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ChartTable
+          frameClassName="sv-chart__table-scroll sv-geo-map__marker-table"
+          caption="Marked locations"
+          columns={[
+            { key: 'location', label: 'Location' },
+            ...(kinds.some(Boolean) ? [{ key: 'kind', label: 'Kind', kind: 'text' as const }] : []),
+            ...(markerMax > 0 ? [{ key: 'value', label: markerValueLabel ?? 'Value' }] : []),
+          ]}
+          rows={markers.map((marker, i) => ({
+            key: String(i),
+            name: marker.label,
+            cells: [
+              ...(kinds.some(Boolean) ? [marker.kind ?? '—'] : []),
+              ...(markerMax > 0 ? [marker.value === undefined ? '—' : formatValue(marker.value, markerFormat)] : []),
+            ],
+          }))}
+        />
       )}
     </>
   );

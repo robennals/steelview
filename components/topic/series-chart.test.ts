@@ -51,7 +51,7 @@ test('a line with its own range names it in the legend, the table and About this
   assert.match(html, /<span class="sv-chart__key-name">Brent \(from 1987\)<\/span>/);
   assert.match(html, /<span class="sv-chart__key-name">WTI<\/span>/);
   assert.match(html, /— : outside this source’s published range<\/caption>/);
-  assert.match(html, /<th scope="row">1986<\/th><td>6<\/td><td data-outside="true">—<\/td>/);
+  assert.match(html, /<th scope="row" data-kind="text">1986<\/th><td data-kind="number">6<\/td><td data-kind="number" data-outside="true">—<\/td>/);
   assert.match(html, /WTI, 1986–1990; Brent, 1987–1990/);
 });
 
@@ -75,8 +75,8 @@ function statusSeries(): Series {
 
 test('estimates and forecasts are marked in the table and named in a key line', () => {
   const html = renderChart(statusSeries());
-  assert.match(html, /<td>7 \(<abbr title="estimate">est\.<\/abbr>\)<\/td>/);
-  assert.match(html, /<td>9 \(<abbr title="forecast">forecast<\/abbr>\)<\/td>/);
+  assert.match(html, /<td data-kind="number">7 \(<abbr title="estimate">est\.<\/abbr>\)<\/td>/);
+  assert.match(html, /<td data-kind="number">9 \(<abbr title="forecast">forecast<\/abbr>\)<\/td>/);
   assert.match(html, /Dotted: estimates or provisional values\. Shaded: forecasts \(STEO forecast of September 1989\)\./);
   assert.match(html, />Forecast<\/text>/);
   assert.match(html, /1 value is an estimate or provisional and 2 are forecasts from 1989\./);
@@ -88,7 +88,7 @@ test('a "not measured since" band has a key line, a final table row and a descri
   s.notMeasuredSince = { label: 'Not verified since access ended', note: 'Inspectors left.', until: '1992-10-29', source: 1 };
   const html = renderChart(s);
   assert.match(html, /Hatched: Not verified since access ended, 1990 – 29 Oct 1992\. <a data-evidence-link="true" href="#oil--price-not-measured">Why<\/a>/);
-  assert.match(html, /<tr data-unmeasured=""><th scope="row">1990–29 Oct 1992<\/th><td colSpan="1">Not measured: Not verified since access ended<\/td><\/tr>/);
+  assert.match(html, /<tr data-unmeasured="" data-table-row="unmeasured"><th scope="row" data-kind="text">1990–29 Oct 1992<\/th><td data-kind="text">Not measured: Not verified since access ended<\/td><\/tr>/);
   assert.match(html, /No values after 1990: Not verified since access ended\./);
   assert.match(html, /fill="url\(#sv-chart-oil-price-desc-wide-hatch\)"/);
 });
@@ -103,7 +103,7 @@ test('a focus window renders the strip, both plots with the full range hidden, a
   assert.match(html, /The graph shows 27 Oct 2025–27 Oct 2026; a strip above it shows the full published range 20 May 1987–27 Oct 2026\./);
   assert.match(html, /All 9,117 daily values, 20 May 1987–27 Oct 2026\. The graph shows 27 Oct 2025–27 Oct 2026/);
   // Every value is in the table, undecimated: one row per trading day.
-  assert.equal((html.match(/<tr><th scope="row">/g) ?? []).length, 9117);
+  assert.equal((html.match(/<tr data-table-row="[^"]+"><th scope="row" data-kind="text">/g) ?? []).length, 9117);
 });
 
 test('the Brent fixture passes the series rules', () => {

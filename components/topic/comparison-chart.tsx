@@ -4,6 +4,7 @@ import { aboutThisDataNote } from '@/lib/content/figure-text';
 import type { Fact, Source } from '@/lib/content/types';
 import { barScale, barSpan, stackSpans } from '@/components/report/bar-layout';
 import { BarLegend, BarRows, type BarSegment } from '@/components/report/bar-rows';
+import { ChartTable } from '@/components/report/chart-table';
 import { ReportFigure } from '@/components/report/figure';
 import { formatValue } from '@/components/report/format';
 import { RankedColumns, fitsRankedColumns } from '@/components/report/ranked-columns';
@@ -94,40 +95,39 @@ export function ComparisonChart({ fact, chart, sources, observations, preview, p
 
   const hasDetail = chart.items.some(item => item.detail);
   const table = (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table">
-        <caption>{groups ? `${chart.title}, by ${groupLabel}` : `${chart.title}: ${chart.valueLabel}`}</caption>
-        <thead>
-          <tr>
-            <th scope="col" className="sv-data__th-text">{chart.itemLabel ?? 'Category'}</th>
-            {groups?.map(group => <th key={group} scope="col">{group}</th>)}
-            <th scope="col">{groups ? 'Total' : chart.valueLabel}</th>
-            {chart.shareTotal && <th scope="col">Share</th>}
-            {hasDetail && <th scope="col" className="sv-data__th-text">Detail</th>}
-          </tr>
-        </thead>
-        <tbody>
-          {chart.items.map(item => (
-            <tr key={item.label} data-highlight={item.highlight || undefined}>
-              <th scope="row">{[item.label, item.subtitle].filter(Boolean).join(', ')}</th>
-              {groups && item.values?.map((value, i) => <td key={groups[i]}>{exact(value)}</td>)}
-              <td>{exact(item.value)}</td>
-              {chart.shareTotal && <td>{share(item.value)}</td>}
-              {hasDetail && <td className="sv-data__td-text sv-data__td-long">{item.detail ?? '—'}</td>}
-            </tr>
-          ))}
-          {chart.reference && (
-            <tr>
-              <th scope="row">{chart.reference.label}</th>
-              {groups?.map(group => <td key={group}>—</td>)}
-              <td>{exact(chart.reference.value)}</td>
-              {chart.shareTotal && <td>{share(chart.reference.value)}</td>}
-              {hasDetail && <td className="sv-data__td-text">—</td>}
-            </tr>
-          )}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      caption={groups ? `${chart.title}, by ${groupLabel}` : `${chart.title}: ${chart.valueLabel}`}
+      columns={[
+        { key: 'item', label: chart.itemLabel ?? 'Category' },
+        ...(groups ?? []).map(group => ({ key: `group-${group}`, label: group })),
+        { key: 'value', label: groups ? 'Total' : chart.valueLabel },
+        ...(chart.shareTotal ? [{ key: 'share', label: 'Share' }] : []),
+        ...(hasDetail ? [{ key: 'detail', label: 'Detail', kind: 'text' as const }] : []),
+      ]}
+      rows={[
+        ...chart.items.map(item => ({
+          key: item.label,
+          name: [item.label, item.subtitle].filter(Boolean).join(', '),
+          cells: [
+            ...(groups ? (item.values ?? []).map(exact) : []),
+            exact(item.value),
+            ...(chart.shareTotal ? [share(item.value)] : []),
+            ...(hasDetail ? [item.detail ?? '—'] : []),
+          ],
+          props: { 'data-highlight': item.highlight || undefined },
+        })),
+        ...(chart.reference ? [{
+          key: `reference-${chart.reference.label}`,
+          name: chart.reference.label,
+          cells: [
+            ...(groups ?? []).map(() => '—'),
+            exact(chart.reference.value),
+            ...(chart.shareTotal ? [share(chart.reference.value)] : []),
+            ...(hasDetail ? ['—'] : []),
+          ],
+        }] : []),
+      ]}
+    />
   );
 
   return (

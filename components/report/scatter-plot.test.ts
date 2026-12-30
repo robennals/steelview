@@ -55,10 +55,10 @@ test('a highlighted point gets a ring and a bold label, not a new colour', () =>
 });
 
 test('the table has one row per point, by name, with group and note columns', () => {
-  const rows = [...html.matchAll(/<tr[^>]*><th scope="row">([^<]+)<\/th>/g)].map(m => m[1]);
+  const rows = [...html.matchAll(/<tr[^>]*><th scope="row" data-kind="text">([^<]+)<\/th>/g)].map(m => m[1]);
   assert.deepEqual(rows, ['Arizona', 'Georgia', 'Nevada', 'Pennsylvania']);
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Group<\/th>/);
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Note<\/th>/);
+  assert.match(html, /<th scope="col" data-kind="text">Group<\/th>/);
+  assert.match(html, /<th scope="col" data-kind="text">Note<\/th>/);
 });
 
 test('the summary gives the count and both ranges', () => {

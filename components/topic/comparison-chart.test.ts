@@ -37,7 +37,7 @@ const render = (c: Comparison) => renderToStaticMarkup(createElement(ComparisonC
 
 test('the breakdown table heads its item column with itemLabel, never "Country"', () => {
   const html = render({ ...chart, itemLabel: 'Method' });
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Method<\/th>/);
+  assert.match(html, /<th scope="col" data-kind="text">Method<\/th>/);
   assert.doesNotMatch(html, /Country/);
 });
 
@@ -54,13 +54,13 @@ test('a row with detail opens under itself; its neighbours, and every preview, s
 
 test('the breakdown table prints every detail, and only if a row has one', () => {
   const html = render({ ...chart, items: [{ ...chart.items[0], detail: 'Counted by court record' }, chart.items[1]] });
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Detail<\/th>/);
-  assert.match(html, /<td class="sv-data__td-text sv-data__td-long">Counted by court record<\/td>/);
+  assert.match(html, /<th scope="col" data-kind="text">Detail<\/th>/);
+  assert.match(html, /<td data-kind="text">Counted by court record<\/td>/);
   assert.doesNotMatch(render(chart), />Detail<\/th>/);
 });
 
 test('without itemLabel the item column reads "Category"', () => {
-  assert.match(render(chart), /<th scope="col" class="sv-data__th-text">Category<\/th>/);
+  assert.match(render(chart), /<th scope="col" data-kind="text">Category<\/th>/);
 });
 
 test('the breakdown table caption names the grouping', () => {
@@ -136,14 +136,14 @@ test('a figure of a million or more is written as prose writes it beside its bar
   ] });
   assert.match(html, />£290m</);
   assert.match(html, />£950,000</);
-  assert.match(html, /<td>£290,000,000<\/td>/);
+  assert.match(html, /<td data-kind="number">£290,000,000<\/td>/);
 });
 
 test('a reference level is a named line across the rows and a row of the table, never a bar', () => {
   const html = render({ ...chart, groups: undefined, groupLabel: undefined, items: chart.items.map(item => ({ ...item, values: undefined })), reference: { value: 60, label: '60 needed' } });
   assert.match(html, /<span class="sv-bars__reference-label"[^>]*>60 needed<\/span>/);
   assert.equal(html.match(/class="sv-bars__bar"/g)?.length, 2);
-  assert.match(html, /<th scope="row">60 needed<\/th><td>60<\/td>/);
+  assert.match(html, /<th scope="row" data-kind="text">60 needed<\/th><td data-kind="number">60<\/td>/);
 });
 
 test('bars that all make 100% label their parts, not their totals', () => {

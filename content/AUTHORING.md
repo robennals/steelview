@@ -1145,7 +1145,7 @@ is the file's name.
 
 | Kind | Renders |
 | --- | --- |
-| `dataTable` | a sortable table, or its rows as cards with `layout`; a cell may be `{ value, sources }` to footnote it; a column may be `format: date`. Up to 15 rows show in full; a longer table shows its first 10 in its default order, then "Show all N rows". More than three columns run past the text column on a wide screen (`width: wide`, the default there; `width: text` keeps it in the column) |
+| `dataTable` | a sortable table, or its rows as cards with `layout`; a cell may be `{ value, sources }` to footnote it; a column may be `format: date`. Up to 15 rows show in full; a longer table shows its first 10 in its default order, then "Show all N rows". More than three columns run past the text column on a wide screen (`width: wide`, the default there; `width: text` keeps it in the column). Like every chart's Table view it never scrolls sideways: text is cut to one line, columns a phone has no room for are left out, and a row opens to show it all, so keep the first words of a cell the ones that matter |
 | `keyFigures` | one to six headline numbers, each with a `period` and its own `source` (or `sources`); `qualifier: more than` for a bound |
 | `timeline` | dated events in `categories`, each with its own `source` (or `sources`); a date may be a decade (`1850s`) or a circa year (`c. 1888`) |
 | `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks. It is also the form for a collection of things that happened over time, each with a summary, optionally counted by category ([below](#past-cases)) |
@@ -1166,12 +1166,14 @@ is the file's name.
 **A collection of things that happened over time, each with a line of
 summary, is a `periodTimeline`** — past cases in different countries and what
 became of each, say. One row per thing: its bars are the periods (the years of
-the work), and its `summary` sits under its name and bars, the chart's width,
-wrapping and never cut short (what came of it: why it stopped). Its `detail`
-opens under the row on the full chart, with the row's `sources` listed after
-it. Keep the rows quiet: no labels or colours the summaries already carry, and
-no `events` that belong in one row's summary. `highlight: true` sets the one
-row the text is about in strong type, a little apart.
+the work). The timeline shows only each row's name and bars; selecting a row
+opens its `summary` (what came of it: why it stopped), then its `detail`, then
+the row's `sources`. The Table view lists one line per period, and its rows
+open to the same words. Only a card's preview, where nothing opens, sets the
+summary under the row. Keep the rows quiet: no labels or colours the summaries
+already carry, and no `events` that belong in one row's summary.
+`highlight: true` sets the one row the text is about in strong type, a little
+apart.
 
 To say how often each thing happened, give each row a `category` from
 `categories`: a count view then shows how many rows fall in each, every row

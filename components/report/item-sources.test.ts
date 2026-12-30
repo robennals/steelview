@@ -14,12 +14,14 @@ test('a composition row keeps its own source through compose, and only when it h
   assert.equal('sources' in rows[1], false);
 });
 
-test('a composition row\'s source is printed after its label, in the bar and in the table', () => {
+test('a composition row\'s source is printed after its label in the bar, and in the table once the row is open', () => {
   const html = renderToStaticMarkup(createElement(CompositionBar, {
     categories: [{ key: 'civilian', label: 'Civilian' }, { key: 'other', label: 'Other' }],
     rows: [{ label: 'Hengaw, 8 Apr', values: { civilian: 1030, other: 6620 }, sources: [hengaw] }],
   }));
-  assert.equal(html.match(/Hengaw, 8 Apr<span class="sv-item-credit"><span><a href="#source-x-13">Hengaw \[13\]<\/a><\/span><\/span>/g)?.length, 2);
+  assert.equal(html.match(/Hengaw, 8 Apr<span class="sv-item-credit"><span><a href="#source-x-13">Hengaw \[13\]<\/a><\/span><\/span>/g)?.length, 1);
+  // A table row is one line, so a row with sources opens to show them.
+  assert.match(html, /<th scope="row" data-kind="text"><button type="button" class="sv-fit-table__toggle" aria-expanded="false">Hengaw, 8 Apr<\/button><\/th>/);
 });
 
 test('a caveat\'s sources are printed after why', () => {
@@ -34,7 +36,7 @@ test('percentages print as published, not as recomputed shares; counts print the
   const percent = renderToStaticMarkup(createElement(CompositionBar, { ...parts, unit: 'percent', rows: [{ label: 'r', values: { a: 33.3, b: 33.3, c: { value: 33.3, qualifier: 'about' } } }] }));
   assert.match(percent, /<span class="sv-composition__segment-share">33\.3%<\/span>/);
   assert.match(percent, /<span class="sv-composition__segment-share">about 33\.3%<\/span>/);
-  assert.match(percent, /<td>33\.3%<\/td>/);
+  assert.match(percent, /<td data-kind="number">33\.3%<\/td>/);
   const counts = renderToStaticMarkup(createElement(CompositionBar, { ...parts, rows: [{ label: 'r', values: { a: 1, b: 1, c: 2 } }] }));
   assert.match(counts, /<span class="sv-composition__segment-share">25%<\/span>/);
 });

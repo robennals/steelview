@@ -173,13 +173,37 @@ test('a card names the events its point rests on, with no click needed', async (
   await expect(deal.locator('.sv-deck__card .sv-periods__event-key').first()).toContainText('Iraq reactor bombed');
 });
 
+// Depends on authored uk-immigration content: the uk-migration table has
+// three lines (immigration, emigration, net migration), one more than a phone has room for.
+test('a table with more columns than a phone has room for leaves the last out, and each row opens to list it', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const chart = await openChart(page, UK_MIGRATION, 'people');
+  await chart.getByRole('button', { name: 'Table', exact: true }).filter({ visible: true }).first().click();
+  const box = chart.locator('.sv-fit-table__frame').filter({ visible: true });
+  await expect(box.locator('thead th')).toHaveText(['Year', 'Immigration', 'Emigration']);
+  await expect(chart.locator('.sv-row-detail__hint').filter({ visible: true })).toHaveText('One more column at this width: select a row to see it');
+  expect(await box.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await box.getByRole('button', { name: '1964' }).click();
+  await expect(box.locator('.sv-fit-table__detail dt')).toHaveText('Net migration');
+  await expect(box.locator('.sv-fit-table__detail dd')).toHaveText('−60,000');
+
+  await box.getByRole('button', { name: '1964' }).click();
+  await expect(box.locator('.sv-fit-table__detail')).toHaveCount(0);
+
+  // With room, every column is back, and nothing needs opening.
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await expect(box.locator('thead th')).toHaveCount(4);
+  await expect(chart.locator('.sv-row-detail__hint').filter({ visible: true })).toHaveCount(0);
+});
+
 // Depends on authored us-iran-war content: the Force viewpoint's card on
 // what ended past nuclear programs counts the states by what came before they
 // stopped, with Iran named under the counts, and its timeline gives each state
-// a summary line that opens to its detail and sources.
+// a summary line that opens, with its detail and sources, when the row is selected.
 const ENDED = 'what-ended-nuclear-programmes';
+const LIBYA_SUMMARY = 'Gave up its program in 2003, after years of sanctions and a US offer to lift them.';
 
-test('a collection of past cases is counted first, and each case keeps its summary in full', async ({ page }) => {
+test('a collection of past cases is counted first, and each case opens to its summary in full', async ({ page }) => {
   await page.goto('/topics/us-iran-war');
   const nuclear = await openViewpoint(page, 'nuclear');
   const card = nuclear.locator('.sv-deck__card .sv-periods-count').filter({ visible: true });
@@ -191,16 +215,57 @@ test('a collection of past cases is counted first, and each case keeps its summa
   await expect(chart.locator('.sv-periods-count__row[data-category="us-protection"] .sv-periods-count__value')).toHaveText('3');
 
   await chart.getByRole('button', { name: 'Timeline' }).click();
+  await expect(chart.locator('.sv-row-detail__hint').filter({ visible: true })).toHaveText('Select a row for its details');
   const libya = chart.locator('li[data-row="Libya"]');
-  const summary = libya.locator('.sv-periods__row-summary');
-  await expect(summary).toHaveText('Gave up its program in 2003, after years of sanctions and a US offer to lift them.');
+  // A row is its name and bars: the summary waits until the row is opened.
+  await expect(libya.locator('.sv-periods__row-summary')).toHaveCount(0);
+  const summary = libya.locator('.sv-periods__detail-summary');
+  await expect(summary).toBeHidden();
+  await libya.locator('summary').click();
+  await expect(summary).toHaveText(LIBYA_SUMMARY);
   // Never cut short: the line wraps rather than ending in an ellipsis.
   expect(await summary.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
-  await libya.locator('summary').click();
   const detail = libya.locator('.sv-row-detail__body');
-  await expect(detail).toBeVisible();
   await expect(detail).toContainText('Gaddafi gave up');
   await expect(detail.locator('.sv-periods__detail-sources a')).toHaveCount(1);
+});
+
+test('the past cases\' table is one line a period that fits a phone, each row opening to its words in full', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const chart = await openChart(page, ENDED, ENDED, '/topics/us-iran-war');
+  await chart.getByRole('button', { name: 'Table' }).click();
+  const table = chart.locator('table.sv-periods__table');
+  await expect(table).toBeVisible();
+  // No line under a state's name: every row is one line high.
+  await expect(table.locator('.sv-periods__table-summary')).toHaveCount(0);
+  const heights = await table.locator('tbody tr').evaluateAll(rows => rows.map(row => row.getBoundingClientRect().height));
+  expect(Math.max(...heights) - Math.min(...heights)).toBeLessThan(2);
+  // Never sideways: the table fits its box.
+  const box = chart.locator('.sv-fit-table__frame').filter({ visible: true });
+  expect(await box.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+
+  // A state's first row opens to its summary and detail, and every cut cell shows whole.
+  const libya = table.locator('tbody tr[data-row="Libya"]').first();
+  const toggle = libya.getByRole('button', { name: 'Libya' });
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await toggle.press('Enter');
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  const opened = table.locator('.sv-fit-table__detail');
+  await expect(opened).toContainText(LIBYA_SUMMARY);
+  await expect(opened).toContainText('Gaddafi gave up');
+  await expect(libya.locator('[data-kind="text"]').first()).toHaveCSS('white-space', 'normal');
+  expect(await box.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+
+  // A row cut short with no detail opens too, showing its text whole: Taiwan's second period, "Exploring again".
+  const again = table.locator('tbody tr[data-row="Taiwan"]').nth(1);
+  const period = again.locator('td[data-kind="text"]');
+  expect(await period.evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true);
+  await period.click();
+  await expect(again.getByRole('button', { name: 'Taiwan' })).toHaveAttribute('aria-expanded', 'true');
+  expect(await period.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await expect(period).toHaveText('Exploring again');
+  await toggle.click();
+  await expect(opened).toHaveCount(0);
 });
 
 // Depends on authored us-iran-war content: the enriched-uranium chart's

@@ -2,6 +2,7 @@ import { useId, type ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { layoutScatter, type ScatterLayout } from '@/lib/chart/scatter';
 import { PREVIEW_VARIANTS, type SeriesVariant } from '@/lib/chart/series-chart';
+import { ChartTable } from './chart-table';
 import { ReportFigure } from './figure';
 import { countOf, formatValue, slugify } from './format';
 import { MapReadout } from './geo/map-readout';
@@ -305,31 +306,27 @@ export function ScatterPlot({
   }
 
   const table = (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table">
-        <caption>{label}</caption>
-        <thead>
-          <tr>
-            <th scope="col" className="sv-data__th-text">{pointLabel}</th>
-            <th scope="col">{x.label}</th>
-            <th scope="col">{y.label}</th>
-            {groupList.length > 0 && <th scope="col" className="sv-data__th-text">Group</th>}
-            {hasNotes && <th scope="col" className="sv-data__th-text">Note</th>}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map(point => (
-            <tr key={point.id} data-highlight={highlighted.has(point.id) || undefined}>
-              <th scope="row">{point.name}</th>
-              <td>{fx(point.x)}</td>
-              <td>{fy(point.y)}</td>
-              {groupList.length > 0 && <td className="sv-data__td-text">{(groupOf(point) ?? OTHER_GROUP).label}</td>}
-              {hasNotes && <td className="sv-data__td-text sv-scatter__note">{point.note ?? ''}</td>}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      caption={label}
+      columns={[
+        { key: 'point', label: pointLabel },
+        { key: 'x', label: x.label },
+        { key: 'y', label: y.label },
+        ...(groupList.length > 0 ? [{ key: 'group', label: 'Group', kind: 'text' as const }] : []),
+        ...(hasNotes ? [{ key: 'note', label: 'Note', kind: 'text' as const }] : []),
+      ]}
+      rows={rows.map(point => ({
+        key: point.id,
+        name: point.name,
+        cells: [
+          fx(point.x),
+          fy(point.y),
+          ...(groupList.length > 0 ? [(groupOf(point) ?? OTHER_GROUP).label] : []),
+          ...(hasNotes ? [point.note ?? ''] : []),
+        ],
+        props: { 'data-highlight': highlighted.has(point.id) || undefined },
+      }))}
+    />
   );
 
   return (
