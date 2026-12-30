@@ -9,6 +9,7 @@ series:
   subtitle: 'Iran against the median country, autocracies and Arab states, 1990–2025'
   description: >-
     How long adults in Iran have spent in school, how long Iranians can expect to live, and the UN's Human Development Index, each against the median country.
+    The first view puts schooling and life expectancy together, as the share of other countries Iran is ahead of on each.
     Each comparison line is the median of a fixed set of countries: every country the UN reports for every year of the reading, so the set does not change over time.
     "Autocracies" are the countries V-Dem rates a closed or electoral autocracy in that year, not counting Iran. "Arab states and Turkey" are the countries in the UN's Arab States group, with Turkey.
     The last view is income per head, which the index also counts.
@@ -20,6 +21,20 @@ series:
       UNDP's Human Development Report 2026 time series runs from 1990 to 2025. Its schooling estimates for 2024 and 2025 repeat 2023's, so the schooling lines end in 2023.
   source: undp-2026-schooling-and-life-expectancy-1990-2025
   readings:
+    - id: ahead-of
+      label: 'Countries Iran is ahead of'
+      unit: percent
+      valueLabel: '% of other countries with less schooling, or shorter lives, than Iran'
+      valuesFrom: >-
+        Calculated here from UNDP Human Development Report 2026, composite indices complete time series (HDR26_Composite_indices_complete_time_series.csv): for each year, the share of the other countries whose value is lower than Iran's. Schooling (mys_1990 to mys_2023) is over the 155 other countries with a value in every year; life expectancy (le_1990 to le_2025) over all 194 others.
+      note: 'Derived, not published. Above the median line, Iran is ahead of most countries. The dip in life expectancy in 2020 is the Covid-19 pandemic, which hit Iran early.'
+      reference: {value: 50, label: 'Median country'}
+      lines:
+        - name: Schooling
+          coverage: {from: '1990', to: '2023', note: 'UNDP repeats its 2023 schooling estimates for 2024 and 2025, so the line stops at 2023.'}
+          points: [{period: '1990', value: 47}, {period: '1991', value: 48}, {period: '1992', value: 51}, {period: '1993', value: 52}, {period: '1994', value: 52}, {period: '1995', value: 55}, {period: '1996', value: 57}, {period: '1997', value: 57}, {period: '1998', value: 59}, {period: '1999', value: 61}, {period: '2000', value: 61}, {period: '2001', value: 61}, {period: '2002', value: 63}, {period: '2003', value: 65}, {period: '2004', value: 65}, {period: '2005', value: 65}, {period: '2006', value: 66}, {period: '2007', value: 65}, {period: '2008', value: 59}, {period: '2009', value: 59}, {period: '2010', value: 62}, {period: '2011', value: 61}, {period: '2012', value: 60}, {period: '2013', value: 61}, {period: '2014', value: 59}, {period: '2015', value: 59}, {period: '2016', value: 61}, {period: '2017', value: 60}, {period: '2018', value: 59}, {period: '2019', value: 61}, {period: '2020', value: 61}, {period: '2021', value: 63}, {period: '2022', value: 63}, {period: '2023', value: 63}]
+        - name: Life expectancy
+          points: [{period: '1990', value: 42}, {period: '1991', value: 46}, {period: '1992', value: 47}, {period: '1993', value: 49}, {period: '1994', value: 50}, {period: '1995', value: 51}, {period: '1996', value: 51}, {period: '1997', value: 51}, {period: '1998', value: 51}, {period: '1999', value: 52}, {period: '2000', value: 52}, {period: '2001', value: 54}, {period: '2002', value: 55}, {period: '2003', value: 50}, {period: '2004', value: 59}, {period: '2005', value: 58}, {period: '2006', value: 60}, {period: '2007', value: 61}, {period: '2008', value: 63}, {period: '2009', value: 64}, {period: '2010', value: 64}, {period: '2011', value: 64}, {period: '2012', value: 65}, {period: '2013', value: 65}, {period: '2014', value: 66}, {period: '2015', value: 67}, {period: '2016', value: 68}, {period: '2017', value: 69}, {period: '2018', value: 68}, {period: '2019', value: 69}, {period: '2020', value: 60}, {period: '2021', value: 64}, {period: '2022', value: 70}, {period: '2023', value: 70}, {period: '2024', value: 70}, {period: '2025', value: 70}]
     - id: schooling
       label: 'Years of schooling'
       unit: count
@@ -94,11 +109,18 @@ series:
         - name: Arab states and Turkey
           points: [{period: '1990', value: 7196}, {period: '1991', value: 6735}, {period: '1992', value: 7815}, {period: '1993', value: 7806}, {period: '1994', value: 7758}, {period: '1995', value: 7859}, {period: '1996', value: 8243}, {period: '1997', value: 8604}, {period: '1998', value: 8756}, {period: '1999', value: 9205}, {period: '2000', value: 10656}, {period: '2001', value: 10599}, {period: '2002', value: 10636}, {period: '2003', value: 10122}, {period: '2004', value: 10857}, {period: '2005', value: 11027}, {period: '2006', value: 11665}, {period: '2007', value: 12104}, {period: '2008', value: 13502}, {period: '2009', value: 12403}, {period: '2010', value: 12916}, {period: '2011', value: 12897}, {period: '2012', value: 14200}, {period: '2013', value: 14168}, {period: '2014', value: 13522}, {period: '2015', value: 12841}, {period: '2016', value: 12413}, {period: '2017', value: 12430}, {period: '2018', value: 12778}, {period: '2019', value: 12846}, {period: '2020', value: 10943}, {period: '2021', value: 12284}, {period: '2022', value: 12988}, {period: '2023', value: 11740}, {period: '2024', value: 11868}, {period: '2025', value: 11809}]
 observationMarks:
+  ahead-of-most-countries: {lines: ["Schooling", "Life expectancy"], from: "1990", to: "2025", at: "2023"}
   iran-schooled-above-median: {lines: ["Iran", "World median", "Autocracies median", "Arab states and Turkey"], from: "1990", to: "2023", at: "2023"}
   iran-lives-longer: {lines: ["Iran", "World median", "Autocracies median"], from: "1990", to: "2025", at: "2025"}
   income-is-middling: {lines: ["Iran", "World median"], from: "2010", to: "2025", at: "2025"}
   about: {whole: true}
 ---
+## Observations {#iran-schooling-and-health--observations-ahead-of}
+
+### Iranians are ahead of most countries on both schooling and health {#iran-schooling-and-health--ahead-of-most-countries}
+
+In 1990 Iran was behind most countries on both. Its adults had less schooling than the median country's, and Iranians died younger. By 2023 Iran's adults had more schooling than those of nearly two-thirds of countries. By 2025 Iranians lived longer than people in more than two-thirds of them. Iran ranks 70th of 193 for schooling and 59th of 195 for life expectancy (chart). [1](#source-iran-schooling-and-health-1)
+
 ## Observations {#iran-schooling-and-health--observations-schooling}
 
 ### Iranian adults have more schooling than people in most countries, and far more than in other autocracies {#iran-schooling-and-health--iran-schooled-above-median}
@@ -109,7 +131,7 @@ In 1990 Iranian adults had spent about as long in school as adults in the median
 
 ### Iranians now live longer than people in most countries {#iran-schooling-and-health--iran-lives-longer}
 
-Life expectancy in Iran rose from 64 years in 1990, below the median country, to 78 in 2025, four years above it. Iran ranks 58th of 193. [1](#source-iran-schooling-and-health-1) [2](#source-iran-schooling-and-health-2)
+Life expectancy in Iran rose from 64 years in 1990, below the median country, to 78 in 2025, four years above it. Iran ranks 59th of the 195 countries the UN reports. [1](#source-iran-schooling-and-health-1) [2](#source-iran-schooling-and-health-2)
 
 ## Observations {#iran-schooling-and-health--observations-income}
 

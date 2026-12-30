@@ -58,9 +58,9 @@ summary:
 cards:
   - heading: Iran's rulers are among the world's harshest, and run the country worse than most dictatorships
     visual:
-      cite: "#chart-protest-crackdown-deaths/iran-2026-among-deadliest,iran-highest-execution-rate,iran-executions-half-for-drugs,ucdp-iran-below-governments-at-war"
+      cite: "#chart-iran-rankings/protest-killings-among-deadliest,rights-near-worst,governed-worse-than-most-dictatorships,lives-longer-than-most"
       kind: estimateRange
-      title: Killings by governments, per head
+      title: How Iran ranks among countries
     citations:
       - phrase: killed 3,117 people by its own count
         quotes:
@@ -92,12 +92,13 @@ cards:
             highlight: Iran | 2025 | Electoral autocracy
     verification:
       status: verified
-      textHash: "3d159edf0d37"
+      textHash: "8fff87bce33d"
       checkedAt: 2026-12-30
       notes:
         - 'Rewrite: led by killings of protesters, as the editor asked in PR #138; executions come second with the drug-crime caveat (795 of 1,639 in 2025, IHRNGO), and UCDP''s count of civilians killed outside the courts is the concession. All three are views of the card''s chart.'
         - '"58th of 88" is our ranking from the World Bank''s 2025 scores joined to V-Dem''s regime types (the two quoted datasets), and the text says so. Review (2026-12-29) recomputed it from the local datasets: 88 closed or electoral autocracies with a 2025 score, Iran 58th at 34.8 (median 40.0), Saudi Arabia 5th and China 6th. The card''s visual does not show the governance half of the heading: the estimateRange type has one value label per chart, so a governance view cannot join the killings chart.'
-        - 'Quote review: the Amnesty totals and UCDP rows did not show per-head claims alone, so those two sentences now rest on the chart''s views instead of pills.'
+        - 'Quote review: the Amnesty totals and UCDP rows did not show per-head claims alone, so those two sentences rest on charts instead of pills.'
+        - 'Visual fix (2026-12-30): the card now shows the rankings chart. Its first rows are Iran''s place among 29 crackdowns on protests since 1989 (4th to 6th deadliest per head), executions per head (worst of 191), internet and press freedom, and how well its government works among the 88 dictatorships (58th). So both halves of the heading show on the card. The concession is now that Iranians live longer than people in most countries, read off the chart''s life-expectancy row: the UCDP point (governments at war kill more civilians per head) rested on the killings chart, which no longer sits on any card. The rankings chart no longer has the women''s labour-force and gender-gap rows.'
   - heading: Iran was governed better a decade ago, under the same system
     visual:
       cite: "#chart-iran-governance-over-time/iran-best-in-2015-17,iran-now-below-typical,same-system-throughout,timing-not-cause"
@@ -161,7 +162,7 @@ cards:
     visual:
       cite: "#chart-ihrngo-executions-series/drug-law-fall-reversed"
       kind: series
-      title: Executions per year in Iran
+      title: Executions per year in Iran, for drug crimes and the rest
     citations:
       - phrase: Belarus has freed more than 430 prisoners since mid-2024. They include 123 freed in one day as America lifted sanctions on its potash
         quotes:
@@ -199,6 +200,7 @@ cards:
       checkedAt: 2026-12-30
       notes:
         - 'Carried over from PR #138''s card 6; the visual is now IHRNGO''s executions by year, with the 2017 drug-law change marked and the reversal after 2021 visible.'
+        - 'Visual fix (2026-12-30): the chart now splits IHRNGO''s executions into drug crimes and the rest, 2010–2025 (drug counts from its 2025 report''s chart, whose labels average 403 for 2010–17 and 26 for 2018–20 as its text says). Drug executions fall from 231 in 2017 to 24 in 2018 while the rest hold near 250, and the amendment''s three years of effect are shaded on the card. Belarus and Cuba stay in the text with their quotes; the chart shows only Iran.'
   - heading: So reward Iran's rulers for each step toward treating their people better
     citations:
       - phrase: lift economic sanctions in steps as Iran frees its political prisoners and stops executing people over protests

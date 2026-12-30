@@ -12,33 +12,25 @@ It would also spread. Saudi Arabia's crown prince has said that if Iran built a 
 
 ### The strikes held Iran back, but made a bomb more tempting
 
-Before the strikes, experts thought Iran could build a bomb within months. Its uranium was enriched to 60% and bombs use 90%. But its centrifuges could have made enough 90% uranium for a bomb in under a week.
+Before the strikes, experts thought Iran could build a bomb within months. Its centrifuges could have made enough weapons-grade uranium for a bomb in under a week.
 
-The strikes changed that. Since then, Iran has had no known way to make weapons-grade uranium. Estimates of how long it would now need to build a bomb run from 9 months to two and a half years.
+Since the strikes Iran has had no known way to make weapons-grade uranium. Estimates of how long it would now need to build a bomb run from 9 months to two and a half years.
 
-But the strikes also gave Iran a reason to want a bomb. Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons. He named one other cause: the killing of the Supreme Leader, who had banned nuclear weapons.
+But the strikes also gave Iran a reason to want a bomb. Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons.
 
-Ordinary Iranians have moved too. In a phone poll in October 2025, a slim majority wanted atomic bombs as well as nuclear power. That was up from 36% in 2022. Most of that rise came before the strikes, as Iran and Israel attacked each other in 2024. It rose again after the strikes.
+Ordinary Iranians have moved too. In October 2025 a slim majority wanted atomic bombs as well as nuclear power. Most of that rise came in 2024, before the strikes.
 
-Iran's government says it remains committed to the treaty, and it may never decide to build a bomb. But a bomb now has more support inside Iran than it did before the strikes.
+Yes, Iran's government says it remains committed to the treaty. But a bomb now has more support inside Iran than it did before the strikes.
 
 ### Strikes can only delay a bomb, and inspectors are the surest check that there isn't one
 
-The US could strike again if Iran rebuilds. But Iran has built centrifuge plants before and could build them again. A study of 16 attacks on nuclear sites since 1942 found that they delayed programs only modestly.
+The US could strike again if Iran rebuilds. But a study of 16 attacks on nuclear sites found that they delayed programs only modestly. Israel's strike on Iraq's reactor in 1981 even triggered a secret bomb program. A decade later Iraq was close to a bomb.
 
-The study also found that many of the conditions behind past successes are missing in Iran. A nuclear expert at the Council on Foreign Relations draws the same lesson from this war: "air wars alone cannot counter proliferation or eliminate a nuclear program."
+The strikes also shut the inspectors out. The UN nuclear agency can't say where Iran's enriched uranium is.
 
-The strikes also shut the inspectors out. After the June 2025 strikes, Iran's president signed a law suspending cooperation with the UN nuclear agency. US intelligence judged that Iran meant to recover and kept inspectors out of key sites.
+Inspectors on the ground can check. They had counted 432.9 kg of Iran's 440.9 kg of 60% uranium before the strikes. Free to go anywhere in Iraq they found and removed what it hid. Under the 2015 deal they visited every site in Iran they needed to.
 
-In March 2026 the US intelligence chief told Congress that Iran had made no effort to rebuild its enrichment since the strikes. Without inspectors, nobody outside Iran can check either judgment.
-
-Nor does anyone know where Iran's 60% uranium is. Satellite images showed trucks at Isfahan and Fordow in the days before the 2025 strikes. The UN agency's head says satellite images can only show so much.
-
-Inspectors on the ground can check. The agency had counted 432.9 kg of the 440.9 kg before the strikes, so it knows what to look for. It found and removed what Iraq hid, and found uranium at a site Israel had bombed in Syria.
-
-Inspections have ended programs before. Iraq's program ended in 1991 when it had to accept intensive inspections. Libya gave up its weapons programs in 2003 and let inspectors in. Under the 2015 deal, inspectors visited every site in Iran they needed to.
-
-Inspectors are not perfect. They missed Iraq's and Iran's secret work when they could visit only declared sites. They see much less of any work on the bomb itself. But without enriched uranium Iran can't build one, and enriched uranium is what inspectors count.
+Yes, inspectors missed Iraq's and Iran's secret work when they could visit only declared sites. But without enriched uranium Iran can't build a bomb, and enriched uranium is what inspectors count.
 
 ### The blockade gives the US something to trade
 
@@ -60,11 +52,9 @@ Today its exports are at zero and the IMF expects its economy to shrink 7.6% thi
 
 ### Every month of standoff risks a wider war
 
-The ceasefire broke down within weeks of the June agreement, and attacks on shipping have gone on since. Shipping security officials counted 23 attacks in or near the Strait of Hormuz in the first two weeks of October.
+The ceasefire broke down within weeks of the June agreement. Since then attacks on ships around the Strait of Hormuz have climbed. In October there were 34. That matches the worst month of the 1980s Tanker War. Four months after that peak US and Iranian warships fought each other.
 
-The strait normally carries oil equal to about a fifth of what the world uses. US escorts are getting most ships through, though not all.
-
-In late October, US officials told allies to prepare for possible new US strikes and for Iran to strike back at them.
+The strait normally carries oil equal to about a fifth of what the world uses. Yes, US escorts are getting most ships through. But in late October US officials told allies to prepare for possible new US strikes and for Iran to strike back at them.
 
 A wider war would add to a toll that is already high. By one rights group's count, the war's first 39 days killed at least 1,701 Iranian civilians.
 

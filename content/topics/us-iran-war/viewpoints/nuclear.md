@@ -42,7 +42,7 @@ Officials say Iran hasn't started enriching again. But a scholar who favors a de
 
 ### Sanctions and deals slowed Iran, but never made it stop enriching
 
-Sanctions rarely end a nuclear program once it has started. One study found they did so in only three of 22 cases.
+Sanctions rarely end a nuclear program once it has started. One study found they did so in only three of 22 cases. Under UN sanctions Iran's stock of enriched uranium grew almost a hundredfold from 2007 to 2013.
 
 The 2015 deal worked better. Iran's stock of enriched uranium stayed under the deal's limit until about a year after the US left it in 2018. But the deal let Iran keep enriching. Its cap on enrichment would have ended after 15 years. President Obama said that Iran's time to bomb-grade uranium would then have "shrunk almost down to zero".
 

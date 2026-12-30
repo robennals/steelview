@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test';
 import { test, expect } from './hydrated-test';
-import { openChart } from './topic-rows';
+import { openChart, openViewpoint } from './topic-rows';
 
 // Depends on authored uk-immigration content: the chart `uk-migration` is the
 // ONS 1964–2025 series, with two readings (people, share of population) and
@@ -21,8 +21,8 @@ test('the chart marks the breaks rather than smoothing them', async ({ page }) =
 });
 
 // Depends on authored us-iran-war content: the series of Iran's enriched-uranium
-// stock carries seven dated events, the first the US leaving the 2015 deal,
-// two pairs of them close enough to share a marker.
+// stock carries dated events, the first the UN sanctions in force in 2007,
+// some of them close enough to share a marker.
 const NUCLEAR = ['irans-enriched-uranium-stock', 'irans-enriched-uranium-stock', '/topics/us-iran-war'] as const;
 const markersOn = (page: Page) => page.locator('dialog.sv-modal .sv-markers:visible button.sv-markers__marker');
 const openCard = (page: Page) => page.locator('.sv-marker-card:popover-open');
@@ -35,11 +35,11 @@ test('events stay out of the way until a number is chosen, and then show one at 
 
   await markersOn(page).first().click();
   await expect(openCard(page)).toHaveCount(1);
-  await expect(openCard(page)).toContainText('US leaves the 2015 deal');
+  await expect(openCard(page)).toContainText('UN sanctions in force');
 
   await markersOn(page).nth(3).click();
   await expect(openCard(page)).toHaveCount(1);
-  await expect(openCard(page)).not.toContainText('US leaves the 2015 deal');
+  await expect(openCard(page)).not.toContainText('UN sanctions in force');
 
   await page.keyboard.press('Escape');
   await expect(openCard(page)).toHaveCount(0);
@@ -157,4 +157,15 @@ test('a sparse line has a dot on every value', async ({ page }) => {
   // An end marker on the last value, and a dot on each of the four before it.
   await expect(plot.locator('.sv-chart__end')).toHaveCount(1);
   await expect(plot.locator('.sv-chart__dot')).toHaveCount(4);
+});
+
+// Depends on authored us-iran-war content: Leave now's ship-crossings card
+// names "War begins" on its plot, and its first card, a period timeline,
+// lists "US leaves deal" under its event lane.
+test('a card names the events its point rests on, with no click needed', async ({ page }) => {
+  await page.goto('/topics/us-iran-war');
+  const row = await openViewpoint(page, 'leave-now');
+  const cards = row.locator('.sv-deck__card');
+  await expect(cards.locator('.sv-chart__event-label:visible', { hasText: 'War begins' }).first()).toBeAttached();
+  await expect(cards.first().locator('.sv-periods__event-key')).toContainText('US leaves deal');
 });

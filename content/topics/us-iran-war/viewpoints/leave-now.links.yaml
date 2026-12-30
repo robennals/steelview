@@ -68,9 +68,9 @@ summary:
 cards:
   - heading: Iran's program grew after attacks, and stayed in check under the 2015 deal
     visual:
-      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance,enrichment-stepped-up-after-attacks"
-      kind: series
-      title: "Iran's enriched-uranium stock"
+      cite: "#chart-enrichment-steps-after-attacks/each-attack-a-step-up"
+      kind: periodTimeline
+      title: How far Iran enriched uranium, and the attacks before each step up
     citations:
       - phrase: It stayed under the deal's limit until about a year after the US left in 2018
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
@@ -241,57 +241,62 @@ cards:
         - 'Cut: the IISS analyst''s "hard core people are being pulled into the inner circle"; Kpler''s "greater influence for officials associated with a tougher stance". The AP sentence makes the same point.'
   - heading: The war gave Iran's rulers cover to crush dissent
     visual:
-      cite: "#chart-hrana-monthly-series/political-executions-peaked-april-may,january-protest-executions"
+      cite: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began,other-political-executions-rose-too"
       kind: series
       title: Executions per month in Iran
     citations:
-      - phrase: Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death
-        claim: After the June 2025 war, Iran's head of the judiciary said people who "had cooperated with Israel" faced heavy punishment, including death.
-        quotes:
-          - id: amnesty-2025-20000-arrested-after-june-war
-            highlight: Gholamhossein Mohseni Eje’i, the Head of the Judiciary, announced on 22 July that heavy punishments, including the death penalty, awaited people who he said “had cooperated with Israel.”
-      - phrase: Police said they had arrested about 21,000 people
-        claim: Iran's police said about 21,000 people were arrested after the June 2025 war.
-        quotes:
-          - id: amnesty-2025-20000-arrested-after-june-war
-            highlight: In an 12 August statement, Saeed Montazer Al-Mahdi, spokesperson for the police, announced that about 21,000 people had been arrested.
-      - phrase: Before the 2026 strikes such executions ran at 0 to 4 a month. After them they rose sharply. They peaked in April and May
-        href: "#chart-hrana-monthly-series/political-executions-peaked-april-may"
-      - phrase: In the year to October 2026 there were 69, up from 43 the year before
-        claim: HRANA recorded 69 executions on political and security charges in Iran in the year to October 2026, up from 43 the year before.
+      - phrase: HRANA recorded 0 to 4 such executions a month before it. In the war's first three months it recorded 37
+        claim: HRANA recorded 0 to 4 political and security-related executions a month from October 2025 to February 2026, and 37 in March to May 2026.
         quotes:
           - id: hrana-2026-executions-by-month
-            highlight: Political and security-related executions | 69 | 43
-      - phrase: Executions for other crimes fell for a time when the bombing began
-        href: "#chart-hrana-monthly-series/executions-fell-in-first-war-months"
+            highlight:
+              - October 2025 | 1
+              - January 2026 | 4
+              - February 2026 | 0
+              - March 2026 | 8
+              - April 2026 | 14
+              - May 2026 | 15
       - phrase: Half were tied to the January protests
         claim: Half of Iran's political executions from October 2025 to October 2026 were tied to the January 2026 protests.
         quotes:
           - id: hrana-2026-executions-by-month
             highlight: 35 people (51% of all political and security-related executions) were executed in connection with the January 2026 (Dey 1404) protests.
+      - phrase: HRANA recorded none of those before the war began
+        href: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began"
+      - phrase: "Other political executions rose too: 6 in the five months before the war and 22 in its first three"
+        href: "#chart-hrana-monthly-series/other-political-executions-rose-too"
+      - phrase: Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death
+        claim: After the June 2025 war, Iran's head of the judiciary said people who "had cooperated with Israel" faced heavy punishment, including death.
+        quotes:
+          - id: amnesty-2025-20000-arrested-after-june-war
+            highlight: Gholamhossein Mohseni Eje’i, the Head of the Judiciary, announced on 22 July that heavy punishments, including the death penalty, awaited people who he said “had cooperated with Israel.”
+      - phrase: Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during the war or after it
+        claim: IHRNGO counted 5 executions for spying for Israel in 2024 and 13 in 2025, 11 of them during or after the June 2025 war.
+        quotes:
+          - id: ihrngo-2026-security-and-spying-executions-2019-2025
+            highlight:
+              - five people in 2024 on charges of espionage and collusion with Israel
+              - In 2025, at least 13 people were executed on espionage-related charges.
+              - two people were executed prior to the war, three during the war and the remainder were executed after the war
       - phrase: Security forces killed thousands of protesters in January 2026
         claim: Iran's security forces killed thousands of protesters in the crackdown of December 2025 to February 2026.
         quotes:
           - id: hrana-2026-protest-crackdown-deaths
             highlight: "Protesters killed: 6,488"
-      - phrase: nearly all the executions of those protesters came after the war began
-        claim: Nearly all executions tied to Iran's January 2026 protests came after the war began on 28 February.
-        quotes:
-          - id: hrana-2026-executions-by-month
-            highlight:
-              - 35 people (51% of all political and security-related executions) were executed in connection with the January 2026 (Dey 1404) protests.
-              - January 2026 | 4
-              - February 2026 | 0
+      - phrase: Executions for other crimes fell for a time when the bombing began
+        href: "#chart-hrana-monthly-series/executions-fell-in-first-war-months"
+      - phrase: the protesters were hanged only once the bombs were falling
+        href: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began"
     verification:
       status: verified
-      textHash: "bce645e45921"
-      checkedAt: 2026-12-29
+      textHash: "e5eacbb71e7f"
+      checkedAt: 2026-12-30
       notes:
-        - 'Review 2026-12-29: the card now leads with political executions, the strongest sign that the war gave cover to repression. They are not the drug cases the editor sees as a weak measure. Context over time: 0–4 a month before the war against 8–15 after, and HRANA''s yearly count of 69 against 43 the year before (from its summary table, added to the quote). No longer yearly series of political executions was found: HRANA''s site refused fetches and IHRNGO''s report is too large to fetch.'
-        - 'Visual: HRANA''s monthly series, opened at its political-executions reading: 0–4 a month before the war, 8 in March, 14 in April, 15 in May. It covers only HRANA''s latest reporting year (from October 2025), so it shows five months before the war; no longer monthly series of political executions was found in the topic. HRANA''s earlier annual reports may give yearly political counts: a gap to fill.'
-        - '"Nearly all" is derived: of the 35 executions HRANA ties to the January protests, at most 4 can have come before the war (4 political executions in January, none in February; October to December 2025 came before the protests).'
-        - 'Concessions: the January 2026 crackdown, the deadliest, came before this war (HRANA: 6,488 protesters killed). The chart''s other reading shows total executions, mostly not political, fell sharply when the bombing began; the text does not claim executions overall rose.'
-        - 'Cut: the 2025 executions on spying charges (at least nine), and NPR''s Ghaemi on dissent treated as a capital crime, not fetched. The 21,000 arrests are the police''s own figure; Amnesty and HRW counted over 20,000.'
+        - 'Visual (2026-12-30): HRANA''s monthly chart, opened at a new stacked reading of political executions by case: January protesters, spying cases and other political cases, with "January protests" and "War begins" drawn on the plot. Derived from the date and "case background" on each of the 69 cards in HRANA''s 2025–26 report; the bands sum to HRANA''s own monthly table. It shows near zero for five months, then a block from March.'
+        - 'Honest reading: about half the rise is executions of January protesters, arrested in a crackdown that came before the war. None was hanged before the war began, which is why the card can still say the war gave cover. Leaving them out, political and spying executions still went from 6 in five months to 22 in three (March–May), then fell back from June.'
+        - 'Repeat pattern: IHRNGO counted executions for spying for Israel at 4, 6 and 5 a year in 2022–24, then 13 in 2025, with 2 before the June war, 3 during and 8 after (new extra chart ihrngo-security-executions-by-year; the text cites its quote). HRANA''s cards show 10 more spying executions from March to September 2026, against 4 in the five months before. IHRNGO''s 2026 count is not published yet; its pages and news reports of its mid-year count refused fetches.'
+        - 'IHRNGO''s yearly security-related executions (9–16 a year in 2019–22, 39 in 2023) show the wider rise began after the 2022 protests, before either war; that subtlety is on the new chart.'
+        - 'No monthly series of political executions before October 2025 was found: HRANA''s 2024–25 report gives no monthly political table and its site refuses fetches. Dropped from the text: the 21,000 arrests after June 2025 (no comparable series, and the January crackdown''s 53,777 arrests dwarf them) and the 69-against-43 yearly figure.'
   - heading: Iran closed the Strait of Hormuz only once the war began
     visual:
       cite: "#chart-hormuz-transits-series/traffic-held-through-2025-strikes,hormuz-traffic-near-zero"
@@ -380,6 +385,7 @@ cards:
         - 'Visual: a new keyFigures chart (war-costs-to-americans) with the four costs side by side: deaths, wounded, the Pentagon''s cost and the pump price, each with its comparison. It replaces three cards of "Not our war" (cost, gas, deaths), which each had a chart of its own.'
         - 'Gas has fallen back a long way: $2.94 before the war, $4.50 at the May peak, $3.32 in the week to 28 December. The text says it is "still higher", which is true but small; it no longer says over a dollar more.'
         - 'Left out: these costs are a small fraction of Iraq''s (extra chart war-costs-for-scale); and the US casualty series in charts/ still stops at 28 October.'
+        - 'Scale (2026-12-30): not added. The only ready comparators (extra-charts war-costs-for-scale, us-deaths-earlier-wars) set 25 deaths against 4,418 in Iraq and $47 billion against $815 billion, which would argue against this card.'
   - heading: Toppling a government by force has rarely left a country freer or friendlier
     visual:
       cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,negotiated-endings-did-best"
@@ -404,6 +410,7 @@ cards:
         - 'Visual: the how-autocracies-ended bar chart (also on "Guide Iran to reform"). Its bars show the three bullets: foreign invasion or imposition 2 of 10 clearly better on V-Dem (row detail), coups and civil wars lower, insiders'' reforms and elections highest on GWF''s measure.'
         - 'The evidence is about governments brought down by force, not bombing as such. The heading says "bombing"; the text applies it to this war through the President''s aim of toppling Iran''s rulers. The editor may prefer "Using force on a country has rarely left it freer or friendlier".'
         - 'Concession: ten cases is a small group (the chart''s own subtlety). Left out: Germany and Japan, which fall before the data begin in 1946, and air power''s coercion record (extra chart air-power), which is about a different question.'
+        - '"Friendlier" (2026-12-30): no chartable numbers found. Downes and O''Rourke (2016) is paywalled; the H-Diplo review by Hashimoto (2017) says its estimated effects on later disputes are "substantively small", "from one-half to two percentage points per year", and that FIRC "has virtually no effect on intervener-target conflict". A review of Downes''s Catastrophic Success (Willard-Foster, H-Diplo 2021) reports "no significant effect" overall, though leadership changes "more than double the risk of a dispute". The fair reading is that force did not make countries friendlier, not that it made them hostile. Recommended heading: cut "or friendlier".'
   - heading: So the US should end the war and lift the blockade, deal or no deal
     citations:
       - phrase: Only inspectors can find Iran's 60% uranium, and none has checked it since June 2025

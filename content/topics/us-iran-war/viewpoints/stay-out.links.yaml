@@ -63,7 +63,7 @@ summary:
 cards:
   - heading: Iranians are healthier and better schooled than people in most countries
     visual:
-      cite: "#chart-iran-schooling-and-health/iran-schooled-above-median"
+      cite: "#chart-iran-schooling-and-health/ahead-of-most-countries"
       kind: series
       title: Schooling and health in Iran and other countries
     citations:
@@ -72,7 +72,7 @@ cards:
       - phrase: Now they average 11 years, more than in most countries and far more than in other autocracies or Arab states
         href: "#chart-iran-schooling-and-health/iran-schooled-above-median"
       - phrase: They also live longer than people in most countries
-        href: "#chart-iran-schooling-and-health/iran-lives-longer"
+        href: "#chart-iran-schooling-and-health/ahead-of-most-countries"
       - phrase: Saudi adults have even more of it
         claim: "By the UN's estimate, adults in Saudi Arabia, an absolute monarchy, averaged 12 years of schooling in 2023, against Iran's 11."
         quotes:
@@ -95,15 +95,16 @@ cards:
     verification:
       status: verified
       textHash: "66e78fda128e"
-      checkedAt: 2026-12-29
+      checkedAt: 2026-12-30
       notes:
+        - "The card's chart shows both halves of the heading on one plot: the share of other countries Iran is ahead of on schooling (63% in 2023) and on life expectancy (70% in 2025), both below half in 1990. It is our calculation from the UN's data; the chart's other views give the years themselves."
         - "Schooling is UN data for adults 25 and over, to 2023, the latest year; life expectancy runs to 2025. Medians are over a fixed set of countries; autocracies follow V-Dem's rating each year."
         - "The card argues that Iranians could run a better country, not that schooling brings democracy: it concedes this with Saudi Arabia, and concedes that Iran's income is middling (100th of 193). It never calls Iran wealthy."
         - "\"Iranians are well equipped to run a better country\" is the viewpoint's own inference from the data and the economists' words."
   - heading: When allowed a real choice, Iranians keep electing moderates
     visual:
       cite: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot,low-points-had-reasons"
-      kind: series
+      kind: comparison
       title: Votes for reformists and moderates in Iran
     citations:
       - phrase: Iranians can only vote for candidates the Guardian Council approves
@@ -174,8 +175,9 @@ cards:
     verification:
       status: verified
       textHash: "662819c993be"
-      checkedAt: 2026-12-29
+      checkedAt: 2026-12-30
       notes:
+        - "The card's chart is one bar per election, the five wins highlighted against a 50% line, with what happened written under each election. The 2024 runoff (53.7%) has its own bar beside the first round."
         - "Which candidates count as reformist or moderate is our grouping, set out in the chart's notes. For 2005 and 2009 the chart adds the two reformists' shares together."
         - "The card concedes vetting first, and that the president answers to the Supreme Leader. The heading's \"when allowed a real choice\" carries the concession: the losses of 2005, 2009 and 2021 are given with their reasons, which a hostile reader may call excuses."
         - "The 2024 first round had the lowest turnout since 1979 (40%); the card names only 2021's record, to keep to the losses it explains. Both are on the chart."
@@ -349,14 +351,14 @@ cards:
         - "The economists' model is one study; it shows sanctions shrank the middle class, not that they cut Iran's freedom scores."
   - heading: So the US should lift sanctions and let Iranians lead
     visual:
-      cite: "#chart-gdp-growth-series/growth-in-deal-years"
+      cite: "#chart-iran-income-under-sanctions/income-followed-sanctions"
       kind: series
-      title: Economic growth in Iran
+      title: Income per head in Iran, under sanctions and the nuclear deal
     citations:
       - phrase: When the nuclear deal eased sanctions in 2016, Iran's economy grew nearly 9%
-        href: "#chart-gdp-growth-series/growth-in-deal-years"
+        href: "#chart-iran-income-under-sanctions/income-followed-sanctions"
       - phrase: When the US left the deal, it shrank two years running
-        href: "#chart-gdp-growth-series/growth-in-deal-years"
+        href: "#chart-iran-income-under-sanctions/income-followed-sanctions"
       - phrase: Decades of broad sanctions have hurt Iranians but done little to change their rulers' aims
         claim: "An Iranian-American group says decades of broad US sanctions devastated Iranians' livelihoods and failed to achieve their political aims."
         quotes:
@@ -365,8 +367,9 @@ cards:
     verification:
       status: verified
       textHash: "478afa00fe34"
-      checkedAt: 2026-12-29
+      checkedAt: 2026-12-30
       notes:
         - "This is where the viewpoint parts from \"Guide Iran to reform\", which pays relief for each checkable step on rights. Here relief carries no human-rights conditions. \"It hands Iran's hardliners a veto\" is the viewpoint's own reasoning, not a sourced finding."
         - "Concedes that more money may pay for repression. Leaves the nuclear question open rather than claiming relief must come without a nuclear deal."
+        - "The card's chart is UN income per head for Iran, Turkey and the median country, 1990–2025, with the oil and bank sanctions, the deal in force and the return of US sanctions shaded. Iran and Turkey were level in 2011; by 2025 Turkey's was more than twice Iran's. Its Subtleties give the polls in which most Iranians blame mismanagement and corruption more than sanctions."
         - "Growth: 8.8% in 2016, -3.7% in 2018 and -2.4% in 2019 (World Bank). The chart's own note says the series cannot separate sanctions from oil prices or other causes."

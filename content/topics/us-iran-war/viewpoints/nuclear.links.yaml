@@ -243,14 +243,14 @@ cards:
       textHash: "d06f5526cf2d"
       checkedAt: 2026-12-30
       notes:
-        - 'Visual: the 60% stock from 2021 to 13 June 2025, with "No IAEA figure since the strikes" after it; the new observation names the last estimate and the IAEA''s September 2026 statement. The 440.9 kg and the strikes'' start are read off it.'
+        - 'Visual (30 December): the 60% stock from 2021 to 13 June 2025, then the "No IAEA figure since the strikes" band, now running to the topic''s last update. Events labelled on the plot: "2025 strikes", "Iran vows to rebuild" (Pezeshkian, November 2025) and "Pickaxe building surge" (CSIS, September 2026). In the key only: the February 2026 attacks, Gabbard''s March 2026 testimony of "no efforts" to rebuild enrichment, and Iran''s blocking of the Pickaxe tunnel entrances (July–August 2026), so the counterpoints sit on the same chart.'
         - 'Not in the text: the Institute''s September 2026 imagery shows Iran blocked the tunnel entrances at Pickaxe Mountain in July and August, which "greatly limits" work inside (quotes/science-security-institute-2026-pickaxe-tunnels-blocked). CSIS''s finding of record building is from the same month and covers the whole site; CSIS also says the imagery cannot confirm that centrifuges were moved in. The editor may want the Institute''s finding in the text.'
         - 'Trump said on 1 April 2026 that Iran "sought to rebuild their nuclear program at a totally different location" (quotes/trump-2026-regime-sought-to-rebuild); left out as a holder''s claim when two independent sources say the same.'
         - 'Sina Azodi (George Washington University) is a holder of the deal viewpoint, so "a scholar who favors a deal" is fair.'
 
   - heading: Sanctions and deals slowed Iran, but never made it stop enriching
     visual:
-      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
+      cite: "#chart-irans-enriched-uranium-stock/grew-under-sanctions,deal-era-compliance"
       kind: series
       title: Iran's enriched-uranium stock
     citations:
@@ -259,6 +259,8 @@ cards:
         quotes:
           - id: h-diplo-2019-sanctions-stop-3-of-22-programmes
             highlight: once a program had started, sanctions succeeded in only three of 22 cases
+      - phrase: Under UN sanctions Iran's stock of enriched uranium grew almost a hundredfold from 2007 to 2013
+        href: "#chart-irans-enriched-uranium-stock/grew-under-sanctions"
       - phrase: the deal let Iran keep enriching. Its cap on enrichment would have ended after 15 years
         claim: The 2015 deal let Iran enrich to 3.67% and capped enrichment for only 15 years.
         quotes:
@@ -284,19 +286,20 @@ cards:
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
     verification:
       status: verified
-      textHash: "5ec917e8f20c"
-      checkedAt: 2026-12-29
+      textHash: "013650eac44b"
+      checkedAt: 2026-12-30
       notes:
-        - 'Visual: the enriched-stock chart, shared with the deal viewpoint, which reads it the other way. The text says plainly that the stock stayed under the deal''s limit until about a year after the US left, which the chart shows; the answer is that the deal allowed enrichment and its cap would have expired.'
+        - 'Visual (30 December): the enriched-stock chart now starts in December 2007, so the sanctions era is on it. A second line, "Before the 2015 deal", carries the IAEA''s 2007–2014 figures (kg of UF6 still in UF6 form, converted to uranium at the IAEA''s 300 kg = 202.8 kg ratio). Spans labelled on the plot: "UN sanctions" (to January 2016), "Interim deal" (November 2013 – October 2015) and "2015 deal" (January 2016 – May 2018); "2025 strikes" also labelled. The EU oil embargo, the US exit and the 2020–21 attacks are in the key. It shows the stock growing under sanctions, flattening under the interim deal, held under the limit by the 2015 deal and rising after the US left. "Almost a hundredfold": 75 kg of UF6 in December 2007 to 7154.3 kg plus about 196 kg of 20% UF6 in November 2013 (98 times).'
+        - 'The deal viewpoint reads this chart the other way. The text says plainly that the stock stayed under the deal''s limit until about a year after the US left, which the chart shows; the answer is that the deal allowed enrichment and its cap would have expired.'
         - 'Not in the text: the stock''s rise after the US left the deal (on the chart) is the strongest point against this card, since it suggests leaving made things worse. The card''s reply is the sunset and the June 2026 collapse. The editor may want that said outright.'
         - 'Sanctions did help bring Iran to the 2015 deal (crs-2019-oil-exports-halved-before-iran-accepted-deal), and Fuhrmann notes sanctions deter programs from starting. "Slowed" grants both.'
         - '"Twenty years" counts from the first UN sanctions over enrichment in 2006; the topic has no quote for that date, so it is plain prose.'
 
   - heading: Iran's rulers have never given up the program, and are unlikely to
     visual:
-      cite: "#chart-nuclear-programmes/programmes-ended-with-new-rulers"
+      cite: "#chart-what-ended-nuclear-programmes/every-end-followed-a-big-change,iran-program-outlasted-pressure"
       kind: periodTimeline
-      title: States that explored nuclear weapons
+      title: What came before states gave up the bomb
     citations:
       - phrase: because the Supreme Leader decides on it
         claim: Iran's Supreme Leader, not its president, decides on the nuclear program.
@@ -321,7 +324,10 @@ cards:
           - id: belfer-2017-few-states-acquired-nuclear-weapons
             highlight: Iraq’s pursuit ended in 1991, when in the aftermath of the first Gulf War it was forced to give up its mass destruction capabilities and submit to an intensive verification regime.
       - phrase: Libya's Gaddafi gave up his program in 2003
-        href: "#chart-nuclear-programmes/libya-2003-with-inspections"
+        claim: In December 2003 Gaddafi gave up Libya's weapons of mass destruction programs.
+        quotes:
+          - id: aca-2018-libya-sanctions-for-disarmament-quid-pro-quo
+            highlight: On December 19, 2003, long-time Libyan President Muammar Gaddafi stunned much of the world by renouncing Tripoli’s weapons of mass destruction (WMD) programs
       - phrase: South Africa's apartheid government shut its enrichment plant in 1991. It seems to have feared that a Black-led democracy would soon control its bombs
         claim: South Africa's apartheid government shut its enrichment plant in 1991, seemingly fearing a Black-led democracy would control its bombs.
         quotes:
@@ -345,7 +351,7 @@ cards:
       checkedAt: 2026-12-30
       notes:
         - 'Researched for this rewrite (step 6 had not been vetted). Who argues it: Netanyahu most directly ("only one way to remove this threat once and for all: overthrow the regime in Iran", October 2026); Goli Ameri ("As long as the clerical structure remains, the bomb remains"); Reza Pahlavi (a free Iran would mean "No more nuclear threats"). Trump told Iranians to "take over your government" in February 2026, but in April said regime change "has occurred". Graham hopes for regime change but doesn''t tie the nuclear danger to it. FDD''s Stricker and JINSA''s Ruhe and Wald, holders of steps 1–5, don''t argue this step: a partial overlap, recorded in their differs notes.'
-        - 'Visual: Bleek''s chart of every state that explored nuclear weapons, with new events (Iran''s 1979 halt and 1984 restart, Brazil''s 1985 change of rule, de Klerk in 1989, the 1991 Brazil–Argentina agreement) and a new observation on these rows. The chart shows the Shah''s exploration (1974–1979) as well, which the text concedes.'
+        - 'Visual (30 December): a new period timeline, what-ended-nuclear-programmes. One row per state that gave up weapons work (Bleek''s six that launched programs and stopped, South Africa, and Taiwan, Argentina and Sweden, which he codes as exploring), each bar ending in a coloured stretch for the event that came before the end: new rulers (South Africa, Brazil, Argentina), an ally''s pressure (South Korea, Taiwan), a lost war (Iraq), sanctions then a deal (Libya), a treaty (Sweden), a strike (Syria). Yugoslavia has no such event. Iran''s bar runs from 1984, through "UN sanctions on Iran", "Iran deal in force" and "Strikes on Iran" (labelled on the plot), and is still open. The old Bleek chart stays for the Libya link.'
         - 'Weak step. The evidence supports "programs ended for good more often after rulers changed" and "Iran''s rulers have never stopped". It does not show "only". Against it: Libya (Gaddafi, 2003) and Iraq (Saddam, 1991) gave up programs under the same rulers, as did South Korea and Taiwan under US pressure; South Africa''s bombs were dismantled by the apartheid government itself, before the handover. Review of 29 December: the text now concedes that Iraq, Libya and South Africa''s apartheid government ended programs under the same rulers, and answers with Khamenei''s 2011 lesson from Libya. South Korea and Taiwan are left out: Bleek dates their ends near changes of leader, and no quote here says US pressure ended them. Suggested wording for the editor: "Iran''s rulers have never given up the bomb, and are unlikely to."'
         - 'Argentina: Goldemberg says there are "no clear indications" Buenos Aires meant to build a weapon; Bleek codes it as exploring until 1990. The text says only that both governments agreed to ban nuclear weapons.'
         - 'Khamenei''s 2011 words are a translation (Critical Threats, AEI). His speech came as NATO was intervening in Libya.'

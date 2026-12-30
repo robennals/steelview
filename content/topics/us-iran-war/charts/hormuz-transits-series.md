@@ -34,6 +34,7 @@ series:
   events:
     - period: '2025-06-13'
       label: 'Israeli and US strikes on Iran (13–24 June 2025)'
+      onCard: '2025 strikes'
       source: 12
     - period: '2025-06-22'
       label: "Iran's parliament backs closing the strait"
@@ -41,6 +42,7 @@ series:
       source: 13
     - period: '2026-02-28'
       label: 'US and Israeli strikes on Iran begin'
+      onCard: 'War begins'
       source: 6
     - period: '2026-04-08'
       label: 'Ceasefire'

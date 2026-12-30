@@ -8,9 +8,9 @@ Iran's rulers are harsh and govern badly, but toppling them by force would rarel
 
 In January 2026 Iran's government crushed protests and killed 3,117 people by its own count. A leading rights group counted over 7,000. Of the crackdowns since 1989 that we found, only Syria's and Libya's in 2011 and Togo's in 2005 were as deadly per head on that count.
 
-Iran also executes more people for its size than any other country with a count. About half are for drug crimes. Governments at war kill far more civilians per head outside protests and the courts than Iran's does.
+Iran also executes more people for its size than any other country with a count. About half are for drug crimes.
 
-Iran is badly run as well. We ranked the 88 countries V-Dem classes as dictatorships by the World Bank's 2025 scores for how well governments work. Iran came 58th. Saudi Arabia and China came 5th and 6th.
+Yes, Iranians live longer than people in most countries. But Iran's government works badly. We ranked the 88 countries V-Dem classes as dictatorships by the World Bank's 2025 scores for how well governments work. Iran came 58th. Saudi Arabia and China came 5th and 6th.
 
 ### Iran was governed better a decade ago, under the same system
 

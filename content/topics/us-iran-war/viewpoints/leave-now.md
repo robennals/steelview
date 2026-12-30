@@ -36,13 +36,13 @@ Yes, President Pezeshkian still argues for a deal. But the posts that command fo
 
 ### The war gave Iran's rulers cover to crush dissent
 
-Since the war began, Iran has put far more people to death for political crimes. Before the 2026 strikes such executions ran at 0 to 4 a month. After them they rose sharply. They peaked in April and May.
+Since the war began, Iran has put far more people to death for political crimes. HRANA recorded 0 to 4 such executions a month before it. In the war's first three months it recorded 37.
 
-In the year to October 2026 there were 69, up from 43 the year before. Half were tied to the January protests.
+Half were tied to the January protests. HRANA recorded none of those before the war began. Other political executions rose too: 6 in the five months before the war and 22 in its first three.
 
-War lets Iran's rulers treat critics as agents of the enemy. After the 2025 strikes, Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death. Police said they had arrested about 21,000 people.
+War lets Iran's rulers treat critics as agents of the enemy. After the 2025 strikes, Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death. Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during the war or after it.
 
-Yes, the deadliest crackdown came before this war. Security forces killed thousands of protesters in January 2026. But nearly all the executions of those protesters came after the war began. Executions for other crimes fell for a time when the bombing began.
+Yes, the deadliest crackdown came before this war. Security forces killed thousands of protesters in January 2026. Executions for other crimes fell for a time when the bombing began. But the protesters were hanged only once the bombs were falling.
 
 ### Iran closed the Strait of Hormuz only once the war began
 
