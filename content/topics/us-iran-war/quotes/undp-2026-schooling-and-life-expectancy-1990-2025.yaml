@@ -1,0 +1,18 @@
+quote: |-
+  iso3 | country | mys_1990 | mys_2000 | mys_2010 | mys_2023 | le_1990 | le_2025 | hdi_1990 | hdi_2025
+  IRN | Iran (Islamic Republic of) | 5.738566289 | 8.458265952 | 9.711139679 | 11.08221239 | 64.066 | 78.051 | 0.609 | 0.804
+  TUR | Türkiye | 4.455356985 | 5.448714723 | 7.09209013 | 9.368078699 | 67.835 | 77.824 | 0.594 | 0.864
+  SAU | Saudi Arabia | 5.574122405 | 6.668859959 | 8.949480057 | 12.03769231 | 68.874 | 79.195 | 0.703 | 0.922
+  EGY | Egypt | 5.305645579 | 6.367091942 | 7.026079305 | 9.024163248 | 62.513 | 71.987 | 0.568 | 0.741
+  IRQ | Iraq | 4.870067518 | 5.603819943 | 6.399870133 | 6.842201846 | 57.587 | 72.534 | 0.534 | 0.696
+  PAK | Pakistan | 2.316856206 | 3.322859559 | 4.649569988 | 4.928720555 | 59.728 | 67.937 | 0.396 | 0.56
+  CHN | China | 4.143789768 | 6.115839958 | 7.001289845 | 8.250828919 | 68.155 | 78.372 | 0.492 | 0.813
+  RUS | Russian Federation | 9.352528036 | 11.68278755 | 12.34356976 | 12.42390744 | 69.279 | 73.522 | 0.757 | 0.853
+  USA | United States | 12.98377037 | 12.96360588 | 13.05183983 | 13.94894028 | 75.374 | 79.614 | 0.878 | 0.94
+stance: supports
+title: "Human Development Report 2026: composite indices, complete time series (mys: mean years of schooling, adults 25 and over; le: life expectancy at birth; hdi: Human Development Index)"
+url: https://hdr.undp.org/data-center/documentation-and-downloads
+fileUrl: https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv
+localFile: datasets/hdr.undp.org/HDR26_Composite_indices_complete_time_series.csv
+publisher: United Nations Development Programme (UNDP), Human Development Report Office
+date: "2026"

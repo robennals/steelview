@@ -15,6 +15,7 @@ import {
   midSentence,
   niceTicks,
   pathFor,
+  placeEventLabels,
   readingRows,
   seriesSlots,
   bridgeMarkerAt,
@@ -33,6 +34,11 @@ import {
   stackFloors,
   namesFit,
   wrapLabel,
+  panelGeometry,
+  panelGap,
+  panelsKey,
+  stackPanels,
+  seriesPanels,
 } from './series-chart';
 
 const source = {
@@ -701,4 +707,207 @@ test('a reference line sits at its value, and stretches the scale to hold it', (
   assert.equal(reference?.label, 'Target');
   assert.ok(reference!.y >= geometry.top && reference!.y <= geometry.top + geometry.plotHeight);
   assert.ok(valueTicks.some(tick => tick.value >= 900));
+});
+
+test('placeEventLabels centres names far apart over their dates, on the first row', () => {
+  const placed = placeEventLabels([{ at: 200, label: 'Deal' }, { at: 400, label: 'War' }], { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 0]);
+  assert.deepEqual(placed.map(p => p.textX), [200, 400]);
+});
+
+test('placeEventLabels centres a span\'s name over the span', () => {
+  const [placed] = placeEventLabels([{ at: 200, until: 400, label: 'Blockade' }], { left: 50, right: 600 }, 12, 2);
+  assert.equal(placed.textX, 300);
+});
+
+test('placeEventLabels keeps a name inside the plot\'s width', () => {
+  const [placed] = placeEventLabels([{ at: 595, label: 'War begins' }], { left: 50, right: 600 }, 12, 2);
+  assert.equal(placed.textX, 600 - tickLabelWidth('War begins', 12) / 2);
+});
+
+test('placeEventLabels keeps a clear gap between names in a row', () => {
+  // "Ceasefire" ends about 36px right of 300; "Talks", at 345, is too close whether centred, starting or ending there.
+  const placed = placeEventLabels([{ at: 300, label: 'Ceasefire' }, { at: 345, label: 'Talks' }], { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 1]);
+});
+
+test('placeEventLabels lifts a crowded name a row only if its leader misses the name below, and else drops it', () => {
+  // The second date falls under the first name, so the second's leader would cross it.
+  const placed = placeEventLabels([{ at: 100, label: 'US leaves deal' }, { at: 120, label: 'Natanz hit' }], { left: 50, right: 600 }, 12, 3);
+  assert.deepEqual(placed.map(p => p.row), [0, null]);
+});
+
+test('placeEventLabels lifts a long span over the dates and short spans inside it', () => {
+  const placed = placeEventLabels(
+    [{ at: 100, until: 400, label: 'Sanctions' }, { at: 250, until: 330, label: 'Interim deal' }, { at: 400, until: 480, label: 'Deal' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  // The deal meets the sanctions' end, so the sanctions' leader runs down the deal's edge.
+  assert.deepEqual(placed.map(p => p.row), [1, 0, 0]);
+});
+
+test('placeEventLabels lifts a date where a span ends, its leader running down the span\'s edge', () => {
+  const placed = placeEventLabels(
+    [{ at: 200, until: 300, label: 'Deal' }, { at: 300, label: 'US leaves deal' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  assert.deepEqual(placed.map(p => p.row), [0, 1]);
+});
+
+test('placeEventLabels starts a date\'s name at its leader when centring it would crowd a span', () => {
+  // Centred on 407, "Natanz sabotage" would run into the deal's name; started at its leader, both fit on row 0.
+  const placed = placeEventLabels(
+    [{ at: 290, until: 351, label: '2015 deal' }, { at: 407, label: 'Natanz sabotage' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  assert.deepEqual(placed.map(p => p.row), [0, 0]);
+  assert.ok(placed[1].textX > 407);
+});
+
+test('placeEventLabels leaves out a name rather than let a leader cut through another', () => {
+  // The blockade's edge at 400 runs through Charlie's name wherever it sits, so one of the two is left out.
+  const placed = placeEventLabels(
+    [{ at: 100, label: 'Alpha' }, { at: 125, until: 400, label: 'Blockade' }, { at: 395, label: 'Charlie' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  assert.equal(placed.filter(p => p.row === null).length, 1);
+  assert.equal(placed[0].row, 0);
+});
+
+test('placeEventLabels ends one date\'s name at its leader so the next date\'s name fits beside it', () => {
+  // Centred, "January protests" would cover the war's date; ended at its own leader, it leaves room.
+  const placed = placeEventLabels([{ at: 228, label: 'January protests' }, { at: 265, label: 'War begins' }], { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 0]);
+  assert.ok(placed[0].textX < 228 && placed[1].textX > 265);
+});
+
+test('placeEventLabels skips an event outside the plot', () => {
+  assert.deepEqual(placeEventLabels([{ at: 20, label: 'Before' }], { left: 50, right: 600 }, 12, 2), []);
+});
+
+/** A total in tonnes beside two parts of it in tens of kilograms: lines no one axis can show together. */
+function panelled(): Series {
+  const base = series();
+  const points = (values: number[]) => values.map((value, i) => ({ period: String(1990 + i), value }));
+  return {
+    ...base,
+    breaks: [],
+    events: [{ period: '1991', label: 'Attack', onCard: 'Attack', sources: [] }],
+    readings: [{
+      id: 'levels',
+      label: 'By level',
+      unit: 'count',
+      valueLabel: 'kg',
+      tickUnit: 'kg',
+      panels: true,
+      lines: [
+        { name: 'Total', panel: 'All levels', points: points([4000, 6000, 8000, 10000]) },
+        { name: 'Twenty', panel: 'Higher levels', points: points([0, 20, 60, 80]) },
+        { name: 'Sixty', panel: 'Higher levels', points: points([0, 0, 10, 40]) },
+        { name: 'Ninety', points: points([0, 0, 0, 1]) },
+      ],
+    }],
+  };
+}
+
+test('seriesPanels groups lines by the panel they name, in order, and gives a line naming none its own', () => {
+  assert.deepEqual(seriesPanels(panelled().readings[0]), [
+    { title: 'All levels', lines: ['Total'] },
+    { title: 'Higher levels', lines: ['Twenty', 'Sixty'] },
+    { title: 'Ninety', lines: ['Ninety'] },
+  ]);
+});
+
+test('layoutReading stacks panels one under another, each fitted to its own lines', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'wide');
+  const panels = layout.panels ?? [];
+  assert.equal(panels.length, 3);
+  assert.deepEqual(layout.valueTicks, [], 'the panels carry the value axes');
+  for (let i = 1; i < panels.length; i++) {
+    assert.ok(panels[i].top > panels[i - 1].top + panels[i - 1].height, `panel ${i} starts below panel ${i - 1}`);
+  }
+  const last = panels[panels.length - 1];
+  assert.ok(Math.abs(last.top + last.height - (layout.geometry.top + layout.geometry.plotHeight)) < 0.01, 'the last panel ends on the time axis');
+  // Each line is drawn inside its own panel, its top value near the panel's top: the 80 kg line fills its panel as the 10 tonnes fills the first.
+  for (const line of layout.lines) {
+    const panel = panels.find(p => p.lines.includes(line.name));
+    assert.ok(panel);
+    for (const point of line.runs.flatMap(run => run.points)) {
+      assert.ok(point.y >= panel.top - 0.01 && point.y <= panel.top + panel.height + 0.01, `${line.name} ${point.point.period} inside its panel`);
+    }
+  }
+  const higher = panels[1];
+  assert.equal(higher.valueTicks[higher.valueTicks.length - 1].value < 1000, true, higher.valueTicks.map(t => t.value).join());
+  assert.ok(higher.valueTicks.every(t => t.label === null || t.label.endsWith(' kg')));
+  // Every panel shares one time axis: a period falls at the same x in each.
+  const xs = layout.lines.map(line => line.runs.flatMap(run => run.points).find(p => p.point.period === '1993')?.x);
+  assert.equal(new Set(xs).size, 1);
+});
+
+test('layoutReading names the events once, above the top panel', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'wide');
+  const placed = layout.eventLabels.filter(label => label.row !== null);
+  assert.equal(placed.length, 1);
+  assert.ok((layout.panels?.[0].titleY ?? 0) > layout.geometry.top - 1, 'the first panel title sits under the names');
+});
+
+test('panelGeometry makes a drawing of panels taller, except at the shapes a card fills', () => {
+  const wide = panelGeometry(CHART_GEOMETRY.wide, 'wide', 3);
+  assert.ok(wide.height > CHART_GEOMETRY.wide.height);
+  assert.equal(wide.height - CHART_GEOMETRY.wide.height, wide.plotHeight - CHART_GEOMETRY.wide.plotHeight);
+  assert.deepEqual(panelGeometry(CHART_GEOMETRY['preview-medium'], 'preview-medium', 3), CHART_GEOMETRY['preview-medium']);
+  assert.deepEqual(panelGeometry(CHART_GEOMETRY.wide, 'wide', 1), CHART_GEOMETRY.wide);
+});
+
+test('a drawing of only some panels lays out those panels alone', () => {
+  const s = panelled();
+  const reading = { ...s.readings[0], lines: s.readings[0].lines.filter(line => line.name !== 'Total') };
+  const layout = layoutReading(s, reading, 'wide');
+  assert.deepEqual(layout.panels?.map(p => p.title), ['Higher levels', 'Ninety']);
+  assert.equal(panelsKey([2, 0]), '0,2');
+});
+
+test('plotMark puts a point on a panelled line at that line\'s own scale', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'wide');
+  const { points } = plotMark(layout, drawnLines(s, s.readings[0]), { lines: ['Twenty'], at: '1993' });
+  const drawnTwenty = layout.lines.find(line => line.name === 'Twenty')?.last;
+  assert.equal(points.length, 1);
+  assert.equal(points[0].y, drawnTwenty?.y);
+});
+
+test('panels stand apart: a clear gap between one panel\'s baseline and the next panel\'s title', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'preview-medium');
+  const panels = layout.panels ?? [];
+  for (let i = 1; i < panels.length; i++) {
+    const above = panels[i - 1];
+    assert.ok(panels[i].titleY - layout.geometry.fontSize - (above.top + above.height) >= panelGap(layout.geometry.fontSize) - layout.geometry.fontSize, `gap over panel ${i}`);
+    // A title sits with its own panel: nearer its top than the baseline above.
+    assert.ok(panels[i].top - panels[i].titleY < panels[i].titleY - (above.top + above.height));
+  }
+});
+
+test('each panel labels its maximum, marked as the maximum, and a short panel only that and its zero', () => {
+  const label = (v: number) => `${v} kg`;
+  const [short] = stackPanels([{ title: 'Total', lines: ['Total'], values: [0, 9875] }], { top: 0, plotHeight: 80, fontSize: 12 }, true, label);
+  const labelled = short.valueTicks.filter(t => t.label !== null);
+  assert.deepEqual(labelled.map(t => t.value), [0, short.valueTicks[short.valueTicks.length - 1].value]);
+  assert.equal(short.valueTicks.filter(t => t.max).length, 1);
+  assert.ok(short.valueTicks[short.valueTicks.length - 1].max);
+  assert.ok(short.valueTicks[short.valueTicks.length - 1].value >= 9875);
+  const [tall] = stackPanels([{ title: 'Total', lines: ['Total'], values: [0, 9875] }], { top: 0, plotHeight: 400, fontSize: 12 }, true, label);
+  assert.ok(tall.valueTicks.every(t => t.label !== null), 'a tall panel labels every tick');
+});
+
+test('every line in a panel takes the colour and marker of the panel\'s first line', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'wide');
+  const twenty = layout.lines.find(line => line.name === 'Twenty');
+  const sixty = layout.lines.find(line => line.name === 'Sixty');
+  assert.equal(sixty?.color, twenty?.color);
+  assert.equal(sixty?.slot, twenty?.slot);
+  assert.notEqual(layout.lines.find(line => line.name === 'Total')?.color, twenty?.color);
 });

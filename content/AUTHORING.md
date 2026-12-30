@@ -905,6 +905,16 @@ happened; it does not claim the movement beside it was caused by it — that
 claim, if the evidence supports one, belongs in an observation with its
 source. A change in how the data was *measured* is a break, not an event.
 
+**Name the events the point rests on.** A card's chart is a preview, which
+draws no numbered markers, so a reader of the card can't see an event unless
+it is named on the chart. Give the two to four events the card's heading rests
+on an `onCard` name (up to 24 characters: "War begins", "US leaves deal"). A
+line chart draws it at the top of the plot over a dashed line, in the card and
+the full chart; a period timeline lists it under its events row. Names that
+would collide are dropped, the later first, and a phone has room for fewer, so
+keep them short and few. `until` turns an event into a spell (a deal in force,
+a blockade), shaded from `period` to `until`.
+
 **Definitional discontinuities are marked, not smoothed.** The `breaks` array
 takes a period, a short label and a note in the source's own terms.
 `immigration-against-the-long-run` marks three: LTIM replacing IPS-alone in
@@ -970,6 +980,18 @@ Draw two readings together only when one plot answers one question: the
 total against the per-head figure, not the per-head figure against something
 measured in another year. More than two measures, or two that are only loosely
 related, stay separate views behind the switch.
+
+**Stacked panels for lines that share no sensible scale.** When some lines
+are a hundred times others, as 440 kg of 60% uranium is beside a ten-tonne
+total, one axis flattens the small lines along the bottom. Give the reading
+`panels: true`: each line is drawn in a panel of its own, stacked one above
+another, each with its own value axis, under one time axis and one set of
+events, whose names sit once above the top panel and whose lines run down
+through all of them. Lines naming the same `panel` share one, titled with
+that name; a line naming none is titled with its own name. The full chart
+lets the reader choose which panels to show. Panels are for parts or
+companions of one measure in one unit; two units are a reading drawn
+`alongside`. A panelled reading has no `reference` and no reading alongside.
 
 **Several readings, one chart, a "Show as" switch.** A `series` carries one
 or more `readings`: the same data counted in people and as a share of the
@@ -1126,7 +1148,7 @@ is the file's name.
 | `dataTable` | a sortable table, or its rows as cards with `layout`; a cell may be `{ value, sources }` to footnote it; a column may be `format: date`. Up to 15 rows show in full; a longer table shows its first 10 in its default order, then "Show all N rows". More than three columns run past the text column on a wide screen (`width: wide`, the default there; `width: text` keeps it in the column) |
 | `keyFigures` | one to six headline numbers, each with a `period` and its own `source` (or `sources`); `qualifier: more than` for a bound |
 | `timeline` | dated events in `categories`, each with its own `source` (or `sources`); a date may be a decade (`1850s`) or a circa year (`c. 1888`) |
-| `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks |
+| `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks. It is also the form for a collection of things that happened over time, each with a summary, optionally counted by category ([below](#past-cases)) |
 | `map` | one dataset over a preset's areas, drawn both in real shapes and as tiles from one legend, with a Map / Tiles / Table switch; shaded by a number or by a category. `preset: us-states`, `europe`, `uk-regions` or `world`; `default: map` (the default) or `tiles` picks the view shown first, which is also what a reader without JavaScript sees beside the table. Optional enlarged `insets` for the real-shape view, for a single small area a reader must see at once; both views already zoom to an area when it is clicked, so a world map needs none. See "A map draws every area twice" below |
 | `tileMap`, `geoMap` | older spellings of `map`, still accepted: `tileMap` with `map: us-states`, `europe-countries` or `uk-regions` is a `map` with `default: tiles`; `geoMap` with `regions: world`, `europe` or `uk-itl1` is a `map` with `default: map` (`uk-itl1` is `uk-regions`). New figures use `map` |
 | `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail` |
@@ -1139,6 +1161,45 @@ is the file's name.
 | `pullQuote` | one quote set apart |
 | `claimCheck` | a well-known claim, quoted, set against the evidence, with a link to the chart that sets it out |
 | `caveatList` | what the figures above do not show |
+
+<a id="past-cases"></a>
+**A collection of things that happened over time, each with a line of
+summary, is a `periodTimeline`** — past cases in different countries and what
+became of each, say. One row per thing: its bars are the periods (the years of
+the work), and its `summary` sits under its name and bars, the chart's width,
+wrapping and never cut short (what came of it: why it stopped). Its `detail`
+opens under the row on the full chart, with the row's `sources` listed after
+it. Keep the rows quiet: no labels or colours the summaries already carry, and
+no `events` that belong in one row's summary. `highlight: true` sets the one
+row the text is about in strong type, a little apart.
+
+To say how often each thing happened, give each row a `category` from
+`categories`: a count view then shows how many rows fall in each, every row
+named, counted from the rows themselves. `countLabel` names it ("Why they
+stopped"), and `defaultView: count` puts it first and in the card's preview;
+the timeline is the second view. A row with no category, such as a case still
+going, is listed under the counts with its summary, so the case the text is
+about stays in view. Order the rows so the point shows: grouped by category,
+the highlighted case last.
+
+```yaml
+countLabel: Why they stopped
+defaultView: count
+rows:
+  - label: Libya
+    category: sanctions-deal
+    summary: Gave up its program in 2003, after years of sanctions and a US offer to lift them.
+    detail: In December 2003 Gaddafi gave up Libya's weapons programs…
+    sources: [9]
+    periods:
+      - {from: '1970', to: 2003-12, category: program, label: Weapons work}
+  - label: Iran
+    highlight: true
+    summary: Never given up. Its program went on under UN sanctions from 2006 and the 2015 deal…
+    sources: [12, 13]
+    periods:
+      - {from: '1984', category: program, label: Restarted 1984}
+```
 
 Every component figure takes `id`, `title`, a one-sentence `description` (the
 visible orientation and the screen-reader text), `sources`, an optional `note`
@@ -1717,7 +1778,9 @@ visual, such as the conclusion, may run longer, in a few short paragraphs.
 **Choose the visual first.** For each step, pick the graph that shows the
 step's claim on its face, then write the text around it. A reader who sees
 only the heading and the visual should be mostly convinced, and curious
-enough to open the visual. A graph is the
+enough to open the visual. **The visual must show the heading's own claim.**
+A chart on a related point fails, however good it is; so does one that shows
+only half of a two-part heading. A graph is the
 default, named by the observation that shows the point
 (`#chart-<id>/<observation>`). Quotes are for a point that rests on what people
 with standing have said, such as a government's own statement: the card names

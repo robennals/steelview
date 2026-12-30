@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { placePeriodLabels } from './period-layout';
+import { countRows, placePeriodLabels } from './period-layout';
 
 test('a label that fits its bar goes inside', () => {
   assert.deepEqual(placePeriodLabels([{ left: 0, right: 60, label: 'Skilled worker' }]), ['inside']);
@@ -36,4 +36,23 @@ test('stages drawn over one another: only the part of a bar left showing can hol
 
 test('a bar with no label needs no room', () => {
   assert.deepEqual(placePeriodLabels([{ left: 0, right: 1, label: '' }]), ['none']);
+});
+
+test('rows are counted by category, most first, with uncounted rows apart', () => {
+  const rows = [
+    { label: 'South Africa', category: 'handover' },
+    { label: 'South Korea', category: 'ally-pressure' },
+    { label: 'Brazil', category: 'new-rulers' },
+    { label: 'Argentina', category: 'new-rulers' },
+    { label: 'Iraq', category: 'lost-war' },
+    { label: 'Iran' },
+  ];
+  const { counts, uncounted } = countRows(rows, ['program', 'handover', 'ally-pressure', 'new-rulers', 'lost-war']);
+  assert.deepEqual(counts, [
+    { category: 'new-rulers', rows: ['Brazil', 'Argentina'] },
+    { category: 'handover', rows: ['South Africa'] },
+    { category: 'ally-pressure', rows: ['South Korea'] },
+    { category: 'lost-war', rows: ['Iraq'] },
+  ]);
+  assert.deepEqual(uncounted.map(r => r.label), ['Iran']);
 });

@@ -10,37 +10,27 @@ A bomb would make Iran's rulers bolder. As President Obama put it, a bomb “wou
 
 It would also spread. Saudi Arabia's crown prince has said that if Iran built a bomb, his country would follow as soon as possible. Each new bomb in a region of rivals is one more that could be used.
 
-### The strikes set Iran back, but it could rebuild within a few years
+### The strikes held Iran back, but made a bomb more tempting
 
-Before the strikes, experts thought Iran could build a bomb within months. Its uranium was enriched to 60% and bombs use 90%. But its centrifuges could have made enough 90% uranium for a bomb in under a week.
+Before the strikes, experts thought Iran could build a bomb within months. Its centrifuges could have made enough weapons-grade uranium for a bomb in under a week.
 
-The strikes changed that. Since then, Iran has had no known way to make weapons-grade uranium. The UN nuclear agency believes most of Iran's highly enriched uranium is in tunnels at Isfahan.
+Since the strikes Iran has had no known way to make weapons-grade uranium. Estimates of how long it would now need to build a bomb run from 9 months to two and a half years.
 
-Iran has built centrifuge plants before and could build them again. Estimates of how long it would now need to build a bomb run from 9 months to two and a half years.
+But the strikes also gave Iran a reason to want a bomb. Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons.
 
-### More bombing could delay Iran again, but not stop it
+More ordinary Iranians want a bomb too. In October 2025 a slim majority wanted atomic bombs as well as nuclear power. Most of that rise came in 2024, before the strikes.
 
-The US could bomb again if Iran rebuilds. Bombing hasn't stopped Iran so far.
+Yes, Iran's government says it remains committed to the treaty. But a bomb now has more support inside Iran than it did before the strikes.
 
-After the June 2025 strikes, US intelligence judged that Iran set out to rebuild and kept inspectors out of key sites. Iran's president signed a law suspending its cooperation with the UN nuclear agency.
+### Strikes only delay a bomb, and inspectors are the best way to spot work on one
 
-A study of 16 attacks on nuclear sites since 1942 found that they delayed programs only modestly. It also found that many of the conditions behind past successes are missing in Iran.
+The US could strike again if Iran rebuilds. But a study of 16 attacks on nuclear sites found that they delayed programs only modestly. Israel's strike on Iraq's reactor in 1981 even triggered a secret bomb program. A decade later Iraq was close to a bomb.
 
-### Only inspectors can account for Iran's uranium and watch for rebuilding
+The strikes also shut the inspectors out. The UN nuclear agency can't say where Iran's enriched uranium is.
 
-Nobody outside Iran knows where its 60% uranium is. Satellite images showed trucks at Isfahan and Fordow in the days before the 2025 strikes, and the UN agency's head says satellite images can only show so much.
+Inspectors on the ground can check. They had counted 432.9 kg of Iran's 440.9 kg of 60% uranium before the strikes. When they could go anywhere in Iraq they found and removed what Iraq had hidden. Under the 2015 deal they visited every site in Iran they needed to.
 
-Inspectors on the ground can check. The agency had counted 432.9 kg of the 440.9 kg before the strikes, so it knows what to look for. It has done this before: it found and removed what Iraq hid, and found uranium at a site Israel had bombed in Syria.
-
-Under a deal, inspectors could also watch where Iran makes centrifuges and mines uranium. Inspectors see much less of any work on the bomb itself, but without enriched uranium Iran can't build one.
-
-### Deals with inspectors have stopped nuclear programs before
-
-When a country has let inspectors in, they have kept its program in check.
-
-- **Iran, 2016 to 2019.** Under the 2015 deal, inspectors counted Iran's uranium. Its stock stayed under the agreed limit until about a year after the US left. They visited every site they needed to.
-- **Iraq, 1991.** After the Gulf War, Iraq's program ended when it had to accept intensive inspections.
-- **Libya, 2003.** Libya gave up its weapons programs and let inspectors in.
+Yes, inspectors missed Iraq's and Iran's secret work when they could visit only declared sites. But without enriched uranium Iran can't build a bomb, and enriched uranium is what inspectors count.
 
 ### The blockade gives the US something to trade
 
@@ -50,23 +40,21 @@ Under sanctions alone, Iran sold its oil to small Chinese refineries using a sha
 
 The blockade has already brought Iran to sign one deal. A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement.
 
-### Iran has offered the nuclear steps this deal asks for
+### Iran has offered to give up its 60% uranium
 
 In September, President Pezeshkian said Iran would dilute its 60% uranium and let inspectors verify it. Iran's nuclear chief has said Iran could do so if sanctions were lifted.
 
 Iran wants the US to act before it reopens the strait, and the US wants the reverse. In this deal, both move together.
 
-Hardliners attack every such offer, and the Supreme Leader has barred nuclear talks. But Iran has given ground under pressure before: after sanctions cut its oil exports by more than half, it accepted the 2015 deal.
+Hardliners attack every such offer, and the Supreme Leader has barred nuclear talks. But Iran has given ground under pressure before. After sanctions cut its oil exports by more than half, it accepted the 2015 deal.
 
 Today its exports are at zero and the IMF expects its economy to shrink 7.6% this year. The president's camp wants a deal because of that cost.
 
 ### Every month of standoff risks a wider war
 
-The ceasefire broke down within weeks of the June agreement, and attacks on shipping have gone on since. Shipping security officials counted 23 attacks in or near the Strait of Hormuz in the first two weeks of October.
+The ceasefire broke down within weeks of the June agreement. Since then attacks on ships around the Strait of Hormuz have climbed. In October there were 34. That matches the worst month of the 1980s Tanker War. Four months after that peak US and Iranian warships fought each other.
 
-The strait normally carries oil equal to about a fifth of what the world uses. US escorts are getting most ships through, though not all.
-
-In late October, US officials told allies to prepare for possible new US strikes and for Iran to strike back at them.
+The strait normally carries oil equal to about a fifth of what the world uses. Yes, US escorts are getting most ships through. But in late October US officials told allies to prepare for possible new US strikes and for Iran to strike back at them.
 
 A wider war would add to a toll that is already high. By one rights group's count, the war's first 39 days killed at least 1,701 Iranian civilians.
 

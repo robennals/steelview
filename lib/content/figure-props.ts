@@ -161,6 +161,8 @@ export function periodTimelineProps(f: FigureOf<'periodTimeline'>, c: FigureCont
   return {
     ...frame(f, c),
     rowLabel: f.rowLabel,
+    countLabel: f.countLabel,
+    defaultView: f.defaultView,
     from: f.from,
     to: f.to ?? (open ? c.asOf : undefined),
     asOf: c.asOf,
@@ -169,6 +171,9 @@ export function periodTimelineProps(f: FigureOf<'periodTimeline'>, c: FigureCont
       label: row.label,
       summary: row.summary,
       detail: row.detail,
+      category: row.category,
+      sources: row.sources.map(c.credit),
+      highlight: row.highlight,
       periods: row.periods.map(period => ({ from: period.from, to: period.to, label: period.label, category: period.category, sources: period.sources.map(c.credit) })),
     })),
     events: eventMarkers(f, c.fact.id, c.sources, c.panel),

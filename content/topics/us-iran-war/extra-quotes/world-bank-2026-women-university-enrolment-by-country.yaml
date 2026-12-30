@@ -1,0 +1,32 @@
+quote: |-
+  School enrollment, tertiary, female (% gross) (SE.TER.ENRR.FE) … last updated 2026-12-16
+
+  Country | Year | School enrollment, tertiary, female (% gross)
+  Iran, Islamic Rep. | 2022 | 59.131290435791
+  Algeria | 2025 | 63.7946891784668
+  Jordan | 2024 | 43.6054611206055
+  Egypt, Arab Rep. | 2025 | 43.2309112548828
+  Middle East, North Africa, Afghanistan & Pakistan | 2025 | 30.5633697509766
+  Morocco | 2024 | 53.4796714782715
+  Tunisia | 2025 | 52.8169403076172
+  Pakistan | 2025 | 10.19146655
+  Saudi Arabia | 2025 | 87.1830520629883
+  Turkiye | 2024 | 120.588409423828
+  World | 2025 | 46.9807205200195
+  Malaysia | 2025 | 52.31768019
+  United Arab Emirates | 2025 | 74.9314422607422
+  Indonesia | 2025 | 55.54863449
+  Russian Federation | 2025 | 112.110069274902
+  United States | 2024 | 99.6985473632812
+  Korea, Rep. | 2024 | 105.185653686523
+  China | 2025 | 81.4196090698242
+
+  School enrollment, tertiary, male (% gross) (SE.TER.ENRR.MA)
+  Iran, Islamic Rep. | 2022 | 58.2584190368652
+stance: "supports"
+title: "World Development Indicators: School enrollment, tertiary, female (% gross) (SE.TER.ENRR.FE)"
+url: "https://data.worldbank.org/indicator/SE.TER.ENRR.FE"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR.FE?format=json&per_page=20000&date=2010:2025"
+localFile: "datasets/api.worldbank.org/se-ter-enrr-fe-all.json"
+publisher: "World Bank (from the UNESCO Institute for Statistics)"
+date: "2026-12-16"

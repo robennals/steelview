@@ -104,6 +104,7 @@ test('period-timeline events are strip events crediting their citation, with the
     date: '2026-05-01',
     label: 'Letter says hostilities "have terminated"',
     description: undefined,
+    onCard: undefined,
     sources: [whiteHouse],
     passages: [{
       source: whiteHouse,

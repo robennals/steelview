@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test';
 import { test, expect } from './hydrated-test';
-import { openChart } from './topic-rows';
+import { openChart, openViewpoint } from './topic-rows';
 
 // Depends on authored uk-immigration content: the chart `uk-migration` is the
 // ONS 1964–2025 series, with two readings (people, share of population) and
@@ -21,8 +21,8 @@ test('the chart marks the breaks rather than smoothing them', async ({ page }) =
 });
 
 // Depends on authored us-iran-war content: the series of Iran's enriched-uranium
-// stock carries seven dated events, the first the US leaving the 2015 deal,
-// two pairs of them close enough to share a marker.
+// stock carries dated events, the first the UN sanctions in force in 2007,
+// some of them close enough to share a marker.
 const NUCLEAR = ['irans-enriched-uranium-stock', 'irans-enriched-uranium-stock', '/topics/us-iran-war'] as const;
 const markersOn = (page: Page) => page.locator('dialog.sv-modal .sv-markers:visible button.sv-markers__marker');
 const openCard = (page: Page) => page.locator('.sv-marker-card:popover-open');
@@ -35,11 +35,11 @@ test('events stay out of the way until a number is chosen, and then show one at 
 
   await markersOn(page).first().click();
   await expect(openCard(page)).toHaveCount(1);
-  await expect(openCard(page)).toContainText('US leaves the 2015 deal');
+  await expect(openCard(page)).toContainText('UN sanctions in force');
 
   await markersOn(page).nth(3).click();
   await expect(openCard(page)).toHaveCount(1);
-  await expect(openCard(page)).not.toContainText('US leaves the 2015 deal');
+  await expect(openCard(page)).not.toContainText('UN sanctions in force');
 
   await page.keyboard.press('Escape');
   await expect(openCard(page)).toHaveCount(0);
@@ -122,7 +122,7 @@ test('markers that would collide are one marker, offering a choice, in a single 
 });
 
 test('a focus-window chart keeps its plot, with its markers under it', async ({ page }) => {
-  const chart = await openChart(page, 'gasoline-monthly-series', 'gasoline-monthly-series', '/topics/us-iran-war');
+  const chart = await openChart(page, 'iran-oil-exports-2026', 'iran-oil-exports-2026', '/topics/us-iran-war');
   const frame = chart.locator('[data-focus-view="window"] .sv-chart__frame:visible').first();
   await expect(frame).toBeVisible();
   expect((await frame.boundingBox())!.width).toBeGreaterThan(400);
@@ -157,4 +157,71 @@ test('a sparse line has a dot on every value', async ({ page }) => {
   // An end marker on the last value, and a dot on each of the four before it.
   await expect(plot.locator('.sv-chart__end')).toHaveCount(1);
   await expect(plot.locator('.sv-chart__dot')).toHaveCount(4);
+});
+
+// Depends on authored us-iran-war content: Leave now's ship-crossings card
+// names "War begins" above its plot, joined to its date by a leader, and A
+// checked deal's inspectors card, a period timeline, lists "Iraq reactor
+// bombed" under its event lane.
+test('a card names the events its point rests on, with no click needed', async ({ page }) => {
+  await page.goto('/topics/us-iran-war');
+  const leave = await openViewpoint(page, 'leave-now');
+  const name = leave.locator('.sv-deck__card .sv-chart__event-name', { hasText: 'War begins' }).first();
+  await expect(name).toBeAttached();
+  await expect(name.locator('.sv-chart__event-leader')).toHaveCount(1);
+  const deal = await openViewpoint(page, 'deal-now');
+  await expect(deal.locator('.sv-deck__card .sv-periods__event-key').first()).toContainText('Iraq reactor bombed');
+});
+
+// Depends on authored us-iran-war content: the Force viewpoint's card on
+// what ended past nuclear programs counts the states by what came before they
+// stopped, with Iran named under the counts, and its timeline gives each state
+// a summary line that opens to its detail and sources.
+const ENDED = 'what-ended-nuclear-programmes';
+
+test('a collection of past cases is counted first, and each case keeps its summary in full', async ({ page }) => {
+  await page.goto('/topics/us-iran-war');
+  const nuclear = await openViewpoint(page, 'nuclear');
+  const card = nuclear.locator('.sv-deck__card .sv-periods-count').filter({ visible: true });
+  await expect(card.locator('.sv-periods-count__row[data-category="new-rulers"]')).toContainText('Brazil, Argentina');
+  await expect(card.locator('.sv-periods-count__other[data-row="Iran"]')).toContainText('Never given up');
+
+  const chart = await openChart(page, ENDED, ENDED, '/topics/us-iran-war');
+  await expect(chart.getByRole('button', { name: 'Why they stopped' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(chart.locator('.sv-periods-count__row[data-category="us-protection"] .sv-periods-count__value')).toHaveText('3');
+
+  await chart.getByRole('button', { name: 'Timeline' }).click();
+  const libya = chart.locator('li[data-row="Libya"]');
+  const summary = libya.locator('.sv-periods__row-summary');
+  await expect(summary).toHaveText('Gave up its program in 2003, after years of sanctions and a US offer to lift them.');
+  // Never cut short: the line wraps rather than ending in an ellipsis.
+  expect(await summary.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await libya.locator('summary').click();
+  const detail = libya.locator('.sv-row-detail__body');
+  await expect(detail).toBeVisible();
+  await expect(detail).toContainText('Gaddafi gave up');
+  await expect(detail.locator('.sv-periods__detail-sources a')).toHaveCount(1);
+});
+
+// Depends on authored us-iran-war content: the enriched-uranium chart's
+// "By enrichment level" reading is drawn as three stacked panels (the total,
+// 20% and 60%), each on its own scale.
+test('a reading drawn as panels stacks them under one time axis, and the reader can choose which to show', async ({ page }) => {
+  const reading = await openChart(page, 'irans-enriched-uranium-stock', 'by-level', '/topics/us-iran-war');
+  const plot = reading.locator('.sv-chart__svg:visible').first();
+  await expect(plot.locator('.sv-chart__panel')).toHaveCount(3);
+  await expect(plot.locator('.sv-chart__panel-title')).toHaveText(['Total, all levels', 'Enriched to 20%', 'Enriched to 60%']);
+  // Each panel writes its own maximum, so the scales are not read as one.
+  await expect(plot.locator('.sv-chart__tick[data-max]')).toHaveText(['10,000 kg', '1,000 kg', '600 kg']);
+  // The panel titles say what each line is, so there is no key.
+  await expect(reading.locator('.sv-chart__legend').filter({ visible: true })).toHaveCount(0);
+  // One time axis: the years are written once, under the last panel.
+  const years = await plot.locator('.sv-chart__tick[text-anchor="middle"]').allTextContents();
+  expect(years.filter(year => year === '2020')).toHaveLength(1);
+
+  await reading.getByRole('button', { name: 'Enriched to 60%', exact: true }).click();
+  const chosen = reading.locator('.sv-chart__svg:visible').first();
+  await expect(chosen.locator('.sv-chart__panel-title')).toHaveText(['Enriched to 60%']);
+  await reading.getByRole('button', { name: 'Show all' }).click();
+  await expect(reading.locator('.sv-chart__svg:visible').first().locator('.sv-chart__panel')).toHaveCount(3);
 });

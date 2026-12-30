@@ -170,8 +170,31 @@ export const seriesCoverageSchema = z.object({
   note: z.string().optional(),
 });
 
+/* ------------------------------------------------- series: stacked panels */
+
+/**
+ * A reading drawn as panels stacked one above another, each with its own
+ * value axis, under one time axis and one set of events: for lines that do not
+ * share a sensible scale, such as a ten-tonne total beside a 400 kg part of
+ * it, where one axis would flatten the small lines along the bottom.
+ */
+const seriesPanelReadingFields = {
+  /** Draw each panel of lines on its own plot, stacked, with its own value axis. */
+  panels: z.boolean().optional(),
+};
+
+const seriesPanelLineFields = {
+  /**
+   * In a reading drawn as panels, the title of the panel this line is drawn
+   * in. Lines naming the same panel share it; a line naming none has a
+   * panel of its own, titled with its name.
+   */
+  panel: z.string().min(1).max(40).optional(),
+};
+
 /** One line on the chart: immigration, emigration and net migration are three. */
 export const seriesLineSchema = z.object({
+  ...seriesPanelLineFields,
   name: z.string().min(1),
   /**
    * This line's source publishes a different range from the series — Brent
@@ -264,6 +287,7 @@ export const seriesReadingSchema = z.object({
    * never negative.
    */
   stacked: z.boolean().optional(),
+  ...seriesPanelReadingFields,
   lines: z.array(seriesLineSchema).min(1),
 });
 
@@ -298,6 +322,15 @@ export const seriesEventSchema = z.object({
   label: z.string().min(1),
   /** One or two sentences on what changed. */
   note: z.string().min(1).optional(),
+  /**
+   * The event's name as drawn on the plot itself, previews included, for the
+   * few events the chart's point rests on, so a reader sees what happened
+   * without looking it up in the key. Short, as it shares the plot's width
+   * with the others: "War begins", "US leaves deal".
+   */
+  onCard: z.string().min(1).max(24).optional(),
+  /** The end of a spell, such as a blockade or a deal in force: the event is then drawn as a shaded span from `period` to here. */
+  until: partialDate.optional(),
   // `source` / `sources`: the fact's numbered citations that date the event.
   ...citationFields,
 }).superRefine(citationRule({ required: false })).transform(toSources);
@@ -626,6 +659,10 @@ export const periodTimelineFigureSchema = z.object({
   ...figureBase,
   /** Table heading for the rows: "Measure", "State". */
   rowLabel: z.string().min(1),
+  /** With row categories: the name of the view that counts the rows in each category ("Why they stopped"). */
+  countLabel: z.string().min(1).optional(),
+  /** The view shown first, and in a preview: `timeline` (the default) or `count`, which needs row categories. */
+  defaultView: z.enum(['timeline', 'count']).optional(),
   from: partialDate.optional(),
   /** Axis end. Defaults to the topic's `lastUpdated` when any period is open, else the component default. */
   to: partialDate.optional(),
@@ -635,10 +672,16 @@ export const periodTimelineFigureSchema = z.object({
     .array(
       z.object({
         label: z.string().min(1),
-        /** One line under the label: what the row's periods add up to. */
+        /** Under the row's name and bars, never cut short: what the row's periods add up to. */
         summary: z.string().min(1).optional(),
         /** Opens under the row: what happened in each period and what came of it. Paragraphs split at blank lines. */
         detail: z.string().min(1).optional(),
+        /** The category the count view counts the row in. A row with none is named under the counts with its summary. */
+        category: slugId.optional(),
+        /** The one row the text is about: its name and summary set strong, a little apart. */
+        highlight: z.boolean().optional(),
+        // `source` / `sources`: what the row's summary and detail rest on, listed under its detail.
+        ...citationFields,
         periods: z
           .array(
             z.object({
@@ -652,7 +695,7 @@ export const periodTimelineFigureSchema = z.object({
             }).superRefine(citationRule({ required: false })).transform(toSources)
           )
           .min(1),
-      })
+      }).superRefine(citationRule({ required: false })).transform(toSources)
     )
     .min(1),
   /** Point events: the same shape as series events. */

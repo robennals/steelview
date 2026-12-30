@@ -58,3 +58,20 @@ export function placePeriodLabels(bars: PeriodBar[]): LabelPlacement[] {
     return 'omitted';
   });
 }
+
+/**
+ * How many rows fall in each category, for a period timeline's count view:
+ * most first, ties in the categories' order, and only categories some row is
+ * in. Rows with no category are not counted, and are returned in `uncounted`
+ * so the view can name them.
+ */
+export function countRows<R extends { label: string; category?: string }>(
+  rows: R[],
+  categoryIds: string[],
+): { counts: Array<{ category: string; rows: string[] }>; uncounted: R[] } {
+  const counts = categoryIds
+    .map(category => ({ category, rows: rows.filter(r => r.category === category).map(r => r.label) }))
+    .filter(c => c.rows.length > 0)
+    .sort((a, b) => b.rows.length - a.rows.length);
+  return { counts, uncounted: rows.filter(r => !r.category || !categoryIds.includes(r.category)) };
+}

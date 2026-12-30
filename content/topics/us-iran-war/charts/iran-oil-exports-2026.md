@@ -93,18 +93,23 @@ series:
   events:
     - period: '2018-11-05'
       label: 'US sanctions return'
+      onCard: 'US sanctions return'
       source: 71
     - period: '2026-02-28'
       label: 'War begins'
       source: 5
     - period: '2026-04-13'
       label: 'US blockade begins'
+      until: '2026-06-17'
       source: 1
     - period: '2026-06-17'
       label: 'June agreement'
       source: 6
     - period: '2026-07-14'
       label: 'Blockade resumes'
+      note: 'Still in force at the end of the chart.'
+      until: '2026-11'
+      onCard: 'Blockade'
       source: 2
   source: uani-2026-iran-exports-september-november
   readings:

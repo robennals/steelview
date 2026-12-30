@@ -6,23 +6,32 @@ sources:
   - freedom-house-2026-internet-freedom-covers-38-countries   # 4
   - owid-2026-vdem-liberal-democracy-iran-0-103               # 5
   - rsf-2026-iran-177th-of-180-press-freedom                  # 6
-  - wef-2025-iran-145th-of-148-gender-gap                     # 7
+  - hrana-2026-protest-crackdown-deaths                       # 7
   - amnesty-2026-executions-highest-since-1981                # 8
   - world-bank-2026-population-by-country-and-year            # 9
   - freedom-house-2017-iran-not-free-17-of-100                # 10
   - freedom-house-2016-iran-internet-not-free-13-of-100       # 11
   - rsf-2015-iran-173rd-press-freedom                         # 12
   - undp-2026-iran-income-per-head-15674                      # 13
-  - undp-2026-iran-women-labour-force-14-percent              # 14
+  - world-bank-2026-government-effectiveness-by-country-and-year # 14
+  - owid-2026-vdem-regime-types-of-comparators-in-2025        # 15
+  - un-hrc-2026-official-protest-toll-3117                    # 16
+  - un-news-2011-syria-toll-tops-5000                         # 17
+  - icc-2011-libya-500-to-700-killed-in-february              # 18
+  - un-news-2005-togo-400-to-500-killed                       # 19
+  - hrw-2019-nicaragua-324-killed                             # 20
+  - hrw-2022-eswatini-at-least-50-killed                      # 21
+  - bici-2011-bahrain-35-deaths                               # 22
+  - hrw-2022-myanmar-1200-protesters-killed                   # 23
 figure:
   kind: estimateRange
   title: How Iran ranks among countries
-  subtitle: Share of other countries Iran beats, on 11 measures, 2025–26
+  subtitle: Share of others Iran beats, on 11 measures, 2025–26
   description: >-
-    Where Iran stands among all the countries each index ranks, as the share of the others it scores better than, from the worst (none) to the best (all).
-    The first view shows Iran on every measure, worst first. Pick a measure to see Iran beside Saudi Arabia, Egypt, Turkey, Pakistan, Russia, China, Venezuela, Cuba, North Korea, Eritrea, Belarus and, for reference, the United States, on the same scale.
+    Where Iran stands among all the countries each index ranks, as the share of the others it scores better than, from the worst (none) to the best (all). Two rows rank among fewer: killings of protesters, among 29 crackdowns in different countries since 1989, and how well the government works, among the 88 countries V-Dem classes as dictatorships.
+    The first view shows Iran on every measure: killings of protesters first, then the rest worst first. Pick a measure to see Iran beside Saudi Arabia, Egypt, Turkey, Pakistan, Russia, China, Venezuela, Cuba, North Korea, Eritrea, Belarus and, for reference, the United States, on the same scale.
     A line, not a dot, means the country is level with others, and shows the range of positions they share.
-    Beside each row is its rank, counting from the best: "tied" means level with others, and takes the best place they share.
+    Beside each row is its rank, counting from the best, except for killings of protesters, counted from the deadliest: "tied" means level with others, and takes the best place they share.
   valueLabel: Share of other ranked countries that score worse
   itemLabel: Measure or country
   pointLabel: Position
@@ -35,28 +44,40 @@ figure:
   switchGroups: true
   groupLabel: Show
   defaultGroup: Iran on every measure
-  sources: [1, 2, 3, 5, 6, 7, 8, 13, 14]
+  sources: [1, 2, 3, 5, 6, 7, 8, 13, 14, 15, 16]
   valuesFrom: >-
     Calculated here from each index's full table of countries: a country's position is the number of other countries ranked that score worse, divided by the number of other countries ranked, as a percentage. Where countries are level, the line runs from the share scoring strictly worse to the share scoring worse or the same.
-    Tables used: UNDP HDR26_Composite_indices_complete_time_series.csv (HDI for the 193 countries UNDP ranks; life expectancy, 195 countries; gross national income per head, 193; female labour-force participation rate, 185); Our World in Data's World Happiness Report series (2025, the 2023–25 average, 146 countries) and V-Dem liberal democracy index (2025, 174 countries); RSF 2026.csv (180 countries); Freedom House's Countries and Territories table (Freedom in the World, the 195 countries without a territory's asterisk; Freedom on the Net, 38 countries); WEF Global Gender Gap Report 2025, Table 1.4 (148 economies; rank only).
+    Tables used: UNDP HDR26_Composite_indices_complete_time_series.csv (HDI for the 193 countries UNDP ranks; life expectancy, 195 countries; gross national income per head, 193); Our World in Data's World Happiness Report series (2025, the 2023–25 average, 146 countries) and V-Dem liberal democracy index (2025, 174 countries); RSF 2026.csv (180 countries); Freedom House's Countries and Territories table (Freedom in the World, the 195 countries without a territory's asterisk; Freedom on the Net, 38 countries).
     Executions per head: Amnesty's recorded executions in 2025 over each country's 2025 population (World Bank SP.POP.TOTL), among the 195 countries Freedom House rates less the four Amnesty gives no number for (China, Iraq, North Korea and Viet Nam), so 191; the 178 with no execution recorded are level at zero.
+    Killings of protesters: the 29 crackdowns on protests since 1989 in the chart "Killings by governments, per head", one for each country's crackdown there and only the 2025–26 one for Iran, ranked by deaths per million residents. A crackdown with a range is compared at the middle of its range; its own position runs from its higher count (the deadlier) to its lower. Iran's runs from HRANA's 7,007 to the government's 3,117.
+    Government effectiveness: the World Bank's Worldwide Governance Indicators score (0 to 100) for 2025, gov-wgi-ge-sc-all.json, among the 88 countries with a 2025 score that V-Dem classes as closed or electoral autocracies in 2025 (Our World in Data's political-regime.csv). Iran's 34.8 is below the median of 40.0.
   note: >-
-    Higher is better on every measure: more human development, longer lives, higher income, more life satisfaction, freedom and press freedom, a smaller gender gap, more women in work and fewer executions. A position says only where a country stands among those an index ranks, not how far apart they are: on press freedom the bottom few countries score close together.
-    The countries compared are the repressive governments most often set beside Iran, US partners among them, plus the United States for reference; they are not chosen by score. Each index's full table of countries is at its source. A country with no figure in a measure has no row there: Freedom on the Net does not cover North Korea or Eritrea; the World Happiness Report has no 2025 figure for Cuba, North Korea, Eritrea or Belarus; the WEF report does not cover Russia, Venezuela, Cuba, North Korea or Eritrea; UNDP gives North Korea no HDI or income figure, and North Korea and Eritrea no labour-force figure; Amnesty gives no execution count for China or North Korea.
-    Measures left out: homicide (UNODC's last figure for Iran is for 2014), jailed journalists (CPJ's 2026 census names only some countries' totals, and its count of Iran is low because many journalists are freed on bail or have fled) and political prisoners (no comparable count across countries exists).
+    Higher is better on every measure: more human development, longer lives, higher income, more life satisfaction, freedom and press freedom, a government that works better, and fewer executions and killings of protesters. A position says only where a country stands among those an index ranks, not how far apart they are: on press freedom the bottom few countries score close together.
+    The countries compared are the repressive governments most often set beside Iran, US partners among them, plus the United States for reference; they are not chosen by score. Each index's full table of countries is at its source. A country with no figure in a measure has no row there: Freedom on the Net does not cover North Korea or Eritrea; the World Happiness Report has no 2025 figure for Cuba, North Korea, Eritrea or Belarus; UNDP gives North Korea no HDI or income figure; Amnesty gives no execution count for China or North Korea.
+    The government-effectiveness view shows only the compared countries V-Dem classes as dictatorships and whose 2025 score is quoted. The killings view shows the eight deadliest crackdowns per head. Iran's killings and government rows rank among fewer than all countries, so read them against their own row counts.
+    Measures left out: women's place in the workforce and the gender gap (they reflect social custom as well as government), homicide (UNODC's last figure for Iran is for 2014), jailed journalists (CPJ's 2026 census names only some countries' totals, and its count of Iran is low because many journalists are freed on bail or have fled) and political prisoners (no comparable count across countries exists).
   estimates:
     # Iran on every measure
+    - {label: "Killings of protesters, 2025–26 (29 crackdowns)", group: "Iran on every measure", low: 10.7, high: 17.9, year: "Dec 2025 – Feb 2026", annotation: "4th–6th deadliest of 29", note: "Per head, 4th deadliest of 29 crackdowns on protests since 1989 on HRANA's count of 7,007 dead, and 6th on the government's 3,117. Only Syria's and Libya's in 2011 and Togo's in 2005 were as deadly on HRANA's count. The 29 are those found in this research, not every crackdown.", sources: [7, 16, 9]}
     - {label: "Internet freedom, 2026 (38 countries)", group: "Iran on every measure", low: 0.0, high: 5.4, year: "2026", annotation: "tied worst of 38", note: "9 out of 100 (Freedom on the Net), level lowest with China and Myanmar. Freedom House covers only 38 countries, so this is a rank among those.", sources: [3, 4]}
     - {label: "Executions per head, 2025", group: "Iran on every measure", estimate: 0.0, year: "2025", annotation: "worst of 191", note: "At least 2,159 executions (Amnesty): the highest rate per head of any country with a count. China and North Korea have no count.", sources: [8, 9]}
-    - {label: "Women in the labour force, 2025", group: "Iran on every measure", estimate: 1.1, year: "2025", annotation: "183rd of 185", note: "Only Yemen and Iraq have a smaller share of women in the labour force.", sources: [14]}
     - {label: "Press freedom, 2026", group: "Iran on every measure", estimate: 1.7, year: "2026", annotation: "177th of 180", note: "Ranked 177 of 180 by RSF; only China, North Korea and Eritrea are lower.", sources: [6]}
-    - {label: "Gender gap, 2025", group: "Iran on every measure", estimate: 2.0, year: "2025", annotation: "145th of 148", note: "Ranked 145th of 148 by the World Economic Forum.", sources: [7]}
     - {label: "Political freedom, 2026", group: "Iran on every measure", low: 8.2, high: 9.8, year: "2026", annotation: "tied 176th of 195", note: "10 out of 100 (Freedom in the World), level with Libya, Syria and Yemen.", sources: [3]}
     - {label: "Liberal democracy, 2025", group: "Iran on every measure", low: 20.8, high: 21.4, year: "2025", annotation: "tied 137th of 174", note: "0.103 on a scale from 0 to 1 (V-Dem).", sources: [5]}
+    - {label: "Government effectiveness, 2025 (88 dictatorships)", group: "Iran on every measure", estimate: 34.5, year: "2025", annotation: "58th of 88", note: "34.8 out of 100 on the World Bank's score for how well governments work, 58th of the 88 countries V-Dem classes as dictatorships; the median dictatorship scores 40.0. Saudi Arabia is 5th and China 6th.", sources: [14, 15]}
     - {label: "Life satisfaction, 2023–25", group: "Iran on every measure", estimate: 34.5, year: "2023–25", annotation: "96th of 146", note: "5.15 out of 10, the average answer in Gallup polls for the World Happiness Report.", sources: [2]}
     - {label: "Income per head, 2025", group: "Iran on every measure", estimate: 48.4, year: "2025", annotation: "100th of 193", note: "Gross national income per head, in 2021 dollars at purchasing-power parity (UNDP).", sources: [13]}
     - {label: "Human development (HDI), 2025", group: "Iran on every measure", estimate: 58.9, year: "2025", annotation: "80th of 193", note: "0.804 on a scale from 0 to 1, ranked 80th by UNDP.", sources: [1]}
     - {label: "Life expectancy, 2025", group: "Iran on every measure", estimate: 70.1, year: "2025", annotation: "59th of 195", note: "78.1 years at birth.", sources: [1]}
+    # Killings of protesters, 2025–26 (29 crackdowns)
+    - {label: "Syria 2011 (became civil war)", group: "Killings of protesters, 2025–26 (29 crackdowns)", estimate: 0.0, year: "Mar – Dec 2011", annotation: "deadliest of 29", note: "More than 5,000 dead by 12 December 2011 (UN High Commissioner for Human Rights), over 218 per million residents.", sources: [17, 9]}
+    - {label: "Libya 2011 (became civil war)", group: "Killings of protesters, 2025–26 (29 crackdowns)", low: 3.6, high: 7.1, year: "Feb 2011", annotation: "2nd–3rd deadliest of 29", note: "500 to 700 shot dead in February 2011 (ICC Prosecutor), 79 to 110 per million residents.", sources: [18, 9]}
+    - {label: "Togo 2005", group: "Killings of protesters, 2025–26 (29 crackdowns)", estimate: 7.1, year: "Feb – May 2005", annotation: "3rd deadliest of 29", note: "About 400 to 500 killed (UN human rights office's mission), 74 to 92 per million residents.", sources: [19, 9]}
+    - {label: "Iran", group: "Killings of protesters, 2025–26 (29 crackdowns)", low: 10.7, high: 17.9, year: "Dec 2025 – Feb 2026", annotation: "4th–6th deadliest of 29", note: "The government's 3,117 to HRANA's 7,007, or 34 to 76 per million residents.", sources: [16, 7, 9]}
+    - {label: "Nicaragua 2018", group: "Killings of protesters, 2025–26 (29 crackdowns)", estimate: 14.3, year: "Apr – Sep 2018", annotation: "5th deadliest of 29", note: "324 killed, most by government forces (HRW), 51 per million residents.", sources: [20, 9]}
+    - {label: "Eswatini 2021", group: "Killings of protesters, 2025–26 (29 crackdowns)", estimate: 17.9, year: "Jun 2021", annotation: "6th deadliest of 29", note: "At least 50 killed in protests that HRW calls violent, so at least 41 per million residents.", sources: [21, 9]}
+    - {label: "Bahrain 2011", group: "Killings of protesters, 2025–26 (29 crackdowns)", estimate: 21.4, year: "Feb – Apr 2011", annotation: "7th deadliest of 29", note: "35 deaths linked to the unrest, including members of the security forces (commission of inquiry), 29 per million residents.", sources: [22, 9]}
+    - {label: "Myanmar 2021 (became civil war)", group: "Killings of protesters, 2025–26 (29 crackdowns)", estimate: 25.0, year: "Feb – Nov 2021", annotation: "8th deadliest of 29", note: "At least 1,200 protesters and bystanders (HRW), so at least 22 per million residents.", sources: [23, 9]}
     # Internet freedom, 2026 (38 countries)
     - {label: "China", group: "Internet freedom, 2026 (38 countries)", low: 0.0, high: 5.4, year: "2026", annotation: "tied worst of 38", note: "9 out of 100 (Freedom on the Net). Ahead of 0 of the other 37 countries ranked, level with 2.", sources: [3, 4]}
     - {label: "Iran", group: "Internet freedom, 2026 (38 countries)", low: 0.0, high: 5.4, year: "2026", annotation: "tied worst of 38", note: "9 out of 100 (Freedom on the Net). Ahead of 0 of the other 37 countries ranked, level with 2.", sources: [3, 4]}
@@ -75,18 +96,6 @@ figure:
     - {label: "Egypt", group: "Executions per head, 2025", estimate: 3.7, year: "2025", annotation: "184th of 191", note: "23 executions.", sources: [8, 9]}
     - {label: "United States", group: "Executions per head, 2025", low: 4.2, high: 4.7, year: "2025", annotation: "tied 182nd of 191", note: "47 executions, about the same rate per head as Afghanistan.", sources: [8, 9]}
     - {label: "None recorded (7 of these countries)", group: "Executions per head, 2025", low: 6.8, high: 100.0, year: "2025", annotation: "tied best of 191", note: "Turkey, Pakistan, Russia, Venezuela, Cuba, Eritrea and Belarus: no execution recorded by Amnesty in 2025, like most countries, so they are level with one another.", sources: [8, 9]}
-    # Women in the labour force, 2025
-    - {label: "Iran", group: "Women in the labour force, 2025", estimate: 1.1, year: "2025", annotation: "183rd of 185", note: "Ahead of 2 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Egypt", group: "Women in the labour force, 2025", estimate: 6.0, year: "2025", annotation: "174th of 185", note: "Ahead of 11 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Pakistan", group: "Women in the labour force, 2025", estimate: 8.2, year: "2025", annotation: "170th of 185", note: "Ahead of 15 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Saudi Arabia", group: "Women in the labour force, 2025", estimate: 14.1, year: "2025", annotation: "159th of 185", note: "Ahead of 26 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Turkey", group: "Women in the labour force, 2025", estimate: 14.7, year: "2025", annotation: "158th of 185", note: "Ahead of 27 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Venezuela", group: "Women in the labour force, 2025", estimate: 33.2, year: "2025", annotation: "124th of 185", note: "Ahead of 61 of the other 184 countries ranked.", sources: [14]}
-    - {label: "China", group: "Women in the labour force, 2025", estimate: 57.1, year: "2025", annotation: "80th of 185", note: "Ahead of 105 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Russia", group: "Women in the labour force, 2025", estimate: 58.7, year: "2025", annotation: "77th of 185", note: "Ahead of 108 of the other 184 countries ranked.", sources: [14]}
-    - {label: "United States", group: "Women in the labour force, 2025", estimate: 63.6, year: "2025", annotation: "68th of 185", note: "Ahead of 117 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Cuba", group: "Women in the labour force, 2025", estimate: 66.3, year: "2025", annotation: "63rd of 185", note: "Ahead of 122 of the other 184 countries ranked.", sources: [14]}
-    - {label: "Belarus", group: "Women in the labour force, 2025", estimate: 88.0, year: "2025", annotation: "23rd of 185", note: "Ahead of 162 of the other 184 countries ranked.", sources: [14]}
     # Press freedom, 2026
     - {label: "Eritrea", group: "Press freedom, 2026", estimate: 0.0, year: "2026", annotation: "worst of 180", note: "Ranked 180 of 180; score 10.24 out of 100. Ahead of 0 of the other 179 countries ranked.", sources: [6]}
     - {label: "North Korea", group: "Press freedom, 2026", estimate: 0.6, year: "2026", annotation: "179th of 180", note: "Ranked 179 of 180; score 12.67 out of 100. Ahead of 1 of the other 179 countries ranked.", sources: [6]}
@@ -101,15 +110,6 @@ figure:
     - {label: "Venezuela", group: "Press freedom, 2026", estimate: 11.7, year: "2026", annotation: "159th of 180", note: "Ranked 159 of 180; score 30.48 out of 100. Ahead of 21 of the other 179 countries ranked.", sources: [6]}
     - {label: "Pakistan", group: "Press freedom, 2026", estimate: 15.1, year: "2026", annotation: "153rd of 180", note: "Ranked 153 of 180; score 32.61 out of 100. Ahead of 27 of the other 179 countries ranked.", sources: [6]}
     - {label: "United States", group: "Press freedom, 2026", estimate: 64.8, year: "2026", annotation: "64th of 180", note: "Ranked 64 of 180; score 62.61 out of 100. Ahead of 116 of the other 179 countries ranked.", sources: [6]}
-    # Gender gap, 2025
-    - {label: "Pakistan", group: "Gender gap, 2025", estimate: 0.0, year: "2025", annotation: "worst of 148", note: "Ranked 148th of 148.", sources: [7]}
-    - {label: "Iran", group: "Gender gap, 2025", estimate: 2.0, year: "2025", annotation: "145th of 148", note: "Ranked 145th of 148.", sources: [7]}
-    - {label: "Egypt", group: "Gender gap, 2025", estimate: 6.1, year: "2025", annotation: "139th of 148", note: "Ranked 139th of 148.", sources: [7]}
-    - {label: "Turkey", group: "Gender gap, 2025", estimate: 8.8, year: "2025", annotation: "135th of 148", note: "Ranked 135th of 148.", sources: [7]}
-    - {label: "Saudi Arabia", group: "Gender gap, 2025", estimate: 10.9, year: "2025", annotation: "132nd of 148", note: "Ranked 132nd of 148.", sources: [7]}
-    - {label: "China", group: "Gender gap, 2025", estimate: 30.6, year: "2025", annotation: "103rd of 148", note: "Ranked 103rd of 148.", sources: [7]}
-    - {label: "Belarus", group: "Gender gap, 2025", estimate: 63.9, year: "2025", annotation: "54th of 148", note: "Ranked 54th of 148.", sources: [7]}
-    - {label: "United States", group: "Gender gap, 2025", estimate: 72.1, year: "2025", annotation: "42nd of 148", note: "Ranked 42nd of 148.", sources: [7]}
     # Political freedom, 2026
     - {label: "Eritrea", group: "Political freedom, 2026", low: 1.5, high: 2.1, year: "2026", annotation: "tied 191st of 195", note: "3 out of 100 (Freedom in the World). Ahead of 3 of the other 194 countries ranked, level with 1.", sources: [3]}
     - {label: "North Korea", group: "Political freedom, 2026", low: 1.5, high: 2.1, year: "2026", annotation: "tied 191st of 195", note: "3 out of 100 (Freedom in the World). Ahead of 3 of the other 194 countries ranked, level with 1.", sources: [3]}
@@ -138,6 +138,14 @@ figure:
     - {label: "Egypt", group: "Liberal democracy, 2025", low: 23.7, high: 24.9, year: "2025", annotation: "tied 131st of 174", note: "0.115 on a scale from 0 to 1 (V-Dem). Ahead of 41 of the other 173 countries ranked, level with 2.", sources: [5]}
     - {label: "Pakistan", group: "Liberal democracy, 2025", estimate: 34.7, year: "2025", annotation: "114th of 174", note: "0.176 on a scale from 0 to 1 (V-Dem). Ahead of 60 of the other 173 countries ranked.", sources: [5]}
     - {label: "United States", group: "Liberal democracy, 2025", estimate: 71.1, year: "2025", annotation: "51st of 174", note: "0.571 on a scale from 0 to 1 (V-Dem). Ahead of 123 of the other 173 countries ranked.", sources: [5]}
+    # Government effectiveness, 2025 (88 dictatorships)
+    - {label: "Saudi Arabia", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 95.4, year: "2025", annotation: "5th of 88", note: "67.5 out of 100; a closed autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
+    - {label: "China", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 94.3, year: "2025", annotation: "6th of 88", note: "65.1 out of 100; a closed autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
+    - {label: "Turkey", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 73.6, year: "2025", annotation: "24th of 88", note: "52.9 out of 100; an electoral autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
+    - {label: "Egypt", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 72.4, year: "2025", annotation: "25th of 88", note: "50.2 out of 100; an electoral autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
+    - {label: "Russia", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 55.2, year: "2025", annotation: "40th of 88", note: "42.1 out of 100; an electoral autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
+    - {label: "Pakistan", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 49.4, year: "2025", annotation: "45th of 88", note: "39.9 out of 100; an electoral autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
+    - {label: "Iran", group: "Government effectiveness, 2025 (88 dictatorships)", estimate: 34.5, year: "2025", annotation: "58th of 88", note: "34.8 out of 100; an electoral autocracy. Ranked among the 88 countries V-Dem classes as dictatorships.", sources: [14, 15]}
     # Life satisfaction, 2023–25
     - {label: "Egypt", group: "Life satisfaction, 2023–25", estimate: 5.5, year: "2023–25", annotation: "138th of 146", note: "3.86 out of 10. Ahead of 8 of the other 145 countries ranked.", sources: [2]}
     - {label: "Pakistan", group: "Life satisfaction, 2023–25", estimate: 29.7, year: "2023–25", annotation: "103rd of 146", note: "4.87 out of 10. Ahead of 43 of the other 145 countries ranked.", sources: [2]}
@@ -189,7 +197,10 @@ figure:
     - {label: "Saudi Arabia", group: "Life expectancy, 2025", estimate: 76.3, year: "2025", annotation: "47th of 195", note: "79.2 years at birth. Ahead of 148 of the other 194 countries ranked.", sources: [1]}
     - {label: "United States", group: "Life expectancy, 2025", estimate: 77.3, year: "2025", annotation: "45th of 195", note: "79.6 years at birth. Ahead of 150 of the other 194 countries ranked.", sources: [1]}
 observationMarks:
-  rights-near-worst: {rows: ["Internet freedom, 2026 (38 countries)", "Executions per head, 2025", "Women in the labour force, 2025", "Press freedom, 2026", "Gender gap, 2025"]}
+  rights-near-worst: {rows: ["Killings of protesters, 2025–26 (29 crackdowns)", "Executions per head, 2025", "Internet freedom, 2026 (38 countries)", "Press freedom, 2026"]}
+  protest-killings-among-deadliest: {rows: ["Killings of protesters, 2025–26 (29 crackdowns)"]}
+  governed-worse-than-most-dictatorships: {rows: ["Government effectiveness, 2025 (88 dictatorships)"]}
+  lives-longer-than-most: {rows: ["Life expectancy, 2025"]}
   living-standards-middling: {rows: ["Life satisfaction, 2023–25", "Income per head, 2025", "Human development (HDI), 2025", "Life expectancy, 2025"]}
   freedom-bad-but-not-alone: {rows: ["Political freedom, 2026", "Liberal democracy, 2025"]}
   worse-since-2015: {rows: ["Political freedom, 2026", "Internet freedom, 2026 (38 countries)", "Press freedom, 2026", "Human development (HDI), 2025"]}
@@ -197,9 +208,19 @@ observationMarks:
 ---
 ## Observations {#iran-rankings--observations-iran-rankings}
 
-### On press and internet freedom, women's rights and executions, Iran is at or near the bottom {#iran-rankings--rights-near-worst}
+### On killings of protesters, executions, and press and internet freedom, Iran is at or near the bottom {#iran-rankings--rights-near-worst}
 
-RSF ranks Iran 177th of 180 for press freedom, and the World Economic Forum 145th of 148 on the gender gap. [6](#source-iran-rankings-6) [7](#source-iran-rankings-7) Its internet is, with China's and Myanmar's, the least free of the 38 countries Freedom House covers, and it executes more people for its size than any country with a count. [3](#source-iran-rankings-3) [4](#source-iran-rankings-4) [8](#source-iran-rankings-8)
+Iran's crackdown of 2025–26 killed more people per head than all but three to five of the 29 crackdowns on protests since 1989 found in this research. [7](#source-iran-rankings-7) [16](#source-iran-rankings-16) It executes more people for its size than any country with a count. [8](#source-iran-rankings-8) RSF ranks it 177th of 180 for press freedom. [6](#source-iran-rankings-6) Its internet is, with China's and Myanmar's, the least free of the 38 countries Freedom House covers. [3](#source-iran-rankings-3) [4](#source-iran-rankings-4)
+
+### Per head, Iran's 2025–26 crackdown on protests was among the deadliest since 1989 {#iran-rankings--protest-killings-among-deadliest}
+
+On HRANA's count of 7,007 dead, only Syria's and Libya's crackdowns in 2011 and Togo's in 2005 killed as many per head (pick "Killings of protesters"). [7](#source-iran-rankings-7) [17](#source-iran-rankings-17) [18](#source-iran-rankings-18) [19](#source-iran-rankings-19) On the government's count of 3,117, Nicaragua's in 2018 and Eswatini's in 2021 did too. [16](#source-iran-rankings-16) [20](#source-iran-rankings-20) [21](#source-iran-rankings-21)
+
+The 29 are the crackdowns this research found with a published toll, not every one; the chart "Killings by governments, per head" lists them all.
+
+### Iran's government works worse than most dictatorships' {#iran-rankings--governed-worse-than-most-dictatorships}
+
+On the World Bank's 2025 score for how well governments work, Iran came 58th of the 88 countries V-Dem classes as dictatorships, below the median (pick "Government effectiveness"). [14](#source-iran-rankings-14) [15](#source-iran-rankings-15) Saudi Arabia came 5th and China 6th; Turkey, Egypt, Russia and Pakistan were all above Iran. [14](#source-iran-rankings-14)
 
 ### On health, income and human development, Iran is mid-table, above many repressive countries {#iran-rankings--living-standards-middling}
 
@@ -209,6 +230,10 @@ Iran is 80th on UNDP's Human Development Index, above Egypt, Pakistan, Venezuela
 
 Freedom House scores Iran 10 out of 100; Saudi Arabia, China and Cuba score 9, and Belarus, North Korea and Eritrea lower (pick "Political freedom, 2026"). [3](#source-iran-rankings-3) On V-Dem's liberal democracy index Iran is in the bottom quarter, above Saudi Arabia, Russia and China. [5](#source-iran-rankings-5)
 
+### Iranians live longer than people in most countries {#iran-rankings--lives-longer-than-most}
+
+Life expectancy at birth in Iran is 78.1 years, 59th of the 195 countries UNDP ranks. [1](#source-iran-rankings-1)
+
 ## Subtleties {#iran-rankings--subtleties-iran-rankings}
 
 ### Iran has slipped on rights since about 2015, while its human development edged up {#iran-rankings--worse-since-2015}
@@ -217,7 +242,7 @@ Freedom House's score for Iran fell from 17 in its 2017 report to 10 in 2026, an
 
 ### Most of these measures describe 2025 or earlier {#iran-rankings--measures-predate-crackdown}
 
-Each row gives the year it describes. Only press freedom, internet freedom and political freedom are 2026 editions, so most rows cannot reflect the killing of protesters in January 2026 or the war that followed.
+Each row gives the year it describes. Apart from the killings of protesters, only press freedom, internet freedom and political freedom are 2026 editions, so most rows cannot reflect the crackdown of January 2026 or the war that followed.
 
 ## More {#iran-rankings--more-iran-rankings}
 

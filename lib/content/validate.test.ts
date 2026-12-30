@@ -420,6 +420,23 @@ test('a stacked reading adds up: counts, two or more lines on the same periods, 
   assert.ok(stack(s => { s.focus = { from: '1992', label: 'Recent' }; }).some(e => e.includes('focus window')));
 });
 
+test('a reading drawn as panels has two or more panels, its plot its own, and no single level across them', () => {
+  const panels = (edit: (s: Series) => void = () => {}) => {
+    const t = topicWithSeries();
+    const s = t.facts[0].series!;
+    const first = s.readings[0].lines[0];
+    s.readings[0] = { ...s.readings[0], panels: true, lines: [first, { ...first, name: 'Emigration' }] };
+    edit(s);
+    return validateTopic(t).filter(e => e.includes('panel'));
+  };
+  assert.deepEqual(panels(), []);
+  assert.ok(panels(s => { s.readings[0].lines = s.readings[0].lines.map(line => ({ ...line, panel: 'Both' })); }).some(e => e.includes('has one panel')));
+  assert.ok(panels(s => { s.readings[0].reference = { value: 1, label: 'Limit' }; }).some(e => e.includes('reference line')));
+  assert.ok(panels(s => { s.readings[0].stacked = true; }).some(e => e.includes('choose one')));
+  assert.ok(panels(s => { s.readings.push({ ...s.readings[0], id: 'share', panels: undefined, alongside: 'people', lines: [{ ...s.readings[0].lines[0], name: 'Share' }] }); }).some(e => e.includes('no reading can share its plot')));
+  assert.ok(panels(s => { s.readings[0].panels = undefined; s.readings[0].lines[0] = { ...s.readings[0].lines[0], panel: 'Total' }; }).some(e => e.includes('not drawn as panels')));
+});
+
 test('two readings may not share an id', () => {
   const t = topicWithSeries();
   const s = t.facts[0].series!;
@@ -669,11 +686,19 @@ test('F7: timeline categories exist and periods run forwards', () => {
   periods.rows[0].periods[0].to = '2026-01';
   periods.rows[1].periods[0].category = 'nope';
   periods.events[0].period = '2025-12';
+  periods.rows[2].category = 'also-nope';
   assert.ok(hasError(topic, 'has unknown category "nope"'));
+  assert.ok(hasError(topic, 'row "Memorandum of understanding" has unknown category "also-nope"'));
   assert.ok(hasError(topic, 'event "Assadi convicted in Antwerp" ends before it starts'));
   assert.ok(hasError(topic, 'row "Ceasefire" has a period that ends before it starts'));
   assert.ok(hasError(topic, 'row "US naval blockade" has unknown category "nope"'));
   assert.ok(hasError(topic, 'is outside the axis'));
+});
+
+test('F7: a period timeline shown first as a count needs rows with categories', () => {
+  const { topic, fact } = figuresTopic();
+  figureOf(fact, 'periodTimeline').defaultView = 'count';
+  assert.ok(hasError(topic, 'is shown first as a count, but no row has a category'));
 });
 
 test('F8: at most six key figures, each change a finite number', () => {
