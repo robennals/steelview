@@ -101,7 +101,6 @@ series:
     - period: '2026-04-13'
       label: 'US blockade begins'
       until: '2026-06-17'
-      onCard: 'Blockade'
       source: 1
     - period: '2026-06-17'
       label: 'June agreement'
@@ -110,7 +109,7 @@ series:
       label: 'Blockade resumes'
       note: 'Still in force at the end of the chart.'
       until: '2026-11'
-      onCard: 'Blockade resumes'
+      onCard: 'Blockade'
       source: 2
   source: uani-2026-iran-exports-september-november
   readings:

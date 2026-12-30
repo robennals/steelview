@@ -51,7 +51,7 @@ position:
       date: "2022-10-22"
       url: "https://uk.news.yahoo.com/want-help-iranian-protesters-lift-030516305.html"
       words: "We should lift the sanctions on the Iranian government that keep ordinary Iranians on the edge of misery, limit their access to the world, and make it harder for them to take risks to oppose the regime."
-  textHash: "b0f6920a323b"
+  textHash: "4319389a6417"
 summary:
   verification:
     status: verified
@@ -174,7 +174,7 @@ cards:
             highlight: Ultimate power rests in the hands of the country’s supreme leader, and the unelected institutions under his control.
     verification:
       status: verified
-      textHash: "662819c993be"
+      textHash: "f9960d372e39"
       checkedAt: 2026-12-30
       notes:
         - "The card's chart is one bar per election, the five wins highlighted against a 50% line, with what happened written under each election. The 2024 runoff (53.7%) has its own bar beside the first round."
@@ -187,7 +187,7 @@ cards:
       kind: timeline
       title: Iran and the US, 1997–2003
     citations:
-      - phrase: After Khatami's election, Iran and America began to reach out
+      - phrase: After Khatami's election, Iran and America began reaching out to each other
         href: "#chart-us-iran-thaw-1997-2003/thaw-began-1997"
       - phrase: In 2000 the US eased some sanctions
         claim: "In March 2000 the US secretary of state let Americans import Iranian carpets and foods, easing US sanctions."
@@ -234,8 +234,8 @@ cards:
             highlight: "only to be put on the \"axis of evil\" list afterwards. That convinced the hard-line people like Ahmadinejad, the Revolutionary Guard, people around the Supreme Leader, that it is pointless to concede to the United States"
     verification:
       status: verified
-      textHash: "399e793c5db1"
-      checkedAt: 2026-12-29
+      textHash: "b35ada984b4c"
+      checkedAt: 2026-12-30
       notes:
         - "Dates: the thaw ran from Khatami's election (May 1997) through Bonn (November–December 2001); the speech was on 29 January 2002. The 2003 \"grand bargain\" fax came after the invasion of Iraq; the card leaves it to the timeline, which gives US officials' doubts that Iran's leaders backed it."
         - "Concedes Washington's own reasons (Hamas, the nuclear program; the timeline adds al Qaeda detainees). Nasr's judgment is an expert's reading, said as such."
@@ -366,7 +366,7 @@ cards:
             highlight: who have borne the brunt of decades of broad sanctions that devastated livelihoods while failing to achieve their stated political aims
     verification:
       status: verified
-      textHash: "478afa00fe34"
+      textHash: "0f832fecb5aa"
       checkedAt: 2026-12-30
       notes:
         - "This is where the viewpoint parts from \"Guide Iran to reform\", which pays relief for each checkable step on rights. Here relief carries no human-rights conditions. \"It hands Iran's hardliners a veto\" is the viewpoint's own reasoning, not a sourced finding."

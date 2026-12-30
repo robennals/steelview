@@ -20,13 +20,13 @@ Iranians can only vote for candidates the Guardian Council approves. In 1997 it 
 - **2013 and 2017.** The moderate Hassan Rouhani won outright with 51% and then 57%.
 - **2024.** Masoud Pezeshkian was the only moderate in the race. He won the runoff with 54%.
 
-The losses had reasons. In 2005 the vote was split between two reformists. In 2009 the reformists said the count was rigged. In 2021 no prominent reformist was allowed to run, and turnout fell to a record low.
+Each loss had its own cause. In 2005 the vote was split between two reformists. In 2009 the reformists said the count was rigged. In 2021 no prominent reformist was allowed to run, and turnout fell to a record low.
 
 Real power lies with the Supreme Leader. But the votes show what Iranians want.
 
 ### Iran helped America in Afghanistan, and America called it evil
 
-After Khatami's election, Iran and America began to reach out. In 2000 the US eased some sanctions.
+After Khatami's election, Iran and America began reaching out to each other. In 2000 the US eased some sanctions.
 
 After the 9/11 attacks, Iran helped the US set up a new government in Afghanistan. At the Bonn conference in late 2001, the US envoy found no delegation more helpful. Iran also pledged $500 million and offered to train Afghan soldiers. The US took up none of its offers.
 
@@ -52,7 +52,7 @@ Each fall came with crackdowns at home too, so the ratings can't show how much U
 
 ### So the US should lift sanctions and let Iranians lead
 
-The US should lift its economic sanctions on Iran, and not tie that relief to how Iran treats its people.
+The US should lift its economic sanctions on Iran. It should not tie that relief to how Iran treats its people.
 
 Tying relief to rights hands Iran's hardliners a veto, and ordinary Iranians pay for every delay. When the nuclear deal eased sanctions in 2016, Iran's economy grew nearly 9%. When the US left the deal, it shrank two years running.
 

@@ -2,13 +2,13 @@
 name: Strikes made things worse; leave now
 draft: ai
 ---
-Bombing Iran has made it more dangerous. Attacks pushed its nuclear program further and gave harder men more power. The war closed the Strait of Hormuz and has cost American lives and billions of dollars. The US should end the war and lift its blockade now, deal or no deal.
+Bombing Iran has made it more dangerous. Attacks pushed its nuclear program further and gave hard-liners more power. The war closed the Strait of Hormuz and has cost American lives and billions of dollars. The US should end the war and lift its blockade now, deal or no deal.
 
 ### Iran's program grew after attacks, and stayed in check under the 2015 deal
 
-Iran answered attacks on its nuclear program by pushing the program further. The 2015 deal had held it back. Under the deal, inspectors counted Iran's enriched uranium, the hard part of making a bomb. It stayed under the deal's limit until about a year after the US left in 2018.
+Iran answered attacks on its nuclear program by pushing the program further. The 2015 deal had held it back. Enriched uranium is the hard part of making a bomb. Under the deal inspectors counted Iran's stock. It stayed under the deal's limit until about a year after the US left in 2018.
 
-After that, attacks brought new steps up:
+After that, each attack brought a new step:
 
 - **2020.** After sabotage at its Natanz plant, Iran built a larger centrifuge hall. After its top nuclear scientist was killed, it passed a law to enrich to 20%.
 - **2021.** Two days after another attack on Natanz, Iran began moving to 60% "in response".
@@ -18,7 +18,7 @@ Yes, the deal's limits were temporary. But while it held, Iran's stock stayed sm
 
 ### The bombs fell just as the mediator said a deal was within reach
 
-The war began hours after the talks' mediator said a deal was close. Oman's foreign minister was the go-between in the US–Iran talks. On the evening of 27 February 2026, he said "a peace deal is within our reach". The US and Israel began bombing the next morning.
+Oman's foreign minister was the go-between in the US–Iran talks. On the evening of 27 February 2026, he said "a peace deal is within our reach". The US and Israel began bombing the next morning.
 
 He said Iran had agreed it "will never ever have nuclear material that will create a bomb". There would be "full and comprehensive verification" by the UN's nuclear agency, whose head had advised at the talks.
 
@@ -36,11 +36,11 @@ Yes, President Pezeshkian still argues for a deal. But the posts that command fo
 
 ### The war gave Iran's rulers cover to crush dissent
 
-Since the war began, Iran has put far more people to death for political crimes. HRANA recorded 0 to 4 such executions a month before it. In the war's first three months it recorded 37.
+Since the war began, Iran has put far more people to death for political crimes. The rights group HRANA recorded 0 to 4 such executions a month before it. In the war's first three months it recorded 37.
 
 Half were tied to the January protests. HRANA recorded none of those before the war began. Other political executions rose too: 6 in the five months before the war and 22 in its first three.
 
-War lets Iran's rulers treat critics as agents of the enemy. After the 2025 strikes, Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death. Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during the war or after it.
+War lets Iran's rulers treat critics as agents of the enemy. After the 2025 strikes, Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death. Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during or after the June 2025 war.
 
 Yes, the deadliest crackdown came before this war. Security forces killed thousands of protesters in January 2026. Executions for other crimes fell for a time when the bombing began. But the protesters were hanged only once the bombs were falling.
 
@@ -56,13 +56,13 @@ Yes, it was Iran that chose to attack neutral ships. But Iran itself ties the st
 
 The heaviest cost falls on soldiers and their families. By the Pentagon's count in late December, 25 US service members have died in the war. Eleven of them died in hostile action.
 
-Families paid at the pump as well. The price of gas rose by about half by May. It has fallen back since, but is still higher than before the war.
+Drivers paid at the pump as well. The price of gas rose by about half by May. It has fallen back since, but is still higher than before the war.
 
 The Pentagon puts the war's cost at $47.1 billion, nearly twice its figure in April. Congress's budget office expects each further month of fighting to add $2–3 billion.
 
 ### Toppling a government by force has rarely left a country freer or friendlier
 
-Ending a dictatorship by force has rarely left the country freer. The President hoped this war would topple Iran's rulers. Since 1946 the record of such endings is poor:
+The President hoped this war would topple Iran's rulers. But ending a dictatorship by force has rarely left the country freer:
 
 - **Invasions.** Of 10 dictatorships ended by invasion or by a government imposed from abroad from 1946 to 2010, only 2 were clearly more democratic ten years later.
 - **Coups and civil wars.** Dictatorships ended these ways did even worse.

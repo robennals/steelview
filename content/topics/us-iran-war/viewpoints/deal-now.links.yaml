@@ -142,7 +142,7 @@ cards:
             highlight: We remain committed to the NPT
     verification:
       status: verified
-      textHash: "36f22a511c81"
+      textHash: "0ec0f762dcfc"
       checkedAt: 2026-12-30
       notes:
         - 'New (2026-12-29), from the editor''s new step. It merges the "held back" half of the old card "The strikes set Iran back, but it could rebuild within a few years" with evidence that a bomb is now more tempting. The tunnels-at-Isfahan sentence is cut: where the uranium is belongs to the next card.'
@@ -185,7 +185,7 @@ cards:
         quotes:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: The Agency has verified 432.9 kg of this 440.9 kg of uranium in the form of UF6 enriched up to 60% U-235.
-      - phrase: Free to go anywhere in Iraq they found and removed what it hid
+      - phrase: When they could go anywhere in Iraq they found and removed what Iraq had hidden
         claim: In the 1990s, UN inspectors using unannounced, intrusive inspections found and dismantled Iraq's secret nuclear weapons program.
         quotes:
           - id: iaea-2004-iraq-inspectors-uncovered-and-dismantled-programme
@@ -201,7 +201,7 @@ cards:
         href: "#chart-inspectors-record/inspectors-missed-or-shut-out"
     verification:
       status: verified
-      textHash: "2920c57f055d"
+      textHash: "215a83b3b67e"
       checkedAt: 2026-12-30
       notes:
         - 'Rebuilt (2026-12-30), from the visual audit. The chart now marks three strikes on the plot (Osirak 1981, Syria 2007, Iran 2025), so the reader sees Iraq''s secret program start after Osirak: the "strikes only delay" half. Its red category now reads "Declared sites only: secret work unseen", so the misses read as what inspectors miss without wider access. Row summaries are cut to fit the card.'
@@ -286,7 +286,7 @@ cards:
         quotes:
           - id: isw-2026-mojtaba-barred-nuclear-talks-frozen-funds-first
             highlight: Mojtaba barred negotiators from discussing Iran’s nuclear program with the United States
-      - phrase: after sanctions cut its oil exports by more than half, it accepted the 2015 deal
+      - phrase: After sanctions cut its oil exports by more than half, it accepted the 2015 deal
         claim: Iran accepted the 2015 nuclear deal after sanctions had cut its oil exports by more than half.
         quotes:
           - id: crs-2019-oil-exports-halved-before-iran-accepted-deal
@@ -309,7 +309,7 @@ cards:
               - This camp is also spurred by concern over the economic toll Iran is suffering from the war
     verification:
       status: verified
-      textHash: "5d70b1b7dca7"
+      textHash: "a516d5091d82"
       checkedAt: 2026-12-30
       notes:
         - 'New (2026-12-29), at the editor''s request that the case say why Iran would accept. It replaces the card on deals that pay in steps, which the editor judged did not hold up. "In this deal, both move together" is the viewpoint''s design, from its conclusion. Iran also demands sanctions relief before nuclear talks, which this deal gives only in steps. That is the main gap, and is conceded only as "the Supreme Leader has barred nuclear talks".'

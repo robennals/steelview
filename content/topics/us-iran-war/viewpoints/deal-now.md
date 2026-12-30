@@ -18,7 +18,7 @@ Since the strikes Iran has had no known way to make weapons-grade uranium. Estim
 
 But the strikes also gave Iran a reason to want a bomb. Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons.
 
-Ordinary Iranians have moved too. In October 2025 a slim majority wanted atomic bombs as well as nuclear power. Most of that rise came in 2024, before the strikes.
+More ordinary Iranians want a bomb too. In October 2025 a slim majority wanted atomic bombs as well as nuclear power. Most of that rise came in 2024, before the strikes.
 
 Yes, Iran's government says it remains committed to the treaty. But a bomb now has more support inside Iran than it did before the strikes.
 
@@ -28,7 +28,7 @@ The US could strike again if Iran rebuilds. But a study of 16 attacks on nuclear
 
 The strikes also shut the inspectors out. The UN nuclear agency can't say where Iran's enriched uranium is.
 
-Inspectors on the ground can check. They had counted 432.9 kg of Iran's 440.9 kg of 60% uranium before the strikes. Free to go anywhere in Iraq they found and removed what it hid. Under the 2015 deal they visited every site in Iran they needed to.
+Inspectors on the ground can check. They had counted 432.9 kg of Iran's 440.9 kg of 60% uranium before the strikes. When they could go anywhere in Iraq they found and removed what Iraq had hidden. Under the 2015 deal they visited every site in Iran they needed to.
 
 Yes, inspectors missed Iraq's and Iran's secret work when they could visit only declared sites. But without enriched uranium Iran can't build a bomb, and enriched uranium is what inspectors count.
 
@@ -46,7 +46,7 @@ In September, President Pezeshkian said Iran would dilute its 60% uranium and le
 
 Iran wants the US to act before it reopens the strait, and the US wants the reverse. In this deal, both move together.
 
-Hardliners attack every such offer, and the Supreme Leader has barred nuclear talks. But Iran has given ground under pressure before: after sanctions cut its oil exports by more than half, it accepted the 2015 deal.
+Hardliners attack every such offer, and the Supreme Leader has barred nuclear talks. But Iran has given ground under pressure before. After sanctions cut its oil exports by more than half, it accepted the 2015 deal.
 
 Today its exports are at zero and the IMF expects its economy to shrink 7.6% this year. The president's camp wants a deal because of that cost.
 

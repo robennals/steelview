@@ -63,7 +63,6 @@ series:
     - period: '2013-11-24'
       until: '2015-10-18'
       label: Interim deal
-      onCard: Interim deal
       note: The Joint Plan of Action froze Iran's program, with limited sanctions relief, while a full deal was negotiated. Iran stopped making 20% uranium on 20 January 2014.
       sources: [25, 20]
     - period: '2016-01-16'
@@ -86,6 +85,7 @@ series:
       source: 4
     - period: '2020-07-02'
       label: Natanz centrifuge plant hit by sabotage
+      onCard: Natanz sabotage
       note: An explosion damages a centrifuge assembly building at Natanz. In September Iran announces a "more modern, larger and more comprehensive hall" to replace it.
       source: 12
     - period: '2020-11-27'
@@ -102,6 +102,7 @@ series:
       source: 10
     - period: '2021-04-11'
       label: Natanz power supply hit by sabotage
+      onCard: Natanz attack
       source: 12
     - period: '2021-04-17'
       label: 60% enrichment begins

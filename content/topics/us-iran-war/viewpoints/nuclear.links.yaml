@@ -53,11 +53,11 @@ position:
       url: "https://jinsa.org/jinsa_report/a-new-baseline-to-prevent-a-nuclear-iran/"
       words: "military action would need to be paired with rigorous efforts to monitor, detect, and preempt"
       differs: "Pairs force with inspections and a possible deal, and doesn't call for Iran's rulers to fall. A separate JINSA paper (Ari Cicurel, April 2026) urges strikes on the forces that crush protest, \"paving the way for Iranians to eventually overthrow those in power\"."
-  textHash: "0b63bbf75dfd"
+  textHash: "b2be969ef021"
 summary:
   verification:
     status: verified
-    textHash: "f9c13146da55"
+    textHash: "a9bfd30aa432"
     checkedAt: 2026-12-30
 cards:
   - heading: Before the 2025 strikes, Iran was days from bomb-grade uranium
@@ -98,7 +98,7 @@ cards:
             highlight: Khamenei has not reauthorized the nuclear weapons program he suspended in 2003, though pressure has probably built on him to do so.
     verification:
       status: verified
-      textHash: "d1b41ae7add8"
+      textHash: "620bbedcc991"
       checkedAt: 2026-12-30
       notes:
         - 'Visual: a new estimateRange chart of US government breakout estimates, 2015–2025, all measuring the same thing (time to enough weapons-grade uranium for one bomb). It shows the year under the 2015 deal falling to under a week by May 2025. No estimate has been published since the strikes, so the "until strikes stopped it" half rests on the Institute''s "no identifiable route" quote, in the text and the chart''s note.'
@@ -266,7 +266,7 @@ cards:
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight: For 15 years level of uranium enrichment capped at 3.67 percent uranium-235
-      - phrase: President Obama said that Iran's time to bomb-grade uranium would then have "shrunk almost down to zero"
+      - phrase: President Obama said the time Iran needed to make bomb-grade uranium would then have "shrunk almost down to zero"
         claim: Obama said Iran's breakout time would shrink almost to zero once the 2015 deal's limits ended.
         quotes:
           - id: npr-2015-obama-breakout-shrinks-after-deal
@@ -286,7 +286,7 @@ cards:
             highlight: Due to the lack of information about, and access to, any of Iran’s four declared enrichment facilities to perform verification activities
     verification:
       status: verified
-      textHash: "013650eac44b"
+      textHash: "8faddf3e0950"
       checkedAt: 2026-12-30
       notes:
         - 'Visual (30 December): the enriched-stock chart now starts in December 2007, so the sanctions era is on it. A second line, "Before the 2015 deal", carries the IAEA''s 2007–2014 figures (kg of UF6 still in UF6 form, converted to uranium at the IAEA''s 300 kg = 202.8 kg ratio). Spans labelled on the plot: "UN sanctions" (to January 2016), "Interim deal" (November 2013 – October 2015) and "2015 deal" (January 2016 – May 2018); "2025 strikes" also labelled. The EU oil embargo, the US exit and the 2020–21 attacks are in the key. It shows the stock growing under sanctions, flattening under the interim deal, held under the limit by the 2015 deal and rising after the US left. "Almost a hundredfold": 75 kg of UF6 in December 2007 to 7154.3 kg plus about 196 kg of 20% UF6 in November 2013 (98 times).'
@@ -301,41 +301,69 @@ cards:
       kind: periodTimeline
       title: What came before states gave up the bomb
     citations:
-      - phrase: because the Supreme Leader decides on it
+      - phrase: South Africa
+        claim: South Africa shut its enrichment plant in 1991, two years after F. W. de Klerk took power.
+        quotes:
+          - id: cfr-2017-south-africa-gave-up-bomb-as-apartheid-ended
+            highlight:
+              - President F. W. de Klerk assumed power in South Africa in September 1989
+              - In 1991, South Africa shut down its nuclear test site and uranium enrichment facility.
+      - phrase: Brazil and Argentina
+        claim: Once civilians replaced military rule, Brazil and Argentina re-examined their programs and banned nuclear weapons.
+        quotes:
+          - id: aca-2006-democracy-ended-brazil-argentina-programmes
+            highlight:
+              - Until it lost power in 1985, Brazil's military government had clearly sought to keep the nuclear weapons option open.
+              - The end of military rule and the election of civilian presidents in 1990 led to a sweeping re-examination of Brazil's and Argentina's nuclear programs.
+              - Argentina, which also had just elected a civilian as president after many years of military rule, was more than willing to reach an agreement with Brazil banning nuclear weapons.
+      - phrase: US pressure ended South Korea's
+        claim: South Korea formally ended its nuclear weapons program under US pressure in late 1976.
+        quotes:
+          - id: aca-2004-south-korea-ended-programme-under-us-pressure
+            highlight: Seoul began a nuclear weapons program in 1974, which it formally ended under U.S. pressure in late 1976.
+      - phrase: and Taiwan's work
+        claim: Under US pressure Taiwan gave up reprocessing in 1976 and renounced nuclear weapons research in 1988.
+        quotes:
+          - id: nsarchive-2007-us-pressure-ended-taiwan-programme
+            highlight:
+              - the Ford and Carter administrations continuously exerted pressure on Taiwanese leaders
+              - insist that President Lee Teng-hui sign another memorandum renouncing nuclear weapons research
+      - phrase: Losing a war ended Iraq's program in 1991
+        claim: Iraq gave up its nuclear weapons program in 1991 after losing the Gulf War.
+        quotes:
+          - id: belfer-2017-few-states-acquired-nuclear-weapons
+            highlight: Iraq’s pursuit ended in 1991, when in the aftermath of the first Gulf War it was forced to give up its mass destruction capabilities and submit to an intensive verification regime.
+      - phrase: Syria stopped after Israel bombed its reactor in 2007
+        claim: Syria stopped pursuing a bomb after Israel destroyed its Al-Kibar reactor in 2007.
+        quotes:
+          - id: belfer-2017-few-states-acquired-nuclear-weapons
+            highlight: Syria returned to exploring in 2007 following the destruction of the Al-Kibar facility by Israel on September 6, 2007.
+      - phrase: Libya made a deal to give up its program in 2003, after years of sanctions and the US invasion of Iraq
+        claim: Libya gave up its weapons programs in 2003 after years of sanctions and a US offer to lift them; US officials credit the invasion of Iraq.
+        quotes:
+          - id: aca-2018-libya-sanctions-for-disarmament-quid-pro-quo
+            highlight:
+              - On December 19, 2003, long-time Libyan President Muammar Gaddafi stunned much of the world by renouncing Tripoli’s weapons of mass destruction (WMD) programs
+              - Many Bush administration officials have emphasized the U.S.-led 2003 invasion of Iraq
+              - outside experts argue that years of sanctions and diplomatic efforts were more important
+              - U.S. officials indicate that the United States will remove its sanctions on Libya if the latter verifiably dismantles these programs
+      - phrase: Sweden stopped when it signed the treaty against the spread of nuclear weapons
+        claim: Sweden formally abandoned its nuclear weapons program when it signed the Non-Proliferation Treaty in 1968.
+        quotes:
+          - id: physics-today-2019-sweden-ended-programme-with-npt
+            highlight: By the time Sweden signed the Nuclear Non-Proliferation Treaty and formally abandoned its nuclear weapons program in 1968
+      - phrase: nobody knows why Yugoslavia stopped
+        href: "#chart-what-ended-nuclear-programmes/yugoslavia-the-exception"
+      - phrase: Iran's program has outlasted sanctions, a deal and strikes
+        href: "#chart-what-ended-nuclear-programmes/iran-program-outlasted-pressure"
+      - phrase: Iran's Supreme Leader decides on the program
         claim: Iran's Supreme Leader, not its president, decides on the nuclear program.
         quotes:
           - id: brookings-2013-supreme-leader-decides-nuclear
             highlight:
               - According to Iran's constitution, the president has limited say on foreign policy matters; it is the Supreme Leader who has the greatest influence.
               - 'Khamenei now makes decisions on the foreign policy issues of most importance to the United States: the nuclear issue'
-      - phrase: Ali Khamenei restarted it in 1984
-        claim: Ali Khamenei restarted Iran's nuclear program in 1984.
-        quotes:
-          - id: carnegie-2013-iran-programme-halted-1979-restarted-1984
-            highlight: In 1984, then President Ali Khamenei, the current supreme leader, obtained authorization from Ayatollah Khomeini to restart the nuclear program
-      - phrase: it went on under reformist presidents
-        claim: Iran's nuclear work went on under reformist presidents.
-        quotes:
-          - id: carnegie-2013-iran-programme-halted-1979-restarted-1984
-            highlight: On August 8, 2005, in the final days of Mohammad Khatami's presidency, Iran restarted uranium conversion at its Isfahan facility.
-      - phrase: Iraq gave up its program in 1991 after losing a war, and then faced years of strict inspections
-        claim: Iraq gave up its nuclear weapons program in 1991 after the Gulf War, under intensive inspection.
-        quotes:
-          - id: belfer-2017-few-states-acquired-nuclear-weapons
-            highlight: Iraq’s pursuit ended in 1991, when in the aftermath of the first Gulf War it was forced to give up its mass destruction capabilities and submit to an intensive verification regime.
-      - phrase: Libya's Gaddafi gave up his program in 2003
-        claim: In December 2003 Gaddafi gave up Libya's weapons of mass destruction programs.
-        quotes:
-          - id: aca-2018-libya-sanctions-for-disarmament-quid-pro-quo
-            highlight: On December 19, 2003, long-time Libyan President Muammar Gaddafi stunned much of the world by renouncing Tripoli’s weapons of mass destruction (WMD) programs
-      - phrase: South Africa's apartheid government shut its enrichment plant in 1991. It seems to have feared that a Black-led democracy would soon control its bombs
-        claim: South Africa's apartheid government shut its enrichment plant in 1991, seemingly fearing a Black-led democracy would control its bombs.
-        quotes:
-          - id: cfr-2017-south-africa-gave-up-bomb-as-apartheid-ended
-            highlight:
-              - In 1991, South Africa shut down its nuclear test site and uranium enrichment facility.
-              - The timing suggests the apartheid government feared that the ANC's popularity could soon put nuclear weapons in the hands of a democratic Black government
-      - phrase: In 2011 Khamenei criticized Gaddafi for handing his nuclear equipment to the West
+      - phrase: In 2011 Supreme Leader Ali Khamenei criticized Gaddafi for handing his nuclear equipment to the West
         claim: In 2011 Iran's Supreme Leader criticized Gaddafi for handing Libya's nuclear equipment to the West.
         quotes:
           - id: critical-threats-2011-khamenei-gaddafi-lesson
@@ -347,7 +375,7 @@ cards:
             highlight: the authorities of the country not only abstained from making withdrawals in the face of threats and sanctions, but added to their nuclear capacities every year despite deeds of the enemy
     verification:
       status: verified
-      textHash: "a16f789f3640"
+      textHash: "9e0e211dcbef"
       checkedAt: 2026-12-30
       notes:
         - 'Researched for this rewrite (step 6 had not been vetted). Who argues it: Netanyahu most directly ("only one way to remove this threat once and for all: overthrow the regime in Iran", October 2026); Goli Ameri ("As long as the clerical structure remains, the bomb remains"); Reza Pahlavi (a free Iran would mean "No more nuclear threats"). Trump told Iranians to "take over your government" in February 2026, but in April said regime change "has occurred". Graham hopes for regime change but doesn''t tie the nuclear danger to it. FDD''s Stricker and JINSA''s Ruhe and Wald, holders of steps 1–5, don''t argue this step: a partial overlap, recorded in their differs notes.'
@@ -355,6 +383,7 @@ cards:
         - 'Weak step. The evidence supports "programs ended for good more often after rulers changed" and "Iran''s rulers have never stopped". It does not show "only". Against it: Libya (Gaddafi, 2003) and Iraq (Saddam, 1991) gave up programs under the same rulers, as did South Korea and Taiwan under US pressure; South Africa''s bombs were dismantled by the apartheid government itself, before the handover. Review of 29 December: the text now concedes that Iraq, Libya and South Africa''s apartheid government ended programs under the same rulers, and answers with Khamenei''s 2011 lesson from Libya. South Korea and Taiwan are left out: Bleek dates their ends near changes of leader, and no quote here says US pressure ended them. Suggested wording for the editor: "Iran''s rulers have never given up the bomb, and are unlikely to."'
         - 'Argentina: Goldemberg says there are "no clear indications" Buenos Aires meant to build a weapon; Bleek codes it as exploring until 1990. The text says only that both governments agreed to ban nuclear weapons.'
         - 'Khamenei''s 2011 words are a translation (Critical Threats, AEI). His speech came as NATO was intervening in Libya.'
+        - 'Editor''s direction (31 December): the card now says outright what came before each country gave up its work (new rulers, US pressure, a lost war, a strike, sanctions and a deal), from the chart''s own sources, concedes Sweden and Yugoslavia, and ends that Iran has outlasted all of it. "Mostly" because Sweden (a treaty) and Yugoslavia (unknown) fit none of the three. Argentina''s weapons intent is doubted (Carasales, Goldemberg); the text says only that new rulers came first. Dropped: the 1984 restart, the reformist presidents and South Africa''s fear of a Black-led government, which the chart rows still give.'
 
   - heading: So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
     citations:
@@ -370,7 +399,7 @@ cards:
         quotes:
           - id: isw-2026-blockade-resumes-helped-secure-mou
             highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-      - phrase: If there is credible evidence that Iran is enriching again, the US should hit it before it can finish
+      - phrase: If there is credible evidence that Iran is enriching again, the US should hit the sites before the work gets far
         quotes:
           - id: graham-2025-strike-again-if-iran-enriches
             highlight:
@@ -383,14 +412,6 @@ cards:
             highlight:
               - by degrading the regime's repressive capacity, including targeting the Islamic Revolutionary Guard leadership and its command-and-control infrastructure.
               - deliver and sustain maximum economic pressure on the regime
-      - phrase: Once civilians took over, Brazil and Argentina re-examined their programs and agreed to ban nuclear weapons
-        claim: Once civilians replaced military rule, Brazil and Argentina re-examined their programs and banned nuclear weapons.
-        quotes:
-          - id: aca-2006-democracy-ended-brazil-argentina-programmes
-            highlight:
-              - Until it lost power in 1985, Brazil's military government had clearly sought to keep the nuclear weapons option open.
-              - The end of military rule and the election of civilian presidents in 1990 led to a sweeping re-examination of Brazil's and Argentina's nuclear programs.
-              - Argentina, which also had just elected a civilian as president after many years of military rule, was more than willing to reach an agreement with Brazil banning nuclear weapons.
       - phrase: Iran has offered to dilute its 60% uranium
         claim: In September 2026 Iran offered to dilute its 60% uranium.
         quotes:
@@ -407,7 +428,7 @@ cards:
               - '"total":"10", "casualty_CATEGORIES":"TOTAL DEATHS"'
     verification:
       status: verified
-      textHash: "5c01e2a22fd6"
+      textHash: "db2095f19f00"
       checkedAt: 2026-12-30
       notes:
         - 'The three asks are the editor''s step 7. "Strike again" follows Graham''s trigger (credible evidence of enrichment) and Stricker''s target (Pickaxe Mountain). "Back Iranians" follows Pahlavi''s asks and JINSA''s April 2026 paper on striking the forces of repression; it stops short of US troops or arming rebels, which no holder here asks for.'

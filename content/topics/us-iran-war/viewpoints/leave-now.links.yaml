@@ -57,20 +57,20 @@ position:
       url: "https://www.thenation.com/article/politics/us-military-bases-middle-east-iran-war-foreign-policy-withdrawal/"
       words: "we should demand an end to US bases in the Middle East as part of ending the conflict"
       differs: "Also wants US bases in the Middle East closed."
-  textHash: "611364a540be"
+  textHash: "3b0dbd3c4b23"
 summary:
   verification:
     status: verified
-    textHash: "c085b992fdbd"
+    textHash: "ef60973cc422"
     checkedAt: 2026-12-30
     notes:
       - 'Each claim is carried by a card: the program (card 1), harder men (card 3), the strait (card 5), lives and money (card 6), the ask (card 8).'
 cards:
   - heading: Iran's program grew after attacks, and stayed in check under the 2015 deal
     visual:
-      cite: "#chart-enrichment-steps-after-attacks/each-attack-a-step-up"
-      kind: periodTimeline
-      title: How far Iran enriched uranium, and the attacks before each step up
+      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance,enrichment-stepped-up-after-attacks"
+      kind: series
+      title: "Iran's enriched-uranium stock"
     citations:
       - phrase: It stayed under the deal's limit until about a year after the US left in 2018
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
@@ -109,7 +109,7 @@ cards:
               - For 15 years the stockpile is kept under 300 kilograms of 3.67 percent enriched uranium
     verification:
       status: verified
-      textHash: "0b3846ffa90d"
+      textHash: "277b829179b5"
       checkedAt: 2026-12-30
       notes:
         - 'Visual: the IAEA stock series, with four events added for this card (the 2020 Natanz sabotage, the Fakhrizadeh killing, 20% enrichment, the April 2021 Natanz attack) and an observation, enrichment-stepped-up-after-attacks.'
@@ -165,8 +165,8 @@ cards:
             highlight: Asked if he thought enough ground was covered in the most recent talks in Geneva to hold off a US attack on Iran, the minister said, “I hope so.”
     verification:
       status: verified
-      textHash: "5bffcdee2c3b"
-      checkedAt: 2026-12-29
+      textHash: "5a8e1bd0a875"
+      checkedAt: 2026-12-30
       notes:
         - 'Visual: a card of quotes. The mediator''s words and their timing are the evidence, and no chart can show them. The IAEA quote shows the agency''s head at the Geneva talks and the attacks two days later.'
         - 'The mediator spoke on Friday 27 February (CBS, "Face the Nation" interview, reported by Al Jazeera and Middle East Eye); the war began on the morning of Saturday 28 February.'
@@ -270,7 +270,7 @@ cards:
         quotes:
           - id: amnesty-2025-20000-arrested-after-june-war
             highlight: Gholamhossein Mohseni Eje’i, the Head of the Judiciary, announced on 22 July that heavy punishments, including the death penalty, awaited people who he said “had cooperated with Israel.”
-      - phrase: Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during the war or after it
+      - phrase: Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during or after the June 2025 war
         claim: IHRNGO counted 5 executions for spying for Israel in 2024 and 13 in 2025, 11 of them during or after the June 2025 war.
         quotes:
           - id: ihrngo-2026-security-and-spying-executions-2019-2025
@@ -289,7 +289,7 @@ cards:
         href: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began"
     verification:
       status: verified
-      textHash: "e5eacbb71e7f"
+      textHash: "355db5f3c94c"
       checkedAt: 2026-12-30
       notes:
         - 'Visual (2026-12-30): HRANA''s monthly chart, opened at a new stacked reading of political executions by case: January protesters, spying cases and other political cases, with "January protests" and "War begins" drawn on the plot. Derived from the date and "case background" on each of the 69 cards in HRANA''s 2025–26 report; the bands sum to HRANA''s own monthly table. It shows near zero for five months, then a block from March.'
@@ -377,8 +377,8 @@ cards:
               - 2026-Dec | 12/07 | 3.464 | 12/14 | 3.393 | 12/21 | 3.324 | 12/28 | 3.318 |  |
     verification:
       status: verified
-      textHash: "c65d91b78948"
-      checkedAt: 2026-12-29
+      textHash: "b8fc440d457a"
+      checkedAt: 2026-12-30
       notes:
         - 'The Defense Department''s casualty database, extracted 21 December 2026, records 25 deaths (15 under Epic Fury, 10 under Overseas Operations; 11 hostile, 14 non-hostile) and 888 wounded. Heading, text and chart all give 25. Review 2026-12-29: the two death totals (15 and 10) re-checked live against the DCAS API.'
         - '$47.1 billion is still the latest Pentagon figure (to 16 October, reported 28–29 October); no later one was found.'
@@ -404,7 +404,7 @@ cards:
             highlight: FIRC damages relations between intervener and target state more often than it improves them.
     verification:
       status: verified
-      textHash: "60c53b78c926"
+      textHash: "6738d855600f"
       checkedAt: 2026-12-30
       notes:
         - 'Visual: the how-autocracies-ended bar chart (also on "Guide Iran to reform"). Its bars show the three bullets: foreign invasion or imposition 2 of 10 clearly better on V-Dem (row detail), coups and civil wars lower, insiders'' reforms and elections highest on GWF''s measure.'
