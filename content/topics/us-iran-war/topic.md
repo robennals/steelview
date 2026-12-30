@@ -9,7 +9,7 @@ tags: [USA, Foreign policy]
 previewCharts:
   - chart: cost-estimates
   - chart: sixty-percent-stock
-  - chart: executions-per-president
+  - chart: protest-crackdown-deaths
   - chart: house-votes-to-end-the-war
   - chart: inspections
 ---

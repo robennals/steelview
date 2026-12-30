@@ -1,0 +1,55 @@
+quote: |-
+  Government Effectiveness - Governance score (0-100) (GOV_WGI_GE.SC) … last updated 2026-09-25
+
+  Country | Year | Government Effectiveness - Governance score (0-100)
+  Iran, Islamic Rep. | 2025 | 34.8030675
+  Singapore | 2025 | 95.1666394
+  Korea, Rep. | 2025 | 83.1058196
+  United States | 2025 | 76.7214861
+  United Arab Emirates | 2025 | 75.4452228
+  Qatar | 2025 | 72.7286741
+  Saudi Arabia | 2025 | 67.4807038
+  China | 2025 | 65.1127866
+  Viet Nam | 2025 | 55.9510433
+  Jordan | 2025 | 54.6217871
+  Turkiye | 2025 | 52.9360374
+  South Africa | 2025 | 51.872237
+  Brazil | 2025 | 51.6145142
+  Egypt, Arab Rep. | 2025 | 50.1771844
+  Armenia | 2025 | 47.4881412
+  Russian Federation | 2025 | 42.0947628
+  Pakistan | 2025 | 39.9402255
+  Iraq | 2025 | 31.5447609
+  Iran, Islamic Rep. | 1996 | 44.7281706
+  Iran, Islamic Rep. | 1998 | 39.2462087
+  Iran, Islamic Rep. | 2000 | 39.2390427
+  Iran, Islamic Rep. | 2002 | 35.765684
+  Iran, Islamic Rep. | 2003 | 35.7389337
+  Iran, Islamic Rep. | 2004 | 37.0483375
+  Iran, Islamic Rep. | 2005 | 35.725797
+  Iran, Islamic Rep. | 2006 | 36.0822107
+  Iran, Islamic Rep. | 2007 | 36.1692427
+  Iran, Islamic Rep. | 2008 | 36.0187768
+  Iran, Islamic Rep. | 2009 | 36.0331211
+  Iran, Islamic Rep. | 2010 | 39.2040662
+  Iran, Islamic Rep. | 2011 | 40.6028804
+  Iran, Islamic Rep. | 2012 | 40.5919543
+  Iran, Islamic Rep. | 2013 | 39.955585
+  Iran, Islamic Rep. | 2014 | 45.8483433
+  Iran, Islamic Rep. | 2015 | 47.085348
+  Iran, Islamic Rep. | 2016 | 47.3308614
+  Iran, Islamic Rep. | 2017 | 47.4257349
+  Iran, Islamic Rep. | 2018 | 45.8477866
+  Iran, Islamic Rep. | 2019 | 42.928915
+  Iran, Islamic Rep. | 2020 | 37.3151402
+  Iran, Islamic Rep. | 2021 | 38.5541262
+  Iran, Islamic Rep. | 2022 | 37.4475262
+  Iran, Islamic Rep. | 2023 | 36.6773667
+  Iran, Islamic Rep. | 2024 | 37.4562622
+stance: "supports"
+title: "Worldwide Governance Indicators: Government Effectiveness - Governance score (0-100) (GOV_WGI_GE.SC)"
+url: "https://www.worldbank.org/en/publication/worldwide-governance-indicators/interactive-data-access"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE.SC?format=json&per_page=20000&date=1996:2025&source=3"
+localFile: "datasets/api.worldbank.org/gov-wgi-ge-sc-all.json"
+publisher: "World Bank"
+date: "2026-09-25"

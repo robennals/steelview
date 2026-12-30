@@ -1,0 +1,55 @@
+quote: |-
+  Identifies the political regime of a country by distinguishing between closed autocracies, electoral autocracies, electoral democracies, and liberal democracies.
+
+  - In closed autocracies, citizens do not have the right to either choose the chief executive of the government or the legislature through multi-party elections.
+  - In electoral autocracies, citizens have the right to choose the chief executive and the legislature through multi-party elections; but they lack some freedoms, such as the freedoms of association or expression, that make the elections meaningful, free, and fair.
+  - In electoral democracies, citizens have the right to participate in meaningful, free and fair, and multi-party elections.
+  - In liberal democracies, citizens have further individual and minority rights, are equal before the law, and the actions of the executive are constrained by the legislature and the courts.
+
+  Entity | Year | Political regime
+  Spain | 1977 | Electoral autocracy
+  Spain | 1978 | Electoral democracy
+  Portugal | 1975 | Closed autocracy
+  Portugal | 1976 | Electoral democracy
+  Greece | 1974 | Electoral autocracy
+  Greece | 1975 | Electoral democracy
+  Brazil | 1986 | Electoral autocracy
+  Brazil | 1987 | Electoral democracy
+  South Korea | 1987 | Electoral autocracy
+  South Korea | 1988 | Electoral democracy
+  Philippines | 1987 | Electoral autocracy
+  Philippines | 1988 | Electoral democracy
+  Poland | 1989 | Electoral autocracy
+  Poland | 1990 | Electoral democracy
+  Chile | 1989 | Closed autocracy
+  Chile | 1990 | Electoral democracy
+  Taiwan | 1995 | Closed autocracy
+  Taiwan | 1996 | Electoral democracy
+  Mexico | 1995 | Electoral autocracy
+  Mexico | 1996 | Electoral democracy
+  Indonesia | 1998 | Electoral autocracy
+  Indonesia | 1999 | Electoral democracy
+  Tunisia | 2011 | Electoral autocracy
+  Tunisia | 2012 | Electoral democracy
+  Libya | 2013 | Electoral democracy
+  Libya | 2014 | Closed autocracy
+  Iran | 2025 | Electoral autocracy
+  Spain | 2025 | Liberal democracy
+  Portugal | 2025 | Electoral democracy
+  Greece | 2025 | Electoral democracy
+  Brazil | 2025 | Electoral democracy
+  South Korea | 2025 | Liberal democracy
+  Philippines | 2025 | Electoral autocracy
+  Poland | 2025 | Electoral democracy
+  Chile | 2025 | Liberal democracy
+  Taiwan | 2025 | Liberal democracy
+  Mexico | 2025 | Electoral autocracy
+  Indonesia | 2025 | Electoral autocracy
+  Tunisia | 2025 | Electoral autocracy
+stance: "complicates"
+title: "Political regime (V-Dem, 2026)"
+url: "https://ourworldindata.org/grapher/political-regime"
+fileUrl: "https://ourworldindata.org/grapher/political-regime.csv"
+localFile: "datasets/ourworldindata.org/political-regime.csv"
+publisher: "Our World in Data, from V-Dem"
+date: "2026-03-17"

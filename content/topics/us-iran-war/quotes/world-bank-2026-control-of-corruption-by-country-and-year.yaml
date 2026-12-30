@@ -1,0 +1,29 @@
+quote: |-
+  Control of Corruption - Governance score (0-100) (GOV_WGI_CC.SC) … last updated 2026-09-25
+
+  Country | Year | Control of Corruption - Governance score (0-100)
+  Iran, Islamic Rep. | 2025 | 25.0162083
+  Singapore | 2025 | 87.8314714
+  Korea, Rep. | 2025 | 66.6784146
+  United States | 2025 | 65.4953405
+  United Arab Emirates | 2025 | 71.2855181
+  Qatar | 2025 | 65.8120577
+  Saudi Arabia | 2025 | 64.2922705
+  China | 2025 | 49.4738147
+  Viet Nam | 2025 | 45.8980852
+  Jordan | 2025 | 54.1599402
+  Turkiye | 2025 | 37.39043
+  South Africa | 2025 | 45.3510173
+  Brazil | 2025 | 40.356213
+  Egypt, Arab Rep. | 2025 | 33.9070175
+  Armenia | 2025 | 50.3113586
+  Russian Federation | 2025 | 28.2135765
+  Pakistan | 2025 | 26.4878905
+  Iraq | 2025 | 22.7912448
+stance: "supports"
+title: "Worldwide Governance Indicators: Control of Corruption - Governance score (0-100) (GOV_WGI_CC.SC)"
+url: "https://www.worldbank.org/en/publication/worldwide-governance-indicators/interactive-data-access"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_CC.SC?format=json&per_page=20000&date=1996:2025&source=3"
+localFile: "datasets/api.worldbank.org/gov-wgi-cc-sc-all.json"
+publisher: "World Bank"
+date: "2026-09-25"

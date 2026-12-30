@@ -1,0 +1,25 @@
+quote: |-
+  Average years of formal education for individuals aged 15-64. … Data for the years before 2015 are estimates, while data from 2015 onwards are projections.
+
+  Entity | Year | Average years of schooling
+  Iran | 2010 | 9.15
+  Iran | 2020 | 9.8
+  Spain | 1975 | 6.19
+  Portugal | 1975 | 4.27
+  Greece | 1975 | 7.15
+  Brazil | 1985 | 4.12
+  South Korea | 1985 | 9.52
+  Philippines | 1985 | 6.64
+  Poland | 1990 | 9.75
+  Chile | 1990 | 8.58
+  Taiwan | 1995 | 9.55
+  Mexico | 1995 | 7.37
+  Indonesia | 1995 | 4.89
+  Tunisia | 2010 | 8
+stance: "supports"
+title: "Average years of schooling (Barro and Lee (2015); Lee and Lee (2016))"
+url: "https://ourworldindata.org/grapher/mean-years-of-schooling-long-run"
+fileUrl: "https://ourworldindata.org/grapher/mean-years-of-schooling-long-run.csv"
+localFile: "datasets/ourworldindata.org/mean-years-of-schooling-long-run.csv"
+publisher: "Our World in Data, from Barro and Lee (2015) and Lee and Lee (2016)"
+date: "2023-07-17"

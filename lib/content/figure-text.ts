@@ -84,7 +84,7 @@ export function figureProse(figure: Figure): string[] {
       case 'compositionBar':
         return [...base(figure), ...figure.rows.map(row => row.label)];
       case 'estimateRange':
-        return [...base(figure), ...figure.estimates.flatMap(e => [e.label, e.note])];
+        return [...base(figure), ...(figure.axisEnds ?? []), ...figure.estimates.flatMap(e => [e.label, e.note, e.annotation])];
       case 'quotes':
         return [
           figure.question,

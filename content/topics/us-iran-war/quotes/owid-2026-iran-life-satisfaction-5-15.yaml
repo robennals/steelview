@@ -1,0 +1,20 @@
+quote: |-
+  The score is the average of the three-year survey period, i.e. the year 2025 shows the average of the 2023-2025 survey data.
+
+  entity | code | year | cantril_ladder_score
+  Iran | IRN | 2025 | 5.151
+  Saudi Arabia | SAU | 2025 | 6.817
+  Egypt | EGY | 2025 | 3.862
+  Turkey | TUR | 2025 | 5.3
+  Pakistan | PAK | 2025 | 4.868
+  Russia | RUS | 2025 | 5.834
+  China | CHN | 2025 | 6.074
+  Venezuela | VEN | 2025 | 5.756
+  United States | USA | 2025 | 6.816
+stance: complicates
+title: "Self-reported life satisfaction (World Happiness Report, Cantril ladder, 0–10)"
+url: https://ourworldindata.org/grapher/happiness-cantril-ladder
+fileUrl: https://ourworldindata.org/grapher/happiness-cantril-ladder.csv?v=1&csvType=full&useColumnShortNames=true
+localFile: datasets/ourworldindata.org/happiness-cantril-ladder.csv
+publisher: Our World in Data, from the Wellbeing Research Centre's World Happiness Report (Gallup World Poll)
+date: "2026-03-16"

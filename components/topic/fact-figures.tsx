@@ -182,7 +182,7 @@ export function PreviewFigure({ figure, context, preview, picked }: {
   figure: ComponentFigure;
   context: FigureContext;
   preview: FigurePreview;
-  /** The rows the claim it illustrates is about: a timeline gives them its cards. */
+  /** The rows the claim it illustrates is about: a timeline gives them its cards, and a long estimate range keeps them. */
   picked?: string[];
 }) {
   switch (figure.kind) {
@@ -193,7 +193,7 @@ export function PreviewFigure({ figure, context, preview, picked }: {
     case 'compositionBar':
       return <CompositionBar {...compositionBarProps(figure, context)} preview={preview} />;
     case 'estimateRange':
-      return <EstimateRange {...estimateRangeProps(figure, context)} preview={preview} />;
+      return <EstimateRange {...estimateRangeProps(figure, context)} preview={preview} picked={picked} />;
     case 'scatterPlot':
       return <ScatterPlot {...scatterPlotProps(figure, context)} preview={preview} />;
     case 'map':

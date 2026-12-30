@@ -1,0 +1,9 @@
+quote: |-
+  Data by V-Dem. Expert estimates of the extent to which political leaders are elected under comprehensive voting rights in free and fair elections, and freedoms of association and expression are guaranteed. The index ranges from 0 to 1 (most democratic).
+stance: "complicates"
+title: "Electoral Democracy Index (V-Dem, 2026)"
+url: "https://ourworldindata.org/grapher/electoral-democracy-index"
+publisher: "Our World in Data, from V-Dem"
+date: "2026-03-17"
+fileUrl: "https://ourworldindata.org/grapher/electoral-democracy-index.csv"
+localFile: "datasets/ourworldindata.org/electoral-democracy-index.csv"

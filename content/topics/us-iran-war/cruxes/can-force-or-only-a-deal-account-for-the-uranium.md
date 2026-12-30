@@ -9,5 +9,5 @@ positions:
   - viewpoint: nuclear
     holds: "Pressure can move Iran, so the blockade stays until it gives up its uranium and enrichment and lets inspectors in."
   - viewpoint: regime-change
-    holds: "Accounting for the uranium is not enough: a deal that asks nothing for Iranians leaves the same rulers in charge, and richer."
+    holds: "Accounting for the uranium is not enough: a deal that asks nothing for Iranians rewards rulers who killed thousands of protesters."
 ---

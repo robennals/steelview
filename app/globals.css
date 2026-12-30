@@ -2891,6 +2891,21 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-estimates[data-compact] .sv-estimates__axis { grid-template-areas: ". track"; }
 .sv-estimates[data-compact] .sv-estimates__label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .sv-estimates[data-compact] .sv-estimates__value { display: none; }
+/* A compact row with an annotation keeps it, in a narrow third column, in place of its figure. */
+.sv-estimates[data-compact][data-annotated] :is(.sv-estimates__row, .sv-estimates__axis) { grid-template-columns: minmax(6rem, 40%) minmax(0, 1fr) var(--sv-estimates-annotation); column-gap: .5rem; }
+.sv-estimates[data-compact][data-annotated] .sv-estimates__row { grid-template-areas: "label track value"; }
+.sv-estimates[data-compact][data-annotated] .sv-estimates__axis { grid-template-areas: ". track ."; }
+.sv-estimates[data-compact][data-annotated] .sv-estimates__value { display: block; }
+.sv-estimates[data-compact] .sv-estimates__figure { display: none; }
+.sv-estimates[data-compact] .sv-estimates__annotation { font-size: inherit; white-space: nowrap; }
+/* On a phone that column would squeeze the plot, so the annotation sits beside the name, above the row's plot, as in the full chart. */
+@container (max-width: 31.99rem) {
+  .sv-estimates[data-compact][data-annotated] .sv-estimates__row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "label value" "track track"; row-gap: 0; }
+  .sv-estimates[data-compact][data-annotated] .sv-estimates__axis { grid-template-columns: minmax(0, 1fr); grid-template-areas: "track"; }
+  .sv-estimates[data-compact][data-annotated] .sv-estimates__gridlines { display: none; }
+  .sv-estimates[data-compact][data-annotated] .sv-estimates__null[data-in="row"] { display: block; }
+}
+.sv-chart__preview .sv-estimates__more { margin-top: .3rem; font-size: .7rem; }
 .sv-chart__preview .sv-estimates__axis,
 .sv-chart__preview .sv-periods__axis { font-size: .7rem; }
 /* Period timelines: thin rows, one axis under them. */
