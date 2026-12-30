@@ -52,7 +52,7 @@ The agreement Iran signed in June 2026 broke down within a month. It got inspect
 
 ### Iran is unlikely to give up its nuclear program unless forced
 
-Countries that gave up the bomb mostly did so after war, pressure or new rulers. New rulers came first in South Africa, Brazil and Argentina. US pressure ended South Korea's and Taiwan's work.
+Countries that gave up the bomb mostly did so after war, pressure or a change of rulers. New rulers came first in Brazil and Argentina. South Africa's apartheid rulers seem to have ended theirs for fear that a Black-led government would soon take power. US pressure ended South Korea's and Taiwan's work.
 
 Losing a war ended Iraq's program in 1991. Syria stopped after Israel bombed its reactor in 2007. Libya made a deal to give up its program in 2003, after years of sanctions and the US invasion of Iraq.
 

@@ -301,13 +301,13 @@ cards:
       kind: periodTimeline
       title: What came before states gave up the bomb
     citations:
-      - phrase: South Africa
-        claim: South Africa shut its enrichment plant in 1991, two years after F. W. de Klerk took power.
+      - phrase: South Africa's apartheid rulers seem to have ended theirs for fear that a Black-led government would soon take power
+        claim: South Africa's apartheid government shut its weapons sites in 1991, it seems because it feared a democratic Black government would soon control its bombs.
         quotes:
           - id: cfr-2017-south-africa-gave-up-bomb-as-apartheid-ended
             highlight:
-              - President F. W. de Klerk assumed power in South Africa in September 1989
               - In 1991, South Africa shut down its nuclear test site and uranium enrichment facility.
+              - The timing suggests the apartheid government feared that the ANC's popularity could soon put nuclear weapons in the hands of a democratic Black government
       - phrase: Brazil and Argentina
         claim: Once civilians replaced military rule, Brazil and Argentina re-examined their programs and banned nuclear weapons.
         quotes:
@@ -372,7 +372,7 @@ cards:
               - The Assembly of Experts statement also reiterated that Mojtaba barred negotiators from discussing Iran’s nuclear program with the United States.
     verification:
       status: verified
-      textHash: "52a3407c843f"
+      textHash: "40e61ad23ff9"
       checkedAt: 2026-12-30
       notes:
         - 'Researched for this rewrite (step 6 had not been vetted). Who argues it: Netanyahu most directly ("only one way to remove this threat once and for all: overthrow the regime in Iran", October 2026); Goli Ameri ("As long as the clerical structure remains, the bomb remains"); Reza Pahlavi (a free Iran would mean "No more nuclear threats"). Trump told Iranians to "take over your government" in February 2026, but in April said regime change "has occurred". Graham hopes for regime change but doesn''t tie the nuclear danger to it. FDD''s Stricker and JINSA''s Ruhe and Wald, holders of steps 1–5, don''t argue this step: a partial overlap, recorded in their differs notes.'
@@ -380,6 +380,7 @@ cards:
         - 'Heading changed by the editor (from "Iran''s rulers have never given up the program, and are unlikely to"). The editor proposed "…give up nuclear weapons unless forced"; Iran has no weapons, so it reads "its nuclear program". Against it: new rulers (South Africa, Brazil, Argentina) and a treaty (Sweden) ended programs without force, and force has not ended Iran''s. The text names every route and answers that Iran''s program has outlasted sanctions, a deal and strikes; the heading claims only that Iran will not give it up unprompted, not that force will work.'
         - 'Editor''s direction (29 December): Khamenei''s 2011 lesson from Libya is cut, since he was killed in the February 2026 strikes. In its place, a point about Iran''s rulers now: by June 2026 his successor had barred negotiators from discussing the program with the US (ISW, reporting the Assembly of Experts'' statement of 28 June). Not in the text: in September 2026 President Pezeshkian offered to dilute the 60% stock and lower enrichment, and hardliners moved to impeach the foreign minister (quotes/iran-international-2026-hardliners-attack-pezeshkian-dilution-offer); the conclusion concedes the dilution offer.'
         - 'Argentina: Goldemberg says there are "no clear indications" Buenos Aires meant to build a weapon; Bleek codes it as exploring until 1990. The text says only that both governments agreed to ban nuclear weapons.'
+        - 'Editor''s direction (30 December, chart review): what mattered in South Africa was not de Klerk taking power but that its rulers expected to hand power to a government they did not trust, and ended the program first. The text now says so, hedged as "seem to", as CFR says only that "the timing suggests" it; the chart counts South Africa under "Rulers about to lose power", and "new rulers" here is Brazil and Argentina. The opening sentence says "a change of rulers", which covers both.'
         - 'Editor''s direction (31 December): the card now says outright what came before each country gave up its work (new rulers, US pressure, a lost war, a strike, sanctions and a deal), from the chart''s own sources, concedes Sweden and Yugoslavia, and ends that Iran has outlasted all of it. "Mostly" because Sweden (a treaty) and Yugoslavia (unknown) fit none of the three. Argentina''s weapons intent is doubted (Carasales, Goldemberg); the text says only that new rulers came first. Dropped: the 1984 restart, the reformist presidents and South Africa''s fear of a Black-led government, which the chart rows still give.'
 
   - heading: So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone

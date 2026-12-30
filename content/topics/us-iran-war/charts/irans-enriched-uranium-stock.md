@@ -102,7 +102,6 @@ series:
       source: 4
     - period: '2020-07-02'
       label: Natanz centrifuge plant hit by sabotage
-      onCard: Natanz sabotage
       note: An explosion damages a centrifuge assembly building at Natanz. In September Iran announces a "more modern, larger and more comprehensive hall" to replace it.
       source: 12
     - period: '2020-11-27'
