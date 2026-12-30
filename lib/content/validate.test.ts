@@ -686,13 +686,19 @@ test('F7: timeline categories exist and periods run forwards', () => {
   periods.rows[0].periods[0].to = '2026-01';
   periods.rows[1].periods[0].category = 'nope';
   periods.events[0].period = '2025-12';
-  periods.rows[2].outcome = { label: 'Signed, 2026', category: 'also-nope', sources: [] };
+  periods.rows[2].category = 'also-nope';
   assert.ok(hasError(topic, 'has unknown category "nope"'));
-  assert.ok(hasError(topic, 'row "Memorandum of understanding" has an outcome with unknown category "also-nope"'));
+  assert.ok(hasError(topic, 'row "Memorandum of understanding" has unknown category "also-nope"'));
   assert.ok(hasError(topic, 'event "Assadi convicted in Antwerp" ends before it starts'));
   assert.ok(hasError(topic, 'row "Ceasefire" has a period that ends before it starts'));
   assert.ok(hasError(topic, 'row "US naval blockade" has unknown category "nope"'));
   assert.ok(hasError(topic, 'is outside the axis'));
+});
+
+test('F7: a period timeline shown first as a count needs rows with categories', () => {
+  const { topic, fact } = figuresTopic();
+  figureOf(fact, 'periodTimeline').defaultView = 'count';
+  assert.ok(hasError(topic, 'is shown first as a count, but no row has a category'));
 });
 
 test('F8: at most six key figures, each change a finite number', () => {

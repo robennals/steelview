@@ -976,108 +976,19 @@
 }
 
 @layer components {
-  /* Past cases: each row ends in a dot coloured for its outcome, the
-     outcome written in full beside it (placeEndLabels), and a highlighted
-     row (the case the text is about) drawn dark and set apart. */
-  .sv-periods[data-outcomes] {
-    --sv-periods-label: 7rem;
+  /* A row's summary: under its name and bars, the chart's full width, never
+     cut short. The row the text is about sets its name and summary strong,
+     a little apart from the rows above. */
+  .sv-periods__row > .sv-periods__row-summary {
+    grid-column: 1 / -1;
+    margin: 0.25rem 0 0;
+    font-size: 0.8rem;
+    line-height: 1.35;
   }
 
-  /* The track's width, so an outcome label picks its placement by it. */
-  .sv-periods__lane {
-    container-type: inline-size;
-    min-width: 0;
-  }
-
-  .sv-periods__end-dot {
-    position: absolute;
-    top: 50%;
-    z-index: 1;
-    width: 0.75rem;
-    height: 0.75rem;
-    border: 2px solid var(--paper);
-    border-radius: 50%;
-    background: var(--sv-period-color);
-    transform: translate(-50%, -50%);
-  }
-
-  .sv-periods__end-label {
-    display: block;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 0.75rem;
-    font-weight: 600;
-    line-height: 1.1;
-    white-space: nowrap;
-    color: var(--ink);
-    pointer-events: none;
-  }
-
-  /* Over the event lines that run down the rows, on the paper or the bar
-     it sits on, so no line strikes through it. */
-  .sv-periods__end-label:not([data-place="below"]) {
-    z-index: 2;
-  }
-
-  .sv-periods__end-label[data-place="right"] {
-    margin-left: 0.55rem;
-    padding: 0 0.15rem;
-    background: var(--paper);
-  }
-
-  .sv-periods__end-label[data-place="left"] {
-    margin-right: 0.4rem;
-    padding: 0 0.15rem;
-    background: var(--paper);
-  }
-
-  .sv-periods__end-label[data-place="inside"] {
-    margin-right: 0.8rem;
-    padding: 0 0.15rem;
-    background: color-mix(in oklab, var(--sv-period-color) 24%, var(--paper));
-  }
-
-  /* No room on the row: a line of its own under the bars, ending at the row's end (or starting there, in the axis's first half). */
-  .sv-periods__end-label[data-place="below"] {
-    display: flex;
-    position: static;
-    justify-content: flex-end;
-    transform: none;
-    padding-top: 0.25rem;
-    white-space: normal;
-  }
-
-  /* Never squeezed by the space after it; it wraps only if longer than the whole track. */
-  .sv-periods__end-text {
-    position: relative;
-    z-index: 2;
-    flex: none;
-    max-width: 100%;
-    padding: 0 0.15rem;
-    background: var(--paper);
-  }
-
-  .sv-periods__end-space {
-    flex-grow: 0;
-    flex-shrink: 1000;
-  }
-
-  /* One placement a track width: see END_LABEL_TRACKS. */
-  @container (max-width: 299.98px) {
-    .sv-periods__end-label:not([data-track-0]) { display: none; }
-  }
-
-  @container (min-width: 300px) and (max-width: 439.98px) {
-    .sv-periods__end-label:not([data-track-1]) { display: none; }
-  }
-
-  @container (min-width: 440px) and (max-width: 639.98px) {
-    .sv-periods__end-label:not([data-track-2]) { display: none; }
-  }
-
-  @container (min-width: 640px) {
-    .sv-periods__end-label:not([data-track-3]) { display: none; }
+  /* The gridlines stop at the bars, so they do not run through the summary under them. */
+  .sv-periods__row:has(> .sv-periods__row-summary) .sv-periods__grid {
+    bottom: 0;
   }
 
   .sv-periods__rows > li[data-highlight] {
@@ -1089,13 +1000,8 @@
     font-weight: 700;
   }
 
-  [data-highlight] .sv-periods__bar {
-    background: color-mix(in oklab, var(--sv-period-color) 78%, var(--paper));
-  }
-
-  [data-highlight] .sv-periods__end-label[data-place="inside"] {
-    color: var(--paper);
-    background: color-mix(in oklab, var(--sv-period-color) 78%, var(--paper));
+  .sv-periods__rows > li[data-highlight] .sv-periods__row-summary {
+    color: var(--ink);
   }
 
   .sv-periods__detail-sources {
@@ -1103,81 +1009,101 @@
     color: var(--ink-3);
   }
 
-  /* The count view: one bar a category, its rows named under it. */
-  .sv-periods__count-rows {
+  /* The count view: one bar a category, each named with its rows, then the
+     rows in no category with their summaries. */
+  .sv-periods-count {
+    container-type: inline-size;
+    margin-top: 0.75rem;
+    font-family: var(--font-sans);
+  }
+
+  .sv-periods-count__rows {
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  .sv-periods__count-row {
+  .sv-periods-count__row {
     display: grid;
-    grid-template-columns: minmax(8rem, 13rem) minmax(0, 26rem) 2rem;
-    grid-template-areas: "name track value" "name names names";
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
     column-gap: 0.75rem;
     align-items: center;
-    padding: 0.5rem 0;
+    padding: 0.45rem 0;
     border-bottom: 1px solid var(--rule);
   }
 
-  .sv-periods__count-row:first-child {
+  .sv-periods-count__row:first-child {
     border-top: 1px solid var(--rule);
   }
 
-  .sv-periods__count-name {
-    grid-area: name;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    align-self: start;
-    font-size: 0.8125rem;
+  @container (min-width: 36rem) {
+    .sv-periods-count__row {
+      grid-template-columns: minmax(0, 18rem) minmax(0, 24rem);
+    }
+  }
+
+  .sv-periods-count__name {
+    margin: 0;
+    font-size: 0.875rem;
     font-weight: 600;
-    color: var(--ink-2);
+    line-height: 1.3;
+    color: var(--ink);
   }
 
-  .sv-periods__count-name .sv-periods__end-dot {
-    position: static;
-    flex: none;
-    transform: none;
-  }
-
-  .sv-periods__count-track {
-    grid-area: track;
-    height: 1rem;
-  }
-
-  .sv-periods__count-bar {
+  .sv-periods-count__members {
     display: block;
-    height: 100%;
-    background: color-mix(in oklab, var(--sv-period-color) 45%, var(--paper));
-    border-left: 3px solid var(--sv-period-color);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--ink-3);
   }
 
-  .sv-periods__count-value {
-    grid-area: value;
+  .sv-periods-count__bar-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+  }
+
+  .sv-periods-count__bar {
+    flex: none;
+    height: 0.9rem;
+    max-width: calc(100% - 2rem);
+    background: var(--sv-bar-plain);
+  }
+
+  .sv-periods-count__value {
     font-size: 0.875rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: var(--ink);
   }
 
-  .sv-periods__count-rows-named {
-    grid-area: names;
-    font-size: 0.75rem;
+  .sv-periods-count__others {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .sv-periods-count__other {
+    padding: 0.35rem 0 0.35rem 0.6rem;
+    border-left: 3px solid var(--rule-strong);
+    font-size: 0.8125rem;
+    line-height: 1.35;
     color: var(--ink-3);
   }
 
-  .sv-periods__count-uncounted {
-    margin: 0.5rem 0 0;
-    font-size: 0.75rem;
-    color: var(--ink-3);
+  .sv-periods-count__other + .sv-periods-count__other {
+    margin-top: 0.4rem;
   }
 
-  @media (max-width: 33.99rem) {
-    .sv-periods__count-row {
-      grid-template-columns: minmax(0, 1fr) 2rem;
-      grid-template-areas: "name name" "track value" "names names";
-      row-gap: 0.25rem;
-    }
+  .sv-periods-count__other[data-highlight] {
+    border-left-color: var(--ink);
+    color: var(--ink);
+  }
+
+  .sv-periods-count__other-name {
+    display: block;
+    font-weight: 700;
+    color: var(--ink);
   }
 }

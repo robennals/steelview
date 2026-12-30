@@ -659,8 +659,10 @@ export const periodTimelineFigureSchema = z.object({
   ...figureBase,
   /** Table heading for the rows: "Measure", "State". */
   rowLabel: z.string().min(1),
-  /** With row outcomes: the name of the full figure's second view, which counts rows by outcome ("Why they stopped"). */
+  /** With row categories: the name of the view that counts the rows in each category ("Why they stopped"). */
   countLabel: z.string().min(1).optional(),
+  /** The view shown first, and in a preview: `timeline` (the default) or `count`, which needs row categories. */
+  defaultView: z.enum(['timeline', 'count']).optional(),
   from: partialDate.optional(),
   /** Axis end. Defaults to the topic's `lastUpdated` when any period is open, else the component default. */
   to: partialDate.optional(),
@@ -670,22 +672,16 @@ export const periodTimelineFigureSchema = z.object({
     .array(
       z.object({
         label: z.string().min(1),
-        /** One line under the label: what the row's periods add up to. */
+        /** Under the row's name and bars, never cut short: what the row's periods add up to. */
         summary: z.string().min(1).optional(),
         /** Opens under the row: what happened in each period and what came of it. Paragraphs split at blank lines. */
         detail: z.string().min(1).optional(),
-        /**
-         * What came of the row, for a chart of past cases: a dot at the row's
-         * end in its category's colour, and `label` ("New rulers, 1989")
-         * written in full beside it. Omit `category` for a row still going.
-         */
-        outcome: z.object({
-          label: z.string().min(1),
-          category: slugId.optional(),
-          ...citationFields,
-        }).superRefine(citationRule({ required: false })).transform(toSources).optional(),
-        /** The one row the text is about: drawn dark and set apart. */
+        /** The category the count view counts the row in. A row with none is named under the counts with its summary. */
+        category: slugId.optional(),
+        /** The one row the text is about: its name and summary set strong, a little apart. */
         highlight: z.boolean().optional(),
+        // `source` / `sources`: what the row's summary and detail rest on, listed under its detail.
+        ...citationFields,
         periods: z
           .array(
             z.object({
@@ -699,7 +695,7 @@ export const periodTimelineFigureSchema = z.object({
             }).superRefine(citationRule({ required: false })).transform(toSources)
           )
           .min(1),
-      })
+      }).superRefine(citationRule({ required: false })).transform(toSources)
     )
     .min(1),
   /** Point events: the same shape as series events. */

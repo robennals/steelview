@@ -1148,7 +1148,7 @@ is the file's name.
 | `dataTable` | a sortable table, or its rows as cards with `layout`; a cell may be `{ value, sources }` to footnote it; a column may be `format: date`. Up to 15 rows show in full; a longer table shows its first 10 in its default order, then "Show all N rows". More than three columns run past the text column on a wide screen (`width: wide`, the default there; `width: text` keeps it in the column) |
 | `keyFigures` | one to six headline numbers, each with a `period` and its own `source` (or `sources`); `qualifier: more than` for a bound |
 | `timeline` | dated events in `categories`, each with its own `source` (or `sources`); a date may be a decade (`1850s`) or a circa year (`c. 1888`) |
-| `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks. With a row `outcome` it is a chart of past cases ([below](#past-cases)) |
+| `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks. It is also the form for a collection of things that happened over time, each with a summary, optionally counted by category ([below](#past-cases)) |
 | `map` | one dataset over a preset's areas, drawn both in real shapes and as tiles from one legend, with a Map / Tiles / Table switch; shaded by a number or by a category. `preset: us-states`, `europe`, `uk-regions` or `world`; `default: map` (the default) or `tiles` picks the view shown first, which is also what a reader without JavaScript sees beside the table. Optional enlarged `insets` for the real-shape view, for a single small area a reader must see at once; both views already zoom to an area when it is clicked, so a world map needs none. See "A map draws every area twice" below |
 | `tileMap`, `geoMap` | older spellings of `map`, still accepted: `tileMap` with `map: us-states`, `europe-countries` or `uk-regions` is a `map` with `default: tiles`; `geoMap` with `regions: world`, `europe` or `uk-itl1` is a `map` with `default: map` (`uk-itl1` is `uk-regions`). New figures use `map` |
 | `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail` |
@@ -1163,34 +1163,40 @@ is the file's name.
 | `caveatList` | what the figures above do not show |
 
 <a id="past-cases"></a>
-**Past cases in different countries, and what came of each, are a
-`periodTimeline` with outcomes.** Give each row an `outcome`: a `label` that
-names what happened and when ("New rulers, 1989"), a `category` from
-`categories`, and its `sources`. The row's bars show the years of the work; the
-last one ends in a dot in the category's colour, with the label written in full
-beside it — never cut short. If there is no room right of the bar, the label
-goes inside the bar's end, left of the row's start, or on a line of its own, at
-every screen width. For a case still going, leave its last period open and its
-outcome without a `category` ("Never given up"); `highlight: true` draws the
-row the text is about dark, set apart. With outcomes, period labels stay off
-the bars (the readout and table keep them) and the key lists only the periods'
-categories. The full chart adds a second view, named by `countLabel` ("Why
-they stopped"), counting the rows in each category, every row named, from the
-outcomes themselves; rows without a category are listed as not counted. Order
-the rows so the point shows: grouped by category, the highlighted case last.
-A row's `detail` opens under it on the full chart, with its sources.
+**A collection of things that happened over time, each with a line of
+summary, is a `periodTimeline`** — past cases in different countries and what
+became of each, say. One row per thing: its bars are the periods (the years of
+the work), and its `summary` sits under its name and bars, the chart's width,
+wrapping and never cut short (what came of it: why it stopped). Its `detail`
+opens under the row on the full chart, with the row's `sources` listed after
+it. Keep the rows quiet: no labels or colours the summaries already carry, and
+no `events` that belong in one row's summary. `highlight: true` sets the one
+row the text is about in strong type, a little apart.
+
+To say how often each thing happened, give each row a `category` from
+`categories`: a count view then shows how many rows fall in each, every row
+named, counted from the rows themselves. `countLabel` names it ("Why they
+stopped"), and `defaultView: count` puts it first and in the card's preview;
+the timeline is the second view. A row with no category, such as a case still
+going, is listed under the counts with its summary, so the case the text is
+about stays in view. Order the rows so the point shows: grouped by category,
+the highlighted case last.
 
 ```yaml
 countLabel: Why they stopped
+defaultView: count
 rows:
   - label: Libya
+    category: sanctions-deal
+    summary: Gave up its program in 2003, after years of sanctions and a US offer to lift them.
     detail: In December 2003 Gaddafi gave up Libya's weapons programs…
-    outcome: {label: "Sanctions, then a deal, 2003", category: sanctions-deal, sources: [9]}
+    sources: [9]
     periods:
       - {from: '1970', to: 2003-12, category: program, label: Weapons work}
   - label: Iran
     highlight: true
-    outcome: {label: Never given up, sources: [16]}
+    summary: Never given up. Its program went on under UN sanctions from 2006 and the 2015 deal…
+    sources: [12, 13]
     periods:
       - {from: '1984', category: program, label: Restarted 1984}
 ```

@@ -711,8 +711,9 @@ function kindErrors(figure: ComponentFigure, where: string, f: Fact, topic: Topi
           if (period.to && comparePeriods(period.to, period.from) < 0) errors.push(`${where} row "${row.label}" has a period that ends before it starts`);
           if (period.category && !ids.includes(period.category)) errors.push(`${where} row "${row.label}" has unknown category "${period.category}"`);
         }
-        if (row.outcome?.category && !ids.includes(row.outcome.category)) errors.push(`${where} row "${row.label}" has an outcome with unknown category "${row.outcome.category}"`);
+        if (row.category && !ids.includes(row.category)) errors.push(`${where} row "${row.label}" has unknown category "${row.category}"`);
       }
+      if (figure.defaultView === 'count' && !figure.rows.some(row => row.category)) errors.push(`${where} is shown first as a count, but no row has a category to count`);
       for (const event of figure.events) {
         // An axis end of "2026" runs to the end of 2026, as for series coverage.
         if ((figure.from && comparePeriods(event.period, figure.from) < 0) || (figure.to && comparePeriods(event.period, figure.to) > 0 && !event.period.startsWith(figure.to))) {

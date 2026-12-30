@@ -482,7 +482,7 @@ export type PlottedLine = {
   band?: { top: PlottedPoint[]; floor: PlottedPoint[] };
 };
 
-export type ValueTick = { value: number; y: number; label: string | null };
+export type ValueTick = { value: number; y: number; label: string | null; /** The top of a panel's axis: its maximum, set apart so a reader sees each panel's own scale. */ max?: boolean };
 export type TimeTick = { year: number; x: number; label: string };
 export type BreakMark = { period: string; label: string; note: string; x: number };
 
@@ -886,15 +886,24 @@ export function panelGeometry(base: ChartGeometry, variant: SeriesVariant, count
   return { ...base, height: base.height + extra, plotHeight: base.plotHeight + extra };
 }
 
-/** The room over each panel for its title, and between one panel and the next, for type of this size. */
+/** The room over each panel for its title, for type of this size. */
 export const panelTitleHeight = (fontSize: number) => Math.round(fontSize * 1.5);
-const panelGap = (fontSize: number) => Math.round(fontSize * 0.8);
+/**
+ * The empty space between one panel's baseline and the next panel's title:
+ * wide enough that each panel reads as a chart of its own, with its own
+ * scale, rather than as one plot running on.
+ */
+export const panelGap = (fontSize: number) => Math.round(fontSize * 2.2);
+/** A panel at least this many type sizes tall has room to label every tick; a shorter one labels only its zero and its maximum. */
+const PANEL_ALL_LABELS = 9;
 
 /**
  * The panels stacked down the plot area, each with a title row over it and a
  * gap under it, sharing the height equally. Each panel's value axis is fitted
  * to its own lines, from zero unless the reading says otherwise, with fewer
- * ticks than a full plot, as a panel is short.
+ * ticks than a full plot, as a panel is short. Its maximum is always
+ * labelled, and marked as the maximum, so the reader sees that each panel has
+ * its own scale; a short panel labels only that and its zero.
  */
 export function stackPanels(
   panels: Array<SeriesPanel & { values: number[] }>,
@@ -915,7 +924,10 @@ export function stackPanels(
       top,
       height,
       titleY: top - geometry.fontSize * 0.45,
-      valueTicks: ticks.map(value => ({ value, y: y(value), label: label(value) })),
+      valueTicks: ticks.map((value, j) => {
+        const end = j === 0 || j === ticks.length - 1;
+        return { value, y: y(value), label: end || height >= geometry.fontSize * PANEL_ALL_LABELS ? label(value) : null, ...(j === ticks.length - 1 ? { max: true } : {}) };
+      }),
       zeroY: min <= 0 && max >= 0 ? y(0) : null,
       y,
     };
@@ -1012,6 +1024,10 @@ export function layoutReading(
   const y = scale(ticks);
   const y2 = scale(secondTicks);
   const panels = panelValues ? stackPanels(panelValues, geometry, fromZero, value => tickText(value)) : null;
+  // In a panel, every line takes the colour and marker of the panel's first
+  // line: the panel's title names what is drawn, and the gap between two of
+  // its lines, where the source changed, speaks for itself, so no key is needed.
+  const slotOf = (name: string) => slots.get(panels?.find(panel => panel.lines.includes(name))?.lines[0] ?? name) ?? 1;
   const panelY = (name: string) => panels?.find(panel => panel.lines.includes(name))?.y;
 
   const markPoints = shown.reduce((n, points) => n + points.length, 0) <= HOLLOW_MARKER_LIMIT;
@@ -1022,8 +1038,8 @@ export function layoutReading(
     const { runs, bridges } = splitRuns(plotted, breaksFor(series.breaks, line.name).map((b) => b.period));
     return {
       name: line.name,
-      slot: slots.get(line.name) ?? 1,
-      color: line.color === 'grey' && !names ? seriesColor(slots.get(line.name) ?? 1) : colorOf(slots.get(line.name) ?? 1, line.color),
+      slot: slotOf(line.name),
+      color: line.color === 'grey' && !names ? seriesColor(slotOf(line.name)) : colorOf(slotOf(line.name), line.color),
       context: names && line.color === 'grey',
       axis,
       runs,

@@ -148,6 +148,12 @@ function Plot({
   const ownAxisLine = partner ? soleLine(layout.lines, 'left') : undefined;
   // A reading drawn as panels has a value axis for each panel, and no axis of its own.
   const valueTicks = [...layout.valueTicks, ...(layout.panels?.flatMap(panel => panel.valueTicks) ?? [])];
+  // The bands of height the data is drawn in: each panel, else the whole plot.
+  // Shading, hatching and event lines run down through every panel but not
+  // across the gaps between them, so each panel reads as a chart of its own.
+  const bands = layout.panels?.map(panel => ({ top: panel.top, height: panel.height })) ?? [{ top: g.top, height: g.plotHeight }];
+  const plotTop = bands[0].top;
+  const down = (key: string, draw: (band: { top: number; height: number }) => ReactNode) => bands.map((band, i) => <g key={`${key}-${i}`}>{draw(band)}</g>);
   const secondAxisLine = partner ? soleLine(layout.lines, 'right') : undefined;
   const drawing = (
     <svg
@@ -171,8 +177,8 @@ function Plot({
           dotted line alone would not say which values nobody has measured. */}
       {layout.forecastX !== null && (
         <g className="sv-chart__forecast">
-          <rect className="sv-chart__forecast-zone" x={layout.forecastX} y={g.top} width={right - layout.forecastX} height={g.plotHeight} />
-          <text className="sv-chart__zone-label" x={forecastLabel?.x} y={g.top + g.fontSize} fontSize={g.fontSize} textAnchor={forecastLabel?.anchor}>{FORECAST_LABEL}</text>
+          {down('forecast', band => <rect className="sv-chart__forecast-zone" x={layout.forecastX ?? 0} y={band.top} width={right - (layout.forecastX ?? 0)} height={band.height} />)}
+          <text className="sv-chart__zone-label" x={forecastLabel?.x} y={plotTop + g.fontSize} fontSize={g.fontSize} textAnchor={forecastLabel?.anchor}>{FORECAST_LABEL}</text>
         </g>
       )}
 
@@ -186,10 +192,10 @@ function Plot({
               <line className="sv-chart__hatch-line" x1="0" y1="0" x2="0" y2="5" />
             </pattern>
           </defs>
-          <rect x={layout.unmeasured.x0} y={g.top} width={layout.unmeasured.x1 - layout.unmeasured.x0} height={g.plotHeight} fill={`url(#${hatchId})`} />
+          {down('unmeasured', band => layout.unmeasured && <rect x={layout.unmeasured.x0} y={band.top} width={layout.unmeasured.x1 - layout.unmeasured.x0} height={band.height} fill={`url(#${hatchId})`} />)}
           {/* Inside the band only when it fits; the key line under the plot always carries it. */}
           {layout.unmeasured.x1 - layout.unmeasured.x0 >= tickLabelWidth(series.notMeasuredSince.label, g.fontSize) + 8 && (
-            <text className="sv-chart__zone-label" x={layout.unmeasured.x0 + 4} y={g.top + g.fontSize} fontSize={g.fontSize}>
+            <text className="sv-chart__zone-label" x={layout.unmeasured.x0 + 4} y={plotTop + g.fontSize} fontSize={g.fontSize}>
               {series.notMeasuredSince.label}
             </text>
           )}
@@ -199,7 +205,7 @@ function Plot({
       {/* A spell the chart's point rests on (a deal in force, a blockade), shaded behind the data. */}
       {/* Every other spell a shade darker, so two that meet (sanctions, then a deal) read as two. */}
       {namedEvents.filter(isSpan).map((event, i) => (
-        <rect key={`span-${event.at}`} className="sv-chart__event-span" data-alternate={i % 2 === 1 || undefined} x={event.at} y={g.top} width={Math.max(event.until - event.at, 1)} height={g.plotHeight} />
+        <g key={`span-${event.at}`}>{down('span', band => <rect className="sv-chart__event-span" data-alternate={i % 2 === 1 || undefined} x={event.at} y={band.top} width={Math.max(event.until - event.at, 1)} height={band.height} />)}</g>
       ))}
 
       {/* Gridlines first: recessive hairlines the data is drawn over. */}
@@ -241,33 +247,41 @@ function Plot({
       {/* Stacked panels: each has its own baseline, and its title over its top left. The last one's baseline is the time axis. */}
       {layout.panels?.map(panel => (
         <g key={`panel-${panel.title}`} className="sv-chart__panel" data-panel={panel.title}>
+          {/* Each panel is framed as a chart of its own: a baseline and a value axis down its left. */}
           {panel.top + panel.height < bottom - 1 && (
             <line className="sv-chart__axis" x1={g.left} x2={right} y1={panel.top + panel.height} y2={panel.top + panel.height} vectorEffect="non-scaling-stroke" />
           )}
+          <line className="sv-chart__axis" x1={g.left} x2={g.left} y1={panel.top} y2={panel.top + panel.height} vectorEffect="non-scaling-stroke" />
           {panel.zeroY !== null && Math.abs(panel.zeroY - (panel.top + panel.height)) > 1 && (
             <line className="sv-chart__zero" x1={g.left} x2={right} y1={panel.zeroY} y2={panel.zeroY} vectorEffect="non-scaling-stroke" />
           )}
-          <text className="sv-chart__panel-title" x={g.left} y={panel.titleY} fontSize={g.fontSize}>{panel.title}</text>
         </g>
       ))}
 
       {!placed && layout.breaks.map(gap => <line
         key={`break-${gap.period}`}
         className="sv-chart__break"
-        x1={gap.x} x2={gap.x} y1={g.top} y2={bottom}
+        x1={gap.x} x2={gap.x} y1={plotTop} y2={bottom}
         vectorEffect="non-scaling-stroke"
       />)}
 
       {/* Each marker's dotted line, from the top of the plot down past the
           axis labels to its number under the chart. */}
-      {placed?.flatMap(({ members, lines }) => members.map(({ event, number }, i) => <line
-        key={`marker-${number}`}
-        className="sv-chart__marker-line"
-        data-kind={event.kind}
-        data-marker-line={number}
-        x1={(lines[i] / 100) * g.width} x2={(lines[i] / 100) * g.width} y1={g.top} y2={g.height}
-        vectorEffect="non-scaling-stroke"
-      />))}
+      {placed?.flatMap(({ members, lines }) => members.map(({ event, number }, i) => {
+        const x = (lines[i] / 100) * g.width;
+        // Down through each panel, not across the gaps between them, then on to its number under the chart.
+        const spans = bands.length === 1
+          ? [[g.top, g.height]]
+          : [...bands.map(band => [band.top, band.top + band.height]), [bottom, g.height]];
+        return <g key={`marker-${number}`}>{spans.map(([y1, y2], j) => <line
+          key={j}
+          className="sv-chart__marker-line"
+          data-kind={event.kind}
+          data-marker-line={number}
+          x1={x} x2={x} y1={y1} y2={y2}
+          vectorEffect="non-scaling-stroke"
+        />)}</g>;
+      }))}
 
       {/* A window's lines run in from the nearest point outside it; clip them at the plot edges. */}
       {window && (
@@ -375,7 +389,7 @@ function Plot({
         const { veils, points } = plotMark(layout, drawnLines(series, reading), mark);
         return (
           <g key={id} className="sv-chart__mark" data-mark={id}>
-            {veils.map(veil => <rect key={veil.x0} className="sv-chart__mark-veil" x={veil.x0} y={g.top} width={veil.x1 - veil.x0} height={g.plotHeight} />)}
+            {veils.map(veil => <g key={veil.x0}>{down('veil', band => <rect className="sv-chart__mark-veil" x={veil.x0} y={band.top} width={veil.x1 - veil.x0} height={band.height} />)}</g>)}
             {points.map(point => (
               <g key={point.slot} style={{ color: point.color }}>
                 <circle className="sv-chart__mark-point" cx={point.x} cy={point.y} r={g.markerRadius + 2} vectorEffect="non-scaling-stroke" />
@@ -388,16 +402,21 @@ function Plot({
 
       {/* A named event's dashed line through the plot (the full chart's numbered marker already draws one). */}
       {!placed && namedEvents.filter(event => !isSpan(event)).map(event => (
-        <line key={`event-${event.at}`} className="sv-chart__event-line" x1={event.at} x2={event.at} y1={g.top} y2={bottom} vectorEffect="non-scaling-stroke" />
+        <g key={`event-${event.at}`}>{down('event', band => <line className="sv-chart__event-line" x1={event.at} x2={event.at} y1={band.top} y2={band.top + band.height} vectorEffect="non-scaling-stroke" />)}</g>
       ))}
       {/* Each name above the plot, joined to its date by a leader, or to its span by a bracket over the span's width. */}
       {namedEvents.map(event => (
         <g key={`event-label-${event.at}-${event.label}`} className="sv-chart__event-name">
           {isSpan(event)
-            ? <path className="sv-chart__event-leader" d={`M${event.at},${g.top} V${rowBottom(event.row) - g.fontSize * 0.15} H${event.until} V${g.top}`} />
-            : <line className="sv-chart__event-leader" x1={event.at} x2={event.at} y1={rowBottom(event.row) - g.fontSize * 0.15} y2={g.top} />}
+            ? <path className="sv-chart__event-leader" d={`M${event.at},${plotTop} V${rowBottom(event.row) - g.fontSize * 0.15} H${event.until} V${plotTop}`} />
+            : <line className="sv-chart__event-leader" x1={event.at} x2={event.at} y1={rowBottom(event.row) - g.fontSize * 0.15} y2={plotTop} />}
           <text className="sv-chart__event-label" x={event.textX} y={rowBottom(event.row) - g.fontSize * 0.45} fontSize={g.fontSize} textAnchor="middle">{event.label}</text>
         </g>
+      ))}
+
+      {/* Each panel's title, just over its own top left, drawn over the event leaders that pass it. */}
+      {layout.panels?.map(panel => (
+        <text key={`panel-title-${panel.title}`} className="sv-chart__panel-title" x={g.left + 2} y={panel.titleY} fontSize={g.fontSize}>{panel.title}</text>
       ))}
 
       {/* With a second axis, each axis read by one line takes that line's
@@ -408,6 +427,7 @@ function Plot({
             <text
               key={`vlabel-${tick.y}`}
               className="sv-chart__tick"
+              data-max={tick.max || undefined}
               x={g.left - 8}
               y={tick.y}
               fontSize={g.fontSize}
@@ -762,7 +782,7 @@ function Reading({
     const titles = indices.map(i => panelChoices[i].title);
     const shownReading = indices.length === panelChoices.length ? reading : { ...reading, lines: reading.lines.filter(line => titles.includes(line.panel ?? line.name)) };
     const key = panelsKey(indices);
-    return { key, node: <>{legend(drawnLines(series, shownReading))}{plots(undefined, `panels-${key.replace(/,/g, '-')}`, shownReading)}</> };
+    return { key, node: <>{plots(undefined, `panels-${key.replace(/,/g, '-')}`, shownReading)}</> };
   }) : null;
 
   return (
@@ -793,7 +813,8 @@ function Reading({
         : <ChartViewToggle label={reading.label} graph={graph} table={<ReadingTable series={series} reading={reading} />} />)(panelChoices && panelViews ? (
           <PanelPicker label="Panels" titles={panelChoices.map(panel => panel.title)} views={panelViews} />
         ) : <>
-          {legend(drawn)}
+          {/* Panels are titled with what they draw, so they need no key. */}
+          {!reading.panels && legend(drawn)}
           {/* A preview always draws the full published range, with no event markers. */}
           {window && !preview ? (
             <>

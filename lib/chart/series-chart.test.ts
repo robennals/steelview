@@ -35,7 +35,9 @@ import {
   namesFit,
   wrapLabel,
   panelGeometry,
+  panelGap,
   panelsKey,
+  stackPanels,
   seriesPanels,
 } from './series-chart';
 
@@ -837,7 +839,7 @@ test('layoutReading stacks panels one under another, each fitted to its own line
   }
   const higher = panels[1];
   assert.equal(higher.valueTicks[higher.valueTicks.length - 1].value < 1000, true, higher.valueTicks.map(t => t.value).join());
-  assert.ok(higher.valueTicks.every(t => t.label?.endsWith(' kg')));
+  assert.ok(higher.valueTicks.every(t => t.label === null || t.label.endsWith(' kg')));
   // Every panel shares one time axis: a period falls at the same x in each.
   const xs = layout.lines.map(line => line.runs.flatMap(run => run.points).find(p => p.point.period === '1993')?.x);
   assert.equal(new Set(xs).size, 1);
@@ -874,4 +876,38 @@ test('plotMark puts a point on a panelled line at that line\'s own scale', () =>
   const drawnTwenty = layout.lines.find(line => line.name === 'Twenty')?.last;
   assert.equal(points.length, 1);
   assert.equal(points[0].y, drawnTwenty?.y);
+});
+
+test('panels stand apart: a clear gap between one panel\'s baseline and the next panel\'s title', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'preview-medium');
+  const panels = layout.panels ?? [];
+  for (let i = 1; i < panels.length; i++) {
+    const above = panels[i - 1];
+    assert.ok(panels[i].titleY - layout.geometry.fontSize - (above.top + above.height) >= panelGap(layout.geometry.fontSize) - layout.geometry.fontSize, `gap over panel ${i}`);
+    // A title sits with its own panel: nearer its top than the baseline above.
+    assert.ok(panels[i].top - panels[i].titleY < panels[i].titleY - (above.top + above.height));
+  }
+});
+
+test('each panel labels its maximum, marked as the maximum, and a short panel only that and its zero', () => {
+  const label = (v: number) => `${v} kg`;
+  const [short] = stackPanels([{ title: 'Total', lines: ['Total'], values: [0, 9875] }], { top: 0, plotHeight: 80, fontSize: 12 }, true, label);
+  const labelled = short.valueTicks.filter(t => t.label !== null);
+  assert.deepEqual(labelled.map(t => t.value), [0, short.valueTicks[short.valueTicks.length - 1].value]);
+  assert.equal(short.valueTicks.filter(t => t.max).length, 1);
+  assert.ok(short.valueTicks[short.valueTicks.length - 1].max);
+  assert.ok(short.valueTicks[short.valueTicks.length - 1].value >= 9875);
+  const [tall] = stackPanels([{ title: 'Total', lines: ['Total'], values: [0, 9875] }], { top: 0, plotHeight: 400, fontSize: 12 }, true, label);
+  assert.ok(tall.valueTicks.every(t => t.label !== null), 'a tall panel labels every tick');
+});
+
+test('every line in a panel takes the colour and marker of the panel\'s first line', () => {
+  const s = panelled();
+  const layout = layoutReading(s, s.readings[0], 'wide');
+  const twenty = layout.lines.find(line => line.name === 'Twenty');
+  const sixty = layout.lines.find(line => line.name === 'Sixty');
+  assert.equal(sixty?.color, twenty?.color);
+  assert.equal(sixty?.slot, twenty?.slot);
+  assert.notEqual(layout.lines.find(line => line.name === 'Total')?.color, twenty?.color);
 });

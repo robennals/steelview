@@ -906,6 +906,12 @@
     stroke-linejoin: round;
   }
 
+  /* A panel's maximum, the top of its own scale, is set apart so the reader sees each panel's scale differs. */
+  .sv-chart__tick[data-max] {
+    fill: var(--ink-2);
+    font-weight: 600;
+  }
+
   /* Panels chosen from a reading drawn as panels: the drawing of the chosen ones fills the space as one plot would. */
   .sv-panel-picker > .sv-control { margin-bottom: 0.5rem; }
   .sv-chart[data-panel-chart] :is(.sv-panel-picker, .sv-panel-picker__view:not([hidden])) { display: flex; flex: 1 1 auto; flex-direction: column; }
@@ -2986,9 +2992,9 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 .sv-chart__preview .sv-periods__legend { margin-bottom: .3rem; }
 /* Label beside track at every width: stacked, a phone slide holds two rows. */
 .sv-chart__preview .sv-periods { --sv-periods-label: 7rem; }
-/* A preview's label column is narrow: a row's name and verdict keep to one line each, and say they were cut. */
+/* A preview's label column is narrow: a row's name keeps to one line and says it was cut; its summary wraps under the row. */
 .sv-chart__preview .sv-periods__row-label { min-width: 0; }
-.sv-chart__preview :is(.sv-periods__row-name, .sv-periods__row-summary) { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.sv-chart__preview .sv-periods__row-name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 @media (width > 47.5rem) {
   .sv-chart__preview .sv-periods { --sv-periods-label: 11rem; }
 }
@@ -3006,13 +3012,18 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 /* placePeriodLabels judges a full-width track; on a phone's narrower one a long label ends in an ellipsis, not off the slide. */
 .sv-chart__preview .sv-periods__bar-label { overflow: hidden; text-overflow: ellipsis; }
 .sv-chart__preview .sv-periods__row-label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-/* Past cases: a row is named by its case alone, so the column is narrow; its outcome label is a little smaller, as a period's is. */
-.sv-chart__preview .sv-periods[data-outcomes] { --sv-periods-label: 5.25rem; }
-.sv-chart__preview .sv-periods__end-label { font-size: .66rem; }
-.sv-chart__preview .sv-periods__end-dot { width: .6rem; height: .6rem; border-width: 1px; }
+/* A row's summary is never cut: it wraps under the row, a little smaller. */
+.sv-chart__preview .sv-periods__row > .sv-periods__row-summary { margin-top: .1rem; font-size: .68rem; line-height: 1.25; }
 .sv-chart__preview .sv-periods__rows > li[data-highlight] { margin-top: .3rem; }
-/* The highlighted row keeps a bar tall enough to hold its label, even among compact rows. */
-.sv-chart__preview .sv-periods[data-compact] [data-highlight] .sv-periods__track { height: .95rem; }
+/* A count view in a preview: thinner rows, so every category fits the slide. */
+.sv-chart__preview .sv-periods-count { margin-top: .25rem; }
+.sv-chart__preview .sv-periods-count__row { padding: .2rem 0; }
+.sv-chart__preview .sv-periods-count__name { font-size: .75rem; line-height: 1.2; }
+.sv-chart__preview .sv-periods-count__members { font-size: .66rem; }
+.sv-chart__preview .sv-periods-count__bar { height: .7rem; }
+.sv-chart__preview .sv-periods-count__value { font-size: .75rem; }
+.sv-chart__preview .sv-periods-count__others { margin-top: .4rem; }
+.sv-chart__preview .sv-periods-count__other { padding-block: .15rem; font-size: .7rem; line-height: 1.25; }
 .sv-chart__preview .sv-periods__line--events { padding-top: .2rem; }
 .sv-chart__preview .sv-periods__line--events .sv-markers { --sv-marker-step: 1.05rem; margin-bottom: .1rem; }
 .sv-chart__preview .sv-markers__marker { min-width: 1rem; height: 1rem; padding: 0 .2rem; font-size: .55rem; }
@@ -3064,7 +3075,6 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
   .sv-chart__preview .sv-periods[data-compact] { --sv-periods-label: 5.5rem; }
   .sv-chart__preview .sv-periods__track { height: .8rem; }
   .sv-chart__preview .sv-periods[data-compact] .sv-periods__track { height: .5rem; }
-  .sv-chart__preview .sv-periods[data-compact] [data-highlight] .sv-periods__track { height: .95rem; }
   .sv-chart__preview .sv-key-figures__list { gap: .6rem; margin: 0; }
   .sv-chart__preview .sv-key-figures__item { padding-top: .4rem; }
   .sv-chart__preview .sv-key-figures__value { margin-bottom: .15rem; font-size: 1.6rem; }

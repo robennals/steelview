@@ -51,7 +51,7 @@ export function figureProse(figure: Figure): string[] {
       case 'periodTimeline':
         return [
           ...base(figure),
-          ...figure.rows.flatMap(row => [row.label, row.outcome?.label, ...row.periods.map(p => p.label)]),
+          ...figure.rows.flatMap(row => [row.label, ...row.periods.map(p => p.label)]),
           ...figure.events.flatMap(e => [e.label, e.note]),
         ];
       case 'map':

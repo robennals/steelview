@@ -632,6 +632,7 @@ export const figureExamplesFact: Fact = {
       "rows": [
         {
           "label": "Ceasefire",
+          "sources": [],
           "periods": [
             {
               "from": "2026-04-08",
@@ -647,6 +648,7 @@ export const figureExamplesFact: Fact = {
         },
         {
           "label": "US naval blockade",
+          "sources": [],
           "periods": [
             {
               "from": "2026-04-13",
@@ -667,6 +669,7 @@ export const figureExamplesFact: Fact = {
         },
         {
           "label": "Memorandum of understanding",
+          "sources": [],
           "periods": [
             {
               "from": "2026-06-17",
@@ -679,6 +682,7 @@ export const figureExamplesFact: Fact = {
         },
         {
           "label": "Strike pause",
+          "sources": [],
           "periods": [
             {
               "from": "2026-10-08",

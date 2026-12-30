@@ -174,29 +174,33 @@ test('a card names the events its point rests on, with no click needed', async (
 });
 
 // Depends on authored us-iran-war content: the Force viewpoint's card on
-// what ended past nuclear programs is a period timeline of past cases, each
-// row ending in its outcome written out, with a count of them by cause.
+// what ended past nuclear programs counts the states by what came before they
+// stopped, with Iran named under the counts, and its timeline gives each state
+// a summary line that opens to its detail and sources.
 const ENDED = 'what-ended-nuclear-programmes';
 
-test('a chart of past cases writes each outcome in full, opens a row to its sources, and counts the causes', async ({ page }) => {
+test('a collection of past cases is counted first, and each case keeps its summary in full', async ({ page }) => {
   await page.goto('/topics/us-iran-war');
   const nuclear = await openViewpoint(page, 'nuclear');
-  const libya = nuclear.locator('.sv-deck__card .sv-periods[data-outcomes] li[data-row="Libya"] .sv-periods__end-label').filter({ visible: true });
-  await expect(libya).toHaveCount(1);
-  await expect(libya).toHaveText('Sanctions, then a deal, 2003');
+  const card = nuclear.locator('.sv-deck__card .sv-periods-count').filter({ visible: true });
+  await expect(card.locator('.sv-periods-count__row[data-category="new-rulers"]')).toContainText('Brazil, Argentina');
+  await expect(card.locator('.sv-periods-count__other[data-row="Iran"]')).toContainText('Never given up');
 
   const chart = await openChart(page, ENDED, ENDED, '/topics/us-iran-war');
-  await chart.locator('li[data-row="Libya"] summary').click();
-  const detail = chart.locator('li[data-row="Libya"] .sv-row-detail__body');
+  await expect(chart.getByRole('button', { name: 'Why they stopped' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(chart.locator('.sv-periods-count__row[data-category="ally-pressure"] .sv-periods-count__value')).toHaveText('2');
+
+  await chart.getByRole('button', { name: 'Timeline' }).click();
+  const libya = chart.locator('li[data-row="Libya"]');
+  const summary = libya.locator('.sv-periods__row-summary');
+  await expect(summary).toHaveText('Gave up its program in 2003, after years of sanctions and a US offer to lift them.');
+  // Never cut short: the line wraps rather than ending in an ellipsis.
+  expect(await summary.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await libya.locator('summary').click();
+  const detail = libya.locator('.sv-row-detail__body');
   await expect(detail).toBeVisible();
   await expect(detail).toContainText('Gaddafi gave up');
   await expect(detail.locator('.sv-periods__detail-sources a')).toHaveCount(1);
-
-  await chart.getByRole('button', { name: 'Why they stopped' }).click();
-  const newRulers = chart.locator('.sv-periods__count-row[data-category="new-rulers"]');
-  await expect(newRulers.locator('.sv-periods__count-value')).toHaveText('3');
-  await expect(newRulers).toContainText('South Africa, Brazil, Argentina');
-  await expect(chart.locator('.sv-periods__count-uncounted')).toContainText('Iran');
 });
 
 // Depends on authored us-iran-war content: the enriched-uranium chart's
@@ -207,6 +211,10 @@ test('a reading drawn as panels stacks them under one time axis, and the reader 
   const plot = reading.locator('.sv-chart__svg:visible').first();
   await expect(plot.locator('.sv-chart__panel')).toHaveCount(3);
   await expect(plot.locator('.sv-chart__panel-title')).toHaveText(['Total, all levels', 'Enriched to 20%', 'Enriched to 60%']);
+  // Each panel writes its own maximum, so the scales are not read as one.
+  await expect(plot.locator('.sv-chart__tick[data-max]')).toHaveText(['10,000 kg', '1,000 kg', '600 kg']);
+  // The panel titles say what each line is, so there is no key.
+  await expect(reading.locator('.sv-chart__legend').filter({ visible: true })).toHaveCount(0);
   // One time axis: the years are written once, under the last panel.
   const years = await plot.locator('.sv-chart__tick[text-anchor="middle"]').allTextContents();
   expect(years.filter(year => year === '2020')).toHaveLength(1);
