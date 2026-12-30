@@ -1,0 +1,27 @@
+quote: |-
+  Entity | Year | Political regime
+  Iran | 2025 | Electoral autocracy
+  Singapore | 2025 | Electoral autocracy
+  South Korea | 2025 | Liberal democracy
+  United States | 2025 | Electoral democracy
+  United Arab Emirates | 2025 | Closed autocracy
+  Qatar | 2025 | Closed autocracy
+  Saudi Arabia | 2025 | Closed autocracy
+  China | 2025 | Closed autocracy
+  Vietnam | 2025 | Closed autocracy
+  Jordan | 2025 | Closed autocracy
+  Turkey | 2025 | Electoral autocracy
+  South Africa | 2025 | Electoral democracy
+  Brazil | 2025 | Electoral democracy
+  Egypt | 2025 | Electoral autocracy
+  Armenia | 2025 | Electoral democracy
+  Russia | 2025 | Electoral autocracy
+  Pakistan | 2025 | Electoral autocracy
+  Iraq | 2025 | Electoral autocracy
+stance: "complicates"
+title: "Political regime (V-Dem, 2026)"
+url: "https://ourworldindata.org/grapher/political-regime"
+fileUrl: "https://ourworldindata.org/grapher/political-regime.csv"
+localFile: "datasets/ourworldindata.org/political-regime.csv"
+publisher: "Our World in Data, from V-Dem"
+date: "2026-03-17"

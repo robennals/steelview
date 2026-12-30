@@ -1,0 +1,24 @@
+quote: |-
+  iso3 | country | gnipc_2025
+  IRN | Iran (Islamic Republic of) | 15673.51965
+  SAU | Saudi Arabia | 64274.97198
+  EGY | Egypt | 16300.40869
+  TUR | Türkiye | 37160.6537
+  PAK | Pakistan | 5648.00534
+  RUS | Russian Federation | 41405.93339
+  CHN | China | 24977.65532
+  VEN | Venezuela (Bolivarian Republic of) | 7611.849
+  CUB | Cuba | 8263.60009
+  ERI | Eritrea | 2071.54687
+  BLR | Belarus | 28643.63421
+  USA | United States | 76814.71017
+  YEM | Yemen | 938.41163
+  IRQ | Iraq | 11669.4667
+quoteUnit: $
+stance: complicates
+title: "Human Development Report 2026: composite indices, complete time series (gnipc: gross national income per capita, 2021 PPP $)"
+url: https://hdr.undp.org/data-center/documentation-and-downloads
+fileUrl: https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv
+localFile: datasets/hdr.undp.org/HDR26_Composite_indices_complete_time_series.csv
+publisher: United Nations Development Programme (UNDP), Human Development Report Office
+date: "2026"

@@ -1,0 +1,33 @@
+quote: |-
+  Population, total (SP.POP.TOTL) … last updated 2026-12-16
+
+  Country | Year | Population
+  Iran, Islamic Rep. | 1981 | 41989312
+  Iran, Islamic Rep. | 1988 | 55072694
+  Iran, Islamic Rep. | 2019 | 87051648
+  Iran, Islamic Rep. | 2022 | 89524246
+  Iran, Islamic Rep. | 2025 | 92417681
+  China | 2025 | 1406585000
+  Saudi Arabia | 2025 | 36973555
+  Syrian Arab Republic | 2011 | 22878098
+  Libya | 2011 | 6343203
+  Nicaragua | 2018 | 6400080
+  Venezuela, RB | 2018 | 29807592
+  Brazil | 2025 | 212812405
+  Iran, Islamic Rep. | 1999 | 65445391
+  Iran, Islamic Rep. | 2009 | 76457825
+  Iran, Islamic Rep. | 2017 | 85026754
+  Togo | 2005 | 5413154
+  Eswatini | 2021 | 1206593
+  Guinea | 2009 | 10143534
+  Mozambique | 2024 | 34631766
+  Yemen, Rep. | 2011 | 27582897
+  Chad | 2022 | 18455316
+  Zimbabwe | 2019 | 15271368
+stance: "supports"
+title: "World Development Indicators: Population, total (SP.POP.TOTL)"
+url: "https://data.worldbank.org/indicator/SP.POP.TOTL"
+fileUrl: "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=1980:2025&format=json&per_page=20000"
+localFile: "datasets/api.worldbank.org/sp-pop-totl-all-1980-2025.json"
+publisher: "World Bank"
+date: "2026-12-16"

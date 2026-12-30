@@ -1,0 +1,19 @@
+quote: |-
+  The Worldwide Governance Indicators (WGI) provide composite measures of six dimensions of governance—Voice and Accountability, Political Stability, Government Effectiveness, Regulatory Quality, Rule of Law, and Control of Corruption. The indicators draw on 35 data sources, including household and firm surveys and expert assessments from multilateral organizations, non-governmental organizations, academic institutions, and commercial data providers. They cover over 200 economies, with estimates available from 1996 to 2025 …
+
+  (3) Government Effectiveness (GE): perceptions of the quality of public services, the civil service, policy formulation and implementation, and the credibility of the government’s commitment to such policies; and
+
+  (4) Regulatory Quality (RQ): perceptions of the government’s ability to design and implement policies and regulations that promote private sector development. …
+
+  (6) Control of Corruption (CC): perceptions of the extent to which public power is used for private gain, including both petty and grand corruption, as well as capture of the state by elites and private interests. …
+
+  Under the normality assumption, there is a 90 percent probability that the unobserved governance level lies within ±1.64 conditional standard deviations of the conditional mean in Equation (2). This interval is informally referred to as the “margin of error,” and it is reported alongside the point estimates on the WGI website (www.govindicators.org). …
+
+  To facilitate interpretation, each country–year estimate is converted into an absolute governance score on a 0–100 scale.
+
+  This transformation requires establishing fixed upper and lower performance benchmarks for each governance dimension. To do so, two hypothetical benchmark countries are constructed: a “best-case performer’’ and a “worst-case performer.’’ The best-case performer is assigned a value of one on every representative source indicator, and the worst-case performer is assigned a value of zero.
+stance: "supports"
+title: "The Worldwide Governance Indicators: Methodology for Measuring Governance Using Perception Data"
+url: "https://www.worldbank.org/content/dam/sites/govindicators/doc/The%20Worldwide%20Governance%20Indicators%202026%20Methodology.pdf"
+publisher: "World Bank"
+date: "2026-09"

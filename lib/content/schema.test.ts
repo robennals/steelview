@@ -506,6 +506,9 @@ test('an estimate chart on a log axis or switching groups checks its settings', 
   assert.match(messages({ switchGroups: true, estimates: [row('a', 2, 'A'), row('b', 3)] }).join(), /every estimate needs a `group`/);
   assert.match(messages({ switchGroups: true, defaultGroup: 'C', estimates: [row('a', 2, 'A'), row('b', 3, 'B')] }).join(), /not one of the estimates' groups/);
   assert.match(messages({ groupLabel: 'Compare', estimates: [row('a', 2, 'A'), row('b', 3, 'B')] }).join(), /needs `switchGroups`/);
+  assert.deepEqual(messages({ axisEnds: ['Worst', 'Best'], estimates: [{ ...row('a', 2), annotation: '177th of 180' }, row('b', 3)] }), []);
+  assert.notDeepEqual(messages({ axisEnds: ['Worst'], estimates: [row('a', 2), row('b', 3)] }), [], 'both ends are named');
+  assert.notDeepEqual(messages({ estimates: [{ ...row('a', 2), annotation: 'a sentence far too long to sit beside a figure' }, row('b', 3)] }), [], 'an annotation is a few words');
 });
 
 test('a quote file gives a source\'s words and where they are from; a speaker is optional, and nothing else is accepted', () => {

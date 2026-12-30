@@ -156,3 +156,22 @@ export function whiskerSpan(
   }
   return { left: scale.x(low), right: scale.x(high), start: clipped(low, 'start'), end: clipped(high, 'end') };
 }
+
+/** The most rows an estimate range's compact preview draws; the full chart, a click away, draws them all. */
+export const PREVIEW_ESTIMATE_ROWS = 8;
+
+/**
+ * The rows a compact preview draws from `rows`, in their order: those the
+ * card's point rests on (`picked`, by label), every one of them, then the
+ * first of the rest, up to `PREVIEW_ESTIMATE_ROWS` in all. Every row when
+ * there are no more than that.
+ */
+export function previewEstimateRows<R extends { label: string }>(rows: R[], picked: readonly string[] = []): R[] {
+  if (rows.length <= PREVIEW_ESTIMATE_ROWS) return rows;
+  const chosen = new Set(rows.filter(row => picked.includes(row.label)));
+  for (const row of rows) {
+    if (chosen.size >= PREVIEW_ESTIMATE_ROWS) break;
+    chosen.add(row);
+  }
+  return rows.filter(row => chosen.has(row));
+}
