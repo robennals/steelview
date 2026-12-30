@@ -7,6 +7,7 @@ import { GlossaryTerm } from './glossary-term';
 import type { ChartPreview } from './comparison-chart';
 import { FocusSwitch } from './focus-switch';
 import { ShowAs } from './show-as';
+import { PanelPicker } from './panel-picker';
 import { ObservationBar } from './observation-bar';
 import { SeriesHighlight } from './series-highlight';
 import { aboutThisDataNote } from '@/lib/content/figure-text';
@@ -34,6 +35,8 @@ import {
   plotReadingId,
   plottedReadings,
   readingRows,
+  seriesPanels,
+  panelsKey,
   bridgeMarkerAt,
   crossesBreak,
   seriesSlots,
@@ -101,11 +104,14 @@ function Plot({
   marks = [],
   markers,
   names = false,
+  view,
 }: {
   series: Series;
   reading: SeriesReading;
   variant: SeriesVariant;
   descriptionId: string;
+  /** Which of several drawings of this reading this is, so each drawing's patterns and clips have ids of their own. */
+  view?: string;
   /** Draw only this period, at readable scale, with the lines clipped at the plot edges. */
   window?: FocusWindow;
   /** The observations on this reading, each of which picks out its part of the plot when shown. */
@@ -119,8 +125,9 @@ function Plot({
   // The layout's own geometry: its plot may sit further right, to fit the value labels.
   const g = layout.geometry;
   const partner = alongsideOf(series, reading);
-  const hatchId = `${descriptionId}-${variant}-hatch`;
-  const clipId = `${descriptionId}-${variant}-clip`;
+  const drawingId = `${descriptionId}-${variant}${view ? `-${view}` : ''}`;
+  const hatchId = `${drawingId}-hatch`;
+  const clipId = `${drawingId}-clip`;
   const right = g.left + g.plotWidth;
   const forecastLabel = layout.forecastX !== null ? zoneLabelPlacement(layout.forecastX, right, FORECAST_LABEL, g.fontSize) : null;
   const bottom = g.top + g.plotHeight;
@@ -139,6 +146,8 @@ function Plot({
   const rowHeight = eventRowHeight(g.fontSize);
   const rowBottom = (row: number) => g.top - 3 - row * rowHeight;
   const ownAxisLine = partner ? soleLine(layout.lines, 'left') : undefined;
+  // A reading drawn as panels has a value axis for each panel, and no axis of its own.
+  const valueTicks = [...layout.valueTicks, ...(layout.panels?.flatMap(panel => panel.valueTicks) ?? [])];
   const secondAxisLine = partner ? soleLine(layout.lines, 'right') : undefined;
   const drawing = (
     <svg
@@ -194,9 +203,9 @@ function Plot({
       ))}
 
       {/* Gridlines first: recessive hairlines the data is drawn over. */}
-      {layout.valueTicks.map((tick) => (
+      {valueTicks.map((tick) => (
         <line
-          key={`grid-${tick.value}`}
+          key={`grid-${tick.y}`}
           className="sv-chart__grid"
           x1={g.left}
           x2={right}
@@ -228,6 +237,19 @@ function Plot({
         y2={bottom}
         vectorEffect="non-scaling-stroke"
       />
+
+      {/* Stacked panels: each has its own baseline, and its title over its top left. The last one's baseline is the time axis. */}
+      {layout.panels?.map(panel => (
+        <g key={`panel-${panel.title}`} className="sv-chart__panel" data-panel={panel.title}>
+          {panel.top + panel.height < bottom - 1 && (
+            <line className="sv-chart__axis" x1={g.left} x2={right} y1={panel.top + panel.height} y2={panel.top + panel.height} vectorEffect="non-scaling-stroke" />
+          )}
+          {panel.zeroY !== null && Math.abs(panel.zeroY - (panel.top + panel.height)) > 1 && (
+            <line className="sv-chart__zero" x1={g.left} x2={right} y1={panel.zeroY} y2={panel.zeroY} vectorEffect="non-scaling-stroke" />
+          )}
+          <text className="sv-chart__panel-title" x={g.left} y={panel.titleY} fontSize={g.fontSize}>{panel.title}</text>
+        </g>
+      ))}
 
       {!placed && layout.breaks.map(gap => <line
         key={`break-${gap.period}`}
@@ -381,10 +403,10 @@ function Plot({
       {/* With a second axis, each axis read by one line takes that line's
           colour and name, so hovering the line lights up its axis too. */}
       <g className="sv-chart__axis-ticks" data-series={ownAxisLine?.name} style={ownAxisLine ? { color: ownAxisLine.color } : undefined}>
-        {layout.valueTicks.map((tick) =>
+        {valueTicks.map((tick) =>
           tick.label === null ? null : (
             <text
-              key={`vlabel-${tick.value}`}
+              key={`vlabel-${tick.y}`}
               className="sv-chart__tick"
               x={g.left - 8}
               y={tick.y}
@@ -463,6 +485,13 @@ function placeMarkers(series: Series, reading: SeriesReading, variant: SeriesVar
     left: (center / width) * 100,
     lines: members.map(m => at(m.event.date)),
   }));
+}
+
+/** Every choice of at least one of `count` panels, each as the panels' indices in order: all of them first, then larger choices before smaller. */
+function subsets(count: number): number[][] {
+  const all: number[][] = [];
+  for (let mask = 1; mask < 1 << count; mask++) all.push([...Array(count).keys()].filter(i => mask & (1 << i)));
+  return all.sort((a, b) => b.length - a.length || a.join().localeCompare(b.join()));
 }
 
 function spanText(span: { from: string; to: string }): string {
@@ -656,6 +685,7 @@ function Reading({
     series.description,
     `Read as ${midSentence(reading.label)}: ${reading.valueLabel}.`,
     drawn.length > 1 ? `Lines: ${drawn.map(({ line }) => line.name).join(', ')}.` : null,
+    reading.panels ? `Drawn as panels stacked one above another, each on its own scale, under one time axis: ${seriesPanels(reading).map(panel => panel.title).join('; ')}.` : null,
     reading.reference ? `A level line marks ${midSentence(reading.reference.label)}, at ${formatValue(reading.reference.value, reading.unit)}.` : null,
     partner ? `Drawn with it, against ${reading.alongsideAxis === 'left' ? 'a second axis left of the first' : 'the right-hand axis'}: ${midSentence(partner.label)}, ${midSentence(partner.valueLabel)}.` : null,
     window && !preview
@@ -677,20 +707,43 @@ function Reading({
     .filter(Boolean)
     .join(' ');
 
+  // The legend is part of the graph, not its data table: it identifies the
+  // rendered lines without repeating a dated value beside each name.
+  const legend = (lines: ReturnType<typeof drawnLines>) => (
+    !(named.roomy && named.phone) && <ul className="sv-chart__legend" data-only={named.roomy ? 'phone' : named.phone ? 'roomy' : undefined}>
+      {lines.map(({ line, axis }) => (
+              <li
+                key={`${axis}-${line.name}`}
+                className="sv-chart__key"
+                data-series={line.name}
+                tabIndex={0}
+                style={{ color: keyColor(line, slots) }}
+              >
+                <svg className="sv-chart__swatch" viewBox="0 0 20 8" aria-hidden="true" focusable="false">
+                  <line x1="1" y1="4" x2="19" y2="4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+                  <MarkerShape shape={shapeForSlot(slots.get(line.name) ?? 1)} cx={10} cy={4} r={3} className="sv-chart__swatch-mark" />
+                </svg>
+                <span className="sv-chart__key-name">{line.glossary ? <GlossaryTerm term={line.glossary}>{line.name}</GlossaryTerm> : line.name}{spanSuffix(series, line)}{axis === 'right' && reading.alongsideAxis !== 'left' && ' (right axis)'}</span>
+              </li>
+            ))}
+          </ul>
+  );
+
+
   // Each view has its own cards: both are in the markup, one of them hidden.
-  const plots = (shown?: FocusWindow, view = 'all') => {
+  const plots = (shown?: FocusWindow, view = 'all', drawnReading: SeriesReading = reading) => {
     const inView = shown ? markers.filter(m => periodWithin(m.event.date, shown)) : markers;
     const cardsId = `sv-marker-${factId}-${reading.id}-${view}`;
     const beyond = markers.length - inView.length;
     // A preview is drawn at each shape its place can use, of which the page
     // shows the one that best fills the space, and at the narrow size for a phone.
     const variants: SeriesVariant[] = preview ? [...PREVIEW_VARIANTS[preview.fit ?? 'wide'], 'narrow'] : panel ? [...PREVIEW_VARIANTS.panel, 'narrow'] : ['narrow', 'wide'];
-    const groups = new Map(variants.map(variant => [variant, preview ? [] : placeMarkers(series, reading, variant, shown, inView, namesOn(variant))]));
+    const groups = new Map(variants.map(variant => [variant, preview ? [] : placeMarkers(series, drawnReading, variant, shown, inView, namesOn(variant))]));
     return <>
       {/* Whether a row of event numbers sits under the graph, so a pop-up can leave room for it. */}
       <div className="sv-chart__plot" style={{ '--sv-lane-levels': [...groups.values()].some(placed => placed.length > 0) ? 1 : 0 }}>
         {variants.map(variant => (
-          <Plot key={variant} series={series} reading={reading} variant={variant} descriptionId={descriptionId} window={preview ? undefined : shown} names={namesOn(variant)} marks={panel ? marks : undefined} markers={preview ? undefined : { groups: groups.get(variant) ?? [], cardsId }} />
+          <Plot key={variant} series={series} reading={drawnReading} variant={variant} descriptionId={descriptionId} view={drawnReading === reading ? undefined : view} window={preview ? undefined : shown} names={namesOn(variant)} marks={panel ? marks : undefined} markers={preview ? undefined : { groups: groups.get(variant) ?? [], cardsId }} />
         ))}
       </div>
       {!preview && <>
@@ -700,6 +753,17 @@ function Reading({
       </>}
     </>;
   };
+
+  // A reading drawn as panels can show any of its panels: each choice is a
+  // drawing of its own, with only the lines in those panels, so the panels
+  // shown share the whole height.
+  const panelChoices = reading.panels && !preview ? seriesPanels(reading) : null;
+  const panelViews = panelChoices?.length ? subsets(panelChoices.length).map(indices => {
+    const titles = indices.map(i => panelChoices[i].title);
+    const shownReading = indices.length === panelChoices.length ? reading : { ...reading, lines: reading.lines.filter(line => titles.includes(line.panel ?? line.name)) };
+    const key = panelsKey(indices);
+    return { key, node: <>{legend(drawnLines(series, shownReading))}{plots(undefined, `panels-${key.replace(/,/g, '-')}`, shownReading)}</> };
+  }) : null;
 
   return (
     <section className="sv-chart__reading" id={`${factId}--chart-${reading.id}`} data-marker-root="">
@@ -726,26 +790,10 @@ function Reading({
 
       {(graph => preview
         ? graph
-        : <ChartViewToggle label={reading.label} graph={graph} table={<ReadingTable series={series} reading={reading} />} />)(<>
-          {/* The legend is part of the graph, not its data table: it identifies
-              the rendered lines without repeating a dated value beside each name. */}
-          {!(named.roomy && named.phone) && <ul className="sv-chart__legend" data-only={named.roomy ? 'phone' : named.phone ? 'roomy' : undefined}>
-            {drawn.map(({ line, axis }) => (
-              <li
-                key={`${axis}-${line.name}`}
-                className="sv-chart__key"
-                data-series={line.name}
-                tabIndex={0}
-                style={{ color: keyColor(line, slots) }}
-              >
-                <svg className="sv-chart__swatch" viewBox="0 0 20 8" aria-hidden="true" focusable="false">
-                  <line x1="1" y1="4" x2="19" y2="4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-                  <MarkerShape shape={shapeForSlot(slots.get(line.name) ?? 1)} cx={10} cy={4} r={3} className="sv-chart__swatch-mark" />
-                </svg>
-                <span className="sv-chart__key-name">{line.glossary ? <GlossaryTerm term={line.glossary}>{line.name}</GlossaryTerm> : line.name}{spanSuffix(series, line)}{axis === 'right' && reading.alongsideAxis !== 'left' && ' (right axis)'}</span>
-              </li>
-            ))}
-          </ul>}
+        : <ChartViewToggle label={reading.label} graph={graph} table={<ReadingTable series={series} reading={reading} />} />)(panelChoices && panelViews ? (
+          <PanelPicker label="Panels" titles={panelChoices.map(panel => panel.title)} views={panelViews} />
+        ) : <>
+          {legend(drawn)}
           {/* A preview always draws the full published range, with no event markers. */}
           {window && !preview ? (
             <>

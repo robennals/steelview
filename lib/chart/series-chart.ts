@@ -517,6 +517,12 @@ export type ReadingLayout = {
   unmeasured: { x0: number; x1: number } | null;
   /** The names of the events the chart's point rests on, in rows above the plot. */
   eventLabels: PlacedEventLabel[];
+  /**
+   * A reading drawn as panels: each panel's place, title and value axis, top
+   * to bottom. The reading's own `valueTicks` are then empty, as each panel
+   * has its own. Null for an ordinary plot.
+   */
+  panels: PanelLayout[] | null;
   /** Where a period falls on the plot, for drawing over it. */
   x: (period: string) => number;
   /** Where a value falls on the plot, for drawing over it. */
@@ -827,6 +833,95 @@ function insideFrame(tick: TimeTick, geometry: Pick<ChartGeometry, 'width' | 'fo
   return Math.min(tick.x, geometry.width - half);
 }
 
+/* ------------------------------------------------------------------ panels */
+
+/** A panel of a reading drawn as panels: its title and the lines drawn in it. */
+export type SeriesPanel = { title: string; lines: string[] };
+
+/**
+ * The panels a reading is drawn as, top to bottom, in the order their first
+ * line comes: lines naming the same `panel` share one, and a line naming none
+ * has its own, titled with its name.
+ */
+export function seriesPanels(reading: Pick<SeriesReading, 'lines'>): SeriesPanel[] {
+  const panels: SeriesPanel[] = [];
+  for (const line of reading.lines) {
+    const title = line.panel ?? line.name;
+    const found = panels.find(panel => panel.title === title);
+    if (found) found.lines.push(line.name);
+    else panels.push({ title, lines: [line.name] });
+  }
+  return panels;
+}
+
+/** The key of a drawing of some of a reading's panels: their indices, in order, joined by commas. */
+export function panelsKey(indices: readonly number[]): string {
+  return [...indices].sort((a, b) => a - b).join(',');
+}
+
+/** One panel as laid out: where it is drawn, its title's baseline, and its own value axis. */
+export type PanelLayout = SeriesPanel & {
+  top: number;
+  height: number;
+  titleY: number;
+  valueTicks: ValueTick[];
+  /** The y of its zero, when zero is inside its domain. */
+  zeroY: number | null;
+  y: (value: number) => number;
+};
+
+/**
+ * Each further panel makes the drawing this much taller, as a share of the
+ * variant's plot height, so a panel keeps room for its line. The shapes a
+ * slideshow card is drawn at keep their size: the card has a fixed shape,
+ * which the drawing must fill.
+ */
+const PANEL_GROWTH = 0.4;
+const CARD_SHAPES: ReadonlySet<SeriesVariant> = new Set(['preview-medium', 'preview-tall', 'preview-portrait']);
+
+/** A variant's geometry made taller for `count` stacked panels, except at a card's own shapes. */
+export function panelGeometry(base: ChartGeometry, variant: SeriesVariant, count: number): ChartGeometry {
+  if (count < 2 || CARD_SHAPES.has(variant)) return base;
+  const extra = Math.round(base.plotHeight * PANEL_GROWTH * (count - 1));
+  return { ...base, height: base.height + extra, plotHeight: base.plotHeight + extra };
+}
+
+/** The room over each panel for its title, and between one panel and the next, for type of this size. */
+export const panelTitleHeight = (fontSize: number) => Math.round(fontSize * 1.5);
+const panelGap = (fontSize: number) => Math.round(fontSize * 0.8);
+
+/**
+ * The panels stacked down the plot area, each with a title row over it and a
+ * gap under it, sharing the height equally. Each panel's value axis is fitted
+ * to its own lines, from zero unless the reading says otherwise, with fewer
+ * ticks than a full plot, as a panel is short.
+ */
+export function stackPanels(
+  panels: Array<SeriesPanel & { values: number[] }>,
+  geometry: Pick<ChartGeometry, 'top' | 'plotHeight' | 'fontSize'>,
+  fromZero: boolean,
+  label: (value: number) => string
+): PanelLayout[] {
+  const title = panelTitleHeight(geometry.fontSize);
+  const gap = panelGap(geometry.fontSize);
+  const height = Math.max(1, (geometry.plotHeight - panels.length * title - (panels.length - 1) * gap) / panels.length);
+  return panels.map(({ values, ...panel }, i) => {
+    const top = geometry.top + i * (title + height + gap) + title;
+    const ticks = niceTicks(...valueSpan(values, fromZero), height < geometry.fontSize * 6 ? 2 : 4);
+    const [min, max] = [ticks[0], ticks[ticks.length - 1]];
+    const y = (value: number) => top + height - ((value - min) / (max - min || 1)) * height;
+    return {
+      ...panel,
+      top,
+      height,
+      titleY: top - geometry.fontSize * 0.45,
+      valueTicks: ticks.map(value => ({ value, y: y(value), label: label(value) })),
+      zeroY: min <= 0 && max >= 0 ? y(0) : null,
+      y,
+    };
+  });
+}
+
 /**
  * Lay out one reading's plot. With a `window`, the x domain is the window and
  * the y domain is fitted to the values inside it (plus the nearest point
@@ -842,7 +937,8 @@ export function layoutReading(
   /** Name each line at its end, if every name fits (`namesFit`). */
   { names = false }: { names?: boolean } = {}
 ): ReadingLayout {
-  const base = CHART_GEOMETRY[variant];
+  const panelled = reading.panels ? seriesPanels(reading) : null;
+  const base = panelled ? panelGeometry(CHART_GEOMETRY[variant], variant, panelled.length) : CHART_GEOMETRY[variant];
   const partner = alongsideOf(series, reading);
   const slots = seriesSlots(series);
 
@@ -867,12 +963,15 @@ export function layoutReading(
   const tickText = (value: number, on: SeriesReading = reading) => (on.tickUnit ? `${formatTick(value, on.unit)} ${on.tickUnit}` : formatTick(value, on.unit));
   const rightValues = valuesOn('right');
   const secondTicks = partner ? alignedTicks(...valueSpan(rightValues, true), ticks.length - 1) : [];
-  const ownLabels = ticks.map(value => tickText(value));
+  // Panels each fit their own axis, so the left inset must hold the widest label of any of them.
+  const panelValues = panelled?.map(panel => ({ ...panel, values: shown.flatMap((points, i) => (panel.lines.includes(drawn[i].line.name) ? points.map(p => p.value) : [])) }));
+  const panelLabels = panelValues?.flatMap(panel => niceTicks(...valueSpan(panel.values, fromZero), 4).map(value => tickText(value))) ?? [];
+  const ownLabels = panelled ? panelLabels : ticks.map(value => tickText(value));
   const secondLabels = partner ? secondTicks.map(value => tickText(value, partner)) : [];
   const stacked = partner && reading.alongsideAxis === 'left' ? roomForStackedTicks(base, ownLabels, secondLabels) : null;
   const leftFitted = roomForTicks(base, ownLabels);
   const wrapped = names ? drawn.map(({ line }) => wrapLabel(line.name, Math.floor((base.width * END_LABEL_SHARE) / (base.fontSize * LABEL_CHAR)))) : [];
-  const nameable = names && !partner && drawn.length > 1 && wrapped.every(lines => lines !== null);
+  const nameable = names && !partner && !panelled && drawn.length > 1 && wrapped.every(lines => lines !== null);
   const nameRoom = nameable ? Math.max(...wrapped.flatMap(lines => lines ?? []).map(text => text.length)) * base.fontSize * LABEL_CHAR + END_LABEL_GAP + base.markerRadius : 0;
   const fitted = stacked ? stacked.geometry : partner ? roomOnRight(leftFitted, secondLabels)
     : nameable ? { ...leftFitted, plotWidth: Math.min(leftFitted.plotWidth, base.width - leftFitted.left - Math.ceil(nameRoom)) } : leftFitted;
@@ -912,11 +1011,13 @@ export function layoutReading(
     ((value - domain[0]) / (domain[domain.length - 1] - domain[0] || 1)) * geometry.plotHeight;
   const y = scale(ticks);
   const y2 = scale(secondTicks);
+  const panels = panelValues ? stackPanels(panelValues, geometry, fromZero, value => tickText(value)) : null;
+  const panelY = (name: string) => panels?.find(panel => panel.lines.includes(name))?.y;
 
   const markPoints = shown.reduce((n, points) => n + points.length, 0) <= HOLLOW_MARKER_LIMIT;
 
   const lines: PlottedLine[] = drawn.map(({ line, axis }, index) => {
-    const yOf = axis === 'right' ? y2 : y;
+    const yOf = panelY(line.name) ?? (axis === 'right' ? y2 : y);
     const plotted = shown[index].map((point, j) => ({ x: x(point.period), y: yOf(point.value + floorOf(index, j)), point }));
     const { runs, bridges } = splitRuns(plotted, breaksFor(series.breaks, line.name).map((b) => b.period));
     return {
@@ -951,8 +1052,9 @@ export function layoutReading(
   return {
     geometry,
     eventLabels,
+    panels,
     lines,
-    valueTicks: ticks.map((value, index) => ({
+    valueTicks: panels ? [] : ticks.map((value, index) => ({
       value,
       y: y(value),
       label:
@@ -980,7 +1082,7 @@ export function layoutReading(
     breaks: series.breaks
       .filter((gap) => !window || periodWithin(gap.period, window))
       .map((gap) => ({ ...gap, x: x(gap.period) })),
-    zeroY: valueMin <= 0 && valueMax >= 0 ? y(0) : null,
+    zeroY: !panels && valueMin <= 0 && valueMax >= 0 ? y(0) : null,
     // A forecast that starts before the window starts at the window's edge.
     forecastX: forecastXs.length > 0 ? Math.max(geometry.left, Math.min(...forecastXs)) : null,
     // The window lies inside the coverage, so a band past it is only drawn on the full range.
@@ -1027,7 +1129,7 @@ export function plotMark(layout: ReadingLayout, drawn: DrawnLine[], mark: Observ
   const points = plotted.flatMap(line => {
     const source = drawn.find(d => d.line.name === line.name && d.axis === line.axis);
     const point = source?.line.points.find(p => p.period === mark.at);
-    const y = line.axis === 'right' ? layout.y2 : layout.y;
+    const y = layout.panels?.find(panel => panel.lines.includes(line.name))?.y ?? (line.axis === 'right' ? layout.y2 : layout.y);
     // On a stack the dot sits on the line's band, at the running total; its label is still the line's own value.
     const stackedY = line.band?.top.find(p => p.point.period === mark.at)?.y;
     return source && point ? [{ x: layout.x(point.period), y: stackedY ?? y(point.value), slot: line.slot, color: line.color, label: formatValue(point.value, source.unit) }] : [];

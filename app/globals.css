@@ -895,6 +895,21 @@
     stroke-linejoin: round;
   }
 
+  /* A stacked panel's title, over its top left: the plot's own words, quieter than an event's name. */
+  .sv-chart__panel-title {
+    fill: var(--ink);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    paint-order: stroke;
+    stroke: var(--paper);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+
+  /* Panels chosen from a reading drawn as panels: the drawing of the chosen ones fills the space as one plot would. */
+  .sv-panel-picker > .sv-control { margin-bottom: 0.5rem; }
+  .sv-chart[data-panel-chart] :is(.sv-panel-picker, .sv-panel-picker__view:not([hidden])) { display: flex; flex: 1 1 auto; flex-direction: column; }
+
   /* "Not measured" hatching: the maps' "No data" mark, ink-4 hairlines on paper. */
   .sv-chart__hatch-ground {
     fill: var(--paper);
@@ -2991,6 +3006,13 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
 /* placePeriodLabels judges a full-width track; on a phone's narrower one a long label ends in an ellipsis, not off the slide. */
 .sv-chart__preview .sv-periods__bar-label { overflow: hidden; text-overflow: ellipsis; }
 .sv-chart__preview .sv-periods__row-label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+/* Past cases: a row is named by its case alone, so the column is narrow; its outcome label is a little smaller, as a period's is. */
+.sv-chart__preview .sv-periods[data-outcomes] { --sv-periods-label: 5.25rem; }
+.sv-chart__preview .sv-periods__end-label { font-size: .66rem; }
+.sv-chart__preview .sv-periods__end-dot { width: .6rem; height: .6rem; border-width: 1px; }
+.sv-chart__preview .sv-periods__rows > li[data-highlight] { margin-top: .3rem; }
+/* The highlighted row keeps a bar tall enough to hold its label, even among compact rows. */
+.sv-chart__preview .sv-periods[data-compact] [data-highlight] .sv-periods__track { height: .95rem; }
 .sv-chart__preview .sv-periods__line--events { padding-top: .2rem; }
 .sv-chart__preview .sv-periods__line--events .sv-markers { --sv-marker-step: 1.05rem; margin-bottom: .1rem; }
 .sv-chart__preview .sv-markers__marker { min-width: 1rem; height: 1rem; padding: 0 .2rem; font-size: .55rem; }
@@ -3042,6 +3064,7 @@ h3.sv-target + p, h3:target + p { background: var(--accent-wash); }
   .sv-chart__preview .sv-periods[data-compact] { --sv-periods-label: 5.5rem; }
   .sv-chart__preview .sv-periods__track { height: .8rem; }
   .sv-chart__preview .sv-periods[data-compact] .sv-periods__track { height: .5rem; }
+  .sv-chart__preview .sv-periods[data-compact] [data-highlight] .sv-periods__track { height: .95rem; }
   .sv-chart__preview .sv-key-figures__list { gap: .6rem; margin: 0; }
   .sv-chart__preview .sv-key-figures__item { padding-top: .4rem; }
   .sv-chart__preview .sv-key-figures__value { margin-bottom: .15rem; font-size: 1.6rem; }

@@ -14,6 +14,7 @@ import { componentFigure, isComponentFigure } from './types';
 import type { ComponentFigure, Crux, Fact, Figure, FigureOf, ObservationMark, Series, SeriesLine, Topic } from './types';
 import { featuredSlides, observationGroups } from './walkthrough';
 import { normaliseWithOffsets } from './source-passage';
+import { seriesPanels } from '@/lib/chart/series-chart';
 
 /** A crux states a tension and stops: these keep it to that. */
 const MAX_TENSION_WORDS = 45;
@@ -291,6 +292,20 @@ function seriesErrors(factId: string, series: Series, lastUpdated: string, sourc
     for (const line of reading.lines) {
       if (line.points.some(p => p.value < 0)) errors.push(`${where} reading "${reading.id}" is stacked, but line "${line.name}" has a negative value`);
     }
+  }
+
+  // A reading drawn as panels gives each panel its own value axis, so it owns
+  // its plot, has more than one panel, and draws no single level across them.
+  for (const reading of series.readings) {
+    if (!reading.panels) {
+      for (const line of reading.lines.filter(l => l.panel)) errors.push(`${where} reading "${reading.id}" line "${line.name}" names panel "${line.panel}", but the reading is not drawn as panels`);
+      continue;
+    }
+    if (seriesPanels(reading).length < 2) errors.push(`${where} reading "${reading.id}" is drawn as panels but has one panel; draw it as an ordinary plot`);
+    if (reading.stacked) errors.push(`${where} reading "${reading.id}" is drawn as panels and stacked; choose one`);
+    if (reading.reference) errors.push(`${where} reading "${reading.id}" is drawn as panels, so its reference line would have no one axis to be read against`);
+    if (reading.alongside !== undefined || series.readings.some(r => r.alongside === reading.id)) errors.push(`${where} reading "${reading.id}" is drawn as panels, so no reading can share its plot`);
+    if (series.focus) errors.push(`${where} has a reading drawn as panels and a focus window, whose context strip draws one axis only`);
   }
 
   const seenReadings = new Set<string>();
@@ -696,6 +711,7 @@ function kindErrors(figure: ComponentFigure, where: string, f: Fact, topic: Topi
           if (period.to && comparePeriods(period.to, period.from) < 0) errors.push(`${where} row "${row.label}" has a period that ends before it starts`);
           if (period.category && !ids.includes(period.category)) errors.push(`${where} row "${row.label}" has unknown category "${period.category}"`);
         }
+        if (row.outcome?.category && !ids.includes(row.outcome.category)) errors.push(`${where} row "${row.label}" has an outcome with unknown category "${row.outcome.category}"`);
       }
       for (const event of figure.events) {
         // An axis end of "2026" runs to the end of 2026, as for series coverage.

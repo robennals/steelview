@@ -76,7 +76,7 @@ export function figureCitations(figure: Figure): number[] {
     case 'timeline':
       return [...figure.sources, ...figure.events.flatMap(e => e.sources)];
     case 'periodTimeline':
-      return [...figure.sources, ...figure.rows.flatMap(row => row.periods.flatMap(p => p.sources)), ...figure.events.flatMap(e => e.sources)];
+      return [...figure.sources, ...figure.rows.flatMap(row => [...(row.outcome?.sources ?? []), ...row.periods.flatMap(p => p.sources)]), ...figure.events.flatMap(e => e.sources)];
     case 'map':
     case 'barChart':
     case 'scatterPlot':

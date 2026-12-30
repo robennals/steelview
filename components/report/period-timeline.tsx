@@ -4,7 +4,7 @@ import { MarkerCards, MarkerKey, MarkerLane, groupMarkers, numberMarkers, type M
 import { ReportFigure, SourceCredits } from './figure';
 import { formatDate, slugify } from './format';
 import { MapReadout } from './geo/map-readout';
-import { placePeriodLabels } from './period-layout';
+import { countOutcomes, placeEndLabels, placePeriodLabels } from './period-layout';
 import { colorOf } from './scale';
 import type { NamedColor } from '@/lib/chart/colors';
 import { edgeOf, percentAlong, spanOf, timeTicks, toYear, type TimeSpan } from './time-axis';
@@ -23,8 +23,26 @@ export type Period = {
   sources?: SourceCredit[];
 };
 
+/**
+ * How a row's story ended, for a chart of past cases: "New rulers, 1989".
+ * Drawn as a dot in its category's colour where the row's last bar ends
+ * (none if that bar is still open), with the label written in full beside
+ * it. Rows with outcomes can also be counted by category.
+ */
+export type PeriodOutcome = {
+  /** Written in full beside the row's end, never cut short. */
+  label: string;
+  /** Joins to `categories[].id`: the dot's colour, and the bar the row is counted in. Omit for a row still going, which is not counted. */
+  category?: string;
+  sources?: SourceCredit[];
+};
+
 export type PeriodRow = {
   label: string;
+  /** What came of the row's periods. */
+  outcome?: PeriodOutcome;
+  /** Drawn strong against the quiet rows, with its name in bold: the one row the text is about. */
+  highlight?: boolean;
   /** One line under the label saying what the row's periods add up to: "Found what was hidden, after it lost a war". */
   summary?: string;
   /** Opens under the row on the full figure: what happened in each period and what came of it. Paragraphs split at blank lines. */
@@ -56,6 +74,8 @@ export type PeriodTimelineProps = {
   asOf?: PartialDate;
   /** Column heading for the rows in the table, e.g. "Route" or "Government". */
   rowLabel?: string;
+  /** With row outcomes: names the full figure's second view, which counts the rows by outcome category ("Why they stopped"). */
+  countLabel?: string;
   id?: string;
   title?: string;
   /** A short line under the title: the period, cases or source (see ReportFigure). */
@@ -104,6 +124,7 @@ export function PeriodTimeline({
   to,
   asOf,
   rowLabel = 'Row',
+  countLabel = 'Count',
   id,
   title,
   subtitle,
@@ -122,6 +143,11 @@ export function PeriodTimeline({
   const periodColor = (category: string | undefined) => colorFor.get(category ?? '') ?? colorOf(1);
   const ticks = timeTicks(span, preview ? PREVIEW_TICKS : undefined);
   const markers = numberMarkers(events);
+  // A chart of past cases: each row ends in its outcome, written in full, so
+  // the rows' period labels stay off the graph (the readout and the table
+  // still name them) and the key names only the periods' own categories.
+  const withOutcomes = rows.some(row => row.outcome);
+  const legend = withOutcomes ? categories.filter(c => rows.some(row => row.periods.some(p => p.category === c.id))) : categories;
   const markerAt = markers.map(m => percentAlong(toYear(m.event.date), span));
   // A numbered marker is ~1.4rem wide, and each further character of a
   // group's label ~0.4rem: at a 340px track, ~7% and ~2% of the span.
@@ -178,14 +204,41 @@ export function PeriodTimeline({
             const right = period.to ? percentAlong(toYear(period.to), span) : 100;
             return { period, left, width: Math.max(0.6, right - left), label: period.label ?? '' };
           });
-          const placements = placePeriodLabels(bars.map(bar => ({ left: bar.left, right: bar.left + bar.width, label: bar.label })));
-          const cells = (
-            <>
-              <p className="sv-periods__label-cell sv-periods__row-label">
-                <span className="sv-periods__row-name">{row.label}</span>
-                {row.summary && <span className="sv-periods__row-summary">{row.summary}</span>}
-              </p>
-              <div className="sv-periods__track">
+          const placements = placePeriodLabels(bars.map(bar => ({ left: bar.left, right: bar.left + bar.width, label: withOutcomes ? '' : bar.label })));
+          const spans = bars.map(bar => ({ left: bar.left, right: bar.left + bar.width }));
+          const last = bars.reduce((a, b) => (b.left + b.width >= a.left + a.width ? b : a));
+          const end = last.left + last.width;
+          const start = Math.min(...bars.map(bar => bar.left));
+          const outcome = row.outcome;
+          // One label per placement the row needs, each shown on the track widths it was placed for.
+          const placed = outcome ? placeEndLabels(spans, outcome.label) : [];
+          const endLabels = [...new Set(placed)].map(place => ({ place, tracks: placed.flatMap((p, i) => (p === place ? [i] : [])) }));
+          const lastColor = row.highlight ? 'var(--ink)' : periodColor(last.period.category);
+          const endLabel = (place: string, tracks: number[]) => (
+            <span
+              key={place}
+              className="sv-periods__end-label"
+              data-place={place}
+              {...Object.fromEntries(tracks.map(i => [`data-track-${i}`, '']))}
+              aria-hidden="true"
+              style={{
+                '--sv-period-color': lastColor,
+                ...(place === 'left' ? { right: `${100 - start}%` } : place === 'below' ? {} : place === 'inside' ? { right: `${100 - end}%` } : { left: `${end}%` }),
+              }}
+            >
+              {place === 'below' ? (
+                // On a line of its own the label ends under the row's end; the
+                // space after it gives way first, so a label longer than the
+                // space before the end starts at the track's start instead.
+                <>
+                  <span className="sv-periods__end-text">{outcome?.label}</span>
+                  <span className="sv-periods__end-space" style={{ flexBasis: `${100 - end}%` }} />
+                </>
+              ) : outcome?.label}
+            </span>
+          );
+          const track = (
+            <div className="sv-periods__track">
                 {gridlines}
                 {bars.map((bar, i) => {
                   const readout = `${row.label} — ${bar.label ? `${bar.label}: ` : ''}${periodText(bar.period)}`;
@@ -200,7 +253,7 @@ export function PeriodTimeline({
                       data-region={preview ? undefined : `${baseId}-${r}-${i}`}
                       data-readout={preview ? undefined : readout}
                       data-open={bar.period.to ? undefined : 'true'}
-                      style={{ left: `${bar.left}%`, width: `${bar.width}%`, '--sv-period-color': periodColor(bar.period.category) }}
+                      style={{ left: `${bar.left}%`, width: `${bar.width}%`, '--sv-period-color': row.highlight ? 'var(--ink)' : periodColor(bar.period.category) }}
                     >
                       {placements[i] === 'inside' && <span className="sv-periods__bar-label" aria-hidden="true">{bar.label}</span>}
                     </span>
@@ -211,17 +264,42 @@ export function PeriodTimeline({
                     {bar.label}
                   </span>
                 ))}
+                {outcome && last.period.to && (
+                  <span
+                    className="sv-periods__end-dot"
+                    aria-hidden="true"
+                    style={{ left: `${end}%`, '--sv-period-color': outcome.category ? periodColor(outcome.category) : 'var(--ink-3)' }}
+                  />
+                )}
+                {endLabels.filter(l => l.place !== 'below').map(l => endLabel(l.place, l.tracks))}
               </div>
+          );
+          const cells = (
+            <>
+              <p className="sv-periods__label-cell sv-periods__row-label">
+                <span className="sv-periods__row-name">{row.label}</span>
+                {row.summary && <span className="sv-periods__row-summary">{row.summary}</span>}
+                {outcome && <span className="sv-visually-hidden">{outcome.label}</span>}
+              </p>
+              {outcome ? (
+                // The lane is the track's width, so the label picks its placement by the track's own width.
+                <div className="sv-periods__lane">
+                  {track}
+                  {endLabels.filter(l => l.place === 'below').map(l => endLabel(l.place, l.tracks))}
+                </div>
+              ) : track}
             </>
           );
+          const credits = uniqueCredits([...(outcome?.sources ?? []), ...row.periods.flatMap(p => p.sources ?? [])]);
           return row.detail && !preview ? (
-            <li key={`${row.label}-${r}`} data-row={row.label}>
-              <DetailRow rowClass="sv-periods__line sv-periods__row" summary={cells}>
+            <li key={`${row.label}-${r}`} data-row={row.label} data-highlight={row.highlight || undefined}>
+              <DetailRow rowClass="sv-periods__line sv-periods__row" highlight={row.highlight} summary={cells}>
                 {row.detail.split(/\n\s*\n/).map((paragraph, i) => <p key={i}>{paragraph.trim()}</p>)}
+                {withOutcomes && credits.length > 0 && <p className="sv-periods__detail-sources">{credits.length > 1 ? 'Sources' : 'Source'}: <SourceCredits sources={credits} /></p>}
               </DetailRow>
             </li>
           ) : (
-            <li key={`${row.label}-${r}`} className="sv-periods__line sv-periods__row" data-row={row.label}>{cells}</li>
+            <li key={`${row.label}-${r}`} className="sv-periods__line sv-periods__row" data-row={row.label} data-highlight={row.highlight || undefined}>{cells}</li>
           );
         })}
       </ol>
@@ -246,10 +324,10 @@ export function PeriodTimeline({
   );
 
   const graph = (
-    <div className="sv-periods" data-marker-root="" data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined}>
-      {categories.length > 0 && (
+    <div className="sv-periods" data-marker-root="" data-outcomes={withOutcomes || undefined} data-compact={(preview && rows.length > COMPACT_PREVIEW_ITEMS) || undefined}>
+      {legend.length > 0 && (
         <ul className="sv-chart__legend sv-periods__legend">
-          {categories.map(c => (
+          {legend.map(c => (
             <li key={c.id} className="sv-periods__legend-key">
               <i className="sv-periods__swatch" style={{ '--sv-period-color': periodColor(c.id) }} aria-hidden="true" />
               {c.label}
@@ -290,7 +368,11 @@ export function PeriodTimeline({
           {rows.flatMap((row, r) =>
             row.periods.map((p, i) => (
               <tr key={`${r}-${i}`}>
-                <th scope="row">{row.label}{i === 0 && row.summary && <span className="sv-periods__table-summary">{row.summary}</span>}</th>
+                <th scope="row">
+                  {row.label}
+                  {i === 0 && row.summary && <span className="sv-periods__table-summary">{row.summary}</span>}
+                  {i === 0 && row.outcome && <span className="sv-periods__table-summary">{row.outcome.label}{row.outcome.sources && <SourceCredits sources={row.outcome.sources} />}</span>}
+                </th>
                 <td>
                   {p.label ?? '—'}
                   {p.sources && <SourceCredits sources={p.sources} />}
@@ -315,7 +397,54 @@ export function PeriodTimeline({
 
   return (
     <ReportFigure id={id} title={title} subtitle={subtitle} description={description} sources={sources} note={note} footer={footer} panel={panel} headingLevel={headingLevel} className="sv-period-timeline">
-      <ChartViewToggle label={title ?? 'Periods'} graph={graph} table={table} />
+      {withOutcomes
+        ? <ChartViewToggle label={title ?? 'Periods'} graphLabel="Timeline" graph={graph} alternate={{ label: countLabel, graph: <OutcomeCounts rows={rows} categories={categories} colorOf={periodColor} /> }} table={table} />
+        : <ChartViewToggle label={title ?? 'Periods'} graph={graph} table={table} />}
     </ReportFigure>
+  );
+}
+
+/** Each credit once, in first-cited order: a row's outcome and periods often cite the same source. */
+function uniqueCredits(credits: SourceCredit[]): SourceCredit[] {
+  const seen = new Set<string>();
+  return credits.filter(c => {
+    const key = `${c.label}|${c.number ?? ''}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+/**
+ * The second view of a chart of past cases: how many rows ended in each
+ * outcome category, as bars with every row named, so "why" reads at a glance
+ * where the timeline shows "when". Counted from the rows' own outcomes.
+ */
+function OutcomeCounts({ rows, categories, colorOf }: { rows: PeriodRow[]; categories: PeriodCategory[]; colorOf: (category: string) => string }) {
+  const { counts, uncounted } = countOutcomes(rows, categories.map(c => c.id));
+  const most = Math.max(...counts.map(c => c.rows.length));
+  return (
+    <div className="sv-periods sv-periods__counts">
+      <ol className="sv-periods__count-rows">
+        {counts.map(({ category, rows: names }) => (
+          <li key={category} className="sv-periods__count-row" data-category={category}>
+            <span className="sv-periods__count-name">
+              <i className="sv-periods__end-dot" style={{ '--sv-period-color': colorOf(category) }} aria-hidden="true" />
+              {categories.find(c => c.id === category)?.label}
+            </span>
+            <span className="sv-periods__count-track" aria-hidden="true">
+              <span className="sv-periods__count-bar" style={{ width: `${(names.length / most) * 100}%`, '--sv-period-color': colorOf(category) }} />
+            </span>
+            <span className="sv-periods__count-value">{names.length}</span>
+            <span className="sv-periods__count-rows-named">{names.join(', ')}</span>
+          </li>
+        ))}
+      </ol>
+      {uncounted.length > 0 && (
+        <p className="sv-periods__count-uncounted">
+          Not counted: {uncounted.map(row => (row.outcome ? `${row.label} (${row.outcome.label})` : row.label)).join(', ')}
+        </p>
+      )}
+    </div>
   );
 }

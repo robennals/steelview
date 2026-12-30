@@ -170,8 +170,31 @@ export const seriesCoverageSchema = z.object({
   note: z.string().optional(),
 });
 
+/* ------------------------------------------------- series: stacked panels */
+
+/**
+ * A reading drawn as panels stacked one above another, each with its own
+ * value axis, under one time axis and one set of events: for lines that do not
+ * share a sensible scale, such as a ten-tonne total beside a 400 kg part of
+ * it, where one axis would flatten the small lines along the bottom.
+ */
+const seriesPanelReadingFields = {
+  /** Draw each panel of lines on its own plot, stacked, with its own value axis. */
+  panels: z.boolean().optional(),
+};
+
+const seriesPanelLineFields = {
+  /**
+   * In a reading drawn as panels, the title of the panel this line is drawn
+   * in. Lines naming the same panel share it; a line naming none has a
+   * panel of its own, titled with its name.
+   */
+  panel: z.string().min(1).max(40).optional(),
+};
+
 /** One line on the chart: immigration, emigration and net migration are three. */
 export const seriesLineSchema = z.object({
+  ...seriesPanelLineFields,
   name: z.string().min(1),
   /**
    * This line's source publishes a different range from the series — Brent
@@ -264,6 +287,7 @@ export const seriesReadingSchema = z.object({
    * never negative.
    */
   stacked: z.boolean().optional(),
+  ...seriesPanelReadingFields,
   lines: z.array(seriesLineSchema).min(1),
 });
 
@@ -635,6 +659,8 @@ export const periodTimelineFigureSchema = z.object({
   ...figureBase,
   /** Table heading for the rows: "Measure", "State". */
   rowLabel: z.string().min(1),
+  /** With row outcomes: the name of the full figure's second view, which counts rows by outcome ("Why they stopped"). */
+  countLabel: z.string().min(1).optional(),
   from: partialDate.optional(),
   /** Axis end. Defaults to the topic's `lastUpdated` when any period is open, else the component default. */
   to: partialDate.optional(),
@@ -648,6 +674,18 @@ export const periodTimelineFigureSchema = z.object({
         summary: z.string().min(1).optional(),
         /** Opens under the row: what happened in each period and what came of it. Paragraphs split at blank lines. */
         detail: z.string().min(1).optional(),
+        /**
+         * What came of the row, for a chart of past cases: a dot at the row's
+         * end in its category's colour, and `label` ("New rulers, 1989")
+         * written in full beside it. Omit `category` for a row still going.
+         */
+        outcome: z.object({
+          label: z.string().min(1),
+          category: slugId.optional(),
+          ...citationFields,
+        }).superRefine(citationRule({ required: false })).transform(toSources).optional(),
+        /** The one row the text is about: drawn dark and set apart. */
+        highlight: z.boolean().optional(),
         periods: z
           .array(
             z.object({

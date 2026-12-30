@@ -981,6 +981,18 @@ total against the per-head figure, not the per-head figure against something
 measured in another year. More than two measures, or two that are only loosely
 related, stay separate views behind the switch.
 
+**Stacked panels for lines that share no sensible scale.** When some lines
+are a hundred times others, as 440 kg of 60% uranium is beside a ten-tonne
+total, one axis flattens the small lines along the bottom. Give the reading
+`panels: true`: each line is drawn in a panel of its own, stacked one above
+another, each with its own value axis, under one time axis and one set of
+events, whose names sit once above the top panel and whose lines run down
+through all of them. Lines naming the same `panel` share one, titled with
+that name; a line naming none is titled with its own name. The full chart
+lets the reader choose which panels to show. Panels are for parts or
+companions of one measure in one unit; two units are a reading drawn
+`alongside`. A panelled reading has no `reference` and no reading alongside.
+
 **Several readings, one chart, a "Show as" switch.** A `series` carries one
 or more `readings`: the same data counted in people and as a share of the
 population, in money and in real terms, as a number and as a rate. A raw
@@ -1136,7 +1148,7 @@ is the file's name.
 | `dataTable` | a sortable table, or its rows as cards with `layout`; a cell may be `{ value, sources }` to footnote it; a column may be `format: date`. Up to 15 rows show in full; a longer table shows its first 10 in its default order, then "Show all N rows". More than three columns run past the text column on a wide screen (`width: wide`, the default there; `width: text` keeps it in the column) |
 | `keyFigures` | one to six headline numbers, each with a `period` and its own `source` (or `sources`); `qualifier: more than` for a bound |
 | `timeline` | dated events in `categories`, each with its own `source` (or `sources`); a date may be a decade (`1850s`) or a circa year (`c. 1888`) |
-| `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks |
+| `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks. With a row `outcome` it is a chart of past cases ([below](#past-cases)) |
 | `map` | one dataset over a preset's areas, drawn both in real shapes and as tiles from one legend, with a Map / Tiles / Table switch; shaded by a number or by a category. `preset: us-states`, `europe`, `uk-regions` or `world`; `default: map` (the default) or `tiles` picks the view shown first, which is also what a reader without JavaScript sees beside the table. Optional enlarged `insets` for the real-shape view, for a single small area a reader must see at once; both views already zoom to an area when it is clicked, so a world map needs none. See "A map draws every area twice" below |
 | `tileMap`, `geoMap` | older spellings of `map`, still accepted: `tileMap` with `map: us-states`, `europe-countries` or `uk-regions` is a `map` with `default: tiles`; `geoMap` with `regions: world`, `europe` or `uk-itl1` is a `map` with `default: map` (`uk-itl1` is `uk-regions`). New figures use `map` |
 | `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail` |
@@ -1149,6 +1161,39 @@ is the file's name.
 | `pullQuote` | one quote set apart |
 | `claimCheck` | a well-known claim, quoted, set against the evidence, with a link to the chart that sets it out |
 | `caveatList` | what the figures above do not show |
+
+<a id="past-cases"></a>
+**Past cases in different countries, and what came of each, are a
+`periodTimeline` with outcomes.** Give each row an `outcome`: a `label` that
+names what happened and when ("New rulers, 1989"), a `category` from
+`categories`, and its `sources`. The row's bars show the years of the work; the
+last one ends in a dot in the category's colour, with the label written in full
+beside it — never cut short. If there is no room right of the bar, the label
+goes inside the bar's end, left of the row's start, or on a line of its own, at
+every screen width. For a case still going, leave its last period open and its
+outcome without a `category` ("Never given up"); `highlight: true` draws the
+row the text is about dark, set apart. With outcomes, period labels stay off
+the bars (the readout and table keep them) and the key lists only the periods'
+categories. The full chart adds a second view, named by `countLabel` ("Why
+they stopped"), counting the rows in each category, every row named, from the
+outcomes themselves; rows without a category are listed as not counted. Order
+the rows so the point shows: grouped by category, the highlighted case last.
+A row's `detail` opens under it on the full chart, with its sources.
+
+```yaml
+countLabel: Why they stopped
+rows:
+  - label: Libya
+    detail: In December 2003 Gaddafi gave up Libya's weapons programs…
+    outcome: {label: "Sanctions, then a deal, 2003", category: sanctions-deal, sources: [9]}
+    periods:
+      - {from: '1970', to: 2003-12, category: program, label: Weapons work}
+  - label: Iran
+    highlight: true
+    outcome: {label: Never given up, sources: [16]}
+    periods:
+      - {from: '1984', category: program, label: Restarted 1984}
+```
 
 Every component figure takes `id`, `title`, a one-sentence `description` (the
 visible orientation and the screen-reader text), `sources`, an optional `note`

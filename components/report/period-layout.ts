@@ -58,3 +58,71 @@ export function placePeriodLabels(bars: PeriodBar[]): LabelPlacement[] {
     return 'omitted';
   });
 }
+
+/** Where a row's outcome label goes: just `right` of the row's last bar, `inside` that bar's end, `left` of the row's first bar, or `below` the bars on a line of its own. */
+export type EndPlacement = 'right' | 'inside' | 'left' | 'below';
+
+/**
+ * The track widths, in pixels, an outcome label is placed for. The row
+ * carries a placement for each, and the track picks the one for the widest
+ * of these it is at least as wide as (a container query), so a label placed
+ * for a 200px phone track wraps below while a desktop track keeps it beside
+ * the bar. Below the narrowest, the narrowest's placement applies and a
+ * label set below may wrap.
+ */
+export const END_LABEL_TRACKS = [200, 300, 440, 640] as const;
+
+/** ~6.3px a character at the label's 12px semibold (measured nearer 5.9); a preview sets it smaller, so this errs wide. */
+const END_CHAR_PX = 6.3;
+/** The outcome dot and the gap between it and the label. */
+const END_DOT_PX = 14;
+
+/**
+ * Where one row's outcome label goes on a track `trackPx` wide, from the
+ * row's bars alone (0–100 along the axis). It never overlaps a bar or other
+ * text: the row's own period labels are not drawn when rows have outcomes,
+ * so the only things on a row are its bars and this label.
+ *
+ * In order of preference: right of the last bar's end, where the dot is, if
+ * the axis has room; inside the last bar, ending at its end, if the bar is
+ * long enough and no other bar lies there; left of the first bar's start; and
+ * else below the bars.
+ */
+export function placeEndLabel(bars: Array<{ left: number; right: number }>, label: string, trackPx: number): EndPlacement {
+  const width = endLabelWidth(label, trackPx);
+  const end = Math.max(...bars.map(b => b.right));
+  const start = Math.min(...bars.map(b => b.left));
+  if (end + width <= 100) return 'right';
+  const last = bars.find(b => b.right === end)!;
+  const others = bars.filter(b => b !== last);
+  if (last.right - last.left >= width && !others.some(b => b.right > end - width && b.left < end)) return 'inside';
+  if (start - width >= 0) return 'left';
+  return 'below';
+}
+
+/** The share of a `trackPx` track (0–100) an outcome label takes, with its dot and gap. */
+export function endLabelWidth(label: string, trackPx: number) {
+  return ((label.length * END_CHAR_PX + END_DOT_PX) / trackPx) * 100;
+}
+
+/** A row's outcome label placed for each of END_LABEL_TRACKS, narrowest first. */
+export function placeEndLabels(bars: Array<{ left: number; right: number }>, label: string): EndPlacement[] {
+  return END_LABEL_TRACKS.map(px => placeEndLabel(bars, label, px));
+}
+
+/**
+ * How many rows ended in each outcome category, for the count view: most
+ * first, ties in the categories' order, and only categories some row ended
+ * in. Rows whose outcome names no category, or that have none, are not
+ * counted, and are returned in `uncounted` so the view can say so.
+ */
+export function countOutcomes<R extends { label: string; outcome?: { category?: string } }>(
+  rows: R[],
+  categoryIds: string[],
+): { counts: Array<{ category: string; rows: string[] }>; uncounted: R[] } {
+  const counts = categoryIds
+    .map(category => ({ category, rows: rows.filter(r => r.outcome?.category === category).map(r => r.label) }))
+    .filter(c => c.rows.length > 0)
+    .sort((a, b) => b.rows.length - a.rows.length);
+  return { counts, uncounted: rows.filter(r => !r.outcome?.category) };
+}
