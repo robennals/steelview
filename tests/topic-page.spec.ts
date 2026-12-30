@@ -95,6 +95,11 @@ test('a viewpoint names who holds it, and the line opens their words without ope
   const sheet = page.getByRole('dialog', { name: await viewpoint.locator('.sv-row__title').innerText() });
   await expect(sheet.locator('.sv-source').first()).toBeVisible();
   await expect(sheet.getByRole('link', { name: 'Read where they said it' }).first()).toHaveAttribute('href', /^https:/);
+  await sheet.getByRole('button', { name: 'Close' }).click();
+  await expect(sheet).toBeHidden();
+  await expect(viewpoint).not.toHaveAttribute('data-open', 'true');
+  await byline.click();
+  await expect(sheet).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(sheet).toBeHidden();
   await expect(viewpoint).not.toHaveAttribute('data-open', 'true');
