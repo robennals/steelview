@@ -2,7 +2,7 @@
 name: Iran will improve if we stay out of the way
 draft: ai
 ---
-Iran's own people are its best hope for a better government. They are well schooled and vote for moderates when they can. They keep pressing their rulers for change, and US pressure has set them back. So the US should lift its sanctions and leave Iran's future to Iranians.
+Iran's own people are its best hope for a better government. They are well schooled and vote for moderates when they can. They keep pressing their rulers for change, and US pressure has set them back. So the US should ease its sanctions through talks and stop trying to change Iran's government.
 
 ### Iranians are healthier and better schooled than people in most countries
 
@@ -12,7 +12,7 @@ Schooling alone doesn't bring freedom. Saudi adults have even more of it. But tw
 
 Iran is not rich, though. Its income per head is about the median country's, and it has fallen since 2010.
 
-### When allowed a real choice, Iranians keep electing moderates
+### Iranians have elected moderates in most presidential elections since 1997
 
 Iranians can only vote for candidates the Guardian Council approves. In 1997 it let 4 of 238 run. Within that narrow choice, reformists and moderates won five of the last eight presidential elections.
 
@@ -50,12 +50,10 @@ The pattern has an exception. Iran's rating rose from 2012 to 2016 under the tou
 
 Each fall came with crackdowns at home too, so the ratings can't show how much US pressure caused. But two economists found that sanctions shrank the middle class that drives reform.
 
-### So the US should lift sanctions and let Iranians lead
+### So the US should ease sanctions through diplomacy, and stop trying to change Iran's government
 
-The US should lift its economic sanctions on Iran. It should not tie that relief to how Iran treats its people.
-
-Tying relief to rights hands Iran's hardliners a veto, and ordinary Iranians pay for every delay. When the nuclear deal eased sanctions in 2016, Iran's economy grew nearly 9%. When the US left the deal, it shrank two years running.
+The US should ease its sanctions on Iran through talks with Iran's rulers. It has done so before. When the nuclear deal eased sanctions in 2016, Iran's economy grew nearly 9%. When the US left the deal, it shrank two years running.
 
 More money may help Iran's rulers pay for repression. We accept that risk. Decades of broad sanctions have hurt Iranians but done little to change their rulers' aims.
 
-Change in Iran is for Iranians to make. A nuclear deal can still be made, but sanctions should not be kept to press Iran on how it governs.
+The US should also stop trying to change Iran's government. Iranians already press their rulers for change. Change in Iran is for Iranians to make.

@@ -295,7 +295,7 @@ cards:
         - 'Sanctions did help bring Iran to the 2015 deal (crs-2019-oil-exports-halved-before-iran-accepted-deal), and Fuhrmann notes sanctions deter programs from starting. "Slowed" grants both.'
         - '"Twenty years" counts from the first UN sanctions over enrichment in 2006; the topic has no quote for that date, so it is plain prose.'
 
-  - heading: Iran's rulers have never given up the program, and are unlikely to
+  - heading: Iran is unlikely to give up its nuclear program unless forced
     visual:
       cite: "#chart-what-ended-nuclear-programmes/every-end-followed-a-big-change,iran-program-outlasted-pressure"
       kind: periodTimeline
@@ -363,26 +363,23 @@ cards:
             highlight:
               - According to Iran's constitution, the president has limited say on foreign policy matters; it is the Supreme Leader who has the greatest influence.
               - 'Khamenei now makes decisions on the foreign policy issues of most importance to the United States: the nuclear issue'
-      - phrase: In 2011 Supreme Leader Ali Khamenei criticized Gaddafi for handing his nuclear equipment to the West
-        claim: In 2011 Iran's Supreme Leader criticized Gaddafi for handing Libya's nuclear equipment to the West.
+      - phrase: By June 2026 its new Supreme Leader had barred Iran's negotiators from discussing it with the US
+        claim: By June 2026 Iran's new Supreme Leader had barred its negotiators from discussing the nuclear program with the US.
         quotes:
-          - id: critical-threats-2011-khamenei-gaddafi-lesson
-            highlight: with the West's simple and hollow threats, he [Qaddafi] assembled his nuclear facilities and delivered it to the Westerners
-      - phrase: He praised Iran for adding to its own "every year"
-        claim: In 2011 Iran's Supreme Leader praised its rulers for adding to their nuclear capacity every year.
-        quotes:
-          - id: critical-threats-2011-khamenei-gaddafi-lesson
-            highlight: the authorities of the country not only abstained from making withdrawals in the face of threats and sanctions, but added to their nuclear capacities every year despite deeds of the enemy
+          - id: isw-2026-mojtaba-barred-nuclear-talks-frozen-funds-first
+            highlight:
+              - Supreme Leader Mojtaba Khamenei’s red lines
+              - The Assembly of Experts statement also reiterated that Mojtaba barred negotiators from discussing Iran’s nuclear program with the United States.
     verification:
       status: verified
-      textHash: "9e0e211dcbef"
+      textHash: "52a3407c843f"
       checkedAt: 2026-12-30
       notes:
         - 'Researched for this rewrite (step 6 had not been vetted). Who argues it: Netanyahu most directly ("only one way to remove this threat once and for all: overthrow the regime in Iran", October 2026); Goli Ameri ("As long as the clerical structure remains, the bomb remains"); Reza Pahlavi (a free Iran would mean "No more nuclear threats"). Trump told Iranians to "take over your government" in February 2026, but in April said regime change "has occurred". Graham hopes for regime change but doesn''t tie the nuclear danger to it. FDD''s Stricker and JINSA''s Ruhe and Wald, holders of steps 1–5, don''t argue this step: a partial overlap, recorded in their differs notes.'
         - 'Visual (30 December): a new period timeline, what-ended-nuclear-programmes. One row per state that gave up weapons work (Bleek''s six that launched programs and stopped, South Africa, and Taiwan, Argentina and Sweden, which he codes as exploring), each bar ending in a coloured stretch for the event that came before the end: new rulers (South Africa, Brazil, Argentina), an ally''s pressure (South Korea, Taiwan), a lost war (Iraq), sanctions then a deal (Libya), a treaty (Sweden), a strike (Syria). Yugoslavia has no such event. Iran''s bar runs from 1984, through "UN sanctions on Iran", "Iran deal in force" and "Strikes on Iran" (labelled on the plot), and is still open. The old Bleek chart stays for the Libya link.'
-        - 'Weak step. The evidence supports "programs ended for good more often after rulers changed" and "Iran''s rulers have never stopped". It does not show "only". Against it: Libya (Gaddafi, 2003) and Iraq (Saddam, 1991) gave up programs under the same rulers, as did South Korea and Taiwan under US pressure; South Africa''s bombs were dismantled by the apartheid government itself, before the handover. Review of 29 December: the text now concedes that Iraq, Libya and South Africa''s apartheid government ended programs under the same rulers, and answers with Khamenei''s 2011 lesson from Libya. South Korea and Taiwan are left out: Bleek dates their ends near changes of leader, and no quote here says US pressure ended them. Suggested wording for the editor: "Iran''s rulers have never given up the bomb, and are unlikely to."'
+        - 'Heading changed by the editor (from "Iran''s rulers have never given up the program, and are unlikely to"). The editor proposed "…give up nuclear weapons unless forced"; Iran has no weapons, so it reads "its nuclear program". Against it: new rulers (South Africa, Brazil, Argentina) and a treaty (Sweden) ended programs without force, and force has not ended Iran''s. The text names every route and answers that Iran''s program has outlasted sanctions, a deal and strikes; the heading claims only that Iran will not give it up unprompted, not that force will work.'
+        - 'Editor''s direction (29 December): Khamenei''s 2011 lesson from Libya is cut, since he was killed in the February 2026 strikes. In its place, a point about Iran''s rulers now: by June 2026 his successor had barred negotiators from discussing the program with the US (ISW, reporting the Assembly of Experts'' statement of 28 June). Not in the text: in September 2026 President Pezeshkian offered to dilute the 60% stock and lower enrichment, and hardliners moved to impeach the foreign minister (quotes/iran-international-2026-hardliners-attack-pezeshkian-dilution-offer); the conclusion concedes the dilution offer.'
         - 'Argentina: Goldemberg says there are "no clear indications" Buenos Aires meant to build a weapon; Bleek codes it as exploring until 1990. The text says only that both governments agreed to ban nuclear weapons.'
-        - 'Khamenei''s 2011 words are a translation (Critical Threats, AEI). His speech came as NATO was intervening in Libya.'
         - 'Editor''s direction (31 December): the card now says outright what came before each country gave up its work (new rulers, US pressure, a lost war, a strike, sanctions and a deal), from the chart''s own sources, concedes Sweden and Yugoslavia, and ends that Iran has outlasted all of it. "Mostly" because Sweden (a treaty) and Yugoslavia (unknown) fit none of the three. Argentina''s weapons intent is doubted (Carasales, Goldemberg); the text says only that new rulers came first. Dropped: the 1984 restart, the reformist presidents and South Africa''s fear of a Black-led government, which the chart rows still give.'
 
   - heading: So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone

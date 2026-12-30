@@ -34,7 +34,6 @@ series:
       unit: percent
       valueLabel: '% of respondents, CISSM landline phone poll'
       valuesFrom: 'CISSM trend tables, October 2025, Q48'
-      reference: {value: 50, label: 'Half of those asked'}
       note: >-
         CISSM asks: "Regarding Iran's nuclear program, please tell me which of the following courses of action you prefer for Iran". The rest volunteered "depends" or gave no answer.
       lines:

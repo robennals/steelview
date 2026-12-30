@@ -68,7 +68,7 @@ summary:
 cards:
   - heading: Iran's program grew after attacks, and stayed in check under the 2015 deal
     visual:
-      cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance,enrichment-stepped-up-after-attacks"
+      cite: "#chart-irans-enriched-uranium-stock/enrichment-stepped-up-after-attacks,deal-era-compliance"
       kind: series
       title: "Iran's enriched-uranium stock"
     citations:
@@ -386,7 +386,7 @@ cards:
         - 'Gas has fallen back a long way: $2.94 before the war, $4.50 at the May peak, $3.32 in the week to 28 December. The text says it is "still higher", which is true but small; it no longer says over a dollar more.'
         - 'Left out: these costs are a small fraction of Iraq''s (extra chart war-costs-for-scale); and the US casualty series in charts/ still stops at 28 October.'
         - 'Scale (2026-12-30): not added. The only ready comparators (extra-charts war-costs-for-scale, us-deaths-earlier-wars) set 25 deaths against 4,418 in Iraq and $47 billion against $815 billion, which would argue against this card.'
-  - heading: Toppling a government by force has rarely left a country freer or friendlier
+  - heading: Toppling a government by force has rarely led to a freer government
     visual:
       cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,negotiated-endings-did-best"
       kind: barChart
@@ -397,20 +397,15 @@ cards:
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
             highlight: U.S. President Donald Trump’s initial hopes of toppling the Islamic Republic
-      - phrase: One study found that changing a country's government from outside damages relations with the country that did it more often than it improves them
-        claim: A study found that regime change imposed from outside damages relations with the intervener more often than it improves them.
-        quotes:
-          - id: belfer-2016-regime-change-damages-relations
-            highlight: FIRC damages relations between intervener and target state more often than it improves them.
     verification:
       status: verified
-      textHash: "6738d855600f"
+      textHash: "84ada9648a1d"
       checkedAt: 2026-12-30
       notes:
         - 'Visual: the how-autocracies-ended bar chart (also on "Guide Iran to reform"). Its bars show the three bullets: foreign invasion or imposition 2 of 10 clearly better on V-Dem (row detail), coups and civil wars lower, insiders'' reforms and elections highest on GWF''s measure.'
-        - 'The evidence is about governments brought down by force, not bombing as such. The heading says "bombing"; the text applies it to this war through the President''s aim of toppling Iran''s rulers. The editor may prefer "Using force on a country has rarely left it freer or friendlier".'
+        - 'The evidence is about governments brought down by force, not bombing as such. The text applies it to this war through the President''s aim of toppling Iran''s rulers.'
         - 'Concession: ten cases is a small group (the chart''s own subtlety). Left out: Germany and Japan, which fall before the data begin in 1946, and air power''s coercion record (extra chart air-power), which is about a different question.'
-        - '"Friendlier" (2026-12-30): no chartable numbers found. Downes and O''Rourke (2016) is paywalled; the H-Diplo review by Hashimoto (2017) says its estimated effects on later disputes are "substantively small", "from one-half to two percentage points per year", and that FIRC "has virtually no effect on intervener-target conflict". A review of Downes''s Catastrophic Success (Willard-Foster, H-Diplo 2021) reports "no significant effect" overall, though leadership changes "more than double the risk of a dispute". The fair reading is that force did not make countries friendlier, not that it made them hostile. Recommended heading: cut "or friendlier".'
+        - 'Heading changed by the editor (29 December), from "…rarely left a country freer or friendlier". The editor proposed "rarely led to a better government". The chart measures only democracy (V-Dem''s electoral democracy index ten years on, and GWF''s "followed by democracy"), not how well a country is governed, so "freer" is used. "Friendlier" is dropped with its study (Downes and O''Rourke via Belfer 2016), whose reviews find the effect on relations small.'
   - heading: So the US should end the war and lift the blockade, deal or no deal
     citations:
       - phrase: Only inspectors can find Iran's 60% uranium, and none has checked it since June 2025

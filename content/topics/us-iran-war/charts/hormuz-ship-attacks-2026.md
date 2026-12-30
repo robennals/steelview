@@ -11,7 +11,7 @@ sources:
   - isw-2026-ship-attacks-pressure-on-us                      # 9
 series:
   title: 'Attacks on ships around the Strait of Hormuz'
-  subtitle: 'Each month of 2026, against the worst month of the 1980s Tanker War'
+  subtitle: 'Attacks on merchant ships each month of 2026, as confirmed by JMIC'
   description: >-
     The number of attacks on merchant ships in the Persian Gulf, the Strait of Hormuz, the Gulf of Oman and the Arabian Sea in each month from March to November 2026, as the Joint Maritime Information Center (JMIC) confirmed them. The line across the plot is the Tanker War's worst month, December 1987, when Iran and Iraq made 34 attacks on shipping between them. In April 1988 the US and Iran fought each other at sea.
   periodLabel: Month
@@ -33,11 +33,11 @@ series:
       source: 6
     - period: '2026-09-01'
       label: 'US strikes Iranian tankers'
+      onCard: 'US strikes tankers'
       source: 7
     - period: '2026-10-29'
       label: 'US tells allies to prepare for new strikes'
       note: 'US officials told allies to prepare for possible renewed strikes on Iran after the midterm elections, and for Iran to strike back at them.'
-      onCard: 'US warns of strikes'
       source: 8
   source: soundingmaps-2026-hormuz-attacks-by-month
   readings:
@@ -45,9 +45,8 @@ series:
       label: 'Attacks on merchant ships'
       unit: count
       valueLabel: 'Attacks on merchant ships in the month'
-      reference: {value: 34, label: 'Tanker War peak month, Dec 1987'}
       note: >-
-        The reference line is Cordesman and Wagner's count of attacks on shipping by Iran and Iraq together in December 1987, the Tanker War's peak month. It covers the whole Gulf, a smaller area than the 2026 count. A 1980s count and the JMIC's are made differently, so the comparison is of scale, not exact.
+        The Tanker War comparison in the observations is Cordesman and Wagner's count of attacks on shipping by Iran and Iraq together in December 1987, the Tanker War's peak month. It covers the whole Gulf, a smaller area than the 2026 count. A 1980s count and the JMIC's are made differently, so the comparison is of scale, not exact.
       lines:
         - name: 'Attacks confirmed by JMIC'
           points: [{period: '2026-03', value: 15}, {period: '2026-04', value: 7}, {period: '2026-05', value: 6}, {period: '2026-06', value: 4}, {period: '2026-07', value: 11}, {period: '2026-08', value: 13}, {period: '2026-09', value: 13}, {period: '2026-10', value: 34}, {period: '2026-11', value: 29}]

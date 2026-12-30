@@ -158,7 +158,7 @@ cards:
       notes:
         - 'Like with like (PR #138 decision 5): every count is on V-Dem''s "clearly better ten years on" measure, read from the chart''s rows: coups 4 of 74 scored, civil wars 1 of 17, invasions 2 of 10, so 7 of 101 (104 toppled); uprisings 13 of 38; election endings 16 of 59.'
         - 'Not answered: research that reform from within also usually fails (Wilson et al. 2023) is in no quote yet. The measure is democracy; the editor prefers "better government". Review (2026-12-29): the text now says the counts measure only democracy, and that uprisings beat election endings only on the V-Dem measure.'
-  - heading: Pressure and rewards for checkable steps have brought improvements, in Iran too
+  - heading: Pressure and rewards have won real gains from dictatorships, Iran included
     visual:
       cite: "#chart-ihrngo-executions-series/drug-law-fall-reversed"
       kind: series
@@ -196,9 +196,10 @@ cards:
             highlight: Human rights activists identified 490 new political prisoners
     verification:
       status: verified
-      textHash: "5e2797c484ee"
+      textHash: "3be048aa8a58"
       checkedAt: 2026-12-30
       notes:
+        - 'Heading simplified at the editor''s request (29 December), from "Pressure and rewards for checkable steps have brought improvements, in Iran too". The gains are Belarus''s and Cuba''s prisoner releases and Iran''s fall in drug executions after 2017; the text concedes each can be undone.'
         - 'Carried over from PR #138''s card 6; the visual is now IHRNGO''s executions by year, with the 2017 drug-law change marked and the reversal after 2021 visible.'
         - 'Visual fix (2026-12-30): the chart now splits IHRNGO''s executions into drug crimes and the rest, 2010–2025 (drug counts from its 2025 report''s chart, whose labels average 403 for 2010–17 and 26 for 2018–20 as its text says). Drug executions fall from 231 in 2017 to 24 in 2018 while the rest hold near 250, and the amendment''s three years of effect are shaded on the card. Belarus and Cuba stay in the text with their quotes; the chart shows only Iran.'
   - heading: So reward Iran's rulers for each step toward treating their people better

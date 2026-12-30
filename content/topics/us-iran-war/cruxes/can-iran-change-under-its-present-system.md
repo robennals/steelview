@@ -9,5 +9,5 @@ positions:
   - viewpoint: regime-change
     holds: "Iran was governed better and less harshly a decade ago under the same system, so its rulers can change course."
   - viewpoint: stay-out
-    holds: "Iranians keep electing moderates and pressing their rulers, and that pressure has already eased enforcement of the hijab rules."
+    holds: "Iranians have elected moderates in most presidential elections and keep pressing their rulers. That pressure has already eased enforcement of the hijab rules."
 ---

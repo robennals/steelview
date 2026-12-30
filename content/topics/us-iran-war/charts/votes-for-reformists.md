@@ -29,7 +29,6 @@ comparison:
   unit: percent
   valueLabel: '% of votes cast for reformist or moderate candidates'
   domainMax: 100
-  reference: {value: 50, label: 'Over 50% wins'}
   notATimeSeries: >-
     Each bar is a separate election, each with its own field of candidates vetted by the Guardian Council. The chart asks whether a reformist or moderate was allowed to run and won each one, not how one quantity moved over time.
   sources: [1, 2, 3, 4, 5, 6, 7, 9]

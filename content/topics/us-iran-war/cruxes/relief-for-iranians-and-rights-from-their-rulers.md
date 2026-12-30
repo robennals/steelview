@@ -5,7 +5,7 @@ kind: tradeoff
 divides: [stay-out, regime-change]
 positions:
   - viewpoint: stay-out
-    holds: "Tying relief to rights hands Iran's hardliners a veto, and ordinary Iranians pay for every delay."
+    holds: "Easing sanctions through talks helps ordinary Iranians now. Iran's economy grew nearly 9% when the 2015 deal eased them."
   - viewpoint: regime-change
     holds: "Freed prisoners and ended executions are worth the wait, since they keep alive the people most likely to push for change."
 ---

@@ -60,15 +60,13 @@ Drivers paid at the pump as well. The price of gas rose by about half by May. It
 
 The Pentagon puts the war's cost at $47.1 billion, nearly twice its figure in April. Congress's budget office expects each further month of fighting to add $2–3 billion.
 
-### Toppling a government by force has rarely left a country freer or friendlier
+### Toppling a government by force has rarely led to a freer government
 
-The President hoped this war would topple Iran's rulers. But ending a dictatorship by force has rarely left the country freer:
+The President hoped this war would topple Iran's rulers. But ending a dictatorship by force has rarely led to a freer one:
 
 - **Invasions.** Of 10 dictatorships ended by invasion or by a government imposed from abroad from 1946 to 2010, only 2 were clearly more democratic ten years later.
 - **Coups and civil wars.** Dictatorships ended these ways did even worse.
 - **From within.** Those that ended through elections or reforms by insiders did best.
-
-Force hasn't made countries friendlier either. One study found that changing a country's government from outside damages relations with the country that did it more often than it improves them.
 
 Yes, ten cases are few to judge by. But every kind of ending by force did badly.
 

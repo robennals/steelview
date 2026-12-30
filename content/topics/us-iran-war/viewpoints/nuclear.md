@@ -50,7 +50,7 @@ But the deal let Iran keep enriching. Its cap on enrichment would have ended aft
 
 The agreement Iran signed in June 2026 broke down within a month. It got inspectors into none of Iran's enrichment plants.
 
-### Iran's rulers have never given up the program, and are unlikely to
+### Iran is unlikely to give up its nuclear program unless forced
 
 Countries that gave up the bomb mostly did so after war, pressure or new rulers. New rulers came first in South Africa, Brazil and Argentina. US pressure ended South Korea's and Taiwan's work.
 
@@ -58,7 +58,7 @@ Losing a war ended Iraq's program in 1991. Syria stopped after Israel bombed its
 
 Yes, Sweden stopped when it signed the treaty against the spread of nuclear weapons, and nobody knows why Yugoslavia stopped. But Iran's program has outlasted sanctions, a deal and strikes.
 
-Iran's Supreme Leader decides on the program. In 2011 Supreme Leader Ali Khamenei criticized Gaddafi for handing his nuclear equipment to the West. He praised Iran for adding to its own "every year". So Iran's rulers are unlikely to give the program up unless they are forced to.
+Iran's Supreme Leader decides on the program. By June 2026 its new Supreme Leader had barred Iran's negotiators from discussing it with the US.
 
 ### So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
 

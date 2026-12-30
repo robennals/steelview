@@ -23,99 +23,91 @@ figure:
   title: What came before states gave up the bomb
   subtitle: Weapons work by state, and the event before it stopped, 1945–2026
   description: >-
-    Each bar is a state's work toward nuclear weapons; its coloured end is the big event that came before the work stopped. The states are the six that Bleek codes as launching a weapons program and then stopping (Syria, Iraq, Libya, Brazil, South Korea and Yugoslavia), South Africa, which built bombs and gave them up, and three states he codes as only exploring whose cases are often cited: Taiwan, Argentina and Sweden. Iran is the one state whose program is still open. The bars use Bleek's years, from when a state began pursuing a weapon (or exploring, for Taiwan, Argentina and Sweden) to when it stopped. The other eleven states that explored and stopped without launching a program, and Ukraine, Belarus and Kazakhstan, which inherited Soviet weapons, are left out.
+    Each bar is a state's work toward nuclear weapons. Its dot is where the work stopped, coloured and named for the big event that came just before. The states are the six that Bleek codes as launching a weapons program and then stopping (Syria, Iraq, Libya, Brazil, South Korea and Yugoslavia), South Africa, which built bombs and gave them up, and three states he codes as only exploring whose cases are often cited: Taiwan, Argentina and Sweden. Iran, last, is the one state whose program is still open. The bars use Bleek's years, from when a state began pursuing a weapon (or exploring, for Taiwan, Argentina and Sweden) to when it stopped. The other eleven states that explored and stopped without launching a program, and Ukraine, Belarus and Kazakhstan, which inherited Soviet weapons, are left out.
   rowLabel: State
+  countLabel: Why they stopped
   from: '1945'
   categories:
     - {id: program, label: Weapons work, color: grey}
-    - {id: new-rulers, label: After new rulers}
-    - {id: ally-pressure, label: "After an ally's pressure"}
-    - {id: lost-war, label: After losing a war}
-    - {id: sanctions-deal, label: After sanctions and a deal}
-    - {id: treaty, label: After joining a treaty}
-    - {id: strike, label: After a strike}
+    - {id: new-rulers, label: New rulers}
+    - {id: ally-pressure, label: "An ally's pressure"}
+    - {id: lost-war, label: Lost a war}
+    - {id: sanctions-deal, label: "Sanctions, then a deal"}
+    - {id: treaty, label: Joined a treaty}
+    - {id: strike, label: A strike}
+    - {id: unknown, label: No known cause, color: grey}
   sources: [1]
   rows:
-    - label: Iran
-      summary: Never given up; struck 2025
-      detail: >-
-        The Shah's program halted after the 1979 revolution, when construction of all nuclear plants stopped. In 1984 Ali Khamenei, then president and now Supreme Leader, got approval to restart it. It went on under UN sanctions from 2006 and under the 2015 deal's limits. Since the 2025 strikes US and Iranian officials say Iran has not resumed enriching, but Iran's president has vowed to rebuild "with greater strength".
-      periods:
-        - {from: '1974', to: 1979-07, category: program, label: "Shah's program", sources: [1, 12]}
-        - {from: '1984', to: 2025-06-13, category: program, label: Restarted 1984, sources: [12]}
-        - {from: 2025-06-13, category: strike, label: Struck, sources: [16, 17, 18]}
     - label: South Africa
-      summary: New leader de Klerk, 1989
       detail: >-
         F. W. de Klerk took power in September 1989. In 1991 South Africa shut its enrichment plant and test site. The Council on Foreign Relations suggests the apartheid government feared a democratic Black government would inherit its bombs.
+      outcome: {label: "New leader, 1989", category: new-rulers, sources: [2]}
       periods:
-        - {from: '1974', to: 1989-09, category: program, label: Weapons work}
-        - {from: 1989-09, to: '1991', category: new-rulers, label: de Klerk, sources: [2]}
+        - {from: '1974', to: '1991', category: program, label: Weapons work}
     - label: Brazil
-      summary: Military rule ended, 1985
       detail: >-
         Brazil's military government kept the option of a bomb open until it lost power in 1985. Civilian governments in Brazil and Argentina then agreed in 1991 to ban nuclear weapons.
+      outcome: {label: "New rulers, 1985", category: new-rulers, sources: [3]}
       periods:
-        - {from: '1975', to: '1985', category: program, label: Weapons work}
-        - {from: '1985', to: '1990', category: new-rulers, label: Civilian rule, sources: [3]}
+        - {from: '1975', to: '1990', category: program, label: Weapons work}
     - label: Argentina
-      summary: Civilian rule from 1983; experts doubt it sought a bomb
       detail: >-
         Raúl Alfonsín, a civilian, took office in December 1983, and his government cut the nuclear agency's budget and slowed the program. Bleek codes Argentina as exploring a weapon from 1978 to 1990, but Carasales, an Argentine diplomat, and Goldemberg, a Brazilian physicist, say it never started a weapons program.
+      outcome: {label: "New rulers, 1983", category: new-rulers, sources: [4, 3]}
       periods:
-        - {from: '1978', to: 1983-12, category: program, label: Exploring}
-        - {from: 1983-12, to: '1990', category: new-rulers, label: Civilian rule, sources: [4, 3]}
+        - {from: '1978', to: '1990', category: program, label: Exploring}
     - label: South Korea
-      summary: US threatened the alliance, 1975–76
       detail: >-
         In December 1975 the US warned that plutonium work "would seriously affect our security and political relationship". South Korea shelved its reprocessing plant in January 1976 and President Park cancelled the weapons project at the end of 1976. Some secret work went on, and Bleek dates the end of pursuit to 1981.
+      outcome: {label: "US pressure, 1975–76", category: ally-pressure, sources: [5, 6, 7]}
       periods:
-        - {from: '1970', to: 1975-12, category: program, label: Weapons work}
-        - {from: 1975-12, to: '1981', category: ally-pressure, label: US pressure, sources: [5, 6, 7]}
+        - {from: '1970', to: '1981', category: program, label: Weapons work}
     - label: Taiwan
-      summary: US pressure, 1976 and again in 1988
       detail: >-
         Under US pressure Taiwan promised in September 1976 not to reprocess. In early 1988 a senior scientist at its nuclear institute vanished, and the US then made Taiwan shut its research reactor and its president sign a memorandum renouncing weapons research. Bleek codes Taiwan as exploring, not pursuing.
+      outcome: {label: "US pressure, 1976 and 1988", category: ally-pressure, sources: [8]}
       periods:
-        - {from: '1967', to: 1976-09, category: program, label: Exploring}
-        - {from: 1976-09, to: '1977', category: ally-pressure, label: US pressure, sources: [8]}
-        - {from: '1987', to: 1988-01, category: program}
-        - {from: 1988-01, to: '1989', category: ally-pressure, label: US pressure, sources: [8]}
+        - {from: '1967', to: '1977', category: program, label: Exploring}
+        - {from: '1987', to: '1989', category: program, label: Exploring again}
     - label: Iraq
-      summary: Lost the Gulf War, 1991
       detail: >-
         After the 1991 Gulf War Iraq was forced to give up its weapons of mass destruction "and submit to an intensive verification regime".
+      outcome: {label: "Lost a war, 1991", category: lost-war, sources: [1]}
       periods:
-        - {from: '1981', to: '1991', category: program, label: Weapons work}
-        - {from: '1991', to: 1991-12, category: lost-war, label: Lost war, sources: [1]}
+        - {from: '1981', to: 1991-12, category: program, label: Weapons work}
     - label: Libya
-      summary: Sanctions from 1986, then a deal in 2003
       detail: >-
         The US imposed further sanctions in 1986 and the UN in 1992. In December 2003 Gaddafi gave up Libya's weapons programs and let inspectors in; the US had offered to lift its sanctions in return, and lifted most of them in 2004. Bush officials credit the 2003 invasion of Iraq and the seizure of a ship carrying nuclear parts to Libya.
+      outcome: {label: "Sanctions, then a deal, 2003", category: sanctions-deal, sources: [9]}
       periods:
-        - {from: '1970', to: 1986-01, category: program, label: Weapons work}
-        - {from: 1986-01, to: 2003-12, category: sanctions-deal, label: Sanctions, then deal, sources: [9]}
+        - {from: '1970', to: 2003-12, category: program, label: Weapons work}
     - label: Sweden
-      summary: Signed the Non-Proliferation Treaty, 1968
       detail: >-
         Sweden worked for more than 20 years on a program able to produce its own arsenal, and formally abandoned it when it signed the Treaty on the Non-Proliferation of Nuclear Weapons in August 1968. Bleek codes Sweden as exploring, not pursuing.
+      outcome: {label: "Signed the NPT, 1968", category: treaty, sources: [10]}
       periods:
         - {from: '1945', to: 1968-08, category: program, label: Exploring}
-        - {from: 1968-08, to: '1970', category: treaty, label: Signed NPT, sources: [10]}
     - label: Syria
-      summary: Israel destroyed its reactor, 2007
       detail: >-
         Israel destroyed the Al-Kibar reactor on 6 September 2007. Bleek codes Syria as having "returned to exploring", finding no public evidence of a decision to continue or to stop.
+      outcome: {label: "Israeli strike, 2007", category: strike, sources: [1]}
       periods:
         - {from: '2002', to: 2007-09-06, category: program, label: Weapons work}
-        - {from: 2007-09-06, to: 2007-12, category: strike, label: Strike, sources: [1]}
     - label: Yugoslavia
-      summary: Ended by its own leaders; reasons unclear
       detail: >-
         Tito stopped the first program in the early 1960s, for reasons that remain "a puzzle". A second program, revived after India's 1974 test, ended when Yugoslavia's presidency decided to stop it in July 1987. Little is known about why.
+      outcome: {label: "No known cause, 1962 and 1987", category: unknown, sources: [11]}
       periods:
-        - {from: '1953', to: '1962', category: program, label: Weapons work, sources: [11]}
-        - {from: '1982', to: 1987-07, category: program, label: Weapons work, sources: [11]}
+        - {from: '1953', to: '1962', category: program, label: First program}
+        - {from: '1982', to: 1987-07, category: program, label: Second program}
+    - label: Iran
+      highlight: true
+      detail: >-
+        The Shah's program halted after the 1979 revolution, when construction of all nuclear plants stopped. In 1984 Ali Khamenei, then president and now Supreme Leader, got approval to restart it. It went on under UN sanctions from 2006 and under the 2015 deal's limits. Israel and the US struck its nuclear sites in June 2025. Since then US and Iranian officials say Iran has not resumed enriching, but Iran's president has vowed to rebuild "with greater strength".
+      outcome: {label: Never given up, sources: [16, 17, 18]}
+      periods:
+        - {from: '1974', to: 1979-07, category: program, label: "Shah's program", sources: [1, 12]}
+        - {from: '1984', category: program, label: Restarted 1984, sources: [12]}
   events:
     - {period: 1979-07, label: "Iran's revolution halts the Shah's nuclear program", source: 12}
     - {period: '1984', label: "Iran's new rulers restart the program", source: 12}
@@ -125,7 +117,7 @@ figure:
     - {period: 2025-11-02, label: "Iran's president vows to rebuild the nuclear sites", source: 18}
     - {period: 2026-02-28, label: The US and Israel attack Iran again, source: 16}
   note: >-
-    Bars run by Bleek's years (Table 1, coded as of June 2017), except where a source dates the event more closely. Each coloured end starts at the event the sources credit, and the colour names the kind of event, not a proof that it alone ended the work: South Korea's program also outlived President Park, killed in 1979, and Libya's end is credited by some to the Iraq war. Bleek notes that Iran could "reasonably" be coded as dropping back to exploring after 2003 or in 2015.
+    Bars run by Bleek's years (Table 1, coded as of June 2017), except where a source dates the end more closely (Sweden, Syria). A dot marks when the work stopped; its label names the event the sources credit, with that event's year, which can come years before the end (South Korea's secret work went on to 1981). The label names the kind of event, not a proof that it alone ended the work: South Korea's program also outlived President Park, killed in 1979, and Libya's end is credited by some to the Iraq war. Bleek notes that Iran could "reasonably" be coded as dropping back to exploring after 2003 or in 2015.
 observationMarks:
   every-end-followed-a-big-change: {rows: ["South Africa", "Brazil", "Argentina", "South Korea", "Taiwan", "Iraq", "Libya", "Sweden", "Syria"]}
   yugoslavia-the-exception: {rows: ["Yugoslavia"]}

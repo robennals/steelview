@@ -28,7 +28,6 @@ series:
       valuesFrom: >-
         Calculated here from UNDP Human Development Report 2026, composite indices complete time series (HDR26_Composite_indices_complete_time_series.csv): for each year, the share of the other countries whose value is lower than Iran's. Schooling (mys_1990 to mys_2023) is over the 155 other countries with a value in every year; life expectancy (le_1990 to le_2025) over all 194 others.
       note: 'Derived, not published. Above the median line, Iran is ahead of most countries. The dip in life expectancy in 2020 is the Covid-19 pandemic, which hit Iran early.'
-      reference: {value: 50, label: 'Median country'}
       lines:
         - name: Schooling
           coverage: {from: '1990', to: '2023', note: 'UNDP repeats its 2023 schooling estimates for 2024 and 2025, so the line stops at 2023.'}

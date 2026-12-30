@@ -30,7 +30,7 @@ Popular uprisings did better. Of 38, 13 were clearly more democratic ten years l
 
 But Iran's last uprising ended badly. The Shah's fall in 1979 brought a new dictatorship. If the Islamic Republic fell now, analysts think autocrats such as the Revolutionary Guards would be better placed than democrats to take power.
 
-### Pressure and rewards for checkable steps have brought improvements, in Iran too
+### Pressure and rewards have won real gains from dictatorships, Iran included
 
 Belarus has freed more than 430 prisoners since mid-2024. They include 123 freed in one day as America lifted sanctions on its potash. Cuba freed 553 prisoners in 2025 under a deal to ease sanctions. It completed the releases even after President Trump reversed the deal.
 

@@ -7,7 +7,7 @@ positions:
   - viewpoint: stay-out
     holds: "Each time the US turned up the pressure, Iran's freedoms fell and the middle class that drives reform shrank."
   - viewpoint: regime-change
-    holds: "Pressure on named abusers and rewards for checkable steps have brought improvements, in Iran too."
+    holds: "Pressure and rewards have won real gains from dictatorships, Iran included."
   - viewpoint: nuclear
     holds: "Economic pressure and blows to the forces that crush protest help Iranians who want their rulers gone."
   - viewpoint: leave-now

@@ -22,7 +22,7 @@ More ordinary Iranians want a bomb too. In October 2025 a slim majority wanted a
 
 Yes, Iran's government says it remains committed to the treaty. But a bomb now has more support inside Iran than it did before the strikes.
 
-### Strikes can only delay a bomb, and inspectors are the surest check that there isn't one
+### Strikes only delay a bomb, and inspectors are the best way to spot work on one
 
 The US could strike again if Iran rebuilds. But a study of 16 attacks on nuclear sites found that they delayed programs only modestly. Israel's strike on Iraq's reactor in 1981 even triggered a secret bomb program. A decade later Iraq was close to a bomb.
 
