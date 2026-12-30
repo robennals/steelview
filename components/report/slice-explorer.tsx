@@ -4,6 +4,7 @@ import { useId, useState, type ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { BarLegend, BarRows } from './bar-rows';
 import { ChoiceGroup, FilterChips } from './controls';
+import { ChartTable } from './chart-table';
 import { ReportFigure } from './figure';
 import { formatValue } from './format';
 import { dimensionValues, pluralOf, type SliceDimension, type SliceRow } from './slice';
@@ -185,30 +186,23 @@ export function SliceExplorer({
             </>
           }
           table={
-            <div className="sv-chart__table-scroll">
-              <table className="sv-chart__table" aria-describedby={statusId}>
-                <caption>
-                  {measure.label} by {breakdown.label.toLowerCase()}
-                  {split ? ` and ${split.label.toLowerCase()}` : ''}
-                </caption>
-                <thead>
-                  <tr>
-                    <th scope="col" className="sv-data__th-text">{breakdown.label}</th>
-                    {split ? result.splitKeys.map(key => <th key={key} scope="col">{key}</th>) : null}
-                    <th scope="col">{split ? (aggregation === 'mean' ? 'All' : 'Total') : measure.label}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {result.groups.map(group => (
-                    <tr key={group.key}>
-                      <th scope="row">{group.key}</th>
-                      {group.parts.map((value, i) => <td key={result.splitKeys[i]}>{valueOrDash(value)}</td>)}
-                      <td>{valueOrDash(group.total)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <ChartTable
+              tableProps={{ 'aria-describedby': statusId }}
+              caption={<>
+                {measure.label} by {breakdown.label.toLowerCase()}
+                {split ? ` and ${split.label.toLowerCase()}` : ''}
+              </>}
+              columns={[
+                { key: 'breakdown', label: breakdown.label },
+                ...(split ? result.splitKeys.map(key => ({ key: `split-${key}`, label: key })) : []),
+                { key: 'total', label: split ? (aggregation === 'mean' ? 'All' : 'Total') : measure.label },
+              ]}
+              rows={result.groups.map(group => ({
+                key: group.key,
+                name: group.key,
+                cells: [...group.parts.map(valueOrDash), valueOrDash(group.total)],
+              }))}
+            />
           }
         />
       )}
@@ -222,28 +216,24 @@ function AllRows({ rows, dimensions, measures }: { rows: SliceRow[]; dimensions:
   return (
     <details className="sv-chart__data sv-slice__all-rows">
       <summary className="sv-chart__data-summary">All {rows.length} rows of the data</summary>
-      <div className="sv-chart__table-scroll">
-        <table className="sv-chart__table">
-          <caption>Every row, as published</caption>
-          <thead>
-            <tr>
-              {dimensions.map(d => <th key={d.key} scope="col" className="sv-data__th-text">{d.label}</th>)}
-              {measures.map(m => <th key={m.key} scope="col">{m.label}</th>)}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row, i) => (
-              <tr key={i}>
-                {dimensions.map(d => <td key={d.key} className="sv-data__td-text">{row[d.key] ?? '—'}</td>)}
-                {measures.map(m => {
-                  const value = row[m.key];
-                  return <td key={m.key}>{typeof value === 'number' ? formatValue(value, m.format) : '—'}</td>;
-                })}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <ChartTable
+        caption="Every row, as published"
+        columns={[
+          ...dimensions.map(d => ({ key: d.key, label: d.label, kind: 'text' as const })),
+          ...measures.map(m => ({ key: m.key, label: m.label })),
+        ]}
+        rows={rows.map((row, i) => ({
+          key: String(i),
+          name: row[dimensions[0].key] ?? '—',
+          cells: [
+            ...dimensions.slice(1).map(d => row[d.key] ?? '—'),
+            ...measures.map(m => {
+              const value = row[m.key];
+              return typeof value === 'number' ? formatValue(value, m.format) : '—';
+            }),
+          ],
+        }))}
+      />
     </details>
   );
 }

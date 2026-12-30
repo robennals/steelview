@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { ChartAbout, MarkerCards, MarkerKey, MarkerLane, SourceLine, formatDate, groupMarkers, numberMarkers, type MarkerEvent, type NumberedMarker, type PlacedGroup, type SourceCredit } from '@/components/report';
 import { colorOf } from '@/lib/chart/colors';
+import { ChartTable } from '@/components/report/chart-table';
 import { MarkerShape, shapeForSlot } from '@/components/report/marker-shape';
 import { ChartViewToggle } from './chart-view-toggle';
 import { GlossaryTerm } from './glossary-term';
@@ -598,42 +599,39 @@ function ReadingTable({ series, reading }: { series: Series; reading: SeriesRead
   const window = focusWindow(series);
   const frequency = FREQUENCY[rows[0]?.period.length ?? 0] ?? '';
   return (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table">
-        <caption>
-          {series.title} {NBSP_DASH} {readingName(series, reading)}
-          {window && `. All ${rows.length.toLocaleString('en-GB')} ${frequency ? `${frequency} ` : ''}values, ${spanText(series.coverage)}. The graph shows ${spanText(window)}`}
-          {hasOwnSpans(series) && '. — : outside this source’s published range'}
-        </caption>
-        <thead>
-          <tr>
-            <th scope="col">{series.periodLabel}</th>
-            {columns.map(({ line, axis }) => <th key={`${axis}-${line.name}`} scope="col">{line.name}</th>)}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map(({ period, cells }) => (
-            <tr key={period}>
-              <th scope="row">{period}</th>
-              {cells.map((cell, index) => (
-                <td key={`${columns[index].axis}-${columns[index].line.name}`} data-outside={cell === 'outside' || undefined}>
-                  {cell === null || cell === 'outside' ? '—' : formatValue(cell.value, columns[index].unit)}
-                  {cell !== null && cell !== 'outside' && cell.status && (
-                    <> (<abbr title={cell.status}>{STATUS_ABBREVIATION[cell.status]}</abbr>)</>
-                  )}
-                </td>
-              ))}
-            </tr>
-          ))}
-          {unmeasured && series.notMeasuredSince && (
-            <tr data-unmeasured="">
-              <th scope="row">{spanText({ from: unmeasured.from, to: unmeasured.until })}</th>
-              <td colSpan={columns.length}>Not measured: {series.notMeasuredSince.label}</td>
-            </tr>
-          )}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      caption={<>
+        {series.title} {NBSP_DASH} {readingName(series, reading)}
+        {window && `. All ${rows.length.toLocaleString('en-GB')} ${frequency ? `${frequency} ` : ''}values, ${spanText(series.coverage)}. The graph shows ${spanText(window)}`}
+        {hasOwnSpans(series) && '. — : outside this source’s published range'}
+      </>}
+      columns={[
+        { key: 'period', label: series.periodLabel },
+        ...columns.map(({ line, axis }) => ({ key: `${axis}-${line.name}`, label: line.name })),
+      ]}
+      rows={[
+        ...rows.map(({ period, cells }) => ({
+          key: period,
+          name: period,
+          cells: cells.map((cell, index) => (
+            <>
+              {cell === null || cell === 'outside' ? '—' : formatValue(cell.value, columns[index].unit)}
+              {cell !== null && cell !== 'outside' && cell.status && (
+                <> (<abbr title={cell.status}>{STATUS_ABBREVIATION[cell.status]}</abbr>)</>
+              )}
+            </>
+          )),
+          cellProps: cells.map(cell => ({ 'data-outside': cell === 'outside' || undefined })),
+        })),
+        ...(unmeasured && series.notMeasuredSince ? [{
+          key: 'unmeasured',
+          name: spanText({ from: unmeasured.from, to: unmeasured.until }),
+          cells: [`Not measured: ${series.notMeasuredSince.label}`],
+          cellProps: [{ 'data-kind': 'text' }],
+          props: { 'data-unmeasured': '' },
+        }] : []),
+      ]}
+    />
   );
 }
 

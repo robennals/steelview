@@ -399,14 +399,13 @@
     max-height: 80vh;
   }
 
-  .sv-area-table__category {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
+  /* Inline, so a long category is cut by its cell's ellipsis. */
+  .sv-area-table__category > .sv-category-legend__swatch {
+    margin-right: 0.4rem;
+    vertical-align: -0.1rem;
   }
 
   .sv-area-table__note {
-    white-space: normal;
     color: var(--ink-2);
   }
 

@@ -52,7 +52,7 @@ test('the legend counts each category and the missing areas', () => {
   assert.match(html, /No data <span class="sv-category-legend__count">\(48\)<\/span>/);
 });
 
-const rowsOf = (html: string) => [...html.matchAll(/<th scope="row">([^<]+)<\/th><td[^>]*>(.*?)<\/td>/g)].map(m => [m[1], m[2].replace(/<[^>]*>/g, '')]);
+const rowsOf = (html: string) => [...html.matchAll(/<th scope="row" data-kind="text">([^<]+)<\/th><td[^>]*>(.*?)<\/td>/g)].map(m => [m[1], m[2].replace(/<[^>]*>/g, '')]);
 
 test('a categorical table is one table: a row per area and a column for its category, no sections', () => {
   const html = renderToStaticMarkup(createElement(TileMap, { tiles: US_STATE_TILES, ...rules, areaLabel: 'State' }));
@@ -64,7 +64,7 @@ test('a categorical table is one table: a row per area and a column for its cate
   assert.deepEqual(rows.slice(0, 3).map(row => row[0]), ['Arkansas', 'Georgia', 'Alaska']);
   assert.deepEqual(rows[0], ['Arkansas', 'SPStrict photo ID']);
   assert.deepEqual(rows[3], ['Alabama', 'No data']);
-  assert.match(html, /<td class="sv-data__td-text sv-area-table__note">Free ID card on request<\/td>/);
+  assert.match(html, /<td data-kind="text" class="sv-area-table__note">Free ID card on request<\/td>/);
   for (const heading of ['State', 'ID rule at the polls', 'Note']) assert.match(html, new RegExp(`aria-sort="[a-z]+"><button[^>]*>${heading}<`));
   assert.match(html, /<option value="Non-strict ID">Non-strict ID<\/option>/);
   assert.match(html, /<option value="No data">No data<\/option>/);
@@ -248,8 +248,8 @@ test('the switch offers Map, Tiles and Table, the default view first and drawn o
 test('without JavaScript the table follows the default view, listing every area', () => {
   const html = renderToStaticMarkup(createElement(AreaMap, numeric));
   const table = html.slice(html.indexOf('<noscript>'));
-  assert.equal((table.match(/<th scope="row">/g) ?? []).length, 56);
-  assert.match(table, /<th scope="row">Puerto Rico<\/th><td>at least 3%<\/td>/);
+  assert.equal((table.match(/<th scope="row" data-kind="text">/g) ?? []).length, 56);
+  assert.match(table, /<th scope="row" data-kind="text">Puerto Rico<\/th><td data-kind="number">at least 3%<\/td>/);
 });
 
 test('both views read an area the same way, qualifier and highlight included', () => {

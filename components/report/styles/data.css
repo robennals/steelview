@@ -8,16 +8,129 @@
 
   /* ------------------------------------------------------------ shared */
 
-  /* Text columns in a numeric table read left-aligned. */
-  .sv-chart__table .sv-data__th-text,
-  .sv-chart__table .sv-data__td-text {
+  /* ------------------------------------------------------ fitted tables */
+
+  /* Every table (ChartTable) is as wide as its box and never wider. Numbers
+     keep their natural width; text takes what they leave, cut to one line.
+     `max-width: 0` lets a text column give up its width to the numbers, and
+     `min-width` stops it giving up all of it. A heading wraps at its spaces
+     rather than widen a column of short figures. */
+  .sv-fit-table {
+    width: 100%;
+  }
+
+  .sv-fit-table thead th {
+    white-space: normal;
+    vertical-align: bottom;
+  }
+
+  .sv-fit-table [data-kind="text"] {
     text-align: left;
   }
 
-  /* Prose in a table: wraps instead of widening every row. */
-  .sv-chart__table .sv-data__td-long {
-    min-width: 16rem;
+  .sv-fit-table tbody :is(th, td) {
+    white-space: nowrap;
+  }
+
+  .sv-fit-table tbody [data-kind="text"] {
+    max-width: 0;
+    min-width: 5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .sv-fit-table tbody [data-kind="number"] {
+    width: 0;
+  }
+
+  /* The row's name has the larger share of what the numbers leave, as it is
+     what a reader scans for. */
+  .sv-fit-table tbody th[scope="row"] {
+    width: 35%;
+  }
+
+  /* An open row shows its cells in full, wrapped within their columns. */
+  .sv-fit-table tbody tr[data-open] > :is(th, td) {
     white-space: normal;
+    overflow-wrap: break-word;
+    vertical-align: top;
+  }
+
+  .sv-fit-table tbody tr[data-opens] {
+    cursor: pointer;
+  }
+
+  .sv-fit-table tbody tr[data-opens]:hover > :is(th, td) {
+    background: var(--paper-sunk);
+  }
+
+  /* The row's name is the button that opens it, cut short like the cell it is in. */
+  .sv-fit-table__toggle {
+    display: inline-block;
+    max-width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: inherit;
+    vertical-align: bottom;
+    white-space: inherit;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+
+  .sv-fit-table__toggle::before {
+    content: "\25B8\00a0";
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+
+  /* A name that does not open keeps the marker's room, so the names line up. */
+  .sv-fit-table[data-rows-open] tbody th[scope="row"]:not(:has(> .sv-fit-table__toggle))::before {
+    content: "\25B8\00a0";
+    visibility: hidden;
+  }
+
+  .sv-fit-table__toggle[aria-expanded="true"]::before {
+    content: "\25BE\00a0";
+  }
+
+  .sv-fit-table__toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+
+  .sv-fit-table tbody .sv-fit-table__detail > td {
+    padding: 0 0 0.25rem;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .sv-fit-table__detail .sv-row-detail__body {
+    margin: 0;
+  }
+
+  .sv-fit-table__detail .sv-row-detail__body > p {
+    margin: 0 0 0.4rem;
+  }
+
+  .sv-fit-table__sources {
+    color: var(--ink-3);
+  }
+
+  .sv-fit-table__detail .sv-row-detail__body > :last-child {
+    margin-bottom: 0;
+  }
+
+  /* On paper nothing can be opened, so every cell prints whole. */
+  @media print {
+    .sv-fit-table tbody [data-kind="text"] {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
   }
 
   .sv-chart__table tbody tr[data-highlight] th,
@@ -1628,59 +1741,17 @@
 
   /* ------------------------------------------------------- data table */
 
-  /* The frame holds what does not scroll: the edge shadows and the fade. */
+  /* The frame holds the fade of a long table's preview. */
   .sv-data__frame {
-    position: relative;
     border-top: 1px solid var(--rule-strong);
-  }
-
-  .sv-data__scroll {
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-  }
-
-  /* A shadow on each side that has more columns off it, so a phone reader
-     knows the table goes on. Set by the component as the table scrolls. */
-  .sv-data__frame::before,
-  .sv-data__frame::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    z-index: 2;
-    width: 1.25rem;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 120ms ease;
-  }
-
-  .sv-data__frame::before {
-    left: 0;
-    background: linear-gradient(to right, color-mix(in oklab, var(--ink) 18%, transparent), transparent);
-  }
-
-  .sv-data__frame::after {
-    right: 0;
-    background: linear-gradient(to left, color-mix(in oklab, var(--ink) 18%, transparent), transparent);
-  }
-
-  .sv-data__frame[data-overflow-start]::before,
-  .sv-data__frame[data-overflow-end]::after {
-    opacity: 1;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .sv-data__frame::before,
-    .sv-data__frame::after {
-      transition: none;
-    }
   }
 
   /* A long table's preview: its first rows, fading out above the button.
      Only with scripting on — with it off nothing can bring the rows back,
      so the table is simply complete and the button is not shown. */
   @media (scripting: enabled) {
-    .sv-data__frame[data-collapsed] tr[data-beyond-preview]:not([data-mark-picked]) {
+    .sv-data__frame[data-collapsed] tr[data-beyond-preview]:not([data-mark-picked]),
+    .sv-data__frame[data-collapsed] tr[data-beyond-preview]:not([data-mark-picked]) + .sv-fit-table__detail {
       display: none;
     }
 
@@ -1730,11 +1801,6 @@
     }
   }
 
-  .sv-data__scroll:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
   .sv-data__table {
     width: 100%;
     border-collapse: separate;
@@ -1744,7 +1810,7 @@
     font-variant-numeric: tabular-nums;
   }
 
-  .sv-data__caption {
+  .sv-data__table > caption {
     caption-side: top;
     text-align: left;
     padding: 0.5rem 0;
@@ -1762,14 +1828,6 @@
 
   .sv-data__table [data-align="right"] {
     text-align: right;
-  }
-
-  /* A cell of words wraps, or a table of rulings runs off the side of its frame. */
-  .sv-data__table tbody th:not([data-align="right"]),
-  .sv-data__table tbody td:not([data-align="right"]) {
-    min-width: 7rem;
-    white-space: normal;
-    vertical-align: top;
   }
 
   .sv-data__table thead th {

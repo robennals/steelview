@@ -1,5 +1,6 @@
 import { useId, type ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
+import { ChartTable } from './chart-table';
 import { MarkerCards, MarkerKey, MarkerLane, groupMarkers, numberMarkers, type MarkerEvent } from './event-markers';
 import { ReportFigure, SourceCredits } from './figure';
 import { formatDate, slugify } from './format';
@@ -26,18 +27,18 @@ export type Period = {
 export type PeriodRow = {
   label: string;
   /**
-   * What the row's periods add up to, set under the row's name and bars, the
-   * width of the chart, and never cut short: "Found what was hidden, after it
-   * lost a war".
+   * What the row's periods add up to: "Found what was hidden, after it lost a
+   * war". It opens under the row, first, with the detail; a preview, which
+   * cannot open a row, sets it under the row's name and bars.
    */
   summary?: string;
   /** Joins to `categories[].id`: the bar of the count view the row is counted in. A row with none is named under the counts. */
   category?: string;
   /** The sources of the row's summary and detail, listed under the detail. */
   sources?: SourceCredit[];
-  /** The one row the text is about: its name and summary set strong, a little apart from the rows above. */
+  /** The one row the text is about: its name set strong, a little apart from the rows above. */
   highlight?: boolean;
-  /** Opens under the row on the full figure: what happened in each period and what came of it. Paragraphs split at blank lines. */
+  /** Opens under the row on the full figure, after the summary: what happened in each period and what came of it. Paragraphs split at blank lines. */
   detail?: string;
   periods: Period[];
 };
@@ -111,10 +112,11 @@ export function periodSpan({ rows, events = [], from, to }: Pick<PeriodTimelineP
  * row's bars stay one line high. A span under eighteen months gets month ticks.
  *
  * It is also the form for a collection of things that happened over time,
- * each with a line of summary: a row's `summary` sits under its name and
- * bars, the chart's width, never cut short, and its `detail` and `sources`
- * open under it. Give rows a `category` and a count view counts them by it
- * (`defaultView: 'count'` puts it first, and in the preview).
+ * each with a line of summary: a row shows its name and bars, and opens to
+ * its `summary`, `detail` and `sources`, in the timeline and in the table.
+ * Give rows a `category` and a count view counts them by it, the uncounted
+ * rows listed with their summaries (`defaultView: 'count'` puts it first, and
+ * in the preview).
  */
 export function PeriodTimeline({
   rows,
@@ -203,7 +205,7 @@ export function PeriodTimeline({
             const right = period.to ? percentAlong(toYear(period.to), span) : 100;
             return { period, left, width: Math.max(0.6, right - left), label: period.label ?? '' };
           });
-          // Rows counted by category keep their bars quiet, the summary under them saying what they add up to:
+          // Rows counted by category keep their bars quiet, their summaries saying what they add up to:
           // a label that only repeats its category's name in the key is not drawn.
           const repeatsKey = (bar: (typeof bars)[number]) => counted && legend.some(c => c.id === bar.period.category && c.label === bar.label);
           const placements = placePeriodLabels(bars.map(bar => ({ left: bar.left, right: bar.left + bar.width, label: repeatsKey(bar) ? '' : bar.label })));
@@ -242,15 +244,15 @@ export function PeriodTimeline({
                 <span className="sv-periods__row-name">{row.label}</span>
               </p>
               {track}
-              {row.summary && <span className="sv-periods__row-summary">{row.summary}</span>}
+              {/* A card cannot open a row, so its preview keeps each summary under the row. */}
+              {preview && row.summary && <span className="sv-periods__row-summary">{row.summary}</span>}
             </>
           );
-          const credits = uniqueCredits([...(row.sources ?? []), ...row.periods.flatMap(p => p.sources ?? [])]);
-          return row.detail && !preview ? (
+          const detail = !preview && rowDetail(row);
+          return detail ? (
             <li key={`${row.label}-${r}`} data-row={row.label} data-highlight={row.highlight || undefined}>
               <DetailRow rowClass="sv-periods__line sv-periods__row" highlight={row.highlight} summary={cells}>
-                {row.detail.split(/\n\s*\n/).map((paragraph, i) => <p key={i}>{paragraph.trim()}</p>)}
-                {credits.length > 0 && <p className="sv-periods__detail-sources">{credits.length > 1 ? 'Sources' : 'Source'}: <SourceCredits sources={credits} /></p>}
+                {detail}
               </DetailRow>
             </li>
           ) : (
@@ -290,7 +292,7 @@ export function PeriodTimeline({
           ))}
         </ul>
       )}
-      {!preview && rows.some(row => row.detail) && <RowDetailHint />}
+      {!preview && rows.some(row => row.summary || row.detail) && <RowDetailHint />}
       {preview ? plot : <MapReadout hint="Hover over or tab to a bar to read its period and dates.">{plot}</MapReadout>}
       {hasOpen && !preview && (
         <p className="sv-periods__open-key">
@@ -310,47 +312,38 @@ export function PeriodTimeline({
 
   if (preview) return <ReportFigure id={id} title={title} subtitle={subtitle} preview={preview} className="sv-period-timeline">{countView ? count : graph}</ReportFigure>;
 
+  // One line per period, its row's summary, detail and sources opening under the row's first.
   const table = (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table sv-periods__table">
-        <caption>{title ?? 'Periods'}</caption>
-        <thead>
-          <tr>
-            <th scope="col">{rowLabel}</th>
-            <th scope="col">Period</th>
-            <th scope="col">From</th>
-            <th scope="col">To</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.flatMap((row, r) =>
-            row.periods.map((p, i) => (
-              <tr key={`${r}-${i}`}>
-                <th scope="row">
-                  {row.label}
-                  {i === 0 && row.summary && <span className="sv-periods__table-summary">{row.summary}</span>}
-                  {i === 0 && row.sources && <SourceCredits sources={row.sources} />}
-                </th>
-                <td>
-                  {p.label ?? '—'}
-                  {p.sources && <SourceCredits sources={p.sources} />}
-                </td>
-                <td>{formatDate(p.from)}</td>
-                <td>{p.to ? formatDate(p.to) : stillInForce ? 'Still in force' : `No end by ${axisEnd}`}</td>
-              </tr>
-            )),
-          )}
-          {markers.map(({ event, number }) => (
-            <tr key={`event-${number}`}>
-              <th scope="row">Event {number}</th>
-              <td>{event.label}</td>
-              <td>{formatDate(event.date)}</td>
-              <td>—</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      className="sv-chart__table sv-periods__table"
+      caption={title ?? 'Periods'}
+      columns={[
+        { key: 'row', label: rowLabel },
+        { key: 'period', label: 'Period', kind: 'text' },
+        { key: 'from', label: 'From' },
+        { key: 'to', label: 'To' },
+      ]}
+      rows={[
+        ...rows.flatMap((row, r) =>
+          row.periods.map((p, i) => ({
+            key: `${r}-${i}`,
+            name: row.label,
+            cells: [
+              <>{p.label ?? '—'}{p.sources && <SourceCredits sources={p.sources} />}</>,
+              formatDate(p.from),
+              p.to ? formatDate(p.to) : stillInForce ? 'Still in force' : `No end by ${axisEnd}`,
+            ],
+            detail: i === 0 ? rowDetail(row) : undefined,
+            props: { 'data-row': row.label, 'data-highlight': row.highlight || undefined },
+          })),
+        ),
+        ...markers.map(({ event, number }) => ({
+          key: `event-${number}`,
+          name: `Event ${number}`,
+          cells: [event.label, formatDate(event.date), '—'],
+        })),
+      ]}
+    />
   );
 
   return (
@@ -361,6 +354,23 @@ export function PeriodTimeline({
           ? <ChartViewToggle label={title ?? 'Periods'} graphLabel={countLabel} graph={count} alternate={{ label: 'Timeline', graph }} table={table} />
           : <ChartViewToggle label={title ?? 'Periods'} graphLabel="Timeline" graph={graph} alternate={{ label: countLabel, graph: count }} table={table} />}
     </ReportFigure>
+  );
+}
+
+/**
+ * What opens under a row, in the timeline and in the table: its summary, its
+ * detail's paragraphs, then the sources of both. Nothing for a row with
+ * neither summary nor detail.
+ */
+function rowDetail(row: PeriodRow): ReactNode {
+  if (!row.summary && !row.detail) return undefined;
+  const credits = uniqueCredits([...(row.sources ?? []), ...row.periods.flatMap(p => p.sources ?? [])]);
+  return (
+    <>
+      {row.summary && <p className="sv-periods__detail-summary">{row.summary}</p>}
+      {row.detail?.split(/\n\s*\n/).map((paragraph, i) => <p key={i}>{paragraph.trim()}</p>)}
+      {credits.length > 0 && <p className="sv-periods__detail-sources">{credits.length > 1 ? 'Sources' : 'Source'}: <SourceCredits sources={credits} /></p>}
+    </>
   );
 }
 

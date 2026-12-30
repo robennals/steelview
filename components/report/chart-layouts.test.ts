@@ -55,7 +55,8 @@ test('an estimate chart that switches groups draws only the group it opens on, a
   const plot = html.slice(0, html.indexOf('<table'));
   assert.match(plot, /data-row="Drug offences"/);
   assert.doesNotMatch(plot, /data-row="Afghanistan"/);
-  assert.match(html, /By nationality: Afghanistan/);
+  // The table names the study first, its group in a column of its own.
+  assert.match(html, />Afghanistan<\/(button|th)>[\s\S]*?<td data-kind="text">By nationality<\/td>/);
   assert.doesNotMatch(plot, /data-qualification="approximate"/);
 });
 
@@ -82,7 +83,7 @@ test('an estimate row\'s annotation sits under its figure and in the table, and 
   }));
   assert.match(html, /class="sv-estimates" data-annotated="true"/);
   assert.match(html, /<span class="sv-estimates__figure">2%<\/span><span class="sv-estimates__annotation"><span class="sv-visually-hidden">, <\/span>177th of 180<\/span>/);
-  assert.match(html, /<td>2% \(177th of 180\)<\/td>/);
+  assert.match(html, /<td data-kind="number">2% \(177th of 180\)<\/td>/);
   assert.match(html, /<span class="sv-estimates__end" data-edge="start">Worst<\/span><span class="sv-estimates__end" data-edge="end">Best<\/span>/);
 });
 
@@ -187,7 +188,7 @@ test('estimates read "at least", "at most" and range only, with sources and publ
   assert.match(html, /at most 50/);
   assert.match(html, /without a dot, only a range was published/);
   assert.match(html, /<a href="#source-x-14">AEI \[14\]<\/a>/);
-  assert.match(html, /<td>\$38 billion<\/td>/);
+  assert.match(html, /<td data-kind="number">\$38 billion<\/td>/);
   assert.doesNotMatch(html, /Includes/);
   assert.doesNotMatch(html, /sv-estimates__null/);
   assert.doesNotMatch(html, /\+25/);
@@ -213,7 +214,7 @@ test('a qualified central estimate is placed at its number and read with its wor
     estimates: [{ label: 'CBO', estimate: { value: 38, qualifier: 'about', asPublished: 'about $38 billion' } }, { label: 'DoD', estimate: 43 }],
   }));
   assert.match(html, />about 38</);
-  assert.match(html, /<td>about \$38 billion<\/td>/);
+  assert.match(html, /<td data-kind="number">about \$38 billion<\/td>/);
   assert.equal(html.match(/sv-estimates__dot/g)?.length, 2);
 });
 
@@ -234,7 +235,7 @@ test('a qualified bar carries its mark, prints its words, and the key names only
   assert.match(html, /A range: the source gives a low and a high/);
   assert.doesNotMatch(html, /Approximate:/);
   // The table view reads the source's words.
-  assert.match(html, /<td>At least 159<\/td>/);
+  assert.match(html, /<td data-kind="number">At least 159<\/td>/);
   // Largest first by the number given, a range by its midpoint.
   assert.ok(html.indexOf('North') < html.indexOf('Capital') && html.indexOf('Capital') < html.indexOf('East'));
 });
@@ -247,9 +248,9 @@ test('an upper bound alone is not reported as including no effect, and is drawn 
       { label: 'Universal mail', low: 2.1, high: 2.2 },
     ],
   }));
-  const rows = [...html.matchAll(/<tr><th scope="row">([^<]*)[\s\S]*?<\/tr>/g)].map(m => m[0]);
-  assert.match(rows[0], /<td class="sv-data__td-text">—<\/td>/);
-  assert.match(rows[1], /<td class="sv-data__td-text">No<\/td>/);
+  const rows = [...html.matchAll(/<tr[^>]*><th scope="row" data-kind="text">([^<]*)[\s\S]*?<\/tr>/g)].map(m => m[0]);
+  assert.match(rows[0], /<td data-kind="text">—<\/td>/);
+  assert.match(rows[1], /<td data-kind="text">No<\/td>/);
   assert.match(html, /class="sv-estimates__whisker" data-start="open"/);
   assert.doesNotMatch(html, /interval includes no effect/);
   assert.match(html, /Dashed: only this bound was published/);
@@ -264,9 +265,9 @@ test('the graph reads in the source’s own words where given, and the item colu
   const html = renderToStaticMarkup(createElement(EstimateRange, props));
   assert.match(html, /<span class="sv-estimates__value">at most 0\.25<\/span>/);
   assert.match(html, /<dt>As published<\/dt><dd>probably less than one week<\/dd>/);
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Estimate<\/th>/);
+  assert.match(html, /<th scope="col" data-kind="text">Estimate<\/th>/);
   assert.doesNotMatch(html, />Study</);
-  assert.match(renderToStaticMarkup(createElement(EstimateRange, { ...props, itemLabel: 'Study' })), /<th scope="col" class="sv-data__th-text">Study<\/th>/);
+  assert.match(renderToStaticMarkup(createElement(EstimateRange, { ...props, itemLabel: 'Study' })), /<th scope="col" data-kind="text">Study<\/th>/);
 });
 
 test('an estimate row prints one name and one figure; everything else opens under it', () => {
@@ -288,10 +289,11 @@ test('an estimate row prints one name and one figure; everything else opens unde
   assert.equal(html.match(/<dt>Interval<\/dt>/g)?.length, 1);
   // A row with nothing to open stays a plain row, and the hint is said once.
   assert.match(html, /<li class="sv-estimates__row" data-row="Bare"><span class="sv-estimates__label">Bare/);
-  assert.equal(html.match(/sv-row-detail__hint/g)?.length, 1);
+  // One hint over the graph's rows, and one over the table's, whose rows open to their sources.
+  assert.equal(html.match(/sv-row-detail__hint/g)?.length, 2);
   // The table keeps the note, so nothing is only behind a disclosure.
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Note<\/th>/);
-  assert.match(html, /<td class="sv-data__td-text sv-data__td-long">All states\.<\/td>/);
+  assert.match(html, /<th scope="col" data-kind="text">Note<\/th>/);
+  assert.match(html, /<td data-kind="text">All states\.<\/td>/);
 });
 
 test('no estimate shows a disclosure or a hint in a preview', () => {
@@ -331,9 +333,9 @@ test('a bar row with detail opens under itself, and its neighbours stay plain ro
 test('the table prints every row\'s detail, and a chart with none has no Detail column or hint', () => {
   const items = [{ label: 'A', value: 1, detail: 'A words' }, { label: 'B', value: 2 }];
   const table = renderToStaticMarkup(createElement(BarChart, { valueLabel: 'Share', items })).split('<noscript>')[1];
-  assert.match(table, /<th scope="col" class="sv-data__th-text">Detail<\/th>/);
-  assert.match(table, /<td class="sv-data__td-text sv-data__td-long">A words<\/td>/);
-  assert.match(table, /<td class="sv-data__td-text sv-data__td-long">—<\/td>/);
+  assert.match(table, /<th scope="col" data-kind="text">Detail<\/th>/);
+  assert.match(table, /<td data-kind="text">A words<\/td>/);
+  assert.match(table, /<td data-kind="text">—<\/td>/);
   const bare = renderToStaticMarkup(createElement(BarChart, { valueLabel: 'Share', items: [{ label: 'A', value: 1 }] }));
   assert.doesNotMatch(bare, /Detail|<details class="sv-row-detail|sv-row-detail__hint/);
 });
@@ -351,7 +353,7 @@ test('a paired row carries its detail to the row and the table', () => {
     items: [{ label: 'Row', values: { a: 1, b: 2 }, detail: 'Row words' }, { label: 'Other', values: { a: 3, b: 4 } }],
   }));
   assert.match(html, /<summary class="sv-bars__row"><span class="sv-bars__label">Row<\/span>/);
-  assert.match(html.split('<noscript>')[1], /<td class="sv-data__td-text sv-data__td-long">Row words<\/td>/);
+  assert.match(html.split('<noscript>')[1], /<td data-kind="text">Row words<\/td>/);
 });
 
 test('paired bars draw one bar per measure from zero, each marked by its series slot, never stacked', () => {
@@ -367,8 +369,8 @@ test('paired bars draw one bar per measure from zero, each marked by its series 
 
 test('the paired table has one column per measure', () => {
   const html = renderToStaticMarkup(createElement(PairedBarChart, hours));
-  assert.match(html, /<th scope="col" class="sv-data__th-text">Category<\/th><th scope="col">2020<\/th><th scope="col">2024<\/th>/);
-  assert.match(html, /<th scope="row">Georgia<\/th><td>at least 18<\/td><td>—<\/td>/);
+  assert.match(html, /<th scope="col" data-kind="text">Category<\/th><th scope="col" data-kind="number">2020<\/th><th scope="col" data-kind="number">2024<\/th>/);
+  assert.match(html, /<th scope="row" data-kind="text">Georgia<\/th><td data-kind="number">at least 18<\/td><td data-kind="number">—<\/td>/);
 });
 
 test('a dumbbell joins two dots, labels each end, and keeps the order given unless asked to rank', () => {
@@ -384,7 +386,7 @@ test('a dumbbell joins two dots, labels each end, and keeps the order given unle
   assert.equal(html.match(/class="sv-bars__link"/g)?.length, 2);
   assert.equal(html.match(/class="sv-bars__dot" data-slot/g)?.length, 4);
   assert.match(html, /<span class="sv-bars__value-label">1954 <\/span>4.4/);
-  assert.match(html, /<td>4.4 \(1954\)<\/td>/);
+  assert.match(html, /<td data-kind="number">4.4 \(1954\)<\/td>/);
   assert.ok(html.indexOf('Mississippi') < html.indexOf('Alabama'));
 });
 

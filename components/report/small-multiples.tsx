@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { tickLabels } from './bar-layout';
+import { ChartTable } from './chart-table';
 import { formatDate, formatValue } from './format';
 import { layoutPanels, type PanelInput } from './small-multiples-layout';
 import type { FigurePreview, SourceCredit, ValueFormat } from './types';
@@ -140,28 +141,21 @@ export function SmallMultiples({
 
   const byPanel = panels.map(panel => new Map(panel.points.map(point => [point.period, point.value])));
   const table = (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table">
-        <caption>{title ? `${title}: ${valueLabel}` : valueLabel}</caption>
-        <thead>
-          <tr>
-            <th scope="col" className="sv-data__th-text">{periodLabel}</th>
-            {panels.map(panel => <th key={panel.name} scope="col" data-highlight={panel.highlight || undefined}>{panel.name}</th>)}
-          </tr>
-        </thead>
-        <tbody>
-          {layout.periods.map(period => (
-            <tr key={period}>
-              <th scope="row">{formatDate(period)}</th>
-              {byPanel.map((values, i) => {
-                const value = values.get(period);
-                return <td key={panels[i].name}>{value === undefined ? '—' : formatValue(value, format)}</td>;
-              })}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      caption={title ? `${title}: ${valueLabel}` : valueLabel}
+      columns={[
+        { key: 'period', label: periodLabel },
+        ...panels.map(panel => ({ key: panel.name, label: panel.name, headerProps: { 'data-highlight': panel.highlight || undefined } })),
+      ]}
+      rows={layout.periods.map(period => ({
+        key: String(period),
+        name: formatDate(period),
+        cells: byPanel.map(values => {
+          const value = values.get(period);
+          return value === undefined ? '—' : formatValue(value, format);
+        }),
+      }))}
+    />
   );
 
   return (

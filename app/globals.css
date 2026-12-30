@@ -1001,10 +1001,12 @@
     outline-offset: -2px;
   }
 
+  /* A long table scrolls down in its box; it never scrolls sideways (ChartTable
+     fits it to the width). Without JavaScript a table too wide to fit scrolls
+     rather than lose a column. */
   .sv-chart__table-scroll {
     max-height: 24rem;
     overflow: auto;
-    overscroll-behavior-x: contain;
     border-top: 1px solid var(--rule);
   }
 

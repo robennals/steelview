@@ -1,6 +1,7 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { ChartTable, type ChartTableColumn } from '../chart-table';
 import { countOf } from '../format';
 import { sortRows, type SortDirection } from '../table-sort';
 import { filterRows, NO_FILTERS, type AreaFilters, type AreaRow } from './area-rows';
@@ -8,19 +9,24 @@ import { filterRows, NO_FILTERS, type AreaFilters, type AreaRow } from './area-r
 type SortKey = 'name' | 'value' | 'note';
 type Sort = { key: SortKey; direction: SortDirection };
 
-function SortHeader({ label, column, sort, firstDirection, align, onSort }: { label: string; column: SortKey; sort: Sort; firstDirection: SortDirection; align?: 'right'; onSort: (next: Sort) => void }) {
+/** A column whose heading sorts the table by it, saying which way with `aria-sort`. */
+function sortColumn({ label, column, sort, firstDirection, kind, onSort }: { label: string; column: SortKey; sort: Sort; firstDirection: SortDirection; kind: 'text' | 'number'; onSort: (next: Sort) => void }): ChartTableColumn {
   const active = sort.key === column;
   const flipped = sort.direction === 'ascending' ? 'descending' : 'ascending';
-  return (
-    <th scope="col" data-align={align} className={align ? undefined : 'sv-data__th-text'} aria-sort={active ? sort.direction : 'none'}>
+  return {
+    key: column,
+    label,
+    kind,
+    headerProps: { 'aria-sort': active ? sort.direction : 'none' },
+    header: (
       <button type="button" className="sv-data__sort" onClick={() => onSort({ key: column, direction: active ? flipped : firstDirection })}>
         {label}
         <span className="sv-data__sort-mark" aria-hidden="true" data-active={active || undefined}>
           {active ? (sort.direction === 'ascending' ? '↑' : '↓') : '↕'}
         </span>
       </button>
-    </th>
-  );
+    ),
+  };
 }
 
 /**
@@ -94,40 +100,34 @@ export function AreaTable({
           {shown.length === rows.length ? countOf(rows.length, areaLabel) : `${shown.length} of ${countOf(rows.length, areaLabel)}`}
         </p>
       </div>
-      <div className="sv-chart__table-scroll">
-        <table className="sv-chart__table sv-area-table__table" aria-describedby={`${baseId}-count`}>
-          <caption>{caption}</caption>
-          <thead>
-            <tr>
-              <SortHeader label={areaLabel} column="name" sort={sort} firstDirection="ascending" onSort={setSort} />
-              <SortHeader label={valueLabel} column="value" sort={sort} firstDirection={numeric ? 'descending' : 'ascending'} align={numeric ? 'right' : undefined} onSort={setSort} />
-              {hasNotes && <SortHeader label="Note" column="note" sort={sort} firstDirection="ascending" onSort={setSort} />}
-            </tr>
-          </thead>
-          <tbody>
-            {shown.map(row => (
-              <tr key={row.id}>
-                <th scope="row">{row.name}</th>
-                {numeric ? (
-                  <td data-missing={row.value === undefined ? 'true' : undefined}>{row.text}</td>
+      <ChartTable
+        className="sv-chart__table sv-area-table__table"
+        tableProps={{ 'aria-describedby': `${baseId}-count` }}
+        caption={caption}
+        columns={[
+          sortColumn({ label: areaLabel, column: 'name', sort, firstDirection: 'ascending', kind: 'text', onSort: setSort }),
+          sortColumn({ label: valueLabel, column: 'value', sort, firstDirection: numeric ? 'descending' : 'ascending', kind: numeric ? 'number' : 'text', onSort: setSort }),
+          ...(hasNotes ? [sortColumn({ label: 'Note', column: 'note', sort, firstDirection: 'ascending', kind: 'text', onSort: setSort })] : []),
+        ]}
+        rows={shown.map(row => ({
+          key: row.id,
+          name: row.name,
+          cells: [
+            numeric ? row.text : (
+              <span className="sv-area-table__category">
+                {row.slot === undefined ? (
+                  <span className="sv-map-legend__hatch sv-category-legend__swatch" aria-hidden="true" />
                 ) : (
-                  <td className="sv-data__td-text" data-missing={row.value === undefined ? 'true' : undefined}>
-                    <span className="sv-area-table__category">
-                      {row.slot === undefined ? (
-                        <span className="sv-map-legend__hatch sv-category-legend__swatch" aria-hidden="true" />
-                      ) : (
-                        <span className="sv-category-legend__swatch sv-cat-fill" data-slot={row.slot} aria-hidden="true"><span>{row.mark}</span></span>
-                      )}
-                      {row.text}
-                    </span>
-                  </td>
+                  <span className="sv-category-legend__swatch sv-cat-fill" data-slot={row.slot} aria-hidden="true"><span>{row.mark}</span></span>
                 )}
-                {hasNotes && <td className="sv-data__td-text sv-area-table__note">{row.note ?? ''}</td>}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+                {row.text}
+              </span>
+            ),
+            ...(hasNotes ? [row.note ?? ''] : []),
+          ],
+          cellProps: [{ 'data-missing': row.value === undefined ? 'true' : undefined }, { className: 'sv-area-table__note' }],
+        }))}
+      />
       {shown.length === 0 && <p className="sv-report__empty">{countOf(0, areaLabel)} match these filters.</p>}
     </div>
   );

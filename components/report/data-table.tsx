@@ -1,8 +1,9 @@
 'use client';
 
-import { useEffect, useId, useRef, useState, type ReactNode, type RefObject } from 'react';
+import { useId, useRef, useState, type ReactNode } from 'react';
+import { ChartTable } from './chart-table';
 import { ReportFigure } from './figure';
-import { cellText, cellValue, comparisonFor, sortRows, type SortDirection, type TableCell } from './table-sort';
+import { cellText, cellValue, comparisonFor, sortRows, type CitedCell, type SortDirection, type TableCell } from './table-sort';
 import type { SourceCredit, ValueFormat } from './types';
 
 export type DataTableColumn = {
@@ -60,10 +61,10 @@ const PREVIEW_ROWS = 10;
 /**
  * For when the table is the figure: many columns a reader will want to look
  * up rather than see as a shape. Headers sort (with `aria-sort`, so a
- * screen-reader user hears the current order), numbers are formatted the
- * same way as in every chart, and a wide table scrolls sideways on a phone
- * instead of squeezing its numbers onto two lines, with a shadow on the side
- * that has more.
+ * screen-reader user hears the current order), and numbers are formatted the
+ * same way as in every chart. Like every chart's table (ChartTable) it fits
+ * its width and never scrolls sideways: words are cut to one line, and a row
+ * opens to show them whole, with any columns a phone has no room for.
  *
  * Nothing is hidden without saying so. Up to fifteen rows render in full;
  * a longer table shows its first ten, fading out, above a "Show all N rows"
@@ -90,14 +91,14 @@ export function DataTable({
 }: DataTableProps) {
   const [sort, setSort] = useState(defaultSort);
   const [expanded, setExpanded] = useState(false);
-  const scroll = useRef<HTMLDivElement>(null);
   const more = useRef<HTMLButtonElement>(null);
-  const overflow = useOverflowEdges(scroll);
   const bodyId = `${useId()}-rows`;
   const sorted = sort ? sortRows(rows, sort.key, sort.direction, comparisonFor(columns, sort.key)) : rows;
   const long = rows.length > FULL_TABLE_ROWS;
   const collapsed = long && !expanded;
-  const headerKey = (columns.find(c => c.rowHeader) ?? columns[0]).key;
+  const header = columns.find(c => c.rowHeader) ?? columns[0];
+  const headerKey = header.key;
+  const rest = columns.filter(c => c !== header);
   const highlighted = new Set(highlight);
 
   const isNumeric = (column: DataTableColumn) =>
@@ -121,63 +122,52 @@ export function DataTable({
 
   return (
     <ReportFigure id={id} title={title} subtitle={subtitle} description={description} sources={sources} note={note} footer={footer} panel={panel} className={width === 'wide' ? 'sv-data sv-data--wide' : 'sv-data'}>
-      <div className="sv-data__frame" data-collapsed={collapsed || undefined} data-overflow-start={overflow.start || undefined} data-overflow-end={overflow.end || undefined}>
-        <div className="sv-data__scroll" ref={scroll} tabIndex={0} role="region" aria-label={caption}>
-          <table className="sv-data__table">
-            <caption className="sv-data__caption">
-              {caption}
-              {collapsed && <span className="sv-data__shown sv-visually-hidden">, first {PREVIEW_ROWS} of {rows.length} rows shown</span>}
-            </caption>
-            <thead>
-              <tr>
-                {columns.map(column => {
-                  const active = sort?.key === column.key;
-                  const sortable = column.sortable !== false;
-                  return (
-                    <th
-                      key={column.key}
-                      scope="col"
-                      data-align={alignOf(column)}
-                      aria-sort={active ? sort.direction : sortable ? 'none' : undefined}
-                    >
-                      {sortable ? (
-                        <button type="button" className="sv-data__sort" onClick={() => onSort(column)}>
-                          {column.label}
-                          <span className="sv-data__sort-mark" aria-hidden="true" data-active={active || undefined}>
-                            {active ? (sort.direction === 'ascending' ? '↑' : '↓') : '↕'}
-                          </span>
-                        </button>
-                      ) : (
-                        column.label
-                      )}
-                    </th>
-                  );
-                })}
-              </tr>
-            </thead>
-            <tbody id={bodyId}>
-              {sorted.map((row, i) => (
-                <tr
-                  key={`${String(cellValue(row[headerKey]))}-${i}`}
-                  data-row={String(cellValue(row[headerKey]))}
-                  data-highlight={highlighted.has(String(cellValue(row[headerKey]))) || undefined}
-                  data-beyond-preview={(long && i >= PREVIEW_ROWS) || undefined}
-                >
-                  {columns.map(column => {
-                    const Cell = column.key === headerKey ? 'th' : 'td';
-                    const cell = row[column.key];
-                    return (
-                      <Cell key={column.key} scope={Cell === 'th' ? 'row' : undefined} data-align={alignOf(column)}>
-                        {cellText(cell, column.format)}
-                        {cell !== null && typeof cell === 'object' && cell.sources && <Footnotes sources={cell.sources} />}
-                      </Cell>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+      <div className="sv-data__frame" data-collapsed={collapsed || undefined}>
+        <ChartTable
+          className="sv-data__table"
+          frameClassName=""
+          bodyId={bodyId}
+          nameColumn={columns.indexOf(header)}
+          caption={<>
+            {caption}
+            {collapsed && <span className="sv-data__shown sv-visually-hidden">, first {PREVIEW_ROWS} of {rows.length} rows shown</span>}
+          </>}
+          columns={columns.map(column => {
+            const active = sort?.key === column.key;
+            const sortable = column.sortable !== false;
+            return {
+              key: column.key,
+              label: column.label,
+              kind: isNumeric(column) || column.format === 'date' ? 'number' : 'text',
+              headerProps: { 'data-align': alignOf(column), 'aria-sort': active ? sort.direction : sortable ? 'none' : undefined },
+              header: sortable ? (
+                <button type="button" className="sv-data__sort" onClick={() => onSort(column)}>
+                  {column.label}
+                  <span className="sv-data__sort-mark" aria-hidden="true" data-active={active || undefined}>
+                    {active ? (sort.direction === 'ascending' ? '↑' : '↓') : '↕'}
+                  </span>
+                </button>
+              ) : undefined,
+            };
+          })}
+          rows={sorted.map((row, i) => {
+            const name = String(cellValue(row[headerKey]));
+            const footnotes = (cell: TableCell) => hasSources(cell) && <Footnotes sources={cell.sources} />;
+            const cell = (column: DataTableColumn) => <>{cellText(row[column.key], column.format)}{footnotes(row[column.key])}</>;
+            return {
+              key: `${name}-${rows.indexOf(row)}`,
+              name: cellText(row[headerKey], header.format),
+              nameExtra: hasSources(row[headerKey]) && <>{row[headerKey].sources.length > 1 ? 'Sources' : 'Source'}:{footnotes(row[headerKey])}</>,
+              cells: rest.map(cell),
+              cellProps: rest.map(column => ({ 'data-align': alignOf(column) })),
+              props: {
+                'data-row': name,
+                'data-highlight': highlighted.has(name) || undefined,
+                'data-beyond-preview': (long && i >= PREVIEW_ROWS) || undefined,
+              },
+            };
+          })}
+        />
       </div>
       {long && (
         <button type="button" className="sv-data__more" ref={more} aria-expanded={expanded} aria-controls={bodyId} onClick={onToggleRows}>
@@ -189,32 +179,9 @@ export function DataTable({
   );
 }
 
-/**
- * Whether the scrolled element has more content off its start or end edge,
- * kept current as it scrolls or resizes, so the frame can shade that side.
- * Both false until mounted: with JavaScript off the table simply scrolls.
- */
-function useOverflowEdges(ref: RefObject<HTMLDivElement | null>) {
-  const [edges, setEdges] = useState({ start: false, end: false });
-  useEffect(() => {
-    const element = ref.current;
-    if (!element) return;
-    const measure = () => {
-      const start = element.scrollLeft > 1;
-      const end = element.scrollLeft + element.clientWidth < element.scrollWidth - 1;
-      setEdges(current => (current.start === start && current.end === end ? current : { start, end }));
-    };
-    measure();
-    element.addEventListener('scroll', measure, { passive: true });
-    const observer = new ResizeObserver(measure);
-    observer.observe(element);
-    if (element.firstElementChild) observer.observe(element.firstElementChild);
-    return () => {
-      element.removeEventListener('scroll', measure);
-      observer.disconnect();
-    };
-  }, [ref]);
-  return edges;
+/** Whether a cell carries footnotes. */
+function hasSources(cell: TableCell): cell is CitedCell & { sources: SourceCredit[] } {
+  return cell !== null && typeof cell === 'object' && Boolean(cell.sources);
 }
 
 /** A cited cell's " [n]" links, one per source, each to its quoted reference. */

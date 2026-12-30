@@ -397,9 +397,8 @@
     display: block;
   }
 
-  /* A row's one-line verdict, under its name. */
-  .sv-periods__row-summary,
-  .sv-periods__table-summary {
+  /* A row's one-line verdict, under its name in a preview. */
+  .sv-periods__row-summary {
     display: block;
     margin-top: 0.1rem;
     font-size: 0.75rem;
@@ -560,15 +559,6 @@
     height: 0.6rem;
     background: var(--ink-4);
     clip-path: polygon(0 0, calc(100% - 0.35rem) 0, 100% 50%, calc(100% - 0.35rem) 100%, 0 100%);
-  }
-
-  .sv-periods__table td {
-    text-align: left;
-  }
-
-  .sv-periods__table td:nth-child(3),
-  .sv-periods__table td:nth-child(4) {
-    text-align: right;
   }
 
   /* ------------------------------------------------------- Event markers */
@@ -976,9 +966,9 @@
 }
 
 @layer components {
-  /* A row's summary: under its name and bars, the chart's full width, never
-     cut short. The row the text is about sets its name and summary strong,
-     a little apart from the rows above. */
+  /* A row's summary in a preview: under its name and bars, the chart's full
+     width, never cut short. The row the text is about sets its name and
+     summary strong, a little apart from the rows above. */
   .sv-periods__row > .sv-periods__row-summary {
     grid-column: 1 / -1;
     margin: 0.25rem 0 0;
@@ -1002,6 +992,12 @@
 
   .sv-periods__rows > li[data-highlight] .sv-periods__row-summary {
     color: var(--ink);
+  }
+
+  /* A row's verdict leads what opens under it. */
+  .sv-periods__detail-summary {
+    color: var(--ink);
+    font-weight: 600;
   }
 
   .sv-periods__detail-sources {

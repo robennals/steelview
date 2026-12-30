@@ -153,7 +153,7 @@ test('a date column prints dates as words and sorts them by date, a coarser date
   assert.deepEqual([...html.matchAll(/<th scope="row"[^>]*>([A-E])</g)].map(m => m[1]), ['A', 'B', 'D', 'C', 'E']);
   assert.match(html, />12 Jun 2026</);
   assert.match(html, />Jun 2026</);
-  assert.match(html, /<td data-align="left">2026<\/td>/);
+  assert.match(html, /<td data-kind="number" data-align="left">2026<\/td>/);
 });
 
 const manyRows = (n: number): DataTableRow[] => Array.from({ length: n }, (_, i) => ({ name: `Row ${i + 1}`, value: i + 1 }));
@@ -171,13 +171,13 @@ test('a longer table has every row in its markup, marks those past the tenth, an
   // With JavaScript off every row is in the page; CSS hides the marked ones only when scripting is on.
   assert.equal(html.match(/<tr/g)?.length, 21);
   assert.equal(html.match(/data-beyond-preview/g)?.length, 10);
-  assert.match(html, /<tr data-row="Row 11" data-beyond-preview="true"><th scope="row" data-align="left">Row 11</);
+  assert.match(html, /<tr data-row="Row 11" data-beyond-preview="true" data-table-row="Row 11-10"><th scope="row" data-kind="text">Row 11</);
   assert.match(html, /data-collapsed="true"/);
   const tbodyId = html.match(/<tbody id="([^"]+)"/)?.[1];
   assert.ok(tbodyId);
   assert.match(html, new RegExp(`<button type="button" class="sv-data__more" aria-expanded="false" aria-controls="${tbodyId}">Show all 20 rows</button>`));
   // A screen reader hears that only part of the table is showing.
-  assert.match(html, /<caption class="sv-data__caption">One row per thing<span class="sv-data__shown sv-visually-hidden">, first 10 of 20 rows shown<\/span><\/caption>/);
+  assert.match(html, /<caption>One row per thing<span class="sv-data__shown sv-visually-hidden">, first 10 of 20 rows shown<\/span><\/caption>/);
 });
 
 test('a table with more than three columns is wide unless it says otherwise', () => {

@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { barScale, qualifiedSpan } from './bar-layout';
 import { BarLegend, BarQualificationKey, BarRows, type BarReference, type BarRowData, type BarSegment } from './bar-rows';
+import { ChartTable } from './chart-table';
 import { ReportFigure } from './figure';
 import { extentValues, pointValue, qualificationsIn, qualifiedLabel, qualifiedText, type FigureNumber } from './qualified';
 import { type NamedColor } from '@/lib/chart/colors';
@@ -164,27 +165,20 @@ export function PairedBarChart({
           </>
         }
         table={
-          <div className="sv-chart__table-scroll">
-            <table className="sv-chart__table">
-              <caption>{title ? `${title}: ${valueLabel}` : valueLabel}</caption>
-              <thead>
-                <tr>
-                  <th scope="col" className="sv-data__th-text">{categoryLabel}</th>
-                  {series.map(s => <th key={s.key} scope="col">{s.label}</th>)}
-                  {hasDetail && <th scope="col" className="sv-data__th-text">Detail</th>}
-                </tr>
-              </thead>
-              <tbody>
-                {ordered.map((item, i) => (
-                  <tr key={`${item.label}-${i}`} data-highlight={item.highlight || undefined}>
-                    <th scope="row">{item.label}</th>
-                    {series.map(s => <td key={s.key}>{cell(item, s.key)}</td>)}
-                    {hasDetail && <td className="sv-data__td-text sv-data__td-long">{item.detail ?? '—'}</td>}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ChartTable
+            caption={title ? `${title}: ${valueLabel}` : valueLabel}
+            columns={[
+              { key: 'category', label: categoryLabel },
+              ...series.map(s => ({ key: s.key, label: s.label })),
+              ...(hasDetail ? [{ key: 'detail', label: 'Detail', kind: 'text' as const }] : []),
+            ]}
+            rows={ordered.map((item, i) => ({
+              key: `${item.label}-${i}`,
+              name: item.label,
+              cells: [...series.map(s => cell(item, s.key)), ...(hasDetail ? [item.detail ?? '—'] : [])],
+              props: { 'data-highlight': item.highlight || undefined },
+            }))}
+          />
         }
       />
     </ReportFigure>

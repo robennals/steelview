@@ -86,8 +86,4 @@
     color: var(--ink-2);
     font-weight: 600;
   }
-
-  .sv-scatter__note {
-    white-space: normal;
-  }
 }

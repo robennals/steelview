@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { ChartViewToggle } from '@/components/topic/chart-view-toggle';
 import { compose, compositionColor, type CompositionCategory, type CompositionRow, type CompositionRowInput, type CompositionSegment } from './composition';
+import { ChartTable } from './chart-table';
 import { ReportFigure, SourceCredits } from './figure';
 import { formatValue } from './format';
 import { qualifiedLabel, qualifiedText } from './qualified';
@@ -185,35 +186,28 @@ export function CompositionBar({
   if (preview) return <ReportFigure id={id} title={title} subtitle={subtitle} preview={preview} className="sv-composition">{graph}</ReportFigure>;
 
   const table = (
-    <div className="sv-chart__table-scroll">
-      <table className="sv-chart__table">
-        <caption>{title ?? 'Composition'}: share of each {rowLabel.toLowerCase()} total{showCounts ? ', with counts' : ''}</caption>
-        <thead>
-          <tr>
-            <th scope="col" className="sv-data__th-text">{rowLabel}</th>
-            {composed.categories.map(category => <th key={category.key} scope="col">{category.label}</th>)}
-            {showCounts && <th scope="col">Total</th>}
-          </tr>
-        </thead>
-        <tbody>
-          {composed.rows.map(row => (
-            <tr key={row.label}>
-              <th scope="row">
-                {row.label}
-                {row.sources && <SourceCredits sources={row.sources} />}
-              </th>
-              {row.segments.map(segment => (
-                <td key={segment.key}>
-                  {shareText(segment)}
-                  {showCounts && <span className="sv-composition__count"> ({countText(segment)})</span>}
-                </td>
-              ))}
-              {showCounts && <td>{formatValue(row.total, countFormat)}</td>}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <ChartTable
+      caption={`${title ?? 'Composition'}: share of each ${rowLabel.toLowerCase()} total${showCounts ? ', with counts' : ''}`}
+      columns={[
+        { key: 'row', label: rowLabel },
+        ...composed.categories.map(category => ({ key: category.key, label: category.label })),
+        ...(showCounts ? [{ key: 'total', label: 'Total' }] : []),
+      ]}
+      rows={composed.rows.map(row => ({
+        key: row.label,
+        name: row.label,
+        nameExtra: row.sources && <>{row.sources.length > 1 ? 'Sources' : 'Source'}: <SourceCredits sources={row.sources} /></>,
+        cells: [
+          ...row.segments.map(segment => (
+            <>
+              {shareText(segment)}
+              {showCounts && <span className="sv-composition__count"> ({countText(segment)})</span>}
+            </>
+          )),
+          ...(showCounts ? [formatValue(row.total, countFormat)] : []),
+        ],
+      }))}
+    />
   );
 
   return (
