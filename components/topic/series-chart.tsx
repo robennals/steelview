@@ -38,6 +38,7 @@ import {
   crossesBreak,
   seriesSlots,
   tickLabelWidth,
+  placeEventLabels,
   unmeasuredSpan,
   PREVIEW_VARIANTS,
   type PlottedLine,
@@ -129,6 +130,28 @@ function Plot({
   const drawnBreaks: Array<{ period: string; x: number; y: number }> = [];
   const breakNumbers = new Map((placed ?? []).flatMap(group => group.members).filter(m => m.event.kind === 'method').map(m => [m.event.date, m.number]));
   const secondAxis = layout.secondAxis;
+  // The events the chart's point rests on, named on the plot itself, so a
+  // reader needs no key to see what happened when. A phone's drawing has room
+  // for fewer rows of names than a desktop's.
+  const zoneTaken = layout.unmeasured !== null && series.notMeasuredSince && layout.unmeasured.x1 - layout.unmeasured.x0 >= tickLabelWidth(series.notMeasuredSince.label, g.fontSize) + 8
+    ? [{ row: 0, from: layout.unmeasured.x0, to: layout.unmeasured.x0 + tickLabelWidth(series.notMeasuredSince.label, g.fontSize) + 4 }]
+    : [];
+  // A reference line's name, where it falls among the rows of event names.
+  const referenceTaken = layout.reference ? (() => {
+    const { labelX, labelY, anchor, label } = layout.reference;
+    const width = tickLabelWidth(label, g.fontSize);
+    const from = anchor === 'end' ? labelX - width : anchor === 'middle' ? labelX - width / 2 : labelX;
+    return [{ row: Math.round((labelY - g.top) / g.fontSize - 0.95), from, to: from + width }];
+  })() : [];
+  const named = placeEventLabels(
+    series.events.flatMap(event => event.onCard ? [{ at: layout.x(event.period), until: event.until ? layout.x(event.until) : undefined, label: event.onCard }] : []),
+    { left: g.left, right },
+    g.fontSize,
+    variant === 'narrow' || variant === PHONE_PREVIEW ? 2 : 3,
+    [...zoneTaken, ...referenceTaken]
+  );
+  // A spell too short to see as a band, such as a strike lasting days, is drawn as a single date.
+  const isSpan = <E extends { at: number; until?: number }>(event: E): event is E & { until: number } => event.until !== undefined && event.until - event.at >= 4;
   const ownAxisLine = partner ? soleLine(layout.lines, 'left') : undefined;
   const secondAxisLine = partner ? soleLine(layout.lines, 'right') : undefined;
   const drawing = (
@@ -177,6 +200,12 @@ function Plot({
           )}
         </g>
       )}
+
+      {/* A spell the chart's point rests on (a deal in force, a blockade), shaded behind the data. */}
+      {/* Every other spell a shade darker, so two that meet (sanctions, then a deal) read as two. */}
+      {named.filter(isSpan).map((event, i) => (
+        <rect key={`span-${event.at}`} className="sv-chart__event-span" data-alternate={i % 2 === 1 || undefined} x={event.at} y={g.top} width={Math.max(event.until - event.at, 1)} height={g.plotHeight} />
+      ))}
 
       {/* Gridlines first: recessive hairlines the data is drawn over. */}
       {layout.valueTicks.map((tick) => (
@@ -348,6 +377,14 @@ function Plot({
           </g>
         );
       })}
+
+      {/* A named event's line (the full chart's numbered marker already draws one), and every name, over the data. */}
+      {!placed && named.filter(event => !isSpan(event)).map(event => (
+        <line key={`event-${event.at}`} className="sv-chart__event-line" x1={event.at} x2={event.at} y1={g.top} y2={bottom} vectorEffect="non-scaling-stroke" />
+      ))}
+      {named.map(event => event.row === null ? null : (
+        <text key={`event-label-${event.at}-${event.label}`} className="sv-chart__event-label" x={event.textX} y={g.top + g.fontSize * (event.row + 0.95)} fontSize={g.fontSize} textAnchor={event.anchor}>{event.label}</text>
+      ))}
 
       {/* With a second axis, each axis read by one line takes that line's
           colour and name, so hovering the line lights up its axis too. */}
@@ -788,6 +825,7 @@ export function eventMarkers(series: Pick<Series, 'events'>, factId: string, sou
     date: event.period,
     label: event.label,
     description: event.note,
+    onCard: event.onCard,
     sources: event.sources.map(n => citation(n, factId, sources, directSources)),
     passages: sourcePassages(quotedPhrases(event.label, event.note), event.sources, sources, n => citation(n, factId, sources, directSources)),
   }));

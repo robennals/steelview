@@ -298,6 +298,15 @@ export const seriesEventSchema = z.object({
   label: z.string().min(1),
   /** One or two sentences on what changed. */
   note: z.string().min(1).optional(),
+  /**
+   * The event's name as drawn on the plot itself, previews included, for the
+   * few events the chart's point rests on, so a reader sees what happened
+   * without looking it up in the key. Short, as it shares the plot's width
+   * with the others: "War begins", "US leaves deal".
+   */
+  onCard: z.string().min(1).max(24).optional(),
+  /** The end of a spell, such as a blockade or a deal in force: the event is then drawn as a shaded span from `period` to here. */
+  until: partialDate.optional(),
   // `source` / `sources`: the fact's numbered citations that date the event.
   ...citationFields,
 }).superRefine(citationRule({ required: false })).transform(toSources);

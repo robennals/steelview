@@ -22,6 +22,8 @@ export type MarkerEvent = {
   passages?: SourcePassage[];
   href?: string;
   kind?: MarkerKind;
+  /** Its name as shown on the chart itself, previews included, for the few events the chart's point rests on. */
+  onCard?: string;
 };
 
 /** A marker with its number: one sequence, in date order, across both kinds. */

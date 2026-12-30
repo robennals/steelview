@@ -233,6 +233,14 @@ export function PeriodTimeline({
           <MarkerLane groups={markerGroups} cardsId={`${baseId}-event`} interactive={!preview} />
         </div>
       )}
+      {/* The events the chart's point rests on, named under their lane, so a reader needs no click to see what they were. */}
+      {markers.some(m => m.event.onCard) && (
+        <ul className="sv-periods__event-key">
+          {markers.filter(m => m.event.onCard).map(m => (
+            <li key={m.number}><span className="sv-periods__event-number" aria-hidden="true">{m.number}</span>{m.event.onCard}</li>
+          ))}
+        </ul>
+      )}
       {axis}
     </>
   );

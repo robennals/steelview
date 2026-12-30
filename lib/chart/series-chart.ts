@@ -228,6 +228,48 @@ export function tickLabelWidth(label: string, fontSize: number): number {
   return label.length * fontSize * 0.6 + 6;
 }
 
+/** An event named on the plot: where it falls, where its spell ends if it is one, and its name. */
+export type EventToLabel = { at: number; until?: number; label: string };
+
+/** Where an event's name is drawn, in rows down from the top of the plot; a `row` of null means no row had room, so only its line or span is drawn. */
+export type PlacedEventLabel = EventToLabel & { textX: number; anchor: 'start' | 'end'; row: number | null };
+
+/**
+ * Lay out the names of the events a chart's point rests on, across the top of
+ * its plot. Each name starts just after its date. One that would run off the
+ * right edge ends just before its date instead, or a span's at the span's end,
+ * so it covers its own span. It takes the first row it overlaps
+ * nothing on. With no free row it is left out: a chart with a few names it
+ * can read beats one whose names pile up. `taken` is what already sits in a
+ * row, such as a shaded zone's own label, or a reference line's.
+ */
+export function placeEventLabels(
+  events: EventToLabel[],
+  { left, right }: { left: number; right: number },
+  fontSize: number,
+  rows: number,
+  taken: Array<{ row: number; from: number; to: number }> = []
+): PlacedEventLabel[] {
+  const gap = fontSize * 0.5;
+  const used: Array<Array<{ from: number; to: number }>> = Array.from({ length: rows }, (_, i) => taken.filter(span => span.row === i));
+  return events
+    .filter(event => (event.until ?? event.at) >= left && event.at <= right)
+    .map(event => ({ ...event, at: Math.max(event.at, left), until: event.until === undefined ? undefined : Math.min(event.until, right) }))
+    .sort((a, b) => a.at - b.at)
+    .map(event => {
+      const width = tickLabelWidth(event.label, fontSize);
+      const anchor = event.at + 3 + width > right ? 'end' : 'start';
+      // A span's name that can't run right from its start ends at the span's end, so it covers as much of its own span as it can.
+      const end = (event.until ?? event.at) - 3;
+      const textX = anchor === 'start' ? event.at + 3 : end;
+      const from = anchor === 'start' ? textX : textX - width;
+      const to = from + width;
+      const row = used.findIndex(taken => taken.every(span => to + gap <= span.from || from >= span.to + gap));
+      if (row >= 0) used[row].push({ from, to });
+      return { ...event, textX, anchor, row: row >= 0 ? row : null };
+    });
+}
+
 /**
  * The geometry with its plot moved right, and narrowed, until the widest value
  * label fits left of it: a unit on every tick ("500 kg") can outgrow the

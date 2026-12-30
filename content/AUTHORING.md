@@ -905,6 +905,16 @@ happened; it does not claim the movement beside it was caused by it — that
 claim, if the evidence supports one, belongs in an observation with its
 source. A change in how the data was *measured* is a break, not an event.
 
+**Name the events the point rests on.** A card's chart is a preview, which
+draws no numbered markers, so a reader of the card can't see an event unless
+it is named on the chart. Give the two to four events the card's heading rests
+on an `onCard` name (up to 24 characters: "War begins", "US leaves deal"). A
+line chart draws it at the top of the plot over a dashed line, in the card and
+the full chart; a period timeline lists it under its events row. Names that
+would collide are dropped, the later first, and a phone has room for fewer, so
+keep them short and few. `until` turns an event into a spell (a deal in force,
+a blockade), shaded from `period` to `until`.
+
 **Definitional discontinuities are marked, not smoothed.** The `breaks` array
 takes a period, a short label and a note in the source's own terms.
 `immigration-against-the-long-run` marks three: LTIM replacing IPS-alone in
@@ -1717,7 +1727,9 @@ visual, such as the conclusion, may run longer, in a few short paragraphs.
 **Choose the visual first.** For each step, pick the graph that shows the
 step's claim on its face, then write the text around it. A reader who sees
 only the heading and the visual should be mostly convinced, and curious
-enough to open the visual. A graph is the
+enough to open the visual. **The visual must show the heading's own claim.**
+A chart on a related point fails, however good it is; so does one that shows
+only half of a two-part heading. A graph is the
 default, named by the observation that shows the point
 (`#chart-<id>/<observation>`). Quotes are for a point that rests on what people
 with standing have said, such as a government's own statement: the card names

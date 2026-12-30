@@ -15,6 +15,7 @@ import {
   midSentence,
   niceTicks,
   pathFor,
+  placeEventLabels,
   readingRows,
   seriesSlots,
   bridgeMarkerAt,
@@ -701,4 +702,37 @@ test('a reference line sits at its value, and stretches the scale to hold it', (
   assert.equal(reference?.label, 'Target');
   assert.ok(reference!.y >= geometry.top && reference!.y <= geometry.top + geometry.plotHeight);
   assert.ok(valueTicks.some(tick => tick.value >= 900));
+});
+
+test('placeEventLabels puts labels far apart on the first row', () => {
+  const placed = placeEventLabels([{ at: 100, label: 'Deal' }, { at: 400, label: 'War' }], { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 0]);
+  assert.deepEqual(placed.map(p => p.anchor), ['start', 'start']);
+});
+
+test('placeEventLabels moves a crowded label down a row, and drops it when no row is free', () => {
+  const events = [{ at: 100, label: 'US leaves deal' }, { at: 120, label: 'Natanz hit' }, { at: 140, label: 'Scientist killed' }];
+  const placed = placeEventLabels(events, { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 1, null]);
+});
+
+test('placeEventLabels ends a label at its date when it would run off the right edge', () => {
+  const [placed] = placeEventLabels([{ at: 590, label: 'War begins' }], { left: 50, right: 600 }, 12, 2);
+  assert.equal(placed.anchor, 'end');
+  assert.ok(placed.textX < 590);
+});
+
+test('placeEventLabels ends a span\'s name at the span\'s end when it would run off the right edge', () => {
+  const [placed] = placeEventLabels([{ at: 450, until: 520, label: 'US sanctions back' }], { left: 50, right: 520 }, 12, 2);
+  assert.equal(placed.anchor, 'end');
+  assert.equal(placed.textX, 517);
+});
+
+test('placeEventLabels leaves room for what already sits at the top of the plot', () => {
+  const [placed] = placeEventLabels([{ at: 300, label: 'Strikes' }], { left: 50, right: 600 }, 12, 2, [{ row: 0, from: 280, to: 500 }]);
+  assert.equal(placed.row, 1);
+});
+
+test('placeEventLabels skips an event outside the plot', () => {
+  assert.deepEqual(placeEventLabels([{ at: 20, label: 'Before' }], { left: 50, right: 600 }, 12, 2), []);
 });

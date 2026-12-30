@@ -861,6 +861,34 @@
     font-family: var(--font-sans);
   }
 
+  /* An event the chart's point rests on, named on the plot: a dashed hairline
+     (or a pale span for a spell), and its name in ink-2 with a paper halo so
+     it stays legible where it crosses a line. */
+  .sv-chart__event-line {
+    stroke: var(--ink-3);
+    stroke-width: 1;
+    stroke-dasharray: 3 3;
+  }
+
+  .sv-chart__event-span {
+    fill: var(--ink-4);
+    opacity: 0.14;
+  }
+
+  .sv-chart__event-span[data-alternate] {
+    opacity: 0.28;
+  }
+
+  .sv-chart__event-label {
+    fill: var(--ink-2);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    paint-order: stroke;
+    stroke: var(--paper);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+
   /* "Not measured" hatching: the maps' "No data" mark, ink-4 hairlines on paper. */
   .sv-chart__hatch-ground {
     fill: var(--paper);

@@ -941,3 +941,36 @@
     stroke-linecap: round;
   }
 }
+
+@layer components {
+  /* The named events under a period timeline's event lane: each marker's number, then its name. */
+  .sv-periods__event-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin: 0.4rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink-2);
+  }
+
+  .sv-periods__event-key li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .sv-periods__event-number {
+    display: inline-grid;
+    place-items: center;
+    min-width: 1.1rem;
+    height: 1.1rem;
+    border-radius: 50%;
+    background: var(--ink-2);
+    color: var(--paper);
+    font-size: 0.7rem;
+  }
+}
