@@ -22,14 +22,14 @@ figure:
   note: >-
     Every row is a US government estimate, so all measure the same thing: time to enough weapons-grade uranium for one bomb, not time to a weapon. Months are drawn as 30 days. "12 months or more" has no upper end. The March 2022 and May 2025 figures are reported by the Congressional Research Service. No US government estimate has been published since the June 2025 strikes. A year later the Institute for Science and International Security wrote that "Iran has no identifiable route to produce weapon-grade uranium".
   estimates:
-    - {label: "US government, before the deal", year: "2015", low: 60, high: 90, asPublished: "two to three months", group: "Before the 2015 deal", source: 1}
-    - {label: "US government, under the deal", year: "2016", low: 365, asPublished: "12 months or more", group: "Under the 2015 deal", source: 1}
-    - {label: "Antony Blinken, Secretary of State", year: "January 2021", low: 90, high: 120, asPublished: "about three or four months", group: "After the US left the deal", source: 2}
-    - {label: "A State Department official", year: "March 2022", estimate: 7, asPublished: "as little as one week", group: "After the US left the deal", source: 3}
-    - {label: "Colin Kahl, Pentagon policy chief", year: "February 2023", estimate: {value: 12, qualifier: about, asPublished: "about 12 days"}, group: "After the US left the deal", source: 4}
-    - {label: "Defense Intelligence Agency", year: "May 2025", high: 7, asPublished: "probably less than one week", group: "After the US left the deal", source: 3}
+    - {label: "US government, 2015", year: "2015", low: 60, high: 90, asPublished: "two to three months", group: "Before the 2015 deal", source: 1}
+    - {label: "US government, 2016", year: "2016", low: 365, asPublished: "12 months or more", group: "Under the 2015 deal", source: 1}
+    - {label: "Antony Blinken, Secretary of State, Jan 2021", year: "January 2021", low: 90, high: 120, asPublished: "about three or four months", group: "After the US left the deal, before the 2025 strikes", source: 2}
+    - {label: "A State Department official, Mar 2022", year: "March 2022", estimate: 7, asPublished: "as little as one week", group: "After the US left the deal, before the 2025 strikes", source: 3}
+    - {label: "Colin Kahl, Pentagon policy chief, Feb 2023", year: "February 2023", estimate: {value: 12, qualifier: about, asPublished: "about 12 days"}, group: "After the US left the deal, before the 2025 strikes", source: 4}
+    - {label: "Defense Intelligence Agency, May 2025", year: "May 2025", high: 7, asPublished: "probably less than one week", group: "After the US left the deal, before the 2025 strikes", source: 3}
 observationMarks:
-  days-from-bomb-grade-before-strikes: {rows: ["US government, under the deal", "A State Department official", "Colin Kahl, Pentagon policy chief", "Defense Intelligence Agency"]}
+  days-from-bomb-grade-before-strikes: {rows: ["US government, 2016", "A State Department official, Mar 2022", "Colin Kahl, Pentagon policy chief, Feb 2023", "Defense Intelligence Agency, May 2025"]}
 ---
 ## Observations {#breakout-time-over-time--observations-breakout-time-over-time}
 

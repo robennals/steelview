@@ -22,13 +22,13 @@ Ordinary Iranians have moved too. In a phone poll in October 2025, 51.4% wanted 
 
 Iran's government says it remains committed to the treaty, and it may never decide to build a bomb. But a bomb now has more support inside Iran than it did before the strikes.
 
-### Bombing can only delay a bomb, and only inspectors can show there isn't one
+### Strikes can only delay a bomb, and inspectors are the surest check that there isn't one
 
-The US could bomb again if Iran rebuilds. But Iran has built centrifuge plants before and could build them again. A study of 16 attacks on nuclear sites since 1942 found that they delayed programs only modestly.
+The US could strike again if Iran rebuilds. But Iran has built centrifuge plants before and could build them again. A study of 16 attacks on nuclear sites since 1942 found that they delayed programs only modestly.
 
 The study also found that many of the conditions behind past successes are missing in Iran. A nuclear expert at the Council on Foreign Relations draws the same lesson from this war: "air wars alone cannot counter proliferation or eliminate a nuclear program."
 
-Bombing also shut the inspectors out. After the June 2025 strikes, Iran's president signed a law suspending cooperation with the UN nuclear agency. US intelligence judged that Iran meant to recover and kept inspectors out of key sites.
+The strikes also shut the inspectors out. After the June 2025 strikes, Iran's president signed a law suspending cooperation with the UN nuclear agency. US intelligence judged that Iran meant to recover and kept inspectors out of key sites.
 
 In March 2026 the US intelligence chief told Congress that Iran had made no effort to rebuild its enrichment since the strikes. Without inspectors, nobody outside Iran can check either judgment.
 
@@ -40,10 +40,6 @@ Inspections have ended programs before. Iraq's program ended in 1991 when it had
 
 Inspectors are not perfect. They missed Iraq's and Iran's secret work when they could visit only declared sites. They see much less of any work on the bomb itself. But without enriched uranium Iran can't build one, and enriched uranium is what inspectors count.
 
-Some hope instead that Iran's rulers will fall. But a new government might keep the program. It began under the Shah, and a British defence institute warns that "it has survived one change in regime, it can survive another."
-
-Others would live with an Iranian bomb and deter Iran from using it. But that would not stop a bomb. And Saudi Arabia has said it would follow as soon as possible.
-
 ### The blockade gives the US something to trade
 
 The blockade has stopped Iran selling its oil, which years of sanctions didn't.
@@ -52,7 +48,7 @@ Under sanctions alone, Iran sold its oil to small Chinese refineries using a sha
 
 The blockade has already brought Iran to sign one deal. A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement.
 
-### Iran has offered the nuclear steps this deal asks for
+### Iran has offered to give up its 60% uranium
 
 In September, President Pezeshkian said Iran would dilute its 60% uranium and let inspectors verify it. Iran's nuclear chief has said Iran could do so if sanctions were lifted.
 

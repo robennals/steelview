@@ -53,14 +53,14 @@ position:
       url: "https://jinsa.org/jinsa_report/a-new-baseline-to-prevent-a-nuclear-iran/"
       words: "military action would need to be paired with rigorous efforts to monitor, detect, and preempt"
       differs: "Pairs force with inspections and a possible deal, and doesn't call for Iran's rulers to fall. A separate JINSA paper (Ari Cicurel, April 2026) urges strikes on the forces that crush protest, \"paving the way for Iranians to eventually overthrow those in power\"."
-  textHash: "ecf1f64e48cb"
+  textHash: "0b63bbf75dfd"
 summary:
   verification:
     status: verified
-    textHash: "8994f3cda213"
-    checkedAt: 2026-12-29
+    textHash: "f9c13146da55"
+    checkedAt: 2026-12-30
 cards:
-  - heading: In 2025 Iran was days from bomb-grade uranium, until strikes stopped it
+  - heading: Before the 2025 strikes, Iran was days from bomb-grade uranium
     visual:
       cite: "#chart-breakout-time-over-time/days-from-bomb-grade-before-strikes"
       kind: estimateRange
@@ -96,15 +96,10 @@ cards:
         quotes:
           - id: odni-2025-iran-not-building-a-weapon
             highlight: Khamenei has not reauthorized the nuclear weapons program he suspended in 2003, though pressure has probably built on him to do so.
-      - phrase: nuclear experts found that Iran had no known way left to make bomb-grade uranium
-        claim: In June 2026 nuclear experts found Iran had no known way to make bomb-grade uranium.
-        quotes:
-          - id: science-security-institute-2026-no-route-to-weapon-grade-uranium
-            highlight: Iran has no identifiable route to produce weapon-grade uranium
     verification:
       status: verified
-      textHash: "9f1139c839e2"
-      checkedAt: 2026-12-29
+      textHash: "d1b41ae7add8"
+      checkedAt: 2026-12-30
       notes:
         - 'Visual: a new estimateRange chart of US government breakout estimates, 2015–2025, all measuring the same thing (time to enough weapons-grade uranium for one bomb). It shows the year under the 2015 deal falling to under a week by May 2025. No estimate has been published since the strikes, so the "until strikes stopped it" half rests on the Institute''s "no identifiable route" quote, in the text and the chart''s note.'
         - 'Energy Secretary Wright''s May 2026 "weeks away" claim is not used: the Institute''s June 2026 finding contradicts it.'
@@ -200,7 +195,7 @@ cards:
         - 'Not used: Rauchhaus (2009) and Bell and Miller (2015) on nuclear asymmetry and low-level conflict, since Bell and Miller''s reanalysis rejects part of Rauchhaus''s finding. Trump''s "from behind a nuclear shield" is a holder''s view, not analysis.'
         - '"Iran already attacks other countries without one" rests on the previous card''s chart.'
 
-  - heading: Nobody knows where Iran's 60% uranium is, and Iran is rebuilding
+  - heading: No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuilding
     visual:
       cite: "#chart-sixty-percent-stock/sixty-percent-unaccounted-for"
       kind: series
@@ -245,8 +240,8 @@ cards:
               - Tehran could seek to restore a latent nuclear capability while making the program more resilient to future attack.
     verification:
       status: verified
-      textHash: "9b6ba666d16f"
-      checkedAt: 2026-12-29
+      textHash: "d06f5526cf2d"
+      checkedAt: 2026-12-30
       notes:
         - 'Visual: the 60% stock from 2021 to 13 June 2025, with "No IAEA figure since the strikes" after it; the new observation names the last estimate and the IAEA''s September 2026 statement. The 440.9 kg and the strikes'' start are read off it.'
         - 'Not in the text: the Institute''s September 2026 imagery shows Iran blocked the tunnel entrances at Pickaxe Mountain in July and August, which "greatly limits" work inside (quotes/science-security-institute-2026-pickaxe-tunnels-blocked). CSIS''s finding of record building is from the same month and covers the whole site; CSIS also says the imagery cannot confirm that centrifuges were moved in. The editor may want the Institute''s finding in the text.'
@@ -297,7 +292,7 @@ cards:
         - 'Sanctions did help bring Iran to the 2015 deal (crs-2019-oil-exports-halved-before-iran-accepted-deal), and Fuhrmann notes sanctions deter programs from starting. "Slowed" grants both.'
         - '"Twenty years" counts from the first UN sanctions over enrichment in 2006; the topic has no quote for that date, so it is plain prose.'
 
-  - heading: The danger ends for good only when Iran's rulers fall
+  - heading: Iran's rulers have never given up the program, and are unlikely to
     visual:
       cite: "#chart-nuclear-programmes/programmes-ended-with-new-rulers"
       kind: periodTimeline
@@ -320,14 +315,6 @@ cards:
         quotes:
           - id: carnegie-2013-iran-programme-halted-1979-restarted-1984
             highlight: On August 8, 2005, in the final days of Mohammad Khatami's presidency, Iran restarted uranium conversion at its Isfahan facility.
-      - phrase: Once civilians took over, Brazil and Argentina re-examined their programs and agreed to ban nuclear weapons
-        claim: Once civilians replaced military rule, Brazil and Argentina re-examined their programs and banned nuclear weapons.
-        quotes:
-          - id: aca-2006-democracy-ended-brazil-argentina-programmes
-            highlight:
-              - Until it lost power in 1985, Brazil's military government had clearly sought to keep the nuclear weapons option open.
-              - The end of military rule and the election of civilian presidents in 1990 led to a sweeping re-examination of Brazil's and Argentina's nuclear programs.
-              - Argentina, which also had just elected a civilian as president after many years of military rule, was more than willing to reach an agreement with Brazil banning nuclear weapons.
       - phrase: Iraq gave up its program in 1991 after losing a war, and then faced years of strict inspections
         claim: Iraq gave up its nuclear weapons program in 1991 after the Gulf War, under intensive inspection.
         quotes:
@@ -354,8 +341,8 @@ cards:
             highlight: the authorities of the country not only abstained from making withdrawals in the face of threats and sanctions, but added to their nuclear capacities every year despite deeds of the enemy
     verification:
       status: verified
-      textHash: "a539b65777c6"
-      checkedAt: 2026-12-29
+      textHash: "a16f789f3640"
+      checkedAt: 2026-12-30
       notes:
         - 'Researched for this rewrite (step 6 had not been vetted). Who argues it: Netanyahu most directly ("only one way to remove this threat once and for all: overthrow the regime in Iran", October 2026); Goli Ameri ("As long as the clerical structure remains, the bomb remains"); Reza Pahlavi (a free Iran would mean "No more nuclear threats"). Trump told Iranians to "take over your government" in February 2026, but in April said regime change "has occurred". Graham hopes for regime change but doesn''t tie the nuclear danger to it. FDD''s Stricker and JINSA''s Ruhe and Wald, holders of steps 1–5, don''t argue this step: a partial overlap, recorded in their differs notes.'
         - 'Visual: Bleek''s chart of every state that explored nuclear weapons, with new events (Iran''s 1979 halt and 1984 restart, Brazil''s 1985 change of rule, de Klerk in 1989, the 1991 Brazil–Argentina agreement) and a new observation on these rows. The chart shows the Shah''s exploration (1974–1979) as well, which the text concedes.'
@@ -390,6 +377,14 @@ cards:
             highlight:
               - by degrading the regime's repressive capacity, including targeting the Islamic Revolutionary Guard leadership and its command-and-control infrastructure.
               - deliver and sustain maximum economic pressure on the regime
+      - phrase: Once civilians took over, Brazil and Argentina re-examined their programs and agreed to ban nuclear weapons
+        claim: Once civilians replaced military rule, Brazil and Argentina re-examined their programs and banned nuclear weapons.
+        quotes:
+          - id: aca-2006-democracy-ended-brazil-argentina-programmes
+            highlight:
+              - Until it lost power in 1985, Brazil's military government had clearly sought to keep the nuclear weapons option open.
+              - The end of military rule and the election of civilian presidents in 1990 led to a sweeping re-examination of Brazil's and Argentina's nuclear programs.
+              - Argentina, which also had just elected a civilian as president after many years of military rule, was more than willing to reach an agreement with Brazil banning nuclear weapons.
       - phrase: Iran has offered to dilute its 60% uranium
         claim: In September 2026 Iran offered to dilute its 60% uranium.
         quotes:
@@ -406,8 +401,8 @@ cards:
               - '"total":"10", "casualty_CATEGORIES":"TOTAL DEATHS"'
     verification:
       status: verified
-      textHash: "ded77ae9fcbc"
-      checkedAt: 2026-12-29
+      textHash: "5c01e2a22fd6"
+      checkedAt: 2026-12-30
       notes:
         - 'The three asks are the editor''s step 7. "Strike again" follows Graham''s trigger (credible evidence of enrichment) and Stricker''s target (Pickaxe Mountain). "Back Iranians" follows Pahlavi''s asks and JINSA''s April 2026 paper on striking the forces of repression; it stops short of US troops or arming rebels, which no holder here asks for.'
         - '"We think a deal with these rulers would end as the others have" is the viewpoint''s belief, resting on the sanctions-and-deals card. It answers Iran''s September 2026 offer to dilute its 60% uranium, the deal viewpoint''s best point.'

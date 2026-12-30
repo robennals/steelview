@@ -4,23 +4,13 @@ draft: ai
 ---
 Iran's rulers are harsh and govern badly, but toppling them by force would rarely bring anything better. So America should reward them for each checkable step toward treating Iranians better.
 
-### Iran's rulers are among the world's harshest, and govern badly even for a dictatorship
+### Iran's rulers are among the world's harshest, and run the country worse than most dictatorships
 
 In January 2026 Iran's government crushed protests and killed 3,117 people by its own count. A leading rights group counted over 7,000. Of the crackdowns since 1989 that we found, only Syria's and Libya's in 2011 and Togo's in 2005 were as deadly per head on that count.
 
 Iran also executes more people for its size than any other country with a count. About half are for drug crimes. Governments at war kill far more civilians per head outside protests and the courts than Iran's does.
 
 Iran is badly run as well. We ranked the 88 countries V-Dem classes as dictatorships by the World Bank's 2025 scores for how well governments work. Iran came 58th. Saudi Arabia and China came 5th and 6th.
-
-### Iranians are well educated, but their rulers waste their talents
-
-Iranians are well schooled. Adults average 11 years in school, more than in China, Turkey or Egypt.
-
-Iranian women enrol at university as much as Iranian men, and more than the world's women on average. Yet only one Iranian woman in seven is in the labour force, against two men in three. The World Economic Forum ranks Iran last of 148 countries on this gap.
-
-Iran's laws are partly to blame, says Human Rights Watch. They limit the jobs women can do. A husband can also stop his wife from taking some jobs.
-
-Few women work in Algeria, Jordan and Egypt either. So not all of Iran's gap is its rulers' doing.
 
 ### Iran was governed better a decade ago, under the same system
 

@@ -57,16 +57,16 @@ position:
       url: "https://www.thenation.com/article/politics/us-military-bases-middle-east-iran-war-foreign-policy-withdrawal/"
       words: "we should demand an end to US bases in the Middle East as part of ending the conflict"
       differs: "Also wants US bases in the Middle East closed."
-  textHash: "eccf696440d0"
+  textHash: "611364a540be"
 summary:
   verification:
     status: verified
-    textHash: "05baff742e4f"
-    checkedAt: 2026-12-29
+    textHash: "c085b992fdbd"
+    checkedAt: 2026-12-30
     notes:
       - 'Each claim is carried by a card: the program (card 1), harder men (card 3), the strait (card 5), lives and money (card 6), the ask (card 8).'
 cards:
-  - heading: Iran's programme grew after each attack, and stayed in check under the 2015 deal
+  - heading: Iran's program grew after attacks, and stayed in check under the 2015 deal
     visual:
       cite: "#chart-irans-enriched-uranium-stock/deal-era-compliance,enrichment-stepped-up-after-attacks"
       kind: series
@@ -109,8 +109,8 @@ cards:
               - For 15 years the stockpile is kept under 300 kilograms of 3.67 percent enriched uranium
     verification:
       status: verified
-      textHash: "68c2c8411fe9"
-      checkedAt: 2026-12-29
+      textHash: "0b3846ffa90d"
+      checkedAt: 2026-12-30
       notes:
         - 'Visual: the IAEA stock series, with four events added for this card (the 2020 Natanz sabotage, the Fakhrizadeh killing, 20% enrichment, the April 2021 Natanz attack) and an observation, enrichment-stepped-up-after-attacks.'
         - '"Each attack" holds for 2020 and 2021, where Iran named or answered each attack with a step up. For 2025 the evidence is weaker: the stock has not been measured since June 2025, so the card says only that Iran kept inspectors out and meant to rebuild (US intelligence). The editor may prefer "after attacks" to "after each attack".'
@@ -172,7 +172,7 @@ cards:
         - 'The mediator spoke on Friday 27 February (CBS, "Face the Nation" interview, reported by Al Jazeera and Middle East Eye); the war began on the morning of Saturday 28 February.'
         - 'Concessions in the text: the President''s doubts about the talks, and the mediator''s own hedge ("I hope so"). Left out: that diplomacy went on after the strikes (the June memorandum), which belongs to the conclusion''s argument that a deal is still possible.'
         - 'That Iran''s offer "answered the main fear about its uranium" is the viewpoint''s reading of the mediator''s account. Iran''s side of the offer is known only through him.'
-  - heading: The war handed power to Iran's generals and hardest-line clerics
+  - heading: The war shifted power to Iran's generals and hardest-line clerics
     visual:
       cite: "#chart-rally-after-strikes/arms-support-jumped,bomb-support-was-already-rising"
       kind: series
@@ -229,8 +229,8 @@ cards:
               - That post went to Hossein Taeb, a hard-line cleric
     verification:
       status: verified
-      textHash: "8c955be9c5d1"
-      checkedAt: 2026-12-29
+      textHash: "308b2d6a3e0e"
+      checkedAt: 2026-12-30
       notes:
         - 'Visual: the CISSM phone-poll chart (rally-after-strikes), as the editor asked. It shows public support for missiles and the bomb at record highs after the 2025 strikes, with the bomb line already rising from 2022. The leadership change itself has no chart: it rests on the AP report.'
         - 'Hostile reader: Gallup found approval of Iran''s leadership at a record-low 34% in August 2026, after the crackdown and the second war (on the same chart''s other reading). The card does not claim the rulers became more popular, only that power went to harder men and that Iranians backed arms.'
@@ -377,7 +377,7 @@ cards:
         - 'Visual: a new keyFigures chart (war-costs-to-americans) with the four costs side by side: deaths, wounded, the Pentagon''s cost and the pump price, each with its comparison. It replaces three cards of "Not our war" (cost, gas, deaths), which each had a chart of its own.'
         - 'Gas has fallen back a long way: $2.94 before the war, $4.50 at the May peak, $3.32 in the week to 28 December. The text says it is "still higher", which is true but small; it no longer says over a dollar more.'
         - 'Left out: these costs are a small fraction of Iraq''s (extra chart war-costs-for-scale); and the US casualty series in charts/ still stops at 28 October.'
-  - heading: Bombing a country has rarely left it freer or friendlier
+  - heading: Toppling a government by force has rarely left a country freer or friendlier
     visual:
       cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,negotiated-endings-did-best"
       kind: barChart
@@ -395,8 +395,8 @@ cards:
             highlight: FIRC damages relations between intervener and target state more often than it improves them.
     verification:
       status: verified
-      textHash: "5312cc4d123c"
-      checkedAt: 2026-12-29
+      textHash: "60c53b78c926"
+      checkedAt: 2026-12-30
       notes:
         - 'Visual: the how-autocracies-ended bar chart (also on "Guide Iran to reform"). Its bars show the three bullets: foreign invasion or imposition 2 of 10 clearly better on V-Dem (row detail), coups and civil wars lower, insiders'' reforms and elections highest on GWF''s measure.'
         - 'The evidence is about governments brought down by force, not bombing as such. The heading says "bombing"; the text applies it to this war through the President''s aim of toppling Iran''s rulers. The editor may prefer "Using force on a country has rarely left it freer or friendlier".'

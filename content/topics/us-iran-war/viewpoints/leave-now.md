@@ -2,13 +2,13 @@
 name: Strikes made things worse; leave now
 draft: ai
 ---
-Bombing Iran has made it more dangerous. Each attack pushed its nuclear program further and put harder men in charge. The war closed the Strait of Hormuz and has cost American lives and billions of dollars. The US should end the war and lift its blockade now, deal or no deal.
+Bombing Iran has made it more dangerous. Attacks pushed its nuclear program further and gave harder men more power. The war closed the Strait of Hormuz and has cost American lives and billions of dollars. The US should end the war and lift its blockade now, deal or no deal.
 
-### Iran's programme grew after each attack, and stayed in check under the 2015 deal
+### Iran's program grew after attacks, and stayed in check under the 2015 deal
 
-Iran answered each attack on its nuclear program by pushing the program further. The 2015 deal had held it back. Under the deal, inspectors counted Iran's enriched uranium, the hard part of making a bomb. It stayed under the deal's limit until about a year after the US left in 2018.
+Iran answered attacks on its nuclear program by pushing the program further. The 2015 deal had held it back. Under the deal, inspectors counted Iran's enriched uranium, the hard part of making a bomb. It stayed under the deal's limit until about a year after the US left in 2018.
 
-After that, each attack brought a new step up:
+After that, attacks brought new steps up:
 
 - **2020.** After sabotage at its Natanz plant, Iran built a larger centrifuge hall. After its top nuclear scientist was killed, it passed a law to enrich to 20%.
 - **2021.** Two days after another attack on Natanz, Iran began moving to 60% "in response".
@@ -24,9 +24,9 @@ He said Iran had agreed it "will never ever have nuclear material that will crea
 
 Yes, the President said that day he was "not exactly happy" with how Iran was negotiating. Asked whether the talks had done enough to stop an attack, the minister said only "I hope so". But the bombs came before anyone could test the offer the mediator described.
 
-### The war handed power to Iran's generals and hardest-line clerics
+### The war shifted power to Iran's generals and hardest-line clerics
 
-Generals and hard-line clerics now run Iran. The strikes of February 2026 killed Iran's Supreme Leader and much of its leadership. His son took his place and a general now heads the Revolutionary Guards.
+Generals and hard-line clerics now hold more of Iran's power. The strikes of February 2026 killed Iran's Supreme Leader and much of its leadership. His son took his place and a general now heads the Revolutionary Guards.
 
 A cleric who led the 2009 crackdown on protests runs the Guards' street militia. By August, AP found the leadership had "coalesced around a hard core of military generals and clerics".
 
@@ -60,7 +60,7 @@ Families paid at the pump as well. The price of gas rose by about half by May. I
 
 The Pentagon puts the war's cost at $47.1 billion, nearly twice its figure in April. Congress's budget office expects each further month of fighting to add $2–3 billion.
 
-### Bombing a country has rarely left it freer or friendlier
+### Toppling a government by force has rarely left a country freer or friendlier
 
 Ending a dictatorship by force has rarely left the country freer. The President hoped this war would topple Iran's rulers. Since 1946 the record of such endings is poor:
 

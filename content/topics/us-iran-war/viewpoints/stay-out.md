@@ -40,9 +40,7 @@ Every one of these waves was put down by force. Security forces killed protester
 
 But pressure from below has won ground. Millions of women defy the hijab rules in daily life. When parliament passed harsher penalties, the president refused to sign them. Enforcement of the rules is now "effectively suspended" in many places.
 
-### Each time the US turned up the pressure, Iran's freedoms fell
-
-Iran's freedoms fell in both long spells of rising US pressure.
+### Iran's freedoms fell in both long spells of rising US pressure
 
 Researchers at V-Dem rate every country's democracy from 0 to 1. Iran's rating fell from 2004 to 2010 while other autocracies' rose. The US had named Iran in an "axis of evil" in 2002, and the UN put sanctions on it from 2006. After the US left the nuclear deal in 2018 Iran's rating fell twice as fast as theirs.
 

@@ -56,7 +56,7 @@ summary:
     notes:
       - 'Rewrite (2026-12-29) to the editor''s steps in steps.md. The summary names the harshness (card 1), the case against force (card 4) and the ask (card 6). The rally-after-strikes claim is gone: that evidence now belongs to the "leave now" viewpoint.'
 cards:
-  - heading: Iran's rulers are among the world's harshest, and govern badly even for a dictatorship
+  - heading: Iran's rulers are among the world's harshest, and run the country worse than most dictatorships
     visual:
       cite: "#chart-protest-crackdown-deaths/iran-2026-among-deadliest,iran-highest-execution-rate,iran-executions-half-for-drugs,ucdp-iran-below-governments-at-war"
       kind: estimateRange
@@ -92,70 +92,12 @@ cards:
             highlight: Iran | 2025 | Electoral autocracy
     verification:
       status: verified
-      textHash: "0bd192503446"
-      checkedAt: 2026-12-29
+      textHash: "3d159edf0d37"
+      checkedAt: 2026-12-30
       notes:
         - 'Rewrite: led by killings of protesters, as the editor asked in PR #138; executions come second with the drug-crime caveat (795 of 1,639 in 2025, IHRNGO), and UCDP''s count of civilians killed outside the courts is the concession. All three are views of the card''s chart.'
         - '"58th of 88" is our ranking from the World Bank''s 2025 scores joined to V-Dem''s regime types (the two quoted datasets), and the text says so. Review (2026-12-29) recomputed it from the local datasets: 88 closed or electoral autocracies with a 2025 score, Iran 58th at 34.8 (median 40.0), Saudi Arabia 5th and China 6th. The card''s visual does not show the governance half of the heading: the estimateRange type has one value label per chart, so a governance view cannot join the killings chart.'
         - 'Quote review: the Amnesty totals and UCDP rows did not show per-head claims alone, so those two sentences now rest on the chart''s views instead of pills.'
-  - heading: Iranians are well educated, but their rulers waste their talents
-    visual:
-      cite: "#chart-women-university-and-work/iran-women-study-but-few-work,low-across-the-region"
-      kind: barChart
-      title: Women at university and women in work
-    citations:
-      - phrase: Adults average 11 years in school, more than in China, Turkey or Egypt
-        claim: "By the UN's estimate, Iranian adults averaged 11 years of schooling in 2023, more than adults in China, Turkey or Egypt."
-        quotes:
-          - id: undp-2026-schooling-and-life-expectancy-1990-2025
-            highlight:
-              - "IRN | Iran (Islamic Republic of) | 5.738566289 | 8.458265952 | 9.711139679 | 11.08221239"
-              - "TUR | Türkiye | 4.455356985 | 5.448714723 | 7.09209013 | 9.368078699"
-              - "EGY | Egypt | 5.305645579 | 6.367091942 | 7.026079305 | 9.024163248"
-              - "CHN | China | 4.143789768 | 6.115839958 | 7.001289845 | 8.250828919"
-      - phrase: Iranian women enrol at university as much as Iranian men, and more than the world's women on average
-        quotes:
-          - id: world-bank-2026-women-university-enrolment-by-country
-            highlight:
-              - Iran, Islamic Rep. | 2022 | 59.131290435791
-              - World | 2025 | 46.9807205200195
-              - Iran, Islamic Rep. | 2022 | 58.2584190368652
-      - phrase: only one Iranian woman in seven is in the labour force, against two men in three
-        quotes:
-          - id: world-bank-2026-women-labour-force-by-country
-            highlight:
-              - Iran, Islamic Rep. | 2025 | 14.013
-              - Iran, Islamic Rep. | 2025 | 67.239
-      - phrase: The World Economic Forum ranks Iran last of 148 countries on this gap
-        quotes:
-          - id: wef-2025-iran-women-at-university-but-last-in-work
-            highlight: Labour-force participation rate % | 148th | 0.210 | -53.52 | 14.21 | 67.73
-          - id: wef-2025-iran-145th-of-148-gender-gap
-            highlight: The report this year covers 148 economies.
-      - phrase: Iran's laws are partly to blame, says Human Rights Watch. They limit the jobs women can do. A husband can also stop his wife from taking some jobs
-        quotes:
-          - id: hrw-2017-iranian-law-bars-women-from-jobs
-            highlight:
-              - Iranian law is likely a culprit in creating this unequal economic reality.
-              - restricting the professions women can enter
-              - a husband has the right to prevent his wife from working in particular occupations under certain circumstances
-      - phrase: Few women work in Algeria, Jordan and Egypt either
-        quotes:
-          - id: world-bank-2026-women-labour-force-by-country
-            highlight:
-              - Algeria | 2025 | 14.142
-              - Jordan | 2025 | 16.029
-              - Egypt, Arab Rep. | 2025 | 18.455
-          - id: hrw-2017-iranian-law-bars-women-from-jobs
-            highlight: MENA already has the lowest female participation compared to other regions at around 20 percent.
-    verification:
-      status: verified
-      textHash: "9f6fc453312c"
-      checkedAt: 2026-12-29
-      notes:
-        - 'New card. Chart: women''s university enrolment against women''s labour-force participation (World Bank), Iran beside its neighbours and the world. WEF ranks Iran last of 148 on women''s labour-force participation against men''s.'
-        - 'Concession: Algeria, Jordan and Egypt are as low, and HRW calls Iran''s laws only "likely a culprit", so the text says the laws are partly to blame.'
-        - 'Review (2026-12-29): "well educated" now rests on adults'' years of schooling (UNDP, 11.1 years in 2023, the same figure the stay-out viewpoint cites) as well as university enrolment. "Waste their talents" is shown for women only.'
   - heading: Iran was governed better a decade ago, under the same system
     visual:
       cite: "#chart-iran-governance-over-time/iran-best-in-2015-17,iran-now-below-typical,same-system-throughout,timing-not-cause"

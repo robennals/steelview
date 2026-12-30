@@ -296,7 +296,7 @@ cards:
         - "The death tolls on the timeline match the protest-crackdown-deaths chart: at least four in 1999, and for 2026 3,117 by the government's count and 7,007 by HRANA's."
         - "The card concedes that every wave was crushed; its claim is only that the push comes from within and has won ground on the hijab. The hijab law was shelved by the Supreme National Security Council with, reportedly, Khamenei's consent: a retreat, not a reform."
         - "\"Iranians don't need outsiders to tell them to want change\" is the viewpoint's own reading of the six home-grown causes."
-  - heading: Each time the US turned up the pressure, Iran's freedoms fell
+  - heading: Iran's freedoms fell in both long spells of rising US pressure
     visual:
       cite: "#chart-freedom-scores-and-us-pressure/vdem-fell-under-pressure,vdem-fell-after-withdrawal"
       kind: series
@@ -340,8 +340,8 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: verified
-      textHash: "3ebc8f5df182"
-      checkedAt: 2026-12-29
+      textHash: "686cae92f4e4"
+      checkedAt: 2026-12-30
       notes:
         - "The heading overclaims. \"Each time\" fails once: V-Dem's index for Iran rose from 2012 to 2016, under the toughest sanctions yet, while talks were under way. And most of the 2004–2010 fall (0.23 to 0.18 of 0.23 to 0.14) came in 2004–2005, before the first UN sanctions in December 2006. The card says both, and that each fall also came with crackdowns and elections at home. The opening sentence states what the evidence does support: freedoms fell in both long spells of rising pressure. Flagged to the editor with suggested wording."
         - "The chart's default view is V-Dem 1990–2025, Iran against the median other autocracy, with Freedom House's 0–100 score for Iran drawn alongside on a right-hand axis from 2013. Freedom House scores are by the year covered (the 2026 edition rates 2025); its aggregate scores for Iran start with 2013."
