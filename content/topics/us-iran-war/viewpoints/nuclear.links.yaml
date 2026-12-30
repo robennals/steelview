@@ -297,73 +297,46 @@ cards:
 
   - heading: Iran is unlikely to give up its nuclear program unless forced
     visual:
-      cite: "#chart-what-ended-nuclear-programmes/every-end-followed-a-big-change,iran-program-outlasted-pressure"
+      cite: "#chart-what-ended-nuclear-programmes/most-stopped-when-safe-forced-or-replaced,soviet-weapons-handed-back,iran-program-outlasted-pressure"
       kind: periodTimeline
       title: What came before states gave up the bomb
     citations:
-      - phrase: South Africa's apartheid rulers seem to have ended theirs for fear that a Black-led government would soon take power
-        claim: South Africa's apartheid government shut its weapons sites in 1991, it seems because it feared a democratic Black government would soon control its bombs.
+      - phrase: Most states that gave up the bomb did so in one of three ways
+        href: "#chart-what-ended-nuclear-programmes/most-stopped-when-safe-forced-or-replaced"
+      - phrase: Their 2025 treaty with Russia has no promise to defend Iran
+        claim: Iran's January 2025 treaty with Russia has no promise that Russia will defend Iran.
         quotes:
-          - id: cfr-2017-south-africa-gave-up-bomb-as-apartheid-ended
+          - id: carnegie-2025-russia-iran-treaty-no-defence-pact
             highlight:
-              - In 1991, South Africa shut down its nuclear test site and uranium enrichment facility.
-              - The timing suggests the apartheid government feared that the ANC's popularity could soon put nuclear weapons in the hands of a democratic Black government
-      - phrase: Brazil and Argentina
-        claim: Once civilians replaced military rule, Brazil and Argentina re-examined their programs and banned nuclear weapons.
+              - The first major treaty between Iran and Russia since 2001 does not include a military alliance or impose any obligations on either party.
+              - It also shows that the Kremlin remains unwilling to come to Iran’s aid if it is attacked by either the United States or Israel.
+      - phrase: Its leaders have pointed to Libya and Ukraine as warnings
+        claim: Iran's Supreme Leader in 2011 and a top Iranian general in 2022 pointed to Libya and Ukraine as warnings against giving up nuclear work.
         quotes:
-          - id: aca-2006-democracy-ended-brazil-argentina-programmes
+          - id: leader-2011-khamenei-faults-gaddafi-for-giving-up-nuclear
             highlight:
-              - Until it lost power in 1985, Brazil's military government had clearly sought to keep the nuclear weapons option open.
-              - The end of military rule and the election of civilian presidents in 1990 led to a sweeping re-examination of Brazil's and Argentina's nuclear programs.
-              - Argentina, which also had just elected a civilian as president after many years of military rule, was more than willing to reach an agreement with Brazil banning nuclear weapons.
-      - phrase: US pressure ended South Korea's
-        claim: South Korea formally ended its nuclear weapons program under US pressure in late 1976.
-        quotes:
-          - id: aca-2004-south-korea-ended-programme-under-us-pressure
-            highlight: Seoul began a nuclear weapons program in 1974, which it formally ended under U.S. pressure in late 1976.
-      - phrase: and Taiwan's work
-        claim: Under US pressure Taiwan gave up reprocessing in 1976 and renounced nuclear weapons research in 1988.
-        quotes:
-          - id: nsarchive-2007-us-pressure-ended-taiwan-programme
-            highlight:
-              - the Ford and Carter administrations continuously exerted pressure on Taiwanese leaders
-              - insist that President Lee Teng-hui sign another memorandum renouncing nuclear weapons research
-      - phrase: Losing a war ended Iraq's program in 1991
-        claim: Iraq gave up its nuclear weapons program in 1991 after losing the Gulf War.
-        quotes:
-          - id: belfer-2017-few-states-acquired-nuclear-weapons
-            highlight: Iraq’s pursuit ended in 1991, when in the aftermath of the first Gulf War it was forced to give up its mass destruction capabilities and submit to an intensive verification regime.
-      - phrase: Syria stopped after Israel bombed its reactor in 2007
-        claim: Syria stopped pursuing a bomb after Israel destroyed its Al-Kibar reactor in 2007.
-        quotes:
-          - id: belfer-2017-few-states-acquired-nuclear-weapons
-            highlight: Syria returned to exploring in 2007 following the destruction of the Al-Kibar facility by Israel on September 6, 2007.
-      - phrase: Libya made a deal to give up its program in 2003, after years of sanctions and the US invasion of Iraq
-        claim: Libya gave up its weapons programs in 2003 after years of sanctions and a US offer to lift them; US officials credit the invasion of Iraq.
+              - the conduct of Qaddafi on Libya, like delivering the nuclear facilities of that country to the Americans in confrontation with the baseless threats and minute promises of the west, were among the moves that hurt the pride of the peoples.
+              - the Islamic Republic's officials have not only not backed up in confrontation with them, but increased their nuclear facilities each year, as well.
+          - id: atlantic-council-2022-iran-hardliners-cite-ukraine-disarmament
+            highlight: They [Ukraine] dismantled their nuclear deterrent and faced this crisis.
+      - phrase: Both gave up their nuclear work and were later attacked
+        claim: Libya gave up its weapons programs in 2003 and Ukraine its warheads by 1996; both were later attacked.
         quotes:
           - id: aca-2018-libya-sanctions-for-disarmament-quid-pro-quo
+            highlight: On December 19, 2003, long-time Libyan President Muammar Gaddafi stunned much of the world by renouncing Tripoli’s weapons of mass destruction (WMD) programs
+          - id: leader-2011-khamenei-faults-gaddafi-for-giving-up-nuclear
+            highlight: condemns the behavior of the Libyan government and the massacre of the people there, but we also condemn the US and western attacks cent per cent.
+          - id: aca-2022-ukraine-gave-up-warheads-for-aid-and-assurances
             highlight:
-              - On December 19, 2003, long-time Libyan President Muammar Gaddafi stunned much of the world by renouncing Tripoli’s weapons of mass destruction (WMD) programs
-              - Many Bush administration officials have emphasized the U.S.-led 2003 invasion of Iraq
-              - outside experts argue that years of sanctions and diplomatic efforts were more important
-              - U.S. officials indicate that the United States will remove its sanctions on Libya if the latter verifiably dismantles these programs
-      - phrase: Sweden stopped when it signed the treaty against the spread of nuclear weapons
-        claim: Sweden formally abandoned its nuclear weapons program when it signed the Non-Proliferation Treaty in 1968.
+              - By 1996, Ukraine had returned all of its nuclear warheads to Russia in exchange for economic aid and security assurances
+              - "March 18, 2014: Russia annexes Ukraine's Crimean peninsula"
+              - "February 24, 2022: Russia began a large-scale military attack and invasion of Ukraine"
+      - phrase: After Ukraine, its leaders are unlikely to trust one
+        claim: In Iran, those who want a stronger deterrent point to the failure of Ukraine's security guarantees to prevent Russia's invasion.
         quotes:
-          - id: physics-today-2019-sweden-ended-programme-with-npt
-            highlight: By the time Sweden signed the Nuclear Non-Proliferation Treaty and formally abandoned its nuclear weapons program in 1968
-      - phrase: nobody knows why Yugoslavia stopped
-        href: "#chart-what-ended-nuclear-programmes/yugoslavia-the-exception"
-      - phrase: Iran's program has outlasted sanctions, a deal and strikes
-        href: "#chart-what-ended-nuclear-programmes/iran-program-outlasted-pressure"
-      - phrase: Iran's Supreme Leader decides on the program
-        claim: Iran's Supreme Leader, not its president, decides on the nuclear program.
-        quotes:
-          - id: brookings-2013-supreme-leader-decides-nuclear
-            highlight:
-              - According to Iran's constitution, the president has limited say on foreign policy matters; it is the Supreme Leader who has the greatest influence.
-              - 'Khamenei now makes decisions on the foreign policy issues of most importance to the United States: the nuclear issue'
-      - phrase: By June 2026 its new Supreme Leader had barred Iran's negotiators from discussing it with the US
+          - id: atlantic-council-2022-iran-hardliners-cite-ukraine-disarmament
+            highlight: the discourse shifting in favor of a stronger deterrent force with supporters pointing out the failure of the Budapest Memorandum and security guarantees to prevent Russia’s invasion of Ukraine.
+      - phrase: Iran has a new Supreme Leader, but he has barred talks on the program with the US
         claim: By June 2026 Iran's new Supreme Leader had barred its negotiators from discussing the nuclear program with the US.
         quotes:
           - id: isw-2026-mojtaba-barred-nuclear-talks-frozen-funds-first
@@ -372,16 +345,15 @@ cards:
               - The Assembly of Experts statement also reiterated that Mojtaba barred negotiators from discussing Iran’s nuclear program with the United States.
     verification:
       status: verified
-      textHash: "40e61ad23ff9"
+      textHash: "3751ba7f8831"
       checkedAt: 2026-12-30
       notes:
         - 'Researched for this rewrite (step 6 had not been vetted). Who argues it: Netanyahu most directly ("only one way to remove this threat once and for all: overthrow the regime in Iran", October 2026); Goli Ameri ("As long as the clerical structure remains, the bomb remains"); Reza Pahlavi (a free Iran would mean "No more nuclear threats"). Trump told Iranians to "take over your government" in February 2026, but in April said regime change "has occurred". Graham hopes for regime change but doesn''t tie the nuclear danger to it. FDD''s Stricker and JINSA''s Ruhe and Wald, holders of steps 1–5, don''t argue this step: a partial overlap, recorded in their differs notes.'
-        - 'Visual (30 December): a new period timeline, what-ended-nuclear-programmes. One row per state that gave up weapons work (Bleek''s six that launched programs and stopped, South Africa, and Taiwan, Argentina and Sweden, which he codes as exploring), each bar ending in a coloured stretch for the event that came before the end: new rulers (South Africa, Brazil, Argentina), an ally''s pressure (South Korea, Taiwan), a lost war (Iraq), sanctions then a deal (Libya), a treaty (Sweden), a strike (Syria). Yugoslavia has no such event. Iran''s bar runs from 1984, through "UN sanctions on Iran", "Iran deal in force" and "Strikes on Iran" (labelled on the plot), and is still open. The old Bleek chart stays for the Libya link.'
-        - 'Heading changed by the editor (from "Iran''s rulers have never given up the program, and are unlikely to"). The editor proposed "…give up nuclear weapons unless forced"; Iran has no weapons, so it reads "its nuclear program". Against it: new rulers (South Africa, Brazil, Argentina) and a treaty (Sweden) ended programs without force, and force has not ended Iran''s. The text names every route and answers that Iran''s program has outlasted sanctions, a deal and strikes; the heading claims only that Iran will not give it up unprompted, not that force will work.'
-        - 'Editor''s direction (29 December): Khamenei''s 2011 lesson from Libya is cut, since he was killed in the February 2026 strikes. In its place, a point about Iran''s rulers now: by June 2026 his successor had barred negotiators from discussing the program with the US (ISW, reporting the Assembly of Experts'' statement of 28 June). Not in the text: in September 2026 President Pezeshkian offered to dilute the 60% stock and lower enrichment, and hardliners moved to impeach the foreign minister (quotes/iran-international-2026-hardliners-attack-pezeshkian-dilution-offer); the conclusion concedes the dilution offer.'
-        - 'Argentina: Goldemberg says there are "no clear indications" Buenos Aires meant to build a weapon; Bleek codes it as exploring until 1990. The text says only that both governments agreed to ban nuclear weapons.'
-        - 'Editor''s direction (30 December, chart review): what mattered in South Africa was not de Klerk taking power but that its rulers expected to hand power to a government they did not trust, and ended the program first. The text now says so, hedged as "seem to", as CFR says only that "the timing suggests" it; the chart counts South Africa under "Rulers about to lose power", and "new rulers" here is Brazil and Argentina. The opening sentence says "a change of rulers", which covers both.'
-        - 'Editor''s direction (31 December): the card now says outright what came before each country gave up its work (new rulers, US pressure, a lost war, a strike, sanctions and a deal), from the chart''s own sources, concedes Sweden and Yugoslavia, and ends that Iran has outlasted all of it. "Mostly" because Sweden (a treaty) and Yugoslavia (unknown) fit none of the three. Argentina''s weapons intent is doubted (Carasales, Goldemberg); the text says only that new rulers came first. Dropped: the 1984 restart, the reformist presidents and South Africa''s fear of a Black-led government, which the chart rows still give.'
+        - 'Heading changed by the editor (from "Iran''s rulers have never given up the program, and are unlikely to"). The editor proposed "…give up nuclear weapons unless forced"; Iran has no weapons, so it reads "its nuclear program".'
+        - 'Editor''s direction (30 December, second round): argue the heading through three routes by which states gave up the bomb: their rulers felt safe (an ally''s protection or a deal worth taking), force, or a change of rulers. The chart now counts the cases that way: Felt safe under US protection (South Korea, Taiwan, Sweden), A deal worth taking (Libya), Forced by war or a strike (Iraq, Syria), New rulers or rulers about to go (South Africa, Brazil, Argentina), Inherited Soviet weapons handed back (Ukraine, Belarus, Kazakhstan) and No known cause (Yugoslavia). "Most" because 9 of the 13 counted cases took one of the three routes; the Soviet successors and Yugoslavia are the other four.'
+        - 'Iran answers each route. Safe: its 2025 treaty with Russia has no defence clause (Carnegie), and its leaders read Libya and Ukraine as warnings (Khamenei''s Nowruz speech of 21 March 2011, in the official English report on leader.ir; Brigadier General Nasirzadeh in March 2022, via Atlantic Council). New rulers: the new Supreme Leader barred nuclear talks with the US (ISW). Force is what is left. The concession ("a promise of safety that Iran trusted might change this") is the viewpoint''s belief and needs no source; the answer that Iran''s leaders would not believe one rests on Azodi''s account of the Iranian debate after Ukraine.'
+        - 'Khamenei was killed in the February 2026 strikes, so the card says "its leaders have pointed", in the past. The editor earlier cut his Libya lesson for that reason; this round''s brief asked for it back as evidence of the leaders'' reading. Critical Threats'' 2011 translation of the same speech stays in extra-quotes; the card quotes leader.ir''s own English. Araghchi''s April 2025 "Libya model … dream" remark is reported only as paraphrase, so it is not used.'
+        - 'Dropped from the earlier text: the country-by-country list (the chart''s rows give it), Sweden and Yugoslavia, "Iran''s program has outlasted sanctions, a deal and strikes" (the chart''s Iran observation still shows it) and Brookings on the Supreme Leader deciding nuclear policy.'
 
   - heading: So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
     citations:

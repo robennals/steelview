@@ -52,13 +52,11 @@ The agreement Iran signed in June 2026 broke down within a month. It got inspect
 
 ### Iran is unlikely to give up its nuclear program unless forced
 
-Countries that gave up the bomb mostly did so after war, pressure or a change of rulers. New rulers came first in Brazil and Argentina. South Africa's apartheid rulers seem to have ended theirs for fear that a Black-led government would soon take power. US pressure ended South Korea's and Taiwan's work.
+Most states that gave up the bomb did so in one of three ways. Their rulers felt safe, under US protection or with a deal worth taking. Or force took the bomb away. Or their rulers changed or were about to.
 
-Losing a war ended Iraq's program in 1991. Syria stopped after Israel bombed its reactor in 2007. Libya made a deal to give up its program in 2003, after years of sanctions and the US invasion of Iraq.
+Iran's rulers do not feel safe. Their 2025 treaty with Russia has no promise to defend Iran. Its leaders have pointed to Libya and Ukraine as warnings. Both gave up their nuclear work and were later attacked. A promise of safety that Iran trusted might change this. After Ukraine, its leaders are unlikely to trust one.
 
-Yes, Sweden stopped when it signed the treaty against the spread of nuclear weapons, and nobody knows why Yugoslavia stopped. But Iran's program has outlasted sanctions, a deal and strikes.
-
-Iran's Supreme Leader decides on the program. By June 2026 its new Supreme Leader had barred Iran's negotiators from discussing it with the US.
+Iran has a new Supreme Leader, but he has barred talks on the program with the US. That leaves force.
 
 ### So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
 

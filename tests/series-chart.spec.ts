@@ -188,7 +188,7 @@ test('a collection of past cases is counted first, and each case keeps its summa
 
   const chart = await openChart(page, ENDED, ENDED, '/topics/us-iran-war');
   await expect(chart.getByRole('button', { name: 'Why they stopped' })).toHaveAttribute('aria-pressed', 'true');
-  await expect(chart.locator('.sv-periods-count__row[data-category="ally-pressure"] .sv-periods-count__value')).toHaveText('2');
+  await expect(chart.locator('.sv-periods-count__row[data-category="us-protection"] .sv-periods-count__value')).toHaveText('3');
 
   await chart.getByRole('button', { name: 'Timeline' }).click();
   const libya = chart.locator('li[data-row="Libya"]');
