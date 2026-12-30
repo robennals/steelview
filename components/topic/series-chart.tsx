@@ -38,7 +38,7 @@ import {
   crossesBreak,
   seriesSlots,
   tickLabelWidth,
-  placeEventLabels,
+  eventRowHeight,
   unmeasuredSpan,
   PREVIEW_VARIANTS,
   type PlottedLine,
@@ -130,28 +130,14 @@ function Plot({
   const drawnBreaks: Array<{ period: string; x: number; y: number }> = [];
   const breakNumbers = new Map((placed ?? []).flatMap(group => group.members).filter(m => m.event.kind === 'method').map(m => [m.event.date, m.number]));
   const secondAxis = layout.secondAxis;
-  // The events the chart's point rests on, named on the plot itself, so a
-  // reader needs no key to see what happened when. A phone's drawing has room
-  // for fewer rows of names than a desktop's.
-  const zoneTaken = layout.unmeasured !== null && series.notMeasuredSince && layout.unmeasured.x1 - layout.unmeasured.x0 >= tickLabelWidth(series.notMeasuredSince.label, g.fontSize) + 8
-    ? [{ row: 0, from: layout.unmeasured.x0, to: layout.unmeasured.x0 + tickLabelWidth(series.notMeasuredSince.label, g.fontSize) + 4 }]
-    : [];
-  // A reference line's name, where it falls among the rows of event names.
-  const referenceTaken = layout.reference ? (() => {
-    const { labelX, labelY, anchor, label } = layout.reference;
-    const width = tickLabelWidth(label, g.fontSize);
-    const from = anchor === 'end' ? labelX - width : anchor === 'middle' ? labelX - width / 2 : labelX;
-    return [{ row: Math.round((labelY - g.top) / g.fontSize - 0.95), from, to: from + width }];
-  })() : [];
-  const named = placeEventLabels(
-    series.events.flatMap(event => event.onCard ? [{ at: layout.x(event.period), until: event.until ? layout.x(event.until) : undefined, label: event.onCard }] : []),
-    { left: g.left, right },
-    g.fontSize,
-    variant === 'narrow' || variant === PHONE_PREVIEW ? 2 : 3,
-    [...zoneTaken, ...referenceTaken]
-  );
-  // A spell too short to see as a band, such as a strike lasting days, is drawn as a single date.
+  // The events the chart's point rests on, named in rows above the plot. A
+  // spell too short to see as a band, such as a strike lasting days, is drawn
+  // as a single date.
   const isSpan = <E extends { at: number; until?: number }>(event: E): event is E & { until: number } => event.until !== undefined && event.until - event.at >= 4;
+  // Only an event whose name found room is drawn, so no band or line goes unexplained; the full chart's numbered markers show them all.
+  const namedEvents = layout.eventLabels.filter((event): event is typeof event & { row: number } => event.row !== null);
+  const rowHeight = eventRowHeight(g.fontSize);
+  const rowBottom = (row: number) => g.top - 3 - row * rowHeight;
   const ownAxisLine = partner ? soleLine(layout.lines, 'left') : undefined;
   const secondAxisLine = partner ? soleLine(layout.lines, 'right') : undefined;
   const drawing = (
@@ -203,7 +189,7 @@ function Plot({
 
       {/* A spell the chart's point rests on (a deal in force, a blockade), shaded behind the data. */}
       {/* Every other spell a shade darker, so two that meet (sanctions, then a deal) read as two. */}
-      {named.filter(isSpan).map((event, i) => (
+      {namedEvents.filter(isSpan).map((event, i) => (
         <rect key={`span-${event.at}`} className="sv-chart__event-span" data-alternate={i % 2 === 1 || undefined} x={event.at} y={g.top} width={Math.max(event.until - event.at, 1)} height={g.plotHeight} />
       ))}
 
@@ -378,12 +364,18 @@ function Plot({
         );
       })}
 
-      {/* A named event's line (the full chart's numbered marker already draws one), and every name, over the data. */}
-      {!placed && named.filter(event => !isSpan(event)).map(event => (
+      {/* A named event's dashed line through the plot (the full chart's numbered marker already draws one). */}
+      {!placed && namedEvents.filter(event => !isSpan(event)).map(event => (
         <line key={`event-${event.at}`} className="sv-chart__event-line" x1={event.at} x2={event.at} y1={g.top} y2={bottom} vectorEffect="non-scaling-stroke" />
       ))}
-      {named.map(event => event.row === null ? null : (
-        <text key={`event-label-${event.at}-${event.label}`} className="sv-chart__event-label" x={event.textX} y={g.top + g.fontSize * (event.row + 0.95)} fontSize={g.fontSize} textAnchor={event.anchor}>{event.label}</text>
+      {/* Each name above the plot, joined to its date by a leader, or to its span by a bracket over the span's width. */}
+      {namedEvents.map(event => (
+        <g key={`event-label-${event.at}-${event.label}`} className="sv-chart__event-name">
+          {isSpan(event)
+            ? <path className="sv-chart__event-leader" d={`M${event.at},${g.top} V${rowBottom(event.row) - g.fontSize * 0.15} H${event.until} V${g.top}`} />
+            : <line className="sv-chart__event-leader" x1={event.at} x2={event.at} y1={rowBottom(event.row) - g.fontSize * 0.15} y2={g.top} />}
+          <text className="sv-chart__event-label" x={event.textX} y={rowBottom(event.row) - g.fontSize * 0.45} fontSize={g.fontSize} textAnchor="middle">{event.label}</text>
+        </g>
       ))}
 
       {/* With a second axis, each axis read by one line takes that line's

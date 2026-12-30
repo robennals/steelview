@@ -160,12 +160,15 @@ test('a sparse line has a dot on every value', async ({ page }) => {
 });
 
 // Depends on authored us-iran-war content: Leave now's ship-crossings card
-// names "War begins" on its plot, and its first card, a period timeline,
-// lists "US leaves deal" under its event lane.
+// names "War begins" above its plot, joined to its date by a leader, and A
+// checked deal's inspectors card, a period timeline, lists "Iraq reactor
+// bombed" under its event lane.
 test('a card names the events its point rests on, with no click needed', async ({ page }) => {
   await page.goto('/topics/us-iran-war');
-  const row = await openViewpoint(page, 'leave-now');
-  const cards = row.locator('.sv-deck__card');
-  await expect(cards.locator('.sv-chart__event-label:visible', { hasText: 'War begins' }).first()).toBeAttached();
-  await expect(cards.first().locator('.sv-periods__event-key')).toContainText('US leaves deal');
+  const leave = await openViewpoint(page, 'leave-now');
+  const name = leave.locator('.sv-deck__card .sv-chart__event-name', { hasText: 'War begins' }).first();
+  await expect(name).toBeAttached();
+  await expect(name.locator('.sv-chart__event-leader')).toHaveCount(1);
+  const deal = await openViewpoint(page, 'deal-now');
+  await expect(deal.locator('.sv-deck__card .sv-periods__event-key').first()).toContainText('Iraq reactor bombed');
 });

@@ -228,46 +228,92 @@ export function tickLabelWidth(label: string, fontSize: number): number {
   return label.length * fontSize * 0.6 + 6;
 }
 
-/** An event named on the plot: where it falls, where its spell ends if it is one, and its name. */
+/** An event named over the plot: where it falls, where its spell ends if it is one, and its name. */
 export type EventToLabel = { at: number; until?: number; label: string };
 
-/** Where an event's name is drawn, in rows down from the top of the plot; a `row` of null means no row had room, so only its line or span is drawn. */
-export type PlacedEventLabel = EventToLabel & { textX: number; anchor: 'start' | 'end'; row: number | null };
+/**
+ * Where an event's name is drawn: `row` counts up from the plot's top edge,
+ * and the name is centred on `textX`. A `row` of null means no row had room,
+ * so only its line or span is drawn.
+ */
+export type PlacedEventLabel = EventToLabel & { textX: number; row: number | null };
+
+/** The height of one row of event names over the plot, for type of this size. */
+export const eventRowHeight = (fontSize: number) => Math.round(fontSize * 1.6);
 
 /**
- * Lay out the names of the events a chart's point rests on, across the top of
- * its plot. Each name starts just after its date. One that would run off the
- * right edge ends just before its date instead, or a span's at the span's end,
- * so it covers its own span. It takes the first row it overlaps
- * nothing on. With no free row it is left out: a chart with a few names it
- * can read beats one whose names pile up. `taken` is what already sits in a
- * row, such as a shaded zone's own label, or a reference line's.
+ * Lay out the names of the events a chart's point rests on, in rows above its
+ * plot. A span's name is centred over the span, which a bracket under it
+ * marks; a date's name is centred on its leader, or starts or ends at it.
+ * Names keep a clear gap from each other, and no leader crosses another name,
+ * so each name reads as belonging to one place. A few arrangements are tried
+ * (dates and short spans first, or spans first; a date's name centred,
+ * starting or ending at its leader by preference) and the one that names
+ * most events wins. A name that fits no row is left out: a chart with a few names it can
+ * read beats one whose names pile up.
  */
 export function placeEventLabels(
   events: EventToLabel[],
+  bounds: { left: number; right: number },
+  fontSize: number,
+  rows: number
+): PlacedEventLabel[] {
+  const shown = events
+    .filter(event => (event.until ?? event.at) >= bounds.left && event.at <= bounds.right)
+    .map(event => ({ ...event, at: Math.max(event.at, bounds.left), until: event.until === undefined ? undefined : Math.min(event.until, bounds.right) }));
+  const length = (event: EventToLabel) => (event.until ?? event.at) - event.at;
+  const shortFirst = [...shown].sort((a, b) => length(a) - length(b) || a.at - b.at);
+  const spansFirst = [...shown].sort((a, b) => Number(a.until === undefined) - Number(b.until === undefined) || length(a) - length(b) || a.at - b.at);
+  const tries = [shortFirst, spansFirst].flatMap(order => DATE_NAME_PREFERENCES.map(prefer => placeInOrder(order, prefer, bounds, fontSize, rows)));
+  const placed = (labels: Map<EventToLabel, PlacedEventLabel>) => [...labels.values()].filter(label => label.row !== null).length;
+  const best = tries.reduce((a, b) => (placed(b) > placed(a) ? b : a));
+  return [...shown].sort((a, b) => a.at - b.at).map(event => best.get(event) ?? { ...event, textX: event.at, row: null });
+}
+
+/** The positions a date's name is tried at, in each arrangement tried: centred on its leader, starting at it, or ending at it, first. */
+const DATE_NAME_PREFERENCES = [['centre', 'start', 'end'], ['start', 'centre', 'end'], ['end', 'centre', 'start']] as const;
+
+/** Each event's name placed in the given order, into the lowest row, and the first position in it, where it fits. */
+function placeInOrder(
+  order: EventToLabel[],
+  prefer: (typeof DATE_NAME_PREFERENCES)[number],
   { left, right }: { left: number; right: number },
   fontSize: number,
-  rows: number,
-  taken: Array<{ row: number; from: number; to: number }> = []
-): PlacedEventLabel[] {
-  const gap = fontSize * 0.5;
-  const used: Array<Array<{ from: number; to: number }>> = Array.from({ length: rows }, (_, i) => taken.filter(span => span.row === i));
-  return events
-    .filter(event => (event.until ?? event.at) >= left && event.at <= right)
-    .map(event => ({ ...event, at: Math.max(event.at, left), until: event.until === undefined ? undefined : Math.min(event.until, right) }))
-    .sort((a, b) => a.at - b.at)
-    .map(event => {
-      const width = tickLabelWidth(event.label, fontSize);
-      const anchor = event.at + 3 + width > right ? 'end' : 'start';
-      // A span's name that can't run right from its start ends at the span's end, so it covers as much of its own span as it can.
-      const end = (event.until ?? event.at) - 3;
-      const textX = anchor === 'start' ? event.at + 3 : end;
-      const from = anchor === 'start' ? textX : textX - width;
-      const to = from + width;
-      const row = used.findIndex(taken => taken.every(span => to + gap <= span.from || from >= span.to + gap));
-      if (row >= 0) used[row].push({ from, to });
-      return { ...event, textX, anchor, row: row >= 0 ? row : null };
-    });
+  rows: number
+): Map<EventToLabel, PlacedEventLabel> {
+  const gap = fontSize * 1.2;
+  const clear = fontSize * 0.3;
+  const placed: Array<{ row: number; from: number; to: number; drops: number[] }> = [];
+  // A leader passes another name only well clear of it, or down the edge of a span's bracket (two spans that meet share an edge).
+  const passes = (x: number, other: { from: number; to: number; drops: number[] }) =>
+    x < other.from - clear || x > other.to + clear || (other.drops.length === 2 && other.drops.some(drop => Math.abs(drop - x) <= clear));
+  const result = new Map<EventToLabel, PlacedEventLabel>();
+  for (const event of order) {
+    const width = tickLabelWidth(event.label, fontSize);
+    const fit = (from: number) => Math.min(Math.max(from, left), right - width);
+    // A span's name is centred over it; a date's may also start or end at its leader.
+    const at = { centre: event.at - width / 2, start: event.at - clear, end: event.at + clear - width };
+    const starts = event.until === undefined ? prefer.map(position => fit(at[position])) : [fit((event.at + event.until) / 2 - width / 2)];
+    const drops = event.until === undefined ? [event.at] : [event.at, event.until];
+    let spot: { row: number; from: number; taken: { from: number; to: number; drops: number[] } } | null = null;
+    for (let row = 0; row < rows && !spot; row++) {
+      for (const from of starts) {
+        // A span's bracket runs its whole width, under the name.
+        const taken = event.until === undefined
+          ? { from, to: from + width, drops }
+          : { from: Math.min(from, event.at), to: Math.max(from + width, event.until), drops };
+        const fits = placed.every(other =>
+          other.row === row ? taken.to + gap <= other.from || taken.from >= other.to + gap
+            // Its leaders pass the names below it, and the leaders of names above it pass it.
+            : other.row < row ? drops.every(x => passes(x, other)) : other.drops.every(x => passes(x, taken))
+        );
+        if (fits) { spot = { row, from, taken }; break; }
+      }
+    }
+    if (spot) placed.push({ row: spot.row, ...spot.taken });
+    result.set(event, { ...event, textX: spot ? spot.from + width / 2 : event.at, row: spot?.row ?? null });
+  }
+  return result;
 }
 
 /**
@@ -447,7 +493,7 @@ export type EndLabel = { name: string; color: string; /** A grey line, there to 
 export type ReferenceMark = { label: string; y: number; /** Where its label sits: over the stretch of the line with most room around it. */ labelX: number; labelY: number; anchor: 'start' | 'middle' | 'end' };
 
 export type ReadingLayout = {
-  /** The variant's geometry, its plot narrowed to make room for a right-hand axis when there is one. */
+  /** The variant's geometry, its plot narrowed to make room for a right-hand axis when there is one, and lowered under the rows of event names. */
   geometry: ChartGeometry;
   lines: PlottedLine[];
   valueTicks: ValueTick[];
@@ -469,6 +515,8 @@ export type ReadingLayout = {
   forecastX: number | null;
   /** The "not measured since" band, from the last point to where the band ends. */
   unmeasured: { x0: number; x1: number } | null;
+  /** The names of the events the chart's point rests on, in rows above the plot. */
+  eventLabels: PlacedEventLabel[];
   /** Where a period falls on the plot, for drawing over it. */
   x: (period: string) => number;
   /** Where a value falls on the plot, for drawing over it. */
@@ -826,9 +874,9 @@ export function layoutReading(
   const wrapped = names ? drawn.map(({ line }) => wrapLabel(line.name, Math.floor((base.width * END_LABEL_SHARE) / (base.fontSize * LABEL_CHAR)))) : [];
   const nameable = names && !partner && drawn.length > 1 && wrapped.every(lines => lines !== null);
   const nameRoom = nameable ? Math.max(...wrapped.flatMap(lines => lines ?? []).map(text => text.length)) * base.fontSize * LABEL_CHAR + END_LABEL_GAP + base.markerRadius : 0;
-  const geometry = stacked ? stacked.geometry : partner ? roomOnRight(leftFitted, secondLabels)
+  const fitted = stacked ? stacked.geometry : partner ? roomOnRight(leftFitted, secondLabels)
     : nameable ? { ...leftFitted, plotWidth: Math.min(leftFitted.plotWidth, base.width - leftFitted.left - Math.ceil(nameRoom)) } : leftFitted;
-  const secondAxis = !partner ? null : stacked ? { side: 'left' as const, x: stacked.outerX } : { side: 'right' as const, x: geometry.left + geometry.plotWidth + 8 };
+  const secondAxis = !partner ? null : stacked ? { side: 'left' as const, x: stacked.outerX } : { side: 'right' as const, x: fitted.left + fitted.plotWidth + 8 };
 
   // The declared coverage, not the data, sets the time domain: the two are
   // equal by rule 14, and saying so here means the axis is drawn from the
@@ -843,8 +891,21 @@ export function layoutReading(
   const toYear = periodToYear(end);
 
   const x = (period: string) =>
-    geometry.left +
-    ((periodToYear(period) - fromYear) / (toYear - fromYear || 1)) * geometry.plotWidth;
+    fitted.left +
+    ((periodToYear(period) - fromYear) / (toYear - fromYear || 1)) * fitted.plotWidth;
+
+  // The events the chart's point rests on, named in rows above the plot,
+  // which gives up as much height as the rows it uses. A phone's drawing has
+  // room for fewer rows than a desktop's.
+  const eventLabels = placeEventLabels(
+    series.events.flatMap(event => event.onCard ? [{ at: x(event.period), until: event.until ? x(event.until) : undefined, label: event.onCard }] : []),
+    { left: fitted.left, right: fitted.left + fitted.plotWidth },
+    fitted.fontSize,
+    variant === 'narrow' || variant === 'preview-portrait' ? 2 : 3
+  );
+  const rowsUsed = Math.max(0, ...eventLabels.map(label => (label.row ?? -1) + 1));
+  const band = rowsUsed * eventRowHeight(fitted.fontSize);
+  const geometry = { ...fitted, top: fitted.top + band, plotHeight: fitted.plotHeight - band };
   const scale = (domain: number[]) => (value: number) =>
     geometry.top +
     geometry.plotHeight -
@@ -889,6 +950,7 @@ export function layoutReading(
 
   return {
     geometry,
+    eventLabels,
     lines,
     valueTicks: ticks.map((value, index) => ({
       value,

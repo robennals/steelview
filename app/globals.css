@@ -861,9 +861,9 @@
     font-family: var(--font-sans);
   }
 
-  /* An event the chart's point rests on, named on the plot: a dashed hairline
-     (or a pale span for a spell), and its name in ink-2 with a paper halo so
-     it stays legible where it crosses a line. */
+  /* An event the chart's point rests on: a dashed hairline through the plot
+     (or a pale span for a spell), and its name above the plot, joined to its
+     date by a leader or to its span by a bracket. */
   .sv-chart__event-line {
     stroke: var(--ink-3);
     stroke-width: 1;
@@ -877,6 +877,12 @@
 
   .sv-chart__event-span[data-alternate] {
     opacity: 0.28;
+  }
+
+  .sv-chart__event-leader {
+    fill: none;
+    stroke: var(--ink-3);
+    stroke-width: 1;
   }
 
   .sv-chart__event-label {

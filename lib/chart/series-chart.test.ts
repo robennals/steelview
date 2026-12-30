@@ -704,33 +704,76 @@ test('a reference line sits at its value, and stretches the scale to hold it', (
   assert.ok(valueTicks.some(tick => tick.value >= 900));
 });
 
-test('placeEventLabels puts labels far apart on the first row', () => {
-  const placed = placeEventLabels([{ at: 100, label: 'Deal' }, { at: 400, label: 'War' }], { left: 50, right: 600 }, 12, 2);
+test('placeEventLabels centres names far apart over their dates, on the first row', () => {
+  const placed = placeEventLabels([{ at: 200, label: 'Deal' }, { at: 400, label: 'War' }], { left: 50, right: 600 }, 12, 2);
   assert.deepEqual(placed.map(p => p.row), [0, 0]);
-  assert.deepEqual(placed.map(p => p.anchor), ['start', 'start']);
+  assert.deepEqual(placed.map(p => p.textX), [200, 400]);
 });
 
-test('placeEventLabels moves a crowded label down a row, and drops it when no row is free', () => {
-  const events = [{ at: 100, label: 'US leaves deal' }, { at: 120, label: 'Natanz hit' }, { at: 140, label: 'Scientist killed' }];
-  const placed = placeEventLabels(events, { left: 50, right: 600 }, 12, 2);
-  assert.deepEqual(placed.map(p => p.row), [0, 1, null]);
+test('placeEventLabels centres a span\'s name over the span', () => {
+  const [placed] = placeEventLabels([{ at: 200, until: 400, label: 'Blockade' }], { left: 50, right: 600 }, 12, 2);
+  assert.equal(placed.textX, 300);
 });
 
-test('placeEventLabels ends a label at its date when it would run off the right edge', () => {
-  const [placed] = placeEventLabels([{ at: 590, label: 'War begins' }], { left: 50, right: 600 }, 12, 2);
-  assert.equal(placed.anchor, 'end');
-  assert.ok(placed.textX < 590);
+test('placeEventLabels keeps a name inside the plot\'s width', () => {
+  const [placed] = placeEventLabels([{ at: 595, label: 'War begins' }], { left: 50, right: 600 }, 12, 2);
+  assert.equal(placed.textX, 600 - tickLabelWidth('War begins', 12) / 2);
 });
 
-test('placeEventLabels ends a span\'s name at the span\'s end when it would run off the right edge', () => {
-  const [placed] = placeEventLabels([{ at: 450, until: 520, label: 'US sanctions back' }], { left: 50, right: 520 }, 12, 2);
-  assert.equal(placed.anchor, 'end');
-  assert.equal(placed.textX, 517);
+test('placeEventLabels keeps a clear gap between names in a row', () => {
+  // "Ceasefire" ends about 36px right of 300; "Talks", at 345, is too close whether centred, starting or ending there.
+  const placed = placeEventLabels([{ at: 300, label: 'Ceasefire' }, { at: 345, label: 'Talks' }], { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 1]);
 });
 
-test('placeEventLabels leaves room for what already sits at the top of the plot', () => {
-  const [placed] = placeEventLabels([{ at: 300, label: 'Strikes' }], { left: 50, right: 600 }, 12, 2, [{ row: 0, from: 280, to: 500 }]);
-  assert.equal(placed.row, 1);
+test('placeEventLabels lifts a crowded name a row only if its leader misses the name below, and else drops it', () => {
+  // The second date falls under the first name, so the second's leader would cross it.
+  const placed = placeEventLabels([{ at: 100, label: 'US leaves deal' }, { at: 120, label: 'Natanz hit' }], { left: 50, right: 600 }, 12, 3);
+  assert.deepEqual(placed.map(p => p.row), [0, null]);
+});
+
+test('placeEventLabels lifts a long span over the dates and short spans inside it', () => {
+  const placed = placeEventLabels(
+    [{ at: 100, until: 400, label: 'Sanctions' }, { at: 250, until: 330, label: 'Interim deal' }, { at: 400, until: 480, label: 'Deal' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  // The deal meets the sanctions' end, so the sanctions' leader runs down the deal's edge.
+  assert.deepEqual(placed.map(p => p.row), [1, 0, 0]);
+});
+
+test('placeEventLabels lifts a date where a span ends, its leader running down the span\'s edge', () => {
+  const placed = placeEventLabels(
+    [{ at: 200, until: 300, label: 'Deal' }, { at: 300, label: 'US leaves deal' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  assert.deepEqual(placed.map(p => p.row), [0, 1]);
+});
+
+test('placeEventLabels starts a date\'s name at its leader when centring it would crowd a span', () => {
+  // Centred on 407, "Natanz sabotage" would run into the deal's name; started at its leader, both fit on row 0.
+  const placed = placeEventLabels(
+    [{ at: 290, until: 351, label: '2015 deal' }, { at: 407, label: 'Natanz sabotage' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  assert.deepEqual(placed.map(p => p.row), [0, 0]);
+  assert.ok(placed[1].textX > 407);
+});
+
+test('placeEventLabels leaves out a name rather than let a leader cut through another', () => {
+  // The blockade's edge at 400 runs through Charlie's name wherever it sits, so one of the two is left out.
+  const placed = placeEventLabels(
+    [{ at: 100, label: 'Alpha' }, { at: 125, until: 400, label: 'Blockade' }, { at: 395, label: 'Charlie' }],
+    { left: 50, right: 600 }, 12, 3
+  );
+  assert.equal(placed.filter(p => p.row === null).length, 1);
+  assert.equal(placed[0].row, 0);
+});
+
+test('placeEventLabels ends one date\'s name at its leader so the next date\'s name fits beside it', () => {
+  // Centred, "January protests" would cover the war's date; ended at its own leader, it leaves room.
+  const placed = placeEventLabels([{ at: 228, label: 'January protests' }, { at: 265, label: 'War begins' }], { left: 50, right: 600 }, 12, 2);
+  assert.deepEqual(placed.map(p => p.row), [0, 0]);
+  assert.ok(placed[0].textX < 228 && placed[1].textX > 265);
 });
 
 test('placeEventLabels skips an event outside the plot', () => {
