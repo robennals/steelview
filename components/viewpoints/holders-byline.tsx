@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useId, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { Holder } from '@/lib/content/viewpoint-links';
 import { heldByLine } from '@/lib/content/holders';
 import { InfoSheet } from '@/components/topic/info-sheet';
@@ -26,7 +27,9 @@ export function HoldersByline({ name, holders }: HoldersBylineProps) {
       <button type="button" className="sv-row__byline" onClick={event => setTrigger(event.currentTarget)} aria-haspopup="dialog">
         {heldByLine(holders.map(holder => holder.name))}
       </button>
-      {trigger && (
+      {/* Rendered on the page's body: the row's heading ignores clicks, so a
+          row opens wherever it is clicked, and a sheet inside it would too. */}
+      {trigger && createPortal(
         <InfoSheet eyebrow="Who holds this view" labelledBy={titleId} trigger={trigger} onClose={close}>
           <h2 id={titleId} className="sv-holders__title">{name}</h2>
           {holders.map(holder => (
@@ -37,7 +40,8 @@ export function HoldersByline({ name, holders }: HoldersBylineProps) {
               <figcaption><a href={holder.url} target="_blank" rel="noreferrer noopener">Read where they said it</a></figcaption>
             </figure>
           ))}
-        </InfoSheet>
+        </InfoSheet>,
+        document.body,
       )}
     </>
   );
