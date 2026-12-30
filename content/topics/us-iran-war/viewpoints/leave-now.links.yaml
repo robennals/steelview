@@ -174,9 +174,18 @@ cards:
         - 'That Iran''s offer "answered the main fear about its uranium" is the viewpoint''s reading of the mediator''s account. Iran''s side of the offer is known only through him.'
   - heading: The war shifted power to Iran's generals and hardest-line clerics
     visual:
-      cite: "#chart-rally-after-strikes/arms-support-jumped,bomb-support-was-already-rising"
-      kind: series
-      title: Iranian views on arms and the regime, before and after the strikes
+      cite: "#quote-ap-2026-iran-leadership-coalesced-around-generals,ostovar-2026-military-state-most-likely-future,cfr-2026-irgc-overrode-foreign-ministry-on-strait"
+      kind: quotes
+      title: Who holds power in Iran since the war?
+      highlights:
+        ap-2026-iran-leadership-coalesced-around-generals:
+          - After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
+        ostovar-2026-military-state-most-likely-future:
+          - its main consequence has been the empowerment of the IRGC
+          - Today’s reform-minded president, Masoud Pezeshkian, is in a much weaker position.
+        cfr-2026-irgc-overrode-foreign-ministry-on-strait:
+          - the relatively moderate Araghchi is not in control of the Iranian regime
+          - The IRGC publicly criticized the Foreign Ministry for committing to opening the strait
     citations:
       - phrase: The strikes of February 2026 killed Iran's Supreme Leader and much of its leadership
         quotes:
@@ -199,22 +208,16 @@ cards:
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
             highlight: After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
-      - phrase: After the 2025 strikes, a phone poll found record support for Iran's missiles
-        href: "#chart-rally-after-strikes/arms-support-jumped"
-      - phrase: For the first time a slim majority wanted the bomb, up from 36% in 2022
-        claim: In October 2025 a slim majority of Iranians wanted atomic bombs as well as nuclear power, up from 36% in 2022.
+      - phrase: In April the Guards publicly criticized the Foreign Ministry for agreeing to open the strait
+        claim: In April 2026 Iran's Revolutionary Guards publicly criticized the Foreign Ministry for agreeing to open the Strait of Hormuz.
         quotes:
-          - id: cissm-2025-security-views-hardened-after-the-war
-            highlight:
-              - For the first time, a slim majority wanted to “develop both atomic bombs and nuclear power.”
-              - which was only 36% as recently as 2022, went above 50% for the first time
-      - phrase: After the 2026 strikes, an unreviewed study found that protest turned toward rallies for the government
-        claim: A study not yet peer-reviewed found that protest in Iran turned toward pro-government rallies after the 2026 strikes.
+          - id: cfr-2026-irgc-overrode-foreign-ministry-on-strait
+            highlight: The IRGC publicly criticized the Foreign Ministry for committing to opening the strait while the U.S. blockade on ships entering or leaving Iranian ports was still in effect.
+      - phrase: An expert on the Guards wrote in March that the war's "main consequence has been the empowerment of the IRGC"
+        claim: In March 2026 an expert on Iran's Revolutionary Guards judged that the war's main consequence had been to strengthen the Guards.
         quotes:
-          - id: nber-2026-strikes-turned-protest-pro-government
-            highlight:
-              - Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
-              - a sharp reorientation from anti-government to pro-government mobilization
+          - id: ostovar-2026-military-state-most-likely-future
+            highlight: But so far, its main consequence has been the empowerment of the IRGC.
       - phrase: President Pezeshkian still argues for a deal
         claim: In August 2026 President Pezeshkian was still calling for a negotiated end to the war.
         quotes:
@@ -229,7 +232,7 @@ cards:
               - That post went to Hossein Taeb, a hard-line cleric
     verification:
       status: verified
-      textHash: "308b2d6a3e0e"
+      textHash: "c5cfc3b729b4"
       checkedAt: 2026-12-30
       notes:
         - 'Visual: the CISSM phone-poll chart (rally-after-strikes), as the editor asked. It shows public support for missiles and the bomb at record highs after the 2025 strikes, with the bomb line already rising from 2022. The leadership change itself has no chart: it rests on the AP report.'

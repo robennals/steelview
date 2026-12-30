@@ -18,7 +18,7 @@ The strikes changed that. Since then, Iran has had no known way to make weapons-
 
 But the strikes also gave Iran a reason to want a bomb. Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons. He named one other cause: the killing of the Supreme Leader, who had banned nuclear weapons.
 
-Ordinary Iranians have moved too. In a phone poll in October 2025, 51.4% wanted atomic bombs as well as nuclear power. That was up from 36.1% in 2022. Most of that rise came before the strikes, as Iran and Israel attacked each other in 2024. It rose again after the strikes.
+Ordinary Iranians have moved too. In a phone poll in October 2025, a slim majority wanted atomic bombs as well as nuclear power. That was up from 36% in 2022. Most of that rise came before the strikes, as Iran and Israel attacked each other in 2024. It rose again after the strikes.
 
 Iran's government says it remains committed to the treaty, and it may never decide to build a bomb. But a bomb now has more support inside Iran than it did before the strikes.
 

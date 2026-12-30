@@ -136,12 +136,23 @@ cards:
         quotes:
           - id: dawn-2026-araghchi-strikes-fuel-debate-on-treaty
             highlight: The martyrdom of our Leader, who had banned nuclear weapons by fatwa.
-      - phrase: 51.4% wanted atomic bombs as well as nuclear power
-        href: "#chart-rally-after-strikes/arms-support-jumped"
-      - phrase: That was up from 36.1% in 2022
-        href: "#chart-rally-after-strikes/bomb-support-was-already-rising"
+      - phrase: a slim majority wanted atomic bombs as well as nuclear power
+        claim: In an October 2025 phone poll, a slim majority of Iranians wanted atomic bombs as well as nuclear power.
+        quotes:
+          - id: cissm-2025-security-views-hardened-after-the-war
+            highlight: For the first time, a slim majority wanted to “develop both atomic bombs and nuclear power.”
+      - phrase: That was up from 36% in 2022
+        claim: In 2022 only 36% of Iranians wanted atomic bombs as well as nuclear power.
+        quotes:
+          - id: cissm-2025-security-views-hardened-after-the-war
+            highlight: which was only 36% as recently as 2022, went above 50% for the first time
       - phrase: Most of that rise came before the strikes, as Iran and Israel attacked each other in 2024
-        href: "#chart-rally-after-strikes/bomb-support-was-already-rising"
+        claim: Most of the rise in Iranians' support for atomic bombs came in 2024, as Iran and Israel attacked each other, before the 2025 strikes.
+        quotes:
+          - id: cissm-2025-trend-arms-punishment-and-the-bomb
+            highlight: "To develop both atomic bombs and nuclear power | 36.1 | 37.5 | 41.2 | 46.5 | 51.4"
+          - id: cissm-2024-bomb-support-rose-as-attacks-grew
+            highlight: Those who prefer having both atomic weapons and nuclear energy rose again in October after Israel and Iran intensified their attacks on each other
       - phrase: Iran's government says it remains committed to the treaty
         claim: "Iran's foreign minister said in December 2026 that Iran remains committed to the treaty against the spread of nuclear weapons."
         quotes:
@@ -149,8 +160,8 @@ cards:
             highlight: We remain committed to the NPT
     verification:
       status: verified
-      textHash: "405057f5ef50"
-      checkedAt: 2026-12-29
+      textHash: "d57f9a48f1ce"
+      checkedAt: 2026-12-30
       notes:
         - 'New (2026-12-29), from the editor''s new step. It merges the "held back" half of the old card "The strikes set Iran back, but it could rebuild within a few years" with evidence that a bomb is now more tempting. The tunnels-at-Isfahan sentence is cut: where the uranium is belongs to the next card.'
         - 'Visual changed (2026-12-29, review): three quotes replace the rally-after-strikes chart, which showed only the "more tempting" half and itself marks that most of the rise in support came before the strikes. The quotes show both halves: the Institute (months to a weapon before the strikes, over a year now), the foreign minister (the attack fuels debate about leaving the treaty) and CISSM (a majority wanting the bomb for the first time). The poll numbers in the text still link to the chart.'

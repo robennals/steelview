@@ -30,7 +30,7 @@ Generals and hard-line clerics now hold more of Iran's power. The strikes of Feb
 
 A cleric who led the 2009 crackdown on protests runs the Guards' street militia. By August, AP found the leadership had "coalesced around a hard core of military generals and clerics".
 
-Iranians moved too. After the 2025 strikes, a phone poll found record support for Iran's missiles. For the first time a slim majority wanted the bomb, up from 36% in 2022. After the 2026 strikes, an unreviewed study found that protest turned toward rallies for the government.
+Moderates in the government have lost ground. In April the Guards publicly criticized the Foreign Ministry for agreeing to open the strait. An expert on the Guards wrote in March that the war's "main consequence has been the empowerment of the IRGC".
 
 Yes, President Pezeshkian still argues for a deal. But the posts that command force have gone to hard-liners.
 
