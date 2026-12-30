@@ -2,7 +2,7 @@
 name: Guide Iran to reform
 draft: ai
 ---
-Iran's rulers are harsh and govern badly, but toppling them by force would rarely bring anything better. So America should reward them for each checkable step toward treating Iranians better.
+Iran's rulers are harsh and govern badly, but toppling them by force would rarely bring democracy. So America should reward them for each checkable step toward treating Iranians better.
 
 ### Iran's rulers are among the world's harshest, and run the country worse than most dictatorships
 
@@ -22,7 +22,7 @@ Iran grew less harsh in those years too. Executions fell from 972 in 2015 to 273
 
 The best years came under President Rouhani, around the nuclear deal. That shows what Iran's rulers can do. It does not show what caused the change.
 
-### Dictatorships toppled by force rarely give way to anything better
+### Dictatorships toppled by force rarely give way to democracy
 
 Coups, civil wars and invasions toppled 104 dictatorships from 1946 to 2010. Of the 101 with scores, only 7 were clearly more democratic ten years later. These counts measure only democracy. They say nothing of how well the new rulers governed.
 
@@ -30,7 +30,7 @@ Popular uprisings did better: 13 of 38 were. On this measure that is a little be
 
 But Iran's last uprising went wrong. The Shah's fall in 1979 brought a new dictatorship. If the Islamic Republic fell now, analysts think autocrats such as the Revolutionary Guards would be better placed than democrats to take power.
 
-### Pressure and rewards for checkable steps have saved lives, in Iran too
+### Pressure and rewards for checkable steps have brought improvements, in Iran too
 
 Belarus has freed more than 430 prisoners since mid-2024. They include 123 freed in one day as America lifted sanctions on its potash. Cuba freed 553 prisoners in 2025 under a deal to ease sanctions. It finished even after President Trump reversed the deal.
 
@@ -50,4 +50,4 @@ This has costs. We found no government that gave up a policy like executing prot
 
 If they do, ordinary Iranians go without the relief most of them want. One study found that sanctions tend to make repression worse. Holding out for rights could also slow a deal on the uranium, which inspectors haven't checked since June 2025.
 
-But toppling the government by force would rarely bring anything better. Paying for freed prisoners and ended executions keeps alive the people most likely to push for change from inside. We think that is a price worth asking.
+But toppling the government by force would rarely bring democracy. Paying for freed prisoners and ended executions keeps alive the people most likely to push for change from inside. We think that is a price worth asking.

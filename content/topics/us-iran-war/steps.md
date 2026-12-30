@@ -59,6 +59,6 @@ File: `viewpoints/regime-change.md` (replaces "Stand with Iranians")
 
 1. Iran's rulers are among the world's harshest, and run the country worse than most dictatorships.
 2. Iran was governed better a decade ago, under the same system.
-3. Dictatorships toppled by force rarely give way to anything better.
-4. Pressure and rewards for checkable steps have saved lives, in Iran too.
+3. Dictatorships toppled by force rarely give way to democracy.
+4. Pressure and rewards for checkable steps have brought improvements, in Iran too.
 5. So reward Iran's rulers for each step toward treating their people better.

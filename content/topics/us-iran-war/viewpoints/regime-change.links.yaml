@@ -4,7 +4,7 @@
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
   asks: "Don't try to topple Iran's rulers by force; reward them for each checkable step toward treating Iranians better: lift economic sanctions in steps only as Iran frees its political prisoners, stops executing people over protests and promises no more nationwide internet shutdowns; keep sanctioning named abusers with allies; back the UN's investigation and prosecutions abroad; help Iranians get online."
-  textHash: "e00484630350"
+  textHash: "b491f15e556e"
   holders:
     - who: "Mohammad Khatami, president of Iran 1997–2005, speaking to the Reform Front (reported by Al Jazeera)"
       name: "Mohammad Khatami"
@@ -51,8 +51,8 @@ position:
 summary:
   verification:
     status: verified
-    textHash: "863eb62a5a5c"
-    checkedAt: 2026-12-29
+    textHash: "2289aaa26d60"
+    checkedAt: 2026-12-30
     notes:
       - 'Rewrite (2026-12-29) to the editor''s steps in steps.md. The summary names the harshness (card 1), the case against force (card 4) and the ask (card 6). The rally-after-strikes claim is gone: that evidence now belongs to the "leave now" viewpoint.'
 cards:
@@ -134,7 +134,7 @@ cards:
       notes:
         - 'New card. Chart: Iran''s World Bank government-effectiveness score 1996–2025 against the median dictatorship (V-Dem types each year), Saudi Arabia and Turkey. Iran''s best was 47.4 in 2017; 34.8 in 2025 is its lowest. V-Dem classes Iran an electoral autocracy in both years.'
         - 'Hostile-reader point: the high came around the nuclear deal and its relief, which "stay out of the way" also claims. The text says the timing does not show the cause.'
-  - heading: Dictatorships toppled by force rarely give way to anything better
+  - heading: Dictatorships toppled by force rarely give way to democracy
     visual:
       cite: "#chart-how-autocracies-ended/force-rarely-led-to-democracy,uprisings-in-between"
       kind: barChart
@@ -152,12 +152,12 @@ cards:
             highlight: Iran’s most likely future is thus a military-controlled authoritarian state with a theocratic figurehead.
     verification:
       status: verified
-      textHash: "e8b5eb72eaa2"
-      checkedAt: 2026-12-29
+      textHash: "e8f95daa014d"
+      checkedAt: 2026-12-30
       notes:
         - 'Like with like (PR #138 decision 5): every count is on V-Dem''s "clearly better ten years on" measure, read from the chart''s rows: coups 4 of 74 scored, civil wars 1 of 17, invasions 2 of 10, so 7 of 101 (104 toppled); uprisings 13 of 38; election endings 16 of 59.'
         - 'Not answered: research that reform from within also usually fails (Wilson et al. 2023) is in no quote yet. The measure is democracy; the editor prefers "better government". Review (2026-12-29): the text now says the counts measure only democracy, and that uprisings beat election endings only on the V-Dem measure.'
-  - heading: Pressure and rewards for checkable steps have saved lives, in Iran too
+  - heading: Pressure and rewards for checkable steps have brought improvements, in Iran too
     visual:
       cite: "#chart-ihrngo-executions-series/drug-law-fall-reversed"
       kind: series
@@ -195,8 +195,8 @@ cards:
             highlight: Human rights activists identified 490 new political prisoners
     verification:
       status: verified
-      textHash: "a58708226452"
-      checkedAt: 2026-12-29
+      textHash: "5b511ff9ad5b"
+      checkedAt: 2026-12-30
       notes:
         - 'Carried over from PR #138''s card 6; the visual is now IHRNGO''s executions by year, with the 2017 drug-law change marked and the reversal after 2021 visible.'
   - heading: So reward Iran's rulers for each step toward treating their people better
@@ -243,8 +243,8 @@ cards:
             highlight: The Agency stopped conducting verification activities in Iran at the commencement of the military attacks
     verification:
       status: verified
-      textHash: "573fcd1d84f4"
-      checkedAt: 2026-12-29
+      textHash: "9cdc9ba0b701"
+      checkedAt: 2026-12-30
       notes:
         - 'Asks follow Freedom House (prisoners, protest executions, no more internet shutdowns, sanctions on abusers), the Ansari letter, HRW and S. 3900; "treat other countries better" is dropped, as no holder conditions on it. The text says the main ask has no exact precedent.'
         - 'Bombing is no longer argued; the conclusion argues only against toppling the government by force.'
