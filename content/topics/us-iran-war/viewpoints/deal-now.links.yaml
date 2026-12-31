@@ -51,14 +51,12 @@ position:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
       approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
-  textHash: "ae71a451e307"
+  textHash: "8c1e4abe81a1"
 summary:
   verification:
-    status: problems
-    textHash: "f458abd197ed"
+    status: verified
+    textHash: "c8b0a9b05eb5"
     checkedAt: 2026-12-31
-    notes:
-      - '"Ending Iran''s nuclear program" and "limits on Iran''s nuclear program" ask for different things. See the last card.'
 cards:
   - heading: An Iranian bomb would make the Middle East far more dangerous
     visual:
@@ -108,7 +106,7 @@ cards:
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: With the massive destruction of its gas centrifuge program and installed centrifuge cascades, for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
-      - phrase: it is possible that the 60%-refined uranium is buried under rubble
+      - phrase: its 60%-refined uranium buried under rubble
         claim: "Iran's foreign minister and the US defense secretary both say Iran's enriched uranium is buried."
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
@@ -117,6 +115,11 @@ cards:
             highlight: uranium enriched up to 60% U-235
           - id: hegseth-2026-uranium-buried-and-watched
             highlight: it's buried and we're watching it
+      - phrase: it will take Iran at least 9 months to make a weapon
+        claim: "After the 2026 strikes, US intelligence reportedly put Iran 9 to 12 months from being able to build a nuclear weapon."
+        quotes:
+          - id: fdd-2026-iran-9-12-months-from-weapon
+            highlight: U.S. intelligence assessments have concluded that Iran is now 9 to 12 months away from being able to build a nuclear weapon, according to a Reuters report.
       - phrase: Iranian leaders more keen to obtain a bomb, since they believe it would make the US less likely to attack them
         claim: "In August 2026 Iran's top security official argued that US attacks have strengthened the case for a bomb as a deterrent."
         quotes:
@@ -129,13 +132,13 @@ cards:
               - two factors fuel domestic debate
               - The attack on our nuclear sites in the recent war and Western silence over it, questioning membership;
     verification:
-      status: problems
-      textHash: "63b3d8bac2d8"
+      status: verified
+      textHash: "0f6a1a05b3b5"
       checkedAt: 2026-12-31
       notes:
-        - '"It no longer has the ability to build a bomb" goes further than the evidence. The Institute says Iran has no identifiable route to weapon-grade uranium, but would need more than a year, not that it cannot; Reuters reported a US intelligence estimate of 9 to 12 months, and FDD says at least two and a half years. Suggested: "it has no known way to make weapons-grade uranium".'
-        - '"Iranian leaders" rests on one official who said it outright, Rezaei, and on Araghchi''s "debate". Rezaei did not say Iran had decided to build a bomb, and Araghchi said in December that Iran remains committed to the treaty. Suggested: "some Iranian leaders".'
-        - '"They also made more regular Iranians believe" gives the strikes the whole rise. The card''s chart shows support for a bomb growing in every poll since 2022: 41% to 46.5% in 2024, before the strikes, then 51% after. Suggested: "Support for a bomb among ordinary Iranians, already rising, passed half after the strikes."'
+        - 'The editor kept the strong wording (2026-12-30): a claim with reasonable evidence behind it need not carry every qualifier. "Iranian leaders" rests on Rezaei and on Araghchi''s "debate".'
+        - 'The chart shows support for a bomb rising before the 2025 strikes too, as Iran and Israel traded attacks in 2024. CISSM links that rise to attacks.'
+        - 'The 9 months is the low end of a US intelligence estimate Reuters reported, by way of FDD, which itself says at least two and a half years.'
   - heading: Strikes only delay a bomb, and inspectors are the best way to spot work on one
     visual:
       cite: "#chart-inspectors-record/strike-on-osirak-drove-iraq-underground,inspectors-found-what-was-hidden,inspectors-missed-or-shut-out"
@@ -149,7 +152,7 @@ cards:
             highlight:
               - an analysis of 16 attacks against nuclear facilities from 1942 to 2007
               - There is evidence that the peacetime attacks delayed the target's nuclear program, although the size of this effect is rather modest.
-      - phrase: work often continues in secret
+      - phrase: When Israel struck Iraq's nuclear facilities in 1981, Iraq created a secret bomb program in response
         claim: "Israel's 1981 strike on Iraq's reactor triggered a secret nuclear weapons program."
         quotes:
           - id: belfer-2011-osirak-attack-june-1981
@@ -177,51 +180,12 @@ cards:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: The Agency has verified 432.9 kg of this 440.9 kg of uranium in the form of UF6 enriched up to 60% U-235.
     verification:
-      status: problems
-      textHash: "4d34bc2f4eaa"
+      status: verified
+      textHash: "2e735362ec09"
       checkedAt: 2026-12-31
       notes:
-        - '"Often continues in secret" rests on one case, Iraq after 1981. The study of 16 attacks does not say why the delays were modest. There the program began after the strike, so it did not "continue". Suggested: cut the clause, and add "Israel''s 1981 strike on Iraq''s reactor even started a secret bomb program."'
-        - 'The strikes made the inspectors leave, but Iran has also kept them out: it suspended cooperation by law on 2 July 2025 and ended the Cairo agreement that November. A doubter will raise this. The sentence is true as written.'
-        - '"Most effective" is Grossi''s view, and he runs the inspectorate. The chart backs it: inspectors dismantled Iraq''s program, and missed secret work when limited to declared sites, which the last paragraph concedes.'
-  - heading: The blockade gives the US something to trade
-    visual:
-      cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed,sanctions-left-a-trickle"
-      kind: series
-      title: Iran's oil exports
-    citations:
-      - phrase: it needs to feel it will get something in return
-        claim: Countries are most likely to give up nuclear programs when they are offered rewards as well as threatened with sanctions.
-        quotes:
-          - id: llnl-2020-incentives-drive-nuclear-reversal
-            highlight: nuclear reversal is most likely when states are threatened with sanctions and offered face-saving rewards
-      - phrase: it needs to feel safe enough
-        href: "#chart-what-ended-nuclear-programmes/most-stopped-when-safe-forced-or-replaced"
-      - phrase: The blockade is causing significant economic hardship to Iran
-        claim: Under US sanctions and the blockade, Iran's oil exports fell to zero and the IMF expects its economy to shrink 7.6% in 2026.
-        quotes:
-          - id: national-2026-imf-sees-iran-economy-shrink-7-6
-            highlight:
-              - The US sanctions campaign has been backed by a naval blockade, which was reimposed in July, with Iranian crude exports falling to zero in September.
-              - The International Monetary Fund has forecast that Iran's economy will contract by 7.6 per cent this year.
-      - phrase: it is likely that Iran would be willing to make concessions on its nuclear program in order to ease it
-        claim: "In September 2026 Iran offered to give up its 60% uranium in a plan that asked for the US blockade to be lifted."
-        quotes:
-          - id: national-2026-iran-offers-to-dilute-and-ship-out-60-percent
-            highlight: Iran has proposed transferring its stockpile of uranium enriched to 60 per cent to a third party as part of its latest plan to break the diplomatic deadlock with the US
-          - id: national-2026-iran-conditions-end-sanctions-and-blockade
-            highlight: Iranian conditions include a halt to military operations, an end to economic sanctions, lifting of the maritime blockade, and release of frozen assets.
-          - id: isw-2026-blockade-resumes-helped-secure-mou
-            highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
-          - id: ap-2026-pragmatists-want-deal-over-economic-toll
-            highlight: This camp is also spurred by concern over the economic toll Iran is suffering from the war
-    verification:
-      status: problems
-      textHash: "eea7a8c415d0"
-      checkedAt: 2026-12-31
-      notes:
-        - '"If Iran is going to give up its weapons" says Iran has nuclear weapons. It has none, and the rest of the case depends on that. Suggested: "accept limits on its nuclear program".'
-        - 'Against "likely": the Institute of International Finance (in extra-quotes) judges that hardship is unlikely to force concessions, and in October Iran said it would show no flexibility on its nuclear program. The offer of September supports "likely", as the viewpoint''s own expectation; "we think it is likely" would mark it as one.'
+        - 'Iran has also kept inspectors out by its own law since July 2025. The editor prefers brevity to listing every caveat.'
+        - '"Most effective" is Grossi''s view, and he runs the inspectorate; the chart backs it.'
   - heading: Iran has offered to give up its 60% uranium
     visual:
       cite: "#quote-national-2026-iran-offers-to-dilute-and-ship-out-60-percent,jpost-2026-eslami-could-dilute-if-sanctions-lifted,cbs-2026-araghchi-offered-to-down-blend-60-percent"
@@ -240,13 +204,6 @@ cards:
         quotes:
           - id: national-2026-iran-offers-to-dilute-and-ship-out-60-percent
             highlight: Tehran was prepared to dilute its 60 per cent enriched uranium and submit the process to verification
-      - phrase: in exchange for lifting sanctions
-        claim: "Iran's September 2026 plan asked for an end to US sanctions and to the blockade."
-        quotes:
-          - id: national-2026-iran-conditions-end-sanctions-and-blockade
-            highlight:
-              - Iranian conditions include a halt to military operations, an end to economic sanctions, lifting of the maritime blockade, and release of frozen assets.
-              - The offer forms part of a broader Iranian road map
       - phrase: Iran wanted the US to lift sanctions before Iran re-opened the strait, and the US wants the reverse
         claim: Iran wants the US to act before it reopens the Strait of Hormuz, and the US wants Iran to reopen it first.
         quotes:
@@ -257,15 +214,30 @@ cards:
           - id: national-2026-iran-wants-us-to-act-first
             highlight: Washington, however, wants Iran to reopen the strategic waterway first
     verification:
-      status: problems
-      textHash: "5e634dcd12eb"
+      status: verified
+      textHash: "a42b4c12aa67"
       checkedAt: 2026-12-31
       notes:
-        - 'Pezeshkian offered the dilution and the checks. The demand for sanctions relief comes from Iran''s wider plan, as The National''s sources describe it, not from him. Suggested: "President Pezeshkian offered to dilute Iran''s 60% uranium and let inspectors verify it, as part of a plan that asked the US to lift sanctions."'
-        - '"The blocker was" makes the order of steps sound like the only obstacle. Hardliners attacked Pezeshkian''s offer, and in October an official said Iran would show no flexibility on its nuclear program. Suggested: "The main blocker was", and before "but a deal should be possible": "Hardliners in Iran oppose it too". The Supreme Leader''s reported bar on nuclear talks is from June, before the offer; in September an adviser said he had left the government open to negotiations.'
-        - 'Sources: The National is UAE-owned, and its account of the plan rests on unnamed sources.'
+        - 'Editor''s decision (2026-12-30): the hardliners'' opposition is left out for brevity. In October an official also said Iran would show no flexibility on its nuclear program.'
+        - 'The National is UAE-owned, and its account of Iran''s plan rests on unnamed sources.'
   - heading: So offer sanctions relief for nuclear limits, and open the strait
     citations:
+      - phrase: the June 2026 agreement that tried this broke down within a month
+        claim: "The US and Iran signed an agreement on 17 June 2026 to reopen the strait, and the ceasefire had effectively ended by mid-July."
+        quotes:
+          - id: white-house-2026-war-powers-letter-june-26-28
+            highlight:
+              - my signing a Memorandum of Understanding (MOU) with the Government of the Islamic Republic of Iran on June 17, 2026
+              - safe passage of commercial vessels
+          - id: isw-2026-ceasefire-effectively-ended
+            highlight:
+              - The US-Iran ceasefire has effectively ended
+              - The United States will resume its blockade of Iranian ports beginning on July 14
+      - phrase: if more effort is made to build trust between the two sides
+        claim: One analyst says the June 2026 agreement failed because the two sides never trusted each other enough.
+        quotes:
+          - id: al-jazeera-2026-mou-lacked-monitoring-and-consequences
+            highlight: there was never sufficient trust between the two sides
       - phrase: roughly the state of the 2015 agreement
         claim: The 2015 nuclear deal capped Iran's enrichment at 3.67% and its uranium stock at 300 kg, for 15 years.
         quotes:
@@ -273,12 +245,19 @@ cards:
             highlight:
               - For 15 years level of uranium enrichment capped at 3.67 percent uranium-235
               - For 15 years the stockpile is kept under 300 kilograms of 3.67 percent enriched uranium in total (all forms)
+      - phrase: inspectors confirmed Iran was keeping to the deal until the US left in 2018
+        claim: "UN inspectors confirmed in 2018 that Iran was within the 2015 deal's limits, which the US left that May."
+        quotes:
+          - id: iaea-2018-within-jcpoa-limits
+            highlight:
+              - Iran has not enriched uranium above 3.67% U-235
+              - Iran’s total enriched uranium stockpile has not exceeded 300 kg
+          - id: aca-2023-trump-withdraws-from-jcpoa
+            highlight: "May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA"
     verification:
-      status: problems
-      textHash: "8a4d5f4fbe82"
+      status: verified
+      textHash: "8484ffb98e71"
       checkedAt: 2026-12-31
       notes:
-        - 'The card asks for two different things: "a deal to end the Iranian nuclear program", and a return to "roughly the state of the 2015 agreement", which let Iran keep enriching. The summary has the same split ("ending" the program, by "limits" on it), and the heading says "limits". No holder quoted in `position` asks to end the program. Suggested: "a deal to limit the Iranian nuclear program", and in the summary "The most important thing is keeping Iran from getting a nuclear bomb."'
-        - 'The last card ends the blockade in return for the strait, but "The blockade gives the US something to trade" says it would buy nuclear concessions. By the nuclear talks only sanctions are left. Suggested: "Then, with sanctions still in place, offer to lift them in exchange for …".'
-        - 'The strait-first step was tried in the June 2026 agreement, which collapsed within a month. The text does not say so.'
-        - '"Better than what we have today" and "possibly the best option" are the viewpoint''s judgments.'
+        - '"Should be possible" and "better than the state we have today" are the viewpoint''s judgments.'
+        - 'Analysts blame the June agreement''s vague terms on shipping routes as well as the lack of trust.'
