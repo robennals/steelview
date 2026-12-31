@@ -181,7 +181,7 @@ cards:
       textHash: "4d34bc2f4eaa"
       checkedAt: 2026-12-31
       notes:
-        - '"Often continues in secret" rests on one case, Iraq after 1981. The study of 16 attacks does not say why the delays were modest. Suggested: "since work can continue in secret, as Iraq''s did after Israel bombed its reactor in 1981".'
+        - '"Often continues in secret" rests on one case, Iraq after 1981. The study of 16 attacks does not say why the delays were modest. There the program began after the strike, so it did not "continue". Suggested: cut the clause, and add "Israel''s 1981 strike on Iraq''s reactor even started a secret bomb program."'
         - 'The strikes made the inspectors leave, but Iran has also kept them out: it suspended cooperation by law on 2 July 2025 and ended the Cairo agreement that November. A doubter will raise this. The sentence is true as written.'
         - '"Most effective" is Grossi''s view, and he runs the inspectorate. The chart backs it: inspectors dismantled Iraq''s program, and missed secret work when limited to declared sites, which the last paragraph concedes.'
   - heading: The blockade gives the US something to trade
@@ -220,7 +220,7 @@ cards:
       textHash: "eea7a8c415d0"
       checkedAt: 2026-12-31
       notes:
-        - '"If Iran is going to give up its weapons" says Iran has nuclear weapons. It has none, and the rest of the case depends on that. Suggested: "give up its nuclear program".'
+        - '"If Iran is going to give up its weapons" says Iran has nuclear weapons. It has none, and the rest of the case depends on that. Suggested: "accept limits on its nuclear program".'
         - 'Against "likely": the Institute of International Finance (in extra-quotes) judges that hardship is unlikely to force concessions, and in October Iran said it would show no flexibility on its nuclear program. The offer of September supports "likely", as the viewpoint''s own expectation; "we think it is likely" would mark it as one.'
   - heading: Iran has offered to give up its 60% uranium
     visual:
@@ -262,7 +262,7 @@ cards:
       checkedAt: 2026-12-31
       notes:
         - 'Pezeshkian offered the dilution and the checks. The demand for sanctions relief comes from Iran''s wider plan, as The National''s sources describe it, not from him. Suggested: "President Pezeshkian offered to dilute Iran''s 60% uranium and let inspectors verify it, as part of a plan that asked the US to lift sanctions."'
-        - 'The card leaves out that the Supreme Leader barred nuclear talks in June 2026 (ISW/CTP), and that hardliners attacked Pezeshkian''s offer. A fair reader who learned this could feel misled by "a deal should be possible". The earlier text conceded it in one sentence. Suggested, before "but a deal should be possible": "Hardliners oppose it too, and the Supreme Leader has barred nuclear talks."'
+        - '"The blocker was" makes the order of steps sound like the only obstacle. Hardliners attacked Pezeshkian''s offer, and in October an official said Iran would show no flexibility on its nuclear program. Suggested: "The main blocker was", and before "but a deal should be possible": "Hardliners in Iran oppose it too". The Supreme Leader''s reported bar on nuclear talks is from June, before the offer; in September an adviser said he had left the government open to negotiations.'
         - 'Sources: The National is UAE-owned, and its account of the plan rests on unnamed sources.'
   - heading: So offer sanctions relief for nuclear limits, and open the strait
     citations:
@@ -279,4 +279,6 @@ cards:
       checkedAt: 2026-12-31
       notes:
         - 'The card asks for two different things: "a deal to end the Iranian nuclear program", and a return to "roughly the state of the 2015 agreement", which let Iran keep enriching. The summary has the same split ("ending" the program, by "limits" on it), and the heading says "limits". No holder quoted in `position` asks to end the program. Suggested: "a deal to limit the Iranian nuclear program", and in the summary "The most important thing is keeping Iran from getting a nuclear bomb."'
+        - 'The last card ends the blockade in return for the strait, but "The blockade gives the US something to trade" says it would buy nuclear concessions. By the nuclear talks only sanctions are left. Suggested: "Then, with sanctions still in place, offer to lift them in exchange for …".'
+        - 'The strait-first step was tried in the June 2026 agreement, which collapsed within a month. The text does not say so.'
         - '"Better than what we have today" and "possibly the best option" are the viewpoint''s judgments.'
