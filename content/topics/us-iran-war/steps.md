@@ -35,12 +35,11 @@ File: `viewpoints/leave-now.md` (replaces `america-first.md`, "Not our war")
 File: `viewpoints/deal-now.md`
 
 1. An Iranian bomb would make the Middle East far more dangerous.
-2. The strikes held Iran back, but made a bomb more tempting.
+2. The strikes held Iran back, but made Iran want a bomb more.
 3. Strikes only delay a bomb, and inspectors are the best way to spot work on one.
 4. The blockade gives the US something to trade.
 5. Iran has offered to give up its 60% uranium.
-6. Every month of standoff risks a wider war.
-7. So trade the blockade for an open strait, then sanctions relief for nuclear limits.
+6. So offer sanctions relief for nuclear limits, and open the strait.
 
 ## Iran will improve if we stay out of the way
 
