@@ -2,76 +2,55 @@
 name: A checked deal, now
 draft: ai
 ---
-The US should lift its blockade of Iran's oil as Iran reopens the Strait of Hormuz. Then it should lift sanctions in steps, as inspectors confirm that Iran is keeping to limits on its nuclear program. It should start now, while the strikes still hold Iran back and before the standoff turns into a wider war.
+The most important thing is ending Iran's nuclear program. The US should offer to ease sanctions in exchange for inspector-verified limits on Iran's nuclear program.
 
 ### An Iranian bomb would make the Middle East far more dangerous
 
-A bomb would make Iran's rulers bolder. As President Obama put it, a bomb “would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia.”
+As President Obama put it, a bomb “would embolden a regime that has brutalized its own people, and it would embolden Iran’s proxies, who have carried out terrorist attacks from the Levant to southwest Asia.”
 
-It would also spread. Saudi Arabia's crown prince has said that if Iran built a bomb, his country would follow as soon as possible. Each new bomb in a region of rivals is one more that could be used.
+It is also likely that Iran's rivals would feel the need to also obtain nuclear weapons. Saudi Arabia's crown prince has said that if Iran built a bomb, his country would follow as soon as possible. 
 
-### The strikes held Iran back, but made a bomb more tempting
 
-Before the strikes, experts thought Iran could build a bomb within months. Its centrifuges could have made enough weapons-grade uranium for a bomb in under a week.
+### The strikes held Iran back, but made Iran want a bomb more
 
-Since the strikes Iran has had no known way to make weapons-grade uranium. Estimates of how long it would now need to build a bomb run from 9 months to two and a half years.
+Before the strikes, Iran was dangerously close to having a nuclear bomb. It has produced large quantities of 60%-refined Uranium and the further refining to weapons-grade 90% would have taken less than a week.
 
-But the strikes also gave Iran a reason to want a bomb. Its foreign minister said in December that they fuel a debate inside Iran about leaving the treaty against the spread of nuclear weapons.
+The strikes have set Iran's program back. With the centriguges destroyed, it no longer has the ability to build a bomb, and it is possible than 60%-refined Uranium is buried under rubble.
 
-More ordinary Iranians want a bomb too. In October 2025 a slim majority wanted atomic bombs as well as nuclear power. Most of that rise came in 2024, before the strikes.
+But the strikes also made Iranian leaders more keen to obtain a bomb, since they believe it would make the US less likely to attack them. They also made more regular Iranians believe that Iran should have nuclear weapons.
 
-Yes, Iran's government says it remains committed to the treaty. But a bomb now has more support inside Iran than it did before the strikes.
 
 ### Strikes only delay a bomb, and inspectors are the best way to spot work on one
 
-The US could strike again if Iran rebuilds. But a study of 16 attacks on nuclear sites found that they delayed programs only modestly. Israel's strike on Iraq's reactor in 1981 even triggered a secret bomb program. A decade later Iraq was close to a bomb.
+The US could strike again if Iran attempts to rebuild it's nuclear capability, but history says that attacks on nuclear sites only delay nuclear programs modestly, since often continues in secret.
 
-The strikes also shut the inspectors out. The UN nuclear agency can't say where Iran's enriched uranium is.
+More importantly, the strikely forced the inspectors to leave, and inspectors are the most effective way to know what is going on and to limit a nuclear program.
 
-Inspectors on the ground can check. They had counted 432.9 kg of Iran's 440.9 kg of 60% uranium before the strikes. When they could go anywhere in Iraq they found and removed what Iraq had hidden. Under the 2015 deal they visited every site in Iran they needed to.
+Inspectors on the ground can check what is going on and make sure a country is keeping to it's agreements. Inspectors to confirm the location of uranium known to have previously existed, and confirm what level it is currently refined to. 
 
-Yes, inspectors missed Iraq's and Iran's secret work when they could visit only declared sites. But without enriched uranium Iran can't build a bomb, and enriched uranium is what inspectors count.
+It's true that inspectors have previously missed secret work, but they are the most effective tool we have available.
+
 
 ### The blockade gives the US something to trade
 
-The blockade has stopped Iran selling its oil, which years of sanctions didn't.
+If Iran is going to give up it's weapons, it needs to feel it will get something in return, and it needs to feel safe enough that it doesn't believe it needs to have nuclear weapons to defend itself.
 
-Under sanctions alone, Iran sold its oil to small Chinese refineries using a shadow fleet of tankers. Its exports climbed for five years, to 2.35 million barrels a day in October 2025. Since the blockade resumed in July, no Iranian crude has got past it.
+The blocade is causing signigficant economic hardship to Iran and it is likely that Iran would be willing to make concessions on it's nuclear program in order to ease it.
 
-The blockade has already brought Iran to sign one deal. A joint report by two US research groups judges that the blockade was critical to getting Iran to sign the June agreement.
+But that also needs to be coupled with the kind of diplomacy and sanctions relief that makes Iran feel safer.
+
 
 ### Iran has offered to give up its 60% uranium
 
-In September, President Pezeshkian said Iran would dilute its 60% uranium and let inspectors verify it. Iran's nuclear chief has said Iran could do so if sanctions were lifted.
+Iran has already offered something close to the deal we advocate for. In Septemebr 2026 Presiden Pezeshkian offered a deal in which Iran would dilute it's 60% uranium and let inspectors verify it, in exchange for lifting sanctions.
 
-Iran wants the US to act before it reopens the strait, and the US wants the reverse. In this deal, both move together.
+The blocker was that Iran wanted the US to left sanctions before Iran re-opened the straight and the US wants the reverse, but a deal should be possible.
 
-Hardliners attack every such offer, and the Supreme Leader has barred nuclear talks. But Iran has given ground under pressure before. After sanctions cut its oil exports by more than half, it accepted the 2015 deal.
 
-Today its exports are at zero and the IMF expects its economy to shrink 7.6% this year. The president's camp wants a deal because of that cost.
+### So offer sanctions relief for nuclear limits, and open the straight
 
-### Every month of standoff risks a wider war
+First, the US and Iran should both agree to let ships through the Straight of Hormuz. The US would end it's blockade on Iranian oil and Iran would allow free passage through of other ships.
 
-The ceasefire broke down within weeks of the June agreement. Since then attacks on ships around the Strait of Hormuz have climbed. In October there were 34. That matches the worst month of the 1980s Tanker War. Four months after that peak US and Iranian warships fought each other.
+Then offer sanctions relief in exchange fo a deal to end the Iranian nuclear program and dilute it's 60% uranium.
 
-The strait normally carries oil equal to about a fifth of what the world uses. Yes, US escorts are getting most ships through. But in late October US officials told allies to prepare for possible new US strikes and for Iran to strike back at them.
-
-A wider war would add to a toll that is already high. By one rights group's count, the war's first 39 days killed at least 1,701 Iranian civilians.
-
-### So trade the blockade for an open strait, then sanctions relief for nuclear limits
-
-First, both sides should let ships through. Iran would reopen the Strait of Hormuz and stop attacking ships, and the US would lift its blockade.
-
-Then they should settle the nuclear limits. The US would lift sanctions in steps, as inspectors confirm that:
-
-- they can visit any site they suspect;
-- Iran has diluted its 60% uranium;
-- Iran has paused enriching.
-
-These limits should last longer than the 2015 deal's.
-
-The US doesn't have to rule out force. Countries are more likely to give up nuclear programs when force stays in the background. But that is where it should stay unless talks have clearly failed.
-
-Lifting the blockade first gives up some pressure. But the sanctions would still be there, and the blockade can come back if Iran cheats.
-
-A nuclear deal won't stop Iran's missiles, and it would let Iran's rulers sell oil again. But a missile without a nuclear bomb is far less dangerous than one with. And we think a richer government with inspectors inside is less dangerous than a poorer one whose uranium nobody can see.
+This would take us back to roughly the state of the 2015 agreement. That state wasn't perfect, but it was better than what we have today, and possibly the best option available short term.
