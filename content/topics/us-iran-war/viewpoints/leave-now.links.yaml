@@ -87,7 +87,7 @@ cards:
               - 'relations are clearly warming'
       - phrase: 'When the US left the 2015 deal in 2018'
         href: "#chart-irans-enriched-uranium-stock/breaches-after-us-exit"
-      - phrase: 'After sabotage of the Natanz plant, Iran started building a larger'
+      - phrase: 'After sabotage of the Natanz plant, Iran started building a larger facility deep inside a mountain'
         claim: 'After sabotage at Natanz in July 2020, Iran started building a larger underground centrifuge plant in the mountains nearby.'
         quotes:
           - id: ap-2020-iran-started-building-underground-natanz-plant
@@ -118,7 +118,7 @@ cards:
               - 'refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
     verification:
       status: verified
-      textHash: "40ced77d471d"
+      textHash: "52db3f896a1a"
       checkedAt: 2026-12-31
       notes:
         - 'The editor keeps "grew" for 2025: sending inspectors out made the program more of a threat. US officials say enrichment has not resumed.'
@@ -344,11 +344,11 @@ cards:
         - 'The $47.1 billion runs to mid-October; no later figure was found.'
   - heading: 'Toppling a government by force has rarely led to a freer government'
     visual:
-      cite: "#chart-how-autocracies-ended/elections-and-reforms-beat-force,force-rarely-led-to-democracy"
+      cite: "#chart-what-replaced-fallen-dictatorships/force-usually-brings-another-dictatorship,change-from-within-brings-democracy"
       kind: barChart
-      title: 'What followed the fall of a dictatorship'
+      title: 'How often a fallen dictatorship was not replaced by democracy'
     citations:
-      - phrase: 'and often a civil war'
+      - phrase: 'and often civil war'
         claim: 'A study of 120 governments replaced by foreign powers found that a third of the countries fell into civil war within ten years.'
         quotes:
           - id: h-diplo-2025-regime-change-often-civil-war
@@ -363,10 +363,11 @@ cards:
               - 'When we are finished, take over your government.'
     verification:
       status: verified
-      textHash: "33740e091863"
+      textHash: "4028c98c7054"
       checkedAt: 2026-12-31
       notes:
-        - '"Usually another dictatorship": 90 of the 104 dictatorships on the chart ended by foreign force, civil war or coup were not followed by a democracy, by GWF''s coding (6 of 10, 14 of 17, 70 of 77).'
+        - '"Usually another dictatorship": 84 of the 104 on the chart ended by coup, civil war or foreign force; for foreign force alone, 4 of 10.'
+        - 'The editor''s vis block is followed by grouping the rows as it asks, but by what came next rather than by "clearly more democratic" or "worse": coups, not civil wars, usually left a lower democracy score. The editor approved this simpler chart.'
         - 'The civil-war study covers governments replaced by foreign powers, not coups.'
   - heading: 'So the US should end the war and lift the blockade, deal or no deal'
     verification:

@@ -12,6 +12,8 @@ quote: |-
   - Coded 9 if regime ends because the state’s existence ends or the government’s control of most of its territory ends
 
   Type of Subsequent Regime (Subs Reg) … Coded 1 if the regime that follows the last year of the regime being coded is democratic.
+  - Coded 2 if the regime in the year following the last year of the regime being coded is autocratic, that is, included in our autocratic data set.
+  - Coded 3 if the regime is followed by a period that is neither autocratic nor democratic. These include: Periods when the country has no government or has multiple governments, no one of which controls most of the resources of the state. Periods when foreign troops occupy the country and the occupying power governs it, or exercises major influence over how it is governed. Failures that occur when a country ceases to exist because it has been incorporated into another (e.g., East Germany, South Yemen)
 stance: "complicates"
 title: "Autocratic Regimes Code Book, Version 1.2"
 url: "https://sites.psu.edu/dictators/wp-content/uploads/sites/12570/2016/05/GWF-Codebook.pdf"

@@ -10,7 +10,7 @@ Iran wants nuclear weapons because it thinks they will protect it from foreign a
 The 2015 deal had Iran on a good path. Iran had limited its uranium enrichment and relations were improving. Since then, every time the US or Israel has increased its hostility towards Iran, Iran has responded by accelerating its nuclear weapons program:
 
 * When the US left the 2015 deal in 2018, Iran responded by enriching uranium beyond the deal's limits
-* After sabotage of the Natanz plant, Iran started building a larger facilitiy deep inside a mountain
+* After sabotage of the Natanz plant, Iran started building a larger facility deep inside a mountain
 * After Iran's top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%.
 * After the 2021 sabotage of Natanz, Iran started enriching to 60%
 * After the 2025 strikes, Iran kept inspectors out of key sites.
@@ -67,13 +67,13 @@ The longer the war goes on, the greater its costs will be.
 
 ### Toppling a government by force has rarely led to a freer government
 
-President Trump said he wanted to topple Iran's rulers, but when a dictatorship is overthrown by force, the government that replaces it is usually another dictatorship, and often a civil war.
+President Trump said he wanted to topple Iran's rulers, but when a dictatorship is overthrown by force, the result is usually another dictatorship, and often civil war.
 
+```vis
 * **Outside force** Of 10 dictatorships removed by outside force from 1946 to 2010, only 2 were clearly more democratic than what came before, when judged ten years later.
 * **Coups and invasions** Dictatorships ended by coups and civil wars were usually worse than what came before
 * **From within** When authoritarian governments were replaced by something better, it was usually thorugh electionns or reforms by insiders.
-
-[Get rid of these bullets and put them in the vis instead.]
+```
 
 ### So the US should end the war and lift the blockade, deal or no deal
 
