@@ -1,6 +1,5 @@
 ---
 name: Force was and is necessary
-draft: ai
 ---
 The strikes were necessary in order to stop Iran getting nuclear weapons. Pressure must continue until we are confident that Iran will never have nuclear weapons.
 
