@@ -108,9 +108,9 @@ cards:
 
   - heading: Iran has attacked Israel, Gulf states, US troops and civilians abroad
     visual:
-      cite: "#chart-deaths-in-attacks-by-iran/iran-attacks-across-countries"
-      kind: barChart
-      title: Deaths in attacks by Iran or groups it backs
+      cite: "#chart-where-iran-has-attacked/attacks-and-plots-worldwide,armed-groups-across-the-region"
+      kind: map
+      title: Where Iran or groups it backs have attacked
     citations:
       - phrase: The US calls Iran the world's leading state sponsor of terrorism
         quotes:
