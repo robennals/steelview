@@ -78,6 +78,10 @@ sources:
   - reuters-2026-iran-crude-exports-zero-october
   - middle-east-monitor-2026-1-billion-of-fuel-past-blockade
   - iran-international-2025-products-a-third-of-oil-income
+  - iran-international-2026-china-deliveries-halved
+derivedFigures:
+  # 14 July to 2 December 2026 is 141 days.
+  - {method: fall-from-yearly-percent, figure: '95%', amount: '$1 billion', yearly: '$48 billion', days: 141, decimals: 0}
 series:
   title: "Iran's oil exports"
   subtitle: 'Barrels a day, 2018 to November 2026, as two tanker trackers count them'
@@ -148,6 +152,10 @@ The pandemic's slump in demand, as well as sanctions, held Iran's oil down in 20
 
 The buyers were mostly small Chinese "teapot" refineries, supplied by a "shadow fleet" of tankers that switched cargoes at sea and relabelled the oil, most often as "Malaysian blend", the US Treasury says. [7](#source-iran-oil-exports-2026-7) Critics in Congress accused the Biden administration of not enforcing the sanctions, which it denied. [8](#source-iran-oil-exports-2026-8)
 
-### Some fuels still get past the blockade, worth a small part of what Iran earned before {#iran-oil-exports-2026--fuels-still-get-out}
+### The blockade cut the value of Iran's oil exports by around 95%, though some fuels still get out {#iran-oil-exports-2026--fuels-still-get-out}
 
 Fuels such as naphtha and bottled gas brought in about a third of Iran's oil income before the war. [77](#source-iran-oil-exports-2026-77) Kpler counted more than 180 cargoes of fuels and petrochemicals that got past the blockade by early December 2026, worth about $1 billion. Iran's crude alone earned $48 billion in 2025. [76](#source-iran-oil-exports-2026-76)
+
+The 95% is our own estimate. It compares that $1 billion, earned from 14 July to 2 December 2026, with what crude alone earned over the same number of days in 2025. Counting 2025's fuels too would make the fall slightly larger.
+
+Iran's income fell more slowly than its exports, because it could still sell oil that was already past the blockade. Deliveries to China from June to September averaged less than half their level from January to May. [78](#source-iran-oil-exports-2026-78)

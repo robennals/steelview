@@ -566,7 +566,9 @@ advisory for now: it lists untraced values and exits 0, and
 `pnpm check:figures --strict-values` fails on them.
 
 **Derived figures: quote the inputs and document the calculation.**
-`derivedFigures` supports `ratio-percent`, `complement-percent` and `series-mean`.
+`derivedFigures` supports `ratio-percent`, `complement-percent`, `series-mean` and
+`fall-from-yearly-percent` (an `amount` over some `days`, against the same days'
+share of an earlier `yearly` figure).
 The audit checks the arithmetic and inputs; a derivation whose input is not in
 the chart's quotes is reported as an unmatched figure (and the prose using it
 is unmatched too), while a wrong result fails outright. Readers should be able to reproduce

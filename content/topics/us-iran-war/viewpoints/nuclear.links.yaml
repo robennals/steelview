@@ -252,6 +252,22 @@ cards:
     citations:
       - phrase: When states have given up nuclear weapons in the past
         href: "#chart-what-ended-nuclear-programmes/most-stopped-when-safe-forced-or-replaced"
+      - phrase: The only country to have given up a nuclear program due to sanctions and negotiations alone is Libya
+        href: "#chart-what-ended-nuclear-programmes/libya-took-a-deal-after-long-sanctions"
+      - phrase: Iran sees Libya as a cautionary tale
+        claim: Iran's Supreme Leader in 2011 faulted Gaddafi for handing over Libya's nuclear facilities.
+        quotes:
+          - id: leader-2011-khamenei-faults-gaddafi-for-giving-up-nuclear
+            highlight: the conduct of Qaddafi on Libya, like delivering the nuclear facilities of that country to the Americans in confrontation with the baseless threats and minute promises of the west, were among the moves that hurt the pride of the peoples.
+          - id: wilson-2017-libya-gaddafi-toppled-after-disarming
+            highlight: Iranian officials have made similar statements.
+      - phrase: overthrown with NATO help
+        claim: Western powers backed the 2011 uprising that toppled Gaddafi, and NATO led the military operation.
+        quotes:
+          - id: wilson-2017-libya-gaddafi-toppled-after-disarming
+            highlight: a popular uprising backed by Western powers toppled the Gaddafi regime
+          - id: nato-2011-operation-in-libya
+            highlight: a coalition of NATO Allies and partners began enforcing an arms embargo, maintaining a no-fly zone
       - phrase: those relationships are not close enough
         claim: Neither Russia nor China is committed to defending Iran.
         quotes:
@@ -259,27 +275,12 @@ cards:
             highlight: It also shows that the Kremlin remains unwilling to come to Iran’s aid if it is attacked by either the United States or Israel.
           - id: brookings-2026-china-no-obligation-to-defend-iran
             highlight: above any sense of obligation to come to Iran’s defense
-      - phrase: Ukraine was invaded after giving up its nuclear weapons
-        claim: Ukraine gave up its warheads by 1996, and Russia invaded it in 2022.
-        quotes:
-          - id: aca-2022-ukraine-gave-up-warheads-for-aid-and-assurances
-            highlight:
-              - By 1996, Ukraine had returned all of its nuclear warheads to Russia in exchange for economic aid and security assurances
-              - "February 24, 2022: Russia began a large-scale military attack and invasion of Ukraine"
-      - phrase: countries have become more wary of giving up their weapons
-        claim: An Iranian general, among others, has pointed to Ukraine as a warning against giving up nuclear weapons.
-        quotes:
-          - id: hudson-2024-ukraine-lesson-no-state-will-disarm
-            highlight:
-              - Ukraine’s experience has underscored the risks of disarmament.
-              - This lesson will not be lost on other countries.
-          - id: atlantic-council-2022-iran-hardliners-cite-ukraine-disarmament
-            highlight: They [Ukraine] dismantled their nuclear deterrent and faced this crisis.
     verification:
-      status: verified
-      textHash: "ad9c844ba5ed"
+      status: problems
+      textHash: "7469fa422c9b"
       checkedAt: 2026-12-31
       notes:
+        - '"Alone" is contradicted by the study of Libya the chart cites: "U.S. credibility on the use of force was a factor" (international-security-2005-libya-coercion-and-self-interest). Without "alone" the sentence holds.'
         - 'Visual, at the editor''s direction (31 December): Ukraine, Belarus and Kazakhstan now count under new rulers, because the fall of the Soviet Union replaced theirs. That makes 11 of 13 cases that fit the text''s three routes: new rulers 6, US protection 3, force 2. Libya (sanctions, then a deal) and Yugoslavia (unknown) are the other two.'
 
   - heading: The blockade has cut off Iran's oil money, as sanctions never did
@@ -293,22 +294,20 @@ cards:
         quotes:
           - id: ofac-2026-teapots-shadow-fleet-malaysian-blend
             highlight: Iran relies on a “shadow fleet” of tankers to supply its oil to teapot refineries in China.
-      - phrase: Since July 2026 Iran has exported no crude oil
-        claim: Since the US blockade resumed in July 2026, Iran has exported no crude oil past it.
-        quotes:
-          - id: uani-2026-iran-exports-september-november
-            highlight: Since the blockade’s reinstatement in July 2026, the Iranian regime has been completely prevented from exporting crude oil, managing only limited shipments of LPG, naphtha, methanol, and other refined products.
+      - phrase: Since July 2026 Iran's total oil income has fallen by 95%
+        href: "#chart-iran-oil-exports-2026/fuels-still-get-out"
       - phrase: the pressure on Iran will be enough
         claim: Two US research groups judge that the first US blockade was critical to getting Iran to sign the June 2026 agreement.
         quotes:
           - id: isw-2026-blockade-resumes-helped-secure-mou
             highlight: was critical to securing the MoU
     verification:
-      status: verified
-      textHash: "aaddf1eeb92f"
+      status: problems
+      textHash: "408c6eca9d94"
       checkedAt: 2026-12-31
       notes:
-        - 'Refined fuels brought in about a third of Iran''s oil income before the war, and some still get out: about $1 billion worth from 14 July to early December 2026. That is roughly 5% of what Iran''s oil earned over the same length of time in 2025 (crude $48 billion a year, plus fuels at about a third of the total). So the heading holds, but "no crude oil" alone doesn''t tell the reader. The chart now does.'
+        - '"Oil income has fallen by 95%" should be about the value of oil exports. Iran went on earning from oil already past the blockade: deliveries to China from June to September were still a little under half their earlier level. The 95% is also our own estimate, so it needs "around".'
+        - 'Refined fuels brought in about a third of Iran''s oil income before the war, and some still get out: about $1 billion worth from 14 July to early December 2026. That is roughly 5% of what Iran''s oil earned over the same length of time in 2025 (crude $48 billion a year, plus fuels at about a third of the total). So the heading holds.'
         - 'The figure for the leak is the Wall Street Journal''s, read through Middle East Monitor.'
 
   - heading: So we should do what is needed to end Iran's nuclear program
