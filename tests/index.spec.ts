@@ -62,17 +62,17 @@ test('the topics are listed newest first', async ({ page }) => {
   expect(dates).toEqual([...dates].sort().reverse());
 });
 
-// The first topic is us-iran-war, whose carousel has five charts.
+// The first topic is us-iran-war, whose carousel has four charts.
 test('the first topic starts open and its carousel steps through the charts', async ({ page }) => {
   await page.goto('/');
   await expect(rows(page).first()).toHaveAttribute('data-open', 'true');
   await expect(rows(page).nth(1)).not.toHaveAttribute('data-open', 'true');
   const carousel = rows(page).first().locator('.sv-carousel');
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 5');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 4');
   await carousel.getByRole('button', { name: 'Next chart' }).click();
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('2 / 5');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('2 / 4');
   await carousel.locator('.sv-carousel__strip').press('ArrowLeft');
-  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 5');
+  await expect(carousel.locator('.sv-carousel__count')).toContainText('1 / 4');
 });
 
 test('on a phone an open row leaves out its viewpoints, and its carousel is only as tall as the chart showing', async ({ page }) => {
@@ -88,7 +88,7 @@ test('on a phone an open row leaves out its viewpoints, and its carousel is only
   const heights = new Set<number>();
   for (let n = 1; n <= 4; n++) {
     if (n > 1) await carousel.getByRole('button', { name: 'Next chart' }).click();
-    await expect(carousel.locator('.sv-carousel__count')).toContainText(`${n} / 5`);
+    await expect(carousel.locator('.sv-carousel__count')).toContainText(`${n} / 4`);
     const slide = carousel.locator('.sv-carousel__slide').nth(n - 1);
     const height = await slide.evaluate(el => el.getBoundingClientRect().height);
     await expect.poll(() => strip.evaluate(el => el.getBoundingClientRect().height)).toBeCloseTo(height, 0);

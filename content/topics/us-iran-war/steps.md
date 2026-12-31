@@ -54,7 +54,7 @@ File: `viewpoints/stay-out.md` (new)
 
 ## Guide Iran to reform
 
-File: `viewpoints/regime-change.md` (replaces "Stand with Iranians")
+File: `extra-viewpoints/regime-change.md` (set aside: not on the topic page)
 
 1. Iran's rulers are among the world's harshest, and run the country worse than most dictatorships.
 2. Iran was governed better a decade ago, under the same system.
