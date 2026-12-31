@@ -10,13 +10,13 @@ word for word.
 File: `viewpoints/nuclear.md`
 
 1. Before the 2025 strikes, Iran was days from bomb-grade uranium.
-2. Iran has attacked Israel, Gulf states, US troops and civilians abroad.
+2. Iran is the biggest state sponsor of terror.
 3. A bomb would let Iran attack with less fear of being hit back.
-4. No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuilding.
-5. Sanctions and deals slowed Iran, but never made it stop enriching.
+4. Iran may still have its 60% uranium, and is rebuilding its program.
+5. Sanctions are not enough.
 6. Iran is unlikely to give up its nuclear program unless forced.
 7. The blockade has cut off Iran's oil money, as sanctions never did.
-8. So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone.
+8. So we should do what is needed to end Iran's nuclear program.
 
 ## Strikes made things worse; leave now
 
