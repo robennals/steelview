@@ -57,16 +57,16 @@ position:
       url: "https://www.thenation.com/article/politics/us-military-bases-middle-east-iran-war-foreign-policy-withdrawal/"
       words: "we should demand an end to US bases in the Middle East as part of ending the conflict"
       differs: "Also wants US bases in the Middle East closed."
-  textHash: "6fa893327e41"
+  textHash: "7f45f2fdf5bb"
 summary:
   verification:
     status: verified
-    textHash: "b1e2f7997754"
+    textHash: "c224c9240e87"
     checkedAt: 2026-12-31
     notes:
       - 'Rewritten by the editor (30 December). Each claim is carried by a card; the ask is the conclusion''s.'
 cards:
-  - heading: 'Iran''s program grew after every act of US aggression'
+  - heading: 'Iran''s program grew after every act of US or Israeli aggression'
     visual:
       cite: "#chart-irans-enriched-uranium-stock/enrichment-stepped-up-after-attacks,deal-era-compliance"
       kind: series
@@ -87,13 +87,15 @@ cards:
               - 'relations are clearly warming'
       - phrase: 'When the US left the 2015 deal in 2018'
         href: "#chart-irans-enriched-uranium-stock/breaches-after-us-exit"
-      - phrase: 'After sabotage of the Natanz plant, Iran built a larger'
-        claim: 'After sabotage at Natanz in 2020, Iran announced it was building a larger centrifuge hall.'
+      - phrase: 'After sabotage of the Natanz plant, Iran started building a larger'
+        claim: 'After sabotage at Natanz in July 2020, Iran started building a larger underground centrifuge plant in the mountains nearby.'
         quotes:
-          - id: aca-2023-attacks-and-enrichment-steps
+          - id: ap-2020-iran-started-building-underground-natanz-plant
             highlight:
-              - 'July 2, 2020: An explosion is reported at the Natanz enrichment facility.'
-              - '“due to the sabotage, it was decided to build a more modern, larger and more comprehensive hall.”'
+              - 'confirmed Iran has started building an underground centrifuge assembly plant after its previous one exploded in what Tehran called a sabotage attack'
+              - 'Tehran said it would build a new, more secure, structure in the mountains around the area'
+          - id: aca-2023-attacks-and-enrichment-steps
+            highlight: '“due to the sabotage, it was decided to build a more modern, larger and more comprehensive hall.”'
       - phrase: 'After Iran''s top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%'
         claim: 'After its top nuclear scientist was killed in 2020, Iran passed a law to enrich uranium to 20%.'
         quotes:
@@ -101,7 +103,7 @@ cards:
             highlight:
               - 'November 27, 2020: Iranian nuclear scientist Mohsen Fakhrizadeh is assassinated near Tehran.'
               - 'December 2, 2020: Iran''s Guardian Council approves legislation mandating the Atomic Energy Organization of Iran to increase enrichment levels to 20 percent'
-      - phrase: 'After the 2021 strikes on Natanz, Iran started enriching to 60%'
+      - phrase: 'After the 2021 sabotage of Natanz, Iran started enriching to 60%'
         claim: 'Two days after the April 2021 attack on Natanz, Iran began moving to 60% enrichment in response.'
         quotes:
           - id: aca-2023-attacks-and-enrichment-steps
@@ -115,18 +117,15 @@ cards:
             highlight:
               - 'refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
     verification:
-      status: problems
-      textHash: "3daebc737b45"
+      status: verified
+      textHash: "40ced77d471d"
       checkedAt: 2026-12-31
       notes:
-        - 'PROBLEM: "Iran has stopped enriching Uranium" is wrong. The 2015 deal capped enrichment at 3.67%; it did not stop it (aca-2025-jcpoa-limits-at-a-glance, iaea-2017-within-jcpoa-limits). For the same reason, after 2018 Iran went past the limits; it did not start enriching.'
-        - 'PROBLEM: the 2020 and 2021 attacks are widely attributed to Israel, and the White House said the US "was not involved in any manner" in the April 2021 one. "US aggression" and "every time US has increased its hostility" cover them only as "US and Israeli".'
-        - 'The heading says "grew", but US officials say enrichment has not resumed since the 2025 strikes; the last bullet shows Iran blocking inspectors, not growth. The source for the centrifuge hall says construction was announced, not finished.'
-        - 'US intelligence judged in March 2025 that Iran was not building a weapon, so "nuclear program" is safer than "nuclear weapons program".'
-        - 'The 2021 attack was sabotage of the power supply, not a strike from the air.'
-        - '"Iran wants nuclear weapons" is stated flatly. The evidence is one senior official and polling; allowed under the editors rule for strong claims.'
-        - 'The stock rose fast from mid-2019, before the 2020 attacks; the first bullet now covers that.'
-  - heading: 'The attacks ended a real have for peace'
+        - 'The editor keeps "grew" for 2025: sending inspectors out made the program more of a threat. US officials say enrichment has not resumed.'
+        - 'The editor keeps "nuclear weapons program": it is weapons the viewpoint worries about. US intelligence judged in March 2025 that Iran was not building one.'
+        - 'The new Natanz plant is the Pickaxe Mountain site; no evidence was found that it is finished, so the text says "started building".'
+        - 'The 2020 and 2021 attacks are widely attributed to Israel, which has not officially claimed them.'
+  - heading: 'The attacks ended a real hope for peace'
     visual:
       cite: "#quote-middle-east-eye-2026-busaidi-dismayed-deal-within-reach,al-jazeera-2026-peace-within-reach-zero-stockpile,iaea-2026-grossi-attended-geneva-talks"
       kind: quotes
@@ -170,7 +169,7 @@ cards:
               - 'Why shouldn’t we develop a nuclear weapon so that nobody can attack us?'
     verification:
       status: verified
-      textHash: "06e32fc02977"
+      textHash: "f60068d955ce"
       checkedAt: 2026-12-31
       notes:
         - '"The attacks were not necessary" is the viewpoint''s judgement.'
@@ -196,7 +195,7 @@ cards:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight:
               - 'alongside a sharp reorientation from anti-government to pro-government mobilization'
-      - phrase: 'The US strikes in February 2026 killed Iran''s Supreme Leader and much of its leadership'
+      - phrase: 'The US and Israeli strikes in February 2026 killed Iran''s Supreme Leader and much of its leadership'
         claim: 'The US and Israeli strikes of February 2026 killed Iran''s Supreme Leader and much of its leadership.'
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
@@ -208,6 +207,11 @@ cards:
           - id: ap-2026-iran-leadership-coalesced-around-generals
             highlight:
               - 'After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.'
+      - phrase: 'the main consequence of the Supreme Leader''s death has been the empowerment of the Iranian Revolutionary Guards'
+        claim: 'In March 2026 an expert on Iran judged that the main consequence of Khamenei''s death had been to empower the Revolutionary Guards.'
+        quotes:
+          - id: ostovar-2026-military-state-most-likely-future
+            highlight: 'But so far, its main consequence has been the empowerment of the IRGC.'
       - phrase: 'President Pezeshkian still argues for a deal'
         claim: 'In August 2026 President Pezeshkian was still calling for a negotiated end to the war.'
         quotes:
@@ -215,13 +219,12 @@ cards:
             highlight:
               - 'President Masoud Pezeshkian is one of the most prominent voices still calling for a negotiated solution.'
     verification:
-      status: problems
-      textHash: "7cc6cdbfd5ee"
+      status: verified
+      textHash: "fd24d22c492f"
       checkedAt: 2026-12-31
       notes:
-        - 'PROBLEM: the expert quotation changes the source. Ostovar wrote "its main consequence has been the empowerment of the IRGC", and "its" is Khamenei''s death, not the war. The strikes killed Khamenei, so the point stands once the wording is fixed. No citation is attached until then.'
-        - 'The rally sentence is general; its evidence is about Iran. The NBER study is a working paper. Gallup found approval of Iran''s leaders at a record-low 34% in August-September 2026, so the rally did not make them popular.'
-        - 'Israel took part in the February strikes; the text names only the US.'
+        - 'The rally sentence is general; its evidence is about Iran, from an NBER working paper. Gallup found approval of Iran''s leaders at a record-low 34% in August-September 2026.'
+        - '"Its" in the Ostovar quote is Khamenei''s death. The text paraphrases him, with the Guards'' name spelled out because IRGC is not defined.'
   - heading: 'The war gave Iran''s rulers cover to crush dissent'
     visual:
       cite: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began,other-political-executions-rose-too"
@@ -234,8 +237,8 @@ cards:
           - id: amnesty-2025-20000-arrested-after-june-war
             highlight:
               - 'heavy punishments, including the death penalty, awaited people who he said “had cooperated with Israel.”'
-      - phrase: 'In the first three months after the war started, Iran killed 37 people for political crimes, up from 0-4 a month before'
-        claim: 'HRANA recorded 0 to 4 political and security-related executions a month from October 2025 to February 2026, and 37 in March to May 2026.'
+      - phrase: 'In the first three months after the war started, Iran killed 37 people for political crimes, up from 6 in the five months before'
+        claim: 'HRANA recorded 6 political and security-related executions from October 2025 to February 2026, and 37 in March to May 2026.'
         quotes:
           - id: hrana-2026-executions-by-month
             highlight:
@@ -245,14 +248,7 @@ cards:
               - 'March 2026 | 8'
               - 'April 2026 | 14'
               - 'May 2026 | 15'
-      - phrase: 'Executions for spying rose from 5 in 2024 to 13 in 2025'
-        claim: 'IHRNGO counted 5 executions for spying for Israel in 2024 and at least 13 on espionage-related charges in 2025.'
-        quotes:
-          - id: ihrngo-2026-security-and-spying-executions-2019-2025
-            highlight:
-              - 'five people in 2024 on charges of espionage and collusion with Israel'
-              - 'In 2025, at least 13 people were executed on espionage-related charges.'
-      - phrase: 'Iran did kill thousands of protestors in January'
+      - phrase: 'Iran did kill thousands of protesters in January'
         claim: 'Iran''s security forces killed thousands of protesters in the crackdown of December 2025 to February 2026.'
         quotes:
           - id: hrana-2026-protest-crackdown-deaths
@@ -262,12 +258,11 @@ cards:
         href: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began"
     verification:
       status: verified
-      textHash: "f90956529e62"
+      textHash: "9f1ca5e76169"
       checkedAt: 2026-12-31
       notes:
-        - '37 is a three-month total set beside a monthly range; like for like it is 37 against 6 in the five months before.'
-        - 'The 2024-2025 spying figures concern the June 2025 war, not the one that began in February 2026; 11 of the 13 came during or after it. The text does not say so.'
         - 'About half the rise in political executions is January protesters, arrested before the war; none was hanged before it began.'
+        - 'The 2024-2025 spying figures were cut by the editor: they belong to the June 2025 war.'
   - heading: 'Iran closed the Strait of Hormuz only once the war began'
     visual:
       cite: "#chart-hormuz-transits-series/traffic-held-through-2025-strikes,hormuz-traffic-near-zero"
@@ -296,11 +291,11 @@ cards:
             highlight:
               - 'Mohammad Bagher Zolghadr, secretary of Iran’s Supreme National Security Council, said Saturday the strategically important waterway would remain closed until Washington "corrects its behavior."'
     verification:
-      status: problems
-      textHash: "f96a6d2e0a4f"
+      status: verified
+      textHash: "31a33d38166f"
       checkedAt: 2026-12-31
       notes:
-        - 'PROBLEM: "peacefully for years" is not true as written. Iran seized ships there before the war, including the British-flagged Stena Impero in July 2019. The chart shows traffic itself carried on.'
+        - 'Iran seized single ships before the war, including the British-flagged Stena Impero in July 2019; the strait stayed open to traffic, as the chart shows.'
   - heading: 'The war has cost 25 American lives and $47 billion so far'
     visual:
       cite: "#chart-war-costs-to-americans/lives-and-billions"
@@ -313,7 +308,7 @@ cards:
           - id: ap-2026-war-cost-47-billion
             highlight:
               - 'The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.'
-      - phrase: 'led to the deaths of 25 US soldiers'
+      - phrase: 'led to the deaths of 25 US service members'
         claim: 'By 21 December 2026 the Defense Department recorded 25 US deaths in the Iran war.'
         quotes:
           - id: dod-2026-us-casualties-by-category-december
@@ -342,7 +337,7 @@ cards:
               - 'an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.'
     verification:
       status: verified
-      textHash: "020f17cfe2c8"
+      textHash: "697784c0134e"
       checkedAt: 2026-12-31
       notes:
         - 'The 25 are service members of all branches, not only soldiers; 14 deaths were non-hostile.'
@@ -353,24 +348,30 @@ cards:
       kind: barChart
       title: 'What followed the fall of a dictatorship'
     citations:
-      - phrase: 'President Trump says he wants to topple Iran''s rulers'
+      - phrase: 'and often a civil war'
+        claim: 'A study of 120 governments replaced by foreign powers found that a third of the countries fell into civil war within ten years.'
+        quotes:
+          - id: h-diplo-2025-regime-change-often-civil-war
+            highlight:
+              - 'Marshaling a new dataset of 120 cases of FIRC (1816–2008)'
+              - 'One-third of all FIRCs descend into civil war in the first post-intervention decade'
+      - phrase: 'President Trump said he wanted to topple Iran''s rulers'
         claim: 'As the war began in February 2026, President Trump told Iranians to take over their government.'
         quotes:
           - id: pbs-2026-trump-take-over-your-government
             highlight:
               - 'When we are finished, take over your government.'
     verification:
-      status: problems
-      textHash: "2959b6928f56"
+      status: verified
+      textHash: "33740e091863"
       checkedAt: 2026-12-31
       notes:
-        - 'PROBLEM: "the government that replaces it is usually worse" is contradicted by the chart''s own data. Steelview calculation (30 December; V-Dem electoral democracy index, year before the fall against ten years after): higher after 9 of 10 foreign invasions or impositions and 14 of 17 civil wars; lower after 44 of 73 coups. "Rarely much freer" is what the data show.'
-        - 'The editor''s three bullets moved into the chart, as asked, as the observation elections-and-reforms-beat-force. The second bullet ("usually worse than what came before") was corrected there to the count of clearly better outcomes, 5 of 91.'
-        - 'The President said in April that regime change "has occurred", so "says he wants" fits February better than December.'
+        - '"Usually another dictatorship": 90 of the 104 dictatorships on the chart ended by foreign force, civil war or coup were not followed by a democracy, by GWF''s coding (6 of 10, 14 of 17, 70 of 77).'
+        - 'The civil-war study covers governments replaced by foreign powers, not coups.'
   - heading: 'So the US should end the war and lift the blockade, deal or no deal'
     verification:
       status: verified
-      textHash: "a7c5a304f645"
+      textHash: "e1fa88142f59"
       checkedAt: 2026-12-31
       notes:
         - '"Every time the US has increased pressure" sits badly with card 1: the 2015 deal followed heavy sanctions. "Since 2018" would settle it.'

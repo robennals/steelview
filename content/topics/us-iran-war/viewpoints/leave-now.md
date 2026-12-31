@@ -1,21 +1,21 @@
 ---
 name: Strikes made things worse; leave now
 ---
-The US conflict with Iran has only made things worse. We should end the war now and end the blocade, even if Iran offers nothing in return.
+The US conflict with Iran has only made things worse. We should end the war now and end the blockade, even if Iran offers nothing in return.
 
 ### Iran's program grew after every act of US or Israeli aggression
 
-Iran wants nuclear weapons because it thinks they will protect it from foreign agression. 
+Iran wants nuclear weapons because it thinks they will protect it from foreign aggression. 
 
-The 2015 deal had Iran on a good path. Iran had limited its uranium enrichment and relations were improving. Since then, every time US or Israel has increased its hostility towards Iran, Iran has responded by accellerating its nuclear weapons program:
+The 2015 deal had Iran on a good path. Iran had limited its uranium enrichment and relations were improving. Since then, every time the US or Israel has increased its hostility towards Iran, Iran has responded by accelerating its nuclear weapons program:
 
-* When the US left the 2015 deal in 2018, Iran repsonded by enriching uranium beyond the deal's limits
+* When the US left the 2015 deal in 2018, Iran responded by enriching uranium beyond the deal's limits
 * After sabotage of the Natanz plant, Iran started building a larger facilitiy deep inside a mountain
 * After Iran's top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%.
 * After the 2021 sabotage of Natanz, Iran started enriching to 60%
 * After the 2025 strikes, Iran kept inspectors out of key sites.
 
-If we want Iran to limit it's nuclear weapons program, we need to make peace, not threats.
+If we want Iran to limit its nuclear weapons program, we need to make peace, not threats.
 
 
 ### The attacks ended a real hope for peace
@@ -31,13 +31,13 @@ The attacks were not necessary, and made it more, not less, likely that Iran wou
 
 ### The war shifted power to Iran's generals and hardest-line clerics
 
-When a country is attacked, its population typically respods by rallying around the flag, calling for a strong response, and distrusting moderates.
+When a country is attacked, its population typically responds by rallying around the flag, calling for a strong response, and distrusting moderates.
 
-The US and Israeli strikes in February 2026 killed Iran's Supreme Leader and much of its leadership. Imagine the response in the US if Iran had killed the president and killed many of it's senators.
+The US and Israeli strikes in February 2026 killed Iran's Supreme Leader and much of its leadership. Imagine the response in the US if Iran had killed the president and killed many of its senators.
 
-By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consquencee of the Supreme Leader's death has been the empowerment of the Iranian Revolutionary Guards.
+By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consequence of the Supreme Leader's death has been the empowerment of the Iranian Revolutionary Guards.
 
-President Pezeshkian still argues for a deal, but the more the US scares Iranians, the harder if will be for him to convince his country to agree to one.
+President Pezeshkian still argues for a deal, but the more the US scares Iranians, the harder it will be for him to convince his country to agree to one.
 
 
 ### The war gave Iran's rulers cover to crush dissent
@@ -46,16 +46,16 @@ War empowers hard line leaders to crush their opponents by labelling them as sup
 
 In the first three months after the war started, Iran killed 37 people for political crimes, up from 6 in the five months before. 
 
-Iran did kill thousands of protestors in January, but the executions associated with those protests only happened after the war started.
+Iran did kill thousands of protesters in January, but the executions associated with those protests only happened after the war started.
 
 
 ### Iran closed the Strait of Hormuz only once the war began
 
-A fifth of the world's oil passes through the Straight of Hormuz, making it one of the most important shipping routes in the world.
+A fifth of the world's oil passes through the Strait of Hormuz, making it one of the most important shipping routes in the world.
 
-Iran had kept the straight open for years, even during the 2025 strikes, but chose to attack ships passing through in response to the war.
+Iran had kept the strait open for years, even during the 2025 strikes, but chose to attack ships passing through in response to the war.
 
-Iran's security council says the straight will stay closed until the US "corrects its behavior".
+Iran's security council says the strait will stay closed until the US "corrects its behavior".
 
 
 ### The war has cost 25 American lives and $47 billion so far

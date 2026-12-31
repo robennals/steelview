@@ -2486,6 +2486,21 @@ A viewpoint is two files beside each other in `viewpoints/`:
   the cards cite what it claims and its check records that they do. The
   format is in `lib/content/viewpoint-links.ts`.
 
+**The editor can direct a card's visual from the text file**, in a `vis` block
+of as many lines as needed:
+
+````markdown
+```vis
+Show what followed each kind of ending: outside force, coups, elections.
+```
+````
+
+It is optional, and never shown on the page or counted as part of the text.
+The agent makes the card's visual show what the block asks for, or tells the
+editor why it can't, and leaves the block where it is. A figure in it is
+checked like any other before it goes on a chart. `pnpm show:card` prints it
+with the card.
+
 The loader joins the two, so the rest of this guide's "pills" and "links" are
 the citations in the links file, shown on the page as before. A citation whose
 phrase the text no longer contains renders as plain prose, and an edited

@@ -22,8 +22,8 @@ File: `viewpoints/nuclear.md`
 
 File: `viewpoints/leave-now.md` (replaces `america-first.md`, "Not our war")
 
-1. Iran's program grew after every act of US aggression.
-2. The attacks ended a real have for peace.
+1. Iran's program grew after every act of US or Israeli aggression.
+2. The attacks ended a real hope for peace.
 3. The war shifted power to Iran's generals and hardest-line clerics.
 4. The war gave Iran's rulers cover to crush dissent.
 5. Iran closed the Strait of Hormuz only once the war began.

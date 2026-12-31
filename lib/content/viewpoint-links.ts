@@ -166,12 +166,24 @@ export function passageHash(text: string): string {
 /** A viewpoint body's passages: the summary before its first `###` heading, then each card's heading and the text under it. */
 export type Passages = { summary: string; cards: Array<{ heading: string; text: string }> };
 
+/** A ```vis block: the editor's direction for a card's visual. It is never shown on the page. */
+const VIS_BLOCK = /^```vis[ \t]*\n([\s\S]*?)^```[ \t]*(?:\n+|$)/gm;
+
+/** The editor's directions for the visuals, each with the heading of the card it is in; one above the first card has none. */
+export function visDirections(body: string): Array<{ heading?: string; direction: string }> {
+  return [...body.matchAll(VIS_BLOCK)].map((match) => {
+    const before = body.slice(0, match.index).replace(VIS_BLOCK, '');
+    return { heading: splitPassages(before).cards.at(-1)?.heading, direction: match[1].trim() };
+  });
+}
+
 /**
- * Split a body at its `###` headings. Each card's `text` is everything after
+ * Split a body at its `###` headings, leaving out its ```vis blocks. Each card's `text` is everything after
  * its heading line, whitespace included, so `joinPassages` rebuilds the body
- * exactly.
+ * exactly, but for those blocks.
  */
-export function splitPassages(body: string): Passages {
+export function splitPassages(source: string): Passages {
+  const body = source.replace(VIS_BLOCK, '');
   // `split` drops the empty text before a heading on the first line, so a body that opens with one is given an empty summary.
   const [summary, ...chunks] = body.startsWith('### ') ? ['', ...body.split(/^(?=### )/m)] : body.split(/^(?=### )/m);
   return {
@@ -321,6 +333,7 @@ export function joinViewpoint(text: string, links: ViewpointLinks): JoinedViewpo
   };
 
   const passages = splitPassages(text);
+  if (/^```vis/m.test(joinPassages(passages))) linkErrors.push('has a ```vis block with no closing ``` line');
   const summary = passages.summary.trim();
   if (!summary) linkErrors.push('has no summary: write it before the first ### heading');
   const summaryProblem = verificationProblem(links.summary.verification, summary);

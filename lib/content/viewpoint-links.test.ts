@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cardText, citationKey, joinViewpoint, linkify, passageHash, positionHash, splitPassages, unlinkify, verificationProblem, viewpointLinksSchema } from './viewpoint-links';
+import { cardText, citationKey, joinViewpoint, linkify, passageHash, positionHash, splitPassages, unlinkify, verificationProblem, viewpointLinksSchema, visDirections } from './viewpoint-links';
 
 test('unlinkify and linkify round-trip a passage, counting which appearance of a phrase is cited', () => {
   const linked = 'ID is common. [ID](#quote-x) laws vary, and [laws vary](#quote-y) widely.';
@@ -138,4 +138,16 @@ test('a position needs a real holder, and a deviation needs the day it was appro
   assert.equal(viewpointLinksSchema.safeParse({ position }).success, true);
   assert.equal(viewpointLinksSchema.safeParse({ position: { ...position, holders: [] } }).success, false);
   assert.equal(viewpointLinksSchema.safeParse({ position: { ...position, approvedDeviations: [{ date: '2026', differs: 'a', approved: 'b' }] } }).success, false);
+});
+
+test('a ```vis block directs a card\'s visual, and is left out of its text and its check', () => {
+  const plain = 'Summary.\n\n### First\n\nOne.\n\n### Second\n\nTwo.';
+  const directed = plain.replace('One.\n\n', 'One.\n\n```vis\nShow three bars:\n\n### not a heading\n* force\n```\n\n');
+  assert.deepEqual(splitPassages(directed), splitPassages(plain));
+  assert.deepEqual(visDirections(directed), [{ heading: 'First', direction: 'Show three bars:\n\n### not a heading\n* force' }]);
+});
+
+test('a ```vis block that is never closed is reported', () => {
+  const { linkErrors } = joinViewpoint('Summary.\n\n### First\n\nOne.\n\n```vis\nShow three bars', viewpointLinksSchema.parse({ cards: [{ heading: 'First' }] }));
+  assert.deepEqual(linkErrors, ['has a ```vis block with no closing ``` line']);
 });
