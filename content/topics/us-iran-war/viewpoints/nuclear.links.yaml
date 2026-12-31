@@ -198,12 +198,10 @@ cards:
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235
       - phrase: buried in rubble
-        claim: Iran's foreign minister and the US defense secretary both say Iran's enriched uranium is buried.
+        claim: Iran's foreign minister says its enriched uranium is under the rubble of the 2025 strikes.
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
             highlight: the country’s enriched uranium is “under the rubble” created by the June 2025 attacks
-          - id: hegseth-2026-uranium-buried-and-watched
-            highlight: it's buried and we're watching it
       - phrase: The strikes likely destroyed the facilities
         claim: A year after the strikes, one institute found Iran had no identifiable route to weapons-grade uranium.
         quotes:
@@ -299,6 +297,7 @@ cards:
       textHash: "74ee9c87a2af"
       checkedAt: 2026-12-31
       notes:
+        - 'The Supreme Leader''s ban on nuclear talks is out of date. It was reported in June 2026; in September his military adviser said he had "left the government open to negotiations" (extra-quotes/national-2026-leader-adviser-says-talks-are-prudent), and Iran offered to dilute its 60% uranium. In October a senior Iranian official told Reuters that Iran would still show no flexibility over its nuclear program (extra-quotes/gulf-news-2026-iran-no-flexibility-on-nuclear), which would support the point better.'
         - "The text says states gave up weapons only in three ways. The card's own chart shows five more cases: Libya took a deal, Ukraine, Belarus and Kazakhstan handed back Soviet weapons, and nobody knows why Yugoslavia stopped. Eight of 13 fit. Most of the states also gave up a program, not weapons."
 
   - heading: The blockade has cut off Iran's oil money, as sanctions never did
