@@ -13,7 +13,7 @@ File: `viewpoints/nuclear.md`
 2. Iran is the biggest state sponsor of terror.
 3. A bomb would let Iran attack with less fear of being hit back.
 4. Iran may still have its 60% uranium, and is rebuilding its program.
-5. Sanctions are not enough.
+5. Sanctions and negotiations are not enough.
 6. Iran is unlikely to give up its nuclear program unless forced.
 7. The blockade has cut off Iran's oil money, as sanctions never did.
 8. So we should do what is needed to end Iran's nuclear program.

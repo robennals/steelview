@@ -201,7 +201,7 @@ test('a table with more columns than a phone has room for leaves the last out, a
 // stopped, with Iran named under the counts, and its timeline gives each state
 // a summary line that opens, with its detail and sources, when the row is selected.
 const ENDED = 'what-ended-nuclear-programmes';
-const LIBYA_SUMMARY = 'Gave up its program in 2003, after years of sanctions and a US offer to lift them.';
+const LIBYA_SUMMARY = 'Gave up its program in 2003, after 17 years of tightened US sanctions, seven under UN sanctions, and a US offer to lift its sanctions in return.';
 
 test('a collection of past cases is counted first, and each case opens to its summary in full', async ({ page }) => {
   await page.goto('/topics/us-iran-war');
@@ -227,7 +227,7 @@ test('a collection of past cases is counted first, and each case opens to its su
   expect(await summary.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
   const detail = libya.locator('.sv-row-detail__body');
   await expect(detail).toContainText('Gaddafi gave up');
-  await expect(detail.locator('.sv-periods__detail-sources a')).toHaveCount(1);
+  await expect(detail.locator('.sv-periods__detail-sources a')).toHaveCount(3);
 });
 
 test('the past cases\' table is one line a period that fits a phone, each row opening to its words in full', async ({ page }) => {

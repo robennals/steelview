@@ -76,6 +76,8 @@ sources:
   - gulf-news-2026-vortexa-kpler-may-exports
   - reuters-2026-iran-june-exports-640000-bpd
   - reuters-2026-iran-crude-exports-zero-october
+  - middle-east-monitor-2026-1-billion-of-fuel-past-blockade
+  - iran-international-2025-products-a-third-of-oil-income
 series:
   title: "Iran's oil exports"
   subtitle: 'Barrels a day, 2018 to November 2026, as two tanker trackers count them'
@@ -86,7 +88,7 @@ series:
     from: '2018-07'
     to: '2026-11'
     note: >-
-      Vortexa's figures for 2018 to 2025 are yearly averages, from the US Energy Information Administration's 2026 report, each drawn at July; its 2026 figures are monthly, as news reports quote them, and it published none we found for July to September. UANI began publishing its own monthly estimates with December 2020; it revises each month in the two posts after, and the latest figure is drawn. Its figures run above other trackers': for 2020 and 2021 Vortexa put Iran's exports at 343 and 808 thousand barrels a day. UANI counts a cargo when its tanker leaves Iranian waters, and since the blockade when it crosses the blockade line, not when it is loaded, which is why June 2026 jumps: tankers loaded during the first blockade all sailed when it lifted. From August 2026 the little that got out was LPG, methanol and other products, not crude.
+      Vortexa's figures for 2018 to 2025 are yearly averages, from the US Energy Information Administration's 2026 report, each drawn at July; its 2026 figures are monthly, as news reports quote them, and it published none we found for July to September. UANI began publishing its own monthly estimates with December 2020; it revises each month in the two posts after, and the latest figure is drawn. Its figures run above other trackers': for 2020 and 2021 Vortexa put Iran's exports at 343 and 808 thousand barrels a day. UANI counts a cargo when its tanker leaves Iranian waters, and since the blockade when it crosses the blockade line, not when it is loaded, which is why June 2026 jumps: tankers loaded during the first blockade all sailed when it lifted. From August 2026 the little UANI saw get out was LPG, methanol and other products, not crude. Other trackers count more: Kpler found over 180 cargoes of fuels and petrochemicals, worth about $1 billion, that got past the blockade by early December 2026. Vortexa's figures are for crude, not fuels.
   focus:
     from: '2025-07'
     label: 'Since July 2025'
@@ -128,6 +130,7 @@ series:
 observationMarks:
   iranian-exports-collapsed: {lines: ["UANI", "Vortexa"], from: "2026-04", to: "2026-11", at: "2026-05"}
   sanctions-left-a-trickle: {lines: ["UANI", "Vortexa"], from: "2020-12", to: "2026-02", at: "2025-10"}
+  fuels-still-get-out: {lines: ["UANI", "Vortexa"], from: "2026-07", to: "2026-11", at: "2026-10"}
 ---
 ## Observations {#iran-oil-exports-2026--observations-iran-oil-exports-monthly}
 
@@ -144,3 +147,7 @@ Vortexa, a shipping-data firm, counts the same fall: about 2.08 million barrels 
 The pandemic's slump in demand, as well as sanctions, held Iran's oil down in 2020. [9](#source-iran-oil-exports-2026-9) From December 2020, with every US sanction still in place, UANI's count rose from 973,100 barrels a day to 2,351,604 in October 2025. [10](#source-iran-oil-exports-2026-10) [61](#source-iran-oil-exports-2026-61) Vortexa's yearly averages rose too, from 343 thousand barrels a day in 2020 to 1.58 million in 2025. [3](#source-iran-oil-exports-2026-3)
 
 The buyers were mostly small Chinese "teapot" refineries, supplied by a "shadow fleet" of tankers that switched cargoes at sea and relabelled the oil, most often as "Malaysian blend", the US Treasury says. [7](#source-iran-oil-exports-2026-7) Critics in Congress accused the Biden administration of not enforcing the sanctions, which it denied. [8](#source-iran-oil-exports-2026-8)
+
+### Some fuels still get past the blockade, worth a small part of what Iran earned before {#iran-oil-exports-2026--fuels-still-get-out}
+
+Fuels such as naphtha and bottled gas brought in about a third of Iran's oil income before the war. [77](#source-iran-oil-exports-2026-77) Kpler counted more than 180 cargoes of fuels and petrochemicals that got past the blockade by early December 2026, worth about $1 billion. Iran's crude alone earned $48 billion in 2025. [76](#source-iran-oil-exports-2026-76)
