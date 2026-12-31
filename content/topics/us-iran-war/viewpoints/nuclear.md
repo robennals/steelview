@@ -2,76 +2,74 @@
 name: Force was and is necessary
 draft: ai
 ---
-Iran came within days of bomb-grade uranium, and it has attacked its neighbors and Americans for decades. Strikes have stopped it for now. Its rulers are unlikely to give up the program unless forced. So the US should keep up the pressure and strike again if Iran rebuilds. It should also help Iranians who want their rulers gone.
+The strikes were necessary in order to stop Iran getting nuclear weapons. Pressure must continue until we are confident that Iran will never have nuclear weapons.
 
 ### Before the 2025 strikes, Iran was days from bomb-grade uranium
 
-A nuclear bomb needs uranium enriched to about 90%. By 2025 Iran was enriching uranium to 60%, and no other country without nuclear weapons was doing that. Going from 60% to 90% takes little extra work.
+The hardest part of creating a nuclear weapon is obtaining uranium enriched to 90%. Iran had enriched its uranium to 60% and gaing from 60% to 90% takes little effort. No other country without nuclear weapons has uranium at 60% and there is no peaceful use for having that material.
 
-By May 2025 US military intelligence judged that Iran could probably make enough for one bomb in less than a week.
+By May 2025 Iran could probably have produced enough material for a bomb in less than a week and the US had no reasonable alternative but to strike.
 
-Yes, US intelligence and UN inspectors found no sign in 2025 that Iran was building a bomb. But US intelligence said the pressure to build one had probably grown. A week leaves little time to act.
+If we could go back in time, it is possble that we could have avoided this situation by preserving the 2015 agreement, but the reality on the ground in 2025 was that urgent action was needed to prevent Iran having a bomb.
 
-### Iran has attacked Israel, Gulf states, US troops and civilians abroad
 
-The US calls Iran the world's leading state sponsor of terrorism.
+### Iran is the biggest state sponsor of terror
 
-- **US troops.** The Pentagon says Iran-backed militants killed at least 603 Americans in Iraq.
-- **Civilians abroad.** An Argentine court found that Iran sponsored two bombings in Buenos Aires. People working for Iran have plotted to bomb a rally near Paris and to kill a journalist in New York.
-- **Its neighbors.** Iranian missiles killed 31 people in Israel in 2025. In 2026 Iran fired more than 6,700 drones and missiles at the Gulf Arab states.
+Iran is sponsors more terrorist activity than any other country. Iran sponsors and arms multiple terrorist groups, including the Houthis, Hezbollah, Hammas, and Assad's government in Syria. Over the last 20 years, Iran has been conducted or plotted attacks in at least 38 countries.
 
-Israel and the US struck Iran first in both wars. But Iran's missiles hit crowded areas and a hospital, and the UN Security Council condemned its attacks on the Gulf.
 
 ### A bomb would let Iran attack with less fear of being hit back
 
-A bomb would shield Iran while it went on attacking others. RAND is a research group that works for the US government. Its researchers judged that a nuclear-armed Iran could deter the US from "reacting forcefully" to it. Iran could then use terror and subversion "even more aggressively" than before.
+Iran's government has shown that it cares more about spreading Islamic revolution than the welfare of it's people. If Iran had nuclear weapons, it might very well use them, even if that put its people at risk of retaliation.
 
-Pakistan shows how this works. One study found that its bomb shielded it from all-out retaliation by India, and that this encouraged it to act more aggressively.
+Even if Iran didn't use it's nuclear weapons, the fact that Iran *could* use nuclear weapons would make other countries more reluctant to use force the retrain Iran, and thus make Iran more likely to conduct terrorist attacks on other countries.
 
-A later RAND study found "substantial evidence" that a bomb would not greatly embolden Iran. But Iran already attacks other countries without one. A bomb would lower the price it pays for doing so.
 
-### No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuilding
+### Iran may still have its 60% uranium, and is rebuilding its program
 
-Iran held 440.9 kg of uranium enriched to 60% before the 2025 strikes. In September 2026 UN inspectors said they could give no information on its size or whereabouts.
+No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuilding
 
-US officials say it is buried and watched. But the head of the UN's nuclear agency has said that less than 70% of it is in the tunnels at Isfahan.
+Prior to the 2025 strikes, Iran held 440kg of 60% refined Uranium. We hope that that material is buried in rubble, but we cannot know that for sure unless we can inspect the site directly.
 
-Iran's president vowed in November 2025 to rebuild the nuclear sites "with greater strength". Satellite images show more building in 2026 at Iran's Pickaxe Mountain site than in any of the six years before.
+To make a bomb, Iran needs to further refine that uranium to 90%. The strikes likely destroyed the facilities that Iran needed to do that, but Iran has expressed a desire to rebuild those facilities as quickly as possible and satellite images suggest that is indeed happening.
 
-Officials say Iran hasn't started enriching again. But a scholar who favors a deal judges that Iran is "rapidly rebuilding" to make its program harder to attack.
+The strikes slowed down Iran's nuclear program, but Iran will still likely obtain nuclear weapons unless we do something to prevent them.
 
-### Sanctions and deals slowed Iran, but never made it stop enriching
 
-Sanctions rarely end a nuclear program once it has started. One study found they did so in only three of 22 cases. Under UN sanctions Iran's stock of enriched uranium grew almost a hundredfold from 2007 to 2013.
+### Sanctions are not enough
 
-The 2015 deal worked better. Iran's stock of enriched uranium stayed under the deal's limit until about a year after the US left it in 2018.
+History tells us that sanctions alone rarely stop a nuclear weapons program.  
 
-But the deal let Iran keep enriching. Its cap on enrichment would have ended after 15 years. President Obama said the time Iran needed to make bomb-grade uranium would then have "shrunk almost down to zero".
+The 2015 Iran slowed Iran down, but Iran was still enriching and even that cap would have ended after 15 years. Even Barack Obama admitted that, once the 2015 deal ended in 2030, Iran would be close to having enough material for a nuclear weapon.
 
-The agreement Iran signed in June 2026 broke down within a month. It got inspectors into none of Iran's enrichment plants.
+It is not sufficient to merely slow Iran's weapons progrem. We need to end it. 
+
 
 ### Iran is unlikely to give up its nuclear program unless forced
 
-Most states that gave up the bomb did so in one of three ways. Their rulers felt safe, under US protection or with a deal worth taking. Or force took the bomb away. Or their rulers changed or were about to.
+When states have given up nuclear weapons in the past, is has either because a nuclear armed ally offered them protection, because the weapons were taken away with force, or because leadership changed (or was about to change).
 
-Iran's rulers do not feel safe. Their 2025 treaty with Russia has no promise to defend Iran. Its leaders have pointed to Libya and Ukraine as warnings. Both gave up their nuclear work and were later attacked. A promise of safety that Iran trusted might change this. After Ukraine, its leaders are unlikely to trust one.
+Iran does not have a nuclear armed ally, and nor would we want them to have one. While Iran has deals with Russia and China, those relationships are not close enough that Iran can expect nuclear protection. And, after Ukraine was invaded after giving up its nuclear weapons, countries have become more wary of giving up their weapons.
 
-Iran has a new Supreme Leader, but he has barred talks on the program with the US. That leaves force.
+Iran's new Supreme Leader has disallowed talks on ending the weapons program.
+
+Realistically that leave force, or regime change as the only viable options.
+
 
 ### The blockade has cut off Iran's oil money, as sanctions never did
 
-Under sanctions alone, Iran's oil exports climbed for five years. Small Chinese refineries bought the oil, carried by a "shadow fleet" of tankers.
+Decades of sanctions limited Iran's oil exports in theory, but in practice a "shadow fleet" of tankers exported oil to China and Iran had enough money to sustain the regime and its nuclear ambitions, even if Iran's people were suffering.
 
-The blockade has stopped that. Since it resumed in July, no Iranian crude has got past it. Two US research groups judge that the first blockade was critical to getting Iran to sign the June agreement.
+The recent blocade has changed this. Since July 2026 Iran has exported no oil. If the US has the will to maintain the blockade then it is likely that at some point the pressure on Iran will be enough that they will be willing to negotiate.
 
-### So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
 
-The US should do three things:
+### So we should do what is needed to end Iran's nuclear program
 
-- **Keep the blockade.** It cut Iran's oil exports to their lowest level since early 2020. Two US research groups judge that it was critical to getting Iran to sign the June 2026 agreement.
-- **Strike again if Iran rebuilds.** If there is credible evidence that Iran is enriching again, the US should hit the sites before the work gets far. That includes the Pickaxe Mountain site once it is nearly built.
-- **Back Iranians who want their rulers gone.** Iran's exiled crown prince asks the West to weaken the forces that crush protest, and to keep up economic pressure. The US should do both. New rulers gave up the bomb in South Africa, Brazil and Argentina.
+Time has shown that neither sanctions nor negotiation will end Iran's nuclear weapons program. And Iran's past behavior tells us that we must never allow them to obtain nuclear weapons.
 
-Iran has offered to dilute its 60% uranium. That would help. But we think a deal with these rulers would end as the others have.
+So we must 
+- **Keep the blockade on Iran's oil exports** - Creating the pressure needed for Iran to concede
+- **Strike any future weapons facilities Iran builds** - That make mean striking the Pickaxe Mountain site that Iran is currently building
+- **Encourage regime change** - The Iranian people deserve better leaders than what they have. New rulers would likely give up the weapons program, and treat their people better.
 
-This has a price. The war has cost the US $47.1 billion and 25 American lives so far. We think that is worth paying to keep a bomb from a government that has attacked Americans for more than 40 years.
+The war has a price, both in lives lost and economic damage. But we believe that is a price worth paying in order to create a safer world.
