@@ -436,3 +436,17 @@ test('a dumbbell takes three measures in named colours, one dot and one figure e
   assert.equal(html.match(/<span class="sv-bars__dot" /g)?.length, 6);
   assert.equal(html.match(/class="sv-bars__value-line"/g)?.length, 6);
 });
+
+test('a bar row lists the cases it counts, by outcome, only once opened', () => {
+  const props = {
+    valueLabel: 'Share',
+    items: [
+      { label: 'Foreign force', value: 50, cases: [{ heading: 'Democracy', cases: [{ name: 'Panama 1989', text: 'The US invaded.' }] }] },
+      { label: 'Coup', value: 10 },
+    ],
+  };
+  const html = renderToStaticMarkup(createElement(BarChart, props));
+  assert.match(html, /<li data-row="Foreign force"><details class="sv-row-detail">.*?<h4>Democracy \(1\)<\/h4><ul><li><strong>Panama 1989\.<\/strong> The US invaded\.<\/li>/);
+  assert.match(html, /<li class="sv-bars__row" data-row="Coup">/);
+  assert.doesNotMatch(renderToStaticMarkup(createElement(BarChart, { ...props, preview: { href: '#x' } })), /Panama/);
+});

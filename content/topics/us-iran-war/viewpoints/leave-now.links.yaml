@@ -346,7 +346,7 @@ cards:
     visual:
       cite: "#chart-what-replaced-fallen-dictatorships/force-usually-brings-another-dictatorship,change-from-within-brings-democracy"
       kind: barChart
-      title: 'How often a fallen dictatorship was not replaced by democracy'
+      title: 'How often was a fallen dictatorship replaced by a democracy?'
     citations:
       - phrase: 'and often civil war'
         claim: 'A study of 120 governments replaced by foreign powers found that a third of the countries fell into civil war within ten years.'

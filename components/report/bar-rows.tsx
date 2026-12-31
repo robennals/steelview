@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import { axisTickLabels, type BarScale, type Span } from './bar-layout';
 import { QUALIFICATION_KEY, type Qualification } from './qualified';
 import { COMPACT_PREVIEW_ITEMS } from './ranked-columns';
-import { DetailRow, RowDetailHint } from './row-detail';
+import { DetailRow, RowCases, RowDetailHint, type RowCaseGroup } from './row-detail';
 import { seriesColor } from './scale';
 import type { ValueFormat } from './types';
 
@@ -70,6 +70,8 @@ export type BarRowData = {
   segments: BarSegment[];
   /** What the row's one-line label leaves out, behind the row's disclosure. Never drawn in a preview. */
   detail?: string;
+  /** The cases the row counts, listed under its detail behind the same disclosure. */
+  cases?: RowCaseGroup[];
 };
 
 /** A level every row is read against, drawn down the rows and named above them. */
@@ -117,7 +119,7 @@ export function BarRows({
   const valueWidth = rows.every(row => !row.values && row.valueText === '') ? 0 : columnWidth * columns;
   // The label column likewise shrinks to fit short labels ("2019") and caps
   // at 34% for long ones, which wrap rather than squeeze the bars.
-  const labelWidth = Math.max(4, ...rows.map(row => Math.max(row.label.length, row.subtitle?.length ?? 0) + (row.detail ? 2 : 0))) + 1;
+  const labelWidth = Math.max(4, ...rows.map(row => Math.max(row.label.length, row.subtitle?.length ?? 0) + (opens(row) ? 2 : 0))) + 1;
   const style = { '--sv-bars-value': `${valueWidth}ch`, '--sv-bars-value-each': `${columnWidth}ch`, '--sv-bars-label': `minmax(0, min(34%, ${labelWidth}ch))`, '--sv-row-count': rows.length };
   const referenceAt = reference && scale.x(reference.value);
   // A row of paired bars takes the height of one bar per value.
@@ -126,7 +128,7 @@ export function BarRows({
 
   return (
     <div className="sv-bars" data-layout={layout} data-dense={dense || undefined} data-preview={preview || undefined} data-compact={(preview && bars > COMPACT_PREVIEW_ITEMS) || undefined} style={style}>
-      {!preview && rows.some(row => row.detail) && <RowDetailHint />}
+      {!preview && rows.some(opens) && <RowDetailHint />}
       {reference && referenceAt !== undefined && (
         <p className="sv-bars__axis sv-bars__reference-head">
           <span className="sv-bars__ticks">
@@ -143,8 +145,8 @@ export function BarRows({
         <ol className="sv-bars__rows" aria-label={label}>
           {rows.map(row => {
             const cells = <BarRowCells row={row} scale={scale} layout={layout} preview={preview} referenceAt={referenceAt} />;
-            return row.detail && !preview
-              ? <li key={row.key} data-row={row.label}><DetailRow rowClass="sv-bars__row" highlight={row.highlight} summary={cells}>{row.detail}</DetailRow></li>
+            return opens(row) && !preview
+              ? <li key={row.key} data-row={row.label}><DetailRow rowClass="sv-bars__row" highlight={row.highlight} summary={cells}>{row.detail}{row.cases && <RowCases groups={row.cases} />}</DetailRow></li>
               : <li key={row.key} className="sv-bars__row" data-row={row.label} data-highlight={row.highlight || undefined}>{cells}</li>;
           })}
         </ol>
@@ -168,6 +170,11 @@ export function BarRows({
       </div>}
     </div>
   );
+}
+
+/** Whether a row has more to show than its line. */
+function opens(row: BarRowData): boolean {
+  return Boolean(row.detail || row.cases);
 }
 
 /** A row's label, value and track, in a list item or a disclosure's summary alike. */

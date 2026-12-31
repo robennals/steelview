@@ -233,6 +233,31 @@
     color: var(--ink-2);
   }
 
+  .sv-row-detail__cases {
+    margin-top: 0.4rem;
+  }
+
+  .sv-row-detail__cases + .sv-row-detail__cases {
+    margin-top: 0.7rem;
+  }
+
+  .sv-row-detail__cases h4 {
+    margin: 0 0 0.2rem;
+    font-size: inherit;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .sv-row-detail__cases ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .sv-row-detail__cases li + li {
+    margin-top: 0.25rem;
+  }
+
   .sv-row-detail__facts {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
