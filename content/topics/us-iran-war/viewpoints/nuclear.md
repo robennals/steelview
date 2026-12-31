@@ -58,6 +58,12 @@ Iran's rulers do not feel safe. Their 2025 treaty with Russia has no promise to 
 
 Iran has a new Supreme Leader, but he has barred talks on the program with the US. That leaves force.
 
+### The blockade has cut off Iran's oil money, as sanctions never did
+
+Under sanctions alone, Iran's oil exports climbed for five years. Small Chinese refineries bought the oil, carried by a "shadow fleet" of tankers.
+
+The blockade has stopped that. Since it resumed in July, no Iranian crude has got past it. Two US research groups judge that the first blockade was critical to getting Iran to sign the June agreement.
+
 ### So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
 
 The US should do three things:

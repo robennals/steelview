@@ -47,6 +47,12 @@ position:
       url: "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible"
       words: "Iran would open the Strait of Hormuz immediately, allow IAEA inspectors to inspect its nuclear sites, and downgrade the highly enriched uranium over the course of several months or a year."
       differs: "Lifts oil sanctions at once along with the blockade, and all sanctions within a year."
+    - who: "Sen. Tim Kaine (D-Va.), to Jewish Insider, on ending the blockade"
+      name: "Sen. Tim Kaine"
+      date: "2026-12-03"
+      url: "https://jewishinsider.com/2026/12/tammy-duckworth-tim-kaine-war-blockade-iranian-ports-funding/"
+      words: "Straits open, blockade ended, ceasefire [and] everything else at a negotiating table is, I think, the path forward"
+      differs: "Asks for the strait trade first and leaves the rest to talks; he names no nuclear terms."
   approvedDeviations:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."

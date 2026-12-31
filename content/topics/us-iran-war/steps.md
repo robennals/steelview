@@ -15,14 +15,15 @@ File: `viewpoints/nuclear.md`
 4. No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuilding.
 5. Sanctions and deals slowed Iran, but never made it stop enriching.
 6. Iran is unlikely to give up its nuclear program unless forced.
-7. So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone.
+7. The blockade has cut off Iran's oil money, as sanctions never did.
+8. So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone.
 
 ## Strikes made things worse; leave now
 
 File: `viewpoints/leave-now.md` (replaces `america-first.md`, "Not our war")
 
-1. Iran's program grew after attacks, and stayed in check under the 2015 deal.
-2. The bombs fell just as the mediator said a deal was within reach.
+1. Iran's program grew after every act of US aggression.
+2. The attacks ended a real have for peace.
 3. The war shifted power to Iran's generals and hardest-line clerics.
 4. The war gave Iran's rulers cover to crush dissent.
 5. Iran closed the Strait of Hormuz only once the war began.

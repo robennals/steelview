@@ -36,6 +36,7 @@ figure:
     - {label: New leader changed the rules, values: {better: 0, democracy: 14}, detail: '0 of 6 with V-Dem scores clearly better; 1 of 7 followed by democracy. GWF code 8. Followed by democracy but not clearly better: Guatemala 1995. Neither clearly better nor followed by democracy: Guatemala 1970, Madagascar 1975, Iraq 1979, Cameroon 1983, Nigeria 1993. No V-Dem score, not followed by democracy: North Yemen 1978.'}
     - {label: State ended or lost control, values: {better: 0, democracy: 0}, detail: '0 of 3 with V-Dem scores clearly better; 0 of 5 followed by democracy. GWF code 9. Neither clearly better nor followed by democracy: Syria 1958, Yugoslavia 1990, Soviet Union 1991. No V-Dem score, not followed by democracy: South Vietnam 1975, South Yemen 1990.'}
 observationMarks:
+  elections-and-reforms-beat-force: {rows: ["Insiders changed the rules", "Election, incumbent not standing", "Incumbent lost an election", "Foreign imposition or invasion", "Insurgency or civil war", "Military coup"]}
   negotiated-endings-did-best: {rows: ["Insiders changed the rules", "Election, incumbent not standing", "Incumbent lost an election"]}
   uprisings-in-between: {rows: ["Popular uprising"]}
   force-rarely-led-to-democracy: {rows: ["Foreign imposition or invasion", "Insurgency or civil war", "Military coup"]}
@@ -43,6 +44,12 @@ observationMarks:
   small-groups: {rows: ["Insiders changed the rules", "Foreign imposition or invasion", "New leader changed the rules", "State ended or lost control"]}
 ---
 ## Observations {#how-autocracies-ended--observations-how-autocracies-ended}
+
+### Force rarely left a country clearly more democratic; elections and insiders' reforms did so more often {#how-autocracies-ended--elections-and-reforms-beat-force}
+
+- **Outside force.** Of 10 dictatorships removed by outside force, 2 were clearly more democratic ten years later. [1](#source-how-autocracies-ended-1) [2](#source-how-autocracies-ended-2)
+- **Coups and civil wars.** Of 91 ended this way with scores for both years, 5 were. [1](#source-how-autocracies-ended-1) [2](#source-how-autocracies-ended-2)
+- **From within.** Of 69 ended by elections or by insiders changing the rules, 21 were. [1](#source-how-autocracies-ended-1) [2](#source-how-autocracies-ended-2)
 
 ### Regimes that left through elections or insiders' reforms were most often followed by democracy {#how-autocracies-ended--negotiated-endings-did-best}
 

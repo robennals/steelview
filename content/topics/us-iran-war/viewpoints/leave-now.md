@@ -69,12 +69,6 @@ The longer the war goes on, the greater its costs will be.
 
 President Trump says he wants to topple Iran's rulers, but when a government is overthrown by force, the government that replaces it is usually worse.
 
-* **Outside force** Of 10 dictatorships removed by outside force from 1946 to 2010, only 2 were clearly more democratic than what came before, when judged ten years later.
-* **Coups and invasions** Dictatorships ended by coups and civil wars were usually worse than what came before
-* **From within** When authoritarian governments were replaced by something better, it was usually thorugh electionns or reforms by insiders.
-
-[Get rid of these bullets and put them in the vis instead.]
-
 ### So the US should end the war and lift the blockade, deal or no deal
 
 Every time the US has increased pressure on Iran it has made things worse. We should admit we made a mistake, lift the blockade, restart talks, and try to rebuild the trust needed to make a deal.

@@ -355,6 +355,39 @@ cards:
         - 'Khamenei was killed in the February 2026 strikes, so the card says "its leaders have pointed", in the past. The editor earlier cut his Libya lesson for that reason; this round''s brief asked for it back as evidence of the leaders'' reading. Critical Threats'' 2011 translation of the same speech stays in extra-quotes; the card quotes leader.ir''s own English. Araghchi''s April 2025 "Libya model … dream" remark is reported only as paraphrase, so it is not used.'
         - 'Dropped from the earlier text: the country-by-country list (the chart''s rows give it), Sweden and Yugoslavia, "Iran''s program has outlasted sanctions, a deal and strikes" (the chart''s Iran observation still shows it) and Brookings on the Supreme Leader deciding nuclear policy.'
 
+  - heading: The blockade has cut off Iran's oil money, as sanctions never did
+    visual:
+      cite: "#chart-iran-oil-exports-2026/iranian-exports-collapsed,sanctions-left-a-trickle"
+      kind: series
+      title: Iran's oil exports
+    citations:
+      - phrase: Under sanctions alone, Iran's oil exports climbed for five years
+        href: "#chart-iran-oil-exports-2026/sanctions-left-a-trickle"
+      - phrase: Small Chinese refineries bought the oil, carried by a "shadow fleet" of tankers
+        claim: Under US sanctions, Iran sold most of its oil to small Chinese refineries using a "shadow fleet" of tankers.
+        quotes:
+          - id: ofac-2026-teapots-shadow-fleet-malaysian-blend
+            highlight:
+              - Teapot refineries purchase the majority of that oil.
+              - Iran relies on a “shadow fleet” of tankers to supply its oil to teapot refineries in China.
+      - phrase: no Iranian crude has got past it
+        claim: Since the US blockade resumed in July 2026, no Iranian crude oil has got past it.
+        quotes:
+          - id: uani-2026-iran-exports-september-november
+            highlight: Since the blockade’s reinstatement in July 2026, the Iranian regime has been completely prevented from exporting crude oil, managing only limited shipments of LPG, naphtha, methanol, and other refined products.
+      - phrase: Two US research groups judge that the first blockade was critical to getting Iran to sign the June agreement
+        claim: Two US research groups judge that the first US blockade was critical to getting Iran to sign the June 2026 agreement.
+        quotes:
+          - id: isw-2026-blockade-resumes-helped-secure-mou
+            highlight: The US naval blockade had a limited but notable effect on Iranian willingness to continue fighting in Spring 2026 and was critical to securing the MoU.
+    verification:
+      status: verified
+      textHash: "a9e0d3ccf76c"
+      checkedAt: 2026-12-31
+      notes:
+        - 'Moved here from "A checked deal, now" at the editor''s request (30 December). The editor approved this text.'
+        - '"No crude" is UANI''s account. UANI campaigns for pressure on Iran, and the chart says so. Some refined products still get out, which the card''s "crude" allows for.'
+        - 'The conclusion''s "Keep the blockade" bullet repeats the June-agreement point; the editor may cut it there.'
   - heading: So the US should keep the blockade, strike again if Iran rebuilds, and back Iranians who want their rulers gone
     citations:
       - phrase: It cut Iran's oil exports to their lowest level since early 2020
