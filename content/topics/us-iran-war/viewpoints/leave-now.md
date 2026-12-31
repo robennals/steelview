@@ -1,4 +1,4 @@
-e Supre---
+---
 name: Strikes made things worse; leave now
 ---
 The US conflict with Iran has only made things worse. We should end the war now and end the blocade, even if Iran offers nothing in return.
@@ -10,7 +10,7 @@ Iran wants nuclear weapons because it thinks they will protect it from foreign a
 The 2015 deal had Iran on a good path. Iran had limited its uranium enrichment and relations were improving. Since then, every time US or Israel has increased its hostility towards Iran, Iran has responded by accellerating its nuclear weapons program:
 
 * When the US left the 2015 deal in 2018, Iran repsonded by enriching uranium beyond the deal's limits
-* After sabotage of the Natanz plant, Iran built a larger certifuge facility
+* After sabotage of the Natanz plant, Iran started building a larger facilitiy deep inside a mountain
 * After Iran's top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%.
 * After the 2021 sabotage of Natanz, Iran started enriching to 60%
 * After the 2025 strikes, Iran kept inspectors out of key sites.
@@ -35,7 +35,7 @@ When a country is attacked, its population typically respods by rallying around 
 
 The US and Israeli strikes in February 2026 killed Iran's Supreme Leader and much of its leadership. Imagine the response in the US if Iran had killed the president and killed many of it's senators.
 
-By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consquencee of the Supreme Leader's death has been "the empowerment of the Iranian Revolutionary Guards Corps".
+By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consquencee of the Supreme Leader's death has been the empowerment of the Iranian Revolutionary Guards.
 
 President Pezeshkian still argues for a deal, but the more the US scares Iranians, the harder if will be for him to convince his country to agree to one.
 
@@ -67,7 +67,7 @@ The longer the war goes on, the greater its costs will be.
 
 ### Toppling a government by force has rarely led to a freer government
 
-President Trump said he wanted to topple Iran's rulers, but when a government is overthrown by force, the government that replaces it is usually worse.
+President Trump said he wanted to topple Iran's rulers, but when a dictatorship is overthrown by force, the government that replaces it is usually another dictatorship, and often a civil war.
 
 * **Outside force** Of 10 dictatorships removed by outside force from 1946 to 2010, only 2 were clearly more democratic than what came before, when judged ten years later.
 * **Coups and invasions** Dictatorships ended by coups and civil wars were usually worse than what came before
