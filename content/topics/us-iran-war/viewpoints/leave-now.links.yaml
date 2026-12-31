@@ -88,7 +88,7 @@ cards:
       - phrase: 'When the US left the 2015 deal in 2018'
         href: "#chart-irans-enriched-uranium-stock/breaches-after-us-exit"
       - phrase: 'After sabotage of the Natanz plant, Iran built a larger'
-        claim: 'After sabotage at Natanz in 2020, Iran built a larger centrifuge hall.'
+        claim: 'After sabotage at Natanz in 2020, Iran announced it was building a larger centrifuge hall.'
         quotes:
           - id: aca-2023-attacks-and-enrichment-steps
             highlight:
@@ -121,6 +121,8 @@ cards:
       notes:
         - 'PROBLEM: "Iran has stopped enriching Uranium" is wrong. The 2015 deal capped enrichment at 3.67%; it did not stop it (aca-2025-jcpoa-limits-at-a-glance, iaea-2017-within-jcpoa-limits). For the same reason, after 2018 Iran went past the limits; it did not start enriching.'
         - 'PROBLEM: the 2020 and 2021 attacks are widely attributed to Israel, and the White House said the US "was not involved in any manner" in the April 2021 one. "US aggression" and "every time US has increased its hostility" cover them only as "US and Israeli".'
+        - 'The heading says "grew", but US officials say enrichment has not resumed since the 2025 strikes; the last bullet shows Iran blocking inspectors, not growth. The source for the centrifuge hall says construction was announced, not finished.'
+        - 'US intelligence judged in March 2025 that Iran was not building a weapon, so "nuclear program" is safer than "nuclear weapons program".'
         - 'The 2021 attack was sabotage of the power supply, not a strike from the air.'
         - '"Iran wants nuclear weapons" is stated flatly. The evidence is one senior official and polling; allowed under the editors rule for strong claims.'
         - 'The stock rose fast from mid-2019, before the 2020 attacks; the first bullet now covers that.'
@@ -263,6 +265,7 @@ cards:
       textHash: "f90956529e62"
       checkedAt: 2026-12-31
       notes:
+        - '37 is a three-month total set beside a monthly range; like for like it is 37 against 6 in the five months before.'
         - 'The 2024-2025 spying figures concern the June 2025 war, not the one that began in February 2026; 11 of the 13 came during or after it. The text does not say so.'
         - 'About half the rise in political executions is January protesters, arrested before the war; none was hanged before it began.'
   - heading: 'Iran closed the Strait of Hormuz only once the war began'
@@ -277,7 +280,9 @@ cards:
           - id: eia-2025-hormuz-carries-20-percent-of-oil
             highlight:
               - 'In 2024, oil flow through the strait averaged 20 million barrels per day (b/d), or the equivalent of about 20% of global petroleum liquids consumption.'
-      - phrase: 'chose to attack ships passing through in response to the war'
+      - phrase: 'in response to the war'
+        href: "#chart-hormuz-transits-series/traffic-held-through-2025-strikes"
+      - phrase: 'chose to attack ships passing through'
         claim: 'Iran attacked neutral ships in the Strait of Hormuz in 2026.'
         quotes:
           - id: white-house-2026-war-powers-letter-june-26-28
@@ -368,4 +373,5 @@ cards:
       textHash: "a7c5a304f645"
       checkedAt: 2026-12-31
       notes:
+        - '"Every time the US has increased pressure" sits badly with card 1: the 2015 deal followed heavy sanctions. "Since 2018" would settle it.'
         - 'The ask matches Swanson ("with or without a deal"), Crow, Gallagher and Massie; "admit we made a mistake" is Walt''s. The premise that pressure made things worse is carried by the earlier cards.'
