@@ -31,7 +31,7 @@ It's true that inspectors have previously missed secret work, but they are the m
 
 Iran has already offered something close to the deal we advocate for. In September 2026 President Pezeshkian offered a deal in which Iran would dilute its 60% uranium and let inspectors verify it.
 
-The main blocker was that Iran wanted the US to lift sanctions before Iran re-opened the strait, and the US wants the reverse, but a deal should be possible.
+The main blocker was that Iran wanted the US to lift sanctions before Iran reopened the strait, and the US wanted the reverse, but a deal should be possible.
 
 ### So offer sanctions relief for nuclear limits, and open the strait
 

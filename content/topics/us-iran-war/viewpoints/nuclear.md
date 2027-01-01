@@ -46,20 +46,20 @@ It is not sufficient to merely slow Iran's weapons program. We need to end it.
 
 ### Iran is unlikely to give up its nuclear program unless forced
 
-When states have given up nuclear weapons in the past, it has usually been either because a nuclear armed ally offered them protection, because the weapons were taken away with force, or because leadership changed (or was about to change).
+When states have given up nuclear weapons in the past, it has usually been either because a nuclear-armed ally offered them protection, because the weapons were taken away with force, or because leadership changed (or was about to change).
 
 The only country to have given up a nuclear program due to sanctions and negotiations is Libya, and Iran sees Libya as a cautionary tale since its government was overthrown with NATO help after it gave up its weapons programs.
 
-Iran does not have a nuclear armed ally, nor would we want them to have one. While Iran has deals with Russia and China, those relationships are not close enough that Iran can expect nuclear protection. 
+Iran does not have a nuclear-armed ally, nor would we want them to have one. While Iran has deals with Russia and China, those relationships are not close enough that Iran can expect nuclear protection. 
 
-Realistically that leaves force (including the current blocade) or regime change as the only viable options.
+Realistically that leaves force (including the current blockade) or regime change as the only viable options.
 
 
 ### The blockade has cut off Iran's oil money, as sanctions never did
 
 Decades of sanctions limited Iran's oil exports temporarily, but Iran was able to work around them by using a "shadow fleet" of tankers to export oil to China. Iran's leaders still had enough money to sustain the regime and its nuclear ambitions, even if Iran's people were suffering.
 
-The recent blockade has changed. Since July 2026 Iran's exports have stopped almost entirely. If the US has the will to maintain the blockade then it is likely that at some point the pressure on Iran will be enough that they will be willing to give up their weapons program.
+The recent blockade has changed that. Since July 2026 Iran's exports have stopped almost entirely. If the US has the will to maintain the blockade then it is likely that at some point the pressure on Iran will be enough that they will be willing to give up their weapons program.
 
 
 ### So we should do what is needed to end Iran's nuclear program

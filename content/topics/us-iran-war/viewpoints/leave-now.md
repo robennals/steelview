@@ -11,9 +11,9 @@ The 2015 deal had Iran on a good path. Iran had limited its uranium enrichment a
 
 * When the US left the 2015 deal in 2018, Iran responded by enriching uranium beyond the deal's limits
 * After sabotage of the Natanz plant, Iran started building a larger facility deep inside a mountain
-* After Iran's top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%.
+* After Iran's top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%
 * After the 2021 sabotage of Natanz, Iran started enriching to 60%
-* After the 2025 strikes, Iran kept inspectors out of key sites.
+* After the 2025 strikes, Iran kept inspectors out of key sites
 
 If we want Iran to limit its nuclear weapons program, we need to make peace, not threats.
 
@@ -42,7 +42,7 @@ President Pezeshkian still argues for a deal, but the more the US scares Iranian
 
 ### The war gave Iran's rulers cover to crush dissent
 
-War empowers hard line leaders to crush their opponents by labelling them as supporters of the enemy. 
+War empowers hard-line leaders to crush their opponents by labeling them as supporters of the enemy. 
 
 In the first three months after the war started, Iran executed 37 people for political crimes, up from 6 in the five months before. 
 
