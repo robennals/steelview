@@ -294,19 +294,19 @@ cards:
         quotes:
           - id: ofac-2026-teapots-shadow-fleet-malaysian-blend
             highlight: Iran relies on a “shadow fleet” of tankers to supply its oil to teapot refineries in China.
-      - phrase: Since July 2026 the income Iran earns from oil has fallen by 95%
-        href: "#chart-iran-oil-exports-2026/fuels-still-get-out"
+      - phrase: Since July 2026 Iran's exports have stopped almost entirely
+        href: "#chart-iran-oil-exports-2026/iranian-exports-collapsed"
       - phrase: the pressure on Iran will be enough
         claim: Two US research groups judge that the first US blockade was critical to getting Iran to sign the June 2026 agreement.
         quotes:
           - id: isw-2026-blockade-resumes-helped-secure-mou
             highlight: was critical to securing the MoU
     verification:
-      status: problems
-      textHash: "c8088faafff8"
+      status: verified
+      textHash: "ecab9e421732"
       checkedAt: 2027-01-01
       notes:
-        - '"The income Iran earns from oil has fallen by 95%" should be about the value of oil exports. Iran went on earning from oil already past the blockade: deliveries to China from June to September were still a little under half their earlier level. The 95% is our own estimate, which the chart explains.'
+        - 'Since 14 July no Iranian crude has been seen to get past the blockade; some fuels have, about $1 billion worth by early December. The value of oil exports is down by around 95%, our estimate, which the chart explains.'
         - 'Refined fuels brought in about a third of Iran''s oil income before the war, and some still get out: about $1 billion worth from 14 July to early December 2026. That is roughly 5% of what Iran''s oil earned over the same length of time in 2025 (crude $48 billion a year, plus fuels at about a third of the total). So the heading holds.'
         - 'The figure for the leak is the Wall Street Journal''s, read through Middle East Monitor.'
 

@@ -8,11 +8,12 @@ sources:
   - pbs-2007-grand-bargain-fax-authority-doubted       # 6
   - rand-2004-dobbins-why-washington-curtailed-dialogue # 7
   - farzanegan-habibi-2025-sanctions-shrank-middle-class # 8
+  - cia-2007-iran-halted-weapons-program-in-fall-2003  # 9
 figure:
   kind: timeline
   title: Iran and the US, 1997–2003
   subtitle: Offers, help and rebuffs, from Khatami's election to the Iraq war
-  description: "Each move Iran or the US made toward or away from the other, from the election of a reformist president in 1997 to Iran's offer of talks in 2003."
+  description: "Each move Iran or the US made toward or away from the other, from the election of a reformist president in 1997 to Iran's offer of talks and its halt to weapons work in 2003."
   categories:
     - {id: iran-reaches-out, label: "Iran reaches out"}
     - {id: us-reaches-out, label: "US reaches out"}
@@ -31,11 +32,13 @@ figure:
     - {date: "2003-03-20", title: "US invades Iraq", category: context, source: 5}
     - {date: "2003-04", title: "US suspends its low-level talks with Iran after entering Baghdad", category: us-turns-away, source: 3}
     - {date: "2003-05", title: "Iran's \"grand bargain\" fax offers talks on everything; it gets no reply", description: "It offered to discuss Iran's nuclear program, its support for armed groups and Israel, for security guarantees and an end to sanctions. Whether Iran's leaders backed it is disputed.", category: iran-reaches-out, significance: major, sources: [5, 6]}
+    - {date: "2003-10", title: "Iran halts its secret nuclear weapons work, US intelligence later judges", description: "The US intelligence estimate of 2007 dates the halt to fall 2003, and puts it down mainly to international pressure after Iran's hidden nuclear work was exposed.", category: context, source: 9}
 observationMarks:
   thaw-began-1997: {rows: ["Khatami, a reformist, is elected president with 69.1% of the vote", "US eases sanctions, and calls the 1953 coup it backed a setback for Iran"]}
   iran-helped-in-afghanistan: {rows: ["Iran helps the US set up Afghanistan's new government at Bonn", "Iran pledges $500 million for Afghanistan's reconstruction", "Iran offers to train 20,000 Afghan army recruits; the US never takes up its offers"]}
   axis-of-evil-came-weeks-later: {rows: ["Iran helps the US set up Afghanistan's new government at Bonn", "Bush names Iran in an \"axis of evil\""]}
   fax-unanswered: {rows: ["US invades Iraq", "US suspends its low-level talks with Iran after entering Baghdad", "Iran's \"grand bargain\" fax offers talks on everything; it gets no reply"]}
+  weapons-work-halted: {rows: ["US invades Iraq", "Iran halts its secret nuclear weapons work, US intelligence later judges"]}
   why-washington-held-back: {rows: ["Bush names Iran in an \"axis of evil\"", "US suspends its low-level talks with Iran after entering Baghdad", "Iran's \"grand bargain\" fax offers talks on everything; it gets no reply"]}
 ---
 ## Observations {#us-iran-thaw-1997-2003--observations-us-iran-thaw-1997-2003}
@@ -55,6 +58,10 @@ On 29 January 2002 the President said "Iran aggressively pursues these weapons a
 ### Iran's broadest offer came after the invasion of Iraq, and got no reply {#us-iran-thaw-1997-2003--fax-unanswered}
 
 A few weeks after the invasion, a fax via the Swiss ambassador offered talks on Iran's nuclear program, its support for armed groups and Israel. The White House, "newly victorious in Iraq, saw no need to negotiate". [5](#source-us-iran-thaw-1997-2003-5)
+
+### US intelligence judged that Iran halted its weapons work in fall 2003 {#us-iran-thaw-1997-2003--weapons-work-halted}
+
+That was months after the invasion of Iraq. The estimate, made in 2007, put the halt down mainly to "increasing international scrutiny and pressure" after Iran's hidden nuclear work was exposed. It also judged that Iran was keeping the option of a weapon open. [9](#source-us-iran-thaw-1997-2003-9)
 
 ## Subtleties {#us-iran-thaw-1997-2003--subtleties-us-iran-thaw-1997-2003}
 

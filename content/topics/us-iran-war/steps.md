@@ -31,7 +31,7 @@ File: `viewpoints/leave-now.md` (replaces `america-first.md`, "Not our war")
 7. Toppling a government by force has rarely led to a freer government.
 8. So the US should end the war and lift the blockade, deal or no deal.
 
-## A checked deal, now
+## Return to the deal we had before
 
 File: `viewpoints/deal-now.md`
 
@@ -45,12 +45,12 @@ File: `viewpoints/deal-now.md`
 
 File: `viewpoints/stay-out.md` (new)
 
-1. Iranians are healthier and better schooled than people in most countries.
+1. Iran's people are healthy and well educated.
 2. Iranians have elected moderates in most presidential elections since 1997.
-3. Iran helped America in Afghanistan, and America called it evil.
-4. Iranians already press their rulers for change, without outside help.
-5. Iran's freedoms fell in both long spells of rising US pressure.
-6. So the US should ease sanctions through diplomacy, and stop trying to change Iran's government.
+3. Iran and the US came close to making peace in 2000.
+4. Iranians are already pushing for change.
+5. US pressure consistently makes things worse.
+6. So the US should ease sanctions and allow Iran to fix itself.
 
 ## Guide Iran to reform
 
