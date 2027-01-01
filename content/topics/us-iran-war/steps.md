@@ -49,7 +49,7 @@ File: `viewpoints/stay-out.md` (new)
 2. Iranians have elected moderates in most presidential elections since 1997.
 3. Iran and the US came close to making peace in 2000.
 4. Iranians are already pushing for change.
-5. US pressure consistently makes things worse.
+5. US pressure usually makes things worse.
 6. So the US should ease sanctions and allow Iran to fix itself.
 
 ## Guide Iran to reform

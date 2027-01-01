@@ -118,8 +118,8 @@ cards:
               - 'refused to live up to its nuclear obligations with the IAEA, including refusing to allow IAEA access to key nuclear facilities'
     verification:
       status: verified
-      textHash: "52db3f896a1a"
-      checkedAt: 2026-12-31
+      textHash: "84cd2b899870"
+      checkedAt: 2027-01-01
       notes:
         - 'The editor keeps "grew" for 2025: sending inspectors out made the program more of a threat. US officials say enrichment has not resumed.'
         - 'The editor keeps "nuclear weapons program": it is weapons the viewpoint worries about. US intelligence judged in March 2025 that Iran was not building one.'
@@ -231,13 +231,13 @@ cards:
       kind: series
       title: 'Executions per month in Iran'
     citations:
-      - phrase: 'labelling them as supporters of the enemy'
+      - phrase: 'labeling them as supporters of the enemy'
         claim: 'After the June 2025 war, Iran''s head of the judiciary said people who "had cooperated with Israel" faced heavy punishment, including death.'
         quotes:
           - id: amnesty-2025-20000-arrested-after-june-war
             highlight:
               - 'heavy punishments, including the death penalty, awaited people who he said “had cooperated with Israel.”'
-      - phrase: 'In the first three months after the war started, Iran killed 37 people for political crimes, up from 6 in the five months before'
+      - phrase: 'In the first three months after the war started, Iran executed 37 people for political crimes, up from 6 in the five months before'
         claim: 'HRANA recorded 6 political and security-related executions from October 2025 to February 2026, and 37 in March to May 2026.'
         quotes:
           - id: hrana-2026-executions-by-month
@@ -258,8 +258,8 @@ cards:
         href: "#chart-hrana-monthly-series/protesters-hanged-only-after-war-began"
     verification:
       status: verified
-      textHash: "9f1ca5e76169"
-      checkedAt: 2026-12-31
+      textHash: "1252f2d03c74"
+      checkedAt: 2027-01-01
       notes:
         - 'About half the rise in political executions is January protesters, arrested before the war; none was hanged before it began.'
         - 'The 2024-2025 spying figures were cut by the editor: they belong to the June 2025 war.'
@@ -337,8 +337,8 @@ cards:
               - 'an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.'
     verification:
       status: verified
-      textHash: "697784c0134e"
-      checkedAt: 2026-12-31
+      textHash: "a00bbe4f7b70"
+      checkedAt: 2027-01-01
       notes:
         - 'The 25 are service members of all branches, not only soldiers; 14 deaths were non-hostile.'
         - 'The $47.1 billion runs to mid-October; no later figure was found.'

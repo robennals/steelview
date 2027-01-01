@@ -179,10 +179,10 @@ test('a phone shades every spell on a card, even one it has no room to name', as
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/topics/us-iran-war');
   const stay = await openViewpoint(page, 'stay-out');
-  const plot = stay.locator('.sv-chart__svg[data-variant="narrow"]', { has: page.locator('.sv-chart__event-name', { hasText: 'Sanctions' }) }).first();
+  const plot = stay.locator('.sv-chart__svg[data-variant="narrow"]', { has: page.locator('.sv-chart__event-name', { hasText: 'Axis of evil' }) }).first();
   await expect(plot).toBeAttached();
   await expect(plot.locator('.sv-chart__event-span')).toHaveCount(3);
-  expect(await plot.locator('.sv-chart__event-name').count()).toBeLessThan(3);
+  await expect(plot.locator('.sv-chart__event-name', { hasText: 'Sanctions' })).toHaveCount(0);
 });
 
 // Depends on authored uk-immigration content: the uk-migration table has

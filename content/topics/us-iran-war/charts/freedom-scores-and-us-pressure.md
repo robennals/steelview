@@ -34,7 +34,7 @@ sources:
   - farzanegan-habibi-2025-sanctions-shrank-middle-class # 32
 series:
   title: "Freedom in Iran, and US pressure"
-  subtitle: 'V-Dem and Freedom House ratings, with spells of US pressure shaded'
+  subtitle: 'V-Dem and Freedom House ratings, with spells of US pressure shaded and the 2015 deal marked'
   description: >-
     Two expert ratings of political freedom in Iran, drawn on one plot, with each step up in US pressure and each deal marked, beside events inside Iran.
     Three spells of US pressure are shaded: from the "axis of evil" speech in January 2002 to the wider UN and US sanctions of June 2010; the oil and bank sanctions of 2012 to 2015, when Iran's V-Dem rating rose; and from the US exit from the nuclear deal in May 2018.
@@ -64,7 +64,7 @@ series:
       sources: [17, 31]
     - {period: '2013-06', label: 'Rouhani elected', source: 27}
     - {period: '2013-11', label: 'Interim nuclear deal', source: 18}
-    - {period: '2016-01', label: 'Nuclear deal takes effect', source: 19}
+    - {period: '2016-01', label: 'Nuclear deal takes effect', onCard: 'Deal', source: 19}
     - period: '2018-05'
       until: '2025-12'
       label: 'US leaves the deal; its sanctions return'

@@ -239,8 +239,8 @@ cards:
             highlight: in year 13, 14, 15, they have advanced centrifuges that can enrich uranium fairly rapidly, and at that point the breakout times would have shrunk almost down to zero.
     verification:
       status: verified
-      textHash: "1698ffb04f8b"
-      checkedAt: 2026-12-31
+      textHash: "7f4fdd8e3002"
+      checkedAt: 2027-01-01
       notes:
         - 'Visual: the full run from 2007 to 2025, by the editor''s rule that a chart shows the full context even where it doesn''t help the case. The steepest rise comes after the US left the 2015 deal, which is the deal viewpoint''s best point.'
 
@@ -277,7 +277,7 @@ cards:
             highlight: above any sense of obligation to come to Iran’s defense
     verification:
       status: verified
-      textHash: "63b9343749d3"
+      textHash: "fa9a69032557"
       checkedAt: 2027-01-01
       notes:
         - 'The study of Libya the chart cites says "U.S. credibility on the use of force was a factor" too (international-security-2005-libya-coercion-and-self-interest). The text does not say sanctions and negotiations worked alone, and the chart gives this detail.'
@@ -303,7 +303,7 @@ cards:
             highlight: was critical to securing the MoU
     verification:
       status: verified
-      textHash: "ecab9e421732"
+      textHash: "030ca705ad1c"
       checkedAt: 2027-01-01
       notes:
         - 'Since 14 July no Iranian crude has been seen to get past the blockade; some fuels have, about $1 billion worth by early December. The value of oil exports is down by around 95%, our estimate, which the chart explains.'

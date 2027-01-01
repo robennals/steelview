@@ -112,7 +112,7 @@ cards:
         quotes:
           - id: science-security-institute-2026-iaea-inspected-only-unaffected-sites
             highlight: With the massive destruction of its gas centrifuge program and installed centrifuge cascades, for the first time in 20 years, Iran has no identifiable route to produce weapon-grade uranium (WGU) in its centrifuge enrichment plants.
-      - phrase: its 60%-refined uranium buried under rubble
+      - phrase: its 60%-refined uranium likely buried under rubble
         claim: "Iran's foreign minister and the US defense secretary both say Iran's enriched uranium is buried."
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
@@ -139,8 +139,8 @@ cards:
               - The attack on our nuclear sites in the recent war and Western silence over it, questioning membership;
     verification:
       status: verified
-      textHash: "0f6a1a05b3b5"
-      checkedAt: 2026-12-31
+      textHash: "2a179f4c3a69"
+      checkedAt: 2027-01-01
       notes:
         - 'The editor kept the strong wording (2026-12-30): a claim with reasonable evidence behind it need not carry every qualifier. "Iranian leaders" rests on Rezaei and on Araghchi''s "debate".'
         - 'The chart shows support for a bomb rising before the 2025 strikes too, as Iran and Israel traded attacks in 2024. CISSM links that rise to attacks.'
@@ -210,7 +210,7 @@ cards:
         quotes:
           - id: national-2026-iran-offers-to-dilute-and-ship-out-60-percent
             highlight: Tehran was prepared to dilute its 60 per cent enriched uranium and submit the process to verification
-      - phrase: Iran wanted the US to lift sanctions before Iran re-opened the strait, and the US wants the reverse
+      - phrase: Iran wanted the US to lift sanctions before Iran reopened the strait, and the US wanted the reverse
         claim: Iran wants the US to act before it reopens the Strait of Hormuz, and the US wants Iran to reopen it first.
         quotes:
           - id: national-2026-iran-conditions-end-sanctions-and-blockade
@@ -221,8 +221,8 @@ cards:
             highlight: Washington, however, wants Iran to reopen the strategic waterway first
     verification:
       status: verified
-      textHash: "a42b4c12aa67"
-      checkedAt: 2026-12-31
+      textHash: "58307baa06ff"
+      checkedAt: 2027-01-01
       notes:
         - 'Editor''s decision (2026-12-30): the hardliners'' opposition is left out for brevity. In October an official also said Iran would show no flexibility on its nuclear program.'
         - 'The National is UAE-owned, and its account of Iran''s plan rests on unnamed sources.'

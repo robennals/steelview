@@ -41,11 +41,11 @@ position:
       url: "https://niacouncil.org/diplomacy-delivers-progress-where-war-and-sanctions-failed/"
       words: "Easing sanctions is the most meaningful step the U.S. can take to help ordinary Iranians, who have borne the brunt of decades of broad sanctions that devastated livelihoods while failing to achieve their stated political aims."
       differs: "Ties the easing to a nuclear agreement with inspections, close to \"Return to the deal we had before\". In these words he says nothing about Iran's government."
-  textHash: "ffd853786613"
+  textHash: "7d3d14ca2b55"
 summary:
   verification:
     status: verified
-    textHash: "98441979f28e"
+    textHash: "3f93ad013b89"
     checkedAt: 2027-01-01
     notes:
       - "Each sentence restates a card below: schooling (card 1), votes (card 2), protests (card 4) and the ask (card 6)."
@@ -85,12 +85,12 @@ cards:
       kind: comparison
       title: Votes for reformists and moderates in Iran
     citations:
-      - phrase: they are limited to candidates aprpoved by the Guardian Council
+      - phrase: they are limited to candidates approved by the Guardian Council
         claim: "Iran's Guardian Council, controlled by the Supreme Leader, vets every candidate for president and parliament."
         quotes:
           - id: freedom-house-2026-supreme-leader-holds-power
             highlight: The Guardian Council, controlled by hard-line conservatives and ultimately by the supreme leader, vets all candidates for the parliament, the presidency, and the Assembly of Experts.
-      - phrase: reformists and moderates won most of the last eight presidental elections
+      - phrase: reformists and moderates won most of the last eight presidential elections
         href: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot"
       - phrase: In 2005 two reformists split the vote
         href: "#chart-votes-for-reformists/low-points-had-reasons"
@@ -103,22 +103,21 @@ cards:
               - found instances of greater than 100 percent turnout in two provinces
           - id: iran-data-portal-2009-official-results-disputed
             highlight: The announced election results led to complaints and urban unrest as Mousavi and Karroubi accused the government of voter fraud.
-      - phrase: in 2021 no reformist was allowed to run
+      - phrase: in 2021 no prominent reformist was allowed to run
         claim: "None of the seven candidates allowed to run for Iran's presidency in 2021 was a prominent reformist."
         quotes:
           - id: al-jazeera-2021-no-prominent-reformist-allowed-to-run
             highlight: Seven candidates have been allowed to run in Iran’s presidential elections on June 18, and none of them is a prominent reformist or pragmatist.
-      - phrase: real power is hold by the Supreme Leader
+      - phrase: real power is held by the Supreme Leader
         claim: "In Iran, ultimate power rests with the Supreme Leader and the unelected bodies he controls."
         quotes:
           - id: freedom-house-2026-supreme-leader-holds-power
             highlight: Ultimate power rests in the hands of the country’s supreme leader, and the unelected institutions under his control.
     verification:
-      status: problems
-      textHash: "fd9321d86b38"
+      status: verified
+      textHash: "4b56c0ec979c"
       checkedAt: 2027-01-01
       notes:
-        - "\"No reformist was allowed to run\" in 2021 goes past its source, which says no prominent reformist. The card's own chart shows a moderate, Hemmati, on that ballot."
         - "\"Most\" is five of eight. Which candidates count as reformist or moderate is our grouping, set out in the chart's notes."
 
   - heading: Iran and the US came close to making peace in 2000
@@ -134,7 +133,7 @@ cards:
         quotes:
           - id: state-department-2000-albright-eases-sanctions
             highlight: today, I am announcing a step that will enable Americans to purchase and import carpets and food products such as dried fruits, nuts and caviar from Iran.
-      - phrase: Iran helped te US set up a new government in Afghanistan
+      - phrase: Iran helped the US set up a new government in Afghanistan
         claim: "The US envoy at the 2001 Bonn conference on Afghanistan found no delegation more helpful than Iran's."
         quotes:
           - id: rand-2004-dobbins-iran-most-helpful-at-bonn
@@ -151,12 +150,17 @@ cards:
             highlight: "That convinced the hard-line people like Ahmadinejad, the Revolutionary Guard, people around the Supreme Leader, that it is pointless to concede to the United States"
       - phrase: when the US invaded Iraq
         href: "#chart-us-iran-thaw-1997-2003/fax-unanswered"
+      - phrase: prompting fears in Iran that the US would invade them too unless they had nuclear weapons
+        claim: "An Iran expert told the US Senate in 2005 that the fates of Iraq, which was invaded, and North Korea, which was not, made nuclear weapons matter more to Iran's leaders."
+        quotes:
+          - id: takeyh-2005-iraq-and-north-korea-raised-nuclear-weapons
+            highlight: The contrasting fates of Iraq and North Korea certainly elevate the significance of nuclear weapons in the Iranian clerical cosmology.
     verification:
-      status: problems
-      textHash: "e0181881d5f1"
+      status: verified
+      textHash: "0d04fcc1570d"
       checkedAt: 2027-01-01
       notes:
-        - "The last sentence is contradicted by US intelligence, which judged that Iran halted its nuclear weapons program in fall 2003, months after the invasion of Iraq (cia-2007-iran-halted-weapons-program-in-fall-2003). What the evidence supports is the fear of being next: Iran's 2003 fax asked for a promise never to push for regime change."
+        - "The fear of being invaded without a bomb is Ray Takeyh's reading in 2005, and his testimony quotes an Iranian official. US intelligence judged that Iran halted its weapons work in fall 2003, months after the invasion, so the fear did not show as a faster program; the chart marks that halt."
         - "\"Close to making peace\" is strong for 2000, when the US eased sanctions on carpets, nuts and caviar. The broadest offer, the disputed fax, came in 2003."
 
   - heading: Iranians are already pushing for change
@@ -172,38 +176,37 @@ cards:
             highlight: For more than two decades, Iranians have sought—repeatedly and at significant personal risk—to transform the system from within.
       - phrase: six popular uprisings in Iran since 1999
         href: "#chart-protest-waves-from-within/waves-set-off-at-home"
-      - phrase: the government put down the protests with force
-        href: "#chart-protest-waves-from-within/crushed-with-live-fire"
-      - phrase: this made the govrenment less popular
-        claim: "In an online poll, support for the principles of Iran's revolution and its Supreme Leader fell from 18% in 2022 to 11% in 2024, after the 2022 protests were put down."
+      - phrase: popular support for the government has been gradually declining
+        claim: "Approval of Iran's leaders fell to 34% in 2026, the lowest Gallup has recorded, and support for the Supreme Leader fell from 18% in 2022 to 11% in 2024 in an online poll."
         quotes:
+          - id: gallup-2026-leadership-approval-record-low
+            highlight: About one in three Iranians (34%) approve of the job performance of their country’s leadership, a 13-percentage-point decline from the prior reading and the first time on record that leadership approval has fallen below 40% in Iran.
           - id: gamaan-2025-support-for-system-fell-18-to-11
             highlight: has decreased (from 18% in 2022 to 11% in 2024)
-      - phrase: Enforcement if hijab rules on women is now "effectively suspended"
+      - phrase: Enforcement of hijab rules on women is now "effectively suspended" in many places
         claim: "Enforcement of Iran's hijab rules has become uneven, and in many places is effectively suspended."
         quotes:
           - id: merip-2026-kadivar-hijab-defiance-forced-retreat
             highlight: "enforcement has become uneven, selective and in many contexts—such as restaurants and even some progovernment rallies—effectively suspended"
     verification:
       status: problems
-      textHash: "ee5101bc29dd"
+      textHash: "15ad97cff46f"
       checkedAt: 2027-01-01
       notes:
-        - "\"Each time this made the government less popular\" has evidence for one crackdown of six, 2022. No poll covers the others."
-        - "The source says hijab enforcement is \"effectively suspended\" in many contexts, not everywhere. The text drops that limit."
+        - "\"Gradually declining\" is not what the polls show. Gallup's approval of the leadership was flat at 43% to 50% from 2018 to 2024, then fell to 34% in 2026, a record low. GAMAAN's online polls show support for the Supreme Leader falling from 18% in 2022 to 11% in 2024, but a steady 15% to 19% who would vote to keep the Islamic Republic from 2019 to 2024."
 
-  - heading: US pressure consistently makes things worse
+  - heading: US pressure usually makes things worse
     visual:
       cite: "#chart-freedom-scores-and-us-pressure/vdem-fell-under-pressure,vdem-fell-after-withdrawal"
       kind: series
       title: Freedom in Iran, and US pressure
     citations:
-      - phrase: fear that the US will attack them
+      - phrase: After the 2026 strikes, protests against the government were replaced with protests in favor of it
         claim: "A study of the 2026 strikes found they turned Iran's street protests from anti-government to pro-government."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight: a sharp reorientation from anti-government to pro-government mobilization
-      - phrase: V-Dem and Freedom house both track how free and democratic Iran has been over time
+      - phrase: V-Dem and Freedom House both track how free and democratic Iran has been over time
         href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
       - phrase: Iran becomes less free and less democratic
         href: "#chart-freedom-scores-and-us-pressure/vdem-fell-after-withdrawal"
@@ -216,11 +219,12 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: problems
-      textHash: "a788e6ce8afb"
+      textHash: "f45f696bdc24"
       checkedAt: 2027-01-01
       notes:
         - "\"Both show that nearly every time\" is not what the chart shows. V-Dem fell in two of three spells of rising pressure, and rose from 2012 to 2016 under the toughest sanctions yet. Freedom House's scores begin in 2013, so they cover only one spell."
-        - "\"The main thing that causes people to support hard liners\" has no source that ranks causes. The strikes study shows attacks rally people to the government."
+        - "\"Usually rally around their government\": street protests turned pro-government after the 2026 strikes, but Gallup found approval of the leadership at a record low of 34% in August and September 2026, and CISSM found only a mild uptick toward officials after the 2025 strikes."
+        - "\"Even people who were previously pushing it to moderate\" has no source: the study measures protests, not whether the same people changed sides, and it credits repression as well."
 
   - heading: So the US should ease sanctions and allow Iran to fix itself
     visual:
