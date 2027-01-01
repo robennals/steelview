@@ -252,7 +252,7 @@ cards:
     citations:
       - phrase: When states have given up nuclear weapons in the past
         href: "#chart-what-ended-nuclear-programmes/most-stopped-when-safe-forced-or-replaced"
-      - phrase: The only country to have given up a nuclear program due to sanctions and negotiations alone is Libya
+      - phrase: The only country to have given up a nuclear program due to sanctions and negotiations is Libya
         href: "#chart-what-ended-nuclear-programmes/libya-took-a-deal-after-long-sanctions"
       - phrase: Iran sees Libya as a cautionary tale
         claim: Iran's Supreme Leader in 2011 faulted Gaddafi for handing over Libya's nuclear facilities.
@@ -276,11 +276,11 @@ cards:
           - id: brookings-2026-china-no-obligation-to-defend-iran
             highlight: above any sense of obligation to come to Iran’s defense
     verification:
-      status: problems
-      textHash: "7469fa422c9b"
-      checkedAt: 2026-12-31
+      status: verified
+      textHash: "63b9343749d3"
+      checkedAt: 2027-01-01
       notes:
-        - '"Alone" is contradicted by the study of Libya the chart cites: "U.S. credibility on the use of force was a factor" (international-security-2005-libya-coercion-and-self-interest). Without "alone" the sentence holds.'
+        - 'The study of Libya the chart cites says "U.S. credibility on the use of force was a factor" too (international-security-2005-libya-coercion-and-self-interest). The text does not say sanctions and negotiations worked alone, and the chart gives this detail.'
         - 'Visual, at the editor''s direction (31 December): Ukraine, Belarus and Kazakhstan now count under new rulers, because the fall of the Soviet Union replaced theirs. That makes 11 of 13 cases that fit the text''s three routes: new rulers 6, US protection 3, force 2. Libya (sanctions, then a deal) and Yugoslavia (unknown) are the other two.'
 
   - heading: The blockade has cut off Iran's oil money, as sanctions never did
@@ -294,7 +294,7 @@ cards:
         quotes:
           - id: ofac-2026-teapots-shadow-fleet-malaysian-blend
             highlight: Iran relies on a “shadow fleet” of tankers to supply its oil to teapot refineries in China.
-      - phrase: Since July 2026 Iran's total oil income has fallen by 95%
+      - phrase: Since July 2026 the income Iran earns from oil has fallen by 95%
         href: "#chart-iran-oil-exports-2026/fuels-still-get-out"
       - phrase: the pressure on Iran will be enough
         claim: Two US research groups judge that the first US blockade was critical to getting Iran to sign the June 2026 agreement.
@@ -303,10 +303,10 @@ cards:
             highlight: was critical to securing the MoU
     verification:
       status: problems
-      textHash: "408c6eca9d94"
-      checkedAt: 2026-12-31
+      textHash: "c8088faafff8"
+      checkedAt: 2027-01-01
       notes:
-        - '"Oil income has fallen by 95%" should be about the value of oil exports. Iran went on earning from oil already past the blockade: deliveries to China from June to September were still a little under half their earlier level. The 95% is also our own estimate, so it needs "around".'
+        - '"The income Iran earns from oil has fallen by 95%" should be about the value of oil exports. Iran went on earning from oil already past the blockade: deliveries to China from June to September were still a little under half their earlier level. The 95% is our own estimate, which the chart explains.'
         - 'Refined fuels brought in about a third of Iran''s oil income before the war, and some still get out: about $1 billion worth from 14 July to early December 2026. That is roughly 5% of what Iran''s oil earned over the same length of time in 2025 (crude $48 billion a year, plus fuels at about a third of the total). So the heading holds.'
         - 'The figure for the leak is the Wall Street Journal''s, read through Middle East Monitor.'
 

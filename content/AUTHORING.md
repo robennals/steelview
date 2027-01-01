@@ -7,7 +7,12 @@ context.
 
 Comparing across time and space makes numbers more meaningful.
 
-Everything below is machinery serving those two sentences. Where a rule here
+**The visualizations are what make this site work.** A viewpoint is partly a way
+in to the most informative ones. Covering several viewpoints is also how we make
+sure we hold the data each side would cite, rather than picking the data that
+suits one of them.
+
+Everything below is machinery serving those aims. Where a rule here
 does not cover the case in front of you, reason from them: does this make the
 argument harder to mislead with, and does it give the reader something to
 compare against?
@@ -111,7 +116,9 @@ viewpoint cites it, a card shows it, or a chart in `charts/` draws on it.
 Everything else goes in the extra folders; an extra chart may draw on quotes in
 either. `check:integrity` fails on anything in the wrong folder: move the file,
 keeping its name, when what uses it changes. Do not delete a chart or a quote
-because no viewpoint uses it. Evidence gathered to answer a question one side
+because no viewpoint uses it. A viewpoint or crux the editor sets aside goes in
+`extra-viewpoints/` or `extra-cruxes/`, which neither the site nor the checks
+read, so recheck its citations before bringing it back. Evidence gathered to answer a question one side
 raises is kept in the extra folders, held to every rule the rest meets, and
 **read it before researching anew** when choosing what a viewpoint should cite
 or show.
@@ -162,6 +169,17 @@ the subgroups or rates that cut the other way — as further readings, lines or
 comparison rows. If it cannot, add them to the chart rather than leaving the
 contrast in a chart no card shows. The cruxes draw out what the contrast means
 for each side.
+
+**Show the full context even when it appears to weaken the case.** The goal of a
+visualization is to be maximally honest, whichever viewpoint it sits in. A reader
+should be able to see from it where things are more subtle than the card says.
+Never shorten a date range, drop a row or leave out a comparison because it helps
+the other side.
+
+**Make the other framings easy to reach.** In its full version, a chart should
+often lead on to related views of the same data that frame it differently, such
+as a rate beside a count or another starting point, including views that cut
+against the viewpoint that sent the reader there.
 
 ### The Charts Must Answer All Viewpoints’ Questions
 
