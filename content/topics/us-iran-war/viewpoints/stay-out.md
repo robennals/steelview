@@ -2,58 +2,60 @@
 name: Iran will improve if we stay out of the way
 draft: ai
 ---
-Iran's own people are its best hope for a better government. They are well schooled and vote for moderates when they can. They keep pressing their rulers for change, and US pressure has set them back. So the US should ease its sanctions through talks and stop trying to change Iran's government.
+Iran has the potential to be a great country. It's people are educated, vote for moderate leaders, and keep asking for change. The best thing the US can do is to stay out of the way.
 
-### Iranians are healthier and better schooled than people in most countries
+### Iran's people are healthy and well educated
 
-Iranians are well equipped to run a better country. In 1990 Iranian adults had spent about as long in school as people in the median country. Now they average 11 years, more than in most countries and far more than in other autocracies or Arab states. They also live longer than people in most countries.
+Iran has the potential to be a great country. Iran's people are better educated than those of most other countries, including most Arab states. They also have a longer life expectancy than most countries.
 
-Schooling alone doesn't bring freedom. Saudi adults have even more of it. But two economists call Iran's educated middle class "the political foundation for change". It was the base of the reformists in the 1990s and of the big protests since.
+Iran's educated middle class has been called "the political foundation for change". The recent reform movements have been supported by that middle class and if that middle class keeps gaining in strength then it is likely Iran will reform.
 
-Iran is not rich, though. Its income per head is about the median country's, and it has fallen since 2010.
 
 ### Iranians have elected moderates in most presidential elections since 1997
 
-Iranians can only vote for candidates the Guardian Council approves. In 1997 it let 4 of 238 run. Within that narrow choice, reformists and moderates won five of the last eight presidential elections.
+While Iranians can vote for their leaders, they are limited to candidates aprpoved by the Guardian Council. Despite those limits, reformists and moderates won most of the last eight presidental elections.
 
-- **1997 and 2001.** The reformist Mohammad Khatami won 69% of the vote and then 77%. Turnout in 1997 was 80%.
-- **2013 and 2017.** The moderate Hassan Rouhani won outright with 51% and then 57%.
-- **2024.** Masoud Pezeshkian was the only moderate in the race. He won the runoff with 54%.
+```vis
+- **Khatami in 1997 and 2001** With 69 and 77.
+- **Rouhani in 2013 and 2017** With 51 and 57.
+- **Pezesshkian in 2024
+```
 
-Each loss had its own cause. In 2005 the vote was split between two reformists. In 2009 the reformists said the count was rigged. In 2021 no prominent reformist was allowed to run, and turnout fell to a record low.
+Even when reformists didn't win, this usually wasn't because the people didn't support them. In 2005 two reformists split the vote, in 2009 the vote was likely rigged, and in 2021 no reformist was allowed to run.
 
-Real power lies with the Supreme Leader. But the votes show what Iranians want.
+The Iranian people want to be governed by moderate reformist leaders. What holds the country back is that real power is hold by the Supreme Leader and the Republical Guard.
 
-### Iran helped America in Afghanistan, and America called it evil
 
-After Khatami's election, Iran and America began reaching out to each other. In 2000 the US eased some sanctions.
+### Iran and the US came close to making peace in 2000
 
-After the 9/11 attacks, Iran helped the US set up a new government in Afghanistan. At the Bonn conference in late 2001, the US envoy found no delegation more helpful. Iran also pledged $500 million and offered to train Afghan soldiers. The US took up none of its offers.
+In 1997 Iran elected Khatami, a moderate, as president. Under his leadership, Iran and America starder to improve their relations and in 2000, the US eased some sanctions.
 
-Instead, in January 2002 President Bush named Iran in an "axis of evil". Washington had its reasons. Iran backed Hamas and was building a nuclear program. But an expert on Iran says the speech convinced its hardliners that giving ground to America was pointless.
+This tentative friendship initially continued after the 9/11 attacks and Iran helped te US set up a new government in Afghanistan.
 
-### Iranians already press their rulers for change, without outside help
+But then in January 2002 George W Bush declared that Iran was in an "axis of evil" and thus an enemy of the US. This made Khatami and other moderates loose credibility and shifted power to hard-liners. Things got even worse when the US invaded Iraq, prompting fears in Iran that the US would invate them too unless they had nuclear weapons.
 
-Iranians don't need outsiders to tell them to want change. They have risen up six times since 1999, each time over something at home. Students protested the closing of a newspaper in 1999. Voters protested a disputed election in 2009. Later waves came over prices, a young woman's death after her arrest and a collapsing currency.
 
-Every one of these waves was put down by force. Security forces killed protesters each time, and thousands in the last crackdown.
+### Iranians are already pushing for change
 
-But pressure from below has won ground. Millions of women defy the hijab rules in daily life. When parliament passed harsher penalties, the president refused to sign them. Enforcement of the rules is now "effectively suspended" in many places.
+The Iranian people are already pushing their leaders for change, and it is likely they will eventually succeed. 
 
-### Iran's freedoms fell in both long spells of rising US pressure
+There has been six popular uprisings in Iran since 1999. Each time the government put down the protests with force, and each time this made the govrenment less popular.
 
-Researchers at V-Dem rate every country's democracy from 0 to 1. Iran's rating fell from 2004 to 2010 while other autocracies' rose. The US had named Iran in an "axis of evil" in 2002, and the UN put sanctions on it from 2006. After the US left the nuclear deal in 2018 Iran's rating fell twice as fast as theirs.
+And there has been real progress. Enforcement if hijab rules on women is now "effectively suspended".
 
-Freedom House tells the same story. Its score for Iran held at 17 or 18 out of 100 from 2013 to 2019. In 2019 the US put full sanctions on Iran's oil. Iran's score then fell almost every year, to 10 in 2025.
 
-The pattern has an exception. Iran's rating rose from 2012 to 2016 under the toughest sanctions yet, as talks began. Much of the earlier fall also came before the UN sanctions, as hardliners won the 2005 election.
+### US pressure consistently makes things worse
 
-Each fall came with crackdowns at home too, so the ratings can't show how much US pressure caused. But two economists found that sanctions shrank the middle class that drives reform.
+The main thing that causes people to support hard liners in the government is fear that the US will attack them. Take away that fear and positive change will likely come.
 
-### So the US should ease sanctions through diplomacy, and stop trying to change Iran's government
+V-Dem and Freedom house both track how free and democratic Iran has been over time. Both show that nearly every time the US threatens Iran, Iran becomes less free and less democratic.
 
-The US should ease its sanctions on Iran through talks with Iran's rulers. It has done so before. When the nuclear deal eased sanctions in 2016, Iran's economy grew nearly 9%. When the US left the deal, it shrank two years running.
+Economists have also found that economic sanctions shrink the middle class that pushes for reform.
 
-More money may help Iran's rulers pay for repression. We accept that risk. Decades of broad sanctions have hurt Iranians but done little to change their rulers' aims.
 
-The US should also stop trying to change Iran's government. Iranians already press their rulers for change. Change in Iran is for Iranians to make.
+### So the US should ease sanctions and allow Iran to fix itself
+
+The best thing the US can do to improve the situation with Iran is to just get out of the way.
+
+The US should end sanctions, end military attacks, and allow Iran to feel safe enough to reform of its own accord.
+

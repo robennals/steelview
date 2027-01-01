@@ -1,5 +1,5 @@
 ---
-name: A checked deal, now
+name: Return to the deal we had before
 ---
 The most important thing is preventing Iran from obtaining a nuclear bomb. The US should offer to ease sanctions in exchange for inspector-verified limits on Iran's nuclear program.
 

@@ -59,7 +59,7 @@ Realistically that leaves force or regime change as the only viable options.
 
 Decades of sanctions limited Iran's oil exports temporarily, but Iran was able to work around them by using a "shadow fleet" of tankers to export oil to China. Iran's leaders still had enough money to sustain the regime and its nuclear ambitions, even if Iran's people were suffering.
 
-The recent blockade has changed this. Since July 2026 the income Iran earns from oil has fallen by 95%. If the US has the will to maintain the blockade then it is likely that at some point the pressure on Iran will be enough that they will be willing to give up their weapons program.
+The recent blockade has changed. Since July 2026 Iran's exports have stopped almost entirely. If the US has the will to maintain the blockade then it is likely that at some point the pressure on Iran will be enough that they will be willing to give up their weapons program.
 
 
 ### So we should do what is needed to end Iran's nuclear program
