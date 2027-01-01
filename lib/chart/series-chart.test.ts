@@ -300,6 +300,14 @@ test('a tick unit is written on every labelled value, and the plot moves right o
   assert.equal(layoutReading(s, s.readings[0], 'wide').geometry.left, CHART_GEOMETRY.wide.left);
 });
 
+test('a dollar tick unit goes before its number', () => {
+  const s = series();
+  const narrow = layoutReading(s, { ...s.readings[0], tickUnit: '$' }, 'narrow');
+  const labels = narrow.valueTicks.flatMap(t => t.label ?? []);
+  assert.ok(labels.length > 0);
+  assert.ok(labels.every(label => /^\$[\d.,]+[km]?$/.test(label)), labels.join(' | '));
+});
+
 test('crowded year ticks are thinned between themselves, not only beside the ends', () => {
   const ticks = Array.from({ length: 10 }, (_, i) => ({ x: i * 25, label: String(2017 + i) }));
   const kept = dropCrowdedTicks(ticks, 11);

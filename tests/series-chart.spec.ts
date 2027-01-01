@@ -173,6 +173,18 @@ test('a card names the events its point rests on, with no click needed', async (
   await expect(deal.locator('.sv-deck__card .sv-periods__event-key').first()).toContainText('Iraq reactor bombed');
 });
 
+// Depends on authored us-iran-war content: Stay out's freedom chart marks three
+// spells of US pressure, and a phone has no room to name them all.
+test('a phone shades every spell on a card, even one it has no room to name', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/topics/us-iran-war');
+  const stay = await openViewpoint(page, 'stay-out');
+  const plot = stay.locator('.sv-chart__svg[data-variant="narrow"]', { has: page.locator('.sv-chart__event-name', { hasText: 'Sanctions' }) }).first();
+  await expect(plot).toBeAttached();
+  await expect(plot.locator('.sv-chart__event-span')).toHaveCount(3);
+  expect(await plot.locator('.sv-chart__event-name').count()).toBeLessThan(3);
+});
+
 // Depends on authored uk-immigration content: the uk-migration table has
 // three lines (immigration, emigration, net migration), one more than a phone has room for.
 test('a table with more columns than a phone has room for leaves the last out, and each row opens to list it', async ({ page }) => {

@@ -142,7 +142,9 @@ function Plot({
   // spell too short to see as a band, such as a strike lasting days, is drawn
   // as a single date.
   const isSpan = <E extends { at: number; until?: number }>(event: E): event is E & { until: number } => event.until !== undefined && event.until - event.at >= 4;
-  // Only an event whose name found room is drawn, so no band or line goes unexplained; the full chart's numbered markers show them all.
+  // A date whose name found no room is left out, so no line goes unexplained. A
+  // spell is shaded even then: shading some spells and not others would mislead
+  // about when they happened. The full chart's numbered markers name them all.
   const namedEvents = layout.eventLabels.filter((event): event is typeof event & { row: number } => event.row !== null);
   const rowHeight = eventRowHeight(g.fontSize);
   const rowBottom = (row: number) => g.top - 3 - row * rowHeight;
@@ -205,7 +207,7 @@ function Plot({
 
       {/* A spell the chart's point rests on (a deal in force, a blockade), shaded behind the data. */}
       {/* Every other spell a shade darker, so two that meet (sanctions, then a deal) read as two. */}
-      {namedEvents.filter(isSpan).map((event, i) => (
+      {layout.eventLabels.filter(isSpan).map((event, i) => (
         <g key={`span-${event.at}`}>{down('span', band => <rect className="sv-chart__event-span" data-alternate={i % 2 === 1 || undefined} x={event.at} y={band.top} width={Math.max(event.until - event.at, 1)} height={band.height} />)}</g>
       ))}
 

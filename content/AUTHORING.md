@@ -788,7 +788,8 @@ separate line naming the unit, so the reader must get it from one of three
 places. The title, when it says what is counted (“US military deaths”,
 “Executions per year in Iran”). The numbers themselves: “%” and “£” are printed
 on them, and a line chart reading's short `tickUnit` (“kg”) is written after
-every axis number (“500 kg”). Or the subtitle, for a unit or scale the title
+every axis number (“500 kg”), except “$”, which goes before it (“$500”). Or
+the subtitle, for a unit or scale the title
 does not carry (“US$ billions, not adjusted for inflation”; “Percentage
 points”; “Share of returned mail ballots”). `valueLabel` still says exactly
 what is measured: a data panel's More shows it as “Measured: …”, and tables use
@@ -933,7 +934,9 @@ line chart draws it at the top of the plot over a dashed line, in the card and
 the full chart; a period timeline lists it under its events row. Names that
 would collide are dropped, the later first, and a phone has room for fewer, so
 keep them short and few. `until` turns an event into a spell (a deal in force,
-a blockade), shaded from `period` to `until`.
+a blockade), shaded from `period` to `until`. A spell stays shaded when its
+name is dropped, so a reader never sees only some of them; say in the subtitle
+what the shading marks.
 
 **Definitional discontinuities are marked, not smoothed.** The `breaks` array
 takes a period, a short label and a note in the source's own terms.

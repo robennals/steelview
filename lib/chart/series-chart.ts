@@ -972,7 +972,12 @@ export function layoutReading(
   const ticks = niceTicks(...valueSpan(values, fromZero));
   const valueMin = ticks[0];
   const valueMax = ticks[ticks.length - 1];
-  const tickText = (value: number, on: SeriesReading = reading) => (on.tickUnit ? `${formatTick(value, on.unit)} ${on.tickUnit}` : formatTick(value, on.unit));
+  const tickText = (value: number, on: SeriesReading = reading) => {
+    const number = formatTick(value, on.unit);
+    if (!on.tickUnit) return number;
+    // A dollar sign goes before its number: "$40,000", not "40,000 $".
+    return on.tickUnit === '$' ? `$${number}` : `${number} ${on.tickUnit}`;
+  };
   const rightValues = valuesOn('right');
   const secondTicks = partner ? alignedTicks(...valueSpan(rightValues, true), ticks.length - 1) : [];
   // Panels each fit their own axis, so the left inset must hold the widest label of any of them.
