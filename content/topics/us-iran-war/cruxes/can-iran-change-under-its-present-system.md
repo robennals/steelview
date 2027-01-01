@@ -5,7 +5,7 @@ kind: assumption
 divides: [nuclear, stay-out]
 positions:
   - viewpoint: nuclear
-    holds: "The nuclear program went on under reformist presidents because the Supreme Leader decides, and only new rulers will end it."
+    holds: "Real power lies with rulers who put spreading revolution before their people's welfare, so a better government means a new one."
   - viewpoint: stay-out
-    holds: "Iranians have elected moderates in most presidential elections and keep pressing their rulers. That pressure has already eased enforcement of the hijab rules."
+    holds: "Iranians have elected moderates in most presidential elections and keep pushing for change. That push has already eased enforcement of the hijab rules."
 ---

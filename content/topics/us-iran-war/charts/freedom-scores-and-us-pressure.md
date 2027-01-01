@@ -37,7 +37,7 @@ series:
   subtitle: 'V-Dem and Freedom House ratings, with spells of US pressure shaded'
   description: >-
     Two expert ratings of political freedom in Iran, drawn on one plot, with each step up in US pressure and each deal marked, beside events inside Iran.
-    The two long spells of rising US pressure are shaded: from the "axis of evil" speech in January 2002 to the wider UN and US sanctions of June 2010, and from the US exit from the nuclear deal in May 2018.
+    Three spells of US pressure are shaded: from the "axis of evil" speech in January 2002 to the wider UN and US sanctions of June 2010; the oil and bank sanctions of 2012 to 2015, when Iran's V-Dem rating rose; and from the US exit from the nuclear deal in May 2018.
     V-Dem's electoral democracy index, from 0 to 1, runs back to 1990 and is shown against the median of the world's other autocracies (left axis).
     Freedom House scores political rights and civil liberties out of 100 each year from 2013 (right axis); its report for a year is published early in the next, and each point is placed at the year it covers.
   periodLabel: Year
@@ -50,20 +50,25 @@ series:
     - period: '2002-01'
       until: '2010-06'
       label: 'Rising pressure: from the "axis of evil" speech to wider UN and US sanctions'
-      onCard: 'Axis of evil, sanctions'
-      note: 'President Bush named Iran in an "axis of evil" in January 2002. The UN put sanctions on Iran from December 2006 and widened them in June 2010, when the US tightened its own. Pressure kept rising after this, with US sanctions on banks dealing with Iran from 2012.'
+      onCard: 'Axis of evil'
+      note: 'President Bush named Iran in an "axis of evil" in January 2002. The UN put sanctions on Iran from December 2006 and widened them in June 2010, when the US tightened its own.'
       sources: [14, 15, 16]
     - {period: '2005-06', label: 'Ahmadinejad elected', source: 25}
     - {period: '2006-12', label: 'First UN sanctions', source: 15}
     - {period: '2009-06', label: 'Disputed election; protests crushed', source: 26}
-    - {period: '2011-12', label: 'US sanctions on banks dealing with Iran', source: 17}
+    - period: '2012-01'
+      until: '2016-01'
+      label: 'Sanctions on oil exports and banks, the toughest yet'
+      onCard: 'Sanctions'
+      note: 'US sanctions on foreign banks that dealt with Iran’s central bank, passed at the end of 2011, and the world’s pressure on its oil. Talks began in the same years, and led to the interim deal of November 2013.'
+      sources: [17, 31]
     - {period: '2013-06', label: 'Rouhani elected', source: 27}
     - {period: '2013-11', label: 'Interim nuclear deal', source: 18}
     - {period: '2016-01', label: 'Nuclear deal takes effect', source: 19}
     - period: '2018-05'
       until: '2025-12'
       label: 'US leaves the deal; its sanctions return'
-      onCard: 'US exit, full sanctions'
+      onCard: 'US exit'
       note: 'The US left the nuclear deal in May 2018, reimposed its sanctions that November, and put all of Iran’s oil exports under them from May 2019.'
       sources: [20, 21]
     - {period: '2019-11', label: 'Fuel protests crushed', source: 28}

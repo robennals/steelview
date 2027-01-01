@@ -29,9 +29,14 @@ figure:
     - {label: "Colin Kahl, Pentagon policy chief, Feb 2023", year: "February 2023", estimate: {value: 12, qualifier: about, asPublished: "about 12 days"}, group: "After the US left the deal, before the 2025 strikes", source: 4}
     - {label: "Defense Intelligence Agency, May 2025", year: "May 2025", high: 7, asPublished: "probably less than one week", group: "After the US left the deal, before the 2025 strikes", source: 3}
 observationMarks:
+  a-year-away-under-the-deal: {rows: ["US government, 2015", "US government, 2016", "Defense Intelligence Agency, May 2025"]}
   days-from-bomb-grade-before-strikes: {rows: ["US government, 2016", "A State Department official, Mar 2022", "Colin Kahl, Pentagon policy chief, Feb 2023", "Defense Intelligence Agency, May 2025"]}
 ---
 ## Observations {#breakout-time-over-time--observations-breakout-time-over-time}
+
+### The 2015 deal kept Iran a year from bomb-grade uranium {#breakout-time-over-time--a-year-away-under-the-deal}
+
+Before the deal the US government put Iran two to three months from enough fissile material for a weapon, and under it "12 months or more". [1](#source-breakout-time-over-time-1) Seven years after the US left the deal, it was "probably less than one week". [3](#source-breakout-time-over-time-3)
 
 ### Iran went from a year from bomb-grade uranium to days, until strikes left it no known route {#breakout-time-over-time--days-from-bomb-grade-before-strikes}
 

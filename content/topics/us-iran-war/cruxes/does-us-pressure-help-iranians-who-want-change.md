@@ -5,9 +5,9 @@ kind: assumption
 divides: [stay-out, nuclear, leave-now]
 positions:
   - viewpoint: stay-out
-    holds: "Each time the US turned up the pressure, Iran's freedoms fell and the middle class that drives reform shrank."
+    holds: "Fear of attack drives Iranians toward hard-liners, and sanctions shrink the middle class that pushes for reform."
   - viewpoint: nuclear
-    holds: "Economic pressure and blows to the forces that crush protest help Iranians who want their rulers gone."
+    holds: "Iran's rulers put revolution before their people, so cutting off their money weakens the people standing in the way of change."
   - viewpoint: leave-now
     holds: "The war gave Iran's rulers cover to treat critics as enemy agents, and executions over protests rose after it began."
 ---

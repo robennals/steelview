@@ -227,6 +227,10 @@ cards:
         - 'Editor''s decision (2026-12-30): the hardliners'' opposition is left out for brevity. In October an official also said Iran would show no flexibility on its nuclear program.'
         - 'The National is UAE-owned, and its account of Iran''s plan rests on unnamed sources.'
   - heading: So offer sanctions relief for nuclear limits, and open the strait
+    visual:
+      cite: "#chart-breakout-time-over-time/a-year-away-under-the-deal"
+      kind: estimateRange
+      title: How fast Iran could make bomb-grade uranium
     citations:
       - phrase: the June 2026 agreement that tried this broke down within a month
         claim: "The US and Iran signed an agreement on 17 June 2026 to reopen the strait, and the ceasefire had effectively ended by mid-July."
@@ -266,4 +270,5 @@ cards:
       checkedAt: 2026-12-31
       notes:
         - '"Should be possible" and "better than the state we have today" are the viewpoint''s judgments.'
+        - 'The chart shows what the 2015 deal bought: a year or more from bomb-grade uranium, against days by 2025. Since the 2025 strikes Iran has had no known route to it, as the chart''s note says, so the chart compares the deal with the years after the US left it, not with today.'
         - 'Analysts blame the June agreement''s vague terms on shipping routes as well as the lack of trust.'
