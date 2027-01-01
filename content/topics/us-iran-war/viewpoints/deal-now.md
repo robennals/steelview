@@ -13,7 +13,7 @@ It is also likely that Iran's rivals would feel the need to also obtain nuclear 
 
 Before the strikes, Iran was dangerously close to having a nuclear bomb. It had produced large quantities of 60%-refined uranium, and the further refining to weapons-grade 90% would have taken less than a week.
 
-The strikes have set Iran's program back. With the centrifuges destroyed and its 60%-refined uranium buried under rubble, it will take Iran at least 9 months to make a weapon.
+The strikes have set Iran's program back. With the centrifuges destroyed and its 60%-refined uranium likely buried under rubble, it will take Iran at least 9 months to make a weapon.
 
 But the strikes also made Iranian leaders more keen to obtain a bomb, since they believe it would make the US less likely to attack them. They also made more regular Iranians believe that Iran should have nuclear weapons.
 

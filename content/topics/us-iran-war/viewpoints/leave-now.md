@@ -44,7 +44,7 @@ President Pezeshkian still argues for a deal, but the more the US scares Iranian
 
 War empowers hard line leaders to crush their opponents by labelling them as supporters of the enemy. 
 
-In the first three months after the war started, Iran killed 37 people for political crimes, up from 6 in the five months before. 
+In the first three months after the war started, Iran executed 37 people for political crimes, up from 6 in the five months before. 
 
 Iran did kill thousands of protesters in January, but the executions associated with those protests only happened after the war started.
 
@@ -60,7 +60,7 @@ Iran's security council says the strait will stay closed until the US "corrects 
 
 ### The war has cost 25 American lives and $47 billion so far
 
-The war has cost the US $47 billion, led to the deaths of 25 US service members and many Iranians, and increased fuel prices around the world.
+The war has cost the US $47 billion as of October and likely much more now, led to the deaths of 25 US service members and many Iranians, and increased fuel prices around the world.
 
 The longer the war goes on, the greater its costs will be.
 

@@ -39,7 +39,7 @@ The strikes slowed down Iran's nuclear program, but Iran will still likely obtai
 
 History tells us that sanctions alone rarely stop a nuclear weapons program.  
 
-The 2015 deal slowed Iran down, but Iran was still enriching and even that cap would have ended after 15 years. Even Barack Obama admitted that, once the 2015 deal ended in 2030, Iran would be close to having enough material for a nuclear weapon.
+The 2015 deal slowed Iran down, but Iran was still enriching and even that cap would have ended after 15 years. Even Barack Obama admitted that Iran would be close to having enough material for a nuclear weapon by the end of that 15 year period.
 
 It is not sufficient to merely slow Iran's weapons program. We need to end it. 
 
@@ -52,7 +52,7 @@ The only country to have given up a nuclear program due to sanctions and negotia
 
 Iran does not have a nuclear armed ally, nor would we want them to have one. While Iran has deals with Russia and China, those relationships are not close enough that Iran can expect nuclear protection. 
 
-Realistically that leaves force or regime change as the only viable options.
+Realistically that leaves force (including the current blocade) or regime change as the only viable options.
 
 
 ### The blockade has cut off Iran's oil money, as sanctions never did

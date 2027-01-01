@@ -1,6 +1,5 @@
 ---
 name: Iran will improve if we stay out of the way
-draft: ai
 ---
 Iran has the potential to be a great country. It's people are educated, vote for moderate leaders, and keep asking for change. The best thing the US can do is to stay out of the way.
 
@@ -21,32 +20,34 @@ While Iranians can vote for their leaders, they are limited to candidates aprpov
 - **Pezesshkian in 2024
 ```
 
-Even when reformists didn't win, this usually wasn't because the people didn't support them. In 2005 two reformists split the vote, in 2009 the vote was likely rigged, and in 2021 no reformist was allowed to run.
+Even when reformists didn't win, this usually wasn't because the people didn't support them. In 2005 two reformists split the vote, in 2009 the vote was likely rigged, and in 2021 no prominent reformist was allowed to run.
 
 The Iranian people want to be governed by moderate reformist leaders. What holds the country back is that real power is hold by the Supreme Leader and the Republical Guard.
 
 
 ### Iran and the US came close to making peace in 2000
 
-In 1997 Iran elected Khatami, a moderate, as president. Under his leadership, Iran and America starder to improve their relations and in 2000, the US eased some sanctions.
+In 1997 Iran elected Khatami, a moderate, as president. Under his leadership, Iran and America started to improve their relations and in 2000, the US eased some sanctions.
 
 This tentative friendship initially continued after the 9/11 attacks and Iran helped te US set up a new government in Afghanistan.
 
-But then in January 2002 George W Bush declared that Iran was in an "axis of evil" and thus an enemy of the US. This made Khatami and other moderates loose credibility and shifted power to hard-liners. Things got even worse when the US invaded Iraq, prompting fears in Iran that the US would invate them too unless they had nuclear weapons.
+But then in January 2002 George W Bush declared that Iran was in an "axis of evil" and thus an enemy of the US. This made Khatami and other moderates loose credibility and shifted power to hard-liners. 
+
+Things got even worse when the US invaded Iraq, prompting fears in Iran that the US would invate them too unless they had nuclear weapons.
 
 
 ### Iranians are already pushing for change
 
 The Iranian people are already pushing their leaders for change, and it is likely they will eventually succeed. 
 
-There has been six popular uprisings in Iran since 1999. Each time the government put down the protests with force, and each time this made the govrenment less popular.
+There has been six popular uprisings in Iran since 1999 and popular support for the government has been gradually declining.
 
-And there has been real progress. Enforcement if hijab rules on women is now "effectively suspended".
+And there has been real progress. Enforcement if hijab rules on women is now "effectively suspended" in many places.
 
 
-### US pressure consistently makes things worse
+### US pressure usually makes things worse
 
-The main thing that causes people to support hard liners in the government is fear that the US will attack them. Take away that fear and positive change will likely come.
+When the US attacks Iran, the people usually rally around their government, even people who were previously pushing it to moderate. After the 2026 strikes, protests against the government were replaced with protests in favor of it.
 
 V-Dem and Freedom house both track how free and democratic Iran has been over time. Both show that nearly every time the US threatens Iran, Iran becomes less free and less democratic.
 
