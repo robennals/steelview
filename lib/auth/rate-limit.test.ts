@@ -6,11 +6,12 @@ function makeStore(): RateLimitStore & { _records: Map<string, RateLimitRecord> 
   const records = new Map<string, RateLimitRecord>();
   return {
     _records: records,
-    async get(key) {
-      return records.get(key) ?? null;
-    },
-    async set(key, record) {
-      records.set(key, { ...record });
+    async hit(key, { windowMs, now }) {
+      const last = records.get(key);
+      const windowOver = !last || now.getTime() - last.windowStart.getTime() >= windowMs;
+      const record = windowOver ? { count: 1, windowStart: now } : { ...last, count: last.count + 1 };
+      records.set(key, record);
+      return record;
     },
   };
 }
