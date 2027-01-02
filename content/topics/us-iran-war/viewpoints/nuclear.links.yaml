@@ -216,7 +216,7 @@ cards:
             highlight: If we do not stop them now, they will become invulnerable.
     verification:
       status: verified
-      textHash: "ddb5983cc943"
+      textHash: "b7ea21b6c69e"
       checkedAt: 2027-01-02
       notes:
         - 'Not in the text, but on the chart: Iran blocked Pickaxe Mountain''s tunnel entrances in July and August 2026, and US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment before the war.'
