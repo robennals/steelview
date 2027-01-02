@@ -6,11 +6,14 @@ quote: |-
   2026-Feb | 02/02 | 2.867 | 02/09 | 2.902 | 02/16 | 2.924 | 02/23 | 2.937 |  |
   2026-May | 05/04 | 4.452 | 05/11 | 4.500 | 05/18 | 4.490 | 05/25 | 4.475 |  |
   2026-Oct | 10/05 | 4.354 | 10/12 | 4.331 | 10/19 | 4.284 | 10/26 | 4.269 |  |
+  2026-Nov | 11/02 | 4.153 | 11/09 | 3.995 | 11/16 | 3.805 | 11/23 | 3.642 | 11/30 | 3.505
+  2026-Dec | 12/07 | 3.464 | 12/14 | 3.393 | 12/21 | 3.324 | 12/28 | 3.318 |  |
 
-  Release Date: 10/27/2026
+  Release Date: 12/29/2026
 stance: supports
 quoteUnit: $
 title: Weekly U.S. Regular All Formulations Retail Gasoline Prices
 url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W
+localFile: datasets/eia.gov/gasoline-weekly-2026-12-29.html
 publisher: US Energy Information Administration
-date: 2026-10-27
+date: 2026-12-29

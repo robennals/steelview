@@ -8,12 +8,12 @@ quote: |-
   "total":"10", "casualty_CATEGORIES":"TOTAL DEATHS" …
   "total":"4", "casualty_CATEGORIES":"TOTAL HOSTILE DEATHS" …
   "total":"6", "casualty_CATEGORIES":"TOTAL NON-HOSTILE DEATHS" …
-  "total":"468", "casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)" …
-  "extractionDate":"December 21, 2026"
+  "total":"469", "casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)" …
+  "extractionDate":"December 31, 2026"
 stance: supports
 title: "Defense Casualty Analysis System: conflict casualty summaries by category, Operation Epic Fury and Overseas Operations"
 url: https://dcas.dmdc.osd.mil/dcas/app/conflictCasualties/oo/byCategory
 fileUrl: https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totDeath/oo
-localFile: datasets/dcas.dmdc.osd.mil/category-oo-totDeath-2026-12-21.json
+localFile: datasets/dcas.dmdc.osd.mil/category-oo-totDeath-2026-12-31.json
 publisher: US Department of Defense, Defense Casualty Analysis System
-date: 2026-12-21
+date: 2026-12-31

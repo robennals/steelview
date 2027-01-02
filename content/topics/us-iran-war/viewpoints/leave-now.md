@@ -22,7 +22,7 @@ If we want Iran to limit its nuclear weapons program, we need to make peace, not
 
 Oman's foreign minister was mediating between Iran and the US in the 2026 talks.
 
-The day before the strikes, he said "A peace deal is within our reach".
+The day before the February 2026 strikes, he said "A peace deal is within our reach".
 
 He said Iran had agreed it "will never ever have nuclear material that will create a bomb" and that there would be "full and comprehensive verification".
 
@@ -51,12 +51,12 @@ A fifth of the world's oil passes through the Strait of Hormuz, making it one of
 
 Iran had kept the strait open for years, even during the 2025 strikes, but chose to attack ships passing through in response to the war.
 
-Iran's security council says the strait will stay closed until the US "corrects its behavior".
+Iran's security council said in August that the strait will stay closed until the US "corrects its behavior".
 
 
-### The war has cost 25 American lives and $47 billion so far
+### The war has cost 25 American lives and over $48 billion
 
-The war has cost the US $47 billion as of October and likely much more now, led to the deaths of 25 US service members and many Iranians, and increased fuel prices around the world.
+The war had cost the US $48 billion as of November and likely much more now, led to the deaths of 25 US service members and many Iranians, and increased fuel prices around the world.
 
 The longer the war goes on, the greater its costs will be.
 

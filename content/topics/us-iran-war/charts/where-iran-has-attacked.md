@@ -20,6 +20,15 @@ sources:
   - bbc-2021-iran-diplomat-convicted-france-bomb-plot  # 18
   - doj-2025-iran-hired-mob-to-kill-alinejad  # 19
   - hrw-2025-iran-missiles-killed-israeli-civilians  # 20
+  - al-monitor-2027-iran-attacks-gulf-states-and-jordan  # 21
+  - roya-2026-iran-fired-119-missiles-and-drones-at-jordan  # 22
+  - reuters-2026-iranian-drones-hit-azerbaijan-airport  # 23
+  - al-jazeera-2026-nato-intercepts-third-missile-toward-turkey  # 24
+  - middle-east-eye-2026-uk-blames-pro-iran-militia-for-cyprus-drone  # 25
+  - doj-2026-iran-backed-front-attacks-in-europe  # 26
+  - doj-2026-iran-backed-attacks-in-canada-and-macedonia  # 27
+  - ynet-2026-belgium-says-iran-ordered-synagogue-attack  # 28
+  - irish-examiner-2026-synagogue-plots-in-germany-and-sweden  # 29
 figure:
   kind: map
   title: Where Iran or groups it backs have attacked
@@ -30,48 +39,51 @@ figure:
   crop: {minLon: -128, maxLon: 156, minLat: -44, maxLat: 66}
   areaLabel: Country
   categoryLabel: Most direct kind of harm
-  sources: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  sources: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
   note: >-
     A plain country is one where these sources name no attack or plot since 2006. It is not proof that there was none, because no complete public list exists. Attacks before 2006, such as the 1983 Beirut and 1994 Buenos Aires bombings, are left out.
-    Iran denies directing most of these. The groups it backs also act for reasons of their own. Some of Iran's own strikes, including those of 2025 and 2026, came after Israel or the US had struck Iran.
+    Iran denies directing most of these. The groups it backs also act for reasons of their own. Some of Iran's own strikes, including those of 2025, 2026 and January 2027, came after Israel or the US had struck Iran.
   categories:
     - {id: struck, label: "Hit by Iran's own missiles or drones", mark: M}
     - {id: groups, label: Armed groups Iran backs fight or attack there, mark: G}
-    - {id: attack, label: Attack blamed on Iran or Hezbollah, mark: A}
+    - {id: attack, label: Attack blamed on Iran or a group it backs, mark: A}
     - {id: plot, label: Failed attack or plot, mark: P}
     - {id: iran, label: Iran, mark: IR}
     - {id: none, label: No attack or plot named in these sources, mark: "—", quiet: true}
   areas:
-    IL: {category: struck, note: 'Hit by Iranian missiles in 2024, 2025 and 2026. Also attacked by Hamas, Hezbollah and the Houthis, all backed by Iran'}
-    SA: {category: struck, note: 'Hit by Iranian missiles and drones in 2026. The Iran-backed Houthis have fired on it since 2015, and were still doing so in December 2026'}
-    AE: {category: struck, note: 'Hit by Iranian missiles and drones in 2026. A Houthi attack on Abu Dhabi in 2022 killed three civilians'}
-    QA: {category: struck, note: 'Hit by Iranian missiles and drones in 2026'}
-    KW: {category: struck, note: 'Hit by Iranian missiles and drones in 2026'}
-    BH: {category: struck, note: 'Hit by Iranian missiles and drones in 2026'}
-    OM: {category: struck, note: 'Hit by Iranian missiles and drones in 2026'}
+    IL: {category: struck, note: 'Hit by Iranian missiles in 2024, 2025 and 2026, and fired at again in January 2027. Also attacked by Hamas, Hezbollah and the Houthis, all backed by Iran'}
+    SA: {category: struck, note: 'Hit by Iranian missiles and drones in 2026, and attacked again in January 2027. The Iran-backed Houthis have fired on it since 2015, and were still doing so in December 2026'}
+    AE: {category: struck, note: 'Hit by Iranian missiles and drones in 2026, and attacked again in January 2027. A Houthi attack on Abu Dhabi in 2022 killed three civilians'}
+    QA: {category: struck, note: 'Hit by Iranian missiles and drones in 2026, and attacked again in January 2027'}
+    KW: {category: struck, note: 'Hit by Iranian missiles and drones in 2026, and attacked again in January 2027'}
+    BH: {category: struck, note: 'Hit by Iranian missiles and drones in 2026, and attacked again in January 2027'}
+    OM: {category: struck, note: 'Hit by Iranian missiles and drones in 2026, and attacked again in January 2027'}
     PK: {category: struck, note: 'Hit by Iranian missiles and drones in January 2024'}
+    AZ: {category: struck, note: 'Azerbaijan says Iranian drones hit an airport in Nakhchivan in March 2026 and injured four people. Iran denies targeting it'}
     SY: {category: groups, note: 'Iran''s advisers and militias helped keep Bashar al-Assad in power through a civil war. By one monitor''s count, his forces and Iranian militias killed 201,260 civilians'}
     IQ: {category: groups, note: 'Iran-backed militias attacked US bases here and in Syria 223 times from October 2023 to December 2024. Iranian missiles killed four civilians in Erbil in January 2024'}
     LB: {category: groups, note: 'Iran armed Hezbollah with thousands of rockets and missiles. Hezbollah joined the 2026 war by firing at Israel'}
     YE: {category: groups, note: 'Iran arms, trains and pays the Houthis, who have attacked more than 100 merchant ships in the Red Sea'}
-    JO: {category: groups, note: 'A drone sent by an Iran-backed militia killed three US soldiers at Tower 22 in January 2024'}
+    JO: {category: struck, note: 'Iran fired 119 missiles and drones at Jordan in the first week of the 2026 war, and 11 got through, its army says. Attacked again in January 2027. A drone sent by an Iran-backed militia killed three US soldiers at Tower 22 in January 2024'}
     PS: {category: groups, note: 'Iran armed, paid and trained Hamas, which the US says enabled its attack on Israel on October 7, 2023'}
     BG: {category: attack, note: 'A bus bombing in Burgas in 2012, blamed on Hezbollah, killed five Israeli tourists and their driver'}
-    NL: {category: attack, note: 'An Iranian Arab activist was shot dead'}
+    NL: {category: attack, note: 'An Iranian Arab activist was shot dead in Amsterdam. An American bank there was attacked with explosives in March 2026, which US prosecutors blame on a front for an Iran-backed Iraqi militia'}
     IN: {category: attack, note: 'A bomb stuck to an Israeli diplomat''s car in New Delhi in 2012 injured his wife and her driver'}
     AU: {category: attack, note: 'Arson at a synagogue in Melbourne and a kosher food company in Sydney in 2024'}
+    GB: {category: attack, note: 'Seven attacks in spring 2026, including the stabbing of two Jewish men in London. US prosecutors blame a front for an Iran-backed Iraqi militia'}
+    BE: {category: attack, note: 'An explosion at a synagogue in Liège and a car fire in Antwerp in March 2026. Belgium''s threat-analysis chief says Iran ordered them'}
+    MK: {category: attack, note: 'Arson at a synagogue in Skopje in April 2026, which US prosecutors blame on a front for an Iran-backed Iraqi militia'}
+    CA: {category: attack, note: 'Two attacks in 2026, which US prosecutors blame on a front for an Iran-backed Iraqi militia'}
+    CY: {category: attack, note: 'A drone hit the British air base at Akrotiri in March 2026. Britain believes a pro-Iran militia launched it'}
     US: {category: plot, note: 'Plots to kidnap and to kill the journalist Masih Alinejad in New York'}
     FR: {category: plot, note: 'An Iranian diplomat was convicted of a 2018 plot to bomb an opposition rally near Paris'}
-    BE: {category: plot, note: 'Airsoft grenades thrown at the Israeli embassy in Brussels in May 2024'}
-    SE: {category: plot, note: 'An unexploded grenade found at the Israeli embassy in Stockholm in January 2024'}
+    SE: {category: plot, note: 'An unexploded grenade found at the Israeli embassy in Stockholm in January 2024. In December 2026 a man was charged with plotting to attack a synagogue in Malmö for a pro-Iranian group, which he denies'}
     AL: {category: plot, note: 'Two Iranian operatives charged in 2018 after they surveilled an Iranian New Year event'}
     GE: {category: plot, note: 'A bomb aimed at a worker at the Israeli embassy in Tbilisi in 2012 was defused'}
     TH: {category: plot, note: 'Explosives went off at a house rented by a group of Iranians in Bangkok in 2012'}
-    GB: {category: plot, note: 'At least one plot between 2018 and 2021, in the West Point journal''s dataset'}
-    DE: {category: plot, note: 'At least one plot between 2018 and 2021, in the West Point journal''s dataset'}
+    DE: {category: plot, note: 'In December 2026 Sweden charged a man with plotting to attack a synagogue in Cologne for a pro-Iranian group, which he denies'}
     DK: {category: plot, note: 'At least one plot between 2018 and 2021, in the West Point journal''s dataset'}
-    CY: {category: plot, note: 'At least one plot between 2018 and 2021, in the West Point journal''s dataset'}
-    TR: {category: plot, note: 'At least one plot between 2018 and 2021, in the West Point journal''s dataset'}
+    TR: {category: plot, note: 'NATO shot down three missiles fired from Iran toward Turkey in March 2026, Turkey says. Iran denies targeting it'}
     CO: {category: plot, note: 'A plot identified in 2021'}
     KE: {category: plot, note: 'A plot identified in 2021'}
     TZ: {category: plot, note: 'A plot identified in 2021'}
@@ -79,7 +91,6 @@ figure:
     BA: {category: plot, note: 'A plot against Western targets between 2011 and 2021, in the West Point journal''s dataset'}
     ZA: {category: plot, note: 'A plot against Western targets between 2011 and 2021, in the West Point journal''s dataset'}
     NG: {category: plot, note: 'A plot against Western targets between 2011 and 2021, in the West Point journal''s dataset'}
-    AZ: {category: plot, note: 'A plot against Western targets between 2011 and 2021, in the West Point journal''s dataset'}
     IR: iran
     AD: none
     AF: none
@@ -101,7 +112,6 @@ figure:
     BW: none
     BY: none
     BZ: none
-    CA: none
     CD: none
     CF: none
     CG: none
@@ -170,7 +180,6 @@ figure:
     ME: none
     MG: none
     MH: none
-    MK: none
     ML: none
     MM: none
     MN: none
@@ -246,9 +255,9 @@ observationMarks:
 ---
 ## Observations {#where-iran-has-attacked--observations-where-iran-has-attacked}
 
-### Since 2006 Iran, or groups it backs, have attacked or plotted attacks in at least 38 countries {#where-iran-has-attacked--attacks-and-plots-worldwide}
+### Since 2006 Iran, or groups it backs, have attacked or plotted attacks in at least 40 countries {#where-iran-has-attacked--attacks-and-plots-worldwide}
 
-Iran fired missiles and drones at Iraq, Syria and Pakistan within 24 hours in January 2024. [3](#source-where-iran-has-attacked-3) In 2026 it fired more than 6,700 at the Gulf Arab states. [2](#source-where-iran-has-attacked-2) Researchers count 54 plots in Europe alone between 2021 and 2024. [16](#source-where-iran-has-attacked-16) In 2025 fourteen countries condemned Iran's attempts "to kill, kidnap, and harass people in Europe and North America". [17](#source-where-iran-has-attacked-17)
+Iran fired missiles and drones at Iraq, Syria and Pakistan within 24 hours in January 2024. [3](#source-where-iran-has-attacked-3) In 2026 it fired more than 6,700 at the Gulf Arab states, and in January 2027, after new US and Israeli strikes, it attacked all six again. [2](#source-where-iran-has-attacked-2) [21](#source-where-iran-has-attacked-21) Researchers count 54 plots in Europe alone between 2021 and 2024. [16](#source-where-iran-has-attacked-16) US prosecutors say a front for an Iran-backed militia carried out 18 attacks there in spring 2026. [26](#source-where-iran-has-attacked-26) In 2025 fourteen countries condemned Iran's attempts "to kill, kidnap, and harass people in Europe and North America". [17](#source-where-iran-has-attacked-17)
 
 ### Armed groups that Iran backs have fought across the Middle East {#where-iran-has-attacked--armed-groups-across-the-region}
 

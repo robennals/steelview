@@ -1,0 +1,13 @@
+quote: |-
+  Series | Item | 2025 September | 2025 November | 2026 September | 2026 October | 2026 November
+  CUUR0000SA0 | All items | 324.800 | 324.122 | 336.940 | 337.511 | 336.040
+  CUUR0000SA0L1E | All items less food and energy | 330.804 | 330.425 | 339.287 | 339.921 | 339.968
+  CUUR0000SA0E | Energy | 283.589 | 279.588 | 341.573 | 340.061 | 318.512
+  CUUR0000SETB01 | Gasoline (all types) | 285.595 | 276.152 | 383.182 | 380.510 | 337.531
+stance: supports
+title: "Consumer Price Index, all urban consumers: index levels to November 2026"
+url: https://data.bls.gov/timeseries/CUUR0000SETB01
+fileUrl: https://api.bls.gov/publicAPI/v2/timeseries/data/
+localFile: datasets/api.bls.gov/cpi-four-series-2025-2026.json
+publisher: US Bureau of Labor Statistics
+date: 2026-12-10

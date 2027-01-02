@@ -29,7 +29,7 @@ series:
     from: '1981'
     to: '2026'
     note: >-
-      Each line runs over the years its counter covers, with a dot on each year counted; a line between dots is not data. Amnesty's yearly Iran counts for 1984–85 and 1991–2022 exist but were not collected for this chart. Amnesty's 1981 figure is for the second half of the year and its 1990 figure for January to June, so both are drawn as part years. 2026 is drawn as provisional: HRANA's count is preliminary, released on 25 December, and HRANA's crackdown count still had thousands of cases under review.
+      Each line runs over the years its counter covers, with a dot on each year counted; a line between dots is not data. Amnesty's yearly Iran counts for 1984–85 and 1991–2022 exist but were not collected for this chart. Amnesty's 1981 figure is for the second half of the year and its 1990 figure for January to June, so both are drawn as part years. 2026 is drawn as provisional: HRANA's count is preliminary, released on 25 December, and its crackdown count, updated in the same report, may still change.
   breaks:
     - period: '2023'
       label: Amnesty counts unannounced executions
@@ -70,8 +70,8 @@ series:
           coverage: {from: '2025', to: '2026', note: "HRANA's calendar-year counts: 2025 as reported to the UN Special Rapporteur, 2026 from its preliminary annual report as relayed by Iran International. HRANA has published calendar-year counts since 2016, but its own pages block automated download, so the earlier years were not read. Its October-to-October series is in the chart \"Executions per year in Iran, by HRANA\"."}
           points: [{period: '2025', value: 22.32}, {period: '2026', value: 14.1, status: provisional}]
         - name: 'Killed outside courts: monitors'
-          coverage: {from: '1988', to: '2026', note: 'Rights groups and the UN: the 1988 prison massacre (Amnesty, a minimum estimate), July 1999 (witnesses, via HRW), November 2019 (Amnesty), 2022–23 (UN fact-finding mission) and December 2025 – February 2026 (HRANA). No independent count was found for 2009 or 2017–18.'}
-          points: [{period: '1988', value: 90.79}, {period: '1999', value: 0.06}, {period: '2019', value: 3.69}, {period: '2022', value: 6.15}, {period: '2026', value: 75.82, status: provisional}]
+          coverage: {from: '1988', to: '2026', note: 'Rights groups and the UN: the 1988 prison massacre (Amnesty, a minimum estimate), July 1999 (witnesses, via HRW), November 2019 (Amnesty), 2022–23 (UN fact-finding mission) and December 2025 – February 2026 (HRANA, as updated by its parent group HRA in December 2026). No independent count was found for 2009 or 2017–18.'}
+          points: [{period: '1988', value: 90.79}, {period: '1999', value: 0.06}, {period: '2019', value: 3.69}, {period: '2022', value: 6.15}, {period: '2026', value: 76.48, status: provisional}]
         - name: 'Killed outside courts: officials'
           coverage: {from: '2009', to: '2026', note: 'Official counts: 2009 (official figures, via Amnesty), 2017–18 (Iranian media, via HRW), November 2019 (a parliamentary committee head) and 2025–26 (the Foundation of Martyrs and Veterans Affairs). The government published no total for 2022.'}
           points: [{period: '2009', value: 0.47}, {period: '2018', value: 0.24}, {period: '2019', value: 2.64}, {period: '2026', value: 33.73, status: provisional}]
@@ -102,7 +102,7 @@ series:
       lines:
         - name: 'Killed outside courts: monitors'
           coverage: {from: '1988', to: '2026'}
-          points: [{period: '1988', value: 5000}, {period: '1999', value: 4}, {period: '2019', value: 321}, {period: '2022', value: 551}, {period: '2026', value: 7007, status: provisional}]
+          points: [{period: '1988', value: 5000}, {period: '1999', value: 4}, {period: '2019', value: 321}, {period: '2022', value: 551}, {period: '2026', value: 7068, status: provisional}]
         - name: 'Killed outside courts: officials'
           coverage: {from: '2009', to: '2026'}
           points: [{period: '2009', value: 36}, {period: '2018', value: 21}, {period: '2019', value: 230}, {period: '2026', value: 3117, status: provisional}]
@@ -142,7 +142,7 @@ Death sentences rose by more than half over the same period. [9](#source-iran-st
 
 ### People hanged over the protests are counted apart from those killed in the streets {#iran-state-killings--protest-executions-counted-apart}
 
-HRANA's 7,007 are people killed during the crackdown itself, protesters, bystanders and members of the forces. [16](#source-iran-state-killings-16)
+The crackdown count is of people killed during the crackdown itself: protesters, bystanders and members of the forces. HRANA had 7,007 in February; its parent group HRA had verified 7,068 by December, the figure drawn here. [16](#source-iran-state-killings-16) [9](#source-iran-state-killings-9)
 
 Separately, at least 41 people were executed in 2026 after trials over the protests. They are among HRANA's 1,303 executions that year, not among the crackdown's dead. [9](#source-iran-state-killings-9)
 

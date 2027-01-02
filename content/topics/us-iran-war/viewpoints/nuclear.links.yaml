@@ -3,7 +3,7 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Keep the blockade on Iran's oil exports until Iran concedes, strike any future weapons facilities Iran builds (perhaps including Pickaxe Mountain), and encourage regime change in Iran."
+  asks: "Keep the blockade on Iran's oil exports until Iran concedes, strike any future weapons facilities Iran builds (including the January 2027 strikes and whatever else is needed afterwards), and encourage regime change in Iran."
   holders:
     - who: "Donald Trump, President, in his address announcing the strikes"
       name: "Donald Trump"
@@ -11,7 +11,7 @@ position:
       url: "https://www.pbs.org/newshour/world/read-trumps-full-statement-on-iran-attack"
       words: "When we are finished, take over your government. … They will never have a nuclear weapon."
       differs: "On 1 April 2026 he said \"Regime change was not our goal\", and that it had \"occurred\" because Iran's leaders were killed, leaving a group that is \"less radical\". In September he asked: \"When are the Iranian people going to rise up and fight?\""
-    - who: "Benjamin Netanyahu, Prime Minister of Israel, to Israeli army officers"
+    - who: "Benjamin Netanyahu, then Prime Minister of Israel, to Israeli army officers"
       name: "Benjamin Netanyahu"
       date: "2026-10-21"
       url: "https://www.jns.org/news/israel-news/netanyahu-orders-idf-mossad-to-pursue-overthrow-of-iranian-regime"
@@ -53,7 +53,7 @@ position:
       url: "https://jinsa.org/jinsa_report/a-new-baseline-to-prevent-a-nuclear-iran/"
       words: "military action would need to be paired with rigorous efforts to monitor, detect, and preempt"
       differs: "Pairs force with inspections and a possible deal, and doesn't call for Iran's rulers to fall. A separate JINSA paper (Ari Cicurel, April 2026) urges strikes on the forces that crush protest, \"paving the way for Iranians to eventually overthrow those in power\"."
-  textHash: "0dc8c3ae08fb"
+  textHash: "d364edc0170e"
 summary:
   verification:
     status: verified
@@ -174,9 +174,9 @@ cards:
       title: Iran's uranium enriched to 60%
     citations:
       - phrase: No inspector has seen Iran's 60% uranium since the strikes
-        claim: In September 2026 UN inspectors said they could give no information on Iran's enriched uranium.
+        claim: In November 2026 UN inspectors said they could give no information on Iran's enriched uranium.
         quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
+          - id: iaea-2026-november-cannot-verify-enriched-stock
             highlight: the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235
@@ -287,10 +287,15 @@ cards:
             highlight: It also shows that the Kremlin remains unwilling to come to Iran’s aid if it is attacked by either the United States or Israel.
           - id: brookings-2026-china-no-obligation-to-defend-iran
             highlight: above any sense of obligation to come to Iran’s defense
+      - phrase: January strikes
+        claim: The US began a new round of massive strikes on Iran on the night of 1 January 2027.
+        quotes:
+          - id: npr-2027-us-began-massive-strikes-on-iran
+            highlight: the United States military began massive and devastating strikes on the Islamic Republic of Iran
     verification:
       status: verified
-      textHash: "fa9a69032557"
-      checkedAt: 2027-01-01
+      textHash: "4f4a4bc3bd26"
+      checkedAt: 2027-01-02
       notes:
         - 'The study of Libya the chart cites says "U.S. credibility on the use of force was a factor" too (international-security-2005-libya-coercion-and-self-interest). The text does not say sanctions and negotiations worked alone, and the chart gives this detail.'
         - 'Visual, at the editor''s direction (31 December): Ukraine, Belarus and Kazakhstan now count under new rulers, because the fall of the Soviet Union replaced theirs. That makes 11 of 13 cases that fit the text''s three routes: new rulers 6, US protection 3, force 2. Libya (sanctions, then a deal) and Yugoslavia (unknown) are the other two.'
@@ -320,30 +325,31 @@ cards:
       notes:
         - 'Since 14 July no Iranian crude has been seen to get past the blockade; some fuels have, about $1 billion worth by early December. The value of oil exports is down by around 95%, our estimate, which the chart explains.'
         - 'Refined fuels brought in about a third of Iran''s oil income before the war, and some still get out: about $1 billion worth from 14 July to early December 2026. That is roughly 5% of what Iran''s oil earned over the same length of time in 2025 (crude $48 billion a year, plus fuels at about a third of the total). So the heading holds.'
+        - 'Trackers disagree on "almost entirely": in November 2026 the consultancy FGE put Iran''s exports at 500,000 barrels a day, most of it crude disguised in Iraqi waters. Kpler calls that nearly impossible, and it, UANI and Vortexa see no crude getting out.'
         - 'The figure for the leak is the Wall Street Journal''s, read through Middle East Monitor.'
 
   - heading: So we should do what is needed to end Iran's nuclear program
     citations:
-      - phrase: the Pickaxe Mountain site that Iran is currently building
-        claim: Iran is working to finish a fortified enrichment plant at Pickaxe Mountain.
+      - phrase: the January 2027 strikes
+        claim: The US began a new round of massive strikes on Iran on the night of 1 January 2027.
         quotes:
-          - id: bulletin-2026-iran-rapidly-rebuilding
-            highlight: working to finish a more fortified enrichment facility at Pickaxe Mountain
+          - id: npr-2027-us-began-massive-strikes-on-iran
+            highlight: the United States military began massive and devastating strikes on the Islamic Republic of Iran
       - phrase: A new government would likely give up the weapons program
         href: "#chart-what-ended-nuclear-programmes/most-stopped-when-safe-forced-or-replaced"
       - phrase: both in lives lost and economic damage
-        claim: The Iran war has cost the US $47.1 billion and 25 American lives.
+        claim: The Iran war had cost the US $48.3 billion by mid-November 2026, and 25 American lives.
         quotes:
           - id: dod-2026-us-casualties-by-category-december
             highlight:
               - '"total":"15", "casualty_CATEGORIES":"TOTAL DEATHS"'
               - '"total":"10", "casualty_CATEGORIES":"TOTAL DEATHS"'
-          - id: ap-2026-war-cost-47-billion
-            highlight: The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion
+          - id: ap-2026-war-cost-48-billion
+            highlight: The costs of the Iran war have risen to an estimated $48.3 billion as of Nov. 13
     verification:
       status: verified
-      textHash: "7d47306f5399"
-      checkedAt: 2026-12-31
+      textHash: "501763c6d430"
+      checkedAt: 2027-01-02
       notes:
         - "\"New rulers would likely give up the weapons program\" is a prediction. The chart shows three programs that ended around a change of rulers, but Iran's own change of Supreme Leader in 2026 brought one who barred nuclear talks."
         - '"Neither sanctions nor negotiation will end" the program sits beside a blockade meant to make Iran "willing to negotiate". The two need a word to join them.'

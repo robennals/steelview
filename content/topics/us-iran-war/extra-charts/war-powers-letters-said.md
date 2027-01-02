@@ -10,11 +10,13 @@ sources:
   - white-house-2026-war-powers-letter-july-7
   - white-house-2026-war-powers-letter-iraq-july-27
   - white-house-2026-war-powers-letter-september
+  - isw-2026-near-daily-us-strikes-since-november
+  - npr-2027-us-began-massive-strikes-on-iran
 figure:
   kind: "timeline"
   title: What the War Powers letters said
-  subtitle: The President's letters to Congress on the war, 2026
-  description: "Each letter's own words where it could be read; the 1 May letter is known only through quotation."
+  subtitle: The President's letters to Congress on the war, March–September 2026
+  description: "Each letter's own words where it could be read; the 1 May letter is known only through quotation. No later letter had been found by 2 January 2027."
   categories:
     - {id: "report", label: "Report of military action"}
     - {id: "over", label: "Hostilities declared over"}
@@ -42,6 +44,8 @@ The first letter, of 2 March, says the President acted under his "constitutional
 The 1 May letter said hostilities "have terminated" because there had been no exchange of fire since the ceasefire. [1](#source-war-powers-letters-said-1) The blockade that began in April was still running, and from June the administration filed at least five letters reporting new military action (timeline). [4](#source-war-powers-letters-said-4) [8](#source-war-powers-letters-said-8)
 
 Goldsmith calls the "no exchange of fire" claim "highly misleading". [3](#source-war-powers-letters-said-3) The 1 May letter is known only through these quotations.
+
+No letter was found on two later rounds of strikes: the near-daily strikes US officials reported from 22 November, and the major strikes that began on 1 January 2027. [9](#source-war-powers-letters-said-9) [10](#source-war-powers-letters-said-10) The House Documents checked run to 17 December, with a few numbers not yet online, so a letter may exist.
 
 ### Each new letter reports the strikes as a new action {#war-powers-letters-said--separate-actions}
 

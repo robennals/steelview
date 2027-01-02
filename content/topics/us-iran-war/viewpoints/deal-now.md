@@ -35,7 +35,9 @@ The main blocker was that Iran wanted the US to lift sanctions before Iran reope
 
 ### So offer sanctions relief for nuclear limits, and open the strait
 
-First, the US and Iran should both agree to let ships through the Strait of Hormuz. The US would end its blockade on Iranian oil and Iran would allow free passage of other ships.
+First, the US should end its current strikes.
+
+Then, the US and Iran should both agree to let ships through the Strait of Hormuz. The US would end its blockade on Iranian oil and Iran would allow free passage of other ships.
 
 While the June 2026 agreement that tried this broke down within a month, an agreement should be possible if more effort is made to build trust between the two sides.
 

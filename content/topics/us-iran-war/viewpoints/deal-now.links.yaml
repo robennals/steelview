@@ -3,7 +3,7 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Both sides let ships through the Strait of Hormuz, with the US ending its blockade; then the US offers sanctions relief in exchange for inspector-verified limits on Iran's nuclear program and dilution of its 60% uranium, roughly as in the 2015 deal."
+  asks: "The US ends its current strikes; then both sides let ships through the Strait of Hormuz, with the US ending its blockade; then the US offers sanctions relief in exchange for inspector-verified limits on Iran's nuclear program and dilution of its 60% uranium, roughly as in the 2015 deal."
   holders:
     - who: "Max Boot, Council on Foreign Relations"
       name: "Max Boot"
@@ -57,7 +57,7 @@ position:
     - date: "2026-12-22"
       differs: "Joins Boot's first step (open the strait) to the Arms Control Association's nuclear terms."
       approved: "\"Yes to all\", to the proposal that both sides open the strait first, then trade sanctions relief for nuclear limits."
-  textHash: "8c1e4abe81a1"
+  textHash: "5d522eb2e5b0"
 summary:
   verification:
     status: verified
@@ -144,6 +144,7 @@ cards:
       notes:
         - 'The editor kept the strong wording (2026-12-30): a claim with reasonable evidence behind it need not carry every qualifier. "Iranian leaders" rests on Rezaei and on Araghchi''s "debate".'
         - 'The chart shows support for a bomb rising before the 2025 strikes too, as Iran and Israel traded attacks in 2024. CISSM links that rise to attacks.'
+        - 'Against "regular Iranians" wanting a bomb more: GAMAAN''s online polls found fewer for building one after the 2026 war (27% in June 2026) than in September 2025 (36%). CISSM, the phone poll the chart draws, has not asked since October 2025.'
         - 'The 9 months is the low end of a US intelligence estimate Reuters reported, by way of FDD, which itself says at least two and a half years.'
   - heading: Strikes only delay a bomb, and inspectors are the best way to spot work on one
     visual:
@@ -232,6 +233,11 @@ cards:
       kind: estimateRange
       title: How fast Iran could make bomb-grade uranium
     citations:
+      - phrase: its current strikes
+        claim: The US began a new round of massive strikes on Iran on the night of 1 January 2027.
+        quotes:
+          - id: npr-2027-us-began-massive-strikes-on-iran
+            highlight: the United States military began massive and devastating strikes on the Islamic Republic of Iran
       - phrase: the June 2026 agreement that tried this broke down within a month
         claim: "The US and Iran signed an agreement on 17 June 2026 to reopen the strait, and the ceasefire had effectively ended by mid-July."
         quotes:
@@ -266,8 +272,8 @@ cards:
             highlight: "May 8, 2018: President Trump announces that he is withdrawing the United States from the JCPOA"
     verification:
       status: verified
-      textHash: "8484ffb98e71"
-      checkedAt: 2026-12-31
+      textHash: "b9bcc8621fac"
+      checkedAt: 2027-01-02
       notes:
         - '"Should be possible" and "better than the state we have today" are the viewpoint''s judgments.'
         - 'The chart shows what the 2015 deal bought: a year or more from bomb-grade uranium, against days by 2025. Since the 2025 strikes Iran has had no known route to it, as the chart''s note says, so the chart compares the deal with the years after the US left it, not with today.'

@@ -9,6 +9,7 @@ sources:
   - white-house-2026-september-strikes-on-tankers             # 7
   - ap-2026-allies-told-prepare-renewed-strikes               # 8
   - isw-2026-ship-attacks-pressure-on-us                      # 9
+  - defense-post-2026-jmic-22-ships-struck-december           # 10
 series:
   title: 'Attacks on ships around the Strait of Hormuz'
   subtitle: 'Attacks on merchant ships each month of 2026, as confirmed by JMIC'
@@ -19,7 +20,7 @@ series:
     from: '2026-03'
     to: '2026-11'
     note: >-
-      Sounding Maps counted, month by month, every event the JMIC's advisory notes classed as an attack on a merchant ship, leaving out suspicious approaches, near misses and US blockade actions; we found no monthly series published by the JMIC or UKMTO itself. The JMIC rarely names an attacker. Other counters differ: UKMTO's data gave "more than 35" attacks in October and "at least 22" in November. December is left out, as the count runs only to the 13th (9 attacks by then).
+      Sounding Maps counted, month by month, every event the JMIC's advisory notes classed as an attack on a merchant ship, leaving out suspicious approaches, near misses and US blockade actions; we found no monthly series published by the JMIC or UKMTO itself. The JMIC rarely names an attacker. Other counters differ: UKMTO's data gave "more than 35" attacks in October and "at least 22" in November. December is left out, as the count runs only to the 13th (9 attacks by then). The JMIC itself counted 22 ships struck in December, to the 29th, in the Strait of Hormuz alone, so that count is not comparable with these.
   events:
     - period: '2026-04-08'
       until: '2026-07-11'
@@ -58,7 +59,9 @@ observationMarks:
 
 ### Since the ceasefire ended, attacks on ships have risen to the Tanker War's peak {#hormuz-ship-attacks-2026--attacks-rising-to-tanker-war-peak}
 
-During the ceasefire, attacks on merchant ships fell to 4 in June. Since the blockade resumed in July they have risen, to 34 in October and 29 in November, more than in any month of the open war. [1](#source-hormuz-ship-attacks-2026-1) UKMTO's data, reported by ABC News, also put October's attacks highest since the war began. [4](#source-hormuz-ship-attacks-2026-4) ISW/CTP judges that the attacks are part of an Iranian campaign to press the United States to meet its demands. [9](#source-hormuz-ship-attacks-2026-9)
+During the ceasefire, attacks on merchant ships fell to 4 in June. Since the blockade resumed in July they have risen, to 34 in October and 29 in November, more than in any month of the open war. [1](#source-hormuz-ship-attacks-2026-1) UKMTO's data, reported by ABC News, also put October's attacks highest since the war began. [4](#source-hormuz-ship-attacks-2026-4) They went on in December: the JMIC counted 22 ships struck in the strait alone. [10](#source-hormuz-ship-attacks-2026-10)
+
+ISW/CTP judges that the attacks are part of an Iranian campaign to press the United States to meet its demands. [9](#source-hormuz-ship-attacks-2026-9)
 
 ### The Tanker War's peak was followed by direct US–Iran fighting {#hormuz-ship-attacks-2026--tanker-war-ended-in-us-iran-battle}
 

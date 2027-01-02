@@ -122,12 +122,12 @@ cards:
 
   - heading: Iran and the US came close to making peace in 2000
     visual:
-      cite: "#chart-us-iran-thaw-1997-2003/thaw-began-1997,iran-helped-in-afghanistan,axis-of-evil-came-weeks-later"
+      cite: "#chart-us-iran-relations/axis-of-evil-came-weeks-later"
       kind: timeline
-      title: Iran and the US, 1997–2003
+      title: US–Iran relations
     citations:
       - phrase: In 1997 Iran elected Khatami, a moderate, as president
-        href: "#chart-us-iran-thaw-1997-2003/thaw-began-1997"
+        href: "#chart-us-iran-relations/thaw-began-1997"
       - phrase: in 2000, the US eased some sanctions
         claim: "In March 2000 the US secretary of state let Americans import Iranian carpets and foods, easing US sanctions."
         quotes:
@@ -149,7 +149,7 @@ cards:
           - id: pbs-2007-nasr-axis-of-evil-convinced-hardliners
             highlight: "That convinced the hard-line people like Ahmadinejad, the Revolutionary Guard, people around the Supreme Leader, that it is pointless to concede to the United States"
       - phrase: when the US invaded Iraq
-        href: "#chart-us-iran-thaw-1997-2003/fax-unanswered"
+        href: "#chart-us-iran-relations/fax-unanswered"
       - phrase: prompting fears in Iran that the US would invade them too unless they had nuclear weapons
         claim: "An Iran expert told the US Senate in 2005 that the fates of Iraq, which was invaded, and North Korea, which was not, made nuclear weapons matter more to Iran's leaders."
         quotes:
@@ -218,8 +218,8 @@ cards:
             highlight:
               - Anti-government protest was widespread before the strikes
               - Anti-government mobilization, which peaked on 8–9 January, fell steeply over the following days under the combined weight of repression and the communication shutdown, well before the first strikes.
-      - phrase: After the strikes Iran instead had widespread rallies in support of the government
-        claim: "A study found that rallies for Iran's government spread across the country after the 2026 strikes."
+      - phrase: After the February strikes Iran instead had widespread rallies in support of the government
+        claim: "A study found that rallies for Iran's government spread across the country after the February 2026 strikes."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight: Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
@@ -238,7 +238,7 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: verified
-      textHash: "dec3c56ed2dc"
+      textHash: "f751c3d40061"
       checkedAt: 2027-01-02
       notes:
         - "The protests and the rallies are each stated correctly and in order. The text says the government crushed the protests; the citation adds that this was weeks before the strikes. The study says the rallies need not mean more support, and state-backed groups may have organized some."

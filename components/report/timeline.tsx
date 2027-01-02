@@ -9,7 +9,7 @@ import { formatDate } from './format';
 import { MarkerIcon, shapeForSlot } from './marker-shape';
 import { seriesColor } from './scale';
 import { tickEdge } from './time-axis';
-import { baselinePieces, eventAxis, namesOnAxis, previewEvents, sortEvents, type EventAxis } from './timeline-layout';
+import { baselinePieces, eventAxis, namesOnAxis, previewEvents, previewStretch, sortEvents, type EventAxis } from './timeline-layout';
 import { SourcePassages } from './source-passage';
 import type { FigurePreview, PartialDate, SourceCredit, SourcePassage } from './types';
 
@@ -62,8 +62,9 @@ export type TimelineProps = {
   panel?: boolean;
   /**
    * Draw the compact preview: the linked title, a key when there are several
-   * categories, the time axis with every event, and cards for the few events
-   * the preview is about (`previewEvents`). Filters, descriptions and sources
+   * categories, the time axis (with every event, or a long timeline's stretch
+   * the preview is about: `previewStretch`), and cards for the few events it is
+   * about (`previewEvents`). Filters, descriptions and sources
    * stay on the full figure.
    */
   preview?: FigurePreview;
@@ -137,7 +138,8 @@ export function Timeline({
   const hasMinor = events.some(e => e.significance !== 'major');
   const showMajorToggle = majorToggle ?? (hasMajor && hasMinor);
 
-  const sorted = sortEvents(events);
+  const everyEvent = sortEvents(events);
+  const sorted = preview ? previewStretch(everyEvent, picked) : everyEvent;
   const axis = eventAxis(sorted);
   const named = namesOnAxis(sorted);
   const shows = (e: TimelineEvent) => (selected.size === 0 || selected.has(e.category)) && (!majorOnly || e.significance === 'major');
@@ -196,6 +198,7 @@ export function Timeline({
     const carded = previewEvents(sorted, picked);
     const cardedAt = new Set(carded.map(e => sorted.indexOf(e)));
     const rest = sorted.length - carded.length;
+    const beyond = everyEvent.length - sorted.length;
     return (
       <ReportFigure id={id} title={title} subtitle={subtitle} preview={preview} className="sv-timeline">
         {legend}
@@ -212,7 +215,7 @@ export function Timeline({
                 </li>
               ))}
             </ol>
-            {rest > 0 && <p className="sv-timeline__rest" aria-hidden="true">and {rest} more {rest === 1 ? 'event' : 'events'} on the time line</p>}
+            {rest > 0 && <p className="sv-timeline__rest" aria-hidden="true">and {rest} more {rest === 1 ? 'event' : 'events'} on the time line{beyond > 0 && `; ${beyond} earlier or later in the full timeline`}</p>}
           </>
         )}
         <EventList events={sorted} labelOf={labelOf} />

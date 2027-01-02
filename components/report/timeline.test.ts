@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { Timeline, type TimelineEvent } from './timeline';
-import { previewEvents } from './timeline-layout';
+import { previewEvents, previewStretch } from './timeline-layout';
 
 const render = (props: Parameters<typeof Timeline>[0]) => renderToStaticMarkup(createElement(Timeline, props));
 
@@ -67,6 +67,19 @@ test('a preview gives cards to the events its claim picks out, else the major on
   assert.deepEqual(previewEvents(events, ['Event D of the court record', 'Event A of the court record']).map(e => e.title.split(' ')[1]), ['A', 'D']);
   assert.deepEqual(previewEvents(events).map(e => e.title.split(' ')[1]), ['B']);
   assert.deepEqual(previewEvents(events.map(e => ({ ...e, significance: undefined }))).map(e => e.title.split(' ')[1]), ['C', 'D', 'E']);
+});
+
+test('a preview of a long timeline keeps to the stretch its claim is about, and a short one is drawn whole', () => {
+  const long = Array.from({ length: 30 }, (_, i) => ({ date: String(1990 + i), title: `Event of the year ${1990 + i}`, category: 'c' }));
+  const claim = [long[10].title, long[14].title];
+  assert.deepEqual(previewStretch(long, claim), long.slice(10, 15));
+  assert.equal(previewStretch(long, [long[10].title]).length, 30);
+  assert.equal(previewStretch(long).length, 30);
+  assert.equal(previewStretch(events, [events[1].title, events[2].title]).length, 5);
+  const html = render({ events: long, preview: {}, picked: claim });
+  assert.equal(html.match(/class="sv-timeline__pin"/g)?.length, 5);
+  assert.match(html, /25 earlier or later in the full timeline/);
+  assert.equal(render({ events: long, picked: claim }).match(/class="sv-timeline__pin"/g)?.length, 30);
 });
 
 test('a preview draws every event on its axis, cards for a few, and counts the rest', () => {

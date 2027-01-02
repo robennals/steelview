@@ -46,6 +46,7 @@ sources:
   - iaea-2024-stockpile-6604-kg
   - iaea-2025-stock-by-level-february
   - iaea-2025-stock-by-level-may
+  - iaea-2026-november-cannot-verify-enriched-stock
 series:
   title: "Iran's enriched-uranium stock"
   subtitle: 'IAEA figures, kg of uranium, December 2007 – 13 June 2025'
@@ -60,8 +61,8 @@ series:
   notMeasuredSince:
     label: No IAEA stock figure since the strikes
     note: >-
-      The IAEA stopped verification when the attacks began on 13 June 2025 and had withdrawn its inspectors by the end of June. Its September 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran".
-    source: 1
+      The IAEA stopped verification when the attacks began on 13 June 2025 and had withdrawn its inspectors by the end of June. Its November 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran".
+    source: 46
   events:
     - period: '2007-12-12'
       until: '2016-01-16'
@@ -218,7 +219,7 @@ The total fell in four reports between 2021 and 2024. For August 2021 the IAEA g
 
 ### Totals after February 2021 are IAEA estimates {#irans-enriched-uranium-stock--estimates-after-2021}
 
-From February 2021 the IAEA lost access to its monitoring data, and from May 2021 it could no longer verify the total; each later figure is its estimate from Iran's declarations and partial checks. [10](#source-irans-enriched-uranium-stock-10) The final figure, for 13 June 2025, also rests on "the past operating records" of Iran's facilities. [46](#source-irans-enriched-uranium-stock-46)
+From February 2021 the IAEA lost access to its monitoring data, and from May 2021 it could no longer verify the total; each later figure is its estimate from Iran's declarations and partial checks. [10](#source-irans-enriched-uranium-stock-10) The final figure, for 13 June 2025, also rests on "the past operating records" of Iran's facilities. [47](#source-irans-enriched-uranium-stock-47)
 
 ## More {#irans-enriched-uranium-stock--more-total-stock}
 
@@ -228,7 +229,7 @@ From February 2021 the IAEA lost access to its monitoring data, and from May 202
 
 **Verified versus estimated.** Three points in 2008–2010 are Iran's own figures between inspections. From 2017 to February 2021 the totals were verified by inspectors. After that they are IAEA estimates built from Iran's declarations, partial checks and past operating records (dotted on the chart).
 
-**Why the line stops in June 2025.** The IAEA has published no stock figure for any date after 13 June 2025. That is a gap in the measurement, not evidence that the stock is smaller or larger.
+**Why the line stops in June 2025.** The IAEA has published no stock figure for any date after 13 June 2025, in its report of November 2026 or before. [46](#source-irans-enriched-uranium-stock-46) That is a gap in the measurement, not evidence that the stock is smaller or larger.
 
 **No country comparison.** The IAEA reports that no other state without nuclear weapons produces 60% uranium, so there is no comparable series to chart beside Iran's.
 

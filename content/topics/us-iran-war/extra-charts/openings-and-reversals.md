@@ -14,10 +14,13 @@ sources:
   - al-jazeera-2024-presidential-turnout-record-low-40
   - al-jazeera-2024-pezeshkian-wins-run-off
   - iran-international-2024-six-of-80-candidates-approved
+  - npr-2027-trump-says-leader-dead-iran-denies
+  - iran-international-2027-guards-commander-denies-leader-dead
+  - iran-international-2026-hrana-1303-executions-41-protest
 figure:
   kind: "timeline"
   title: Openings and reversals in Iran
-  subtitle: 2000–2026
+  subtitle: April 2000 – January 2027
   description: "Dated moves toward and away from openness in Iran, as the sources report them."
   categories:
     - {id: "opening", label: "Opening"}
@@ -32,12 +35,14 @@ figure:
     - {date: "2024-12", title: "Harsher hijab law shelved by the Supreme National Security Council", description: "\"most likely with the consent of Supreme Leader Ali Khamenei\"; its decisions \"require the Supreme Leader’s signature\".", category: "opening", source: 5}
     - {date: "2025-05", title: "Speaker told in writing the hijab law \"should not be enacted for the time being\"", category: "opening", source: 6}
     - {date: "2025-12", title: "Organizers of a marathon where women ran unveiled arrested", category: "reversal", source: 4}
-    - {date: "2025-12", endDate: "2026-02", title: "Protest crackdown: 7,007 deaths by HRANA's count", description: "UN fact-finding mission: these acts \"amount to the crimes against humanity of murder, imprisonment, torture\".", category: "reversal", significance: "major", sources: [1, 2]}
+    - {date: "2025-12", endDate: "2026-02", title: "Protest crackdown: 7,007 deaths by HRANA's count", description: "UN fact-finding mission: these acts \"amount to the crimes against humanity of murder, imprisonment, torture\". HRANA's parent group had verified 7,068 deaths by December 2026.", category: "reversal", significance: "major", sources: [1, 2, 16]}
     - {date: "2026-03-08", title: "Mojtaba Khamenei, the late Leader's son, named Leader", category: "succession", source: 7}
+    - {date: "2027-01-02", title: "Trump says Mojtaba Khamenei was killed in US-Israeli strikes; Iran denies it", description: "Disputed. The Revolutionary Guards' commander denied it on state television, and the foreign minister said he had survived.", category: "succession", sources: [14, 15]}
 observationMarks:
   reformist-backed-president-2024: {rows: ["Pezeshkian, the field's one moderate, elected"]}
   hijab-law-shelved: {rows: ["Harsher hijab law shelved by the Supreme National Security Council"]}
   hereditary-succession: {rows: ["Mojtaba Khamenei, the late Leader's son, named Leader"]}
+  leader-death-disputed: {rows: ["Trump says Mojtaba Khamenei was killed in US-Israeli strikes; Iran denies it"]}
   earlier-openings-reversed: {rows: ["Sixteen reformist publications closed in one week under President Khatami", "3,600 parliamentary candidates rejected, including 83 sitting members; about a thousand reinstated", "304 protesters killed under President Rouhani"]}
   un-crimes-against-humanity: {rows: ["Protest crackdown: 7,007 deaths by HRANA's count"]}
   moderation-and-repression-together: {rows: ["Pezeshkian, the field's one moderate, elected", "Harsher hijab law shelved by the Supreme National Security Council", "Protest crackdown: 7,007 deaths by HRANA's count"]}
@@ -67,6 +72,10 @@ Under Khatami, hardliners closed sixteen reformist publications in a week in 200
 ### The new Leader is the old Leader's son {#openings-and-reversals--hereditary-succession}
 
 On 8 March 2026 the Assembly of Experts named Mojtaba Khamenei "the third leader", by "the decisive vote of its members", with no tally published. [7](#source-openings-and-reversals-7) [8](#source-openings-and-reversals-8) Iran International reports he was chosen "under pressure from the Revolutionary Guards"; that is a single outlet's claim. [7](#source-openings-and-reversals-7)
+
+### Whether the new Leader is still alive is disputed {#openings-and-reversals--leader-death-disputed}
+
+On 2 January 2027 President Trump said Mojtaba Khamenei had died in the US and Israeli strikes. [14](#source-openings-and-reversals-14) Iran denies it: the Revolutionary Guards' commander did so on state television, and the foreign minister said he had survived. [15](#source-openings-and-reversals-15)
 
 ## Subtleties {#openings-and-reversals--subtleties-openings-and-reversals}
 

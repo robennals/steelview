@@ -5,6 +5,7 @@ sources:
   - crs-2026-status-of-nuclear-programme-unclear
   - national-2023-kahl-breakout-about-12-days
   - science-security-institute-2026-no-route-to-weapon-grade-uranium
+  - cnbc-2027-cia-director-says-iran-seeks-a-weapon
 figure:
   kind: estimateRange
   title: "How fast Iran could make bomb-grade uranium"
@@ -20,7 +21,7 @@ figure:
   intervalLabel: Range given
   pointLabel: Estimate
   note: >-
-    Every row is a US government estimate, so all measure the same thing: time to enough weapons-grade uranium for one bomb, not time to a weapon. Months are drawn as 30 days. "12 months or more" has no upper end. The March 2022 and May 2025 figures are reported by the Congressional Research Service. No US government estimate has been published since the June 2025 strikes. A year later the Institute for Science and International Security wrote that "Iran has no identifiable route to produce weapon-grade uranium".
+    Every row is a US government estimate, so all measure the same thing: time to enough weapons-grade uranium for one bomb, not time to a weapon. Months are drawn as 30 days. "12 months or more" has no upper end. The March 2022 and May 2025 figures are reported by the Congressional Research Service. We found no US government estimate published since the June 2025 strikes. In June 2026 the Institute for Science and International Security wrote that "Iran has no identifiable route to produce weapon-grade uranium". When the US struck again in January 2027, the CIA director said "Efforts are now mounting within Iran to obtain a nuclear weapon" but, as reported, gave no time.
   estimates:
     - {label: "US government, 2015", year: "2015", low: 60, high: 90, asPublished: "two to three months", group: "Before the 2015 deal", source: 1}
     - {label: "US government, 2016", year: "2016", low: 365, asPublished: "12 months or more", group: "Under the 2015 deal", source: 1}
@@ -38,6 +39,6 @@ observationMarks:
 
 Before the deal the US government put Iran two to three months from enough fissile material for a weapon, and under it "12 months or more". [1](#source-breakout-time-over-time-1) Seven years after the US left the deal, it was "probably less than one week". [3](#source-breakout-time-over-time-3)
 
-### Iran went from a year from bomb-grade uranium to days, until strikes left it no known route {#breakout-time-over-time--days-from-bomb-grade-before-strikes}
+### Iran went from a year from bomb-grade uranium to days, and there is no new estimate since the strikes {#breakout-time-over-time--days-from-bomb-grade-before-strikes}
 
-Under the 2015 deal, the US government judged that Iran would need "12 months or more" to make enough fissile material for a weapon. [1](#source-breakout-time-over-time-1) By May 2025 the Defense Intelligence Agency judged it needed "probably less than one week". [3](#source-breakout-time-over-time-3) Since the June 2025 strikes no new estimate has been published, and the Institute for Science and International Security found that Iran "has no identifiable route to produce weapon-grade uranium". [5](#source-breakout-time-over-time-5)
+Under the 2015 deal, the US government judged that Iran would need "12 months or more" to make enough fissile material for a weapon. [1](#source-breakout-time-over-time-1) By May 2025 the Defense Intelligence Agency judged it needed "probably less than one week". [3](#source-breakout-time-over-time-3) We found no new US estimate since the June 2025 strikes. In June 2026 the Institute for Science and International Security found that Iran "has no identifiable route to produce weapon-grade uranium". [5](#source-breakout-time-over-time-5) In January 2027 the CIA director said efforts were "mounting within Iran to obtain a nuclear weapon". [6](#source-breakout-time-over-time-6)

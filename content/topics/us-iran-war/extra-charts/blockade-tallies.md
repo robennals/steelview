@@ -7,11 +7,12 @@ sources:
   - centcom-2026-blockade-tankers-destroyed
   - centcom-2026-1-5-billion-barrels-escorted
   - white-house-2026-september-strikes-on-tankers
+  - stripes-2026-centcom-175-redirected-8-disabled
 figure:
   kind: "dataTable"
   title: The US blockade of Iranian ports
-  subtitle: In US Central Command's own figures, May–October 2026
-  description: "Single-party claims from US Central Command, as worded in each release."
+  subtitle: In US Central Command's own figures, May–December 2026
+  description: "Single-party claims from US Central Command, as worded in each release. The December figures are as Stars and Stripes reported them from CENTCOM's statement."
   caption: "One row per release"
   note: "A release of 25 October 2026 adds that more than 3,000 vessels transited with US support over the \"last six months\", and that \"over 95%\" of ships passed safely."
   sources: [4]
@@ -25,16 +26,17 @@ figure:
     - {release: {value: "20 May 2026 (caption)", sources: [1]}, period: 'First blockade, from 13 April; forces "continue to fully enforce the blockade"', redirected: "91 ships"}
     - {release: {value: "5 Oct 2026", sources: [2]}, period: "Since 14 July", redirected: "130 vessels", disabled: "3 ships", destroyed: "13 commercial vessels, \"over the past 12 weeks\""}
     - {release: {value: "10 Oct 2026", sources: [3]}, period: "Since 14 July", redirected: "135 ships", disabled: "4 vessels", destroyed: "10 tankers linked to the IRGC"}
+    - {release: {value: "22 Dec 2026 (reported)", sources: [6]}, period: "Since July", redirected: "175 commercial vessels", disabled: "8 ships"}
 observationMarks:
   us-also-destroying-vessels: {rows: ["5 Oct 2026", "10 Oct 2026"]}
-  blockade-enforced: {rows: ["10 Oct 2026"]}
+  blockade-enforced: {rows: ["22 Dec 2026 (reported)", "10 Oct 2026"]}
   first-blockade-into-may: {rows: ["20 May 2026 (caption)"]}
 ---
 ## Observations {#blockade-tallies--observations-blockade-tallies}
 
 ### CENTCOM reports enforcing the blockade by force {#blockade-tallies--blockade-enforced}
 
-CENTCOM reports turning around 135 ships and disabling four by 10 October, and says enforcement will continue against "any vessels trying to run the blockade". [3](#source-blockade-tallies-3) [2](#source-blockade-tallies-2) These figures have no independent check.
+CENTCOM reports redirecting 175 commercial vessels and disabling eight between July and 22 December, up from 135 and four by 10 October. [6](#source-blockade-tallies-6) [3](#source-blockade-tallies-3) These figures have no independent check.
 
 ### The first blockade was still turning ships back on 20 May {#blockade-tallies--first-blockade-into-may}
 
