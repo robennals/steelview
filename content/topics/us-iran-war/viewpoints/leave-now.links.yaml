@@ -195,7 +195,7 @@ cards:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight:
               - 'such framing rises from 2.5 percent of Iranian official documents before the uprising to 43 percent during it'
-      - phrase: 'The US and Israeli strikes in February 2026 killed Iran''s Supreme Leader and much of it''s leadership'
+      - phrase: 'The US and Israeli strikes in February 2026 killed Iran''s Supreme Leader and much of its leadership'
         claim: 'The US and Israeli strikes of February 2026 killed Iran''s Supreme Leader and much of its leadership.'
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
@@ -214,7 +214,7 @@ cards:
             highlight: 'But so far, its main consequence has been the empowerment of the IRGC.'
     verification:
       status: verified
-      textHash: "723602d8edd8"
+      textHash: "7b88512b0a43"
       checkedAt: 2027-01-02
       notes:
         - '"Often" is general; the card''s evidence is Iran after the 2026 strikes. The study''s 43% is for the January uprising, when US and Israeli officials publicly backed the protesters, just before the strikes.'

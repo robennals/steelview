@@ -176,7 +176,7 @@ cards:
             highlight: For more than two decades, Iranians have sought—repeatedly and at significant personal risk—to transform the system from within.
       - phrase: six popular uprisings in Iran since 1999
         href: "#chart-protest-waves-from-within/waves-set-off-at-home"
-      - phrase: popular support for the government as at it's lowest level ever
+      - phrase: popular support for the government is at its lowest level ever
         claim: "Approval of Iran's leaders fell to 34% in 2026, the lowest Gallup has recorded, and support for the Supreme Leader fell from 18% in 2022 to 11% in 2024 in an online poll."
         quotes:
           - id: gallup-2026-leadership-approval-record-low
@@ -190,7 +190,7 @@ cards:
             highlight: "enforcement has become uneven, selective and in many contexts—such as restaurants and even some progovernment rallies—effectively suspended"
     verification:
       status: verified
-      textHash: "239a74f420c6"
+      textHash: "dbd37aaba1a2"
       checkedAt: 2027-01-02
       notes:
         - "\"Lowest ever\" is the lowest on record: Gallup's published trend, from 2018, had approval of the leadership at 43% to 50% until 2024, then 34% in 2026. GAMAAN's online polls show support for the Supreme Leader falling from 18% in 2022 to 11% in 2024, but a steady 15% to 19% who would vote to keep the Islamic Republic from 2019 to 2024."
@@ -201,17 +201,17 @@ cards:
       kind: series
       title: Freedom in Iran, and US pressure
     citations:
-      - phrase: labelled as collaborators with the enemy
+      - phrase: labeled as collaborators with the enemy
         claim: "As US and Israeli officials backed Iran's January 2026 protests, Iranian officials increasingly called the unrest foreign-backed: 43% of their statements did so, up from 2.5% before."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight: such framing rises from 2.5 percent of Iranian official documents before the uprising to 43 percent during it
-      - phrase: empowers hard liners
+      - phrase: empowers hard-liners
         claim: "Six months into the 2026 war, AP reported that Iran's leadership had coalesced around generals and clerics."
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
             highlight: After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
-      - phrase: In Jan 2026 there had been widespread protests agaist the government
+      - phrase: In Jan 2026 there had been widespread protests against the government
         claim: "A nationwide uprising against Iran's government peaked on 8 and 9 January 2026, and collapsed under a crackdown in the days after."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
@@ -227,7 +227,7 @@ cards:
         href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
       - phrase: Iran typically becomes less free and less democratic when the US threatens Iran
         href: "#chart-freedom-scores-and-us-pressure/vdem-fell-after-withdrawal"
-      - phrase: moderates when relationships improve
+      - phrase: moderates when relations improve
         href: "#chart-freedom-scores-and-us-pressure/vdem-rose-with-engagement"
       - phrase: economic sanctions shrink the middle class that pushes for reform
         claim: "Two economists who modelled Iran without sanctions found that sanctions shrank its middle class sharply from 2012."
@@ -238,7 +238,7 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: verified
-      textHash: "ce4be7afd37b"
+      textHash: "3d921d939503"
       checkedAt: 2027-01-02
       notes:
         - "The protests and the rallies are each stated correctly and in order. The text does not say that a crackdown ended the protests weeks before the strikes; the citation does. The study says the rallies need not mean more support, and state-backed groups may have organized some."

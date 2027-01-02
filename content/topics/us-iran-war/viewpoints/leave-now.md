@@ -33,7 +33,7 @@ The attacks were not necessary, and made it more, not less, likely that Iran wou
 
 When a country is attacked, it often causes hard-liners to gain power, and makes it easy for them to paint moderates as enemy collaborators. 
 
-The US and Israeli strikes in February 2026 killed Iran's Supreme Leader and much of it's leadership. By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consequence of the Supreme Leader's death has been the empowerment of the Iranian Revolutionary Guards.
+The US and Israeli strikes in February 2026 killed Iran's Supreme Leader and much of its leadership. By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consequence of the Supreme Leader's death has been the empowerment of the Iranian Revolutionary Guards.
 
 
 ### The war gave Iran's rulers cover to crush dissent

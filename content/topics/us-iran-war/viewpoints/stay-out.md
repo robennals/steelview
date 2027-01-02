@@ -40,16 +40,16 @@ Things got even worse when the US invaded Iraq, prompting fears in Iran that the
 
 The Iranian people are already pushing their leaders for change, and it is likely they will eventually succeed. 
 
-There have been six popular uprisings in Iran since 1999 and popular support for the government as at it's lowest level ever.
+There have been six popular uprisings in Iran since 1999 and popular support for the government is at its lowest level ever.
 
 And there has been real progress. Enforcement of hijab rules on women is now "effectively suspended" in many places.
 
 
 ### US pressure usually makes things worse
 
-When the US attacks Iran, it makes it easier for moderates to labelled as collaborators with the enemy, and empowers hard liners. In Jan 2026 there had been widespread protests agaist the government. After the strikes there were widespread rallies in support of the government.
+When the US attacks Iran, it makes it easier for moderates to be labeled as collaborators with the enemy, and empowers hard-liners. In Jan 2026 there had been widespread protests against the government. After the strikes there were widespread rallies in support of the government.
 
-V-Dem and Freedom House both track how free and democratic Iran has been over time. Both show that Iran typically becomes less free and less democratic when the US threatens Iran, and moderates when relationships improve.
+V-Dem and Freedom House both track how free and democratic Iran has been over time. Both show that Iran typically becomes less free and less democratic when the US threatens Iran, and moderates when relations improve.
 
 Economists have also found that economic sanctions shrink the middle class that pushes for reform.
 
