@@ -6,7 +6,7 @@ import { listTopicSlugs } from '../lib/content/load';
 // push the whole page sideways on a phone.
 test('every page renders at phone width without horizontal overflow', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  const paths = ['/', '/about', ...(await listTopicSlugs()).map(slug => `/topics/${slug}`)];
+  const paths = ['/', '/about', '/drafts', ...(await listTopicSlugs()).map(slug => `/topics/${slug}`)];
   for (const path of paths) {
     await page.goto(path);
     const overflows = await page.evaluate(

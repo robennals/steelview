@@ -1396,7 +1396,10 @@ export const topicFrontmatterSchema = z.object({
   previewCharts: z.array(previewChartSchema).min(1, 'a topic needs at least one preview chart'),
   title: z.string().min(1),
   subtitle: z.string().min(1),
-  /** When the topic first went up. The home page lists the newest first. */
-  firstPublished: fullDate,
+  /**
+   * When the topic went on the home page, which lists the newest first. A
+   * topic without it is a draft: listed only on `/drafts`, and marked as one.
+   */
+  firstPublished: fullDate.optional(),
   lastUpdated: fullDate,
 }).strict();

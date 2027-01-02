@@ -263,6 +263,19 @@
 
   /* ------------------------------------------------------------ page head */
 
+  /* Across the top of a topic that is not yet published. */
+  .sv-draft-banner {
+    margin: 1.25rem 0 0;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 0.5rem;
+    background: var(--accent-wash);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
   /* With the intro gone the head is a title and a date, so it needs far
      less room under it — the first fact should be close to the fold. */
   .sv-pagehead {

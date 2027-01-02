@@ -1,16 +1,16 @@
 import { test, expect } from './hydrated-test';
 import { expectChartAlone } from './topic-rows';
-import { listTopicSlugs, loadTopic } from '../lib/content/load';
+import { loadPublishedTopics } from '../lib/content/load';
 
 const rows = (page: import('@playwright/test').Page) => page.locator('.sv-row');
 const toggle = (page: import('@playwright/test').Page, n: number) => rows(page).nth(n).locator('.sv-row__toggle');
 
 test('the home page links to each topic', async ({ page }) => {
   await page.goto('/');
-  const link = page.getByRole('link', { name: 'UK immigration', exact: true });
+  const link = page.getByRole('link', { name: 'The US war with Iran', exact: true });
   await expect(link).toBeVisible();
   await link.click();
-  await expect(page).toHaveURL(/\/topics\/uk-immigration$/);
+  await expect(page).toHaveURL(/\/topics\/us-iran-war$/);
 });
 
 test('the masthead shows the full stop but names the site without it', async ({ page }) => {
@@ -53,7 +53,7 @@ test('a short bar chart preview spreads its rows a little, and a wrapped label k
 });
 
 test('the topics are listed newest first', async ({ page }) => {
-  const topics = await Promise.all((await listTopicSlugs()).map(slug => loadTopic(slug)));
+  const topics = await loadPublishedTopics();
   const published = new Map(topics.map(topic => [`/topics/${topic.slug}`, topic.firstPublished]));
   await page.goto('/');
   const dates = (await rows(page).locator('.sv-row__link').evaluateAll(links => links.map(link => link.getAttribute('href'))))
@@ -150,7 +150,9 @@ test('a sheet fills a phone\'s screen', async ({ page }) => {
 
 test('every row shows its tags', async ({ page }) => {
   await page.goto('/');
-  for (const n of [0, 1, 2, 3]) await expect(rows(page).nth(n).locator('.sv-tag').first()).toBeVisible();
+  const count = await rows(page).count();
+  expect(count).toBeGreaterThan(0);
+  for (let n = 0; n < count; n++) await expect(rows(page).nth(n).locator('.sv-tag').first()).toBeVisible();
 });
 
 test('opening a row closes the open one, and clicking it again closes it', async ({ page }) => {

@@ -272,10 +272,10 @@ test('readings and comparisons may name the table their values come from', () =>
   assert.equal(parsed.comparisons?.[0].valuesFrom, 'Senate roll call 4');
 });
 
-test('a topic requires an ISO firstPublished date', () => {
+test('a topic\'s firstPublished is an ISO date, left out while it is a draft', () => {
   const base = { title: 'T', subtitle: 'S', lastUpdated: '2026-08-18', tags: ['UK'], previewCharts: [{ chart: 'alpha' }] };
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, firstPublished: '2026-08-18' }).success, true);
-  assert.equal(topicFrontmatterSchema.safeParse(base).success, false);
+  assert.equal(topicFrontmatterSchema.safeParse(base).success, true);
   assert.equal(topicFrontmatterSchema.safeParse({ ...base, firstPublished: 'August 2026' }).success, false);
 });
 

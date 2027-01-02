@@ -726,6 +726,9 @@ names, sets `lastUpdated`, and opens
 a PR whose description lists the editorial decisions made along the way. The
 human approves and merges.
 
+The topic merges as a draft, without `firstPublished`. The human decides when
+it goes on the home page, and the date is set then.
+
 ---
 
 ## Keeping a topic current
