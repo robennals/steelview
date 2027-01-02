@@ -4,6 +4,9 @@ sources:
   - cissm-2024-bomb-support-rose-as-attacks-grew        # 2
   - cissm-2025-security-views-hardened-after-the-war    # 3
   - iaea-2026-cannot-verify-enriched-stock              # 4
+  - gamaan-2026-59-percent-against-building-the-bomb    # 5
+  - gamaan-2025-49-percent-against-the-bomb             # 6
+  - gamaan-2026-online-sample-weighted-on-demographics-only # 7
 series:
   title: 'Iranians who want the bomb'
   subtitle: 'What Iranians want their nuclear program to do, CISSM phone polls, 2022–2025'
@@ -14,7 +17,7 @@ series:
     from: '2022-07'
     to: '2025-10'
     note: >-
-      Each point is one CISSM poll, as its October 2025 trend table lists them (Q48). CISSM asked the question before 2022 too, but its trend table starts in July 2022. CISSM published no poll inside Iran after October 2025, so the chart says nothing about views since the war of 2026.
+      Each point is one CISSM poll, as its October 2025 trend table lists them (Q48). CISSM asked the question before 2022 too, but its trend table starts in July 2022. We found no CISSM poll inside Iran after October 2025, so the lines say nothing about views since the war of 2026. GAMAAN, which polls online, asked a different question in June 2026; its answers are given below and not drawn.
   events:
     - period: '2024-10-01'
       label: 'Iran fires missiles at Israel'
@@ -46,6 +49,7 @@ series:
 observationMarks:
   bomb-support-rose-with-attacks: {lines: ['Atomic bombs as well as nuclear power', 'Nuclear power only'], from: '2022-07', to: '2025-10', at: '2025-10'}
   most-of-the-rise-came-before-the-strikes: {lines: ['Atomic bombs as well as nuclear power'], from: '2024-03', to: '2024-10'}
+  online-polls-find-most-against: {whole: true}
 ---
 ## Observations {#iranians-who-want-the-bomb--observations-nuclear-program-preference}
 
@@ -58,3 +62,9 @@ In CISSM's phone poll of September–October 2025, a few months after the strike
 ### Most of the rise came in 2024, before the strikes {#iranians-who-want-the-bomb--most-of-the-rise-came-before-the-strikes}
 
 Support for the bomb rose in every poll from 2022, and most steeply between March and October 2024, from 41.2% to 46.5%. [1](#source-iranians-who-want-the-bomb-1) Over those months Iran and Israel struck each other directly, and CISSM wrote that "additional major security threats or military action against Iran could convince a significant proportion of Iranians to support their country's pursuit of nuclear weapons". [2](#source-iranians-who-want-the-bomb-2) The June 2025 strikes continued a rise that attacks had already started.
+
+### Online polls find more Iranians against the bomb than for it {#iranians-who-want-the-bomb--online-polls-find-most-against}
+
+GAMAAN asked online whether "Iran should build nuclear weapons". In September 2025, 36% agreed and 49% were against. [6](#source-iranians-who-want-the-bomb-6) In June 2026, after that year's war, 27% agreed and 59% disagreed. [5](#source-iranians-who-want-the-bomb-5)
+
+The two pollsters can't be compared directly. CISSM phones a random sample and asks people to choose between kinds of nuclear program. GAMAAN reaches users of tools that get around Iran's internet censorship, then weights the answers by age, gender, education and place. [7](#source-iranians-who-want-the-bomb-7)

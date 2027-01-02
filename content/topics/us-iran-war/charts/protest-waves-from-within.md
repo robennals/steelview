@@ -12,7 +12,7 @@ sources:
   - merip-2026-kadivar-hijab-defiance-forced-retreat      # 10
   - iran-international-2024-hijab-law-shelved             # 11
   - un-hrc-2026-official-protest-toll-3117                # 12
-  - hrana-2026-protest-crackdown-deaths                   # 13
+  - iran-international-2026-hrana-1303-executions-41-protest # 13
   - freedom-house-2020-iran-not-free-17-of-100            # 14
 figure:
   kind: timeline
@@ -34,7 +34,7 @@ figure:
     - {date: "2022-09", endDate: "2023-09", title: "\"Woman, Life, Freedom\" protests after Mahsa Amini died following her arrest", description: "551 killed, by the UN fact-finding mission's count.", category: protest, significance: major, sources: [8, 9]}
     - {date: "2022-09", endDate: "2025-12", title: "Millions of women defy the hijab rules in daily life", category: defiance, sources: [10, 8]}
     - {date: "2024-12", title: "The government shelves a harsher hijab law", description: "President Pezeshkian refused to sign it, warning that enforcing it could endanger stability.", category: concession, significance: major, sources: [10, 11]}
-    - {date: "2025-12", endDate: "2026-02", title: "Protests over soaring inflation and a collapsing currency", description: "3,117 killed by the government's count, 7,007 by the rights group HRANA's.", category: protest, significance: major, sources: [8, 12, 13]}
+    - {date: "2025-12", endDate: "2026-02", title: "Protests over soaring inflation and a collapsing currency", description: "3,117 killed by the government's count, at least 7,068 by the rights group HRA's.", category: protest, significance: major, sources: [8, 12, 13]}
 observationMarks:
   waves-set-off-at-home: {rows: ["Students protest the closing of a reformist newspaper", "The Green Movement protests a disputed presidential election", "Protests over the economy and corruption", "Protests after an overnight rise in the price of fuel", "\"Woman, Life, Freedom\" protests after Mahsa Amini died following her arrest", "Protests over soaring inflation and a collapsing currency"]}
   hijab-retreat: {rows: ["Millions of women defy the hijab rules in daily life", "The government shelves a harsher hijab law"]}
@@ -52,4 +52,4 @@ After 2022, millions of women stopped covering their hair as the law requires. W
 
 ### Every wave was put down by force, and the death tolls have grown {#protest-waves-from-within--crushed-with-live-fire}
 
-Security forces killed protesters in every wave. The toll rose from at least four in 1999 to thousands in 2026: 3,117 by the government's count, 7,007 by HRANA's. [2](#source-protest-waves-from-within-2) [12](#source-protest-waves-from-within-12) [13](#source-protest-waves-from-within-13)
+Security forces killed protesters in every wave. The toll rose from at least four in 1999 to thousands in 2026: 3,117 by the government's count, and at least 7,068 by the rights group HRA's. [2](#source-protest-waves-from-within-2) [12](#source-protest-waves-from-within-12) [13](#source-protest-waves-from-within-13)

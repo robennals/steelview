@@ -122,12 +122,12 @@ cards:
 
   - heading: Iran and the US came close to making peace in 2000
     visual:
-      cite: "#chart-us-iran-thaw-1997-2003/thaw-began-1997,iran-helped-in-afghanistan,axis-of-evil-came-weeks-later"
+      cite: "#chart-us-iran-relations/axis-of-evil-came-weeks-later"
       kind: timeline
-      title: Iran and the US, 1997–2003
+      title: US–Iran relations
     citations:
       - phrase: In 1997 Iran elected Khatami, a moderate, as president
-        href: "#chart-us-iran-thaw-1997-2003/thaw-began-1997"
+        href: "#chart-us-iran-relations/thaw-began-1997"
       - phrase: in 2000, the US eased some sanctions
         claim: "In March 2000 the US secretary of state let Americans import Iranian carpets and foods, easing US sanctions."
         quotes:
@@ -149,7 +149,7 @@ cards:
           - id: pbs-2007-nasr-axis-of-evil-convinced-hardliners
             highlight: "That convinced the hard-line people like Ahmadinejad, the Revolutionary Guard, people around the Supreme Leader, that it is pointless to concede to the United States"
       - phrase: when the US invaded Iraq
-        href: "#chart-us-iran-thaw-1997-2003/fax-unanswered"
+        href: "#chart-us-iran-relations/fax-unanswered"
       - phrase: prompting fears in Iran that the US would invade them too unless they had nuclear weapons
         claim: "An Iran expert told the US Senate in 2005 that the fates of Iraq, which was invaded, and North Korea, which was not, made nuclear weapons matter more to Iran's leaders."
         quotes:

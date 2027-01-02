@@ -2,9 +2,9 @@
 formerly: oil-shipping-and-prices/cbo-inflation
 sources:
   # 4
-  - bls-2026-cpi-up-3-7-percent
+  - bls-2026-cpi-index-november
   - cbo-2026-war-raises-inflation-projection
-  - fed-2026-rate-raised-to-3-75-4-percent
+  - fed-2026-rate-raised-to-4-4-25-percent
 figure:
   kind: "dataTable"
   title: "Higher US inflation, by CBO's estimate"
@@ -26,4 +26,6 @@ observationMarks:
 
 CBO estimates headline PCE inflation in early 2027 will be 0.5 percentage points higher than it projected before the war, and core inflation 0.3 points higher. [2](#source-cbo-inflation-2)
 
-BLS does not attribute the rise, and the Federal Reserve's September statement cites only "geopolitical developments". [1](#source-cbo-inflation-1) [3](#source-cbo-inflation-3)
+This is a projection made in September. Since then gasoline and energy prices have fallen back from their autumn highs. [1](#source-cbo-inflation-1)
+
+The Federal Reserve raised interest rates in December, saying "inflation remains elevated". Its statement does not name the war, only "geopolitical developments" as a source of uncertainty. [3](#source-cbo-inflation-3)

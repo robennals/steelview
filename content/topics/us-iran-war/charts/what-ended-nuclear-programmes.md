@@ -29,10 +29,12 @@ sources:
   - budjeryn-2022-ukraine-command-ran-to-moscow
   - international-security-2005-libya-coercion-and-self-interest
   - columbia-2018-sanctions-cost-libya-30-billion
+  - dpa-2027-iran-says-fordow-hit-again
+  - cnbc-2027-cia-director-says-iran-seeks-a-weapon
 figure:
   kind: periodTimeline
   title: What came before states gave up the bomb
-  subtitle: States that gave up a bomb or the work toward one, by what came just before, 1945–2026
+  subtitle: States that gave up a bomb or the work toward one, by what came just before, 1945–2027
   description: >-
     How many states gave up nuclear weapons or the work toward them after each kind of event, and, in the timeline, when each worked toward a bomb or held one. The states are the six that Bleek codes as launching a weapons program and then stopping (Syria, Iraq, Libya, Brazil, South Korea and Yugoslavia), South Africa, which built bombs and gave them up, three states he codes as only exploring whose cases are often cited (Taiwan, Argentina and Sweden), and Ukraine, Belarus and Kazakhstan, which inherited Soviet weapons in 1991 and handed them back to Russia. Iran, whose program is still open, is not counted. The other eleven states that explored and stopped without launching a program are left out.
   rowLabel: State
@@ -168,8 +170,8 @@ figure:
       highlight: true
       summary: Never given up. Its program went on under UN sanctions from 2006 and the 2015 deal, and since the 2025 strikes its president has vowed to rebuild.
       detail: >-
-        The Shah's program halted after the 1979 revolution, when construction of all nuclear plants stopped. In 1984 Ali Khamenei, then president and now Supreme Leader, got approval to restart it. It went on under UN sanctions from December 2006 and under the 2015 deal's limits, in force from January 2016 until the US left it in May 2018. Israel and the US struck its nuclear sites in June 2025. Since then US and Iranian officials say Iran has not resumed enriching, but Iran's president has vowed to rebuild "with greater strength".
-      sources: [12, 13, 14, 15, 16, 17, 18]
+        The Shah's program halted after the 1979 revolution, when construction of all nuclear plants stopped. In 1984 Ali Khamenei, then president and later Supreme Leader, got approval to restart it. It went on under UN sanctions from December 2006 and under the 2015 deal's limits, in force from January 2016 until the US left it in May 2018. Israel and the US struck its nuclear sites in June 2025. In 2026 US and Iranian officials said Iran had not resumed enriching, but Iran's president has vowed to rebuild "with greater strength". The US and Israel struck again in February 2026 and January 2027, when the CIA director said "Efforts are now mounting within Iran to obtain a nuclear weapon".
+      sources: [12, 13, 14, 15, 16, 17, 18, 30, 31]
       periods:
         - {from: '1974', to: 1979-07, category: program, label: "Shah's program", sources: [1, 12]}
         - {from: '1984', category: program, label: Restarted 1984, sources: [12]}

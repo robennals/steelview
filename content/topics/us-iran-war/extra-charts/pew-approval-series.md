@@ -1,7 +1,7 @@
 ---
 formerly: decisions-law-and-diplomacy/pew-approval-series
 sources:
-  # 10
+  # 20
   - lawfare-2026-trump-says-60-day-limit-met
   - white-house-2026-war-powers-letter-march
   - white-house-2026-war-powers-letter-june-9
@@ -19,17 +19,18 @@ sources:
   - isw-2026-mecca-pact-seeks-new-ceasefire
   - ap-2026-allies-told-prepare-renewed-strikes
   - centcom-2026-blockade-135-ships-turned-back
+  - pew-2026-62-percent-disapprove-april
 series:
   title: 'US approval of the Iran war'
-  subtitle: "Pew's surveys, March and October 2026, with the war's main events"
+  subtitle: "Pew's surveys, March, April and October 2026, with the war's main events"
   description: >-
-    Share of US adults who approve of President Trump's handling of the military action against Iran, and who say using force was the right decision, in Pew's two surveys (March and early October 2026). The markers below the chart date the ceasefire, blockade, War Powers letters, memorandum of understanding, strikes and the latest reported plans.
+    Share of US adults who approve of President Trump's handling of the military action against Iran, and who say using force was the right decision, in Pew's three surveys (March, April and early October 2026). The markers below the chart date the ceasefire, blockade, War Powers letters, memorandum of understanding, strikes and the latest reported plans.
   periodLabel: 'Survey fieldwork month'
   coverage:
     from: '2026-03'
     to: '2026-10'
     note: >-
-      Pew asked both questions in March (16–22 March, 3,524 adults) and from 28 September to 4 October (labelled October by Pew). Republicans and Democrats include leaners. Pew prints no Democratic figure for the right-decision question ("one-in-ten" in October), so that line is omitted. Event markers run to 28 October 2026.
+      Pew asked both questions in March (16–22 March, 3,524 adults), in April (20–26 April, 5,103 adults) and from 28 September to 4 October (labelled October by Pew). Republicans and Democrats include leaners. Pew prints no Democratic figure for the right-decision question ("one-in-ten" in October), so that line is omitted. Its April article says only that "two-thirds of Republicans approve", so April has no Republican point. No newer Pew survey on the war had been found by 2 January 2027, so none covers the strikes that resumed on 1 January. Event markers run to 28 October 2026.
   events:
     - period: '2026-03-02'
       label: 'War Powers report cites Article II'
@@ -99,13 +100,13 @@ series:
       lines:
         - name: All adults
           color: grey
-          points: [{period: '2026-03', value: 37}, {period: '2026-10', value: 33}]
+          points: [{period: '2026-03', value: 37}, {period: '2026-04', value: 36}, {period: '2026-10', value: 33}]
         - name: Rep/lean Rep
           color: red
           points: [{period: '2026-03', value: 69}, {period: '2026-10', value: 63}]
         - name: Dem/lean Dem
           color: blue
-          points: [{period: '2026-03', value: 9}, {period: '2026-10', value: 9}]
+          points: [{period: '2026-03', value: 9}, {period: '2026-04', value: 9}, {period: '2026-10', value: 9}]
     - id: pew-right-decision
       label: 'Say using force was the right decision'
       unit: percent
@@ -114,7 +115,7 @@ series:
       lines:
         - name: All adults
           color: grey
-          points: [{period: '2026-03', value: 38}, {period: '2026-10', value: 34}]
+          points: [{period: '2026-03', value: 38}, {period: '2026-04', value: 38}, {period: '2026-10', value: 34}]
         - name: Rep/lean Rep
           color: red
           points: [{period: '2026-03', value: 71}, {period: '2026-10', value: 65}]
@@ -127,7 +128,7 @@ observationMarks:
 
 ### Approval of the President's handling has slipped {#pew-approval-series--majority-disapproves}
 
-In Pew's surveys about a third of adults approve of the President's handling of the war, down slightly since March; Pew's separate question on whether force was the right decision moved the same way (chart). [8](#source-pew-approval-series-8) [9](#source-pew-approval-series-9)
+In Pew's surveys about a third of adults approve of the President's handling of the war, down slightly since March; Pew's separate question on whether force was the right decision moved the same way. Both were flat between March and April, so the slip came after that (chart). [8](#source-pew-approval-series-8) [9](#source-pew-approval-series-9) [18](#source-pew-approval-series-18)
 
 Gallup in June and Quinnipiac in March, asking about the military action itself, also found majorities against (charts below). [10](#source-pew-approval-series-10) [11](#source-pew-approval-series-11)
 

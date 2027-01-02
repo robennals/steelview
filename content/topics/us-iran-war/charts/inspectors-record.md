@@ -17,10 +17,12 @@ sources:
   - aca-2013-inspectors-found-no-iraq-nuclear-revival
   - belfer-2011-osirak-triggered-covert-programme
   - belfer-2011-osirak-attack-june-1981
+  - iaea-2026-november-cannot-verify-enriched-stock
+  - dpa-2027-iran-says-fordow-hit-again
 figure:
   kind: periodTimeline
   title: What nuclear inspectors have found, and missed
-  subtitle: Six countries that hid nuclear work, and three strikes on their nuclear sites, 1980–2026
+  subtitle: Six countries that hid nuclear work, and strikes on the nuclear sites of three, 1980–2027
   description: "For each country that hid nuclear work from the UN nuclear agency (IAEA), when its inspectors found or confirmed what was there, when a secret program went unseen because they could check only the sites the country declared, and when the country kept them out. Gaps are years the sources here say nothing about. Marked on the plot: the strikes on Iraq's reactor in 1981, on Syria's in 2007 and on Iran's nuclear sites in 2025."
   rowLabel: Country
   from: '1980'
@@ -85,13 +87,13 @@ figure:
 
         Found: once inspectors visited those sites, their samples found enriched uranium Iran had not declared, and Iran admitted the secret work. Under the 2015 deal they visited every site they needed to and confirmed Iran's stock stayed under its limit. In 2023 an unannounced visit caught a change Iran had made at Fordow that morning.
 
-        Kept out: Iran stopped the wider inspections in February 2021, and since the 2025 strikes inspectors have had no access to any enrichment plant. The agency cannot say where the enriched uranium is.
+        Kept out: Iran stopped the wider inspections in February 2021, and since the 2025 strikes inspectors have had no access to any enrichment plant. In November 2026 the agency still could not say where the enriched uranium is.
       periods:
         - {from: '1985', to: 2002-08, category: missed, label: "Secret enrichment unseen", sources: [6, 5]}
         - {from: 2003-02, to: 2003-11, category: found, label: "Samples find undeclared uranium", sources: [5, 6]}
         - {from: 2016-01, to: 2021-02, category: found, label: "Wider access: limits confirmed", sources: [13, 14]}
         - {from: 2021-02, to: 2025-06, category: found, label: "Declared sites; a change caught", sources: [10, 14]}
-        - {from: 2025-06, category: out, label: "No access to enrichment plants", source: 14}
+        - {from: 2025-06, category: out, label: "No access to enrichment plants", sources: [14, 18]}
   events:
     - period: 1981-06
       label: "Israel bombs Iraq's Osirak reactor"
@@ -105,9 +107,9 @@ figure:
       source: 8
     - period: 2025-06-13
       label: "Israel and the US strike Iran's nuclear sites"
-      note: "The attacks ran from 13 to 24 June 2025. Inspectors left Iran, and have had no access to its enrichment plants since."
+      note: "The attacks ran from 13 to 24 June 2025. Inspectors left Iran, and have had no access to its enrichment plants since. The US and Israel struck Iran again in February 2026 and January 2027; Iran says the January strikes hit its Fordow plant."
       onCard: "Iran sites bombed"
-      source: 14
+      sources: [14, 19]
 observationMarks:
   inspectors-found-what-was-hidden: {rows: ["South Africa", "Libya", "Iraq", "Syria"]}
   inspectors-missed-or-shut-out: {rows: ["Iraq", "North Korea", "Iran"]}
@@ -121,7 +123,7 @@ In Iraq after 1991, inspectors "led the discovery and dismantlement" of a secret
 
 ### They missed programs only when they could check just the declared sites, and can be thrown out {#inspectors-record--inspectors-missed-or-shut-out}
 
-When inspectors could check only the sites a country declared, Iraq hid a program for a decade, and an exile group, not inspectors, revealed Iran's hidden sites in 2002. [1](#source-inspectors-record-1) [5](#source-inspectors-record-5) North Korea refused the inspections they asked for, and then expelled them. [3](#source-inspectors-record-3) Since the 2025 strikes, inspectors have had no access to Iran's enrichment plants. [14](#source-inspectors-record-14)
+When inspectors could check only the sites a country declared, Iraq hid a program for a decade, and an exile group, not inspectors, revealed Iran's hidden sites in 2002. [1](#source-inspectors-record-1) [5](#source-inspectors-record-5) North Korea refused the inspections they asked for, and then expelled them. [3](#source-inspectors-record-3) Since the 2025 strikes, inspectors have had no access to Iran's enrichment plants. [14](#source-inspectors-record-14) [18](#source-inspectors-record-18)
 
 ### Israel's strike on Iraq's reactor started a secret bomb program {#inspectors-record--strike-on-osirak-drove-iraq-underground}
 

@@ -7,6 +7,7 @@ sources:
   - niac-2026-hrana-7007-deaths-4555-named
   - amnesty-2020-304-protest-deaths-in-2019
   - freedom-house-2026-iran-not-free-10-of-100
+  - iran-international-2026-hrana-1303-executions-41-protest
 figure:
   kind: "dataTable"
   title: Deaths in Iran's crackdowns
@@ -27,6 +28,7 @@ figure:
     - {crackdown: "Dec 2025 – Feb 2026", counter: "HRANA", count: "4,519 (9,049 under review)", method: "Confirmed minimum", asof: {value: "21 Jan 2026", sources: [2]}}
     - {crackdown: "Dec 2025 – Feb 2026", counter: "HRANA", count: "6,126 (17,091 under review)", method: "Confirmed minimum", asof: {value: "27 Jan 2026", sources: [3]}}
     - {crackdown: "Dec 2025 – Feb 2026", counter: "HRANA", count: "7,007 (11,744 under review)", method: "Confirmed minimum", asof: {value: "23 Feb 2026", sources: [1]}}
+    - {crackdown: "Dec 2025 – Feb 2026", counter: "HRA (HRANA's parent group)", count: "At least 7,068", method: "Confirmed minimum", asof: {value: "25 Dec 2026", sources: [7]}}
     - {crackdown: "Dec 2025 – Feb 2026", counter: "Published names", count: "HRANA 4,555; government 3,038", method: "Named individuals", asof: {value: "26 Feb 2026", sources: [4]}}
 observationMarks:
   crackdowns-2019-2022-2026: {rows: ["November 2019", "2022–23 (Woman, Life, Freedom)", "Dec 2025 – Feb 2026"]}

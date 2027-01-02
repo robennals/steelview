@@ -174,9 +174,9 @@ cards:
       title: Iran's uranium enriched to 60%
     citations:
       - phrase: No inspector has seen Iran's 60% uranium since the strikes
-        claim: In September 2026 UN inspectors said they could give no information on Iran's enriched uranium.
+        claim: In November 2026 UN inspectors said they could give no information on Iran's enriched uranium.
         quotes:
-          - id: iaea-2026-cannot-verify-enriched-stock
+          - id: iaea-2026-november-cannot-verify-enriched-stock
             highlight: the Agency cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran
           - id: iaea-2026-last-estimate-of-60-percent-stock
             highlight: 440.9 kg of HEU – uranium enriched up to 60% U-235
@@ -325,6 +325,7 @@ cards:
       notes:
         - 'Since 14 July no Iranian crude has been seen to get past the blockade; some fuels have, about $1 billion worth by early December. The value of oil exports is down by around 95%, our estimate, which the chart explains.'
         - 'Refined fuels brought in about a third of Iran''s oil income before the war, and some still get out: about $1 billion worth from 14 July to early December 2026. That is roughly 5% of what Iran''s oil earned over the same length of time in 2025 (crude $48 billion a year, plus fuels at about a third of the total). So the heading holds.'
+        - 'Trackers disagree on "almost entirely": in November 2026 the consultancy FGE put Iran''s exports at 500,000 barrels a day, most of it crude disguised in Iraqi waters. Kpler calls that nearly impossible, and it, UANI and Vortexa see no crude getting out.'
         - 'The figure for the leak is the Wall Street Journal''s, read through Middle East Monitor.'
 
   - heading: So we should do what is needed to end Iran's nuclear program

@@ -364,10 +364,14 @@ cards:
         - 'The editor''s vis block is followed by grouping the rows as it asks, but by what came next rather than by "clearly more democratic" or "worse": coups, not civil wars, usually left a lower democracy score. The editor approved this simpler chart.'
         - 'The civil-war study covers governments replaced by foreign powers, not coups.'
   - heading: 'So the US should end the war and lift the blockade, deal or no deal'
+    visual:
+      cite: "#chart-us-iran-relations/pressure-and-response-since-2018"
+      kind: timeline
+      title: US–Iran relations
     verification:
       status: verified
       textHash: "e1fa88142f59"
-      checkedAt: 2026-12-31
+      checkedAt: 2027-01-02
       notes:
-        - '"Every time the US has increased pressure" sits badly with card 1: the 2015 deal followed heavy sanctions. "Since 2018" would settle it.'
+        - '"Every time the US has increased pressure": the timeline shows Iranian escalation after the 2018 exit, the 2025 strikes and the 2026 war, and its Subtleties give the counter-case, that the 2026 blockade helped bring about the June memorandum.'
         - 'The ask matches Swanson ("with or without a deal"), Crow, Gallagher and Massie; "admit we made a mistake" is Walt''s. The premise that pressure made things worse is carried by the earlier cards.'

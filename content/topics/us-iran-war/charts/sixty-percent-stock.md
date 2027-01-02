@@ -11,7 +11,8 @@ sources:
   - al-jazeera-2026-gabbard-no-effort-to-rebuild-enrichment
   - science-security-institute-2026-pickaxe-tunnels-blocked
   - dpa-2027-iran-says-fordow-hit-again
-  - nei-2026-iaea-november-report-cannot-verify-440-kg
+  - iaea-2026-november-cannot-verify-enriched-stock
+  - cnbc-2027-cia-director-says-iran-seeks-a-weapon
 series:
   title: "Iran's uranium enriched to 60%"
   subtitle: 'IAEA estimates to June 2025, then signs of rebuilding. Bombs use ~90%.'
@@ -26,8 +27,8 @@ series:
   notMeasuredSince:
     label: No IAEA figure since the strikes
     note: >-
-      The IAEA stopped verification when the attacks began on 13 June 2025 and had withdrawn its inspectors by the end of June. Its September 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran".
-    source: 1
+      The IAEA stopped verification when the attacks began on 13 June 2025 and had withdrawn its inspectors by the end of June. Its November 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran".
+    source: 11
   events:
     - period: '2025-06-12'
       label: IAEA Board finds non-compliance
@@ -63,8 +64,8 @@ series:
     - period: '2027-01-01'
       label: US and Israel strike Iran again
       onCard: 2027 strikes
-      note: Iran's atomic energy agency says the Fordow enrichment plant was hit. That is Iran's account, as reported by its state media.
-      source: 10
+      note: Iran's atomic energy agency says the Fordow enrichment plant was hit. That is Iran's account, as reported by its state media. The CIA director says "Efforts are now mounting within Iran to obtain a nuclear weapon".
+      sources: [10, 12]
   source: iaea-2025-stockpile-9247-kg
   readings:
     - id: sixty-percent
@@ -90,4 +91,4 @@ Iran began enriching to 60% in April 2021 and built the stock slowly for three y
 
 ### Since the 2025 strikes, inspectors cannot say where the 440.9 kg is {#sixty-percent-stock--sixty-percent-unaccounted-for}
 
-The IAEA's last estimate is 440.9 kg, for 13 June 2025, the day the strikes began. [4](#source-sixty-percent-stock-4) Its September 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran". [1](#source-sixty-percent-stock-1) Its November report still could not verify where it was. [11](#source-sixty-percent-stock-11)
+The IAEA's last estimate is 440.9 kg, for 13 June 2025, the day the strikes began. [4](#source-sixty-percent-stock-4) Its latest report, of November 2026, says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran". [11](#source-sixty-percent-stock-11)

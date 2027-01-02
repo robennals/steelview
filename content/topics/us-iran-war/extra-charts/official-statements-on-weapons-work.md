@@ -8,10 +8,13 @@ sources:
   - iaea-2025-undeclared-programme-until-2000s
   - iaea-2015-weapons-work-before-2003
   - iaea-2011-weapons-work-information-credible
+  - iaea-2026-only-bushehr-open-to-inspectors
+  - cnbc-2027-cia-director-says-iran-seeks-a-weapon
+  - npr-2027-cia-director-iran-more-aggressive
 figure:
   kind: "timeline"
   title: "Official statements on weapons work"
-  subtitle: "What the IAEA and US intelligence said about Iran, 2011–2026"
+  subtitle: "What the IAEA and US intelligence said about Iran, 2011 – January 2027"
   description: "Official statements on whether Iran had a weapons program, by date. They are records of what was said, not measurements."
   categories:
     - {id: "iaea", label: "IAEA"}
@@ -27,6 +30,8 @@ figure:
     - {date: "2026-03", title: "No information in June 2025 on \"a structured systematic … program to build or to construct a nuclear weapon\"", description: "IAEA chief Grossi, as quoted by CRS.", category: "iaea", source: 1}
     - {date: "2026-03", title: "Iran was \"intending to try to recover\" its nuclear infrastructure", description: "No judgment on a weapons decision.", category: "us-intelligence", sources: [3, 1]}
     - {date: "2026-06", title: "\"Iran reaffirms that it shall not procure or develop nuclear weapons\"", description: "US–Iran memorandum, as quoted by CRS.", category: "agreement", source: 1}
+    - {date: "2026-11", title: "Not \"in a position to provide credible assurance about the absence of undeclared nuclear material\"", description: "Unless Iran applies its Additional Protocol again.", category: "iaea", source: 7}
+    - {date: "2027-01", title: "CIA director: \"Efforts are now mounting within Iran to obtain a nuclear weapon\"", description: "Said the day after US strikes resumed. No assessment was published with it.", category: "us-intelligence", source: 8}
 observationMarks:
   ata-2025-not-building: {rows: ["\"Iran is not building a nuclear weapon\""]}
   no-ongoing-programme-2025: {rows: ["\"no credible indications of an ongoing, undeclared structured nuclear programme\""]}
@@ -34,7 +39,8 @@ observationMarks:
   mou-no-weapons-clause: {rows: ["\"Iran reaffirms that it shall not procure or develop nuclear weapons\""]}
   grossi-june-2025: {rows: ["No information in June 2025 on \"a structured systematic … program to build or to construct a nuclear weapon\""]}
   ata-2026-silent: {rows: ["Iran was \"intending to try to recover\" its nuclear infrastructure"]}
-  no-assurance-peaceful: {rows: ["\"no credible indications of an ongoing, undeclared structured nuclear programme\""]}
+  no-assurance-peaceful: {rows: ["\"no credible indications of an ongoing, undeclared structured nuclear programme\"", "Not \"in a position to provide credible assurance about the absence of undeclared nuclear material\""]}
+  cia-director-january-2027: {rows: ["CIA director: \"Efforts are now mounting within Iran to obtain a nuclear weapon\""]}
 ---
 ## Observations {#official-statements-on-weapons-work--observations-official-statements-on-weapons-work}
 
@@ -47,6 +53,8 @@ The 2025 report adds that Iran used about 10 kg of undeclared uranium metal in 2
 ### The IAEA said it could not give assurance that the program is exclusively peaceful {#official-statements-on-weapons-work--no-assurance-peaceful}
 
 In May 2025 the IAEA said it "will not be in a position to provide assurance" that the program is "exclusively peaceful". [4](#source-official-statements-on-weapons-work-4)
+
+In November 2026 it said it could not "provide credible assurance about the absence of undeclared nuclear material and activities in Iran" until Iran applies its Additional Protocol again. [7](#source-official-statements-on-weapons-work-7)
 
 ### In May 2025 the IAEA had no credible sign of an ongoing structured program {#official-statements-on-weapons-work--no-ongoing-programme-2025}
 
@@ -62,7 +70,13 @@ The March 2025 threat assessment judged that Iran "is not building a nuclear wea
 
 ### The 2026 assessment does not say whether Iran had decided to build one {#official-statements-on-weapons-work--ata-2026-silent}
 
-The March 2026 assessment says Iran was "intending to try to recover" its nuclear infrastructure before the war. [3](#source-official-statements-on-weapons-work-3) As CRS puts it, the assessment "does not address Iran's nuclear weapons activities". [1](#source-official-statements-on-weapons-work-1) So the most recent public US judgment on a weapons decision is the 2025 one.
+The March 2026 assessment says Iran was "intending to try to recover" its nuclear infrastructure before the war. [3](#source-official-statements-on-weapons-work-3) As CRS puts it, the assessment "does not address Iran's nuclear weapons activities". [1](#source-official-statements-on-weapons-work-1) So the most recent published US assessment of a weapons decision is the 2025 one.
+
+### After strikes resumed, the CIA director said Iran was trying to get a weapon {#official-statements-on-weapons-work--cia-director-january-2027}
+
+On 2 January 2027 CIA Director John Ratcliffe said that "efforts are now mounting within Iran to obtain a nuclear weapon". [8](#source-official-statements-on-weapons-work-8)
+
+He spoke at the President's news conference on the new strikes. NPR notes that officials "did not outline a specific new weapon that Iran has available at present", and no written assessment was found. [9](#source-official-statements-on-weapons-work-9)
 
 ### In June 2026 Iran signed a pledge not to make nuclear weapons {#official-statements-on-weapons-work--mou-no-weapons-clause}
 

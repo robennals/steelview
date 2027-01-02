@@ -7,12 +7,15 @@ quote: |-
   2026 Feb-23 to Feb-27 | 71.90 | 71.21 | 70.69 | 71.66 | 71.32
   2026 Apr- 6 to Apr-10 |  | 138.21 | 122.11 | 119.03 | 119.07
   2026 Sep-28 to Oct- 2 | 119.97 | 113.96 | 115.91 | 114.82 | 135.51
-  2026 Oct-26 to Oct-30 | 128.12 | 123.10 |  |  |
+  2026 Oct-26 to Oct-30 | 128.12 | 123.10 | 119.20 | 115.28 | 120.15
+  2026 Dec-21 to Dec-25 | 92.01 | 93.05 | 90.23 | 90.11 |
+  2026 Dec-28 to Jan- 1 |  | 88.09 |  |  |
 
-  Release Date: 10/28/2026
+  Release Date: 12/30/2026
 stance: supports
 quoteUnit: $
 title: Europe Brent Spot Price FOB, daily (RBRTE)
 url: https://www.eia.gov/dnav/pet/hist/RBRTEd.htm
+localFile: datasets/eia.gov/brent-daily-2026-12-30.html
 publisher: US Energy Information Administration
-date: 2026-10-28
+date: 2026-12-30
