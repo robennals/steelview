@@ -211,8 +211,15 @@ cards:
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
             highlight: After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
-      - phrase: After the 2026 strikes, protests against the government were replaced with protests in favor of it
-        claim: "A study found that rallies for Iran's government spread after the 2026 strikes, most of all in the places that were hit."
+      - phrase: In Jan 2026 there had been widespread protests agaist the government
+        claim: "A nationwide uprising against Iran's government peaked on 8 and 9 January 2026, and collapsed under a crackdown in the days after."
+        quotes:
+          - id: nber-2026-strikes-turned-protest-pro-government
+            highlight:
+              - Anti-government protest was widespread before the strikes
+              - Anti-government mobilization, which peaked on 8–9 January, fell steeply over the following days under the combined weight of repression and the communication shutdown, well before the first strikes.
+      - phrase: After the strikes there were widespread rallies in support of the government
+        claim: "A study found that rallies for Iran's government spread across the country after the 2026 strikes."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight: Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
@@ -230,11 +237,11 @@ cards:
               - Starting in 2012, Iran’s middle class began to shrink dramatically compared with its sanction-free twin in our model.
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
-      status: problems
-      textHash: "67da70e6884c"
+      status: verified
+      textHash: "ce4be7afd37b"
       checkedAt: 2027-01-02
       notes:
-        - "\"Protests against the government were replaced with protests in favor of it\" after the strikes gets the order wrong: the study says protests against it collapsed in mid-January under the crackdown, well before the strikes of 28 February. What followed the strikes was the spread of rallies for it, which the study says need not mean more support."
+        - "The protests and the rallies are each stated correctly and in order. The text does not say that a crackdown ended the protests weeks before the strikes; the citation does. The study says the rallies need not mean more support, and state-backed groups may have organized some."
         - "The ratings sentence holds as a broad pattern. V-Dem rose in the thaw from 1997 and during the talks of 2012 to 2015, and fell after 2003 and after 2018. The 2012 rise also came under the toughest sanctions yet, which the chart shades. Freedom House's scores begin in 2013: they edged up from 17 to 18 during the deal, then fell to 10."
 
   - heading: So the US should ease sanctions and allow Iran to fix itself
