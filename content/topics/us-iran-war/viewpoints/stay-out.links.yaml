@@ -218,8 +218,8 @@ cards:
             highlight:
               - Anti-government protest was widespread before the strikes
               - Anti-government mobilization, which peaked on 8–9 January, fell steeply over the following days under the combined weight of repression and the communication shutdown, well before the first strikes.
-      - phrase: After the strikes Iran instead had widespread rallies in support of the government
-        claim: "A study found that rallies for Iran's government spread across the country after the 2026 strikes."
+      - phrase: After the February strikes Iran instead had widespread rallies in support of the government
+        claim: "A study found that rallies for Iran's government spread across the country after the February 2026 strikes."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight: Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
@@ -238,7 +238,7 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: verified
-      textHash: "dec3c56ed2dc"
+      textHash: "f751c3d40061"
       checkedAt: 2027-01-02
       notes:
         - "The protests and the rallies are each stated correctly and in order. The text says the government crushed the protests; the citation adds that this was weeks before the strikes. The study says the rallies need not mean more support, and state-backed groups may have organized some."

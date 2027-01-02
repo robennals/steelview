@@ -141,7 +141,7 @@ cards:
           - id: middle-east-eye-2026-busaidi-dismayed-deal-within-reach
             highlight:
               - 'Busaidi was one of the main mediators in the talks between Iran and the Trump administration.'
-      - phrase: 'The day before the strikes, he said "A peace deal is within our reach"'
+      - phrase: 'The day before the February 2026 strikes, he said "A peace deal is within our reach"'
         claim: 'Hours before the US and Israel attacked Iran, Oman''s mediator said a peace deal was within reach.'
         quotes:
           - id: middle-east-eye-2026-busaidi-dismayed-deal-within-reach
@@ -169,8 +169,8 @@ cards:
               - 'Why shouldn’t we develop a nuclear weapon so that nobody can attack us?'
     verification:
       status: verified
-      textHash: "f60068d955ce"
-      checkedAt: 2026-12-31
+      textHash: "5ab94e83b039"
+      checkedAt: 2027-01-02
       notes:
         - '"The attacks were not necessary" is the viewpoint''s judgement.'
         - 'Iran''s side of the offer is known only through the mediator. The President said that day he was "not exactly happy" with the talks; left out by the editor.'
@@ -286,30 +286,30 @@ cards:
               - 'Mohammad Bagher Zolghadr, secretary of Iran’s Supreme National Security Council, said Saturday the strategically important waterway would remain closed until Washington "corrects its behavior."'
     verification:
       status: verified
-      textHash: "31a33d38166f"
-      checkedAt: 2026-12-31
+      textHash: "a8c9d0d5d19a"
+      checkedAt: 2027-01-02
       notes:
         - 'Iran seized single ships before the war, including the British-flagged Stena Impero in July 2019; the strait stayed open to traffic, as the chart shows.'
-  - heading: 'The war has cost 25 American lives and $47 billion so far'
+  - heading: 'The war has cost 25 American lives and over $48 billion'
     visual:
       cite: "#chart-war-costs-to-americans/lives-and-billions"
       kind: keyFigures
       title: 'The Iran war''s cost to Americans'
     citations:
-      - phrase: 'The war has cost the US $47 billion'
-        claim: 'The Pentagon''s estimate of the war''s cost reached $47.1 billion in October 2026.'
+      - phrase: 'The war had cost the US $48 billion as of November'
+        claim: 'The Pentagon''s estimate of the war''s cost reached $48.3 billion by 13 November 2026.'
         quotes:
-          - id: ap-2026-war-cost-47-billion
+          - id: ap-2026-war-cost-48-billion
             highlight:
-              - 'The cost of fighting the Iran war to American taxpayers has grown to $47.1 billion, according to the latest estimate the Pentagon has provided to Congress.'
+              - 'The costs of the Iran war have risen to an estimated $48.3 billion as of Nov. 13'
       - phrase: 'led to the deaths of 25 US service members'
-        claim: 'By 21 December 2026 the Defense Department recorded 25 US deaths in the Iran war.'
+        claim: 'By 31 December 2026 the Defense Department recorded 25 US deaths in the Iran war.'
         quotes:
           - id: dod-2026-us-casualties-by-category-december
             highlight:
               - '"total":"15", "casualty_CATEGORIES":"TOTAL DEATHS"'
               - '"total":"10", "casualty_CATEGORIES":"TOTAL DEATHS"'
-              - '"extractionDate":"December 21, 2026"'
+              - '"extractionDate":"December 31, 2026"'
       - phrase: 'many Iranians'
         claim: 'HRANA counted at least 1,701 civilians and 1,221 military personnel killed in Iran by the war''s 39th day.'
         quotes:
@@ -331,11 +331,11 @@ cards:
               - 'an additional month of conflict would cost $2 billion; if the intensity of the conflict increased to roughly the level experienced in July, the cost per month would increase to $3 billion.'
     verification:
       status: verified
-      textHash: "a00bbe4f7b70"
-      checkedAt: 2027-01-01
+      textHash: "0fe1dca8d1b1"
+      checkedAt: 2027-01-02
       notes:
         - 'The 25 are service members of all branches, not only soldiers; 14 deaths were non-hostile.'
-        - 'The $47.1 billion runs to mid-October; no later figure was found.'
+        - 'The $48.3 billion runs to 13 November and leaves out damage to US bases.'
   - heading: 'Toppling a government by force has rarely led to a freer government'
     visual:
       cite: "#chart-what-replaced-fallen-dictatorships/force-usually-brings-another-dictatorship,change-from-within-brings-democracy"
