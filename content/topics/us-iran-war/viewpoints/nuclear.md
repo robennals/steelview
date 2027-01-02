@@ -30,7 +30,7 @@ No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuildi
 
 Prior to the 2025 strikes, Iran held 440kg of 60% refined uranium. We hope that material is buried in rubble, but we cannot know that for sure unless we can inspect the site directly.
 
-After the 2025 strikes, Iran vowed to rebuild it's facilities and to bury them deep enough underground that the US couldn't hit them. 
+After the 2025 strikes, Iran vowed to rebuild it's facilities "with greater strength" so that the US couldn't hit them. 
 
 This is why it was necessary to attack Iran in 2026, even after the strikes. The US had a limited window in which to prevent Iran rebuilding it's nuclear program before its program went too far to stop.
 
