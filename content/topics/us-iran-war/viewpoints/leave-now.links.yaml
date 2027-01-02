@@ -189,13 +189,13 @@ cards:
           - 'the relatively moderate Araghchi is not in control of the Iranian regime'
           - 'The IRGC publicly criticized the Foreign Ministry for committing to opening the strait'
     citations:
-      - phrase: 'rallying around the flag'
-        claim: 'A study found that rallies for Iran''s government spread after the 2026 strikes, most of all in the places that were hit.'
+      - phrase: 'makes it easy for them to paint moderates as enemy collaborators'
+        claim: 'As US and Israeli officials backed Iran''s January 2026 protests, Iranian officials increasingly called the unrest foreign-backed: 43% of their statements did so, up from 2.5% before.'
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight:
-              - 'Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.'
-      - phrase: 'The US and Israeli strikes in February 2026 killed Iran''s Supreme Leader and much of its leadership'
+              - 'such framing rises from 2.5 percent of Iranian official documents before the uprising to 43 percent during it'
+      - phrase: 'The US and Israeli strikes in February 2026 killed Iran''s Supreme Leader and much of it''s leadership'
         claim: 'The US and Israeli strikes of February 2026 killed Iran''s Supreme Leader and much of its leadership.'
         quotes:
           - id: ap-2026-iran-leadership-coalesced-around-generals
@@ -212,18 +212,12 @@ cards:
         quotes:
           - id: ostovar-2026-military-state-most-likely-future
             highlight: 'But so far, its main consequence has been the empowerment of the IRGC.'
-      - phrase: 'President Pezeshkian still argues for a deal'
-        claim: 'In August 2026 President Pezeshkian was still calling for a negotiated end to the war.'
-        quotes:
-          - id: ap-2026-iran-leadership-coalesced-around-generals
-            highlight:
-              - 'President Masoud Pezeshkian is one of the most prominent voices still calling for a negotiated solution.'
     verification:
-      status: problems
-      textHash: "fd24d22c492f"
-      checkedAt: 2026-12-31
+      status: verified
+      textHash: "723602d8edd8"
+      checkedAt: 2027-01-02
       notes:
-        - '"Its population typically responds by rallying around the flag" gives a wrong picture of Iran. Rallies for the government spread after the 2026 strikes, but Gallup found approval of its leaders at a record-low 34% six months in, and the study of the rallies says they need not mean more support. What polls do show is a harder line on defense: after the 2025 strikes, 72% said Iran must become much better armed and 23% that it must cooperate more (cissm-2025-trend-arms-punishment-and-the-bomb).'
+        - '"Often" is general; the card''s evidence is Iran after the 2026 strikes. The study''s 43% is for the January uprising, when US and Israeli officials publicly backed the protesters, just before the strikes.'
         - '"Its" in the Ostovar quote is Khamenei''s death. The text paraphrases him, with the Guards'' name spelled out because IRGC is not defined.'
   - heading: 'The war gave Iran''s rulers cover to crush dissent'
     visual:

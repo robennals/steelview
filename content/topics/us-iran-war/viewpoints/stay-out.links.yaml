@@ -201,6 +201,16 @@ cards:
       kind: series
       title: Freedom in Iran, and US pressure
     citations:
+      - phrase: labelled as collaborators with the enemy
+        claim: "As US and Israeli officials backed Iran's January 2026 protests, Iranian officials increasingly called the unrest foreign-backed: 43% of their statements did so, up from 2.5% before."
+        quotes:
+          - id: nber-2026-strikes-turned-protest-pro-government
+            highlight: such framing rises from 2.5 percent of Iranian official documents before the uprising to 43 percent during it
+      - phrase: empowers hard liners
+        claim: "Six months into the 2026 war, AP reported that Iran's leadership had coalesced around generals and clerics."
+        quotes:
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
       - phrase: After the 2026 strikes, protests against the government were replaced with protests in favor of it
         claim: "A study found that rallies for Iran's government spread after the 2026 strikes, most of all in the places that were hit."
         quotes:
@@ -221,11 +231,10 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: problems
-      textHash: "6c9e143fe49d"
+      textHash: "67da70e6884c"
       checkedAt: 2027-01-02
       notes:
-        - "\"The people usually rally around their government\" is wrong. Gallup found approval of the leadership at a record low of 34% in August and September 2026, six months into the war. The strikes study finds rallies for the government spread, but says this need not mean more support for it, that state-backed groups may have organized some, and that the June 2025 strikes brought no comparable rise."
-        - "\"Protests against the government were replaced\" after the strikes gets the order wrong: the study says they collapsed in mid-January under the crackdown, well before the strikes of 28 February. \"Even people who were previously pushing it to moderate\" has no source."
+        - "\"Protests against the government were replaced with protests in favor of it\" after the strikes gets the order wrong: the study says protests against it collapsed in mid-January under the crackdown, well before the strikes of 28 February. What followed the strikes was the spread of rallies for it, which the study says need not mean more support."
         - "The ratings sentence holds as a broad pattern. V-Dem rose in the thaw from 1997 and during the talks of 2012 to 2015, and fell after 2003 and after 2018. The 2012 rise also came under the toughest sanctions yet, which the chart shades. Freedom House's scores begin in 2013: they edged up from 17 to 18 during the deal, then fell to 10."
 
   - heading: So the US should ease sanctions and allow Iran to fix itself
