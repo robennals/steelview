@@ -202,19 +202,26 @@ cards:
             highlight: examined six years of satellite imagery and found that construction activity in 2026 is higher than at any previous point observed at the site
           - id: bulletin-2026-iran-rapidly-rebuilding
             highlight: Iran is rapidly rebuilding its pre-war nuclear infrastructure
+      - phrase: Israeli intelligence believed that the facilities would soon be too deep
+        claim: Israel's prime minister said intelligence showed Iran was building underground bunkers that would put its nuclear program out of reach within months.
+        quotes:
+          - id: ynet-2026-netanyahu-bunkers-immune-within-months
+            highlight:
+              - immune within months
+              - intelligence assessments indicated
       - phrase: it was necessary to attack Iran in 2026
         claim: Israel's prime minister said the February 2026 strikes were needed because Iran was plotting to rebuild its nuclear program underground, where it could not be reached.
         quotes:
           - id: pbs-2026-netanyahu-iran-would-become-invulnerable
             highlight: If we do not stop them now, they will become invulnerable.
     verification:
-      status: problems
-      textHash: "27beb52cff5b"
-      checkedAt: 2026-12-31
+      status: verified
+      textHash: "ddb5983cc943"
+      checkedAt: 2027-01-02
       notes:
         - 'Not in the text, but on the chart: Iran blocked Pickaxe Mountain''s tunnel entrances in July and August 2026, and US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment before the war.'
         - 'That the 2026 war was necessary is this viewpoint''s judgment, and is cited to a supporter''s reason for it. Against it: US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment, and Oman''s mediator said the day before the strikes that a deal was within reach.'
-        - 'PROBLEM: "so that the US couldn''t hit them" gives Iran an aim it did not state. Its president vowed to rebuild "with greater strength"; that Iran wanted its program out of reach was the Israeli prime minister''s warning.'
+        - 'The Israeli intelligence is as Israel''s prime minister described it; the assessment itself is not public. US intelligence differed on enrichment, as noted above.'
 
   - heading: Sanctions and negotiations are not enough
     visual:
