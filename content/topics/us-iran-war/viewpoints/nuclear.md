@@ -30,16 +30,16 @@ No inspector has seen Iran's 60% uranium since the strikes, and Iran is rebuildi
 
 Prior to the 2025 strikes, Iran held 440kg of 60% refined uranium. We hope that material is buried in rubble, but we cannot know that for sure unless we can inspect the site directly.
 
-After the 2025 strikes, Iran vowed to rebuild it's facilities "with greater strength" so that the US couldn't hit them. 
+After the 2025 strikes, Iran vowed to rebuild its facilities "with greater strength" so that the US couldn't hit them. 
 
-This is why it was necessary to attack Iran in 2026, even after the strikes. The US had a limited window in which to prevent Iran rebuilding it's nuclear program before its program went too far to stop.
+This is why it was necessary to attack Iran in 2026, even after the strikes. The US had a limited window in which to prevent Iran rebuilding its nuclear program before its program went too far to stop.
 
 
 ### Sanctions and negotiations are not enough
 
 History tells us that sanctions alone rarely stop a nuclear weapons program.  
 
-The 2015 deal slowed Iran down, but after ten years Iran would have been allowed to build advanced centribuges that would have allowed it to quickly create a nuclear weapon. Even Barack Obama admitted that it would only take Iran "months" to produce enough material for a nuclear weapon.
+The 2015 deal slowed Iran down, but after ten years Iran would have been allowed to build advanced centrifuges that would have allowed it to quickly create a nuclear weapon. Even Barack Obama admitted that it would only take Iran "months" to produce enough material for a nuclear weapon.
 
 It is not sufficient to merely slow Iran's weapons program. We need to end it. 
 

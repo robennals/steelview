@@ -214,7 +214,7 @@ cards:
       notes:
         - 'Not in the text, but on the chart: Iran blocked Pickaxe Mountain''s tunnel entrances in July and August 2026, and US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment before the war.'
         - 'That the 2026 war was necessary is this viewpoint''s judgment, and is cited to a supporter''s reason for it. Against it: US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment, and Oman''s mediator said the day before the strikes that a deal was within reach.'
-        - 'PROBLEM: the text says Iran vowed to bury its facilities too deep for the US to hit. Iran vowed to rebuild; that it would bury them out of reach was the Israeli prime minister''s warning.'
+        - 'PROBLEM: "so that the US couldn''t hit them" gives Iran an aim it did not state. Its president vowed to rebuild "with greater strength"; that Iran wanted its program out of reach was the Israeli prime minister''s warning.'
 
   - heading: Sanctions and negotiations are not enough
     visual:
@@ -243,7 +243,7 @@ cards:
             highlight: Well, which is a matter of months.
     verification:
       status: verified
-      textHash: "a29392b8351b"
+      textHash: "814bb30c46ea"
       checkedAt: 2027-01-02
       notes:
         - 'Visual: the full run from 2007 to 2025, by the editor''s rule that a chart shows the full context even where it doesn''t help the case. The steepest rise comes after the US left the 2015 deal, which is the deal viewpoint''s best point.'
