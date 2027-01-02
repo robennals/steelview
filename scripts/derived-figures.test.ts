@@ -25,3 +25,11 @@ test('a historical mean must cover every year and match the chart', () => {
   data.series.readings[0].lines[0].points.pop();
   assert.throws(() => verifiedDerivedFigures(data), /Incomplete annual series/);
 });
+test('a fall from a yearly figure compares the same number of days', () => {
+  const entry = { method: 'fall-from-yearly-percent', figure: '95%', amount: '$1 billion', yearly: '$48 billion', days: 141, decimals: 0 };
+  const sources = [{ quote: 'Worth about $1 billion ($1 million a cargo), a fraction of the $48 billion earned in 2025.' }];
+  assert.deepEqual(verifiedDerivedFigures({ sources, derivedFigures: [entry] }), ['95%']);
+  assert.deepEqual(checkDerivedFigures({ sources: [], derivedFigures: [entry] }).unquoted, [{ figure: '95%', inputs: ['$1 billion', '$48 billion'] }]);
+  assert.throws(() => verifiedDerivedFigures({ sources, derivedFigures: [{ ...entry, figure: '98%' }] }), /Incorrect calculation/);
+  assert.throws(() => verifiedDerivedFigures({ sources, derivedFigures: [{ ...entry, amount: '$1 million' }] }), /Mismatched units/);
+});

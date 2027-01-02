@@ -11,5 +11,4 @@ previewCharts:
   - chart: hormuz-transits-series
   - chart: inspectors-record
   - chart: freedom-scores-and-us-pressure
-  - chart: iran-rankings
 ---

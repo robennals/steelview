@@ -266,7 +266,7 @@ export function barChartProps(f: FigureOf<'barChart'>, c: FigureContext): R.BarC
     items: f.items.map(item => {
       // The schema refuses a row without `value` unless the chart has `series`; the check narrows the type.
       if (item.value === undefined) throw new Error(`bar chart ${f.id} row "${item.label}" needs \`value\``);
-      return { label: item.label, value: item.value, highlight: item.highlight, detail: item.detail };
+      return { label: item.label, value: item.value, highlight: item.highlight, detail: item.detail, cases: item.cases };
     }),
   };
 }

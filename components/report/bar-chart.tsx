@@ -7,6 +7,7 @@ import { ReportFigure } from './figure';
 import { formatValue } from './format';
 import { extentValues, pointValue, qualificationOf, qualificationsIn, qualifiedLabel, qualifiedText, type FigureNumber } from './qualified';
 import { RankedColumns, fitsRankedColumns } from './ranked-columns';
+import { RowCases, type RowCaseGroup } from './row-detail';
 import type { FigurePreview, SourceCredit, ValueFormat } from './types';
 
 export type BarChartItem = {
@@ -17,6 +18,8 @@ export type BarChartItem = {
   highlight?: boolean;
   /** What the one-line label leaves out: shown when the row is opened, and in the table. */
   detail?: string;
+  /** The cases the row counts, by outcome: listed under the row when it is opened, in the graph and in the table. */
+  cases?: RowCaseGroup[];
 };
 
 export type BarChartProps = {
@@ -87,6 +90,7 @@ export function BarChart({
     highlight: item.highlight,
     segments: [qualifiedSpan(item.value, scale)],
     detail: item.detail,
+    cases: item.cases,
   }));
 
   if (preview) {
@@ -123,6 +127,7 @@ export function BarChart({
                 key: `${item.label}-${i}`,
                 name: item.label,
                 cells: [qualifiedText(item.value, format), ...(hasDetail ? [item.detail ?? '—'] : [])],
+                detail: item.cases && <RowCases groups={item.cases} />,
                 props: { 'data-highlight': item.highlight || undefined },
               }))}
             />

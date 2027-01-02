@@ -6,7 +6,7 @@ sources:
   - owid-2026-vdem-regime-type-by-country-and-year     # 4
 series:
   title: "Schooling and health in Iran and other countries"
-  subtitle: 'Iran against the median country, autocracies and Arab states, 1990–2025'
+  subtitle: 'Share of other countries Iran is ahead of, and the figures themselves, 1990–2025'
   description: >-
     How long adults in Iran have spent in school, how long Iranians can expect to live, and the UN's Human Development Index, each against the median country.
     The first view puts schooling and life expectancy together, as the share of other countries Iran is ahead of on each.

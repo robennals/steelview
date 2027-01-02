@@ -7,7 +7,12 @@ context.
 
 Comparing across time and space makes numbers more meaningful.
 
-Everything below is machinery serving those two sentences. Where a rule here
+**The visualizations are what make this site work.** A viewpoint is partly a way
+in to the most informative ones. Covering several viewpoints is also how we make
+sure we hold the data each side would cite, rather than picking the data that
+suits one of them.
+
+Everything below is machinery serving those aims. Where a rule here
 does not cover the case in front of you, reason from them: does this make the
 argument harder to mislead with, and does it give the reader something to
 compare against?
@@ -111,7 +116,9 @@ viewpoint cites it, a card shows it, or a chart in `charts/` draws on it.
 Everything else goes in the extra folders; an extra chart may draw on quotes in
 either. `check:integrity` fails on anything in the wrong folder: move the file,
 keeping its name, when what uses it changes. Do not delete a chart or a quote
-because no viewpoint uses it. Evidence gathered to answer a question one side
+because no viewpoint uses it. A viewpoint or crux the editor sets aside goes in
+`extra-viewpoints/` or `extra-cruxes/`, which neither the site nor the checks
+read, so recheck its citations before bringing it back. Evidence gathered to answer a question one side
 raises is kept in the extra folders, held to every rule the rest meets, and
 **read it before researching anew** when choosing what a viewpoint should cite
 or show.
@@ -162,6 +169,17 @@ the subgroups or rates that cut the other way — as further readings, lines or
 comparison rows. If it cannot, add them to the chart rather than leaving the
 contrast in a chart no card shows. The cruxes draw out what the contrast means
 for each side.
+
+**Show the full context even when it appears to weaken the case.** The goal of a
+visualization is to be maximally honest, whichever viewpoint it sits in. A reader
+should be able to see from it where things are more subtle than the card says.
+Never shorten a date range, drop a row or leave out a comparison because it helps
+the other side.
+
+**Make the other framings easy to reach.** In its full version, a chart should
+often lead on to related views of the same data that frame it differently, such
+as a rate beside a count or another starting point, including views that cut
+against the viewpoint that sent the reader there.
 
 ### The Charts Must Answer All Viewpoints’ Questions
 
@@ -566,7 +584,9 @@ advisory for now: it lists untraced values and exits 0, and
 `pnpm check:figures --strict-values` fails on them.
 
 **Derived figures: quote the inputs and document the calculation.**
-`derivedFigures` supports `ratio-percent`, `complement-percent` and `series-mean`.
+`derivedFigures` supports `ratio-percent`, `complement-percent`, `series-mean` and
+`fall-from-yearly-percent` (an `amount` over some `days`, against the same days'
+share of an earlier `yearly` figure).
 The audit checks the arithmetic and inputs; a derivation whose input is not in
 the chart's quotes is reported as an unmatched figure (and the prose using it
 is unmatched too), while a wrong result fails outright. Readers should be able to reproduce
@@ -768,7 +788,8 @@ separate line naming the unit, so the reader must get it from one of three
 places. The title, when it says what is counted (“US military deaths”,
 “Executions per year in Iran”). The numbers themselves: “%” and “£” are printed
 on them, and a line chart reading's short `tickUnit` (“kg”) is written after
-every axis number (“500 kg”). Or the subtitle, for a unit or scale the title
+every axis number (“500 kg”), except “$”, which goes before it (“$500”). Or
+the subtitle, for a unit or scale the title
 does not carry (“US$ billions, not adjusted for inflation”; “Percentage
 points”; “Share of returned mail ballots”). `valueLabel` still says exactly
 what is measured: a data panel's More shows it as “Measured: …”, and tables use
@@ -913,7 +934,9 @@ line chart draws it at the top of the plot over a dashed line, in the card and
 the full chart; a period timeline lists it under its events row. Names that
 would collide are dropped, the later first, and a phone has room for fewer, so
 keep them short and few. `until` turns an event into a spell (a deal in force,
-a blockade), shaded from `period` to `until`.
+a blockade), shaded from `period` to `until`. A spell stays shaded when its
+name is dropped, so a reader never sees only some of them; say in the subtitle
+what the shading marks.
 
 **Definitional discontinuities are marked, not smoothed.** The `breaks` array
 takes a period, a short label and a note in the source's own terms.
@@ -1151,7 +1174,7 @@ is the file's name.
 | `periodTimeline` | spans per row, with point `events`; a period or event may cite its own `sources`. A period with no `to` runs to the axis end: the topic's `lastUpdated` unless the figure sets `to`. It reads "still in force" when the axis ends on `lastUpdated`, and "no end by <axis end>" when the data stops earlier (`to: '2017-06'`). A label goes inside its bar if it fits, else just right of it if that part of the row is free, else only in the legend, the hover-and-focus readout and the table — so keep labels short and name categories in `categories`. Spans under 18 months get month ticks. It is also the form for a collection of things that happened over time, each with a summary, optionally counted by category ([below](#past-cases)) |
 | `map` | one dataset over a preset's areas, drawn both in real shapes and as tiles from one legend, with a Map / Tiles / Table switch; shaded by a number or by a category. `preset: us-states`, `europe`, `uk-regions` or `world`; `default: map` (the default) or `tiles` picks the view shown first, which is also what a reader without JavaScript sees beside the table. Optional enlarged `insets` for the real-shape view, for a single small area a reader must see at once; both views already zoom to an area when it is clicked, so a world map needs none. See "A map draws every area twice" below |
 | `tileMap`, `geoMap` | older spellings of `map`, still accepted: `tileMap` with `map: us-states`, `europe-countries` or `uk-regions` is a `map` with `default: tiles`; `geoMap` with `regions: world`, `europe` or `uk-itl1` is a `map` with `default: map` (`uk-itl1` is `uk-regions`). New figures use `map` |
-| `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail` |
+| `barChart` | bars in any format, dollars included: one `value` a row, or with `series` (two or more measures in the same unit) a `values` map a row, drawn as paired bars (`style: paired`, the default) or, for two or three, a `dumbbell`; never stacked; a row may carry a `detail`, and a one-`value` row the `cases` it counts: groups of `{heading, cases: [{name, text}]}`, one line a case, listed when the row is opened |
 | `compositionBar` | the parts of a whole, one bar per row; a row from another counter cites its own `source` (or `sources`); the parts must add up (`unit: percent`, or a row `total`) |
 | `estimateRange` | estimates with ranges; omit `high` for "at least", `low` for "at most" or an upper confidence bound quoted alone (drawn as a short dashed tail, and not called "includes no effect" unless the bound settles it), `estimate` for range only; `nullValue: null` for costs; `itemLabel` heads the row column (default "Estimate"); a row prints its name, the plot and its central estimate (or its range, if that is all there is), and opens to show the `year`, full interval, `asPublished`, `note` and sources; with a fixed `domain`, marks past it sit at the edge with an arrowhead; an `about` estimate is drawn hollow. `axis: log` spaces multiples by ratio (needs a positive `nullValue`, 1 for ratios). With `switchGroups`, the rows' `group`s become a dropdown named `groupLabel` that shows one group at a time — several comparisons on one measure in one chart — while the table lists every row; `defaultGroup` picks the first shown, and `pointLabel` renames the dot in the key. A row's `annotation` is a few words (at most 24 characters) set under its figure and after it in the table — "177th of 180", "tied worst of 38" — and stays in a compact preview, where the figure does not. `axisEnds: [Worst, Best]` names the axis's low and high ends, under them, where the direction is not obvious from the numbers |
 | `sliceExplorer` | tidy `rows` × `dimensions` × `measures` that a reader breaks down, filters and splits (votes by roll call × party × position); a dimension that must never be added together — separate votes or polls — is `combinable: false`. Every row is also listed under "All N rows of the data" |
@@ -2485,6 +2508,21 @@ A viewpoint is two files beside each other in `viewpoints/`:
   citations: it is shown in the row's head, which a reader clicks to open, so
   the cards cite what it claims and its check records that they do. The
   format is in `lib/content/viewpoint-links.ts`.
+
+**The editor can direct a card's visual from the text file**, in a `vis` block
+of as many lines as needed:
+
+````markdown
+```vis
+Show what followed each kind of ending: outside force, coups, elections.
+```
+````
+
+It is optional, and never shown on the page or counted as part of the text.
+The agent makes the card's visual show what the block asks for, or tells the
+editor why it can't, and leaves the block where it is. A figure in it is
+checked like any other before it goes on a chart. `pnpm show:card` prints it
+with the card.
 
 The loader joins the two, so the rest of this guide's "pills" and "links" are
 the citations in the links file, shown on the page as before. A citation whose

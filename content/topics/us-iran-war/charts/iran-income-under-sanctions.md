@@ -30,18 +30,18 @@ series:
     - period: '2012-01'
       until: '2016-01'
       label: 'Sanctions on oil exports and banks'
-      onCard: 'Oil and bank sanctions'
+      onCard: 'Sanctions'
       note: 'US sanctions on foreign banks that dealt with Iran’s central bank, passed at the end of 2011, and the world’s pressure on its oil. Iran’s oil exports fell by more than half.'
       sources: [4, 5]
     - {period: '2013-11', label: 'Interim deal: limited relief', source: 6}
     - period: '2016-01'
       label: 'Nuclear deal in force'
-      onCard: 'Deal in force'
+      onCard: 'Deal'
       sources: [7, 8]
     - period: '2018-05'
       until: '2025-12'
       label: 'US leaves the deal; its sanctions return'
-      onCard: 'Sanctions back'
+      onCard: 'Sanctions'
       note: 'The US reimposed its sanctions in November 2018 and put all of Iran’s oil exports under them from May 2019.'
       sources: [8, 9]
   source: undp-2026-iran-turkey-income-per-head-2005-2025

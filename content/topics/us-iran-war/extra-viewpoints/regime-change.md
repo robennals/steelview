@@ -1,18 +1,26 @@
 ---
-name: Guide Iran to reform
+name: Iran treats it's people badly. Pressure them to reform.
 draft: ai
 ---
-Iran's rulers are harsh and govern badly. But if they were toppled they would likely be replaced by something worse. So America should reward them each time they treat Iranians better in a way it can check.
+Iran's government treats it's people badly. We have a duty to pressure them to treat their people better. But threatening to overthrow the government or using miltary force will only make things worse.
 
-### Iran's rulers are among the world's harshest, and run the country worse than most dictatorships
+### Iran's government treats its people badly
 
-In January 2026 Iran's government crushed protests and killed 3,117 people by its own count. A leading rights group counted over 7,000. Even by Iran's own count, few crackdowns since 1989 killed as many people for a country's size. We found three: Syria's and Libya's in 2011 and Togo's in 2005.
+In January 2026 Iran killed thousands of protestors. It also executes proportionately more people than any other country.
 
-Iran also executes more people for its size than any other country whose executions are counted. About half are for drug crimes.
+While Iran isn't one of the poorest countries, that is largely due to oil wealth, and an educated population, not good governance.
 
-Yes, Iranians live longer than people in most countries. But Iran's government works badly. The World Bank scores how well each government works. Of the 88 countries the V-Dem research project counts as dictatorships, Iran came 58th in 2025. Saudi Arabia and China came 5th and 6th.
+Iran has the potential to be a much better place for its citizens if the government reforms.
 
-### Iran was governed better a decade ago, under the same system
+```vis
+Various stats about how Iran compares to other countries - including the ones where it doesn't look so bad, for full transparency.
+```
+
+### Iran was better in the past and can be better in the future
+
+
+
+
 
 In 2017 Iran scored 47 out of 100 on the World Bank's measure of how well governments work. That was its best on record, and above the typical dictatorship. By 2025 it had fallen to 35, its worst.
 

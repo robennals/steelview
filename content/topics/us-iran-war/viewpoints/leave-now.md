@@ -1,81 +1,79 @@
 ---
 name: Strikes made things worse; leave now
-draft: ai
 ---
-Bombing Iran has made it more dangerous. Attacks pushed its nuclear program further and gave hard-liners more power. The war closed the Strait of Hormuz and has cost American lives and billions of dollars. The US should end the war and lift its blockade now, deal or no deal.
+The US conflict with Iran has only made things worse. We should end the war now and end the blockade, even if Iran offers nothing in return.
 
-### Iran's program grew after attacks, and stayed in check under the 2015 deal
+### Iran's program grew after every act of US or Israeli aggression
 
-Iran answered attacks on its nuclear program by pushing the program further. The 2015 deal had held it back. Enriched uranium is the hard part of making a bomb. Under the deal inspectors counted Iran's stock. It stayed under the deal's limit until about a year after the US left in 2018.
+Iran wants nuclear weapons because it thinks they will protect it from foreign aggression. 
 
-After that, each attack brought a new step:
+The 2015 deal had Iran on a good path. Iran had limited its uranium enrichment and relations were improving. Since then, every time the US or Israel has increased its hostility towards Iran, Iran has responded by accelerating its nuclear weapons program:
 
-- **2020.** After sabotage at its Natanz plant, Iran built a larger centrifuge hall. After its top nuclear scientist was killed, it passed a law to enrich to 20%.
-- **2021.** Two days after another attack on Natanz, Iran began moving to 60% "in response".
-- **2025.** After the strikes, Iran kept inspectors out of key sites. US intelligence judged it meant to rebuild.
+* When the US left the 2015 deal in 2018, Iran responded by enriching uranium beyond the deal's limits
+* After sabotage of the Natanz plant, Iran started building a larger facility deep inside a mountain
+* After Iran's top nuclear scientist was killed, Iran passed a law to enrich its uranium to 20%
+* After the 2021 sabotage of Natanz, Iran started enriching to 60%
+* After the 2025 strikes, Iran kept inspectors out of key sites
 
-Yes, the deal's limits were temporary. But while it held, Iran's stock stayed small.
+If we want Iran to limit its nuclear weapons program, we need to make peace, not threats.
 
-### The bombs fell just as the mediator said a deal was within reach
 
-Oman's foreign minister was the go-between in the US–Iran talks. On the evening of 27 February 2026, he said "a peace deal is within our reach". The US and Israel began bombing the next morning.
+### The attacks ended a real hope for peace
 
-He said Iran had agreed it "will never ever have nuclear material that will create a bomb". There would be "full and comprehensive verification" by the UN's nuclear agency, whose head had advised at the talks.
+Oman's foreign minister was mediating between Iran and the US in the 2026 talks.
 
-Yes, the President said that day he was "not exactly happy" with how Iran was negotiating. Asked whether the talks had done enough to stop an attack, the minister said only "I hope so". But the bombs came before anyone could test the offer the mediator described.
+The day before the strikes, he said "A peace deal is within our reach".
+
+He said Iran had agreed it "will never ever have nuclear material that will create a bomb" and that there would be "full and comprehensive verification".
+
+The attacks were not necessary, and made it more, not less, likely that Iran would have a nuclear weapon.
+
 
 ### The war shifted power to Iran's generals and hardest-line clerics
 
-Generals and hard-line clerics now hold more of Iran's power. The strikes of February 2026 killed Iran's Supreme Leader and much of its leadership. His son took his place and a general now heads the Revolutionary Guards.
+When a country is attacked, it often causes hard-liners to gain power, and makes it easy for them to paint moderates as enemy collaborators. 
 
-A cleric who led the 2009 crackdown on protests runs the Guards' street militia. By August, AP found the leadership had "coalesced around a hard core of military generals and clerics".
+The US and Israeli strikes in February 2026 killed Iran's Supreme Leader and much of its leadership. By August, the Associated Press said leadership had "coalesced around a hard core of military generals and clerics". Another expert said the main consequence of the Supreme Leader's death has been the empowerment of the Iranian Revolutionary Guards.
 
-Moderates in the government have lost ground. In April the Guards publicly criticized the Foreign Ministry for agreeing to open the strait. An expert on the Guards wrote in March that the war's "main consequence has been the empowerment of the IRGC".
-
-Yes, President Pezeshkian still argues for a deal. But the posts that command force have gone to hard-liners.
 
 ### The war gave Iran's rulers cover to crush dissent
 
-Since the war began, Iran has put far more people to death for political crimes. The rights group HRANA recorded 0 to 4 such executions a month before it. In the war's first three months it recorded 37.
+War empowers hard-line leaders to crush their opponents by labeling them as supporters of the enemy. 
 
-Half were tied to the January protests. HRANA recorded none of those before the war began. Other political executions rose too: 6 in the five months before the war and 22 in its first three.
+In the first three months after the war started, Iran executed 37 people for political crimes, up from 6 in the five months before. 
 
-War lets Iran's rulers treat critics as agents of the enemy. After the 2025 strikes, Iran's top judge promised heavy punishment for people who "had cooperated with Israel". He said that could mean death. Executions for spying for Israel rose from 5 in 2024 to 13 in 2025. Eleven came during or after the June 2025 war.
+Iran did kill thousands of protesters in January, but the executions associated with those protests only happened after the war started.
 
-Yes, the deadliest crackdown came before this war. Security forces killed thousands of protesters in January 2026. Executions for other crimes fell for a time when the bombing began. But the protesters were hanged only once the bombs were falling.
 
 ### Iran closed the Strait of Hormuz only once the war began
 
-Iran kept the Strait of Hormuz open until the war began in February 2026. About a fifth of the world's oil passes through it. Ships kept sailing through the strikes of June 2025. Iran's parliament voted to close the strait then, but left the final decision to the country's security council.
+A fifth of the world's oil passes through the Strait of Hormuz, making it one of the most important shipping routes in the world.
 
-Within days of the February 2026 strikes, traffic fell to almost nothing. It has stayed there since.
+Iran had kept the strait open for years, even during the 2025 strikes, but chose to attack ships passing through in response to the war.
 
-Yes, it was Iran that chose to attack neutral ships. But Iran itself ties the strait to the war. Iran's security council says the strait will stay closed until the US "corrects its behavior".
+Iran's security council says the strait will stay closed until the US "corrects its behavior".
+
 
 ### The war has cost 25 American lives and $47 billion so far
 
-The heaviest cost falls on soldiers and their families. By the Pentagon's count in late December, 25 US service members have died in the war. Eleven of them died in hostile action.
+The war has cost the US $47 billion as of October and likely much more now, led to the deaths of 25 US service members and many Iranians, and increased fuel prices around the world.
 
-Drivers paid at the pump as well. The price of gas rose by about half by May. It has fallen back since, but is still higher than before the war.
+The longer the war goes on, the greater its costs will be.
 
-The Pentagon puts the war's cost at $47.1 billion, nearly twice its figure in April. Congress's budget office expects each further month of fighting to add $2–3 billion.
 
 ### Toppling a government by force has rarely led to a freer government
 
-The President hoped this war would topple Iran's rulers. But ending a dictatorship by force has rarely led to a freer one:
+President Trump said he wanted to topple Iran's rulers, but when a dictatorship is overthrown by force, the result is usually another dictatorship, and often civil war.
 
-- **Invasions.** Of 10 dictatorships ended by invasion or by a government imposed from abroad from 1946 to 2010, only 2 were clearly more democratic ten years later.
-- **Coups and civil wars.** Dictatorships ended these ways did even worse.
-- **From within.** Those that ended through elections or reforms by insiders did best.
-
-Yes, ten cases are few to judge by. But every kind of ending by force did badly.
+```vis
+* **Outside force** Of 10 dictatorships removed by outside force from 1946 to 2010, only 2 were clearly more democratic than what came before, when judged ten years later.
+* **Coups and invasions** Dictatorships ended by coups and civil wars were usually worse than what came before
+* **From within** When authoritarian governments were replaced by something better, it was usually thorugh electionns or reforms by insiders.
+```
 
 ### So the US should end the war and lift the blockade, deal or no deal
 
-The US should stop its strikes and lift its blockade of Iran's ports now. It shouldn't wait for Iran to sign a deal first.
+Every time the US has increased pressure on Iran since 2018 it has made things worse. We should admit we made a mistake, lift the blockade, restart talks, and try to rebuild the trust needed to make a deal.
 
-Only inspectors can find Iran's 60% uranium, and none has checked it since June 2025. Before the war, the mediator said Iran had agreed to let inspectors verify that it would hold no bomb-making uranium. Talks can bring them back. Ten months of war have not.
+We should not wait for Iran to make a deal first. The US action has burned lots of trust and it is on us to show a willingness to make peace.
 
-Yes, the blockade is real pressure. It cut Iran's oil exports to their lowest in six years. Nobody knows whether Iran would reopen the strait or let inspectors back. Its leaders have demanded more than an end to the war, including sanctions relief and compensation.
-
-We think that risk is worth taking. Every month of war adds to its costs.

@@ -4,11 +4,19 @@ import { collectQuotes, quoteCorpus, quotedSomewhere } from '@/lib/content/quote
 export const derivedFigureSchema = z.discriminatedUnion('method', [
   z.object({ method: z.literal('ratio-percent'), figure: z.string(), numerator: z.number(), denominator: z.number().positive(), decimals: z.number().int().min(0).max(4) }),
   z.object({ method: z.literal('complement-percent'), figure: z.string(), percent: z.number().min(0).max(100), decimals: z.number().int().min(0).max(4) }),
+  z.object({ method: z.literal('fall-from-yearly-percent'), figure: z.string(), amount: z.string(), yearly: z.string(), days: z.number().int().positive(), decimals: z.number().int().min(0).max(4) }),
   z.object({ method: z.literal('series-mean'), figure: z.string(), reading: z.string(), line: z.string(), from: z.number().int(), to: z.number().int(), roundTo: z.number().positive() }),
 ]);
 
 /** A derived figure whose inputs are not all in the item's quotes, and the inputs that are missing. */
 export type UnquotedDerivation = { figure: string; inputs: string[] };
+
+/** A figure as its source prints it (`$48 billion`), split into its number and the rest. */
+function splitUnit(figure: string): { number: number; unit: string } {
+  const digits = figure.match(/\d[\d,]*(?:\.\d+)?/)?.[0];
+  if (!digits) throw new Error(`No number in ${figure}`);
+  return { number: Number(digits.replaceAll(',', '')), unit: figure.replace(digits, '#') };
+}
 
 /**
  * Check every derived figure's arithmetic and source inputs. A figure whose
@@ -32,6 +40,16 @@ export function checkDerivedFigures(data: Record<string, unknown>): { verified: 
         continue;
       }
       result = Number((100 * c.numerator / c.denominator).toFixed(c.decimals));
+    } else if (c.method === 'fall-from-yearly-percent') {
+      // How far the amount over `days` falls short of the same days' share of an earlier year.
+      const missing = [c.amount, c.yearly].filter(n => !quotedSomewhere(n, corpus));
+      if (missing.length) {
+        unquoted.push({ figure: c.figure, inputs: missing });
+        continue;
+      }
+      const [amount, yearly] = [c.amount, c.yearly].map(splitUnit);
+      if (amount.unit !== yearly.unit) throw new Error(`Mismatched units for ${c.figure}: ${c.amount} and ${c.yearly}`);
+      result = Number((100 * (1 - amount.number / (yearly.number * c.days / 365))).toFixed(c.decimals));
     } else if (c.method === 'complement-percent') {
       if (!quotedSomewhere(`${c.percent}%`, corpus)) {
         unquoted.push({ figure: c.figure, inputs: [`${c.percent}%`] });

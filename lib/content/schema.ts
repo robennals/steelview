@@ -891,6 +891,11 @@ export const barChartFigureSchema = z
           highlight: z.boolean().optional(),
           /** What the one-line `label` leaves out: period, sample size, coverage. Opens under the row and fills the table's Detail column. */
           detail: z.string().min(1).optional(),
+          /** The cases the row counts, by outcome, one line a case. Listed when the row is opened, in the graph and the table. */
+          cases: z.array(z.object({
+            heading: z.string().min(1),
+            cases: z.array(z.object({ name: z.string().min(1), text: z.string().min(1) })).min(1),
+          })).min(1).optional(),
           asPublished,
         }),
       )
@@ -902,6 +907,7 @@ export const barChartFigureSchema = z
     f.items.forEach((item, i) => {
       if (f.series) {
         if (item.values === undefined || item.value !== undefined) issue('with `series`, a row gives `values` (series key → number), not `value`', ['items', i]);
+        if (item.cases !== undefined) issue('`cases` belong to a row with one `value`', ['items', i, 'cases']);
         if (item.asPublished !== undefined) issue('with `series`, give each value its own `asPublished`', ['items', i, 'asPublished']);
       } else {
         if (item.value === undefined || item.values !== undefined) issue('a row gives `value`; `values` needs `series`', ['items', i]);

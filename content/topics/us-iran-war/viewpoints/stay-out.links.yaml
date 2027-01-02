@@ -3,8 +3,14 @@
 # against its evidence. The text itself is in the .md file beside this one.
 # Format: lib/content/viewpoint-links.ts. Process: content/WORKFLOW.md, stage 6.
 position:
-  asks: "Ease US sanctions on Iran through diplomacy, and stop trying to change Iran's government."
+  asks: "End US sanctions and military attacks on Iran, and let Iranians change their own government."
   holders:
+    - who: "Daniel Larison, foreign-policy columnist, in his newsletter Eunomia"
+      name: "Daniel Larison"
+      date: "2022-11-08"
+      url: "https://daniellarison.substack.com/p/if-you-wish-the-iranian-people-well"
+      words: "The best thing that the U.S. can do for the Iranian people is to take its boot off their necks by lifting as many broad sanctions on their economy as possible as quickly as possible."
+      differs: "Written before the war. He asks for broad sanctions to go, not every sanction."
     - who: "Trita Parsi, Quincy Institute, in Foreign Policy"
       name: "Trita Parsi"
       date: "2026-02-04"
@@ -34,291 +40,196 @@ position:
       date: "2026-06-22"
       url: "https://niacouncil.org/diplomacy-delivers-progress-where-war-and-sanctions-failed/"
       words: "Easing sanctions is the most meaningful step the U.S. can take to help ordinary Iranians, who have borne the brunt of decades of broad sanctions that devastated livelihoods while failing to achieve their stated political aims."
-      differs: "Ties the easing to a nuclear agreement with inspections, close to \"A checked deal\". In these words he says nothing about Iran's government."
-  textHash: "e6817ec74b55"
+      differs: "Ties the easing to a nuclear agreement with inspections, close to \"Return to the deal we had before\". In these words he says nothing about Iran's government."
+  textHash: "7d3d14ca2b55"
 summary:
   verification:
     status: verified
-    textHash: "0d9c2c02ec98"
-    checkedAt: 2026-12-30
+    textHash: "3f93ad013b89"
+    checkedAt: 2027-01-01
     notes:
-      - "Each sentence restates a card below: schooling (card 1), votes (card 2), protests (card 4), freedom scores (card 5) and the ask (card 6)."
-      - "\"US pressure has set them back\" is the claim of card 5, which concedes that the ratings cannot separate US pressure from Iran's own crackdowns."
+      - "Each sentence restates a card below: schooling (card 1), votes (card 2), protests (card 4) and the ask (card 6)."
+
 cards:
-  - heading: Iranians are healthier and better schooled than people in most countries
+  - heading: Iran's people are healthy and well educated
     visual:
       cite: "#chart-iran-schooling-and-health/ahead-of-most-countries"
       kind: series
       title: Schooling and health in Iran and other countries
     citations:
-      - phrase: In 1990 Iranian adults had spent about as long in school as people in the median country
+      - phrase: Iran's people are better educated than those of most other countries, including most Arab states
         href: "#chart-iran-schooling-and-health/iran-schooled-above-median"
-      - phrase: Now they average 11 years, more than in most countries and far more than in other autocracies or Arab states
-        href: "#chart-iran-schooling-and-health/iran-schooled-above-median"
-      - phrase: They also live longer than people in most countries
+      - phrase: They also have a longer life expectancy than most countries
         href: "#chart-iran-schooling-and-health/ahead-of-most-countries"
-      - phrase: Saudi adults have even more of it
-        claim: "By the UN's estimate, adults in Saudi Arabia, an absolute monarchy, averaged 12 years of schooling in 2023, against Iran's 11."
-        quotes:
-          - id: undp-2026-schooling-and-life-expectancy-1990-2025
-            highlight:
-              - "IRN | Iran (Islamic Republic of) | 5.738566289 | 8.458265952 | 9.711139679 | 11.08221239"
-              - "SAU | Saudi Arabia | 5.574122405 | 6.668859959 | 8.949480057 | 12.03769231"
-      - phrase: two economists call Iran's educated middle class "the political foundation for change"
+      - phrase: Iran's educated middle class has been called "the political foundation for change"
         claim: Two economists write that Iran's educated middle class became the political foundation for change.
         quotes:
           - id: farzanegan-habibi-2025-sanctions-shrank-middle-class
             highlight: This educated, empowered class became the political foundation for change.
-      - phrase: It was the base of the reformists in the 1990s and of the big protests since
+      - phrase: The recent reform movements have been supported by that middle class
         claim: "The same economists say Iran's middle class was the base of President Khatami's reform movement in the late 1990s, and of the 2009 and 2022 protests."
         quotes:
           - id: farzanegan-habibi-2025-sanctions-shrank-middle-class
             highlight: "It was the power base for the reformist movement of President Mohammad Khatami in the late 1990s. It was the faces in the crowds of the 2009 Green Movement, and the driving force behind the “Woman, Life, Freedom” protests."
-      - phrase: Its income per head is about the median country's, and it has fallen since 2010
-        href: "#chart-iran-schooling-and-health/income-is-middling"
     verification:
       status: verified
-      textHash: "66e78fda128e"
-      checkedAt: 2026-12-30
+      textHash: "8a1c768d437d"
+      checkedAt: 2027-01-01
       notes:
-        - "The card's chart shows both halves of the heading on one plot: the share of other countries Iran is ahead of on schooling (63% in 2023) and on life expectancy (70% in 2025), both below half in 1990. It is our calculation from the UN's data; the chart's other views give the years themselves."
-        - "Schooling is UN data for adults 25 and over, to 2023, the latest year; life expectancy runs to 2025. Medians are over a fixed set of countries; autocracies follow V-Dem's rating each year."
-        - "The card argues that Iranians could run a better country, not that schooling brings democracy: it concedes this with Saudi Arabia, and concedes that Iran's income is middling (100th of 193). It never calls Iran wealthy."
-        - "\"Iranians are well equipped to run a better country\" is the viewpoint's own inference from the data and the economists' words."
+        - "Iran is ahead of 63% of other countries on schooling (2023) and 70% on life expectancy (2025). Of the 20 Arab states in the UN's group, 15 have less schooling than Iran."
+        - "\"Likely Iran will reform\" is the viewpoint's own forecast. The chart's income view shows Iran's income is middling."
+
   - heading: Iranians have elected moderates in most presidential elections since 1997
     visual:
       cite: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot,low-points-had-reasons"
       kind: comparison
       title: Votes for reformists and moderates in Iran
     citations:
-      - phrase: Iranians can only vote for candidates the Guardian Council approves
+      - phrase: they are limited to candidates approved by the Guardian Council
         claim: "Iran's Guardian Council, controlled by the Supreme Leader, vets every candidate for president and parliament."
         quotes:
           - id: freedom-house-2026-supreme-leader-holds-power
             highlight: The Guardian Council, controlled by hard-line conservatives and ultimately by the supreme leader, vets all candidates for the parliament, the presidency, and the Assembly of Experts.
-      - phrase: In 1997 it let 4 of 238 run
-        claim: "In Iran's 1997 presidential election, 238 people registered to run and 4 were allowed to."
-        quotes:
-          - id: iran-data-portal-1997-khatami-won-69-percent
-            highlight:
-              - "Number of Candidates Registered to Run | 238"
-              - "Number of Candidates Allowed to Run (1) | 4"
-      - phrase: reformists and moderates won five of the last eight presidential elections
+      - phrase: reformists and moderates won most of the last eight presidential elections
         href: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot"
-      - phrase: The reformist Mohammad Khatami won 69% of the vote
-        claim: "Mohammad Khatami, a reformist, won Iran's 1997 presidential election with 69% of the vote."
-        quotes:
-          - id: iran-data-portal-1997-khatami-won-69-percent
-            highlight: "Number and Percentage of Votes Received by Winner | 20,138,784 (69.1%)"
-          - id: farzanegan-habibi-2025-sanctions-shrank-middle-class
-            highlight: the reformist movement of President Mohammad Khatami
-      - phrase: and then 77%
-        href: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot"
-      - phrase: Turnout in 1997 was 80%
-        href: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot"
-      - phrase: The moderate Hassan Rouhani won outright with 51%
-        claim: "Hassan Rouhani, a moderate, won Iran's 2013 presidential election with 50.6% of the vote, just enough to avoid a runoff."
-        quotes:
-          - id: al-jazeera-2013-moderate-rouhani-elected
-            highlight:
-              - Moderate cleric Hassan Rouhani has been elected the president of Iran
-              - Rouhani had secured just over the 50 percent of the vote needed to avoid a run-off
-          - id: iran-data-portal-2013-rouhani-won-50-6-percent
-            highlight: "Number and Percentage of Votes Received by Winner | 18,692,500 (50.60%)"
-      - phrase: and then 57%
-        href: "#chart-votes-for-reformists/reformists-won-when-on-the-ballot"
-      - phrase: Masoud Pezeshkian was the only moderate in the race. He won the runoff with 54%
-        claim: "Masoud Pezeshkian, the only moderate among four candidates, won Iran's 2024 presidential runoff with 53.7% of the vote."
-        quotes:
-          - id: al-jazeera-2024-pezeshkian-wins-run-off
-            highlight:
-              - winning run-off election with 53.7 percent of the vote
-              - the sole moderate in an original field of four candidates
-      - phrase: In 2005 the vote was split between two reformists
+      - phrase: In 2005 two reformists split the vote
         href: "#chart-votes-for-reformists/low-points-had-reasons"
-      - phrase: In 2009 the reformists said the count was rigged
-        claim: "After Iran's 2009 presidential election, the reformist candidates Mousavi and Karroubi accused the government of fraud."
+      - phrase: in 2009 the vote was likely rigged
+        claim: "A study of Iran's 2009 results found turnout above 100% in two provinces, and made a strong case for widespread fraud."
         quotes:
+          - id: csm-2009-study-finds-turnout-over-100-percent
+            highlight:
+              - makes a compelling case for wide-spread fraud
+              - found instances of greater than 100 percent turnout in two provinces
           - id: iran-data-portal-2009-official-results-disputed
             highlight: The announced election results led to complaints and urban unrest as Mousavi and Karroubi accused the government of voter fraud.
-      - phrase: In 2021 no prominent reformist was allowed to run
+      - phrase: in 2021 no prominent reformist was allowed to run
         claim: "None of the seven candidates allowed to run for Iran's presidency in 2021 was a prominent reformist."
         quotes:
           - id: al-jazeera-2021-no-prominent-reformist-allowed-to-run
             highlight: Seven candidates have been allowed to run in Iran’s presidential elections on June 18, and none of them is a prominent reformist or pragmatist.
-      - phrase: turnout fell to a record low
-        claim: "Turnout in Iran's 2021 presidential election, 48.8%, was the lowest since 1979 until 2024."
-        quotes:
-          - id: al-jazeera-2024-presidential-turnout-record-low-40
-            highlight: The lowest presidential turnout in the more than four-decade history of the Islamic republic was the one that got Raisi into office, with 48.8 percent.
-      - phrase: Real power lies with the Supreme Leader
+      - phrase: real power is held by the Supreme Leader
         claim: "In Iran, ultimate power rests with the Supreme Leader and the unelected bodies he controls."
         quotes:
           - id: freedom-house-2026-supreme-leader-holds-power
             highlight: Ultimate power rests in the hands of the country’s supreme leader, and the unelected institutions under his control.
     verification:
       status: verified
-      textHash: "be75e54a6dab"
-      checkedAt: 2026-12-30
+      textHash: "4b56c0ec979c"
+      checkedAt: 2027-01-01
       notes:
-        - "The card's chart is one bar per election, the five wins highlighted against a 50% line, with what happened written under each election. The 2024 runoff (53.7%) has its own bar beside the first round."
-        - "Heading simplified at the editor's request (29 December), from \"When allowed a real choice, Iranians keep electing moderates\". The suggested \"When moderates are allowed to run, Iranians usually elect them\" does not fit the chart: it counts a moderate (Hemmati) on the 2021 ballot, so moderates ran in all eight elections and won five. \"Most\" is five of eight."
-        - "Which candidates count as reformist or moderate is our grouping, set out in the chart's notes. For 2005 and 2009 the chart adds the two reformists' shares together."
-        - "The card concedes vetting first, and that the president answers to the Supreme Leader. The heading's \"when allowed a real choice\" carries the concession: the losses of 2005, 2009 and 2021 are given with their reasons, which a hostile reader may call excuses."
-        - "The 2024 first round had the lowest turnout since 1979 (40%); the card names only 2021's record, to keep to the losses it explains. Both are on the chart."
-  - heading: Iran helped America in Afghanistan, and America called it evil
+        - "\"Most\" is five of eight. Which candidates count as reformist or moderate is our grouping, set out in the chart's notes."
+
+  - heading: Iran and the US came close to making peace in 2000
     visual:
-      cite: "#chart-us-iran-thaw-1997-2003/iran-helped-in-afghanistan,axis-of-evil-came-weeks-later"
+      cite: "#chart-us-iran-thaw-1997-2003/thaw-began-1997,iran-helped-in-afghanistan,axis-of-evil-came-weeks-later"
       kind: timeline
       title: Iran and the US, 1997–2003
     citations:
-      - phrase: After Khatami's election, Iran and America began reaching out to each other
+      - phrase: In 1997 Iran elected Khatami, a moderate, as president
         href: "#chart-us-iran-thaw-1997-2003/thaw-began-1997"
-      - phrase: In 2000 the US eased some sanctions
+      - phrase: in 2000, the US eased some sanctions
         claim: "In March 2000 the US secretary of state let Americans import Iranian carpets and foods, easing US sanctions."
         quotes:
           - id: state-department-2000-albright-eases-sanctions
             highlight: today, I am announcing a step that will enable Americans to purchase and import carpets and food products such as dried fruits, nuts and caviar from Iran.
-      - phrase: After the 9/11 attacks, Iran helped the US set up a new government in Afghanistan
-        href: "#chart-us-iran-thaw-1997-2003/iran-helped-in-afghanistan"
-      - phrase: At the Bonn conference in late 2001, the US envoy found no delegation more helpful
+      - phrase: Iran helped the US set up a new government in Afghanistan
         claim: "The US envoy at the 2001 Bonn conference on Afghanistan found no delegation more helpful than Iran's."
         quotes:
           - id: rand-2004-dobbins-iran-most-helpful-at-bonn
             highlight: All these delegations proved helpful. None was more so than the Iranians.
-      - phrase: Iran also pledged $500 million and offered to train Afghan soldiers
-        claim: "Iran pledged $500 million to rebuild Afghanistan and offered to train up to 20,000 recruits for a new Afghan army."
-        quotes:
-          - id: rand-2004-dobbins-iran-most-helpful-at-bonn
-            highlight:
-              - Iran pledged $500 million in aid to Afghan reconstruction
-              - the Iranians offered to quarter, clothe and train as many as 20,000 recruits for the new Afghan force
-      - phrase: The US took up none of its offers
-        claim: "The US envoy writes that none of Iran's offers to work together on Afghanistan was taken up."
-        quotes:
-          - id: rand-2004-dobbins-iran-most-helpful-at-bonn
-            highlight: None was ever taken up.
-      - phrase: in January 2002 President Bush named Iran in an "axis of evil"
+      - phrase: in January 2002 George W Bush declared that Iran was in an "axis of evil"
         claim: "On 29 January 2002 President Bush named Iran among states forming an \"axis of evil\"."
         quotes:
           - id: white-house-2002-bush-axis-of-evil
-            highlight:
-              - States like these, and their terrorist allies, constitute an axis of evil
-              - Iran aggressively pursues these weapons and exports terror
-      - phrase: Iran backed Hamas and was building a nuclear program
-        claim: "The US envoy names Iran's support for Hamas and its nuclear program among the reasons Washington curtailed talks."
-        quotes:
-          - id: rand-2004-dobbins-why-washington-curtailed-dialogue
-            highlight:
-              - rendering support to radical Palestinian groups such as the Islamic Resistance Movement (Hamas)
-              - It was this Iranian support of terrorism directed against Israel, along with the Iranian nuclear program and the refusal of Iran to turn over senior al Qaeda operatives in its custody, that caused Washington to limit and eventually curtail dialogue with Tehran on Afghanistan and Iraq.
-      - phrase: an expert on Iran says the speech convinced its hardliners that giving ground to America was pointless
+            highlight: States like these, and their terrorist allies, constitute an axis of evil
+      - phrase: shifted power to hard-liners
         claim: "Vali Nasr, an expert on Iran, says being named in the \"axis of evil\" after helping in Afghanistan convinced Iran's hardliners that conceding to the US was pointless."
         quotes:
           - id: pbs-2007-nasr-axis-of-evil-convinced-hardliners
-            highlight: "only to be put on the \"axis of evil\" list afterwards. That convinced the hard-line people like Ahmadinejad, the Revolutionary Guard, people around the Supreme Leader, that it is pointless to concede to the United States"
+            highlight: "That convinced the hard-line people like Ahmadinejad, the Revolutionary Guard, people around the Supreme Leader, that it is pointless to concede to the United States"
+      - phrase: when the US invaded Iraq
+        href: "#chart-us-iran-thaw-1997-2003/fax-unanswered"
+      - phrase: prompting fears in Iran that the US would invade them too unless they had nuclear weapons
+        claim: "An Iran expert told the US Senate in 2005 that the fates of Iraq, which was invaded, and North Korea, which was not, made nuclear weapons matter more to Iran's leaders."
+        quotes:
+          - id: takeyh-2005-iraq-and-north-korea-raised-nuclear-weapons
+            highlight: The contrasting fates of Iraq and North Korea certainly elevate the significance of nuclear weapons in the Iranian clerical cosmology.
     verification:
       status: verified
-      textHash: "b35ada984b4c"
-      checkedAt: 2026-12-30
+      textHash: "0d04fcc1570d"
+      checkedAt: 2027-01-01
       notes:
-        - "Dates: the thaw ran from Khatami's election (May 1997) through Bonn (November–December 2001); the speech was on 29 January 2002. The 2003 \"grand bargain\" fax came after the invasion of Iraq; the card leaves it to the timeline, which gives US officials' doubts that Iran's leaders backed it."
-        - "Concedes Washington's own reasons (Hamas, the nuclear program; the timeline adds al Qaeda detainees). Nasr's judgment is an expert's reading, said as such."
-  - heading: Iranians already press their rulers for change, without outside help
+        - "The fear of being invaded without a bomb is Ray Takeyh's reading in 2005, and his testimony quotes an Iranian official. US intelligence judged that Iran halted its weapons work in fall 2003, months after the invasion, so the fear did not show as a faster program; the chart marks that halt."
+        - "\"Close to making peace\" is strong for 2000, when the US eased sanctions on carpets, nuts and caviar. The broadest offer, the disputed fax, came in 2003."
+
+  - heading: Iranians are already pushing for change
     visual:
       cite: "#chart-protest-waves-from-within/waves-set-off-at-home,hijab-retreat"
       kind: timeline
       title: Iranians' pushes for change from within
     citations:
-      - phrase: Iranians don't need outsiders to tell them to want change
+      - phrase: The Iranian people are already pushing their leaders for change
         claim: "For more than two decades Iranians have tried, at personal risk, to change their system from within."
         quotes:
           - id: parsi-2026-iranians-sought-change-from-within
             highlight: For more than two decades, Iranians have sought—repeatedly and at significant personal risk—to transform the system from within.
-      - phrase: They have risen up six times since 1999, each time over something at home
+      - phrase: six popular uprisings in Iran since 1999
         href: "#chart-protest-waves-from-within/waves-set-off-at-home"
-      - phrase: Students protested the closing of a newspaper in 1999
-        claim: "In July 1999 the closing of the newspaper Salam set off a student protest at Tehran University."
+      - phrase: popular support for the government is at its lowest level ever
+        claim: "Approval of Iran's leaders fell to 34% in 2026, the lowest Gallup has recorded, and support for the Supreme Leader fell from 18% in 2022 to 11% in 2024 in an online poll."
         quotes:
-          - id: hrw-2000-newspaper-closure-set-off-student-protest
-            highlight: The closure triggered a peaceful protest by students at Tehran University on July 8.
-      - phrase: Voters protested a disputed election in 2009
-        claim: "The announced results of Iran's 2009 presidential election led to unrest, as the losing candidates alleged fraud."
-        quotes:
-          - id: iran-data-portal-2009-official-results-disputed
-            highlight: The announced election results led to complaints and urban unrest as Mousavi and Karroubi accused the government of voter fraud.
-      - phrase: Later waves came over prices, a young woman's death after her arrest and a collapsing currency
-        href: "#chart-protest-waves-from-within/waves-set-off-at-home"
-      - phrase: Every one of these waves was put down by force. Security forces killed protesters each time
-        href: "#chart-protest-waves-from-within/crushed-with-live-fire"
-      - phrase: and thousands in the last crackdown
-        claim: "Iran's government counted 3,117 dead in the crackdown on the protests of early 2026; a human rights group estimated over 7,000."
-        quotes:
-          - id: un-hrc-2026-official-protest-toll-3117
-            highlight:
-              - the Foundation of Martyrs and Veterans Affairs announced that 3,117 individuals had been killed
-              - one credible human rights organization had estimated that over 7,000 people, including up to 6,500 protesters, over 230 children and at least 200 members of the security forces had been killed
-      - phrase: Millions of women defy the hijab rules in daily life
-        claim: "A sociologist of Iran writes that millions of Iranian women resisted the compulsory hijab in everyday life."
-        quotes:
-          - id: merip-2026-kadivar-hijab-defiance-forced-retreat
-            highlight: Millions resisted compulsory hijab through everyday practices, wearing their headscarves loose with visible hair and makeup.
-      - phrase: When parliament passed harsher penalties, the president refused to sign them
-        claim: "When Iran's parliament passed harsher penalties for breaking the hijab rules, President Pezeshkian refused to sign the bill."
-        quotes:
-          - id: merip-2026-kadivar-hijab-defiance-forced-retreat
-            highlight:
-              - the conservative parliament passed new legislation to intensify penalties for violations of compulsory hijab
-              - Pezeshkian refused to sign the bill into law
-      - phrase: Enforcement of the rules is now "effectively suspended" in many places
+          - id: gallup-2026-leadership-approval-record-low
+            highlight: About one in three Iranians (34%) approve of the job performance of their country’s leadership, a 13-percentage-point decline from the prior reading and the first time on record that leadership approval has fallen below 40% in Iran.
+          - id: gamaan-2025-support-for-system-fell-18-to-11
+            highlight: has decreased (from 18% in 2022 to 11% in 2024)
+      - phrase: Enforcement of hijab rules on women is now "effectively suspended" in many places
         claim: "Enforcement of Iran's hijab rules has become uneven, and in many places is effectively suspended."
         quotes:
           - id: merip-2026-kadivar-hijab-defiance-forced-retreat
             highlight: "enforcement has become uneven, selective and in many contexts—such as restaurants and even some progovernment rallies—effectively suspended"
     verification:
       status: verified
-      textHash: "e47f5ec2d84a"
-      checkedAt: 2026-12-29
+      textHash: "dbd37aaba1a2"
+      checkedAt: 2027-01-02
       notes:
-        - "The death tolls on the timeline match the protest-crackdown-deaths chart: at least four in 1999, and for 2026 3,117 by the government's count and 7,007 by HRANA's."
-        - "The card concedes that every wave was crushed; its claim is only that the push comes from within and has won ground on the hijab. The hijab law was shelved by the Supreme National Security Council with, reportedly, Khamenei's consent: a retreat, not a reform."
-        - "\"Iranians don't need outsiders to tell them to want change\" is the viewpoint's own reading of the six home-grown causes."
-  - heading: Iran's freedoms fell in both long spells of rising US pressure
+        - "\"Lowest ever\" is the lowest on record: Gallup's published trend, from 2018, had approval of the leadership at 43% to 50% until 2024, then 34% in 2026. GAMAAN's online polls show support for the Supreme Leader falling from 18% in 2022 to 11% in 2024, but a steady 15% to 19% who would vote to keep the Islamic Republic from 2019 to 2024."
+
+  - heading: US pressure usually makes things worse
     visual:
       cite: "#chart-freedom-scores-and-us-pressure/vdem-fell-under-pressure,vdem-fell-after-withdrawal"
       kind: series
       title: Freedom in Iran, and US pressure
     citations:
-      - phrase: Iran's rating fell from 2004 to 2010 while other autocracies' rose
-        href: "#chart-freedom-scores-and-us-pressure/vdem-fell-under-pressure"
-      - phrase: The US had named Iran in an "axis of evil" in 2002
-        claim: "In January 2002 President Bush named Iran among states forming an \"axis of evil\"."
+      - phrase: labeled as collaborators with the enemy
+        claim: "As US and Israeli officials backed Iran's January 2026 protests, Iranian officials increasingly called the unrest foreign-backed: 43% of their statements did so, up from 2.5% before."
         quotes:
-          - id: white-house-2002-bush-axis-of-evil
-            highlight: States like these, and their terrorist allies, constitute an axis of evil
-      - phrase: the UN put sanctions on it from 2006
-        claim: "In December 2006 the UN Security Council put sanctions on Iran for not suspending its uranium enrichment."
+          - id: nber-2026-strikes-turned-protest-pro-government
+            highlight: such framing rises from 2.5 percent of Iranian official documents before the uprising to 43 percent during it
+      - phrase: empowers hard-liners
+        claim: "Six months into the 2026 war, AP reported that Iran's leadership had coalesced around generals and clerics."
         quotes:
-          - id: aca-2023-un-sanctions-resolution-1737
-            highlight: "December 23, 2006: The UN Security Council unanimously adopts Resolution 1737, imposing sanctions on Iran for its failure to suspend its enrichment-related activities."
-      - phrase: After the US left the nuclear deal in 2018 Iran's rating fell twice as fast as theirs
+          - id: ap-2026-iran-leadership-coalesced-around-generals
+            highlight: After six months of war, Iran’s leadership has coalesced around a hard core of military generals and clerics long entrenched in the ruling theocracy.
+      - phrase: In Jan 2026 there had been widespread protests against the government
+        claim: "A nationwide uprising against Iran's government peaked on 8 and 9 January 2026, and collapsed under a crackdown in the days after."
+        quotes:
+          - id: nber-2026-strikes-turned-protest-pro-government
+            highlight:
+              - Anti-government protest was widespread before the strikes
+              - Anti-government mobilization, which peaked on 8–9 January, fell steeply over the following days under the combined weight of repression and the communication shutdown, well before the first strikes.
+      - phrase: After the strikes Iran instead had widespread rallies in support of the government
+        claim: "A study found that rallies for Iran's government spread across the country after the 2026 strikes."
+        quotes:
+          - id: nber-2026-strikes-turned-protest-pro-government
+            highlight: Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
+      - phrase: V-Dem and Freedom House both track how free and democratic Iran has been over time
+        href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
+      - phrase: Iran typically becomes less free and less democratic when the US threatens Iran
         href: "#chart-freedom-scores-and-us-pressure/vdem-fell-after-withdrawal"
-      - phrase: Its score for Iran held at 17 or 18 out of 100 from 2013 to 2019
-        href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
-      - phrase: In 2019 the US put full sanctions on Iran's oil
-        claim: "In May 2019 US waivers for buyers of Iranian oil ran out, leaving all of Iran's oil exports under US sanctions."
-        quotes:
-          - id: eia-2026-sanctions-reimposed-waivers-expired-2019
-            highlight: After a six-month waiver expired in May 2019, Iran was subject to complete sanctions on oil exports.
-      - phrase: Iran's score then fell almost every year, to 10 in 2025
-        href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
-      - phrase: Iran's rating rose from 2012 to 2016 under the toughest sanctions yet, as talks began
-        href: "#chart-freedom-scores-and-us-pressure/vdem-rose-in-deal-years"
-      - phrase: Much of the earlier fall also came before the UN sanctions, as hardliners won the 2005 election
-        href: "#chart-freedom-scores-and-us-pressure/vdem-fell-under-pressure"
-      - phrase: Each fall came with crackdowns at home too, so the ratings can't show how much US pressure caused
-        href: "#chart-freedom-scores-and-us-pressure/other-causes"
-      - phrase: two economists found that sanctions shrank the middle class that drives reform
+      - phrase: moderates when relations improve
+        href: "#chart-freedom-scores-and-us-pressure/vdem-rose-with-engagement"
+      - phrase: economic sanctions shrink the middle class that pushes for reform
         claim: "Two economists who modelled Iran without sanctions found that sanctions shrank its middle class sharply from 2012."
         quotes:
           - id: farzanegan-habibi-2025-sanctions-shrank-middle-class
@@ -327,34 +238,26 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: verified
-      textHash: "686cae92f4e4"
-      checkedAt: 2026-12-30
+      textHash: "dec3c56ed2dc"
+      checkedAt: 2027-01-02
       notes:
-        - "The heading overclaims. \"Each time\" fails once: V-Dem's index for Iran rose from 2012 to 2016, under the toughest sanctions yet, while talks were under way. And most of the 2004–2010 fall (0.23 to 0.18 of 0.23 to 0.14) came in 2004–2005, before the first UN sanctions in December 2006. The card says both, and that each fall also came with crackdowns and elections at home. The opening sentence states what the evidence does support: freedoms fell in both long spells of rising pressure. Flagged to the editor with suggested wording."
-        - "The chart's default view is V-Dem 1990–2025, Iran against the median other autocracy, with Freedom House's 0–100 score for Iran drawn alongside on a right-hand axis from 2013. Freedom House scores are by the year covered (the 2026 edition rates 2025); its aggregate scores for Iran start with 2013."
-        - "\"Twice as fast\": from 2018 to 2022 Iran's V-Dem index fell 19% (0.182 to 0.148); the median for other autocracies fell 8% (0.277 to 0.256)."
-        - "The economists' model is one study; it shows sanctions shrank the middle class, not that they cut Iran's freedom scores."
-  - heading: So the US should ease sanctions through diplomacy, and stop trying to change Iran's government
+        - "The protests and the rallies are each stated correctly and in order. The text says the government crushed the protests; the citation adds that this was weeks before the strikes. The study says the rallies need not mean more support, and state-backed groups may have organized some."
+        - "The ratings sentence holds as a broad pattern. V-Dem rose in the thaw from 1997 and during the talks of 2012 to 2015, and fell after 2003 and after 2018. The 2012 rise also came under the toughest sanctions yet, which the chart shades. Freedom House's scores begin in 2013: they edged up from 17 to 18 during the deal, then fell to 10."
+
+  - heading: So the US should ease sanctions and allow Iran to fix itself
     visual:
       cite: "#chart-iran-income-under-sanctions/income-followed-sanctions"
       kind: series
       title: Income per head in Iran, under sanctions and the nuclear deal
     citations:
-      - phrase: When the nuclear deal eased sanctions in 2016, Iran's economy grew nearly 9%
-        href: "#chart-iran-income-under-sanctions/income-followed-sanctions"
-      - phrase: When the US left the deal, it shrank two years running
-        href: "#chart-iran-income-under-sanctions/income-followed-sanctions"
-      - phrase: Decades of broad sanctions have hurt Iranians but done little to change their rulers' aims
-        claim: "An Iranian-American group says decades of broad US sanctions devastated Iranians' livelihoods and failed to achieve their political aims."
+      - phrase: The US should end sanctions
+        claim: "An Iranian-American group calls easing sanctions the most meaningful step the US can take to help ordinary Iranians."
         quotes:
           - id: niac-2026-easing-sanctions-most-meaningful-step
-            highlight: who have borne the brunt of decades of broad sanctions that devastated livelihoods while failing to achieve their stated political aims
+            highlight: Easing sanctions is the most meaningful step the U.S. can take to help ordinary Iranians
     verification:
       status: verified
-      textHash: "df6f1c6051d0"
-      checkedAt: 2026-12-30
+      textHash: "ec1a4c947d07"
+      checkedAt: 2027-01-01
       notes:
-        - "Ask changed by the editor (29 December), from \"lift sanctions and let Iranians lead\". The old text said relief should carry no human-rights conditions; no holder says that, so it is cut with its reasoning (\"hands Iran's hardliners a veto\"), and the three 2022 holders who backed it (Larison, Douhan, Burgis) are dropped. \"Through diplomacy\" follows Costello, who ties easing to a nuclear agreement. \"Stop trying to change Iran's government\" is the viewpoint's own conclusion from cards 4 and 5."
-        - "Concedes that more money may pay for repression. \"It has done so before\" refers to the 2015 nuclear deal, named in the next sentence."
-        - "The card's chart is UN income per head for Iran, Turkey and the median country, 1990–2025, with the oil and bank sanctions, the deal in force and the return of US sanctions shaded. Iran and Turkey were level in 2011; by 2025 Turkey's was more than twice Iran's. Its Subtleties give the polls in which most Iranians blame mismanagement and corruption more than sanctions."
-        - "Growth: 8.8% in 2016, -3.7% in 2018 and -2.4% in 2019 (World Bank). The chart's own note says the series cannot separate sanctions from oil prices or other causes."
+        - "The heading says \"ease\" and the text says \"end\". Daniel Larison asks for lifting as many broad sanctions as possible; Ryan Costello asks for easing."

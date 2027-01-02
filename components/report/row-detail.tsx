@@ -26,6 +26,21 @@ export function DetailRow({ rowClass, highlight, summary, children }: {
   );
 }
 
+/** The cases a row counts, under a heading for each outcome: what happened in each, one line a case. */
+export type RowCaseGroup = { heading: string; cases: { name: string; text: string }[] };
+
+/** A row's cases as lists, for the body of a `DetailRow` or of an open table row. */
+export function RowCases({ groups }: { groups: RowCaseGroup[] }) {
+  return groups.map(group => (
+    <section key={group.heading} className="sv-row-detail__cases">
+      <h4>{group.heading} ({group.cases.length})</h4>
+      <ul>
+        {group.cases.map(({ name, text }) => <li key={name}><strong>{name}.</strong> {text}</li>)}
+      </ul>
+    </section>
+  ));
+}
+
 /** Says once, above the rows, how to read a row's detail. For a chart with at least one `DetailRow`. */
 export function RowDetailHint() {
   return <p className="sv-row-detail__hint">Select a row for its details</p>;
