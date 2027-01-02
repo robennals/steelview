@@ -27,7 +27,7 @@ File: `viewpoints/leave-now.md` (replaces `america-first.md`, "Not our war")
 3. The war shifted power to Iran's generals and hardest-line clerics.
 4. The war gave Iran's rulers cover to crush dissent.
 5. Iran closed the Strait of Hormuz only once the war began.
-6. The war has cost 25 American lives and $47 billion so far.
+6. The war has cost 25 American lives and over $48 billion.
 7. Toppling a government by force has rarely led to a freer government.
 8. So the US should end the war and lift the blockade, deal or no deal.
 
@@ -52,12 +52,12 @@ File: `viewpoints/stay-out.md` (new)
 5. US pressure usually makes things worse.
 6. So the US should ease sanctions and allow Iran to fix itself.
 
-## Guide Iran to reform
+## Iran treats it's people badly. Pressure them to reform.
 
 File: `extra-viewpoints/regime-change.md` (set aside: not on the topic page)
 
-1. Iran's rulers are among the world's harshest, and run the country worse than most dictatorships.
-2. Iran was governed better a decade ago, under the same system.
+1. Iran's government treats its people badly.
+2. Iran was better in the past and can be better in the future.
 3. Dictatorships toppled by force rarely give way to democracy.
 4. Pressure and rewards have won real gains from dictatorships, Iran included.
 5. So reward Iran's rulers for each step toward treating their people better.

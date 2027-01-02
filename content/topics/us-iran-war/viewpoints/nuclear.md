@@ -52,7 +52,7 @@ The only country to have given up a nuclear program due to sanctions and negotia
 
 Iran does not have a nuclear-armed ally, nor would we want them to have one. While Iran has deals with Russia and China, those relationships are not close enough that Iran can expect nuclear protection. 
 
-Realistically that leaves force (including the current blockade) or regime change as the only viable options.
+Realistically that leaves force (including the current blockade and January strikes) or regime change as the only viable options.
 
 
 ### The blockade has cut off Iran's oil money, as sanctions never did
@@ -68,7 +68,7 @@ Time has shown that neither sanctions nor negotiation will end Iran's nuclear we
 
 So we must:
 - **Keep the blockade on Iran's oil exports** - Creating the pressure needed for Iran to concede
-- **Strike any future weapons facilities Iran builds** - That may mean striking the Pickaxe Mountain site that Iran is currently building
+- **Strike any future weapons facilities Iran builds** - That includes the January 2027 strikes and whatever else might be needed afterwards.
 - **Encourage regime change** - The Iranian people deserve a better government than what they have. A new government would likely give up the weapons program, and treat their people better.
 
 The war has a price, both in lives lost and economic damage. But we believe that is a price worth paying in order to create a safer world.

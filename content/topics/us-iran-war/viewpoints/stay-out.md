@@ -47,7 +47,7 @@ And there has been real progress. Enforcement of hijab rules on women is now "ef
 
 ### US pressure usually makes things worse
 
-When the US attacks Iran, it makes it easier for moderates to be labeled as collaborators with the enemy, and empowers hard-liners. In Jan 2026 there had been widespread protests against the government (which it crushed). After the strikes Iran instead had widespread rallies in support of the government.
+When the US attacks Iran, it makes it easier for moderates to be labeled as collaborators with the enemy, and empowers hard-liners. In Jan 2026 there had been widespread protests against the government (which it crushed). After the February strikes Iran instead had widespread rallies in support of the government.
 
 V-Dem and Freedom House both track how free and democratic Iran has been over time. Both show that Iran typically becomes less free and less democratic when the US threatens Iran, and moderates when relations improve.
 
