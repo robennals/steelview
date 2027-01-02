@@ -190,17 +190,12 @@ cards:
         quotes:
           - id: crs-2026-status-of-nuclear-programme-unclear
             highlight: the country’s enriched uranium is “under the rubble” created by the June 2025 attacks
-      - phrase: The strikes likely destroyed the facilities
-        claim: A year after the strikes, one institute found Iran had no identifiable route to weapons-grade uranium.
-        quotes:
-          - id: science-security-institute-2026-no-route-to-weapon-grade-uranium
-            highlight: Iran has no identifiable route to produce weapon-grade uranium
-      - phrase: Iran has expressed a desire to rebuild
+      - phrase: Iran vowed to rebuild
         claim: In November 2025 Iran's president vowed to rebuild its nuclear sites with greater strength.
         quotes:
           - id: reuters-2025-pezeshkian-will-rebuild-nuclear-sites
             highlight: we will rebuild and with greater strength
-      - phrase: satellite images suggest that is indeed happening
+      - phrase: Iran is rebuilding
         claim: Satellite images show record building in 2026 at Iran's Pickaxe Mountain nuclear site.
         quotes:
           - id: gulf-news-2026-csis-pickaxe-construction-surge
@@ -219,7 +214,7 @@ cards:
       notes:
         - 'Not in the text, but on the chart: Iran blocked Pickaxe Mountain''s tunnel entrances in July and August 2026, and US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment before the war.'
         - 'That the 2026 war was necessary is this viewpoint''s judgment, and is cited to a supporter''s reason for it. Against it: US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment, and Oman''s mediator said the day before the strikes that a deal was within reach.'
-        - 'PROBLEM: "This is why" rests the 2026 attack on the satellite images just before it, but the building they show is mostly from after the war began. Iran''s vow to rebuild, in November 2025, did come first.'
+        - 'PROBLEM: the text says Iran vowed to bury its facilities too deep for the US to hit. Iran vowed to rebuild; that it would bury them out of reach was the Israeli prime minister''s warning.'
 
   - heading: Sanctions and negotiations are not enough
     visual:
@@ -234,25 +229,25 @@ cards:
             highlight: once a program had started, sanctions succeeded in only three of 22 cases
       - phrase: The 2015 deal slowed Iran down
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      - phrase: after ten years Iran would still be allowed to build advanced
+      - phrase: after ten years Iran would have been allowed to build advanced
         claim: The 2015 deal limited the centrifuges Iran could run for 10 years, and its enrichment level and stock for 15.
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
             highlight: For 10 years operating centrifuges reduced to 5,060 IR-1 machines
       - phrase: Even Barack Obama admitted
-        claim: Obama said that by years 13 to 15 of the 2015 deal, the time Iran needed for a bomb's worth of uranium would shrink almost to zero.
+        claim: Obama said that by years 13 to 15 of the 2015 deal, the time Iran needed for a bomb's worth of uranium would shrink again, to what he later called a matter of months.
         quotes:
           - id: npr-2015-obama-breakout-shrinks-after-deal
             highlight: in year 13, 14, 15, they have advanced centrifuges that can enrich uranium fairly rapidly, and at that point the breakout times would have shrunk almost down to zero.
           - id: npr-2015-obama-breakout-back-to-months
             highlight: Well, which is a matter of months.
     verification:
-      status: problems
-      textHash: "3010afd44fce"
+      status: verified
+      textHash: "a29392b8351b"
       checkedAt: 2027-01-02
       notes:
         - 'Visual: the full run from 2007 to 2025, by the editor''s rule that a chart shows the full context even where it doesn''t help the case. The steepest rise comes after the US left the 2015 deal, which is the deal viewpoint''s best point.'
-        - 'PROBLEM: "almost zero" is not his exact words ("almost down to zero"), and asked again in August 2015 he said "a matter of months". He was also speaking of the time to make a bomb''s worth of uranium, not a finished weapon.'
+        - 'Obama said in April 2015 that the time would shrink "almost down to zero", and in August, asked to clarify, "a matter of months". The text uses the second.'
 
   - heading: Iran is unlikely to give up its nuclear program unless forced
     visual:
