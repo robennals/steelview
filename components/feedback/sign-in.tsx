@@ -5,13 +5,18 @@ import { signIn } from 'next-auth/react';
 
 type Step = 'choose' | 'email' | 'pin';
 
+/** A wait in words: "about 5 minutes", or hours once it is that long. */
+function roughWait(ms: number): string {
+  const minutes = Math.max(1, Math.ceil(ms / 60_000));
+  const [count, unit] = minutes < 60 ? [minutes, 'minute'] : [Math.ceil(minutes / 60), 'hour'];
+  return `about ${count} ${unit}${count === 1 ? '' : 's'}`;
+}
+
 /** The error the PIN request came back with, in words a reader can act on. */
 function pinRequestError(data: { error?: string; retryAfterMs?: number }): string {
   if (data.error === 'cooldown' && data.retryAfterMs) return `Please wait ${Math.ceil(data.retryAfterMs / 1000)} seconds before asking for another code.`;
-  if (data.error === 'rate_limited') {
-    const minutes = Math.max(1, Math.ceil((data.retryAfterMs ?? 0) / 60_000));
-    return `Too many sign-in attempts. Try again in about ${minutes} minute${minutes === 1 ? '' : 's'}.`;
-  }
+  if (data.error === 'rate_limited') return `Too many sign-in attempts. Try again in ${roughWait(data.retryAfterMs ?? 0)}.`;
+  if (data.error === 'bot') return 'We couldn’t confirm that you’re not a bot. Please reload the page and try again, or try another browser.';
   if (data.error === 'invalid_email') return 'Please enter a valid email address.';
   return 'Couldn’t send a code. Please try again.';
 }

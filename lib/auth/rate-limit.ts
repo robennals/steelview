@@ -4,8 +4,11 @@ export interface RateLimitRecord {
 }
 
 export interface RateLimitStore {
-  get(key: string): Promise<RateLimitRecord | null>;
-  set(key: string, record: RateLimitRecord): Promise<void>;
+  /**
+   * Counts a request and returns the key's record, starting a new window if the
+   * last one is over. Must be atomic, or a burst of requests could all pass.
+   */
+  hit(key: string, opts: { windowMs: number; now: Date }): Promise<RateLimitRecord>;
 }
 
 export interface CheckResult {
@@ -24,24 +27,13 @@ export async function checkRateLimit(
   opts: { key: string; max: number; windowMs: number; now?: Date }
 ): Promise<CheckResult> {
   const now = opts.now ?? new Date();
-  const existing = await store.get(opts.key);
-
-  if (!existing || now.getTime() - existing.windowStart.getTime() >= opts.windowMs) {
-    await store.set(opts.key, { count: 1, windowStart: now });
-    return { allowed: true, remaining: opts.max - 1, retryAfterMs: 0 };
-  }
-
-  if (existing.count >= opts.max) {
-    return {
-      allowed: false,
-      remaining: 0,
-      retryAfterMs: opts.windowMs - (now.getTime() - existing.windowStart.getTime()),
-    };
-  }
-
-  const next = existing.count + 1;
-  await store.set(opts.key, { count: next, windowStart: existing.windowStart });
-  return { allowed: true, remaining: Math.max(0, opts.max - next), retryAfterMs: 0 };
+  const { count, windowStart } = await store.hit(opts.key, { windowMs: opts.windowMs, now });
+  const allowed = count <= opts.max;
+  return {
+    allowed,
+    remaining: Math.max(0, opts.max - count),
+    retryAfterMs: allowed ? 0 : opts.windowMs - (now.getTime() - windowStart.getTime()),
+  };
 }
 
 /**

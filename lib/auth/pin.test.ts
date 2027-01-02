@@ -247,6 +247,18 @@ test('verifyPin bumps attempts on mismatch and locks out after PIN_MAX_ATTEMPTS'
   assert.deepEqual(after, { ok: false, reason: 'no_pin' });
 });
 
+test('verifyPin allows only PIN_MAX_ATTEMPTS guesses made at the same moment', async () => {
+  const store = makeStore();
+  const now = new Date('2026-04-01T00:00:00Z');
+  const issued = await requestPin(store, makeSender(), { email: 'a@b.co', secret: SECRET, now });
+  if (!issued.ok) throw new Error('setup failed');
+
+  const wrong = issued.pin === '000000' ? '111111' : '000000';
+  const guesses = [...Array.from({ length: PIN_MAX_ATTEMPTS }, () => wrong), issued.pin];
+  const results = await Promise.all(guesses.map(pin => verifyPin(store, { email: 'a@b.co', pin, secret: SECRET, now })));
+  assert.ok(results.every(r => !r.ok), 'the right PIN came too late');
+});
+
 test('verifyPin reports too_many_attempts if attempts already maxed (defensive)', async () => {
   const store = makeStore();
   await store.upsert({

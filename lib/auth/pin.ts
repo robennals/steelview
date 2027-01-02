@@ -142,15 +142,19 @@ export async function verifyPin(
     await store.delete(email);
     return { ok: false, reason: 'expired' };
   }
-  if (record.attempts >= PIN_MAX_ATTEMPTS) {
+
+  // Count the guess before checking it, so guesses made at the same moment
+  // can't all be checked against the same old count.
+  const attempts = await store.bumpAttempts(email);
+  if (attempts === 0) return { ok: false, reason: 'no_pin' }; // Deleted since we read it.
+  if (attempts > PIN_MAX_ATTEMPTS) {
     await store.delete(email);
     return { ok: false, reason: 'too_many_attempts' };
   }
 
   const candidate = hashPin(opts.pin, email, opts.secret);
   if (!constantTimeEqual(candidate, record.pinHash)) {
-    const next = await store.bumpAttempts(email);
-    if (next >= PIN_MAX_ATTEMPTS) await store.delete(email);
+    if (attempts === PIN_MAX_ATTEMPTS) await store.delete(email);
     return { ok: false, reason: 'mismatch' };
   }
 
