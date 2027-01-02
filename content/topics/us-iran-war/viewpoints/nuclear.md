@@ -32,16 +32,16 @@ Prior to the 2025 strikes, Iran held 440kg of 60% refined uranium. We hope that 
 
 To make a bomb, Iran needs to further refine that uranium to 90%. The strikes likely destroyed the facilities that Iran needed to do that, but Iran has expressed a desire to rebuild those facilities, and satellite images suggest that is indeed happening.
 
-The strikes slowed down Iran's nuclear program, but Iran will still likely obtain nuclear weapons unless we do something to prevent them.
+This is why it was necessary to attack Iran in 2026, even after the strikes. The US had a limited window in which to prevent Iran rebuilding it's nuclear program before its program went too far to stop.
 
 
 ### Sanctions and negotiations are not enough
 
 History tells us that sanctions alone rarely stop a nuclear weapons program.  
 
-The 2015 deal slowed Iran down, but Iran was still enriching and even that cap would have ended after 15 years. Even Barack Obama admitted that Iran would be close to having enough material for a nuclear weapon by the end of that 15 year period.
+The 2015 deal slowed Iran down, but after ten years Iran would still be allowed to build advanced centribuges that would have allowed it to quickly create a nuclear weapon once the deal expired. Even Barack Obama admitted that the amount of time it would then take Iran to create a nuclear weapon would be "almost zero".
 
-It is not sufficient to merely slow Iran's weapons program. We need to end it. This is why the blocade is necessary and why the 2026 war was necessary.
+It is not sufficient to merely slow Iran's weapons program. We need to end it. 
 
 
 ### Iran is unlikely to give up its nuclear program unless forced
