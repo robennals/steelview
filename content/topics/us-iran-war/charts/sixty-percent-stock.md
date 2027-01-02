@@ -10,6 +10,8 @@ sources:
   - gulf-news-2026-csis-pickaxe-construction-surge
   - al-jazeera-2026-gabbard-no-effort-to-rebuild-enrichment
   - science-security-institute-2026-pickaxe-tunnels-blocked
+  - dpa-2027-iran-says-fordow-hit-again
+  - nei-2026-iaea-november-report-cannot-verify-440-kg
 series:
   title: "Iran's uranium enriched to 60%"
   subtitle: 'IAEA estimates to June 2025, then signs of rebuilding. Bombs use ~90%.'
@@ -58,6 +60,11 @@ series:
       onCard: Pickaxe building surge
       note: CSIS finds construction at the site in 2026 higher than at any point in six years of satellite imagery. It says the imagery cannot confirm that centrifuges were moved in.
       source: 7
+    - period: '2027-01-01'
+      label: US and Israel strike Iran again
+      onCard: 2027 strikes
+      note: Iran's atomic energy agency says the Fordow enrichment plant was hit. That is Iran's account, as reported by its state media.
+      source: 10
   source: iaea-2025-stockpile-9247-kg
   readings:
     - id: sixty-percent
@@ -83,4 +90,4 @@ Iran began enriching to 60% in April 2021 and built the stock slowly for three y
 
 ### Since the 2025 strikes, inspectors cannot say where the 440.9 kg is {#sixty-percent-stock--sixty-percent-unaccounted-for}
 
-The IAEA's last estimate is 440.9 kg, for 13 June 2025, the day the strikes began. [4](#source-sixty-percent-stock-4) Its September 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran". [1](#source-sixty-percent-stock-1)
+The IAEA's last estimate is 440.9 kg, for 13 June 2025, the day the strikes began. [4](#source-sixty-percent-stock-4) Its September 2026 report says it "cannot provide any information on the current size, composition or whereabouts of the stockpile of enriched uranium in Iran". [1](#source-sixty-percent-stock-1) Its November report still could not verify where it was. [11](#source-sixty-percent-stock-11)
