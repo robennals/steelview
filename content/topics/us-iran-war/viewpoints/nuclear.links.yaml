@@ -207,12 +207,19 @@ cards:
             highlight: examined six years of satellite imagery and found that construction activity in 2026 is higher than at any previous point observed at the site
           - id: bulletin-2026-iran-rapidly-rebuilding
             highlight: Iran is rapidly rebuilding its pre-war nuclear infrastructure
+      - phrase: it was necessary to attack Iran in 2026
+        claim: Israel's prime minister said the February 2026 strikes were needed because Iran was plotting to rebuild its nuclear program underground, where it could not be reached.
+        quotes:
+          - id: pbs-2026-netanyahu-iran-would-become-invulnerable
+            highlight: If we do not stop them now, they will become invulnerable.
     verification:
-      status: verified
+      status: problems
       textHash: "27beb52cff5b"
       checkedAt: 2026-12-31
       notes:
         - 'Not in the text, but on the chart: Iran blocked Pickaxe Mountain''s tunnel entrances in July and August 2026, and US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment before the war.'
+        - 'That the 2026 war was necessary is this viewpoint''s judgment, and is cited to a supporter''s reason for it. Against it: US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment, and Oman''s mediator said the day before the strikes that a deal was within reach.'
+        - 'PROBLEM: "This is why" rests the 2026 attack on the satellite images just before it, but the building they show is mostly from after the war began. Iran''s vow to rebuild, in November 2025, did come first.'
 
   - heading: Sanctions and negotiations are not enough
     visual:
@@ -227,28 +234,25 @@ cards:
             highlight: once a program had started, sanctions succeeded in only three of 22 cases
       - phrase: The 2015 deal slowed Iran down
         href: "#chart-irans-enriched-uranium-stock/deal-era-compliance"
-      - phrase: Iran was still enriching
-        claim: The 2015 deal let Iran enrich to 3.67% and capped enrichment for only 15 years.
+      - phrase: after ten years Iran would still be allowed to build advanced
+        claim: The 2015 deal limited the centrifuges Iran could run for 10 years, and its enrichment level and stock for 15.
         quotes:
           - id: aca-2025-jcpoa-limits-at-a-glance
-            highlight: For 15 years level of uranium enrichment capped at 3.67 percent uranium-235
+            highlight: For 10 years operating centrifuges reduced to 5,060 IR-1 machines
       - phrase: Even Barack Obama admitted
         claim: Obama said that by years 13 to 15 of the 2015 deal, the time Iran needed for a bomb's worth of uranium would shrink almost to zero.
         quotes:
           - id: npr-2015-obama-breakout-shrinks-after-deal
             highlight: in year 13, 14, 15, they have advanced centrifuges that can enrich uranium fairly rapidly, and at that point the breakout times would have shrunk almost down to zero.
-      - phrase: why the 2026 war was necessary
-        claim: Israel's prime minister said the February 2026 strikes were needed because Iran was plotting to rebuild its nuclear program underground, where it could not be reached.
-        quotes:
-          - id: pbs-2026-netanyahu-iran-would-become-invulnerable
-            highlight: If we do not stop them now, they will become invulnerable.
+          - id: npr-2015-obama-breakout-back-to-months
+            highlight: Well, which is a matter of months.
     verification:
-      status: verified
+      status: problems
       textHash: "3010afd44fce"
       checkedAt: 2027-01-02
       notes:
         - 'Visual: the full run from 2007 to 2025, by the editor''s rule that a chart shows the full context even where it doesn''t help the case. The steepest rise comes after the US left the 2015 deal, which is the deal viewpoint''s best point.'
-        - 'That the 2026 war was necessary is this viewpoint''s judgment, and is cited to a supporter''s reason for it. Against it: US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment, and Oman''s mediator said the day before the strikes that a deal was within reach.'
+        - 'PROBLEM: "almost zero" is not his exact words ("almost down to zero"), and asked again in August 2015 he said "a matter of months". He was also speaking of the time to make a bomb''s worth of uranium, not a finished weapon.'
 
   - heading: Iran is unlikely to give up its nuclear program unless forced
     visual:
