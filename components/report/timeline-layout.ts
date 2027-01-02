@@ -73,6 +73,21 @@ export function eventAxis(events: Pick<TimelineEvent, 'date' | 'endDate' | 'titl
   return { scale, ticks: brokenTicks(scale), places, levels };
 }
 
+/** A timeline with more events than this is cut, in a preview, to the stretch its claim is about. */
+const PREVIEW_WHOLE_UP_TO = 20;
+
+/**
+ * The events a preview draws on its axis. Decades of events on a card-sized
+ * axis are a blur, so a long timeline shows only the stretch from the first
+ * event its claim is about (`picked`, by title) to the last; the full
+ * timeline, a click away, has them all. `events` must be in date order.
+ */
+export function previewStretch<E extends Pick<TimelineEvent, 'title'>>(events: E[], picked: string[] = []): E[] {
+  const first = events.findIndex(e => picked.includes(e.title));
+  const last = events.findLastIndex(e => picked.includes(e.title));
+  return events.length <= PREVIEW_WHOLE_UP_TO || first === last ? events : events.slice(first, last + 1);
+}
+
 /**
  * The events a preview gives cards to: those its claim is about (`picked`,
  * by title), else the major ones, else the latest — at most `PREVIEW_CARDS`,

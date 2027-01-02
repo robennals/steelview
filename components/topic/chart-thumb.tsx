@@ -30,7 +30,7 @@ import { layoutPanels } from '@/components/report/small-multiples-layout';
 import { extentValues, pointValue, qualificationOf } from '@/components/report/qualified';
 import { fitsRankedColumns } from '@/components/report/ranked-columns';
 import { percentAlong, toYear } from '@/components/report/time-axis';
-import { baselinePieces, eventAxis, namesOnAxis, previewEvents, sortEvents } from '@/components/report/timeline-layout';
+import { baselinePieces, eventAxis, namesOnAxis, previewEvents, previewStretch, sortEvents } from '@/components/report/timeline-layout';
 
 /**
  * A chart's silhouette, for a collapsed home-page row: the shape of the data
@@ -412,7 +412,7 @@ function GeoThumb(props: AreaMapProps) {
  * to. When the names go on the axis, a short bar stands for each name.
  */
 function EventsThumb({ events, categories, picked }: TimelineProps) {
-  const sorted = sortEvents(events);
+  const sorted = previewStretch(sortEvents(events), picked);
   const axis = eventAxis(sorted);
   const named = namesOnAxis(sorted);
   // The timeline's own slots: categories in order, else in order of first appearance.
