@@ -237,12 +237,18 @@ cards:
         quotes:
           - id: npr-2015-obama-breakout-shrinks-after-deal
             highlight: in year 13, 14, 15, they have advanced centrifuges that can enrich uranium fairly rapidly, and at that point the breakout times would have shrunk almost down to zero.
+      - phrase: why the 2026 war was necessary
+        claim: Israel's prime minister said the February 2026 strikes were needed because Iran was plotting to rebuild its nuclear program underground, where it could not be reached.
+        quotes:
+          - id: pbs-2026-netanyahu-iran-would-become-invulnerable
+            highlight: If we do not stop them now, they will become invulnerable.
     verification:
       status: verified
-      textHash: "7f4fdd8e3002"
-      checkedAt: 2027-01-01
+      textHash: "3010afd44fce"
+      checkedAt: 2027-01-02
       notes:
         - 'Visual: the full run from 2007 to 2025, by the editor''s rule that a chart shows the full context even where it doesn''t help the case. The steepest rise comes after the US left the 2015 deal, which is the deal viewpoint''s best point.'
+        - 'That the 2026 war was necessary is this viewpoint''s judgment, and is cited to a supporter''s reason for it. Against it: US intelligence said in March 2026 that Iran had made no effort to rebuild enrichment, and Oman''s mediator said the day before the strikes that a deal was within reach.'
 
   - heading: Iran is unlikely to give up its nuclear program unless forced
     visual:

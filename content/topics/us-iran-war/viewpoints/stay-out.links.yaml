@@ -218,7 +218,7 @@ cards:
             highlight:
               - Anti-government protest was widespread before the strikes
               - Anti-government mobilization, which peaked on 8–9 January, fell steeply over the following days under the combined weight of repression and the communication shutdown, well before the first strikes.
-      - phrase: After the strikes there were widespread rallies in support of the government
+      - phrase: After the strikes Iran instead had widespread rallies in support of the government
         claim: "A study found that rallies for Iran's government spread across the country after the 2026 strikes."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
@@ -238,10 +238,10 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: verified
-      textHash: "3d921d939503"
+      textHash: "dec3c56ed2dc"
       checkedAt: 2027-01-02
       notes:
-        - "The protests and the rallies are each stated correctly and in order. The text does not say that a crackdown ended the protests weeks before the strikes; the citation does. The study says the rallies need not mean more support, and state-backed groups may have organized some."
+        - "The protests and the rallies are each stated correctly and in order. The text says the government crushed the protests; the citation adds that this was weeks before the strikes. The study says the rallies need not mean more support, and state-backed groups may have organized some."
         - "The ratings sentence holds as a broad pattern. V-Dem rose in the thaw from 1997 and during the talks of 2012 to 2015, and fell after 2003 and after 2018. The 2012 rise also came under the toughest sanctions yet, which the chart shades. Freedom House's scores begin in 2013: they edged up from 17 to 18 during the deal, then fell to 10."
 
   - heading: So the US should ease sanctions and allow Iran to fix itself
