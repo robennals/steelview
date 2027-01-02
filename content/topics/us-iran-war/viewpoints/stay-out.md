@@ -40,7 +40,7 @@ Things got even worse when the US invaded Iraq, prompting fears in Iran that the
 
 The Iranian people are already pushing their leaders for change, and it is likely they will eventually succeed. 
 
-There have been six popular uprisings in Iran since 1999 and popular support for the government has been gradually declining.
+There have been six popular uprisings in Iran since 1999 and popular support for the government as at it's lowest level ever.
 
 And there has been real progress. Enforcement of hijab rules on women is now "effectively suspended" in many places.
 
@@ -49,7 +49,7 @@ And there has been real progress. Enforcement of hijab rules on women is now "ef
 
 When the US attacks Iran, the people usually rally around their government, even people who were previously pushing it to moderate. After the 2026 strikes, protests against the government were replaced with protests in favor of it.
 
-V-Dem and Freedom House both track how free and democratic Iran has been over time. Both show that nearly every time the US threatens Iran, Iran becomes less free and less democratic.
+V-Dem and Freedom House both track how free and democratic Iran has been over time. Both show that Iran typically becomes less free and less democratic when the US threatens Iran, and moderates when relationships improve.
 
 Economists have also found that economic sanctions shrink the middle class that pushes for reform.
 
