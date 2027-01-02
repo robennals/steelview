@@ -41,7 +41,7 @@ History tells us that sanctions alone rarely stop a nuclear weapons program.
 
 The 2015 deal slowed Iran down, but Iran was still enriching and even that cap would have ended after 15 years. Even Barack Obama admitted that Iran would be close to having enough material for a nuclear weapon by the end of that 15 year period.
 
-It is not sufficient to merely slow Iran's weapons program. We need to end it. 
+It is not sufficient to merely slow Iran's weapons program. We need to end it. This is why the blocade is necessary and why the 2026 war was necessary.
 
 
 ### Iran is unlikely to give up its nuclear program unless forced
