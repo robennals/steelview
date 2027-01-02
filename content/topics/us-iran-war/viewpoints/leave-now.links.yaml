@@ -190,11 +190,11 @@ cards:
           - 'The IRGC publicly criticized the Foreign Ministry for committing to opening the strait'
     citations:
       - phrase: 'rallying around the flag'
-        claim: 'A 2026 study found that US and Israeli strikes turned protest in Iran from anti-government to pro-government.'
+        claim: 'A study found that rallies for Iran''s government spread after the 2026 strikes, most of all in the places that were hit.'
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
             highlight:
-              - 'alongside a sharp reorientation from anti-government to pro-government mobilization'
+              - 'Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.'
       - phrase: 'The US and Israeli strikes in February 2026 killed Iran''s Supreme Leader and much of its leadership'
         claim: 'The US and Israeli strikes of February 2026 killed Iran''s Supreme Leader and much of its leadership.'
         quotes:
@@ -219,11 +219,11 @@ cards:
             highlight:
               - 'President Masoud Pezeshkian is one of the most prominent voices still calling for a negotiated solution.'
     verification:
-      status: verified
+      status: problems
       textHash: "fd24d22c492f"
       checkedAt: 2026-12-31
       notes:
-        - 'The rally sentence is general; its evidence is about Iran, from an NBER working paper. Gallup found approval of Iran''s leaders at a record-low 34% in August-September 2026.'
+        - '"Its population typically responds by rallying around the flag" gives a wrong picture of Iran. Rallies for the government spread after the 2026 strikes, but Gallup found approval of its leaders at a record-low 34% six months in, and the study of the rallies says they need not mean more support. What polls do show is a harder line on defense: after the 2025 strikes, 72% said Iran must become much better armed and 23% that it must cooperate more (cissm-2025-trend-arms-punishment-and-the-bomb).'
         - '"Its" in the Ostovar quote is Khamenei''s death. The text paraphrases him, with the Guards'' name spelled out because IRGC is not defined.'
   - heading: 'The war gave Iran''s rulers cover to crush dissent'
     visual:

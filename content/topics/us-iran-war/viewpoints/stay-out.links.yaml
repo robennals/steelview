@@ -202,10 +202,10 @@ cards:
       title: Freedom in Iran, and US pressure
     citations:
       - phrase: After the 2026 strikes, protests against the government were replaced with protests in favor of it
-        claim: "A study of the 2026 strikes found they turned Iran's street protests from anti-government to pro-government."
+        claim: "A study found that rallies for Iran's government spread after the 2026 strikes, most of all in the places that were hit."
         quotes:
           - id: nber-2026-strikes-turned-protest-pro-government
-            highlight: a sharp reorientation from anti-government to pro-government mobilization
+            highlight: Following the strikes, pro-government rallies and protests against the United States and Israel spread across the country.
       - phrase: V-Dem and Freedom House both track how free and democratic Iran has been over time
         href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
       - phrase: Iran typically becomes less free and less democratic when the US threatens Iran
@@ -224,8 +224,8 @@ cards:
       textHash: "6c9e143fe49d"
       checkedAt: 2027-01-02
       notes:
-        - "\"Usually rally around their government\": street protests turned pro-government after the 2026 strikes, but Gallup found approval of the leadership at a record low of 34% in August and September 2026, which the card before this one relies on, and CISSM found only a mild uptick toward officials after the 2025 strikes."
-        - "\"Even people who were previously pushing it to moderate\" has no source: the study measures protests, not whether the same people changed sides, and it credits repression as well."
+        - "\"The people usually rally around their government\" is wrong. Gallup found approval of the leadership at a record low of 34% in August and September 2026, six months into the war. The strikes study finds rallies for the government spread, but says this need not mean more support for it, that state-backed groups may have organized some, and that the June 2025 strikes brought no comparable rise."
+        - "\"Protests against the government were replaced\" after the strikes gets the order wrong: the study says they collapsed in mid-January under the crackdown, well before the strikes of 28 February. \"Even people who were previously pushing it to moderate\" has no source."
         - "The ratings sentence holds as a broad pattern. V-Dem rose in the thaw from 1997 and during the talks of 2012 to 2015, and fell after 2003 and after 2018. The 2012 rise also came under the toughest sanctions yet, which the chart shades. Freedom House's scores begin in 2013: they edged up from 17 to 18 during the deal, then fell to 10."
 
   - heading: So the US should ease sanctions and allow Iran to fix itself
