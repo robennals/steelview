@@ -176,7 +176,7 @@ cards:
             highlight: For more than two decades, Iranians have sought—repeatedly and at significant personal risk—to transform the system from within.
       - phrase: six popular uprisings in Iran since 1999
         href: "#chart-protest-waves-from-within/waves-set-off-at-home"
-      - phrase: popular support for the government has been gradually declining
+      - phrase: popular support for the government as at it's lowest level ever
         claim: "Approval of Iran's leaders fell to 34% in 2026, the lowest Gallup has recorded, and support for the Supreme Leader fell from 18% in 2022 to 11% in 2024 in an online poll."
         quotes:
           - id: gallup-2026-leadership-approval-record-low
@@ -189,11 +189,11 @@ cards:
           - id: merip-2026-kadivar-hijab-defiance-forced-retreat
             highlight: "enforcement has become uneven, selective and in many contexts—such as restaurants and even some progovernment rallies—effectively suspended"
     verification:
-      status: problems
-      textHash: "15ad97cff46f"
-      checkedAt: 2027-01-01
+      status: verified
+      textHash: "239a74f420c6"
+      checkedAt: 2027-01-02
       notes:
-        - "\"Gradually declining\" is not what the polls show. Gallup's approval of the leadership was flat at 43% to 50% from 2018 to 2024, then fell to 34% in 2026, a record low. GAMAAN's online polls show support for the Supreme Leader falling from 18% in 2022 to 11% in 2024, but a steady 15% to 19% who would vote to keep the Islamic Republic from 2019 to 2024."
+        - "\"Lowest ever\" is the lowest on record: Gallup's published trend, from 2018, had approval of the leadership at 43% to 50% until 2024, then 34% in 2026. GAMAAN's online polls show support for the Supreme Leader falling from 18% in 2022 to 11% in 2024, but a steady 15% to 19% who would vote to keep the Islamic Republic from 2019 to 2024."
 
   - heading: US pressure usually makes things worse
     visual:
@@ -208,8 +208,10 @@ cards:
             highlight: a sharp reorientation from anti-government to pro-government mobilization
       - phrase: V-Dem and Freedom House both track how free and democratic Iran has been over time
         href: "#chart-freedom-scores-and-us-pressure/fh-flat-then-fell"
-      - phrase: Iran becomes less free and less democratic
+      - phrase: Iran typically becomes less free and less democratic when the US threatens Iran
         href: "#chart-freedom-scores-and-us-pressure/vdem-fell-after-withdrawal"
+      - phrase: moderates when relationships improve
+        href: "#chart-freedom-scores-and-us-pressure/vdem-rose-with-engagement"
       - phrase: economic sanctions shrink the middle class that pushes for reform
         claim: "Two economists who modelled Iran without sanctions found that sanctions shrank its middle class sharply from 2012."
         quotes:
@@ -219,12 +221,12 @@ cards:
               - It acts as a buffer against extremism, advocates for gradual reforms
     verification:
       status: problems
-      textHash: "f45f696bdc24"
-      checkedAt: 2027-01-01
+      textHash: "6c9e143fe49d"
+      checkedAt: 2027-01-02
       notes:
-        - "\"Both show that nearly every time\" is not what the chart shows. V-Dem fell in two of three spells of rising pressure, and rose from 2012 to 2016 under the toughest sanctions yet. Freedom House's scores begin in 2013, so they cover only one spell."
-        - "\"Usually rally around their government\": street protests turned pro-government after the 2026 strikes, but Gallup found approval of the leadership at a record low of 34% in August and September 2026, and CISSM found only a mild uptick toward officials after the 2025 strikes."
+        - "\"Usually rally around their government\": street protests turned pro-government after the 2026 strikes, but Gallup found approval of the leadership at a record low of 34% in August and September 2026, which the card before this one relies on, and CISSM found only a mild uptick toward officials after the 2025 strikes."
         - "\"Even people who were previously pushing it to moderate\" has no source: the study measures protests, not whether the same people changed sides, and it credits repression as well."
+        - "The ratings sentence holds as a broad pattern. V-Dem rose in the thaw from 1997 and during the talks of 2012 to 2015, and fell after 2003 and after 2018. The 2012 rise also came under the toughest sanctions yet, which the chart shades. Freedom House's scores begin in 2013: they edged up from 17 to 18 during the deal, then fell to 10."
 
   - heading: So the US should ease sanctions and allow Iran to fix itself
     visual:
